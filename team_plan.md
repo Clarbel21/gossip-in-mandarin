@@ -113,6 +113,8 @@ web/ (or public/)           # new frontend
 docs/                       # handoff notes, ADRs
 ```
 
+> **Authoritative version: `docs/contracts.md` + `server/schemas/`.** The sketch below is the original idea; where they differ, the contracts doc wins.
+
 ### 5.1 Episode JSON v2 (contract — owner: Claude; changes need a PR note)
 
 ```jsonc
@@ -175,9 +177,9 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 
 ### Phase 0: Foundation (week 1)
 - **T0.1 · Claude · Finalize contracts.** Write `docs/contracts.md` with the Episode v2 + learner-state schemas and a JSON Schema file `server/schemas/episode.v2.json`. → *Done when:* schema validates the sample episode. · —
-- **T0.2 · WorkBuddy · Open vocab data.** Pull HSK 3.0 lists (drkameleon + ivankra), merge into `data/vocab/hsk30.json` (`{word, pinyin, level, pos, en}`), plus `SOURCE.md`. → *Done when:* ≥ 11,000 entries, levels 1–7(7–9 band), no duplicates. · —
-- **T0.3 · WorkBuddy · Curriculum lists.** Build `data/curriculum/grammar.json` (grammar point id, name, level, CGW link) and `data/curriculum/topics.json` (conversation topics/tasks per level from the HSK 3.0 standard), plus a hand-picked `data/curriculum/spoken.json` seed of ≥ 150 spoken expressions tagged by level (Claude reviews). → *Done when:* files exist with `SOURCE.md`; Claude approved spoken list. · —
-- **T0.4 · WorkBuddy · Edbert's class materials.** Edbert drops files in `data/private/raw/`. Extract vocab + grammar points into `data/private/class_notes.json` using the same shape as T0.2/T0.3. Add `data/private/` to `.gitignore` **first**. → *Done when:* JSON exists locally, nothing private in git. · Edbert provides files
+- **T0.2 · WorkBuddy · Open vocab data.** Pull HSK 3.0 lists (drkameleon + ivankra), merge into `data/vocab/hsk30.json` (`{word, pinyin, level, pos, en}`), plus `SOURCE.md`. "HSK 3.0" is the *new exam version* (9 levels), not level 3. Keep **all** levels here (1–9) because the grader must know easy words count as "known". → *Done when:* ≥ 11,000 entries, levels 1–7(7–9 band), no duplicates. · —
+- **T0.3 · WorkBuddy · Curriculum lists.** Build `data/curriculum/grammar.json` (grammar point id, name, level, CGW link) and `data/curriculum/topics.json` (conversation topics/tasks per level from the HSK 3.0 standard), plus a hand-picked `data/curriculum/spoken.json` seed of ≥ 150 spoken expressions at **HSK 4 to 7–9 only (no level 1–3)**, tagged by level (Claude reviews). → *Done when:* files exist with `SOURCE.md`; Claude approved spoken list. · —
+- **T0.4 · WorkBuddy · Edbert's class materials.** Edbert drops files in `data/private/raw/`. Extract vocab + grammar points into `data/private/class_notes.json` using the same shape as T0.2/T0.3. `data/private/` is already in `.gitignore`. → *Done when:* JSON exists locally, nothing private in git. · Edbert provides files
 - **T0.5 · Codex · Repo restructure + CI.** Split `server/index.js` into `server/routes/*`, add GitHub Actions running `npm test` on PRs, add ESLint + Prettier. No behavior change. → *Done when:* CI green, all existing tests pass. · —
 - **T0.6 · Codex · HSK grader.** `server/grading/`: segment Chinese text (use `nodejieba` or similar), look up words in `hsk30.json`, return `{coverageByLevel, aboveLevel[], unknown[]}`. CLI: `node scripts/grade.js <file>`. → *Done when:* unit tests on 3 hand-checked samples. · T0.2
 
@@ -212,14 +214,14 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 
 | ID | Owner | Status | Branch / PR | Notes |
 |---|---|---|---|---|
-| T0.1 | Claude | todo | | |
+| T0.1 | Claude | review | claude/T0.1-T1.2 | contracts.md + schemas + validators + sample episode |
 | T0.2 | WorkBuddy | todo | | |
 | T0.3 | WorkBuddy | todo | | |
 | T0.4 | WorkBuddy | blocked | | waiting for Edbert's class files |
 | T0.5 | Codex | todo | | |
 | T0.6 | Codex | todo | | |
 | T1.1 | Claude | todo | | |
-| T1.2 | Claude | todo | | |
+| T1.2 | Claude | review | claude/T0.1-T1.2 | 3 series bibles; also moved prompts to prompts/, added AGENTS.md |
 | T1.3 | Zcode | todo | | |
 | T1.4 | Codex | todo | | |
 | T1.5 | Codex | todo | | |

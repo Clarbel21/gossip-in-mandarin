@@ -2,9 +2,10 @@
 
 const config = require('./config');
 
-// Voice names must look like zh-CN-XiaoxiaoNeural etc. Client-supplied values
-// are validated against this before use.
-const NEURAL_VOICE_RE = /^[A-Za-z]{2,4}-[A-Za-z]{2,8}-[A-Za-z]{1,20}Neural$/;
+// Voice names must look like zh-CN-XiaoxiaoNeural (or, with a regional dialect
+// segment, zh-CN-liaoning-XiaobeiNeural). Client-supplied values are validated
+// against this before use.
+const NEURAL_VOICE_RE = /^[A-Za-z]{2,4}-[A-Za-z]{2,8}(-[a-z]{2,12})?-[A-Za-z]{1,20}Neural$/;
 
 function prosodyRate(speed) {
   const pct = Math.round((Math.min(Math.max(Number(speed) || 1, 0.25), 4) - 1) * 100);

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-001",
+  "seriesId": "office-01",
+  "episode": 1,
+  "level": 5,
+  "title": "新总监来了",
+  "teaser": "新总监第一天上班，先跟HR关门谈了一个小时。",
+  "teaserEn": "On his first day, the new director spent an hour behind closed doors with HR.",
+  "previously": "",
+  "cast": [
+    { "id": "xiaolin", "name": "小林", "role": "运营专员，消息灵通", "voice": "zh-CN-XiaoxiaoNeural" },
+    { "id": "ajie", "name": "阿杰", "role": "前端程序员，嘴毒", "voice": "zh-CN-YunxiNeural" },
+    { "id": "zhoujie", "name": "周姐", "role": "资深市场经理，公司老人", "voice": "zh-CN-XiaoruiNeural" }
+  ],
+  "lines": [
+    { "speaker": "xiaolin", "tone": "hook", "text": "诶诶，你们看见没？新来的那个总监。", "en": "Hey, hey — did you guys see him? The new director.", "pauseAfterMs": 200 },
+    { "speaker": "ajie", "tone": "deadpan", "text": "看见了。穿得跟来开发布会似的。", "en": "Saw him. Dressed like he's here to launch a product.", "pauseAfterMs": 300 },
+    { "speaker": "xiaolin", "tone": "excited", "text": "他叫Kevin，听说刚从国外回来，以前在大厂当过VP。这人来头不小啊。", "en": "His name's Kevin. Apparently he just came back from abroad and used to be a VP at a big tech company. This guy's a big deal.", "pauseAfterMs": 200, "targets": ["expr:lai-tou"] },
+    { "speaker": "zhoujie", "tone": "thoughtful", "text": "来头大不大不知道，开会那一套倒是挺熟的。", "en": "Big deal or not, he sure knows the whole meeting routine.", "pauseAfterMs": 300 },
+    { "speaker": "ajie", "tone": "teasing", "text": "你是说他一句话夹三个英文？\"我们align一下，把这个case push一下。\"", "en": "You mean three English words in every sentence? \"Let's align, and push this case forward.\"", "pauseAfterMs": 300 },
+    { "speaker": "xiaolin", "tone": "excited", "text": "哈哈哈对对对，我当时差点没憋住。", "en": "Hahaha, yes! I almost couldn't keep a straight face.", "pauseAfterMs": 500 },
+    { "speaker": "xiaolin", "tone": "confiding", "text": "不过我跟你们说个事儿，你们别往外传啊。", "en": "But let me tell you something — don't spread it, okay?", "pauseAfterMs": 300 },
+    { "speaker": "ajie", "tone": "deadpan", "text": "你每次都这么说。", "en": "You say that every time.", "pauseAfterMs": 300 },
+    { "speaker": "xiaolin", "tone": "confiding", "text": "今天上午我去茶水间，看见他跟HR丽丽进了小会议室。门一关，关了整整一个小时。", "en": "This morning I went to the pantry and saw him go into the small meeting room with Lily from HR. Door shut — for a whole hour.", "pauseAfterMs": 600 },
+    { "speaker": "ajie", "tone": "curious", "text": "一个小时？聊什么能聊那么久？", "en": "An hour? What could they talk about for that long?", "pauseAfterMs": 200 },
+    { "speaker": "xiaolin", "tone": "confiding", "text": "我哪知道。可你想啊，新领导第一天，不先认识大家，先找HR……说不定是要裁员。", "en": "How would I know? But think about it — new boss, first day, and instead of meeting everyone he goes straight to HR... Maybe there are going to be layoffs.", "pauseAfterMs": 500, "targets": ["expr:shuo-bu-ding"] },
+    { "speaker": "ajie", "tone": "annoyed", "text": "别吧。我这个月房租刚交完。", "en": "Please no. I just paid this month's rent.", "pauseAfterMs": 300 },
+    { "speaker": "zhoujie", "tone": "thoughtful", "text": "你们俩先别急。八字还没一撇的事，传来传去就变成真的了。", "en": "You two, calm down. Nothing's settled yet — pass it around enough and it turns into 'fact'.", "pauseAfterMs": 300, "targets": ["expr:ba-zi-hai-mei-yi-pie"] },
+    { "speaker": "xiaolin", "tone": "curious", "text": "周姐，你在公司待了八年了，说实话，你心里不发毛吗？", "en": "Zhou-jie, you've been here eight years. Honestly, doesn't it make you a bit uneasy?", "pauseAfterMs": 800, "targets": ["expr:xin-li-fa-mao"] },
+    { "speaker": "zhoujie", "tone": "twist", "text": "说实话……上一次有新领导跟HR关门谈一个小时，是三年前。", "en": "Honestly... the last time a new boss spent an hour behind closed doors with HR was three years ago.", "pauseAfterMs": 600 },
+    { "speaker": "ajie", "tone": "curious", "text": "然后呢？", "en": "And then?", "pauseAfterMs": 700 },
+    { "speaker": "zhoujie", "tone": "twist", "text": "然后第二个礼拜，我们组走了三个人。", "en": "And the following week, three people on our team were gone.", "pauseAfterMs": 800 },
+    { "speaker": "xiaolin", "tone": "invite", "text": "……完了完了。你们说，我现在要不要先去跟Kevin搞好关系？", "en": "...We're done for. What do you think — should I go get on Kevin's good side right now?", "pauseAfterMs": 0 }
+  ],
+  "targets": [
+    {
+      "id": "expr:lai-tou",
+      "term": "来头",
+      "pinyin": "láitou",
+      "meaningEn": "someone's background / connections (that make them a big deal)",
+      "meaningZh": "背景、后台",
+      "register": "spoken",
+      "usageNote": "Almost always as 来头不小 or 什么来头. Classic gossip phrase when someone new shows up with an impressive or mysterious backstory.",
+      "example": "听说新来的同事来头不小，是老板朋友介绍的。",
+      "exampleEn": "I heard the new colleague is kind of a big deal — introduced by a friend of the boss.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-bu-ding",
+      "term": "说不定",
+      "pinyin": "shuōbudìng",
+      "meaningEn": "maybe; who knows, it could be that...",
+      "meaningZh": "可能、也许",
+      "register": "spoken",
+      "usageNote": "More casual than 可能. Natives use it a lot when guessing or speculating, often at the start of the sentence.",
+      "example": "他今天没来上班，说不定是去面试了。",
+      "exampleEn": "He didn't come to work today — maybe he went to a job interview.",
+      "level": 5
+    },
+    {
+      "id": "expr:ba-zi-hai-mei-yi-pie",
+      "term": "八字还没一撇",
+      "pinyin": "bā zì hái méi yì piě",
+      "meaningEn": "nothing is settled yet; way too early to say",
+      "meaningZh": "事情还没有眉目，远远没有确定",
+      "register": "spoken",
+      "usageNote": "Used to cool someone down when they treat a rumor or plan as fact. Literally: the first stroke of the character 八 hasn't even been written.",
+      "example": "你们先别恭喜我，这份工作八字还没一撇呢。",
+      "exampleEn": "Don't congratulate me yet — nothing's settled with this job.",
+      "level": 7
+    },
+    {
+      "id": "expr:xin-li-fa-mao",
+      "term": "心里发毛",
+      "pinyin": "xīnli fāmáo",
+      "meaningEn": "to feel uneasy / a bit creeped out",
+      "meaningZh": "心里不踏实，有点害怕",
+      "register": "spoken",
+      "usageNote": "For a vague nervous feeling, not full fear. Very common with 有点: 我心里有点发毛.",
+      "example": "老板突然叫我去他办公室，我心里有点发毛。",
+      "exampleEn": "The boss suddenly called me into his office and I got a bit uneasy.",
+      "level": 7
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "要是你是小林，你会马上去跟新总监搞好关系，还是先观察一下？为什么？",
+    "questionEn": "If you were Xiaolin, would you go get on the new director's good side right away, or watch and wait first? Why?",
+    "mustUse": ["expr:shuo-bu-ding", "expr:ba-zi-hai-mei-yi-pie"],
+    "starter": "我觉得现在八字还没一撇，说不定……",
+    "partnerRole": "xiaolin"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由人工编写，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  }
+}

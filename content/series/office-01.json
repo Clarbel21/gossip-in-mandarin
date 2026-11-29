@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "office-01",
+  "title": "办公室那些事",
+  "titleEn": "Office Tea",
+  "premise": "上海一家中型互联网公司，新来的海归总监Kevin一上任，裁员传闻就满天飞。运营小林、程序员阿杰和公司老人周姐，每天在茶水间交换最新的瓜。",
+  "premiseEn": "A mid-size tech company in Shanghai. The moment the new returnee director Kevin starts, layoff rumors fly. Xiaolin (ops), Ajie (developer) and veteran Zhou-jie trade the latest gossip in the pantry every day.",
+  "setting": "上海，一家中型互联网公司的市场部和茶水间",
+  "levelRange": [5, 7],
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "age": 25,
+      "role": "运营专员",
+      "personality": "消息最灵通，嘴快，爱脑补。心不坏，就是忍不住要说。经常第一个听到消息，也经常第一个理解错。",
+      "speechHabits": [
+        "开口常用\"诶诶\"\"我跟你说\"拉人进来",
+        "说话快，经常自己打断自己（\"不是，你听我说完\"）",
+        "爱用\"绝了\"\"离谱\"\"完了完了\"",
+        "一兴奋就连着问好几个问题"
+      ],
+      "catchphrases": ["我跟你说个事儿，你别往外传啊。", "绝了。"],
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "age": 29,
+      "role": "前端程序员",
+      "personality": "冷幽默，嘴毒，装作对八卦不感兴趣，其实每次都听得最认真。偷偷在看别的机会。",
+      "speechHabits": [
+        "短句，语气平，像在念代码注释",
+        "爱用反问和讽刺（\"不然呢？\"\"你品，你细品。\"）",
+        "常用\"行吧\"\"离谱\"\"别吧\"",
+        "吐槽完会补一句很真诚的话"
+      ],
+      "catchphrases": ["你品，你细品。", "行吧。"],
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "age": 37,
+      "role": "资深市场经理，在公司八年",
+      "personality": "见过世面，说话留余地，平时不急不慢，偶尔一句话把事情点破。其实知道很多内情，但不轻易说。",
+      "speechHabits": [
+        "说话慢，喜欢先停一下再说重点",
+        "爱用俗语和四字词（\"八字还没一撇\"\"胳膊拧不过大腿\"）",
+        "常用\"听姐一句\"\"这事儿没那么简单\"",
+        "叫年轻人\"你们俩\"\"小朋友\""
+      ],
+      "catchphrases": ["听姐一句。", "这事儿没那么简单。"],
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "offscreen": [
+    { "name": "Kevin", "who": "新来的市场总监，海归，说话中英夹杂，来头神秘" },
+    { "name": "小美", "who": "市场部实习生，很能干，总是最后一个走" },
+    { "name": "丽丽", "who": "HR，什么都知道，什么都不说" },
+    { "name": "王总", "who": "公司老板，很少露面" }
+  ],
+  "runningThreads": [
+    "到底会不会裁员？会裁谁？",
+    "Kevin是什么来头？他和小美为什么走得这么近？",
+    "阿杰是不是在偷偷找下家？",
+    "周姐知道多少内情？"
+  ],
+  "styleNotes": [
+    "像真的同事在茶水间小声聊天：短句、打断、接话、语气词。",
+    "Kevin的中英夹杂是固定笑点，但每集最多两次。",
+    "八卦可以错，可以闹乌龙，但不恶毒，不涉及私生活的低俗内容。",
+    "每集结尾一个钩子，让人想听下一集。"
+  ],
+  "episodes": [
+    { "n": 1, "title": "新总监来了", "level": 5, "beat": "新总监Kevin第一天上班，先跟HR关门谈了一个小时，小林怀疑要裁员。", "cliffhanger": "周姐说：三年前上一次这样，第二周就走了三个人。", "expressionIdeas": ["来头", "说不定", "八字还没一撇", "心里发毛"] },
+    { "n": 2, "title": "周报是AI写的？", "level": 5, "beat": "Kevin在周会上念了一份周报，一听就是AI写的，全组憋笑。到底是谁写的？", "cliffhanger": "阿杰突然咳嗽了一声，说要去倒水。", "expressionIdeas": ["露馅儿", "心虚", "一眼就看出来", "装作没事"] },
+    { "n": 3, "title": "他们俩怎么一起走", "level": 5, "beat": "小林连续三天看见Kevin和实习生小美一起下班，办公室开始传闲话。", "cliffhanger": "小美换了微信头像，和Kevin的一模一样。", "expressionIdeas": ["捕风捉影", "走得很近", "别瞎说", "脑补"] },
+    { "n": 4, "title": "团建必须去", "level": 6, "beat": "Kevin要搞周末团建，阿杰坚决不去，周姐在中间和稀泥。", "cliffhanger": "Kevin说团建必须参加，因为\"到时候要宣布一件事\"。", "expressionIdeas": ["凭什么", "和稀泥", "胳膊拧不过大腿", "走个形式"] },
+    { "n": 5, "title": "撤回的那条消息", "level": 6, "beat": "有人在公司大群里吐槽Kevin，两分钟后撤回了。谁看见了？", "cliffhanger": "小林说：我截图了。", "expressionIdeas": ["手滑", "社死", "截图为证", "越描越黑"] },
+    { "n": 6, "title": "阿杰去\"看牙\"", "level": 6, "beat": "阿杰请半天假说去看牙，却被人在竞争对手公司楼下看见了。", "cliffhanger": "对方开的工资，比现在高三成。", "expressionIdeas": ["跳槽", "骑驴找马", "纸包不住火", "挖墙脚"] },
+    { "n": 7, "title": "原来是表兄妹", "level": 6, "beat": "真相大白：Kevin和小美是表兄妹。小林的八卦闹了个大乌龙。", "cliffhanger": "可是HR为什么单独约小美谈话？", "expressionIdeas": ["闹了个乌龙", "打脸", "想多了", "尴尬到脚趾抠地"] },
+    { "n": 8, "title": "年终奖的传言", "level": 7, "beat": "年终奖快发了，大家暗中打听谁拿多少，周姐劝大家闷声发大财。", "cliffhanger": "打印机上有人忘了拿走一份名单。", "expressionIdeas": ["闷声发大财", "眼红", "一碗水端平", "心里有数"] },
+    { "n": 9, "title": "打印机上的名单", "level": 7, "beat": "那份名单到底是裁员名单还是升职名单？三个人越猜越慌。", "cliffhanger": "名单上有周姐的名字。", "expressionIdeas": ["凶多吉少", "往好处想", "别自己吓自己", "话不能说太早"] },
+    { "n": 10, "title": "周姐要走了？", "level": 7, "beat": "团建上Kevin宣布：周姐升任新部门负责人，而她要带走一个人。她选谁？阿杰的offer还等着回复。", "cliffhanger": "周姐看着阿杰：\"你那个牙，还要不要接着看？\"", "expressionIdeas": ["人往高处走", "一朝天子一朝臣", "舍不得", "后会有期"] }
+  ]
+}

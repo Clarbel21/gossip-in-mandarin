@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://gossip-in-mandarin/schemas/episode.v2.json",
+  "title": "Episode v2",
+  "description": "One gossip episode: a dialogue between recurring cast members. See docs/contracts.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "seriesId", "episode", "level", "title", "teaser", "cast", "lines", "targets", "reviewTargets", "mission", "source"],
+  "properties": {
+    "schemaVersion": { "const": 2 },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+-[0-9]{2}-[0-9]{3}$" },
+    "seriesId": { "type": "string", "pattern": "^[a-z0-9]+-[0-9]{2}$" },
+    "episode": { "type": "integer", "minimum": 1 },
+    "level": { "$ref": "#/definitions/level" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 20 },
+    "teaser": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "teaserEn": { "type": "string" },
+    "previously": { "type": "string", "description": "1–2 sentence recap of the previous episode (Chinese). Empty for episode 1." },
+    "cast": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "$ref": "#/definitions/slug" },
+          "name": { "type": "string", "minLength": 1 },
+          "role": { "type": "string" },
+          "voice": { "type": "string", "description": "Azure neural voice name, e.g. zh-CN-XiaoxiaoNeural" }
+        }
+      }
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["speaker", "text", "en"],
+        "properties": {
+          "speaker": { "$ref": "#/definitions/slug" },
+          "text": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "pinyin": { "type": "string" },
+          "en": { "type": "string", "minLength": 1 },
+          "tone": { "enum": ["hook", "setup", "curious", "confiding", "surprised", "twist", "thoughtful", "invite", "teasing", "annoyed", "deadpan", "excited"] },
+          "pauseAfterMs": { "type": "integer", "minimum": 0, "maximum": 1200 },
+          "targets": { "type": "array", "items": { "$ref": "#/definitions/exprId" }, "description": "Expression ids used in this line (new or review)." }
+        }
+      }
+    },
+    "targets": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": { "$ref": "#/definitions/expression" }
+    },
+    "reviewTargets": {
+      "type": "array",
+      "maxItems": 5,
+      "items": { "$ref": "#/definitions/exprId" }
+    },
+    "mission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["question", "questionEn", "mustUse", "starter"],
+      "properties": {
+        "question": { "type": "string", "minLength": 1 },
+        "questionEn": { "type": "string", "minLength": 1 },
+        "mustUse": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "$ref": "#/definitions/exprId" } },
+        "starter": { "type": "string", "description": "A sentence opener Edbert can copy to get started." },
+        "partnerRole": { "$ref": "#/definitions/slug", "description": "Cast member the conversation partner plays." }
+      }
+    },
+    "grading": {
+      "type": "object",
+      "description": "Filled by server/grading (code), never by the LLM.",
+      "additionalProperties": false,
+      "properties": {
+        "knownCoverage": { "type": "number", "minimum": 0, "maximum": 1 },
+        "coverageByLevel": { "type": "object", "additionalProperties": { "type": "number" } },
+        "aboveLevel": { "type": "array", "items": { "type": "string" } },
+        "gradedAt": { "type": "string" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["fiction", "real"] },
+        "note": { "type": "string" },
+        "facts": { "type": "string" },
+        "disclaimer": { "type": "string" }
+      }
+    },
+    "demo": { "type": "boolean" },
+    "createdAt": { "type": "string" }
+  },
+  "definitions": {
+    "level": { "type": "integer", "enum": [4, 5, 6, 7], "description": "HSK 3.0 level. 7 = the 7–9 band." },
+    "slug": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+    "exprId": { "type": "string", "pattern": "^expr:[a-z0-9-]+$" },
+    "expression": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "term", "pinyin", "meaningEn", "register", "example", "exampleEn"],
+      "properties": {
+        "id": { "$ref": "#/definitions/exprId" },
+        "term": { "type": "string", "minLength": 1 },
+        "pinyin": { "type": "string", "minLength": 1 },
+        "meaningEn": { "type": "string", "minLength": 1 },
+        "meaningZh": { "type": "string" },
+        "register": { "enum": ["spoken", "slang", "neutral", "written"] },
+        "usageNote": { "type": "string", "description": "When/how natives use it, in English. One or two sentences." },
+        "example": { "type": "string", "minLength": 1 },
+        "exampleEn": { "type": "string", "minLength": 1 },
+        "level": { "$ref": "#/definitions/level" },
+        "grammarRef": { "type": "string" }
+      }
+    }
+  }
+}

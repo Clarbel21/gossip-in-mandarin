@@ -1,0 +1,73 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://gossip-in-mandarin/schemas/series.v1.json",
+  "title": "Series bible v1",
+  "description": "A recurring gossip show: cast, voice, running threads and the episode arc. See docs/contracts.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "title", "titleEn", "premise", "setting", "levelRange", "cast", "offscreen", "runningThreads", "styleNotes", "episodes"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+-[0-9]{2}$" },
+    "title": { "type": "string" },
+    "titleEn": { "type": "string" },
+    "premise": { "type": "string" },
+    "premiseEn": { "type": "string" },
+    "setting": { "type": "string" },
+    "levelRange": {
+      "type": "array",
+      "items": { "type": "integer", "enum": [4, 5, 6, 7] },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "cast": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "age", "role", "personality", "speechHabits", "voice"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+          "name": { "type": "string" },
+          "age": { "type": "integer" },
+          "role": { "type": "string" },
+          "personality": { "type": "string" },
+          "speechHabits": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+          "catchphrases": { "type": "array", "items": { "type": "string" } },
+          "voice": { "type": "string" }
+        }
+      }
+    },
+    "offscreen": {
+      "type": "array",
+      "description": "People who are gossiped ABOUT but never speak.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "who"],
+        "properties": { "name": { "type": "string" }, "who": { "type": "string" } }
+      }
+    },
+    "runningThreads": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "styleNotes": { "type": "array", "items": { "type": "string" } },
+    "episodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["n", "title", "level", "beat", "cliffhanger", "expressionIdeas"],
+        "properties": {
+          "n": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string" },
+          "level": { "type": "integer", "enum": [4, 5, 6, 7] },
+          "beat": { "type": "string" },
+          "cliffhanger": { "type": "string" },
+          "expressionIdeas": { "type": "array", "minItems": 2, "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}
