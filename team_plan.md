@@ -9,7 +9,7 @@
 
 ## 1. Goal
 
-Take Edbert from **HSK 4–5 → HSK 7** with one focus: **speaking Mandarin like a native in real conversation.**
+Take Edbert from **HSK 5 → HSK 7** with one focus: **speaking Mandarin like a native in real conversation.**
 Reading/writing characters, exam tricks, and handwriting are out of scope.
 
 The hook stays: **gossip.** Edbert learns best when the story is juicy. So the app needs to feel like a drama series he wants to keep listening to, and each episode should quietly train him in natural spoken Chinese.
@@ -19,7 +19,7 @@ The hook stays: **gossip.** Edbert learns best when the story is juicy. So the a
 2. Each episode uses mostly words he already knows (**~95%**) plus a small set of new spoken expressions (i+1).
 3. Expressions come back later (in review and in later episodes) until he can **say them himself**.
 4. The app tracks whether he **actually used** a target expression when speaking, not just whether he saw it.
-5. Difficulty climbs automatically from HSK 4 → 5 → 6 → 7.
+5. Difficulty climbs automatically from HSK 5 → 6 → 7. (Update 2026-11-29: Edbert found HSK 4–5 too easy. The library starts at 5 and is mostly 6–7. See the difficulty gate in `docs/contracts.md` §1.)
 
 ---
 
@@ -178,16 +178,16 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 ### Phase 0: Foundation (week 1)
 - **T0.1 · Claude · Finalize contracts.** Write `docs/contracts.md` with the Episode v2 + learner-state schemas and a JSON Schema file `server/schemas/episode.v2.json`. → *Done when:* schema validates the sample episode. · —
 - **T0.2 · WorkBuddy · Open vocab data.** Pull HSK 3.0 lists (drkameleon + ivankra), merge into `data/vocab/hsk30.json` (`{word, pinyin, level, pos, en}`), plus `SOURCE.md`. "HSK 3.0" is the *new exam version* (9 levels), not level 3. Keep **all** levels here (1–9) because the grader must know easy words count as "known". → *Done when:* ≥ 11,000 entries, levels 1–7(7–9 band), no duplicates. · —
-- **T0.3 · WorkBuddy · Curriculum lists.** Build `data/curriculum/grammar.json` (grammar point id, name, level, CGW link) and `data/curriculum/topics.json` (conversation topics/tasks per level from the HSK 3.0 standard), plus a hand-picked `data/curriculum/spoken.json` seed of ≥ 150 spoken expressions at **HSK 4 to 7–9 only (no level 1–3)**, tagged by level (Claude reviews). → *Done when:* files exist with `SOURCE.md`; Claude approved spoken list. · —
+- **T0.3 · WorkBuddy · Curriculum lists.** Build `data/curriculum/grammar.json` (grammar point id, name, level, CGW link) and `data/curriculum/topics.json` (conversation topics/tasks per level from the HSK 3.0 standard), plus a hand-picked `data/curriculum/spoken.json` seed of ≥ 150 spoken expressions at **HSK 5 to 7–9 only**, with **at least 60% at HSK 6–7** (Edbert already knows most HSK 4–5 phrases), tagged by level (Claude reviews). → *Done when:* files exist with `SOURCE.md`; Claude approved spoken list. · —
 - **T0.4 · WorkBuddy · Edbert's class materials.** Edbert drops files in `data/private/raw/`. Extract vocab + grammar points into `data/private/class_notes.json` using the same shape as T0.2/T0.3. `data/private/` is already in `.gitignore`. → *Done when:* JSON exists locally, nothing private in git. · Edbert provides files
 - **T0.5 · Codex · Repo restructure + CI.** Split `server/index.js` into `server/routes/*`, add GitHub Actions running `npm test` on PRs, add ESLint + Prettier. No behavior change. → *Done when:* CI green, all existing tests pass. · —
 - **T0.6 · Codex · HSK grader.** `server/grading/`: segment Chinese text (use `nodejieba` or similar), look up words in `hsk30.json`, return `{coverageByLevel, aboveLevel[], unknown[]}`. CLI: `node scripts/grade.js <file>`. → *Done when:* unit tests on 3 hand-checked samples. · T0.2
 
 ### Phase 1: Core loop v2 (weeks 2–3)
-- **T1.1 · Claude · Scriptwriter v2 prompt.** Dialogue between cast members, level-aware (4/5/6/7), takes `targets` + `reviewTargets` + series memory (previous episode summary), outputs Episode v2. Includes level-specific style guides (HSK 7 = faster, more idioms, sarcasm, implicit meaning). → *Done when:* 5 sample episodes pass schema + grader (≥ 93% known coverage at target level) and read naturally. · T0.1, T0.3, T0.6
+- **T1.1 · Claude · Scriptwriter v2 prompt.** Dialogue between cast members, level-aware (4/5/6/7), takes `targets` + `reviewTargets` + series memory (previous episode summary), outputs Episode v2. Includes level-specific style guides (HSK 7 = faster, more idioms, sarcasm, implicit meaning). → *Done when:* 5 sample episodes pass schema + the **difficulty gate** in `docs/contracts.md` §1 and read naturally. · T0.1, T0.3, T0.6
 - **T1.2 · Claude · Series bible.** Write `content/series/*.json` for 3 shows: cast, personalities, running conflicts, 10-episode arc outline each. · T0.1
-- **T1.3 · Zcode · Generate episode library.** Run the scriptwriter (`scripts/generate.js`, built by Codex in T1.4) to produce ≥ 30 episodes (3 series × 10), levels rising 4→6. Do a native-ness pass on every line (does a real person say this?). → *Done when:* all pass schema + grader; Claude spot-checks 10. · T1.1, T1.2, T1.4
-- **T1.4 · Codex · Content pipeline + API.** `scripts/generate.js` (calls scriptwriter → grader → retries if too hard → writes file), `GET /api/episodes`, `GET /api/episodes/:id`, `POST /api/episodes/next` (on-demand). → *Done when:* tested; works without a key using the library. · T0.5, T0.6
+- **T1.3 · Zcode · Generate episode library.** Run the scriptwriter (`scripts/generate.js`, built by Codex in T1.4) to produce ≥ 30 episodes (3 series × 10) at the levels in each series bible (uni 5–6, flat 6–7, office 7). Do a native-ness pass on every line (does a real person say this?). → *Done when:* all pass schema + grader; Claude spot-checks 10. · T1.1, T1.2, T1.4
+- **T1.4 · Codex · Content pipeline + API.** `scripts/generate.js` (calls scriptwriter → grader → retries if outside the difficulty gate, too easy OR too hard → writes file), `GET /api/episodes`, `GET /api/episodes/:id`, `POST /api/episodes/next` (on-demand). → *Done when:* tested; works without a key using the library. · T0.5, T0.6
 - **T1.5 · Codex · SRS engine.** `server/srs/` pure functions (SM-2-style): `schedule(card, grade)`, `dueToday(state)`. Shared with the client (export as ES module). → *Done when:* unit tests cover intervals and lapses. · T0.1
 - **T1.6 · Zcode · New frontend.** Screens: Feed (series → episodes, "continue" button) · Player (dialogue view with speaker avatars, tap a line to replay, toggle pinyin/English per line, tap a word for gloss) · Expressions (cards from the episode) · Review (daily SRS queue) · Profile (level, streak, bank size). Mobile-first. Reuse the existing TTS `Player` logic, with a different voice per cast member. → *Done when:* full loop works on library content in Chrome + Edge mobile view; screenshots in PR. · T0.1 (can start with mock JSON)
 

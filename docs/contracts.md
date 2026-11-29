@@ -14,7 +14,20 @@ Reference example: `content/episodes/office-01/001.json`.
 
 ## 1. Levels
 
-`level` is the **HSK 3.0** level as an integer: `4 | 5 | 6 | 7`. `7` means the 7–9 band. The app never serves content below 4. (Vocab data in `data/vocab/` still covers 1–9, because the grader needs to know easy words count as "known".)
+`level` is the **HSK 3.0** level as an integer: `4 | 5 | 6 | 7`. `7` means the 7–9 band. (Vocab data in `data/vocab/` still covers 1–9, because the grader needs to know easy words count as "known".)
+
+**Edbert's comfort level is HSK 5.** He found HSK 4–5 content too easy, so the library starts at **5** and is mostly **6–7**.
+
+### Difficulty gate (enforced by the generation pipeline, T1.4)
+After excluding the episode's own target/review terms and character names:
+
+| Episode level | `challengeShare` (tokens above HSK 5 or not in the HSK list) | New targets |
+|---|---|---|
+| 5 | 5–10% | 3–5 |
+| 6 | 8–15% | 4–6 |
+| 7 | 10–20% | 5–8, incl. ≥ 2 俗语/惯用语/成语 used the way people actually talk |
+
+Too low = too easy → regenerate. Too high = not listenable → regenerate. "Hard" means **native-speed spoken Chinese** (俗语, 儿化, 反问, sarcasm, things left unsaid), not 书面语 or news vocabulary.
 
 ## 2. Expression IDs
 
@@ -37,10 +50,10 @@ The **same expression must always have the same ID** across episodes, `data/curr
 | `previously` | 1–2 sentence recap of last episode (Chinese). `""` for episode 1. |
 | `cast[]` | 2–4 speakers `{id, name, role?, voice?}`. IDs must exist in the series bible. |
 | `lines[]` | 8–40 lines `{speaker, text ≤ 80 chars, en, pinyin?, tone?, pauseAfterMs? (0–1200), targets?[]}` |
-| `targets[]` | **3–5 new** expressions (full objects, §5) |
+| `targets[]` | **3–8 new** expressions (full objects, §5); see the difficulty gate in §1 |
 | `reviewTargets[]` | 0–5 IDs of **old** expressions deliberately reused |
 | `mission` | `{question, questionEn, mustUse[1–3 IDs], starter, partnerRole?}` |
-| `grading` | **Filled by code (`server/grading`), never by the LLM.** `{knownCoverage, coverageByLevel, aboveLevel[], gradedAt}` |
+| `grading` | **Filled by code (`server/grading`), never by the LLM.** `{knownCoverage, challengeShare, coverageByLevel, aboveLevel[], gradedAt}` |
 | `source` | `{type: "fiction" \| "real", note?, facts?, disclaimer?}` |
 
 `tone` values: `hook setup curious confiding surprised twist thoughtful invite teasing annoyed deadpan excited`. The TTS layer maps these to pauses/speed/style.
@@ -110,6 +123,6 @@ Wrap every `localStorage` read/write in `try/catch`; an unreadable state starts 
 | `data/vocab/hsk30.json` | `{word, pinyin, level (1–7, 7 = 7–9), pos?, en}` |
 | `data/curriculum/grammar.json` | `{id, name, level, summaryEn, link}` (our own summary, not copied text) |
 | `data/curriculum/topics.json` | `{level, topic, tasks[]}` |
-| `data/curriculum/spoken.json` | Expression object (§5) with `level` **4–7 only** |
+| `data/curriculum/spoken.json` | Expression object (§5) with `level` **5–7 only**, weighted toward 6–7 |
 
 Every data folder has a `SOURCE.md` (URL, license, date pulled).
