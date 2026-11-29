@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>吃瓜学中文 · Gossip in Mandarin</title>
+  <meta name="description" content="听八卦故事学中文：听故事、学表达、像和母语者一样聊起来。" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍉</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">🍉 <b>吃瓜学中文</b><span class="en">Gossip in Mandarin</span></div>
+      <button id="homeBtn" class="ghost-btn hidden">🏠 换个瓜</button>
+    </header>
+
+    <div id="demoBanner" class="banner">
+      🍋 <b>演示模式</b>：还没有配置 AI 密钥，下面的故事和回复都是<b>内置示例</b>，
+      并不是根据你的输入生成的。在 <code>.env</code> 里配置 <code>LLM_API_KEY</code> 等变量即可启用真实生成。
+    </div>
+
+    <main id="main">
+
+      <!-- 1 · 选择模式 -->
+      <section id="screen-home" class="screen">
+        <h1 class="hero">今天想吃什么瓜？</h1>
+        <p class="sub">听一段八卦故事 → 学三个地道表达 → 说说你的看法。<span class="en">Listen, learn, then chat like a native.</span></p>
+        <div class="mode-cards">
+          <button class="mode-card real" data-mode="real">
+            <span class="mode-emoji">🕵️</span>
+            <span class="mode-title">真实故事</span>
+            <span class="mode-en">Real story</span>
+            <span class="mode-desc">把你的（或听来的）真实经历变成一期吃瓜电台。AI 只做改编：标注来源、人名化名、分清"确定"和"听说"。</span>
+          </button>
+          <button class="mode-card fiction" data-mode="fiction">
+            <span class="mode-emoji">🎭</span>
+            <span class="mode-title">虚构故事</span>
+            <span class="mode-en">Fiction</span>
+            <span class="mode-desc">给个话题，AI 原创一个有社交两难的瓜。听完你大概会忍不住想站队。</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2 · 输入话题 / 故事 -->
+      <section id="screen-input" class="screen hidden">
+        <button class="back-btn" data-back="home">← 返回</button>
+        <h2 id="inputTitle">选好了</h2>
+        <p id="inputHint" class="sub"></p>
+
+        <div id="privacyCard" class="card privacy hidden">
+          <b>🔒 隐私提醒（发布前自查）</b>
+          <ul>
+            <li>建议把真实姓名改成"我朋友 / 小A"；点击下面的按钮可一键替换邮箱、链接、手机号等。</li>
+            <li>公司名、学校名、城市可以直接模糊成"一家公司 / 某大学"。</li>
+            <li>发送前你仍可以随时编辑上面的文字。</li>
+          </ul>
+          <button id="scrubBtn" class="chip-btn">🧼 一键脱敏（邮箱/链接/手机号/@账号）</button>
+        </div>
+
+        <textarea id="topicInput" rows="7"
+          placeholder="在这里写……"></textarea>
+        <div class="input-meta"><span id="charCount">0</span> / 6000 字</div>
+
+        <div id="sampleTopics" class="chips"></div>
+
+        <button id="generateBtn" class="primary-btn">🎙️ 开始做节目</button>
+        <p id="inputError" class="error hidden"></p>
+      </section>
+
+      <!-- 3 · 生成中 -->
+      <section id="screen-loading" class="screen hidden">
+        <div class="melon">🍉</div>
+        <h2 id="loadingStatus">编剧正在构思瓜田……</h2>
+        <p class="sub">大约需要 10–30 秒 <span class="en">(AI writing your episode)</span></p>
+      </section>
+
+      <!-- 4 · 故事 + 对话 -->
+      <section id="screen-story" class="screen hidden">
+        <div id="storyBadges" class="badges"></div>
+        <h1 id="storyTitle" class="story-title"></h1>
+        <p id="storyTeaser" class="teaser"></p>
+
+        <div id="sourceCard" class="card source hidden">
+          <div class="source-label"></div>
+          <div class="source-note"></div>
+          <div class="source-facts"></div>
+          <div class="source-disclaimer"></div>
+        </div>
+
+        <div class="card player">
+          <div class="player-controls">
+            <button id="playBtn" class="round-btn" title="播放 Play">▶</button>
+            <button id="replayBtn" class="round-btn small" title="重播 Replay">↺</button>
+            <button id="stopBtn" class="round-btn small" title="停止 Stop">⏹</button>
+            <span id="playStatus" class="play-status">未播放</span>
+            <span class="spacer"></span>
+            <label class="speed-label">语速
+              <select id="speedSelect">
+                <option value="0.8">0.8x</option>
+                <option value="1" selected>1x</option>
+                <option value="1.25">1.25x</option>
+                <option value="1.5">1.5x</option>
+              </select>
+            </label>
+          </div>
+          <div class="voice-row">
+            <label class="voice-label">🎙️ 朗读声音
+              <select id="voiceSelect"></select>
+            </label>
+            <span class="voice-note" id="voiceNote"></span>
+          </div>
+        </div>
+
+        <div class="card transcript-card">
+          <div class="card-head">
+            <b>📝 文字稿 <span class="en">transcript</span></b>
+            <button id="revealBtn" class="chip-btn">先听再看 · 点击显示文字稿</button>
+          </div>
+          <div id="transcript" class="transcript blurred"></div>
+        </div>
+
+        <h3 class="section-title">🌱 今日瓜籽 · 三个表达 <span class="en">expressions</span></h3>
+        <div id="expressions"></div>
+
+        <div class="card question-card">
+          <b>💬 轮到你了 <span class="en">your take</span></b>
+          <p id="storyQuestion" class="question-text"></p>
+          <p id="storyQuestionEn" class="en"></p>
+        </div>
+
+        <div id="chatArea"></div>
+
+        <div class="chat-input-row">
+          <button id="micBtn" class="round-btn mic" title="按住说话（点击开始/结束）">🎤</button>
+          <input id="chatInput" type="text" placeholder="用中文说说你的看法……" autocomplete="off" />
+          <button id="sendBtn" class="primary-btn send">发送</button>
+        </div>
+        <div id="sttNote" class="stt-note hidden">⚠️ 当前浏览器不支持语音输入，请直接打字（Chrome / Edge 支持最好）。</div>
+        <div class="quick-row">
+          <button class="chip-btn quick" data-quick="然后呢？后来怎么样了？">帮我问：然后呢？👀</button>
+          <button class="chip-btn quick" data-quick="如果是你，你会怎么做？">帮我问：换你怎么做？</button>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="foot">HSK 4–5 · 内容由 AI 生成，仅供语言学习 · Demo/演示内容均明确标注</footer>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+'use strict';
+
+const config = require('./config');
+
+class LlmError extends Error {}
+
+// Pull the first balanced {...} object out of model output, tolerating
+// code fences and any surrounding prose.
+function extractJson(text) {
+  let t = String(text || '').trim();
+  t = t.replace(/^```(?:json)?\s*/i, '').replace(/```\s*$/, '');
+  const start = t.indexOf('{');
+  if (start === -1) throw new LlmError('model returned no JSON object');
+  let depth = 0;
+  let inStr = false;
+  let esc = false;
+  for (let i = start; i < t.length; i++) {
+    const ch = t[i];
+    if (inStr) {
+      if (esc) esc = false;
+      else if (ch === '\\') esc = true;
+      else if (ch === '"') inStr = false;
+    } else if (ch === '"') {
+      inStr = true;
+    } else if (ch === '{') {
+      depth++;
+    } else if (ch === '}') {
+      depth--;
+      if (depth === 0) return t.slice(start, i + 1);
+    }
+  }
+  throw new LlmError('unterminated JSON in model output');
+}
+
+// One chat-completion call against any OpenAI-compatible endpoint,
+// returning parsed JSON. `jsonMode: auto` retries without response_format
+// when the provider rejects it.
+async function chatJson({ system, user, temperature } = {}) {
+  if (!config.llmConfigured) {
+    throw new LlmError('LLM not configured (demo mode)');
+  }
+  const url = `${config.llm.baseUrl}/chat/completions`;
+  const messages = [
+    { role: 'system', content: system },
+    { role: 'user', content: user },
+  ];
+  const bodyBase = {
+    model: config.llm.model,
+    messages,
+    temperature: temperature ?? config.llm.temperature,
+  };
+  const headers = {
+    'Content-Type': 'application/json',
+    Authorization: `Bearer ${config.llm.apiKey}`,
+  };
+
+  async function attempt(useJsonMode) {
+    const body = { ...bodyBase };
+    if (useJsonMode) body.response_format = { type: 'json_object' };
+    const res = await fetch(url, {
+      method: 'POST',
+      headers,
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(config.llm.timeoutMs),
+    });
+    if (!res.ok) {
+      const errText = await res.text().catch(() => '');
+      const e = new LlmError(`LLM HTTP ${res.status}: ${errText.slice(0, 300)}`);
+      e.status = res.status;
+      throw e;
+    }
+    const data = await res.json();
+    const content = data && data.choices && data.choices[0] && data.choices[0].message
+      ? data.choices[0].message.content
+      : null;
+    if (!content) throw new LlmError('empty LLM response');
+    return content;
+  }
+
+  let content;
+  if (config.llm.jsonMode === 'on') {
+    content = await attempt(true);
+  } else if (config.llm.jsonMode === 'off') {
+    content = await attempt(false);
+  } else {
+    try {
+      content = await attempt(true);
+    } catch (e) {
+      if (e.status === 400 || e.status === 422) content = await attempt(false);
+      else throw e;
+    }
+  }
+  return JSON.parse(extractJson(content));
+}
+
+module.exports = { chatJson, extractJson, LlmError };

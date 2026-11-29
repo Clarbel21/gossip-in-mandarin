@@ -1,0 +1,13 @@
+# secrets
+.env
+.env.local
+.env.*.local
+
+# deps & runtime
+node_modules/
+npm-debug.log*
+*.log
+
+# os
+.DS_Store
+Thumbs.db

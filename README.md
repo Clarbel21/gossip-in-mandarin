@@ -1,0 +1,112 @@
+# 🍉 吃瓜学中文 · Gossip in Mandarin
+
+通过"吃瓜"练中文口语：听一段八卦故事 → 学三个地道表达 → 像和母语者聊天一样说出你的看法。
+
+Learn Mandarin by gossiping: listen to a juicy story, pick up three natural expressions, then discuss it aloud like you would with a native speaker. Target level: **HSK 4–5**, a few new expressions per story.
+
+## 快速开始 / Quick start
+
+```bash
+git clone https://github.com/Clarbel21/gossip-in-mandarin.git
+cd gossip-in-mandarin
+npm install
+npm start          # → http://127.0.0.1:3000
+```
+
+没有任何密钥也能运行：应用会进入**演示模式**（见下文）。
+
+## 配置 / Configuration
+
+```bash
+cp .env.example .env   # 然后填入你的 key
+```
+
+| 变量 | 说明 |
+|---|---|
+| `PORT` | 服务端口，默认 `3000` |
+| `LLM_PROVIDER` | `openai` / `deepseek` / `zhipu` / `moonshot` / `custom`（决定默认 base URL） |
+| `LLM_BASE_URL` | 任意 OpenAI 兼容接口地址（覆盖 provider 默认值） |
+| `LLM_API_KEY` | LLM 密钥（**只在服务器端使用**） |
+| `LLM_MODEL` | 模型名，如 `gpt-4o-mini`、`deepseek-chat`、`glm-4-flash` |
+| `LLM_JSON_MODE` | `auto`（默认，先试 JSON 模式失败自动降级）/ `on` / `off` |
+| `VOICE_PROVIDER` | `browser`（默认，浏览器内置中文语音）/ `openai`（服务端合成） |
+| `TTS_BASE_URL` / `TTS_API_KEY` / `TTS_MODEL` / `TTS_VOICE` | 服务端 TTS（OpenAI 兼容 `/audio/speech`）；未填时回退到 LLM 的配置 |
+
+示例（DeepSeek）：
+
+```env
+LLM_PROVIDER=deepseek
+LLM_API_KEY=sk-xxx
+LLM_MODEL=deepseek-chat
+```
+
+**安全**：所有密钥只存在于服务器环境变量 / `.env`（已被 `.gitignore` 忽略）。浏览器只拿到布尔型的能力标志（是否演示模式等），永远接触不到密钥。请不要把 `.env` 提交进仓库。
+
+## 演示模式 / Demo mode（诚实声明）
+
+未配置 `LLM_API_KEY` 时，应用仍可完整体验流程，但：
+
+- 故事与对话回复是**内置的固定示例**，界面上会用横幅和标签明确标注「演示示例（非按你的输入生成）」；
+- 演示内容**不会**伪装成根据你的输入生成；
+- 朗读使用浏览器内置语音，语音输入仍取决于浏览器支持。
+
+## 多 Agent 工作流 / Multi-agent workflow
+
+```
+浏览器 (public/)                服务器 (server/)
+┌──────────────────┐           ┌─────────────────────────────┐
+│ 选模式 → 写话题    │  ──POST──▶│ /api/stories                │
+│                  │           │   └─ Scriptwriter agent     │
+│                  │           │       (real 改编 / fiction 原创，│
+│ ▶ 朗读 · 变速 · 回放│◀──JSON───┤        各自独立 system prompt)│
+│   (TTS provider:  │           │                             │
+│    browser/服务端) │           │ /api/chat                   │
+│ 🎤 说 or ⌨️ 打字    │  ──POST──▶│   └─ Conversation partner   │
+│ 对话 · 追问 · 更自然的说法│◀──JSON──┤       agent (接话+追问+润色) │
+└──────────────────┘           └─────────────────────────────┘
+```
+
+- **Scriptwriter agent**（`server/agents/scriptwriter.js`）：产出标题、预告、4–6 段旁白/对话、3 个表达（拼音 + 释义 + 例句）、开放式讨论问题，以及来源标注。真实模式有铁律：化名、地点模糊化、不添加用户叙述之外的事实、在 `source.facts` 里区分"确定 / 不确定"。
+- **Voice narrator**（`public/app.js` 的 `Player` + `server/tts.js`）：默认浏览器 Web Speech API（自动挑选最自然的中文声音，支持选声、0.8–1.5x 变速、播放/暂停/重播/点任意段落重听、朗读时高亮文字稿）；`VOICE_PROVIDER=openai` 时切换为服务端合成。朗读提供方可替换。
+- **Conversation partner**（`server/agents/partner.js`）：接话共情 → 一个开放式追问 → 一条"更自然的说法"建议。刻意**不**逐句纠错，鼓励你继续说；用英文/拼音回答时会温柔地请你用中文再来一遍。
+
+## 两种模式 / Two story modes
+
+1. **真实故事 🕵️**：你提供真实经历（或带来源的转述）。页面提供隐私提醒和「一键脱敏」按钮（替换邮箱/链接/手机号/@账号），人名地名建议自行化名。生成结果带「真实经历改编」标注 + 来源说明 + 确定/不确定的区分 + 免责声明。
+2. **虚构故事 🎭**：你给一个话题，AI 原创一个有社交两难的故事，明确标注「虚构故事」。
+
+主流程：选模式 → 给话题 → 听故事 →（可选）看文字稿 → 学 3 个表达 → 说出看法 → 得到自然回应和追问 → 继续聊。
+
+## 测试 / Tests
+
+```bash
+npm test
+```
+
+覆盖：健康检查不泄露密钥、输入校验、虚构/真实两种模式的来源标注、演示内容不冒充输入生成结果、对话伙伴的三段式回复、空消息拒绝、演示模式服务端 TTS 明确不可用、静态页面可达。
+
+## 目录结构 / Structure
+
+```
+server/
+  config.js              # .env 加载与 provider 配置（密钥不出服务器）
+  llm.js                 # OpenAI 兼容 chat 客户端 + 健壮的 JSON 提取
+  index.js               # Express 路由：/api/health /api/stories /api/chat /api/tts
+  tts.js                 # 可选的服务端 TTS（VOICE_PROVIDER=openai）
+  agents/scriptwriter.js # 编剧 agent：真实改编 / 虚构原创两套 prompt + 结构校验
+  agents/partner.js      # 对话伙伴 agent prompt + 回复校验
+  demo/content.js        # 演示模式的内置示例（明确标注，绝不冒充生成）
+public/
+  index.html / styles.css / app.js   # 无构建步骤的移动端优先前端
+test/server.test.js      # node --test 端到端 API 测试
+```
+
+## 现状与规划 / Status
+
+**已实现（MVP）**：两种故事模式、来源与隐私标注、演示模式、浏览器朗读（变速/暂停/重播/段落高亮）、语音输入（不支持的浏览器明确提示并可用打字）、对话伙伴（接话 + 追问 + 更自然的说法）、可配置 LLM/TTS 提供方、端到端测试。
+
+**规划中**：逐句跟读打分、故事历史收藏（localStorage/数据库）、HSK 等级可调、多说话人对话式朗读、服务端会话记忆、更多 TTS 提供方（Azure / ElevenLabs）、导出表达卡片。
+
+## License
+
+MIT

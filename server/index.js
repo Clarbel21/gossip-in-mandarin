@@ -1,0 +1,121 @@
+'use strict';
+
+const express = require('express');
+const path = require('path');
+const config = require('./config');
+const { writeStory } = require('./agents/scriptwriter');
+const { reply } = require('./agents/partner');
+const tts = require('./tts');
+
+function createApp() {
+  const app = express();
+  app.use(express.json({ limit: '256kb' }));
+  app.use(express.static(path.join(__dirname, '..', 'public')));
+
+  // Liveness + capability report (no secrets, booleans only).
+  app.get('/api/health', (req, res) => {
+    res.json({
+      app: 'gossip-in-mandarin',
+      demoMode: config.demoMode,
+      llm: {
+        configured: config.llmConfigured,
+        provider: config.llmConfigured ? config.llm.provider || 'custom' : null,
+        model: config.llmConfigured ? config.llm.model : null,
+      },
+      tts: {
+        provider: config.tts.provider,
+        serverConfigured: config.ttsConfigured,
+      },
+    });
+  });
+
+  // Create a story (real-adapted or fictional).
+  app.post('/api/stories', async (req, res) => {
+    try {
+      const mode = req.body && req.body.mode === 'real' ? 'real' : 'fiction';
+      const input = String((req.body && req.body.input) || '').trim();
+      if (input.length < 10) {
+        return res.status(400).json({
+          error: '请再多说一点：至少 10 个字，故事才有瓜可吃 🍉',
+        });
+      }
+      if (input.length > 6000) {
+        return res
+          .status(400)
+          .json({ error: '输入太长了（上限 6000 字），请精简一下' });
+      }
+      const story = await writeStory({ mode, input });
+      res.json(story);
+    } catch (e) {
+      console.error('[POST /api/stories]', e.message);
+      res.status(502).json({ error: `编剧 agent 出错了：${e.message}` });
+    }
+  });
+
+  // One turn of the conversation partner. Stateless: the client sends the
+  // story plus recent history each time.
+  app.post('/api/chat', async (req, res) => {
+    try {
+      const story = req.body && req.body.story;
+      if (!story || typeof story !== 'object' || !story.title) {
+        return res.status(400).json({ error: '缺少故事上下文，请回到故事页' });
+      }
+      const message = String((req.body && req.body.message) || '').trim();
+      if (!message) return res.status(400).json({ error: '想聊点什么呀？说两句吧 😄' });
+      if (message.length > 2000) {
+        return res.status(400).json({ error: '这段发言太长了，先说最想说的那句？' });
+      }
+      let history = Array.isArray(req.body.history) ? req.body.history : [];
+      history = history
+        .filter(
+          (m) =>
+            m &&
+            (m.role === 'user' || m.role === 'partner') &&
+            typeof m.content === 'string'
+        )
+        .slice(-12)
+        .map((m) => ({ role: m.role, content: String(m.content).slice(0, 2000) }));
+
+      const out = await reply({ story, history, message });
+      res.json(out);
+    } catch (e) {
+      console.error('[POST /api/chat]', e.message);
+      res.status(502).json({ error: `对话伙伴出错了：${e.message}` });
+    }
+  });
+
+  // Optional server-side TTS (VOICE_PROVIDER=openai). 501 in demo/browser mode.
+  app.post('/api/tts', async (req, res) => {
+    try {
+      const text = String((req.body && req.body.text) || '').trim();
+      if (!text) return res.status(400).json({ error: '没有要合成的文字' });
+      const { buffer, contentType } = await tts.synthesize({
+        text,
+        speed: req.body && req.body.speed,
+      });
+      res.set('Content-Type', contentType);
+      res.send(buffer);
+    } catch (e) {
+      console.error('[POST /api/tts]', e.message);
+      res
+        .status(e.status || 502)
+        .json({ error: `语音合成不可用：${e.message}`, fallback: 'browser' });
+    }
+  });
+
+  return app;
+}
+
+if (require.main === module) {
+  const app = createApp();
+  app.listen(config.port, () => {
+    console.log(`🍉 吃瓜学中文 listening on http://127.0.0.1:${config.port}`);
+    console.log(
+      config.demoMode
+        ? '   演示模式：未配置 LLM 密钥，故事与回复均为内置示例（已在界面明确标注）。'
+        : `   LLM: ${config.llm.provider || 'custom'} · ${config.llm.model} | TTS: ${config.tts.provider}${config.ttsConfigured ? ' (server)' : ' (browser)'}`
+    );
+  });
+}
+
+module.exports = { createApp };
