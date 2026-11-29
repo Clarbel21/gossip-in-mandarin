@@ -3,6 +3,9 @@
 .env.local
 .env.*.local
 
+# private learner/class materials — NEVER commit (team_plan.md §4, T0.4)
+data/private/
+
 # deps & runtime
 node_modules/
 npm-debug.log*
