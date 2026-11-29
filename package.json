@@ -6,9 +6,10 @@
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
-    "test": "node --test test/server.test.js test/tts.config.test.js test/ssml.test.js"
+    "test": "node --test test/server.test.js test/tts.config.test.js test/ssml.test.js test/schema.test.js"
   },
   "dependencies": {
+    "ajv": "^8.20.0",
     "express": "^4.21.2"
   },
   "engines": {

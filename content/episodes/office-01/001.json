@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-001",
+  "seriesId": "office-01",
+  "episode": 1,
+  "level": 5,
+  "title": "新总监来了",
+  "teaser": "新总监第一天上班，先跟HR关门谈了一个小时。",
+  "teaserEn": "On his first day, the new director spent an hour behind closed doors with HR.",
+  "previously": "",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员，消息灵通",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员，嘴毒",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，公司老人",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "tone": "hook",
+      "text": "诶诶，新来的那个总监，你们见着没？",
+      "en": "Hey, hey — have you guys seen the new director?",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "tone": "deadpan",
+      "text": "见着了。穿得跟要去开发布会似的。",
+      "en": "Yep. Dressed like he's about to launch a product.",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "tone": "excited",
+      "text": "他叫Kevin，听说刚从美国回来，以前在大公司当过VP，来头不小。",
+      "en": "His name's Kevin. Apparently he just came back from the US and used to be a VP at a big company. He's kind of a big deal.",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "tone": "thoughtful",
+      "text": "来头大不大不知道，场面话倒是挺会说的。",
+      "en": "Big deal or not, he sure knows how to give the polished talk.",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "tone": "teasing",
+      "text": "可不是嘛，一句话夹三个英文：\"我们先align一下，把这个case push一下。\"",
+      "en": "Right? Three English words in every sentence: \"Let's align first and push this case.\"",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "tone": "confiding",
+      "text": "哈哈，我当时差点没憋住。不过跟你们透个底，你们可别往外说啊。",
+      "en": "Haha, I almost lost it. But let me give you the inside scoop — don't tell anyone, okay?",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "tone": "deadpan",
+      "text": "你每次都这么说。",
+      "en": "You say that every time.",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "tone": "confiding",
+      "text": "今天上午我去茶水间，正好撞见他跟HR丽丽进了小会议室。门一关，足足关了一个小时。",
+      "en": "This morning I went to the pantry and ran right into him going into the small meeting room with Lily from HR. Door shut — a whole hour.",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "tone": "curious",
+      "text": "一个小时？聊什么能聊这么久？",
+      "en": "An hour? What could they talk about for that long?",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "tone": "confiding",
+      "text": "你琢磨琢磨，新领导第一天，不先认识大家，倒先找HR关起门来谈……说不定是要裁员。",
+      "en": "Think about it — new boss, first day, and instead of meeting everyone he shuts himself in with HR... Maybe there are going to be layoffs.",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-bu-ding"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "tone": "annoyed",
+      "text": "别吓我。我这个月房租刚交完。",
+      "en": "Don't scare me. I just paid this month's rent.",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "tone": "thoughtful",
+      "text": "你们俩先沉住气。八字还没一撇的事，传来传去就变成真的了。",
+      "en": "You two, keep your cool. Nothing's settled yet — pass it around enough and it turns into 'fact'.",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "tone": "curious",
+      "text": "周姐，你在公司待了八年了，说实话，你心里不发毛吗？",
+      "en": "Zhou-jie, you've been here eight years. Honestly, doesn't it make you uneasy?",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "zhoujie",
+      "tone": "twist",
+      "text": "说实话……上一次新领导一来就跟HR关门谈这么久，是三年前。",
+      "en": "Honestly... the last time a new boss walked in and spent that long behind closed doors with HR was three years ago.",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "tone": "curious",
+      "text": "后来呢？",
+      "en": "And then?",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "zhoujie",
+      "tone": "twist",
+      "text": "后来没过两个星期，我们组就走了三个人。",
+      "en": "Less than two weeks later, three people on our team were gone.",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "tone": "surprised",
+      "text": "……完了完了。那我现在去跟Kevin套套近乎，还来得及吗？",
+      "en": "...We're done for. So if I go cozy up to Kevin now, is it too late?",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "tone": "deadpan",
+      "text": "来得及。就怕你太明显，人家一眼就看穿了。",
+      "en": "Not too late. Just don't make it so obvious he sees right through you.",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "tone": "invite",
+      "text": "我觉得啊，现在最重要的是别自己先乱了。你们说呢？",
+      "en": "If you ask me, the most important thing right now is not to panic. What do you think?",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu ge dǐ",
+      "meaningEn": "to let someone in on the inside info; give a heads-up",
+      "meaningZh": "私下透露真实情况",
+      "register": "spoken",
+      "usageNote": "Classic gossip opener: 跟你透个底…… Also used at work: 你先给我透个底，预算大概多少？",
+      "example": "你先给我透个底，这次加薪大概有多少？",
+      "exampleEn": "Give me a heads-up first — roughly how big is the raise this time?",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-bu-ding",
+      "term": "说不定",
+      "pinyin": "shuōbudìng",
+      "meaningEn": "maybe; who knows, it could be that...",
+      "meaningZh": "可能、也许",
+      "register": "spoken",
+      "usageNote": "More casual than 可能. Natives use it a lot when guessing or speculating, often at the start of the sentence.",
+      "example": "他今天没来上班，说不定是去面试了。",
+      "exampleEn": "He didn't come to work today — maybe he went to a job interview.",
+      "level": 5
+    },
+    {
+      "id": "expr:chen-zhu-qi",
+      "term": "沉住气",
+      "pinyin": "chén zhù qì",
+      "meaningEn": "to keep your cool; stay calm and not act rashly",
+      "meaningZh": "遇事冷静，不急躁",
+      "register": "spoken",
+      "usageNote": "Usually advice: 先沉住气. Negative: 沉不住气 = can't hold back, gets impatient.",
+      "example": "面试结果还没出来，你先沉住气，别到处问。",
+      "exampleEn": "The interview results aren't out yet — keep your cool and don't go asking everyone.",
+      "level": 6
+    },
+    {
+      "id": "expr:tao-jin-hu",
+      "term": "套近乎",
+      "pinyin": "tào jìnhu",
+      "meaningEn": "to cozy up to someone; try to get chummy (often for a favor)",
+      "meaningZh": "故意跟人拉关系，显得很亲近",
+      "register": "spoken",
+      "usageNote": "Slightly negative — implies an ulterior motive. 跟 + person + 套近乎.",
+      "example": "他最近老跟经理套近乎，八成是想升职。",
+      "exampleEn": "He keeps cozying up to the manager lately — probably angling for a promotion.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "要是你是小林，你会马上去跟Kevin套近乎，还是先沉住气看看？为什么？",
+    "questionEn": "If you were Xiaolin, would you go cozy up to Kevin right away, or keep your cool and wait and see? Why?",
+    "mustUse": [
+      "expr:chen-zhu-qi",
+      "expr:tao-jin-hu"
+    ],
+    "starter": "要是我啊，我会先沉住气，因为说不定……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由人工编写，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  }
+}

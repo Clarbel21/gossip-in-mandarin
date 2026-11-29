@@ -53,3 +53,11 @@ test('story SSML: pauses are clamped to 0–2000ms', () => {
   assert.ok(!ssml.includes('<break time=-'));
   assert.ok(!ssml.includes("-50ms"));
 });
+
+test('voice name check accepts dialect voices and rejects junk', () => {
+  const { NEURAL_VOICE_RE } = require('../server/tts');
+  assert.ok(NEURAL_VOICE_RE.test('zh-CN-XiaoxiaoNeural'));
+  assert.ok(NEURAL_VOICE_RE.test('zh-CN-liaoning-XiaobeiNeural'));
+  assert.ok(!NEURAL_VOICE_RE.test("zh-CN-X'/><evil>Neural"));
+  assert.ok(!NEURAL_VOICE_RE.test('shimmer'));
+});
