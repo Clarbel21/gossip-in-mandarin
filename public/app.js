@@ -16,6 +16,9 @@ const state = {
   demoMode: true,
   history: [], // [{role:'user'|'partner', content}]
   revealed: false,
+  vocabulary: [],
+  selectedExpressions: [],
+  usedExpressions: [],
 };
 
 function show(el, on = true) {
@@ -122,15 +125,24 @@ async function generateStory() {
     showError('再多写一点吧：至少 10 个字，故事才有瓜可吃 🍉');
     return;
   }
+  if (state.selectedExpressions.length < 3 || state.selectedExpressions.length > 5) {
+    showError('请选择 3–5 个目标表达');
+    return;
+  }
   hideError();
   const btn = $('generateBtn');
   btn.disabled = true;
   startLoadingStatus();
   showScreen('loading');
   try {
-    const story = await api('/api/stories', { mode: state.mode, input });
+    const story = await api('/api/stories', {
+      mode: state.mode,
+      input,
+      targetExpressions: state.selectedExpressions,
+    });
     state.story = story;
     state.history = [];
+    state.usedExpressions = [];
     state.revealed = false;
     renderStory(story);
     showScreen('story');
@@ -246,7 +258,53 @@ function renderStory(story) {
   // reset chat
   $('chatArea').innerHTML = '';
   $('chatInput').value = '';
+  renderTargetReview();
+  show($('sttReview'), false);
   appendPartnerFirstTurn(story);
+}
+
+function renderVocabularyChoices() {
+  const box = $('vocabChoices');
+  if (!box) return;
+  box.innerHTML = '';
+  state.vocabulary.forEach((item) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'chip-btn vocab-choice';
+    button.dataset.term = item.term;
+    button.textContent = item.term;
+    button.title = `${item.pinyin} · ${item.meaningZh}`;
+    button.classList.toggle('selected', state.selectedExpressions.includes(item.term));
+    box.appendChild(button);
+  });
+  $('vocabCount').textContent = `已选 ${state.selectedExpressions.length}/5`;
+}
+
+function toggleVocabulary(term) {
+  const selected = state.selectedExpressions;
+  if (selected.includes(term)) state.selectedExpressions = selected.filter((item) => item !== term);
+  else if (selected.length < 5) state.selectedExpressions = [...selected, term];
+  else toast('最多选择 5 个目标表达');
+  renderVocabularyChoices();
+}
+
+function renderTargetReview() {
+  const terms = (state.story && state.story.targetExpressions || [])
+    .map((item) => typeof item === 'string' ? item : item.term)
+    .filter(Boolean);
+  show($('targetReview'), terms.length > 0);
+  $('targetReviewNote').textContent = state.story && state.story.demo
+    ? '演示模式只演示选择与使用记录；配置 AI 后，编剧才会把所选表达写进新故事。'
+    : '对话伙伴会围绕尚未使用的表达创造自然的开口机会。';
+  const box = $('targetReviewItems');
+  box.innerHTML = '';
+  terms.forEach((term) => {
+    const used = state.usedExpressions.includes(term);
+    const row = document.createElement('div');
+    row.className = `target-item${used ? ' used' : ''}`;
+    row.textContent = `${used ? '✓ 已用' : '○ 待用'} · ${term}`;
+    box.appendChild(row);
+  });
 }
 
 function toggleReveal() {
@@ -302,7 +360,8 @@ const Tts = {
       }
       // rank: known-natural voices first
       const ranked = [...this.voices].sort((a, b) => this.rank(b) - this.rank(a));
-      this.voice = ranked[0];
+      this.voices = ranked;
+      this.voice = this.voices[0];
       ranked.forEach((v, i) => {
         const opt = document.createElement('option');
         opt.value = String(i);
@@ -329,6 +388,8 @@ const ServerTts = {
   provider: null,
   voice: AZURE_VOICES[0].v,
   audio: null,
+  objectUrl: null,
+  settle: null,
   // content: plain string (expressions etc.) or segments [{text, pauseAfterMs}]
   async play(content, rate) {
     this.stop();
@@ -345,10 +406,25 @@ const ServerTts = {
       throw new Error(data.error || `TTS HTTP ${res.status}`);
     }
     const blob = await res.blob();
-    this.audio = new Audio(URL.createObjectURL(blob));
-    this.audio.playbackRate = rate;
-    this.audio.onended = () => setPlayIdle();
+    this.objectUrl = URL.createObjectURL(blob);
+    this.audio = new Audio(this.objectUrl);
+    // The requested speed is already encoded by the server provider.
+    this.audio.playbackRate = 1;
     await this.audio.play();
+    return new Promise((resolve, reject) => {
+      const settle = (error) => {
+        if (this.settle !== settle) return;
+        this.settle = null;
+        if (this.objectUrl) URL.revokeObjectURL(this.objectUrl);
+        this.objectUrl = null;
+        this.audio = null;
+        if (error) reject(error);
+        else resolve();
+      };
+      this.settle = settle;
+      this.audio.onended = () => settle();
+      this.audio.onerror = () => settle(new Error('音频播放失败'));
+    });
   },
   pause() {
     if (this.audio) this.audio.pause();
@@ -357,10 +433,18 @@ const ServerTts = {
     if (this.audio) this.audio.play();
   },
   stop() {
+    const settle = this.settle;
     if (this.audio) {
+      this.audio.onended = null;
+      this.audio.onerror = null;
       this.audio.pause();
       this.audio = null;
     }
+    if (this.objectUrl) {
+      URL.revokeObjectURL(this.objectUrl);
+      this.objectUrl = null;
+    }
+    if (settle) settle();
   },
 };
 
@@ -383,7 +467,7 @@ const Player = {
     this.idx = Math.max(0, Math.min(i, this.segments.length - 1));
     this.playing = true;
     this.paused = false;
-    if (this.useServer) this.playServerFromCurrent();
+    if (this.useServer) this.playServerCurrent(mySession);
     else {
       // Chrome ignores speak() called in the same tick as cancel()
       setTimeout(() => {
@@ -441,16 +525,20 @@ const Player = {
     window.speechSynthesis.speak(u);
   },
 
-  async playServerFromCurrent() {
-    $('playStatus').textContent = '服务器合成中…';
+  async playServerCurrent(mySession) {
+    if (!this.playing || mySession !== this.session) return;
+    if (this.idx >= this.segments.length) return this.finish();
+    const seg = this.segments[this.idx];
+    highlightSeg(this.idx);
+    $('playStatus').textContent = `合成第 ${this.idx + 1}/${this.segments.length} 段…`;
     try {
-      const payload = this.segments.map((s) => ({
-        text: s.text,
-        pauseAfterMs: Number(s.pauseAfterMs) || 0,
-      }));
-      await ServerTts.play(payload, this.rate);
-      $('playStatus').textContent = '播放中';
+      await ServerTts.play([{ text: seg.text, pauseAfterMs: 0 }], this.rate);
+      if (!this.playing || mySession !== this.session) return;
+      this.idx++;
+      const pause = Number(seg.pauseAfterMs) || 0;
+      setTimeout(() => this.playServerCurrent(mySession), pause);
     } catch (e) {
+      if (!this.playing || mySession !== this.session) return;
       toast(`服务器语音失败，改用浏览器朗读：${e.message}`);
       ServerTts.available = false;
       this.playFrom(this.idx);
@@ -628,19 +716,17 @@ async function sendMessage(text) {
   appendTyping();
   try {
     const data = await api('/api/chat', {
-      story: {
-        title: state.story.title,
-        mode: state.story.mode,
-        question: state.story.question,
-        sourceLabel: state.story.source ? state.story.source.label : '',
-      },
+      story: state.story,
       history: state.history,
       message,
+      usedExpressions: state.usedExpressions,
     });
     removeTyping();
     appendPartnerMsg(data);
     state.history.push({ role: 'user', content: message });
     state.history.push({ role: 'partner', content: `${data.reaction} ${data.followUp}` });
+    state.usedExpressions = [...new Set([...state.usedExpressions, ...(data.usedExpressions || [])])];
+    renderTargetReview();
   } catch (e) {
     removeTyping();
     appendPartnerMsg({
@@ -653,7 +739,7 @@ async function sendMessage(text) {
 }
 
 // ---------- speech recognition (STT) ----------
-const stt = { rec: null, listening: false, finalText: '', supported: false };
+const stt = { rec: null, listening: false, finalText: '', supported: null };
 
 function ensureRecognition() {
   if (stt.rec || stt.supported === false) return stt.rec;
@@ -676,6 +762,8 @@ function ensureRecognition() {
       stt.listening = true;
       $('micBtn').classList.add('recording');
       $('chatInput').placeholder = '在听……说吧 🎤';
+      $('sttReview').textContent = '正在识别…再点一次麦克风停止。';
+      show($('sttReview'), true);
     };
     rec.onresult = (ev) => {
       let interim = '';
@@ -697,7 +785,14 @@ function ensureRecognition() {
       stt.listening = false;
       $('micBtn').classList.remove('recording');
       $('chatInput').placeholder = '用中文说说你的看法……';
-      if (stt.finalText.trim()) sendMessage(stt.finalText.trim());
+      const transcript = $('chatInput').value.trim();
+      if (transcript) {
+        $('sttReview').textContent = '识别完成：请先检查或编辑上面的文字，确认后再点“发送”。';
+        show($('sttReview'), true);
+        $('chatInput').focus();
+      } else {
+        show($('sttReview'), false);
+      }
     };
     stt.rec = rec;
     stt.supported = true;
@@ -757,6 +852,9 @@ document.addEventListener('click', (e) => {
     $('charCount').textContent = String(chip.textContent.length);
     return;
   }
+
+  const vocab = hit('.vocab-choice');
+  if (vocab) return toggleVocabulary(vocab.dataset.term);
 
   if (hit('#revealBtn')) return toggleReveal();
 
@@ -853,5 +951,20 @@ function refreshHealth() {
     });
 }
 
+function loadVocabulary() {
+  return api('/api/vocabulary')
+    .then((data) => {
+      state.vocabulary = Array.isArray(data.expressions) ? data.expressions : [];
+      if (!state.selectedExpressions.length) {
+        state.selectedExpressions = state.vocabulary.slice(0, 3).map((item) => item.term);
+      }
+      renderVocabularyChoices();
+    })
+    .catch(() => {
+      $('vocabCount').textContent = '目标表达暂时加载失败，请刷新重试';
+    });
+}
+
 Tts.initVoices();
 refreshHealth();
+loadVocabulary();

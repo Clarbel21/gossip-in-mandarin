@@ -67,6 +67,13 @@
 
         <div id="sampleTopics" class="chips"></div>
 
+        <div class="card vocab-picker">
+          <b>🌱 选择 3–5 个目标表达 <span class="en">target expressions</span></b>
+          <p class="sub compact">编剧会把它们自然写进原创故事，对话伙伴也会给你使用机会。</p>
+          <div id="vocabChoices" class="chips"></div>
+          <div id="vocabCount" class="vocab-count">已选 0/5</div>
+        </div>
+
         <button id="generateBtn" class="primary-btn">🎙️ 开始做节目</button>
         <p id="inputError" class="error hidden"></p>
       </section>
@@ -123,7 +130,7 @@
           <div id="transcript" class="transcript blurred"></div>
         </div>
 
-        <h3 class="section-title">🌱 今日瓜籽 · 三个表达 <span class="en">expressions</span></h3>
+        <h3 class="section-title">🌱 今日瓜籽 · 目标表达 <span class="en">expressions</span></h3>
         <div id="expressions"></div>
 
         <div class="card question-card">
@@ -135,14 +142,21 @@
         <div id="chatArea"></div>
 
         <div class="chat-input-row">
-          <button id="micBtn" class="round-btn mic" title="按住说话（点击开始/结束）">🎤</button>
+          <button id="micBtn" class="round-btn mic" title="点击开始录音，再点一次停止">🎤</button>
           <input id="chatInput" type="text" placeholder="用中文说说你的看法……" autocomplete="off" />
           <button id="sendBtn" class="primary-btn send">发送</button>
         </div>
+        <div id="sttReview" class="stt-review hidden" aria-live="polite"></div>
         <div id="sttNote" class="stt-note hidden">⚠️ 当前浏览器不支持语音输入，请直接打字（Chrome / Edge 支持最好）。</div>
         <div class="quick-row">
           <button class="chip-btn quick" data-quick="然后呢？后来怎么样了？">帮我问：然后呢？👀</button>
           <button class="chip-btn quick" data-quick="如果是你，你会怎么做？">帮我问：换你怎么做？</button>
+        </div>
+
+        <div id="targetReview" class="card target-review hidden">
+          <b>🌱 目标表达回顾</b>
+          <p id="targetReviewNote" class="sub compact"></p>
+          <div id="targetReviewItems"></div>
         </div>
       </section>
 

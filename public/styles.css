@@ -228,6 +228,10 @@ select {
 }
 .voice-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
 .voice-note { font-size: 0.78rem; color: var(--ink-soft); }
+.compact { margin: 6px 0 10px; }
+.vocab-picker { margin: 16px 0; }
+.vocab-choice.selected { background: var(--green); color: #fff; border-color: var(--green); }
+.vocab-count { color: var(--ink-soft); font-size: 0.82rem; margin-top: 8px; }
 
 /* transcript */
 .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
@@ -295,7 +299,11 @@ select {
 }
 .send { width: auto; padding: 12px 22px; }
 .stt-note { color: #9a6b00; background: var(--yellow-soft); border-radius: 12px; padding: 8px 12px; font-size: 0.85rem; margin-top: 10px; }
+.stt-review { color: #28613a; background: var(--green-soft); border-radius: 12px; padding: 8px 12px; font-size: 0.85rem; margin-top: 10px; }
 .quick-row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.target-review { margin-top: 16px; }
+.target-item { display: flex; gap: 8px; align-items: center; margin-top: 8px; color: var(--ink-soft); }
+.target-item.used { color: #28613a; font-weight: 600; }
 
 .typing { color: var(--ink-soft); font-size: 0.9rem; padding: 4px 8px; }
 

@@ -47,6 +47,35 @@ test('input validation rejects too-short topics', async () => {
   assert.ok(body.error);
 });
 
+test('vocabulary endpoint returns the original curated expression list', async () => {
+  const res = await fetch(`${base}/api/vocabulary`);
+  const body = await res.json();
+  assert.equal(res.status, 200);
+  assert.ok(Array.isArray(body.expressions) && body.expressions.length >= 8);
+  assert.ok(body.expressions.every((item) => item.term && item.example));
+});
+
+test('story selection requires 3–5 valid curated expressions and echoes targets', async () => {
+  const invalid = await post('/api/stories', {
+    mode: 'fiction',
+    input: '办公室里有人总是抢功劳',
+    targetExpressions: ['说不过去', '不存在', '也不存在'],
+  });
+  assert.equal(invalid.status, 400);
+
+  const valid = await post('/api/stories', {
+    mode: 'fiction',
+    input: '办公室里有人总是抢功劳',
+    targetExpressions: ['说不过去', '留一手', '下不来台'],
+  });
+  assert.equal(valid.status, 200);
+  assert.deepEqual(valid.body.targetExpressions.map((item) => item.term), [
+    '说不过去',
+    '留一手',
+    '下不来台',
+  ]);
+});
+
 test('fictional story: demo content is original-labelled, structured, and not input-derived', async () => {
   const { status, body } = await post('/api/stories', {
     mode: 'fiction',
@@ -107,6 +136,23 @@ test('chat: rotates demo replies instead of repeating verbatim', async () => {
   const r1 = await post('/api/chat', { story, history: [], message: '第一条回复' });
   const r2 = await post('/api/chat', { story, history: [], message: '第二条回复' });
   assert.notEqual(r1.body.reaction, r2.body.reaction);
+});
+
+test('chat records target expressions used in the learner message', async () => {
+  const story = {
+    title: '合照里没有她',
+    mode: 'fiction',
+    question: '你会怎么回？',
+    source: { label: '虚构故事' },
+    targetExpressions: [{ term: '说不过去' }, { term: '留一手' }, { term: '下不来台' }],
+  };
+  const { status, body } = await post('/api/chat', {
+    story,
+    history: [],
+    message: '这么做真的说不过去，也会让她下不来台。',
+  });
+  assert.equal(status, 200);
+  assert.deepEqual(body.usedExpressions, ['说不过去', '下不来台']);
 });
 
 test('chat rejects empty message', async () => {

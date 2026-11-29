@@ -4,6 +4,7 @@ const crypto = require('crypto');
 const config = require('../config');
 const { chatJson } = require('../llm');
 const demo = require('../demo/content');
+const { selectCuratedExpressions } = require('../vocabulary');
 
 // ---------- Prompts ----------
 
@@ -17,7 +18,7 @@ const OUTPUT_CONTRACT = `输出要求：只输出一个严格的 JSON 对象，�
   "questionEn": "问题的英文翻译",
   "source": {"label": "", "note": "", "facts": "", "disclaimer": ""}
 }
-expressions 必须正好 3 个。`;
+expressions 必须有 3–5 个。每个 example 都必须是本项目原创、且使用与故事不同的场景。`;
 
 // The voice of a friend leaning in to share a story — not a narrator, not a host.
 const FRIEND_VOICE = `写作口吻（比一切规则都重要）：
@@ -37,7 +38,7 @@ const FRIEND_VOICE = `写作口吻（比一切规则都重要）：
 - 每段标 tone，八选一：hook（勾子）、setup（铺垫）、curious（好奇）、confiding（咬耳朵）、surprised（惊讶）、twist（转折）、thoughtful（琢磨）、invite（等你接话）。
 - 每段标 pauseAfterMs（0–800 的整数）：悬念或转折前 400–800，普通衔接 0–300。
 - 长度：全文 300–420 汉字，5–7 段，每段不超过 70 字。
-- 词汇 HSK4–5，自然嵌入正好 3 个值得学的新表达（口语词、惯用搭配均可）。`;
+- 词汇 HSK4–5，自然嵌入 3–5 个值得学的新表达（口语词、惯用搭配均可）；用户给出目标表达时必须全部使用。`;
 
 const REAL_SYSTEM = `你是中文学习应用「吃瓜学中文」的编剧 agent。用户会给你一段真实经历（他们自己的，或注明来源的转述），你把它改编成一集"朋友讲给你听"的中文小故事，给 HSK4–5 的学习者听。
 
@@ -126,7 +127,7 @@ function validateStory(raw, mode) {
     title: str(raw.title, '一个没有标题的瓜'),
     teaser: str(raw.teaser),
     segments,
-    expressions: clean.slice(0, 3),
+    expressions: clean.slice(0, 5),
     question,
     questionEn: str(raw.questionEn),
     source,
@@ -143,20 +144,36 @@ function finalize(story, { mode, demoFlag }) {
 
 // ---------- Public API ----------
 
-async function writeStory({ mode, input }) {
+async function writeStory({ mode, input, targetExpressions: rawTargets }) {
+  const targetExpressions = selectCuratedExpressions(rawTargets);
   if (!config.llmConfigured) {
     // Demo mode: canned story, explicitly NOT derived from the input.
-    return finalize(demo.storyFor(mode, input), { mode, demoFlag: true });
+    const story = finalize(demo.storyFor(mode, input), { mode, demoFlag: true });
+    story.targetExpressions = targetExpressions;
+    return story;
   }
 
   const system = mode === 'real' ? REAL_SYSTEM : FICTION_SYSTEM;
+  const targetInstruction = targetExpressions.length
+    ? `\n\n【学习者选择的目标表达】\n${targetExpressions.map((item) => `${item.term}（${item.meaningZh}）`).join('、')}\n必须把以上 ${targetExpressions.length} 个表达全部自然地写进故事正文，并让 expressions 按相同词形全部收录。不要引用任何书本例句或练习；故事和例句都要原创。`
+    : '';
   const user =
     mode === 'real'
-      ? `【用户提供的真实经历或来源】\n${input}\n\n请改编成"朋友讲给你听"的小故事，遵守真实模式铁律。`
-      : `【主题或场景】\n${input}\n\n请原创一个有社交两难、可信的"朋友讲给你听"的故事。`;
+      ? `【用户提供的真实经历或来源】\n${input}\n\n请改编成"朋友讲给你听"的小故事，遵守真实模式铁律。${targetInstruction}`
+      : `【主题或场景】\n${input}\n\n请原创一个有社交两难、可信的"朋友讲给你听"的故事。${targetInstruction}`;
 
   const raw = await chatJson({ system, user, temperature: 0.9 });
   const story = validateStory(raw, mode);
+  if (targetExpressions.length) {
+    const storyText = story.segments.map((segment) => segment.text).join('');
+    const outputTerms = new Set(story.expressions.map((item) => item.term));
+    for (const item of targetExpressions) {
+      if (!storyText.includes(item.term) || !outputTerms.has(item.term)) {
+        throw new Error(`story did not naturally include target expression: ${item.term}`);
+      }
+    }
+  }
+  story.targetExpressions = targetExpressions;
   return finalize(story, { mode, demoFlag: false });
 }
 

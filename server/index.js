@@ -7,6 +7,7 @@ const { writeStory } = require('./agents/scriptwriter');
 const { reply } = require('./agents/partner');
 const demo = require('./demo/content');
 const tts = require('./tts');
+const { CURATED_EXPRESSIONS, selectCuratedExpressions } = require('./vocabulary');
 
 function createApp() {
   const app = express();
@@ -45,7 +46,11 @@ function createApp() {
           .status(400)
           .json({ error: '输入太长了（上限 6000 字），请精简一下' });
       }
-      const story = await writeStory({ mode, input });
+      const targetExpressions = selectCuratedExpressions(req.body && req.body.targetExpressions);
+      if (req.body && Array.isArray(req.body.targetExpressions) && req.body.targetExpressions.length > 0 && targetExpressions.length < 3) {
+        return res.status(400).json({ error: '请选择 3–5 个目标表达' });
+      }
+      const story = await writeStory({ mode, input, targetExpressions: targetExpressions.map((item) => item.term) });
       res.json(story);
     } catch (e) {
       console.error('[POST /api/stories]', e.message);
@@ -77,12 +82,19 @@ function createApp() {
         .slice(-12)
         .map((m) => ({ role: m.role, content: String(m.content).slice(0, 2000) }));
 
-      const out = await reply({ story, history, message });
+      const usedExpressions = Array.isArray(req.body.usedExpressions)
+        ? req.body.usedExpressions.map((item) => String(item)).slice(0, 5)
+        : [];
+      const out = await reply({ story, history, message, usedExpressions });
       res.json(out);
     } catch (e) {
       console.error('[POST /api/chat]', e.message);
       res.status(502).json({ error: `对话伙伴出错了：${e.message}` });
     }
+  });
+
+  app.get('/api/vocabulary', (req, res) => {
+    res.json({ expressions: CURATED_EXPRESSIONS });
   });
 
   // The three built-in sample episodes (demo listening / voice comparison).

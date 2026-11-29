@@ -1,6 +1,6 @@
 # Content and learning design specification
 
-Audience: HSK 4–5 learners who can handle everyday Mandarin but sound stiff when they talk to native speakers. Product promise: *listen to a friend share a piece of gossip, pick up three expressions people actually use, then join the conversation.*
+Audience: HSK 4–5 learners who can handle everyday Mandarin but sound stiff when they talk to native speakers. Product promise: *listen to a friend share a piece of gossip, pick up 3–5 expressions people actually use, then join the conversation.*
 
 Scope of this document: story content, expression selection, conversation-partner behaviour, and the data contract for those two agents. It does **not** change the UI, routing, TTS, or application plumbing. Implementation pointers refer to the current prompts in `server/agents/scriptwriter.js` and `server/agents/partner.js`; the examples in `docs/sample-episodes.md` and `docs/real-story-adaptation.md` are the canonical content fixtures.
 
@@ -48,9 +48,9 @@ The last segment should sound like a person trailing off and turning to the list
 
 ---
 
-## 2. Choosing the three expressions
+## 2. Choosing 3–5 expressions
 
-An episode teaches exactly three items. Selection criterion: **could the learner reuse this tonight, in a different conversation, without sounding like a textbook?**
+An episode teaches 3–5 learner-selected items. Selection criterion: **could the learner reuse this tonight, in a different conversation, without sounding like a textbook?**
 
 Keep a set only if it passes all four checks:
 
@@ -122,7 +122,7 @@ Learners often arrive with "I picked 8 words from my textbook chapter — can yo
 
 1. **Receive only the selected set** (term list, optionally with HSK tags). Do not ask for or reuse the book's passages. Record provenance in the learner's notes, not in the story JSON.
 2. **Profile each item pragmatically**, in your own words: who says it, to whom, in what situation, with what attitude. Example: `圆场` — said by a third party, to smooth over someone else's awkward remark, mildly protective.
-3. **Pick three items with a shared job** (e.g. all three report or soften an awkward moment) or a deliberate contrast. Reject the rest of the set politely; three is the product limit.
+3. **Pick 3–5 items with a shared job** (e.g. they report or soften an awkward moment) or a deliberate contrast. Five is the product limit.
 4. **Invent a new social situation** in which a reasonable person would actually say those three things. Change the setting, characters, and problem from the book's examples. If the book example was about a train delay, do not write about a train.
 5. **Write the episode from the situation**, not from the words. Embed each item where it belongs; if an item has to be forced in, swap it for another item from the learner's set.
 6. **Write three fresh example sentences** in contexts different from both the book and the story. This is the transfer test in §2.
@@ -185,7 +185,7 @@ The story object emitted by the Scriptwriter agent uses the **existing** fields 
 | `segments[].text` | string | One breath. Prompt: ≤70 characters; tests: ≤120. Empty items are dropped. |
 | `segments[].tone` | string | Exactly one of `hook`, `setup`, `curious`, `confiding`, `surprised`, `twist`, `thoughtful`, `invite`. Invalid values become `""`. |
 | `segments[].pauseAfterMs` | integer | 0–800; validator clamps and rounds. 400–800 before a reveal; 0–300 for normal joins. |
-| `expressions` | array | **Exactly 3**. Validator requires ≥3 items with both `term` and `example`, then keeps the first 3. |
+| `expressions` | array | **3–5 items**. Validator requires ≥3 items with both `term` and `example`, then keeps the first 5. |
 | `expressions[].term` | string | Headword. |
 | `expressions[].pinyin` | string | Tone-marked pinyin. |
 | `expressions[].meaningZh` | string | Short Chinese gloss. |
@@ -257,7 +257,7 @@ A second diagnostic for the partner: feed the same learner message twice with on
 - [ ] 300–420 Chinese characters, 5–7 segments, first `tone` is `hook`, last is `invite`.
 - [ ] One believable setting, one social dilemma, one revealing detail.
 - [ ] No banned register; ≤2 interjections; ≤1 stock phrase; ≤1 exclamation mark.
-- [ ] Exactly three expressions, each with pinyin, both glosses, and an original transfer example.
+- [ ] 3–5 expressions, each with pinyin, both glosses, and an original transfer example.
 - [ ] `question` invites an opinion; `questionEn` is a faithful translation.
 - [ ] Fiction `source` fields exact; or real `source.facts` has `确定` / `不确定` and all names are pseudonyms.
 - [ ] Five-turn specimen conversation shows specific reactions, natural follow-ups, and one suggestion per turn.
