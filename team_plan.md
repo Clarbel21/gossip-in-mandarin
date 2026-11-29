@@ -225,7 +225,7 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T1.3 | Zcode | todo | | |
 | T1.4 | Codex | todo | | |
 | T1.5 | Codex | todo | | |
-| T1.6 | Zcode | todo | | |
+| T1.6 | Zcode | review | zcode/T1.6-frontend | web/ (Vite+React+TS) on real content: 6 screens incl. Mission, per-cast voices, gim:v2 (contracts §6); based on claude/T0.1-T1.2 until PR #4 merges; screenshots in docs/screenshots/T1.6/ |
 | T2.1 | Claude | todo | | |
 | T2.2 | Codex | todo | | |
 | T2.3 | Zcode | todo | | |
