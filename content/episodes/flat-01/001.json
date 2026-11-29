@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-001",
+  "seriesId": "flat-01",
+  "episode": 1,
+  "level": 5,
+  "title": "冰箱里的酸奶",
+  "teaser": "大雨的酸奶一周少了三瓶，可谁都说不是自己。",
+  "teaserEn": "Three of Dayu's yogurts vanished this week — and nobody's admitting anything.",
+  "previously": "",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，东北人",
+      "voice": "zh-CN-liaoning-XiaobeiNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我就问一句，冰箱里我那排酸奶，谁喝了？",
+      "en": "I'm just going to ask once: who drank my yogurts in the fridge?",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……不是我。我都不喝酸奶的。",
+      "en": "Um... not me. I don't even drink yogurt.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "我也没有哈。会不会是你自己喝了，忘了？",
+      "en": "Not me either. Could you have drunk them yourself and forgotten?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我自己喝的我能不知道？一周少了三瓶，我数得贼清楚。",
+      "en": "Wouldn't I know if I drank them? Three gone in one week — I counted, believe me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说嘛，你别激动。",
+      "en": "I'm just saying. Don't get worked up.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "我没激动。我就是觉得这事儿不能惯着，今天是酸奶，明天就是别的了。",
+      "en": "I'm not worked up. I just think you can't let this slide — today it's yogurt, tomorrow it's something else.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-neng-guan-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……我们在冰箱里分个区？各放各的，就不会搞混了。",
+      "en": "Maybe... we split the fridge into sections? Everyone keeps their own stuff, so nothing gets mixed up.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "搞混？瓶子上写着我的名字呢，这还能搞混？",
+      "en": "Mixed up? My name is written on the bottles. How do you mix that up?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "说不定是外卖小哥呢？上次他送东西，在门口站了好久。",
+      "en": "Maybe it was the delivery guy? Last time he stood at the door for ages.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "你可真会想。外卖小哥能进咱厨房？",
+      "en": "Wow, what an imagination. The delivery guy gets into our kitchen now?",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "其实……大家可能都心知肚明，就是没人想说。",
+      "en": "Honestly... everyone probably knows already. Nobody wants to say it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:xin-zhi-du-ming"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "小周，你这话什么意思？",
+      "en": "Xiaozhou, what's that supposed to mean?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "没、没什么意思。可能是我想多了，都行都行。",
+      "en": "N-nothing. I'm probably overthinking it. Whatever works.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周你别怕。我最烦的就是装糊涂。有话直说，咱仨谁也别绕弯子。",
+      "en": "Xiaozhou, don't be scared. What I hate most is people playing dumb. Just say it — no beating around the bush, any of us.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhuang-hu-tu",
+        "expr:you-hua-zhi-shuo"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "行，那我也有话直说。你上礼拜用了我的洗面奶，我说什么了吗？",
+      "en": "Fine, then I'll say it too. Last week you used my face wash. Did I say anything?",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:you-hua-zhi-shuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "啥？那是我跟你借的！我当时跟你说了。",
+      "en": "What? I borrowed it! I told you at the time.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "你说了吗？我怎么不记得。可能是我……用了忘了吧。",
+      "en": "Did you? I don't remember. Maybe I just... used it and forgot.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不今天先这样？我去煮个面，你们吃不吃？",
+      "en": "Um... how about we leave it there for today? I'm making noodles — anyone want some?",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "对了，我刚在冰箱门上贴了张纸条，你们记得看哈。没别的意思。",
+      "en": "Oh, by the way, I just stuck a note on the fridge door. Make sure you read it. No offense meant.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "……纸条？你们说，这种\"温馨提示\"，我是当没看见，还是跟她摊开说？",
+      "en": "...A note? What would you do with a 'friendly reminder' like that — pretend you didn't see it, or have it out with her?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bu-neng-guan-zhe",
+      "term": "不能惯着",
+      "pinyin": "bù néng guàn zhe",
+      "meaningEn": "you can't let someone get away with it",
+      "register": "spoken",
+      "example": "他每次开会都迟到，这毛病不能惯着。",
+      "exampleEn": "He's late to every meeting. You can't let that slide.",
+      "meaningZh": "不能纵容",
+      "usageNote": "惯 = spoil. Said about people (or kids, pets) who keep pushing because nobody stops them: 这种人不能惯着. Blunt but very common.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-zhi-du-ming",
+      "term": "心知肚明",
+      "pinyin": "xīn zhī dù míng",
+      "meaningEn": "everyone knows it, but nobody says it",
+      "register": "spoken",
+      "example": "谁在背后说坏话，大家其实都心知肚明。",
+      "exampleEn": "Everyone actually knows who's talking behind people's backs.",
+      "meaningZh": "心里都清楚，只是不说出来",
+      "usageNote": "A 成语 used all the time in speech for open secrets: 大家都心知肚明.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhuang-hu-tu",
+      "term": "装糊涂",
+      "pinyin": "zhuāng hútu",
+      "meaningEn": "to play dumb",
+      "register": "spoken",
+      "example": "我问他钱去哪儿了，他就跟我装糊涂。",
+      "exampleEn": "I asked him where the money went and he just played dumb.",
+      "meaningZh": "假装不明白",
+      "usageNote": "Pretending not to understand to avoid trouble. 别跟我装糊涂 = don't play dumb with me.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-hua-zhi-shuo",
+      "term": "有话直说",
+      "pinyin": "yǒu huà zhí shuō",
+      "meaningEn": "say what you mean; don't beat around the bush",
+      "register": "spoken",
+      "example": "你有话直说吧，别让我猜。",
+      "exampleEn": "Just say what you mean. Don't make me guess.",
+      "meaningZh": "有什么话就直接说",
+      "usageNote": "Used to invite bluntness (你有话直说) or to announce it (那我就有话直说了). Often paired with 别绕弯子.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "要是你是大雨，你会直接把话说开，还是装糊涂，当没看见那张纸条？",
+    "questionEn": "If you were Dayu, would you have it out, or play dumb and ignore the note?",
+    "mustUse": [
+      "expr:you-hua-zhi-shuo",
+      "expr:zhuang-hu-tu"
+    ],
+    "starter": "要是我啊，我会有话直说，因为……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由人工编写（Claude，按 prompts/ 中的编剧规则），人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  }
+}

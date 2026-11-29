@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-002",
+  "seriesId": "office-01",
+  "episode": 2,
+  "level": 5,
+  "title": "周报是AI写的？",
+  "teaser": "Kevin在周会上念了一份周报，一听就是AI写的。",
+  "teaserEn": "At the weekly meeting, Kevin read out a weekly report that was obviously written by AI.",
+  "previously": "新总监Kevin第一天就跟HR关门谈了一个小时。周姐说，三年前也这样，后来组里走了三个人。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，刚才周会你们听见没？Kevin把谁的周报念出来了？",
+      "en": "Hey, hey — did you hear that in the weekly meeting? Whose report did Kevin read out?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "听见了。\"本周我们以用户为中心，持续赋能，实现了多维度突破。\"",
+      "en": "I heard. 'This week, with users at the center, we continued to empower and achieved multidimensional breakthroughs.'",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哈哈哈，一听就是AI写的！全会议室都在憋笑，我差点憋不住。",
+      "en": "Hahaha, total AI! The whole room was trying not to laugh. I almost lost it.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "赋能、多维度……这几个词一出来，就露馅儿了。正常人谁这么写周报。",
+      "en": "'Empower', 'multidimensional'... the moment those words show up, it's a giveaway. No normal person writes a weekly report like that.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "关键是，Kevin念完还问：\"这是谁写的？写得很有structure。\"",
+      "en": "And the best part — after reading it, Kevin asked: 'Who wrote this? It has great structure.'",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "这是夸还是骂？你品，你细品。",
+      "en": "Is that praise or an insult? Think about it. Really think about it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我跟你说，没一个人举手。会议室安静得能听见空调响。",
+      "en": "I'm telling you, nobody raised their hand. The room was so quiet you could hear the air-con.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那就有意思了。写的人现在肯定挺心虚的。",
+      "en": "Now that's interesting. Whoever wrote it must be feeling pretty guilty right now.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-xu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "会是谁呢？说不定是新来的实习生？",
+      "en": "Who could it be? Maybe the new intern?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-bu-ding"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小美？不会。她的周报我看过，写得比我还认真。",
+      "en": "Xiaomei? No way. I've read her reports — she's more thorough than I am.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "也可能就是谁太忙了，随便糊弄一下。周报嘛，谁没糊弄过。",
+      "en": "Or someone was just too busy and phoned it in. It's a weekly report — who hasn't?",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-nong"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哟，听你这口气，你也糊弄过？",
+      "en": "Ooh, from your tone, sounds like you've done it too?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-nong"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "我写周报从来只有三句话：\"做了。在做。还没做。\"",
+      "en": "My weekly reports are always three lines: 'Done. Doing. Not done.'",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "行了，你们俩先沉住气。他当众念出来，就是想看谁先坐不住。",
+      "en": "Alright, you two, keep your cool. He read it out in front of everyone to see who cracks first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等一下……周报系统里每份都有名字啊，他一查不就知道了？",
+      "en": "Wait... every report in the system has a name on it. Can't he just look it up?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不一定。周报是按组交的，系统里只写了哪个组。",
+      "en": "Not necessarily. Reports are submitted by team. The system only shows which team.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那是哪个组？",
+      "en": "So which team?",
+      "tone": "curious",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……我们组。",
+      "en": "...Ours.",
+      "tone": "twist",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "ajie",
+      "text": "咳咳……那个，我去倒杯水。你们喝不喝？",
+      "en": "Ahem... uh, I'm going to get some water. Want any?",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "阿杰你站住！你们说，他这是心虚，还是真渴了？",
+      "en": "Ajie, freeze! What do you think — is he feeling guilty, or is he actually thirsty?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:xin-xu"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bie-bu-zhu",
+      "term": "憋不住",
+      "pinyin": "biē bu zhù",
+      "meaningEn": "can't hold it in (a laugh, a secret, anger)",
+      "register": "spoken",
+      "example": "他讲到一半，我实在憋不住，笑出了声。",
+      "exampleEn": "Halfway through his story I couldn't hold it in and laughed out loud.",
+      "meaningZh": "忍不住",
+      "usageNote": "Pattern: 憋不住笑 / 憋不住了. The opposite is 憋着 (holding it in).",
+      "level": 6
+    },
+    {
+      "id": "expr:lou-xianr",
+      "term": "露馅儿",
+      "pinyin": "lòu xiànr",
+      "meaningEn": "to give yourself away; the secret slips out",
+      "register": "spoken",
+      "example": "他说自己在加班，结果一发朋友圈就露馅儿了。",
+      "exampleEn": "He said he was working late, then gave himself away with a social media post.",
+      "meaningZh": "秘密不小心暴露了",
+      "usageNote": "Literally 'the dumpling filling leaks out'. Northern 儿化 in speech: 一说话就露馅儿了.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-xu",
+      "term": "心虚",
+      "pinyin": "xīn xū",
+      "meaningEn": "to have a guilty conscience; to feel guilty",
+      "register": "spoken",
+      "example": "我一问他昨晚去哪儿了，他马上就心虚了。",
+      "exampleEn": "As soon as I asked where he was last night, he looked guilty.",
+      "meaningZh": "做了亏心事，心里不踏实",
+      "usageNote": "The nervous feeling of someone who did something wrong. Classic accusation: 你心虚什么？",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-nong",
+      "term": "糊弄",
+      "pinyin": "hù nong",
+      "meaningEn": "to do something half-heartedly; to fob someone off",
+      "register": "spoken",
+      "example": "这份报告你就是随便糊弄的吧？",
+      "exampleEn": "You just threw this report together, didn't you?",
+      "meaningZh": "敷衍了事，应付",
+      "usageNote": "糊弄事 = do sloppy work; 别糊弄我 = don't try to fob me off. Very common for lazy work.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-bu-ding",
+    "expr:chen-zhu-qi"
+  ],
+  "mission": {
+    "question": "要是你是写那份周报的人，你会主动承认，还是装作不知道？为什么？",
+    "questionEn": "If you were the one who wrote that report, would you own up, or pretend you know nothing? Why?",
+    "mustUse": [
+      "expr:xin-xu",
+      "expr:hu-nong"
+    ],
+    "starter": "要是我写的，我可能会有点心虚，但是……",
+    "partnerRole": "xiaolin"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由人工编写（Claude，按 prompts/ 中的编剧规则），人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  }
+}

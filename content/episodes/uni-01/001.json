@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-001",
+  "seriesId": "uni-01",
+  "episode": 1,
+  "level": 5,
+  "title": "有人划水",
+  "teaser": "小组作业周五交，大刘三天没回消息。",
+  "teaserEn": "The group project is due Friday, and Daliu hasn't replied in three days.",
+  "previously": "",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，出大事了。小组作业周五就要交，大刘到现在一个字都没写。",
+      "en": "Guys, we've got a problem. The group project is due Friday and Daliu hasn't written a single word.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥，他上学期不也这样吗？",
+      "en": "Uh, wasn't he like this last semester too?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "我在群里艾特他三天了，一条都不回。你说他是不是故意在划水？",
+      "en": "I've been @-ing him in the group chat for three days and he hasn't replied once. Is he slacking off on purpose or what?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-shui"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。讲道理，他负责的是数据分析那部分，确实是最难的。",
+      "en": "Hold on. To be fair, he's doing the data analysis part, and that really is the hardest.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "最难的才更要早点做啊。他倒好，直接摆烂。",
+      "en": "That's exactly why you start early on the hard part. But no — he's just given up.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bai-lan"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，今天都周三了。再不动手，真的火烧眉毛了。",
+      "en": "Oh man, it's already Wednesday. If we don't start now, we're really in trouble.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:huo-shao-mei-mao"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，有两个办法。一，我们先帮他把那部分做了；二，直接跟老师说清楚。",
+      "en": "I think we have two options. One, we do his part for him. Two, we tell the teacher straight up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "帮他做？最后大家分数一样，凭啥啊？",
+      "en": "Do it for him? Then we all get the same grade — why should we?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "就是。万一做错了，他还能甩锅给我们，说\"我又没让你们做\"。",
+      "en": "Exactly. And if it goes wrong, he can just pin it on us: 'I never asked you to do it.'",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuai-guo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "他敢甩锅试试。聊天记录我都截图了。",
+      "en": "Let him try to pin it on us. I've screenshotted the whole chat.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuai-guo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，婷婷你这是早有准备啊。",
+      "en": "LOL, Tingting, you came prepared.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "小组作业嘛，不留一手怎么行。",
+      "en": "It's a group project. You'd be crazy not to cover yourself.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "那……阿凯，要不你去他宿舍看看？你们不是经常一起打球吗？",
+      "en": "So... Akai, why don't you go check his dorm? Don't you two play basketball all the time?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，小事儿。我晚上去堵他。",
+      "en": "Sure, no big deal. I'll corner him tonight.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等等等！他回消息了！",
+      "en": "Wait, wait! He replied!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "说什么了？",
+      "en": "What did he say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "他说：\"别担心，我已经把PPT发给老师了。\"",
+      "en": "He says: 'Don't worry, I already sent the PPT to the teacher.'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tingting",
+      "text": "……发的是哪一版？我们昨天刚改完的那版，我还没发到群里。",
+      "en": "...Which version? The one we finished fixing yesterday — I haven't even posted it in the group yet.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "完了。那他发的就是上礼拜那个旧版本。",
+      "en": "We're done. Then what he sent is the old version from last week.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "你们说，现在是先骂他一顿，还是赶紧去跟老师解释？",
+      "en": "What do you think — chew him out first, or rush to explain to the teacher?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:hua-shui",
+      "term": "划水",
+      "pinyin": "huá shuǐ",
+      "meaningEn": "to slack off (while looking like part of the team)",
+      "register": "slang",
+      "example": "开会的时候他一直在划水，一句话都没说。",
+      "exampleEn": "He slacked off the whole meeting and didn't say a word.",
+      "meaningZh": "混日子、不出力",
+      "usageNote": "Literally 'paddling'. Students and office workers say it about someone who looks busy but contributes nothing. Also self-mocking: 今天我在划水.",
+      "level": 5
+    },
+    {
+      "id": "expr:bai-lan",
+      "term": "摆烂",
+      "pinyin": "bǎi làn",
+      "meaningEn": "to give up and stop trying (on purpose)",
+      "register": "slang",
+      "example": "考试太难了，他干脆摆烂，提前交了卷。",
+      "exampleEn": "The exam was so hard he just gave up and handed it in early.",
+      "meaningZh": "干脆放弃、不再努力",
+      "usageNote": "Internet slang that became everyday speech. Can be about others or yourself: 这周我决定摆烂了.",
+      "level": 6
+    },
+    {
+      "id": "expr:huo-shao-mei-mao",
+      "term": "火烧眉毛",
+      "pinyin": "huǒ shāo méimao",
+      "meaningEn": "extremely urgent; a crisis right on top of you",
+      "register": "spoken",
+      "example": "都火烧眉毛了，你还在刷手机？",
+      "exampleEn": "It's an emergency and you're still scrolling your phone?",
+      "meaningZh": "事情非常紧急",
+      "usageNote": "A 成语 that people really say. Typical: 都火烧眉毛了，你还……",
+      "level": 6
+    },
+    {
+      "id": "expr:shuai-guo",
+      "term": "甩锅",
+      "pinyin": "shuǎi guō",
+      "meaningEn": "to pass the buck; shift the blame onto someone",
+      "register": "slang",
+      "example": "项目出了问题，经理第一时间就甩锅给实习生。",
+      "exampleEn": "When the project went wrong, the manager immediately pinned it on the intern.",
+      "meaningZh": "把责任推给别人",
+      "usageNote": "锅 = blame. 甩锅给某人 = shift blame to someone; 背锅 = take the blame (often unfairly).",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "要是你是婷婷，你会帮大刘把他那部分做了，还是直接告诉老师？",
+    "questionEn": "If you were Tingting, would you do Daliu's part for him, or just tell the teacher?",
+    "mustUse": [
+      "expr:hua-shui",
+      "expr:shuai-guo"
+    ],
+    "starter": "我觉得大刘就是在划水，要是我帮他做了……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由人工编写（Claude，按 prompts/ 中的编剧规则），人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  }
+}
