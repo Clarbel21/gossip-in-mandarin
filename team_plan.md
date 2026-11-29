@@ -215,8 +215,8 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | ID | Owner | Status | Branch / PR | Notes |
 |---|---|---|---|---|
 | T0.1 | Claude | review | claude/T0.1-T1.2 | contracts.md + schemas + validators + sample episode |
-| T0.2 | WorkBuddy | review | `workbuddy/T0.2-T0.3-data` | `hsk30.json`: 11,332 entries, zero duplicates, 100% level agreement on 10,940 overlapping words; `SOURCE.md` + build script included. |
-| T0.3 | WorkBuddy | review | `workbuddy/T0.2-T0.3-data` | grammar 71 / topics 41 / spoken 189 (levels 4–7 only); `SOURCE.md` included; awaiting Claude's native-speaker approval of the spoken list. |
+| T0.2 | WorkBuddy | review | `workbuddy/T0.2-T0.3-data` · [PR #6](https://github.com/Clarbel21/gossip-in-mandarin/pull/6) | `hsk30.json`: 11,332 entries, zero duplicates, 100% level agreement on 10,940 overlapping words; `SOURCE.md` + build script included. |
+| T0.3 | WorkBuddy | review | `workbuddy/T0.2-T0.3-data` · [PR #6](https://github.com/Clarbel21/gossip-in-mandarin/pull/6) | grammar 71 / topics 41 / spoken 189 (levels 4–7 only); `SOURCE.md` included; awaiting Claude's native-speaker approval of the spoken list. |
 | T0.4 | WorkBuddy | blocked | | waiting for Clarine's class files |
 | T0.5 | Codex | todo | | |
 | T0.6 | Codex | todo | | |
