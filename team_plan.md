@@ -1,0 +1,264 @@
+# TEAM_PLAN — 吃瓜学中文 v2
+
+> **Every AI agent: read this whole file before you touch code.** It is the single source of truth.
+> When you finish a task, update the **Status board** (section 8) in the same PR.
+> Team: **Claude · Codex · Zcode · WorkBuddy** (Trae is not used).
+> Owner / final decision maker: **Edbert** (repo: `Clarbel21/gossip-in-mandarin`).
+
+---
+
+## 1. Goal
+
+Take Edbert from **HSK 4–5 → HSK 7** with one focus: **speaking Mandarin like a native in real conversation.**
+Reading/writing characters, exam tricks, and handwriting are out of scope.
+
+The hook stays: **gossip.** Edbert learns best when the story is juicy. So the app needs to feel like a drama series he wants to keep listening to, and each episode should quietly train him in natural spoken Chinese.
+
+**We know v2 is working when:**
+1. Edbert opens the app and is listening to a new episode in **≤ 2 taps** (no typing a topic first).
+2. Each episode uses mostly words he already knows (**~95%**) plus a small set of new spoken expressions (i+1).
+3. Expressions come back later (in review and in later episodes) until he can **say them himself**.
+4. The app tracks whether he **actually used** a target expression when speaking, not just whether he saw it.
+5. Difficulty climbs automatically from HSK 4 → 5 → 6 → 7.
+
+---
+
+## 2. Audit of the current repo (commit `44a809a`)
+
+**What already works and should be kept**
+- Express server + an OpenAI-compatible LLM client (`server/llm.js`) with JSON extraction and fallback. It's solid.
+- Pluggable TTS (browser / Azure / OpenAI) with speed control, segment replay and highlighting.
+- The "friend leaning in to tell you something" voice in `scriptwriter.js` is a good direction.
+- Partner agent does reaction → follow-up → "more natural way to say it" without nitpicking. Good tone.
+- Demo mode is honest. Tests exist (`node --test`, 18 passing).
+
+**Why it feels bad (problems ranked by impact on the goal)**
+
+| # | Problem | Why it matters for "converse like a native" |
+|---|---|---|
+| P1 | **It's a monologue.** One narrator, no back-and-forth. | Real conversation means turn-taking, interrupting, backchanneling (真的假的？/ 不会吧 / 然后呢？). He never hears that. |
+| P2 | **Level hard-coded to HSK 4–5** (prompts + a fixed `HSK 4–5` badge). | No path to HSK 7. Nothing gets harder. |
+| P3 | **No memory.** No history, no saved expressions, no review. 3 expressions per story, then forgotten. | Vocabulary he doesn't review doesn't stick. Zero retention loop. |
+| P4 | **High friction.** He has to invent a topic and wait 10–30 s for every episode. | Kills the "just one more episode" habit. A gossip app needs a feed. |
+| P5 | **No continuity.** Every story has new strangers. | Gossip is addictive because you know the people. Recurring characters = reason to come back. |
+| P6 | **Speaking is optional and unmeasured.** Partner chats but never asks him to use the new expressions, and never checks. | Recognition ≠ production. HSK 7 speaking needs active use. |
+| P7 | **No vocabulary grading.** The LLM *says* HSK 4–5, but nothing checks it. | Stories can be too easy or too hard, randomly. |
+| P8 | **Effort spent on the wrong thing.** Lots of code for "real story" mode privacy/scrubbing, and for voice comparison pages. | These are nice-to-haves. The learning loop is missing. |
+| P9 | **Frontend is one 857-line `app.js`.** | Hard for 4 agents to work in parallel without conflicts. |
+
+---
+
+## 3. Product direction for v2 (the core loop)
+
+```
+[Episode feed]  →  [Listen: 2–3 friends gossiping (dialogue)]  →  [Unlock 3–5 spoken expressions]
+      ↑                                                                    ↓
+[Next episode reuses old expressions]  ←  [Speaking mission: give your take, MUST use 2 targets]
+                                                                           ↓
+                                            [Feedback: did you use them? more native phrasing]
+                                                                           ↓
+                                            [Expression bank + spaced review (SRS)]
+```
+
+Key decisions (defaults unless Edbert overrides, see section 9):
+- **Dialogue format is the default.** 2–3 recurring characters gossip. Narrator mode stays as an option.
+- **Series, not one-offs.** Start with 2–3 "shows" (e.g. 办公室那些事 / 合租日记 / 大学群聊). Same cast, ongoing drama, cliffhangers.
+- **Pre-generated library + on-demand generation.** A library of graded episodes in `content/` so the app works instantly and with no API key. LLM generation is for "next episode" and custom topics.
+- **Spoken register first.** Targets are things natives actually *say*: 口语词, 惯用语, 语气词, 网络流行语 (common ones), discourse markers (说白了, 反正, 你想啊, 关键是…), reactions, hedging, disagreeing politely. Avoid 书面语 unless tagged as such.
+- **Real-story mode is demoted** to a secondary "submit your own story" button. Keep the code, stop investing in it.
+
+---
+
+## 4. Input data: sources and rules
+
+"Extract all available Chinese lessons" means: **build our own structured curriculum from openly licensed data**, plus Edbert's own class notes kept private.
+
+| Source | What we take | License | Where it goes |
+|---|---|---|---|
+| `drkameleon/complete-hsk-vocabulary` | HSK 3.0 word lists by level, pinyin, glosses | MIT | `data/vocab/` |
+| `ivankra/hsk30` | Cleaned HSK 3.0 list with POS, used to cross-check | MIT (code); data derived from official list | `data/vocab/` |
+| CC-CEDICT | Dictionary glosses for words missing from the HSK lists | CC BY-SA 4.0 (attribute, share-alike) | `data/dict/` |
+| 《国际中文教育中文水平等级标准》 (official HSK 3.0 standard) | Grammar points per level, topic/task lists per level | Official standard. Use as reference lists only | `data/curriculum/` |
+| Chinese Grammar Wiki (AllSet Learning) | Grammar point names, levels, links | CC BY-NC-SA 3.0, **non-commercial only** | `data/curriculum/` (links + our own summaries, not copied text) |
+| Tatoeba | Example sentences (zh–en) | CC BY 2.0 FR | `data/sentences/` |
+| **Edbert's own class materials** (slides, notes, PDFs) | Vocab + grammar points from his lessons | His personal use only | `data/private/` (**git-ignored, never committed**) |
+
+**Hard rules for every agent:**
+- Do **not** commit copyrighted textbooks (HSK标准教程, 发展汉语, etc.), podcast transcripts, app content, or scraped social-media posts. Using them as *private reference* for "which grammar points exist" is fine. Copying their text into the repo is not.
+- Trending gossip topics (Weibo/小红书 hot topics) may be used as **topic ideas only**. All story text must be original.
+- Every dataset in `data/` needs a `SOURCE.md` with URL, license and date pulled.
+- If Edbert ever wants to monetize the app, the Grammar Wiki data must be removed or replaced (NC license).
+
+---
+
+## 5. Architecture and shared contracts
+
+Keep the Node + Express backend. Rebuild the frontend in a modular structure (stack decision in section 9).
+
+```
+content/                    # pre-generated episodes (JSON), committed
+  series/<seriesId>.json    # cast, premise, level range
+  episodes/<seriesId>/<n>.json
+data/
+  vocab/ dict/ curriculum/ sentences/   # processed open data + SOURCE.md each
+  private/                  # git-ignored: Edbert's class materials
+scripts/                    # data pipeline + content generation + grading CLIs
+server/
+  agents/scriptwriter.js    # v2: dialogue, level-aware, uses curriculum + review targets
+  agents/partner.js         # v2: speaking missions + usage detection
+  grading/                  # HSK level grader (segment text → % per level)
+  srs/                      # spaced repetition scheduler (pure functions)
+  routes/                   # split index.js routes
+web/ (or public/)           # new frontend
+docs/                       # handoff notes, ADRs
+```
+
+### 5.1 Episode JSON v2 (contract — owner: Claude; changes need a PR note)
+
+```jsonc
+{
+  "id": "office-01-003",
+  "seriesId": "office-01",
+  "episode": 3,
+  "level": 5,                       // HSK 3.0 band: 4 | 5 | 6 | 7
+  "title": "...", "teaser": "...",
+  "cast": [{ "id": "xiaolin", "name": "小林", "role": "爱八卦的同事", "voice": "zh-CN-XiaoxiaoNeural" }],
+  "lines": [
+    { "speaker": "xiaolin", "text": "诶，你听说没？", "en": "Hey, did you hear?", "tone": "hook", "pauseAfterMs": 300 }
+  ],
+  "targets": [                      // 3–5 NEW spoken expressions
+    { "id": "expr:shuobaile", "term": "说白了", "pinyin": "shuō bái le",
+      "meaningEn": "to put it bluntly", "meaningZh": "直接说", "register": "spoken",
+      "example": "...", "exampleEn": "...", "grammarRef": "optional curriculum id" }
+  ],
+  "reviewTargets": ["expr:fanlian"],   // OLD expressions deliberately reused in this episode
+  "mission": {
+    "question": "要是你是小林，你会去问老板吗？", "questionEn": "...",
+    "mustUse": ["expr:shuobaile", "expr:fanlian"],
+    "starter": "说白了，我觉得……"
+  },
+  "grading": { "knownCoverage": 0.95, "aboveLevel": ["..."] },   // filled by the grader, not the LLM
+  "source": { "type": "fiction" }
+}
+```
+
+### 5.2 Learner state (client-side first, `localStorage` key `gim:v2`)
+
+```jsonc
+{
+  "level": 5,
+  "expressions": { "expr:shuobaile": { "firstSeen": "...", "due": "...", "interval": 3, "ease": 2.5,
+                                        "reviews": 4, "usedInSpeech": 2 } },
+  "episodesDone": ["office-01-001"],
+  "streak": { "current": 3, "lastDay": "2026-11-29" }
+}
+```
+
+---
+
+## 6. Who does what (by strength)
+
+| Agent | Strength we're using | Owns |
+|---|---|---|
+| **Claude** | Architecture, prompt design, Chinese pedagogy, careful review | Contracts (section 5), scriptwriter + partner prompts, curriculum design, **code review of every PR**, final QA of Chinese quality |
+| **Codex** | Well-scoped engineering tasks with tests, refactors, CI | Backend: route split, HSK grader, SRS engine, persistence, API endpoints, CI pipeline |
+| **Zcode** (GLM, native-level Chinese, cheap at high volume, can visually check pages) | Frontend builds + bulk Chinese content | New frontend UI; **batch-generating the episode library** with the scriptwriter prompt; native-ness pass on content |
+| **WorkBuddy** (Tencent desktop agent: files, documents, data, reports) | Collecting/cleaning data, working with local files and PDFs | Data pipeline inputs: download + clean open datasets, extract Edbert's class materials into `data/private/`, topic research, weekly progress report |
+
+**Rule of thumb:** Claude designs it and reviews it, Codex builds the logic, Zcode builds the UI and writes the content, WorkBuddy gets the data.
+
+---
+
+## 7. Task list (phased)
+
+Format: **ID · Owner · Task** → *Done when…* · depends on
+
+### Phase 0: Foundation (week 1)
+- **T0.1 · Claude · Finalize contracts.** Write `docs/contracts.md` with the Episode v2 + learner-state schemas and a JSON Schema file `server/schemas/episode.v2.json`. → *Done when:* schema validates the sample episode. · —
+- **T0.2 · WorkBuddy · Open vocab data.** Pull HSK 3.0 lists (drkameleon + ivankra), merge into `data/vocab/hsk30.json` (`{word, pinyin, level, pos, en}`), plus `SOURCE.md`. → *Done when:* ≥ 11,000 entries, levels 1–7(7–9 band), no duplicates. · —
+- **T0.3 · WorkBuddy · Curriculum lists.** Build `data/curriculum/grammar.json` (grammar point id, name, level, CGW link) and `data/curriculum/topics.json` (conversation topics/tasks per level from the HSK 3.0 standard), plus a hand-picked `data/curriculum/spoken.json` seed of ≥ 150 spoken expressions tagged by level (Claude reviews). → *Done when:* files exist with `SOURCE.md`; Claude approved spoken list. · —
+- **T0.4 · WorkBuddy · Edbert's class materials.** Edbert drops files in `data/private/raw/`. Extract vocab + grammar points into `data/private/class_notes.json` using the same shape as T0.2/T0.3. Add `data/private/` to `.gitignore` **first**. → *Done when:* JSON exists locally, nothing private in git. · Edbert provides files
+- **T0.5 · Codex · Repo restructure + CI.** Split `server/index.js` into `server/routes/*`, add GitHub Actions running `npm test` on PRs, add ESLint + Prettier. No behavior change. → *Done when:* CI green, all existing tests pass. · —
+- **T0.6 · Codex · HSK grader.** `server/grading/`: segment Chinese text (use `nodejieba` or similar), look up words in `hsk30.json`, return `{coverageByLevel, aboveLevel[], unknown[]}`. CLI: `node scripts/grade.js <file>`. → *Done when:* unit tests on 3 hand-checked samples. · T0.2
+
+### Phase 1: Core loop v2 (weeks 2–3)
+- **T1.1 · Claude · Scriptwriter v2 prompt.** Dialogue between cast members, level-aware (4/5/6/7), takes `targets` + `reviewTargets` + series memory (previous episode summary), outputs Episode v2. Includes level-specific style guides (HSK 7 = faster, more idioms, sarcasm, implicit meaning). → *Done when:* 5 sample episodes pass schema + grader (≥ 93% known coverage at target level) and read naturally. · T0.1, T0.3, T0.6
+- **T1.2 · Claude · Series bible.** Write `content/series/*.json` for 3 shows: cast, personalities, running conflicts, 10-episode arc outline each. · T0.1
+- **T1.3 · Zcode · Generate episode library.** Run the scriptwriter (`scripts/generate.js`, built by Codex in T1.4) to produce ≥ 30 episodes (3 series × 10), levels rising 4→6. Do a native-ness pass on every line (does a real person say this?). → *Done when:* all pass schema + grader; Claude spot-checks 10. · T1.1, T1.2, T1.4
+- **T1.4 · Codex · Content pipeline + API.** `scripts/generate.js` (calls scriptwriter → grader → retries if too hard → writes file), `GET /api/episodes`, `GET /api/episodes/:id`, `POST /api/episodes/next` (on-demand). → *Done when:* tested; works without a key using the library. · T0.5, T0.6
+- **T1.5 · Codex · SRS engine.** `server/srs/` pure functions (SM-2-style): `schedule(card, grade)`, `dueToday(state)`. Shared with the client (export as ES module). → *Done when:* unit tests cover intervals and lapses. · T0.1
+- **T1.6 · Zcode · New frontend.** Screens: Feed (series → episodes, "continue" button) · Player (dialogue view with speaker avatars, tap a line to replay, toggle pinyin/English per line, tap a word for gloss) · Expressions (cards from the episode) · Review (daily SRS queue) · Profile (level, streak, bank size). Mobile-first. Reuse the existing TTS `Player` logic, with a different voice per cast member. → *Done when:* full loop works on library content in Chrome + Edge mobile view; screenshots in PR. · T0.1 (can start with mock JSON)
+
+### Phase 2: Speaking (weeks 4–5)
+- **T2.1 · Claude · Partner v2 prompt.** Speaking mission mode: partner plays a cast member, pushes Edbert to give his take, checks `mustUse` expressions, then feedback in 3 parts: ✅ used / ❌ missed (with a nudge), one "a native would say…" upgrade, one follow-up to keep talking. At HSK 6–7, the partner pushes back and disagrees so he has to argue. → *Done when:* 10 test transcripts reviewed. · T1.1
+- **T2.2 · Codex · Usage detection.** Server-side check whether each `mustUse` expression (and close variants) appears in the user's utterance; update `usedInSpeech` in learner state. Don't rely on the LLM alone. → *Done when:* tests incl. variants (e.g. 翻脸了 / 翻了脸). · T1.5
+- **T2.3 · Zcode · Speaking UI.** Mic-first mission screen, live transcript, expression checklist that ticks as he says them, "shadow this line" mode (play line → he repeats → show transcript diff). → *Done when:* works in Chrome/Edge; graceful text fallback. · T1.6, T2.2
+- **T2.4 · Codex · Better speech-to-text (optional).** Server STT endpoint (Whisper-compatible) as an alternative to browser recognition for accuracy. · T0.5
+
+### Phase 3: Progression (week 6)
+- **T3.1 · Claude · Placement + level-up rules.** 5-minute placement (listen to 3 clips at different levels + self-rating + one spoken answer). Level-up rule, e.g. 80% of the current level's spoken list in the bank with ≥ 1 use in speech. · T0.3
+- **T3.2 · Codex · Implement placement + level logic + progress stats API.** · T3.1, T1.5
+- **T3.3 · Zcode · Progress dashboard.** Words/expressions known per level, expressions used in speech, streak, "HSK 7 path" bar. · T3.2
+- **T3.4 · WorkBuddy · Weekly report.** Every Sunday, export learner state (Edbert shares the JSON) and produce a short report: episodes done, expressions learned vs actually used, weak spots, plan for next week. · T3.2
+
+### Phase 4: Ship (week 7)
+- **T4.1 · Codex · Server persistence.** SQLite (or a hosted DB) so progress syncs across phone and laptop. Simple single-user auth. · T3.2
+- **T4.2 · Zcode · PWA + deploy.** Installable PWA, deploy (Render/Railway/Vercel). Keys stay server-side. · T1.6
+- **T4.3 · Claude · Final review.** Full-loop QA, README rewrite, cleanup of dead code (compare page → optional), security check (no keys client-side). · all
+
+---
+
+## 8. Status board (update in every PR)
+
+| ID | Owner | Status | Branch / PR | Notes |
+|---|---|---|---|---|
+| T0.1 | Claude | todo | | |
+| T0.2 | WorkBuddy | todo | | |
+| T0.3 | WorkBuddy | todo | | |
+| T0.4 | WorkBuddy | blocked | | waiting for Edbert's class files |
+| T0.5 | Codex | todo | | |
+| T0.6 | Codex | todo | | |
+| T1.1 | Claude | todo | | |
+| T1.2 | Claude | todo | | |
+| T1.3 | Zcode | todo | | |
+| T1.4 | Codex | todo | | |
+| T1.5 | Codex | todo | | |
+| T1.6 | Zcode | todo | | |
+| T2.1 | Claude | todo | | |
+| T2.2 | Codex | todo | | |
+| T2.3 | Zcode | todo | | |
+| T2.4 | Codex | optional | | |
+| T3.1 | Claude | todo | | |
+| T3.2 | Codex | todo | | |
+| T3.3 | Zcode | todo | | |
+| T3.4 | WorkBuddy | todo | | |
+| T4.1 | Codex | todo | | |
+| T4.2 | Zcode | todo | | |
+| T4.3 | Claude | todo | | |
+
+Status values: `todo` · `in-progress` · `review` · `done` · `blocked`
+
+---
+
+## 9. Open decisions for Edbert (defaults apply if no answer)
+
+| # | Question | Default |
+|---|---|---|
+| D1 | Frontend stack: keep no-build vanilla JS, or move to Vite + React + TypeScript? | **Vite + React + TS.** Components and types make it much easier for 4 agents to work in parallel without breaking each other. |
+| D2 | LLM for generation: DeepSeek / GLM / OpenAI? | **DeepSeek or GLM** (cheap, strong Chinese). Keep it switchable via `.env`. |
+| D3 | Is the repo public? | Assume **public**, so `data/private/` stays git-ignored. |
+| D4 | Which 3 series to start with? | 办公室那些事 (office) · 合租日记 (roommates) · 大学群聊 (uni group chat) |
+| D5 | Mainland vs Taiwan/Malaysia flavor of spoken Chinese? | **Mainland standard** spoken style, with optional 马来西亚华语 notes later. |
+
+---
+
+## 10. Collaboration rules (all agents)
+
+1. **One task = one branch = one PR.** Branch name: `<agent>/<taskId>-short-name` (e.g. `codex/T0.6-hsk-grader`).
+2. **Never push to `main` directly.** Claude reviews every PR; Edbert merges.
+3. **Stay in your lane.** Only edit files your task needs. If you must change a shared contract (section 5), say so at the top of the PR and tag Claude.
+4. **Tests must pass** (`npm test`) and CI must be green before review. New logic needs new tests.
+5. **Handoff note.** Every PR adds/updates `docs/handoff/<taskId>.md`: what you did, how to run it, known issues, what the next agent needs to know. Agents don't share memory, so this file is that memory.
+6. **No secrets in git.** Keys only in `.env`. No private class material in git.
+7. **Chinese quality bar:** if a native speaker wouldn't say it in a casual chat, rewrite it. No 播音腔, no textbook dialogue.
+8. **When unsure, ask Edbert in the PR description** instead of guessing on product decisions.
