@@ -16,7 +16,7 @@ Reference example: `content/episodes/office-01/001.json`.
 
 `level` is the **HSK 3.0** level as an integer: `4 | 5 | 6 | 7`. `7` means the 7–9 band. (Vocab data in `data/vocab/` still covers 1–9, because the grader needs to know easy words count as "known".)
 
-**Edbert's level is HSK 5.** All new content starts at **5**. Content at 6 and 7 unlocks as he levels up (T3.1). Reference episodes: `content/episodes/office-01/001.json` (HSK 5, ~7% above HSK 5) and `docs/samples/office-01-001.hsk7.json` (HSK 7, ~13%, which Edbert said is hard: the target for later).
+**Clarine's level is HSK 5.** All new content starts at **5**. Content at 6 and 7 unlocks as Clarine levels up (T3.1). Reference episodes: `content/episodes/office-01/001.json` (HSK 5, ~7% above HSK 5) and `docs/samples/office-01-001.hsk7.json` (HSK 7, ~13%, which Clarine said is hard: the target for later).
 
 ### Difficulty gate (enforced by the generation pipeline, T1.4)
 After excluding the episode's own target/review terms and character names:
@@ -105,7 +105,7 @@ The same shape is used for `data/curriculum/spoken.json` entries (minus anything
       "interval": 3,                // days
       "ease": 2.5,
       "reviews": 4, "lapses": 0,
-      "usedInSpeech": 2,            // times detected in Edbert's own speech
+      "usedInSpeech": 2,            // times detected in Clarine's own speech
       "lastUsed": "2026-11-29T08:10:00Z"
     }
   },

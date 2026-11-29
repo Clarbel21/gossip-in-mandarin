@@ -187,7 +187,7 @@
         },
         "starter": {
           "type": "string",
-          "description": "A sentence opener Edbert can copy to get started."
+          "description": "A sentence opener Clarine can copy to get started."
         },
         "partnerRole": {
           "$ref": "#/definitions/slug",
@@ -224,7 +224,7 @@
           "type": "number",
           "minimum": 0,
           "maximum": 1,
-          "description": "Share of tokens above Edbert's comfort level (HSK 5) or not in the HSK list."
+          "description": "Share of tokens above Clarine's comfort level (HSK 5) or not in the HSK list."
         }
       }
     },

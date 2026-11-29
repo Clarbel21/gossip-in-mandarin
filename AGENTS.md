@@ -8,7 +8,7 @@ Instructions for every AI agent working in this repo (Claude, Codex, Zcode, Work
 3. Read **`docs/handoff/<taskId>.md`** for every task yours depends on.
 
 ## Project in one line
-A gossip-drama app that takes Edbert from HSK 4–5 to HSK 7 **spoken** Mandarin: listen to recurring characters gossip, learn spoken expressions, then use them out loud.
+A gossip-drama app that takes Clarine from HSK 4–5 to HSK 7 **spoken** Mandarin: listen to recurring characters gossip, learn spoken expressions, then use them out loud.
 
 ## Commands
 - `npm install`, then `npm start` (http://127.0.0.1:3000, demo mode without keys)
@@ -29,4 +29,4 @@ A gossip-drama app that takes Edbert from HSK 4–5 to HSK 7 **spoken** Mandarin
 - Validate content with `validateEpisode` / `validateSeries` from `server/schemas/validate.js`.
 - No secrets, no copyrighted textbook/app/podcast text, no private class material in git.
 - Chinese quality bar: if a native speaker wouldn't say it in a casual chat, rewrite it.
-- Unsure about a product decision? Ask Edbert in the PR description instead of guessing.
+- Unsure about a product decision? Ask Clarine in the PR description instead of guessing.
