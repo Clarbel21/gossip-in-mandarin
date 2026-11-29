@@ -16,7 +16,7 @@ Reference example: `content/episodes/office-01/001.json`.
 
 `level` is the **HSK 3.0** level as an integer: `4 | 5 | 6 | 7`. `7` means the 7–9 band. (Vocab data in `data/vocab/` still covers 1–9, because the grader needs to know easy words count as "known".)
 
-**Edbert's comfort level is HSK 5.** He found HSK 4–5 content too easy, so the library starts at **5** and is mostly **6–7**.
+**Edbert's level is HSK 5.** All new content starts at **5**. Content at 6 and 7 unlocks as he levels up (T3.1). Reference episodes: `content/episodes/office-01/001.json` (HSK 5, ~7% above HSK 5) and `docs/samples/office-01-001.hsk7.json` (HSK 7, ~13%, which Edbert said is hard: the target for later).
 
 ### Difficulty gate (enforced by the generation pipeline, T1.4)
 After excluding the episode's own target/review terms and character names:
@@ -123,6 +123,6 @@ Wrap every `localStorage` read/write in `try/catch`; an unreadable state starts 
 | `data/vocab/hsk30.json` | `{word, pinyin, level (1–7, 7 = 7–9), pos?, en}` |
 | `data/curriculum/grammar.json` | `{id, name, level, summaryEn, link}` (our own summary, not copied text) |
 | `data/curriculum/topics.json` | `{level, topic, tasks[]}` |
-| `data/curriculum/spoken.json` | Expression object (§5) with `level` **5–7 only**, weighted toward 6–7 |
+| `data/curriculum/spoken.json` | Expression object (§5) with `level` **5–7 only** (≈ 50% L5, 30% L6, 20% L7) |
 
 Every data folder has a `SOURCE.md` (URL, license, date pulled).
