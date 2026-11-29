@@ -8,7 +8,7 @@ Pulled / authored: **2026-11-29**.
 |---|---|
 | `grammar.json` | 71 grammar points (levels 4–7), each with an id, Chinese/English name, level, a Chinese Grammar Wiki link and our own short Chinese summary. |
 | `topics.json` | 41 conversation topics/tasks (3 each at levels 1–3, 8 each at levels 4–7). Each has a situation and a concrete speaking task in Chinese plus an English task gloss. |
-| `spoken.json` | 189 spoken expressions, **levels 4–7 only**. Each has `id`, `term`, `pinyin`, `level`, `category`, `meaningEn`, `example`, `exampleEn`. |
+| `spoken.json` | 210 spoken expressions, **levels 5–7 only** (105 / 63 / 42 ≈ 50% / 30% / 20%). Each is an Expression object per `docs/contracts.md` §5 on PR #4: `id`, `term`, `pinyin`, `meaningEn`, `meaningZh`, `register`, `usageNote`, `example`, `exampleEn`, `level`. IDs use toneless pinyin syllables joined by hyphens, so they match the expression IDs in the sample episodes. |
 
 ## Inputs and licences
 
@@ -22,7 +22,9 @@ Pulled / authored: **2026-11-29**.
 ## Notes for the next agent
 
 - **Level 7 = HSK 7–9 band**, matching `data/vocab/hsk30.json`.
-- `spoken.json` deliberately contains **nothing at levels 1–3**. It is a seed of high-frequency spoken register (discourse markers, reactions, stance/hedging, 口语词, 惯用语, 语气词), not a replacement for the vocabulary list. Claude's native-speaker review is still required before it drives content generation.
+- `spoken.json` deliberately contains **nothing at levels 1–4**. It is a seed of spoken register above everyday HSK 5 conversation: 俗语/惯用语, spoken verb phrases, casual 成语, pushback and sarcasm, plus nuanced discourse markers. It is not a replacement for the vocabulary list. `usageNote` states when natives use each item and how casual or rude it is.
+- Level tags are a curriculum mapping of these strings, not an official HSK classification. The seven expressions shared with Claude's sample episodes keep the exact IDs and wording from those episodes; their canonical level follows the HSK 5 sample (a later episode may raise the level for that episode).
+- IDs follow `docs/contracts.md` §2 on PR #4 (`expr:` + toneless syllables joined with `-`), replacing the earlier compact IDs. Four IDs cannot be derived mechanically from the pinyin string (`说不定`, `套近乎`, `拿……开刀`, `马屁拍到马腿上`) and use the canonical IDs from the episodes.
 - CGW is **non-commercial**. If the app is ever monetised, replace the `link`/`cgwName` fields or remove them and keep only our own summaries.
 - Example sentences are short and conversational on purpose; they are not tied to any series/episode.
 - Do not add copyrighted textbook examples or Edbert's private notes here. Private class material belongs in `data/private/` (git-ignored).
