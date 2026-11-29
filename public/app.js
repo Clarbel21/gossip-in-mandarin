@@ -247,7 +247,21 @@ function toggleReveal() {
 }
 
 // ---------- voice player (TTS) ----------
-const zhVoicePrefs = [/xiaoxiao/i, /yunxi/i, /yunyang/i, /xiaoyi/i, /online/i, /google.*普通话|普通话/i, /mandarin/i, /chinese/i, /li-mu/i, /huihui/i, /kangkang/i, /yaoyao/i, /tingting|ting-ting/i];
+// Preference order: Microsoft neural voices first (Edge ships "Xiaoxiao/Yunxi
+// Online (Natural)" — the same family as Microsoft Translator), then other
+// natural voices, then generic Chinese voices.
+const zhVoicePrefs = [/xiaoxiao/i, /yunxi/i, /yunyang/i, /xiaoyi/i, /natural/i, /online/i, /google.*普通话|普通话/i, /mandarin/i, /chinese/i, /li-mu/i, /huihui/i, /yaoyao/i, /kangkang/i, /tingting|ting-ting/i];
+
+// Curated Microsoft neural voices for server-side synthesis (VOICE_PROVIDER=azure).
+const AZURE_VOICES = [
+  { v: 'zh-CN-XiaoxiaoNeural', label: '晓晓 · 女声，自然（推荐）' },
+  { v: 'zh-CN-YunxiNeural', label: '云希 · 男声，活泼' },
+  { v: 'zh-CN-YunyangNeural', label: '云扬 · 男声，新闻播报' },
+  { v: 'zh-CN-XiaoyiNeural', label: '晓伊 · 女声，温柔' },
+  { v: 'zh-CN-liaoning-XiaobeiNeural', label: '晓北 · 东北口音' },
+  { v: 'zh-HK-HiuMaanNeural', label: '曉曼 · 粤语' },
+  { v: 'zh-TW-HsiaoChenNeural', label: '曉臻 · 台湾腔' },
+];
 
 const Tts = {
   voices: [],
@@ -291,13 +305,15 @@ const Tts = {
 
 const ServerTts = {
   available: false,
+  provider: null,
+  voice: AZURE_VOICES[0].v,
   audio: null,
   async play(text, rate) {
     this.stop();
     const res = await fetch('/api/tts', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text, speed: rate }),
+      body: JSON.stringify({ text, speed: rate, voice: this.voice }),
     });
     if (!res.ok) {
       const data = await res.json().catch(() => ({}));
@@ -758,18 +774,45 @@ document.addEventListener('keydown', (e) => {
 
 document.addEventListener('change', (e) => {
   if (e.target.id === 'speedSelect') Player.setRate(Number(e.target.value));
-  if (e.target.id === 'voiceSelect') Tts.setVoiceByIndex(e.target.value);
+  if (e.target.id === 'voiceSelect') {
+    if (ServerTts.available) ServerTts.voice = e.target.value;
+    else Tts.setVoiceByIndex(e.target.value);
+  }
 });
 
 // ---------- boot ----------
+function populateServerVoices() {
+  const sel = $('voiceSelect');
+  sel.innerHTML = '';
+  const note = $('voiceNote');
+  if (ServerTts.provider === 'azure') {
+    AZURE_VOICES.forEach((v) => {
+      const opt = document.createElement('option');
+      opt.value = v.v;
+      opt.textContent = v.label;
+      sel.appendChild(opt);
+    });
+    sel.value = ServerTts.voice;
+    note.textContent = '微软 Azure 神经语音 · 服务端合成，任何浏览器都能听';
+  } else {
+    const opt = document.createElement('option');
+    opt.value = ServerTts.voice;
+    opt.textContent = '服务端默认声音';
+    sel.appendChild(opt);
+    note.textContent = '服务端合成（OpenAI 兼容）· 声音可在 .env 里配置';
+  }
+}
+
 function refreshHealth() {
   return api('/api/health')
     .then((health) => {
       state.demoMode = Boolean(health.demoMode);
       // Demo banner defaults to visible (safe); hide only when keys exist.
       show($('demoBanner'), state.demoMode);
-      if (health.tts && health.tts.provider === 'openai' && health.tts.serverConfigured) {
+      if (health.tts && health.tts.serverConfigured) {
         ServerTts.available = true;
+        ServerTts.provider = health.tts.provider;
+        populateServerVoices();
       }
     })
     .catch(() => {

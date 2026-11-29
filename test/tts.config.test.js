@@ -1,0 +1,54 @@
+'use strict';
+
+// Config-level checks for the voice (TTS) providers. No network involved:
+// the narration itself stays a manual/browser check per provider.
+// Values are SET to '' rather than deleted so a developer's local .env
+// (which never overrides existing env vars) cannot leak in.
+const test = require('node:test');
+const assert = require('node:assert');
+
+function freshConfig() {
+  const cfgPath = require.resolve('../server/config');
+  delete require.cache[cfgPath];
+  return require('../server/config');
+}
+
+test.beforeEach(() => {
+  process.env.AZURE_SPEECH_KEY = '';
+  process.env.AZURE_SPEECH_REGION = '';
+  process.env.TTS_API_KEY = '';
+  process.env.TTS_BASE_URL = '';
+  process.env.LLM_API_KEY = '';
+});
+
+test.afterEach(() => {
+  delete process.env.AZURE_SPEECH_KEY;
+  delete process.env.AZURE_SPEECH_REGION;
+  delete process.env.TTS_API_KEY;
+  delete process.env.TTS_BASE_URL;
+  delete process.env.VOICE_PROVIDER;
+});
+
+test('azure provider counts as configured with key + region, no LLM key needed', () => {
+  process.env.VOICE_PROVIDER = 'azure';
+  process.env.AZURE_SPEECH_KEY = 'test-key';
+  process.env.AZURE_SPEECH_REGION = 'eastasia';
+  const config = freshConfig();
+  assert.equal(config.tts.provider, 'azure');
+  assert.equal(config.ttsConfigured, true);
+  // narration must not depend on the LLM being configured
+  assert.equal(config.demoMode, true);
+});
+
+test('azure provider without key falls back to unconfigured', () => {
+  process.env.VOICE_PROVIDER = 'azure';
+  const config = freshConfig();
+  assert.equal(config.ttsConfigured, false);
+});
+
+test('browser provider (default) does not report server TTS', () => {
+  process.env.VOICE_PROVIDER = 'browser';
+  const config = freshConfig();
+  assert.equal(config.tts.provider, 'browser');
+  assert.equal(config.ttsConfigured, false);
+});

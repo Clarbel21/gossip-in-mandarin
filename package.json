@@ -6,7 +6,7 @@
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
-    "test": "node --test test/server.test.js"
+    "test": "node --test test/server.test.js test/tts.config.test.js"
   },
   "dependencies": {
     "express": "^4.21.2"

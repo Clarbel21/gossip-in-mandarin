@@ -29,8 +29,9 @@ cp .env.example .env   # 然后填入你的 key
 | `LLM_API_KEY` | LLM 密钥（**只在服务器端使用**） |
 | `LLM_MODEL` | 模型名，如 `gpt-4o-mini`、`deepseek-chat`、`glm-4-flash` |
 | `LLM_JSON_MODE` | `auto`（默认，先试 JSON 模式失败自动降级）/ `on` / `off` |
-| `VOICE_PROVIDER` | `browser`（默认，浏览器内置中文语音）/ `openai`（服务端合成） |
+| `VOICE_PROVIDER` | `browser`（默认）/ `azure`（微软神经语音，服务端合成）/ `openai`（服务端合成） |
 | `TTS_BASE_URL` / `TTS_API_KEY` / `TTS_MODEL` / `TTS_VOICE` | 服务端 TTS（OpenAI 兼容 `/audio/speech`）；未填时回退到 LLM 的配置 |
+| `AZURE_SPEECH_KEY` / `AZURE_SPEECH_REGION` | Azure 语音服务密钥与区域（如 `eastasia`），`VOICE_PROVIDER=azure` 时使用 |
 
 示例（DeepSeek）：
 
@@ -67,7 +68,11 @@ LLM_MODEL=deepseek-chat
 ```
 
 - **Scriptwriter agent**（`server/agents/scriptwriter.js`）：产出标题、预告、4–6 段旁白/对话、3 个表达（拼音 + 释义 + 例句）、开放式讨论问题，以及来源标注。真实模式有铁律：化名、地点模糊化、不添加用户叙述之外的事实、在 `source.facts` 里区分"确定 / 不确定"。
-- **Voice narrator**（`public/app.js` 的 `Player` + `server/tts.js`）：默认浏览器 Web Speech API（自动挑选最自然的中文声音，支持选声、0.8–1.5x 变速、播放/暂停/重播/点任意段落重听、朗读时高亮文字稿）；`VOICE_PROVIDER=openai` 时切换为服务端合成。朗读提供方可替换。
+- **Voice narrator**（`public/app.js` 的 `Player` + `server/tts.js`）：三种可替换的语音提供方
+  - `browser`（默认）：浏览器 Web Speech API，自动按"最自然"排序挑选中文声音。**用 Microsoft Edge 打开就是微软晓晓/云希 "Online (Natural)" 神经语音**——和微软翻译器同一个音色，零配置。
+  - `azure`：官方 Azure 语音服务，服务端合成 **同一批微软神经语音**（`zh-CN-XiaoxiaoNeural` 等），任何浏览器都能听，界面可直接切换晓晓/云希/云扬/晓伊/东北话/粤语/台湾腔。免费层每月约 50 万字符。
+  - `openai`：任意 OpenAI 兼容 `/audio/speech` 端点。
+  - 支持选声、0.8–1.5x 变速、播放/暂停/重播/点任意段落重听、朗读时高亮文字稿；服务端合成失败会自动回退浏览器朗读。
 - **Conversation partner**（`server/agents/partner.js`）：接话共情 → 一个开放式追问 → 一条"更自然的说法"建议。刻意**不**逐句纠错，鼓励你继续说；用英文/拼音回答时会温柔地请你用中文再来一遍。
 
 ## 两种模式 / Two story modes
@@ -103,9 +108,11 @@ test/server.test.js      # node --test 端到端 API 测试
 
 ## 现状与规划 / Status
 
-**已实现（MVP）**：两种故事模式、来源与隐私标注、演示模式、浏览器朗读（变速/暂停/重播/段落高亮）、语音输入（不支持的浏览器明确提示并可用打字）、对话伙伴（接话 + 追问 + 更自然的说法）、可配置 LLM/TTS 提供方、端到端测试。
+**已实现（MVP）**：两种故事模式、来源与隐私标注、演示模式、三选一的朗读提供方（browser / azure / openai，变速/暂停/重播/段落高亮/选声）、语音输入（不支持的浏览器明确提示并可用打字）、对话伙伴（接话 + 追问 + 更自然的说法）、可配置 LLM/TTS 提供方、端到端测试。
 
-**规划中**：逐句跟读打分、故事历史收藏（localStorage/数据库）、HSK 等级可调、多说话人对话式朗读、服务端会话记忆、更多 TTS 提供方（Azure / ElevenLabs）、导出表达卡片。
+**规划中**：逐句跟读打分、故事历史收藏（localStorage/数据库）、HSK 等级可调、多说话人对话式朗读、服务端会话记忆、更多 TTS 提供方（ElevenLabs 等）、导出表达卡片。
+
+> 关于"免密钥的 Edge 朗读接口"：微软自 2025 年起对非 Edge 客户端关闭了 unofficial 接口（返回 401，实测于 2026-11），所以本项目不内置绕过方案。要微软音色：用 Edge 打开本应用（零配置），或填一个免费的 Azure 密钥（官方渠道，同一批声音）。
 
 ## License
 

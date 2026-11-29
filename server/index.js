@@ -84,7 +84,7 @@ function createApp() {
     }
   });
 
-  // Optional server-side TTS (VOICE_PROVIDER=openai). 501 in demo/browser mode.
+  // Optional server-side TTS (VOICE_PROVIDER=azure|openai). 501 in browser mode.
   app.post('/api/tts', async (req, res) => {
     try {
       const text = String((req.body && req.body.text) || '').trim();
@@ -92,6 +92,7 @@ function createApp() {
       const { buffer, contentType } = await tts.synthesize({
         text,
         speed: req.body && req.body.speed,
+        voice: req.body && req.body.voice,
       });
       res.set('Content-Type', contentType);
       res.send(buffer);

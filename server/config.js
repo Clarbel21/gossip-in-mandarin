@@ -45,11 +45,12 @@ const config = {
     timeoutMs: Number(process.env.LLM_TIMEOUT_MS || 120000),
   },
   tts: {
-    provider: (process.env.VOICE_PROVIDER || 'browser').trim().toLowerCase(), // browser|openai
+    provider: (process.env.VOICE_PROVIDER || 'browser').trim().toLowerCase(), // browser|azure|openai
     baseUrl: (process.env.TTS_BASE_URL || '').trim().replace(/\/+$/, ''),
     apiKey: (process.env.TTS_API_KEY || '').trim(),
     model: (process.env.TTS_MODEL || 'gpt-4o-mini-tts').trim(),
     voice: (process.env.TTS_VOICE || 'shimmer').trim(),
+    region: (process.env.AZURE_SPEECH_REGION || '').trim(),
   },
 };
 
@@ -60,12 +61,19 @@ if (!config.llm.baseUrl && PROVIDER_BASES[config.llm.provider]) {
 if (config.tts.provider === 'openai' && !config.tts.baseUrl) {
   config.tts.baseUrl = config.llm.baseUrl || PROVIDER_BASES.openai;
 }
+// Azure Speech uses its own key variable; TTS_API_KEY stays as the OpenAI-compatible one.
+if (config.tts.provider === 'azure' && !config.tts.apiKey) {
+  config.tts.apiKey = (process.env.AZURE_SPEECH_KEY || '').trim();
+}
 // TTS keys fall back to the LLM key when unset (common: one key, both features).
 if (!config.tts.apiKey) config.tts.apiKey = config.llm.apiKey;
 
 config.llmConfigured = Boolean(config.llm.apiKey && config.llm.baseUrl && config.llm.model);
 config.demoMode = !config.llmConfigured;
+// Server-side narration: official Azure Speech (same neural voices as
+// Microsoft Translator / Edge) or an OpenAI-compatible TTS endpoint.
 config.ttsConfigured =
-  config.tts.provider === 'openai' && Boolean(config.tts.apiKey && config.tts.baseUrl);
+  (config.tts.provider === 'azure' && Boolean(config.tts.apiKey && config.tts.region)) ||
+  (config.tts.provider === 'openai' && Boolean(config.tts.apiKey && config.tts.baseUrl));
 
 module.exports = config;
