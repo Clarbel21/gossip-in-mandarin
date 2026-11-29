@@ -202,6 +202,15 @@ function renderStory(story) {
     sp.className = 'speaker';
     sp.textContent = seg.speaker;
     div.appendChild(sp);
+    const tone = TONE_LABELS[seg.tone];
+    if (tone) {
+      const chip = document.createElement('span');
+      chip.className = 'tone-chip';
+      const pause = Number(seg.pauseAfterMs) || 0;
+      chip.textContent = pause >= 400 ? `${tone} · 停顿` : tone;
+      chip.title = `表演提示：${tone}${pause >= 400 ? `，之后停顿 ${pause}ms` : ''}`;
+      div.appendChild(chip);
+    }
     div.appendChild(document.createTextNode(seg.text));
     tr.appendChild(div);
   });
@@ -263,6 +272,18 @@ const AZURE_VOICES = [
   { v: 'zh-TW-HsiaoChenNeural', label: '曉臻 · 台湾腔' },
 ];
 
+// Performance-direction chips shown in the transcript.
+const TONE_LABELS = {
+  hook: '🎬 开场',
+  setup: '📖 铺垫',
+  curious: '🤔 好奇',
+  confiding: '🤫 悄悄话',
+  surprised: '😲 惊讶',
+  twist: '🌀 转折',
+  thoughtful: '💭 琢磨',
+  invite: '💬 等你接话',
+};
+
 const Tts = {
   voices: [],
   voice: null,
@@ -289,7 +310,7 @@ const Tts = {
         sel.appendChild(opt);
       });
       sel.value = '0';
-      $('voiceNote').textContent = `默认选了最自然的：${this.voice.name}`;
+      $('voiceNote').textContent = `默认选了最自然的：${this.voice.name}（浏览器语音：只有文字和停顿，控制不了情感风格）`;
     };
     load();
     window.speechSynthesis.onvoiceschanged = load;
@@ -308,12 +329,16 @@ const ServerTts = {
   provider: null,
   voice: AZURE_VOICES[0].v,
   audio: null,
-  async play(text, rate) {
+  // content: plain string (expressions etc.) or segments [{text, pauseAfterMs}]
+  async play(content, rate) {
     this.stop();
+    const payload = Array.isArray(content)
+      ? { segments: content, useStyle: this.provider === 'azure' }
+      : { text: content };
     const res = await fetch('/api/tts', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text, speed: rate, voice: this.voice }),
+      body: JSON.stringify({ ...payload, speed: rate, voice: this.voice }),
     });
     if (!res.ok) {
       const data = await res.json().catch(() => ({}));
@@ -400,7 +425,15 @@ const Player = {
     u.onend = () => {
       if (!me.playing || mySession !== me.session) return; // stopped or superseded
       me.idx++;
-      me.speakCurrent();
+      const pause = Number(seg.pauseAfterMs) || 0;
+      if (pause > 0) {
+        // intentional dramatic pause between segments
+        setTimeout(() => {
+          if (me.playing && mySession === me.session) me.speakCurrent();
+        }, pause);
+      } else {
+        me.speakCurrent();
+      }
     };
     u.onerror = () => {
       if (me.playing && mySession === me.session) me.finish();
@@ -411,17 +444,17 @@ const Player = {
   async playServerFromCurrent() {
     $('playStatus').textContent = '服务器合成中…';
     try {
-      await ServerTts.play(this.fullText(), this.rate);
+      const payload = this.segments.map((s) => ({
+        text: s.text,
+        pauseAfterMs: Number(s.pauseAfterMs) || 0,
+      }));
+      await ServerTts.play(payload, this.rate);
       $('playStatus').textContent = '播放中';
     } catch (e) {
       toast(`服务器语音失败，改用浏览器朗读：${e.message}`);
       ServerTts.available = false;
       this.playFrom(this.idx);
     }
-  },
-
-  fullText() {
-    return this.segments.map((s) => s.text).join('\n');
   },
 
   togglePause() {
@@ -793,7 +826,7 @@ function populateServerVoices() {
       sel.appendChild(opt);
     });
     sel.value = ServerTts.voice;
-    note.textContent = '微软 Azure 神经语音 · 服务端合成，任何浏览器都能听';
+    note.textContent = '微软 Azure 神经语音 · chat 语气风格 + 停顿（服务端合成，任何浏览器都能听）';
   } else {
     const opt = document.createElement('option');
     opt.value = ServerTts.voice;

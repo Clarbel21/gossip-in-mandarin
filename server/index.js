@@ -5,6 +5,7 @@ const path = require('path');
 const config = require('./config');
 const { writeStory } = require('./agents/scriptwriter');
 const { reply } = require('./agents/partner');
+const demo = require('./demo/content');
 const tts = require('./tts');
 
 function createApp() {
@@ -84,15 +85,30 @@ function createApp() {
     }
   });
 
+  // The three built-in sample episodes (demo listening / voice comparison).
+  // Always labelled as demo — these are hand-written, never user-derived.
+  app.get('/api/samples', (req, res) => {
+    res.json({
+      demo: true,
+      note: '内置示例节目（人工编写），与任何用户输入无关；配置 AI 密钥后，剧集将根据你的话题生成。',
+      stories: demo.samples(),
+    });
+  });
+
   // Optional server-side TTS (VOICE_PROVIDER=azure|openai). 501 in browser mode.
   app.post('/api/tts', async (req, res) => {
     try {
-      const text = String((req.body && req.body.text) || '').trim();
-      if (!text) return res.status(400).json({ error: '没有要合成的文字' });
+      const body = req.body || {};
+      const text = String(body.text || '').trim();
+      if (!text && !Array.isArray(body.segments)) {
+        return res.status(400).json({ error: '没有要合成的文字' });
+      }
       const { buffer, contentType } = await tts.synthesize({
         text,
-        speed: req.body && req.body.speed,
-        voice: req.body && req.body.voice,
+        segments: body.segments,
+        speed: body.speed,
+        voice: body.voice,
+        useStyle: body.useStyle,
       });
       res.set('Content-Type', contentType);
       res.send(buffer);

@@ -236,6 +236,16 @@ select {
 .seg { padding: 6px 8px; border-radius: 10px; line-height: 1.8; cursor: pointer; }
 .seg:hover { background: var(--bg); }
 .seg .speaker { color: var(--ink-soft); font-size: 0.82rem; margin-right: 8px; }
+.seg .tone-chip {
+  display: inline-block;
+  font-size: 0.72rem;
+  color: #6a5acd;
+  background: #f3f0ff;
+  border-radius: 999px;
+  padding: 1px 8px;
+  margin-right: 6px;
+  vertical-align: 2px;
+}
 .seg.active { background: var(--red-soft); }
 
 /* expressions */

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>声音对比 · 吃瓜学中文</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎧</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .cmp-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin: 12px 0; }
+    .cmp-ep { cursor: pointer; }
+    .cmp-ep.selected { border-color: var(--red); background: var(--red-soft); }
+    .cmp-ep b { font-size: 1.05rem; }
+    .cmp-ep p { margin: 4px 0 0; color: var(--ink-soft); font-size: 0.9rem; }
+    .cmp-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+    .cmp-row select { flex: 1; min-width: 180px; }
+    .cmp-note { font-size: 0.8rem; color: var(--ink-soft); line-height: 1.6; margin-top: 6px; }
+    .cmp-tiny { font-size: 0.78rem; color: var(--ink-soft); }
+    .back-link { color: var(--ink-soft); text-decoration: none; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">🎧 <b>声音对比试听间</b><span class="en">same script, different voices</span></div>
+      <a class="back-link" href="/">← 回到吃瓜</a>
+    </header>
+
+    <div id="serverNote" class="banner">检查服务器配置中…</div>
+
+    <main>
+      <h2 style="margin:4px 0 8px">选一集</h2>
+      <div id="episodes"></div>
+
+      <h2 style="margin:18px 0 8px">选声音，点播放</h2>
+
+      <div class="cmp-card">
+        <b>🎧 A · 浏览器语音</b>
+        <div class="cmp-note">网页内置朗读：只有<b>文字和停顿</b>，控制不了情感风格。用 Microsoft Edge 打开本页时，这里就是微软"晓晓/云希 Online (Natural)"自然语音——这就是所谓的"微软味"。</div>
+        <div class="cmp-row">
+          <select id="browserVoice"></select>
+          <button id="playBrowser" class="primary-btn" style="width:auto;padding:10px 20px">▶ 播放</button>
+        </div>
+        <div class="cmp-tiny" id="browserStatus"></div>
+      </div>
+
+      <div class="cmp-card" id="azureCard">
+        <b>🎤 B · 微软 Azure 神经语音（服务端）</b>
+        <div class="cmp-note" id="azureNote"></div>
+        <div class="cmp-row">
+          <select id="azureVoice"></select>
+          <button id="playAzure" class="primary-btn" style="width:auto;padding:10px 20px">▶ 播放</button>
+        </div>
+        <div class="cmp-tiny" id="azureStatus"></div>
+      </div>
+    </main>
+
+    <footer class="foot">对比脚本为内置示例节目 · 浏览器语音无法控制情感风格；chat 风格仅在 Azure 语音生效</footer>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+  <script>
+    'use strict';
+    const $ = (id) => document.getElementById(id);
+    const AZURE_VOICES = [
+      { v: 'zh-CN-XiaoxiaoNeural', label: '晓晓 · 女声，自然（chat 风格）' },
+      { v: 'zh-CN-YunxiNeural', label: '云希 · 男声，活泼' },
+      { v: 'zh-CN-YunyangNeural', label: '云扬 · 男声，新闻播报' },
+      { v: 'zh-CN-XiaoyiNeural', label: '晓伊 · 女声，温柔' },
+    ];
+    let stories = [];
+    let current = null;
+    let azureReady = false;
+    let audio = null;
+
+    function toast(msg, ms = 3000) {
+      const t = $('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => t.classList.add('hidden'), ms);
+    }
+
+    function stopAll() {
+      if (audio) { audio.pause(); audio = null; }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    }
+
+    async function main() {
+      const health = await fetch('/api/health').then((r) => r.json()).catch(() => null);
+      const serverNote = $('serverNote');
+      if (health && health.tts && health.tts.serverConfigured && health.tts.provider === 'azure') {
+        azureReady = true;
+        serverNote.innerHTML = '🔊 Azure 微软语音已启用（服务端合成，带 chat 语气风格与停顿）。';
+      } else {
+        serverNote.innerHTML = '🍋 服务端 Azure 语音未启用——只能对比 A 组（浏览器语音）。在 <code>.env</code> 里配置 <code>VOICE_PROVIDER=azure</code> + <code>AZURE_SPEECH_KEY</code> 后重启即可解锁 B 组。';
+        $('azureNote').textContent = '未启用：需要 Azure Speech 密钥。';
+        $('playAzure').disabled = true;
+        $('azureVoice').disabled = true;
+      }
+
+      const data = await fetch('/api/samples').then((r) => r.json()).catch(() => null);
+      stories = (data && data.stories) || [];
+      const box = $('episodes');
+      stories.forEach((s, i) => {
+        const div = document.createElement('div');
+        div.className = 'cmp-card cmp-ep' + (i === 0 ? ' selected' : '');
+        div.innerHTML = `<b>${i + 1}. </b><b class="t"></b><span class="badge" style="margin-left:8px"></span><p class="teaser"></p>`;
+        div.querySelector('.t').textContent = s.title;
+        div.querySelector('.badge').textContent = s.source.label;
+        div.querySelector('.badge').className = 'badge ' + (s.mode === 'real' ? 'real' : 'fiction');
+        div.querySelector('.teaser').textContent = s.teaser;
+        div.addEventListener('click', () => {
+          current = s;
+          box.querySelectorAll('.cmp-ep').forEach((el) => el.classList.remove('selected'));
+          div.classList.add('selected');
+        });
+        box.appendChild(div);
+      });
+      current = stories[0] || null;
+
+      // browser voices
+      const bv = $('browserVoice');
+      const loadVoices = () => {
+        const voices = window.speechSynthesis
+          ? window.speechSynthesis.getVoices().filter((v) => /^zh/i.test(v.lang))
+          : [];
+        bv.innerHTML = '';
+        if (!voices.length) {
+          const o = document.createElement('option');
+          o.textContent = '（此浏览器没有中文语音包）';
+          bv.appendChild(o);
+          $('playBrowser').disabled = true;
+          return;
+        }
+        const ranked = [...voices].sort((a, b) => rank(b) - rank(a));
+        ranked.forEach((v) => {
+          const o = document.createElement('option');
+          o.value = v.name;
+          o.textContent = `${v.name} (${v.lang})`;
+          bv.appendChild(o);
+        });
+      };
+      function rank(v) {
+        const prefs = [/xiaoxiao/i, /yunxi/i, /natural/i, /online/i, /mandarin/i, /chinese/i];
+        const i = prefs.findIndex((re) => re.test(v.name));
+        return i === -1 ? 0 : prefs.length - i;
+      }
+      loadVoices();
+      if (window.speechSynthesis) window.speechSynthesis.onvoiceschanged = loadVoices;
+
+      // azure voices
+      if (azureReady) {
+        const av = $('azureVoice');
+        AZURE_VOICES.forEach((v) => {
+          const o = document.createElement('option');
+          o.value = v.v;
+          o.textContent = v.label;
+          av.appendChild(o);
+        });
+        $('azureNote').textContent = 'chat 语气风格 + 按剧本停顿（转折前停 0.4–0.7 秒）。合成在服务器完成。';
+      }
+    }
+
+    function segmentsOf() {
+      if (!current) return null;
+      return current.segments.map((s) => ({ text: s.text, pauseAfterMs: Number(s.pauseAfterMs) || 0 }));
+    }
+
+    $('playBrowser').addEventListener('click', () => {
+      stopAll();
+      const segs = segmentsOf();
+      if (!segs) return toast('先选一集');
+      const name = $('browserVoice').value;
+      const voice = window.speechSynthesis.getVoices().find((v) => v.name === name);
+      $('browserStatus').textContent = '播放中…';
+      let i = 0;
+      const session = Symbol();
+      window._cmpSession = session;
+      const next = () => {
+        if (window._cmpSession !== session) return;
+        if (i >= segs.length) { $('browserStatus').textContent = '播完了'; return; }
+        const u = new SpeechSynthesisUtterance(segs[i].text);
+        u.lang = 'zh-CN';
+        if (voice) u.voice = voice;
+        u.onend = () => {
+          if (window._cmpSession !== session) return;
+          const pause = segs[i].pauseAfterMs || 0;
+          i++;
+          setTimeout(next, pause);
+        };
+        window.speechSynthesis.speak(u);
+      };
+      next();
+    });
+
+    $('playAzure').addEventListener('click', async () => {
+      stopAll();
+      const segs = segmentsOf();
+      if (!segs) return toast('先选一集');
+      $('azureStatus').textContent = '服务端合成中…';
+      try {
+        const res = await fetch('/api/tts', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            segments: segs,
+            speed: 1,
+            voice: $('azureVoice').value,
+            useStyle: true,
+          }),
+        });
+        if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || `HTTP ${res.status}`);
+        const blob = await res.blob();
+        audio = new Audio(URL.createObjectURL(blob));
+        audio.onended = () => { $('azureStatus').textContent = '播完了'; };
+        await audio.play();
+        $('azureStatus').textContent = '播放中…';
+      } catch (e) {
+        $('azureStatus').textContent = '';
+        toast(`Azure 合成失败：${e.message}`);
+      }
+    });
+
+    main();
+  </script>
+</body>
+</html>

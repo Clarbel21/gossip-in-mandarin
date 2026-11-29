@@ -67,12 +67,14 @@ LLM_MODEL=deepseek-chat
 └──────────────────┘           └─────────────────────────────┘
 ```
 
-- **Scriptwriter agent**（`server/agents/scriptwriter.js`）：产出标题、预告、4–6 段旁白/对话、3 个表达（拼音 + 释义 + 例句）、开放式讨论问题，以及来源标注。真实模式有铁律：化名、地点模糊化、不添加用户叙述之外的事实、在 `source.facts` 里区分"确定 / 不确定"。
+- **Scriptwriter agent**（`server/agents/scriptwriter.js`）：每集像**朋友凑过来讲事情**——快钩子 → 最少背景 → 意外细节/误会 → 停在让人想接话的结尾。短句、口语、自然语气词；"结果你猜怎么着？"每集最多一次；禁播音腔、禁浮夸标题党、感叹号最多一个。每段附带**表演指示**（`tone`：hook/curious/confiding/surprised/twist…，`pauseAfterMs`：转折前的停顿），文字稿里以小标签展示。真实模式铁律：忠实于用户叙述，**不得为了好听加原文没有的转折**；化名、模糊化、`facts` 区分"确定/不确定"。
 - **Voice narrator**（`public/app.js` 的 `Player` + `server/tts.js`）：三种可替换的语音提供方
   - `browser`（默认）：浏览器 Web Speech API，自动按"最自然"排序挑选中文声音。**用 Microsoft Edge 打开就是微软晓晓/云希 "Online (Natural)" 神经语音**——和微软翻译器同一个音色，零配置。
   - `azure`：官方 Azure 语音服务，服务端合成 **同一批微软神经语音**（`zh-CN-XiaoxiaoNeural` 等），任何浏览器都能听，界面可直接切换晓晓/云希/云扬/晓伊/东北话/粤语/台湾腔。免费层每月约 50 万字符。
   - `openai`：任意 OpenAI 兼容 `/audio/speech` 端点。
   - 支持选声、0.8–1.5x 变速、播放/暂停/重播/点任意段落重听、朗读时高亮文字稿；服务端合成失败会自动回退浏览器朗读。
+  - **风格诚实声明**：浏览器语音（含 Edge）只支持文字+停顿，**没有**可控制的情感风格；`style="chat"` 仅在使用 Azure 时由服务端 SSML 生效，若被拒绝会自动降级为普通朗读。
+  - **试听间**：`/compare.html` — 同一集剧本，A/B 对比浏览器语音与微软 Azure 神经语音（含三集内置示例节目）。
 - **Conversation partner**（`server/agents/partner.js`）：接话共情 → 一个开放式追问 → 一条"更自然的说法"建议。刻意**不**逐句纠错，鼓励你继续说；用英文/拼音回答时会温柔地请你用中文再来一遍。
 
 ## 两种模式 / Two story modes

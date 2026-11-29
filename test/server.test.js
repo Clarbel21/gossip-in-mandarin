@@ -128,3 +128,48 @@ test('static frontend is served', async () => {
   const js = await fetch(`${base}/app.js`);
   assert.equal(js.status, 200);
 });
+
+test('compare page is served', async () => {
+  const res = await fetch(`${base}/compare.html`);
+  assert.equal(res.status, 200);
+  const html = await res.text();
+  assert.ok(html.includes('声音对比'));
+});
+
+test('samples: three labelled episodes with performance directions and friend voice', async () => {
+  const res = await fetch(`${base}/api/samples`);
+  const data = await res.json();
+  assert.equal(res.status, 200);
+  assert.equal(data.demo, true);
+  assert.ok(data.note);
+  assert.equal(data.stories.length, 3);
+
+  const TONES = new Set(['hook', 'setup', 'curious', 'confiding', 'surprised', 'twist', 'thoughtful', 'invite']);
+  for (const story of data.stories) {
+    assert.equal(story.demo, true);
+    assert.ok(story.demoNote);
+    assert.equal(story.expressions.length, 3);
+    assert.ok(story.question && story.question.includes('？'));
+    assert.ok(story.segments.length >= 5, '5–7 short segments');
+    assert.equal(story.segments[0].tone, 'hook', 'episode opens with a quick hook');
+    assert.ok(!story.segments.some((s) => s.speaker === '旁白'), 'no formal narrator');
+    for (const s of story.segments) {
+      assert.ok(TONES.has(s.tone), `tone "${s.tone}" must be from the fixed set`);
+      assert.ok(s.pauseAfterMs >= 0 && s.pauseAfterMs <= 800);
+      assert.ok(s.text.length <= 120, 'segments stay short for natural delivery');
+    }
+    assert.ok(
+      story.segments.some((s) => s.pauseAfterMs >= 400),
+      'intentional pauses before twists/suspense'
+    );
+    const all = story.segments.map((s) => s.text).join('');
+    assert.ok((all.match(/结果你猜怎么着/g) || []).length <= 1, 'catchphrase used at most once');
+    assert.ok(!/据悉|近日|让我们/.test(all), 'no broadcast/formal narrator tone');
+    const bangs = (all.match(/[!!]/g) || []).length;
+    assert.ok(bangs <= 1, `at most one exclamation mark, got ${bangs}`);
+  }
+  // exactly one real-adapted sample, clearly demo-labelled
+  const realOnes = data.stories.filter((s) => s.mode !== 'fiction');
+  assert.ok(realOnes.length >= 1);
+  assert.ok(/改编/.test(realOnes[0].source.label));
+});
