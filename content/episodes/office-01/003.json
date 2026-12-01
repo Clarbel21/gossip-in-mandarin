@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-003",
+  "seriesId": "office-01",
+  "episode": 3,
+  "level": 6,
+  "title": "同款头像，绝了",
+  "teaser": "Kevin和小美连着三天一起下班，如今连微信头像都换成了一模一样的，这是巧合吗？",
+  "teaserEn": "Kevin and the intern have left work together three days straight — now their WeChat avatars match exactly. Coincidence?",
+  "previously": "新总监Kevin上任就和HR关门谈了一小时，裁员传闻满天飞。周姐意味深长地说：三年前也是这样，后来组里走了三个人。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶诶，我跟你说个事儿，你别往外传啊——Kevin和小美，连着三天一起下班了！",
+      "en": "Hey hey, listen, don't go spreading this around — Kevin and Xiao Mei have left work together three days in a row!",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "同一个楼，同一个门，人家下班走个门而已，不然呢？",
+      "en": "Same building, same door. They just walk out of the office, what else?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完！周一顺路，周二还是顺路，周三你猜怎么着？他开车送她！",
+      "en": "No wait, hear me out! Monday, they happened to leave together. Tuesday, same. Wednesday — guess what? He drove her home!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "车是公司的，油是老板的，你品，你细品。",
+      "en": "The car's a company car, the gas is the boss's money. Chew on that, really chew on it.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "而且小美天天帮Kevin订咖啡，这不是套近乎是什么？听说上周两人一起加班到十一点，出去还吃了夜宵——",
+      "en": "Plus Xiao Mei orders coffee for Kevin every day — what's that if not cozying up? I heard last week they worked till eleven and went out for a late-night bite after—",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "等一下，小朋友，谁告诉你加班到十一点？",
+      "en": "Hold on, kiddo. Who told you they worked till eleven?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行政部……好像，具体是谁我忘了，反正消息千真万确！",
+      "en": "Someone in admin... or was it, I forget, but the info is rock solid!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我上周加到十一点那天，整层楼就我一个人，小美人家九点就走了。",
+      "en": "The day I worked till eleven last week, I was the only one on the whole floor. Xiao Mei left at nine.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊？不会吧……那岂不是有人添油加醋了？",
+      "en": "Huh? No way... so someone embellished the story?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，这传闻多半是捕风捉影。三天前还叫顺路，传到今天就成形影不离了，纯粹是以讹传讹。",
+      "en": "Trust me, this rumor is mostly chasing shadows. Three days ago it was 'same way home'; today it's 'inseparable.' Pure hearsay feeding on itself.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yi-e-chuan-e",
+        "expr:bu-feng-zhuo-ying",
+        "expr:xing-ying-bu-li"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，就算消息变形了，那总得有人开头吧？谁在放风？",
+      "en": "Fine, say the story got distorted — somebody still had to start it. Who's floating it?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哎，你还别说，丽丽昨天'随口'提了一句，说小美可能转正，她那种人，什么都知道，什么都不说，突然开口才奇怪呢。",
+      "en": "Hmm, now that you mention it — Lili casually dropped yesterday that Xiao Mei might get a full-time offer. A person who knows everything and says nothing suddenly speaking up? That's the weird part.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，一个实习生的转正，需要HR提前透口风吗？还是说，有人替Kevin打掩护，先稳住底下的人？",
+      "en": "Think about it — does an intern's conversion need HR hinting in advance? Or is someone running cover for Kevin, keeping everyone calm first?",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "天哪，你是说裁员之前先安抚人心？完了完了，那我们不就是下一个？",
+      "en": "Oh no — you mean soothing morale before layoffs? This is it, we're next!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别吧，我就是随口一问。真心提醒一句，你们俩传这个的时候悠着点。",
+      "en": "Whoa, I was just asking. But seriously — go easy spreading this stuff, you two.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "阿杰这话在理。人家小美天天最后一个走，是干活的人。传这种话出去，伤的是同事。",
+      "en": "Ajie's got a point. Xiao Mei's always the last to leave — she does the work. Rumors like this hurt a colleague.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我知道我知道，可我这嘴实在憋不住嘛。周姐，你就说吧，是不是有猫腻？",
+      "en": "I know, I know, but I just can't keep my mouth shut. Zhou-jie, come on, is there something fishy or not?",
+      "tone": "curious",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我只能说，当年那三个人走之前，风声也是这么起来的。这事儿没那么简单。",
+      "en": "All I'll say is, before those three people left back then, the whispers started exactly like this. It's not that simple.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "ajie",
+      "text": "行了行了，再猜下去，Kevin怕是要亲自来给我们'align一下'了。",
+      "en": "Enough, enough — keep speculating and Kevin will personally come give us an 'alignment session.'",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶等等，我手机震了一下……完了，你们自己看，小美刚换了头像，和Kevin的一模一样！",
+      "en": "Wait, my phone just buzzed... oh no. Look for yourselves — Xiao Mei just changed her avatar. It's identical to Kevin's!",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "所以，你们觉得这是巧合，还是有人露馅儿了？",
+      "en": "So — do you think it's a coincidence, or did someone just give themselves away?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tian-you-jia-cu",
+      "term": "添油加醋",
+      "pinyin": "tiān yóu jiā cù",
+      "meaningEn": "to embellish a story, adding juicy details as it spreads",
+      "register": "spoken",
+      "example": "他讲他面试的经历时总爱添油加醋，本来十分钟的事能讲成一部电影。",
+      "exampleEn": "He always embellishes when telling his interview stories — a ten-minute event becomes a whole movie.",
+      "meaningZh": "叙述时夸大渲染，加入原本没有的细节",
+      "usageNote": "Very common in everyday speech about rumors and retold stories. Neutral in tone, slightly critical of the storyteller.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-e-chuan-e",
+      "term": "以讹传讹",
+      "pinyin": "yǐ é chuán é",
+      "meaningEn": "to spread false information, with each retelling making it more wrong",
+      "register": "neutral",
+      "example": "网上说那个商场要关门，其实只是装修，纯属以讹传讹。",
+      "exampleEn": "Online claims that the mall is closing are pure misinformation — it's just renovation.",
+      "meaningZh": "把本来就不准确的消息传来传去，越传越错",
+      "usageNote": "Used to call out rumors that snowball. Fairly formal flavor but fine in conversation; not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-feng-zhuo-ying",
+      "term": "捕风捉影",
+      "pinyin": "bǔ fēng zhuō yǐng",
+      "meaningEn": "to chase shadows; jump to conclusions based on nothing",
+      "register": "neutral",
+      "example": "记者光凭一张模糊照片就写人家要转会，真是捕风捉影。",
+      "exampleEn": "The reporter wrote he was transferring based on one blurry photo — total shadow-chasing.",
+      "meaningZh": "说话或做事没有根据，凭空猜测",
+      "usageNote": "Idiom for groundless speculation. Often used with 八成/纯属 to dismiss a rumor.",
+      "level": 6
+    },
+    {
+      "id": "expr:xing-ying-bu-li",
+      "term": "形影不离",
+      "pinyin": "xíng yǐng bù lí",
+      "meaningEn": "inseparable; always together like a shadow",
+      "register": "neutral",
+      "example": "他俩大学四年形影不离，连选课都选一样的。",
+      "exampleEn": "They were inseparable all four years of college, even picking identical classes.",
+      "meaningZh": "形容两个人关系密切，总在一起",
+      "usageNote": "Usually describes close friends or couples, often positive; can be ironic when gossiping.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yan-hu",
+      "term": "打掩护",
+      "pinyin": "dǎ yǎn hù",
+      "meaningEn": "to run cover for someone; create a diversion to protect them",
+      "register": "spoken",
+      "example": "我妈问起来你就说我去图书馆了，帮我打掩护一下。",
+      "exampleEn": "If my mom asks, tell her I'm at the library — cover for me.",
+      "meaningZh": "暗中替别人遮掩、挡事",
+      "usageNote": "Military metaphor used casually. Implies deliberate cover-up, but not necessarily evil — often neutral or playful.",
+      "level": 6
+    },
+    {
+      "id": "expr:fang-feng",
+      "term": "放风",
+      "pinyin": "fàng fēng",
+      "meaningEn": "to deliberately leak or float information",
+      "register": "spoken",
+      "example": "公司还没官宣，但已经有人放出风声说年底要重组。",
+      "exampleEn": "The company hasn't announced officially, but someone's already leaked word of a year-end restructure.",
+      "meaningZh": "故意把消息透露出去，试探反应",
+      "usageNote": "Common in office and media contexts, e.g. 放风说/放出风声. Neutral; implies intention, not accident.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tao-jin-hu",
+    "expr:bie-bu-zhu",
+    "expr:lou-xianr"
+  ],
+  "mission": {
+    "question": "你觉得小美和Kevin的同款头像，是小美自己想套近乎往上爬，还是有人在打掩护故意放风？你要是周姐，会拦着大家别以讹传讹吗？",
+    "questionEn": "Do you think the matching avatar means the intern is cozying up for a promotion, or someone is floating a cover story? If you were Zhou-jie, would you stop the gossip from snowballing?",
+    "mustUse": [
+      "expr:da-yan-hu",
+      "expr:yi-e-chuan-e"
+    ],
+    "starter": "我觉得这事儿……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T04:02:17.611Z",
+  "grading": {
+    "knownCoverage": 0.9364303178484108,
+    "challengeShare": 0.08557457212713937,
+    "coverageByLevel": {
+      "1": 0.6503667481662592,
+      "2": 0.7652811735941321,
+      "3": 0.8533007334963325,
+      "4": 0.8875305623471883,
+      "5": 0.9144254278728606,
+      "6": 0.9364303178484108,
+      "7": 0.9731051344743277
+    },
+    "aboveLevel": [
+      "而已",
+      "顺路",
+      "行政",
+      "传闻",
+      "纯粹",
+      "哎",
+      "别说",
+      "开口",
+      "裁员",
+      "安抚",
+      "真心",
+      "震",
+      "巧合"
+    ],
+    "gradedAt": "2026-12-01T04:16:47.567Z"
+  }
+}
