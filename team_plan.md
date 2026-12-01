@@ -223,12 +223,12 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T1.1 | Claude | done | #8 | 3-step pipeline + 4 HSK-5 sample episodes; real-LLM run pending (Clarine's key) |
 | T1.2 | Claude | done | #4 | 3 series bibles; also moved prompts to prompts/, added AGENTS.md |
 | T1.3 | Zcode | todo | | |
-| T1.4 | Codex | todo | | |
+| T1.4 | Codex | done | #17 | scripts/generate.js (3 tries on the gate, feedback to the writer) + GET /api/episodes |
 | T1.5 | Codex | done | #11 | server/srs/index.mjs; follow-up in T2.2: speech use should count ≥ a "good" review |
 | T1.6 | Zcode | done | #12 | web/ (Vite + React + TS): feed, player, expressions, mission (typed), review, profile |
 | T2.1 | Claude | done | #10 | mission partner; real-LLM transcripts pending |
-| T2.2 | Codex | todo | | |
-| T2.3 | Zcode | todo | | |
+| T2.2 | Codex | done | #14 | usageDetect + /api/missions + speech use = "good" review + gemini preset. Follow-up: count 没沉住气, generalize variants |
+| T2.3 | Zcode | done | #18 | mic-first mission screen; still on the fake API, swap to /api/missions next |
 | T2.4 | Codex | optional | | |
 | T3.1 | Claude | todo | | |
 | T3.2 | Codex | todo | | |
