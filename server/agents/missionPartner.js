@@ -159,7 +159,7 @@ async function missionTurn({
   let fallback = false;
   try {
     out = await llm({ system, messages, user, temperature: 0.8 });
-  } catch (e) {
+  } catch {
     fallback = true;
     out = { reply: s.wrapUp ? '行，今天就聊到这儿。下回接着说！' : '然后呢？你再多说一点。', replyEn: '' };
   }
