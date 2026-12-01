@@ -68,6 +68,9 @@ const config = {
     // Extra JSON merged into every chat request, for provider-specific options.
     // e.g. GLM thinking off: LLM_EXTRA_BODY={"thinking":{"type":"disabled"}}
     extraBody: parseExtraBody(process.env.LLM_EXTRA_BODY),
+    // Max LLM requests per day (all features together). 0 = no limit.
+    dailyLimit: Number(process.env.LLM_DAILY_LIMIT ?? 60),
+    usageFile: process.env.LLM_USAGE_FILE || path.join(__dirname, '..', 'data', 'private', 'llm-usage.json'),
   },
   tts: {
     provider: (process.env.VOICE_PROVIDER || 'browser').trim().toLowerCase(), // browser|azure|openai

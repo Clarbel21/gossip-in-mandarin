@@ -12,9 +12,9 @@ on:
         options: [all, flat-01, uni-01, office-01]
         default: all
       count:
-        description: New episodes per series (1-3)
+        description: New episodes per series
         type: choice
-        options: ['1', '2', '3']
+        options: ['1', '2', '3', '5', '10']
         default: '1'
 
 permissions:
@@ -46,20 +46,45 @@ jobs:
           SERIES: ${{ inputs.series }}
           COUNT: ${{ inputs.count }}
         run: |
+          # Accept a secret that holds just the key, or several .env lines (LLM_API_KEY=...).
+          raw="$LLM_API_KEY"
+          key=$(printf '%s\n' "$raw" | tr -d '\r' | sed -n 's/^[[:space:]]*\(LLM_\)\{0,1\}API_KEY[[:space:]]*=[[:space:]]*//p' | head -n1)
+          [ -z "$key" ] && key=$(printf '%s\n' "$raw" | tr -d '\r' | grep -v '^[[:space:]]*$' | grep -v '=' | head -n1)
+          key=$(printf '%s' "$key" | tr -d '[:space:]"'"'")
+          echo "::add-mask::$key"
+          export LLM_API_KEY="$key"
           if [ -z "$LLM_API_KEY" ]; then
             echo "::error::Add the API_KEY secret first (Settings → Secrets and variables → Actions)."
             exit 1
           fi
           if [ "$SERIES" = all ]; then list="flat-01 uni-01 office-01"; else list="$SERIES"; fi
+          # Budget: at most 5 GLM calls per requested episode, and stop everything on a quota error.
+          export LLM_DAILY_LIMIT=$(( $(echo $list | wc -w) * COUNT * 5 ))
+          export LLM_USAGE_FILE="$RUNNER_TEMP/llm-usage.json"
+          echo "GLM call budget for this run: $LLM_DAILY_LIMIT"
+          quota=0
           made=0
           for s in $list; do
             for i in $(seq 1 "$COUNT"); do
               n=$(node scripts/next-episode.js "$s")
               if [ -z "$n" ]; then echo "$s: all planned episodes exist"; break; fi
-              if node scripts/generate.js "$s" "$n"; then made=$((made+1)); else echo "::warning::$s episode $n failed, skipping"; break; fi
+              if node scripts/generate.js "$s" "$n" 2>&1 | tee "$RUNNER_TEMP/out.txt"; test "${PIPESTATUS[0]}" = 0; then
+                made=$((made+1))
+              else
+                failed=1
+                echo "::warning::$s episode $n failed, skipping"
+                if grep -qE 'HTTP 429|daily AI limit|quota' "$RUNNER_TEMP/out.txt"; then quota=1; fi
+                break
+              fi
             done
+            if [ "$quota" = 1 ]; then echo "::error::GLM usage limit reached; stopping. Try again after it resets."; break; fi
           done
           echo "made=$made" >> "$GITHUB_ENV"
+          node scripts/coverage.js >> "$GITHUB_STEP_SUMMARY" || true
+          if [ "$made" = 0 ] && [ "${failed:-0}" = 1 ]; then
+            echo "::error::No episode was written. See the message above."
+            exit 1
+          fi
       - name: Check
         if: env.made != '0'
         run: npm test

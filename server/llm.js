@@ -1,5 +1,7 @@
 'use strict';
 
+const fs = require('fs');
+const path = require('path');
 const config = require('./config');
 
 class LlmError extends Error {}
@@ -37,6 +39,46 @@ function extractJson(text) {
 // when the provider rejects it.
 // `messages` (optional): earlier turns [{role: 'user'|'assistant', content}],
 // placed between the system prompt and the new user message.
+// ---------- usage budget ----------
+// Every request counts toward LLM_DAILY_LIMIT (stored in data/private, git-ignored).
+// After a quota/rate-limit answer (HTTP 429) we stop calling for the rest of the process.
+let quotaHit = null;
+const today = () => new Date().toISOString().slice(0, 10);
+
+function readUsage() {
+  try {
+    const u = JSON.parse(fs.readFileSync(config.llm.usageFile, 'utf8'));
+    return u && u.date === today() ? u : { date: today(), calls: 0 };
+  } catch {
+    return { date: today(), calls: 0 };
+  }
+}
+
+function spendOneCall() {
+  if (quotaHit) throw new LlmError(`AI provider quota reached earlier (${quotaHit}); not calling again until restart`);
+  const usage = readUsage();
+  if (memoryDate === usage.date) usage.calls = Math.max(usage.calls, memoryCalls);
+  const limit = config.llm.dailyLimit;
+  if (limit > 0 && usage.calls >= limit) {
+    throw new LlmError(`daily AI limit reached (${usage.calls}/${limit} calls today; LLM_DAILY_LIMIT). Resets tomorrow.`);
+  }
+  usage.calls += 1;
+  try {
+    fs.mkdirSync(path.dirname(config.llm.usageFile), { recursive: true });
+    fs.writeFileSync(config.llm.usageFile, JSON.stringify(usage));
+  } catch {
+    // Read-only disk: the in-process count below still applies.
+  }
+  memoryCalls = usage.calls;
+  memoryDate = usage.date;
+}
+let memoryCalls = 0;
+let memoryDate = '';
+
+function llmUsage() {
+  return { date: today(), calls: Math.max(readUsage().calls, memoryCalls), limit: config.llm.dailyLimit, quotaHit };
+}
+
 async function chatJson({ system, user, temperature, messages: history = [] } = {}) {
   if (!config.llmConfigured) {
     throw new LlmError('LLM not configured (demo mode)');
@@ -61,6 +103,7 @@ async function chatJson({ system, user, temperature, messages: history = [] } = 
   };
 
   async function attempt(useJsonMode) {
+    spendOneCall();
     const body = { ...bodyBase };
     if (useJsonMode) body.response_format = { type: 'json_object' };
     let res;
@@ -79,6 +122,7 @@ async function chatJson({ system, user, temperature, messages: history = [] } = 
     }
     if (!res.ok) {
       const errText = await res.text().catch(() => '');
+      if (res.status === 429) quotaHit = `HTTP 429: ${errText.slice(0, 120)}`;
       const e = new LlmError(`LLM HTTP ${res.status}: ${errText.slice(0, 300)}`);
       e.status = res.status;
       throw e;
@@ -115,4 +159,4 @@ async function chatJson({ system, user, temperature, messages: history = [] } = 
   return JSON.parse(extractJson(content));
 }
 
-module.exports = { chatJson, extractJson, LlmError };
+module.exports = { chatJson, extractJson, LlmError, llmUsage };
