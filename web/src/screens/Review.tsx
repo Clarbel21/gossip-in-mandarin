@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { LearnerState } from '../types'
 import { dueToday, gradeExpression } from '../state/learner'
+import { TrophyIcon } from '../components/Icons'
 
 interface Entry { id: string; term: string; pinyin: string; meaningEn: string; meaningZh: string; example: string }
 interface Props { bank: Entry[]; learner: LearnerState; onGrade(grade: 0 | 1 | 2 | 3, id: string): void }
@@ -15,7 +16,7 @@ export function Review({ bank, learner, onGrade }: Props) {
     return (
       <div className="screen center">
         <h1 className="screen-title">今日复盘</h1>
-        <div className="done-big">🎉</div>
+        <TrophyIcon size={96} />
         <p className="screen-sub">今天没有要复习的表达。去听下一期，学点新的。</p>
       </div>
     )
@@ -24,13 +25,14 @@ export function Review({ bank, learner, onGrade }: Props) {
   return (
     <div className="screen center">
       <h1 className="screen-title">今日复盘</h1>
-      <p className="screen-sub">{queue.length - i} 张卡片</p>
-      <div className="srs-card">
+      <p className="screen-sub">还剩 <span className="review-count">{queue.length - i}</span> 张</p>
+      <div className="progress" style={{ width: '100%' }} aria-hidden="true"><span style={{ width: `${(i / queue.length) * 100}%` }} /></div>
+      <div className="review-card">
         {!revealed ? (
           <>
             <div className="srs-term">{card.term}</div>
             <div className="srs-pinyin">{card.pinyin}</div>
-            <button className="primary" onClick={() => setRevealed(true)}>想起来了？看意思 →</button>
+            <button className="primary" onClick={() => setRevealed(true)}>看答案</button>
           </>
         ) : (
           <>
