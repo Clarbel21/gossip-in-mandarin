@@ -8,7 +8,7 @@ Pulled / authored: **2026-11-29**.
 |---|---|
 | `grammar.json` | 71 grammar points (levels 4–7), each with an id, Chinese/English name, level, a Chinese Grammar Wiki link and our own short Chinese summary. |
 | `topics.json` | 41 conversation topics/tasks (3 each at levels 1–3, 8 each at levels 4–7). Each has a situation and a concrete speaking task in Chinese plus an English task gloss. |
-| `spoken.json` | 210 spoken expressions, **levels 5–7 only** (105 / 63 / 42 ≈ 50% / 30% / 20%). Each is an Expression object per `docs/contracts.md` §5 on PR #4: `id`, `term`, `pinyin`, `meaningEn`, `meaningZh`, `register`, `usageNote`, `example`, `exampleEn`, `level`. IDs use toneless pinyin syllables joined by hyphens, so they match the expression IDs in the sample episodes. |
+| `spoken.json` | 282 spoken expressions, **levels 5–7 only** (113 / 127 / 42). The first 210 (105 / 63 / 42) are from T0.3; 72 more (8 at L5, 64 at L6) were added by Claude on 2026-12-01 (T0.7) for the "between HSK 5 and 6" level, all original examples. Single words already in `hsk30.json` were left out on purpose: the grader treats level ≥ 6 spoken entries as multi-word expressions. Each is an Expression object per `docs/contracts.md` §5 on PR #4: `id`, `term`, `pinyin`, `meaningEn`, `meaningZh`, `register`, `usageNote`, `example`, `exampleEn`, `level`. IDs use toneless pinyin syllables joined by hyphens, so they match the expression IDs in the sample episodes. |
 
 ## Inputs and licences
 
