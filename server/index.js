@@ -4,6 +4,7 @@ const express = require('express');
 const path = require('path');
 const config = require('./config');
 const levelsRoutes = require('./routes/levels');
+const learnerRoutes = require('./routes/learner');
 const healthRoutes = require('./routes/health');
 const storiesRoutes = require('./routes/stories');
 const chatRoutes = require('./routes/chat');
@@ -15,6 +16,7 @@ const missionsRoutes = require('./routes/missions');
 function createApp() {
   const app = express();
   app.use(express.json({ limit: '256kb' }));
+  app.use(learnerRoutes);
   app.use(express.static(path.join(__dirname, '..', 'public')));
   app.use(levelsRoutes);
 
@@ -30,6 +32,9 @@ function createApp() {
 }
 
 if (require.main === module) {
+  if (config.learnerSync.passphrase && config.learnerSync.passphrase.length < 12) {
+    console.warn('Learner sync passphrase is shorter than 12 characters.');
+  }
   const app = createApp();
   app.listen(config.port, () => {
     console.log(`🍉 吃瓜学中文 listening on http://127.0.0.1:${config.port}`);
