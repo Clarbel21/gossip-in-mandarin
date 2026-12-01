@@ -225,22 +225,22 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T0.6 | Codex | done | #3 | grader + challengeShare; all 4 HSK 5 episodes pass the gate |
 | T1.1 | Claude | done | #8 | 3-step pipeline + 4 HSK-5 sample episodes; real-LLM run pending (Clarine's key) |
 | T1.2 | Claude | done | #4 | 3 series bibles; also moved prompts to prompts/, added AGENTS.md |
-| T1.3 | Zcode | todo | | |
-| T1.4 | Codex | done | #17 | scripts/generate.js (3 tries on the gate, feedback to the writer) + GET /api/episodes |
+| T1.3 | Zcode | done | #29 | 9 episodes across 3 series; Claude fixed dialect voice/words and 3 gate misses before merge |
+| T1.4 | Codex | done | #17, #33 | scripts/generate.js + GET /api/episodes; POST /api/episodes/next personalised from synced learner state |
 | T1.5 | Codex | done | #11 | server/srs/index.mjs; follow-up in T2.2: speech use should count ≥ a "good" review |
 | T1.6 | Zcode | done | #12 | web/ (Vite + React + TS): feed, player, expressions, mission (typed), review, profile |
-| T1.7 | Claude | done | (this PR) | all 6 screens restyled, CharacterAvatar (9 characters × 4 moods), bundled fonts, no emoji |
+| T1.7 | Claude | done | #36 | all 6 screens restyled, CharacterAvatar (9 characters × 4 moods), bundled fonts, no emoji |
 | T1.8 | Clarine | todo | | character art, see docs/design/characters.md |
 | T2.1 | Claude | done | #10 | mission partner; real-LLM transcripts pending |
 | T2.2 | Codex | done | #14, #22 | usageDetect (general V–O rule, 没沉住气 counts) + /api/missions + speech use = "good" review |
 | T2.3 | Zcode | done | #18, #25 | mic-first mission screen on the real /api/missions; polish pending (checklist spacing, textarea style) |
-| T2.4 | Codex | optional | | |
+| T2.4 | Codex | done | #34 | optional server STT fallback (off unless STT key set); button fitted into new Mission design |
 | T3.1 | Claude | done | #24 | docs/levels.md rules + test vectors, 3 placement clips, schema |
 | T3.2 | Codex | done | #28 | server/levels (placement, readiness, stretch, support), /api/placement (answers hidden) + /api/progress; idiom-aware grader |
 | T3.3 | Zcode | todo | | |
-| T3.4 | WorkBuddy | todo | | |
+| T3.4 | WorkBuddy | done | #35 | weekly report script |
 | T4.1 | Codex | done | #23 | SQLite sync + passphrase; SQLite is optional, the app runs without it |
-| T4.2 | Zcode | todo | | |
+| T4.2 | Zcode | in-progress | #37 | Claude added GitHub Pages static build (canned mission partner); PWA still todo |
 | T4.3 | Claude | todo | | |
 
 Status values: `todo` · `in-progress` · `review` · `done` · `blocked`
