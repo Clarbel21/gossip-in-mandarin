@@ -239,3 +239,33 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .mission-done p { margin: 0; color: var(--muted); font-size: 14px; }
 
 @media (prefers-reduced-motion: reduce) { .wave.live span { animation: none; } * { transition: none !important; } }
+
+/* Progress screen (T3.3) */
+.progress-screen { gap: 14px; }
+.progress-head { display: flex; align-items: center; gap: 10px; }
+.progress-head .screen-title { flex: 1; }
+.progress-head .icon-btn { width: 44px; height: 44px; border-radius: 14px; font-size: 26px; line-height: 1; font-weight: 900; color: var(--ink); }
+.stat-num small { font-size: 16px; color: var(--muted); font-weight: 800; }
+.goal.suggestion { background: var(--green-soft); color: var(--green-text); }
+.prog-card { background: #fff; border: 2px solid var(--line); border-radius: 22px; padding: 16px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 4px 0 var(--line); }
+.prog-card .section-title { margin: 0; }
+.progress.tone-sky > span { background: var(--sky); }
+.progress.tone-yellow > span { background: var(--yellow); }
+.progress.tone-coral > span { background: var(--coral); }
+.path-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.path-step { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 6px; border-radius: 16px; background: var(--soft); font-size: 13px; color: var(--muted); font-weight: 800; }
+.path-step b { font-size: 15px; color: var(--ink); }
+.path-step.now { background: var(--sky-soft); outline: 2px solid var(--sky); }
+.path-step.done { background: var(--green-soft); }
+.path-step.done b { color: var(--green-text); }
+.signal-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.signal-list li { display: flex; gap: 10px; align-items: flex-start; }
+.signal-list li > span:last-child { display: flex; flex-direction: column; gap: 2px; }
+.signal-list small { color: var(--muted); font-size: 12px; font-weight: 700; }
+.signal-dot { flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--line); display: inline-flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; color: #fff; }
+.signal-list li.ok .signal-dot { background: var(--green); border-color: var(--green); }
+.cov-row { display: flex; flex-direction: column; gap: 6px; }
+.cov-label { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+.cov-label span { color: var(--muted); font-weight: 800; font-size: 13px; text-align: right; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip small { color: var(--muted); font-weight: 800; }
