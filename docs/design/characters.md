@@ -35,4 +35,4 @@ No portraits. They are only talked about.
 1. **Image AI** (Gemini image, Midjourney, etc.): one character at a time, with the shared style + that row + one expression. Generate the neutral first, then use it as the reference image for the other 3 so the face stays consistent. Note: Google's image models usually need a billed account.
 2. **An illustrator** (Fiverr/Xiaohongshu): send this file plus `mockup-playful.png`. 9 characters × 4 expressions = 36 busts.
 
-Files go in `web/public/characters/<id>/<mood>.png` (`mood` = `neutral | annoyed | shocked | smug`). `<CharacterAvatar>` falls back to the SVG placeholder when a file is missing.
+Files go in `web/src/assets/characters/<id>/<mood>.png` (or `.webp`; `mood` = `neutral | annoyed | shocked | smug`). `<CharacterAvatar>` picks them up at build time and falls back to the SVG placeholder when a file is missing. If only `neutral` exists, it's used for every mood.

@@ -10,6 +10,7 @@ import { Review } from './screens/Review'
 import { Profile } from './screens/Profile'
 import { ProgressSync } from './screens/ProgressSync'
 import { useLearnerSync } from './state/learnerSync'
+import { TabBook, TabFeed, TabMe, TabReview } from './components/Icons'
 
 type Tab = 'feed' | 'player' | 'mission' | 'expr' | 'review' | 'profile'
 
@@ -46,7 +47,7 @@ export default function App() {
   return (
     <div className="app">
       <main className="app-main">
-        {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} />}
+        {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} />}
         {tab === 'player' && openEp && (
           <Player episode={openEp} onBack={() => setTab('feed')} onFinished={finishedListening} />
         )}
@@ -74,17 +75,21 @@ export default function App() {
         )}
       </main>
 
-      <nav className="tabbar">
+      <nav className="tabbar" aria-label="主导航">
         {([
-          ['feed', '🎙 追更'],
-          ['expr', '📒 表达本'],
-          ['review', '🔁 复盘'],
-          ['profile', '🙂 我的'],
-        ] as [Tab, string][]).map(([t, label]) => (
-          <button key={t} className={`tab${tab === t ? ' on' : ''}`} onClick={() => { if (t !== 'player' && t !== 'mission') setOpenEp(null); setTab(t) }}>
-            {label}
-          </button>
-        ))}
+          ['feed', '追剧', TabFeed],
+          ['expr', '表达本', TabBook],
+          ['review', '复盘', TabReview],
+          ['profile', '我的', TabMe],
+        ] as const).map(([t, label, Icon]) => {
+          const on = tab === t || (t === 'feed' && (tab === 'player' || tab === 'mission'))
+          return (
+            <button key={t} className={`tab${on ? ' on' : ''}`} aria-current={on ? 'page' : undefined}
+              onClick={() => { if (t !== 'expr') setOpenEp(null); setTab(t) }}>
+              <Icon on={on} />{label}
+            </button>
+          )
+        })}
       </nav>
     </div>
   )

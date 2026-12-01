@@ -1,4 +1,5 @@
 import { LearnerState } from '../types'
+import { MicIcon, SpeakerIcon } from '../components/Icons'
 
 interface Entry {
   id: string; term: string; pinyin: string; meaningEn: string
@@ -21,10 +22,12 @@ export function Expressions({ bank, learner, speak, openEp, onMission, missionDo
       <p className="screen-sub">{Object.keys(learner.expressions).length} 个表达 · {Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)} 次说出口</p>
 
       {hasOpen && (
-        <button className="continue-card" onClick={onMission}>
-          <span className="continue-label">开口任务</span>
-          <span className="continue-title">{missionDone ? '这期的任务已提交 ✓ — 再说一遍也行' : '用新表达，说说你的看法'}</span>
-          <span className="continue-cta">→ 去完成任务</span>
+        <button className="mission-cta" onClick={onMission}>
+          <span className="tip-icon" style={{ width: 48, height: 48, borderRadius: 16, background: '#FF6B6B', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}><MicIcon size={26} /></span>
+          <span style={{ flex: 1 }}>
+            <b className="zh">{missionDone ? '这期任务完成了，再聊一次？' : '开口任务'}</b>
+            <span>用新表达，跟角色聊聊你的看法</span>
+          </span>
         </button>
       )}
 
@@ -37,7 +40,7 @@ export function Expressions({ bank, learner, speak, openEp, onMission, missionDo
               <b className="expr-term">{e.term}</b>
               <span className="expr-pinyin">{e.pinyin}</span>
               {c && <span className={`expr-badge${c.usedInSpeech ? ' used' : ''}`}>
-                {c.usedInSpeech ? `说过 ${c.usedInSpeech}次` : '还没说过'}
+                {c.usedInSpeech ? `说过 ${c.usedInSpeech} 次` : '还没说过'}
               </span>}
             </div>
             <div className="expr-en">{e.meaningEn}</div>
@@ -45,7 +48,7 @@ export function Expressions({ bank, learner, speak, openEp, onMission, missionDo
             {e.usageNote && <div className="expr-note">{e.usageNote}</div>}
             <div className="expr-example">
               <span>{e.example}</span>
-              <button className="mini-speak" onClick={() => speak(e.example)} title="朗读例句">🔊</button>
+              <button className="mini-speak" onClick={() => speak(e.example)} aria-label="朗读例句"><SpeakerIcon /></button>
             </div>
             {c && <div className="expr-srs">复习 {c.reviews} 次 · {c.lapses ? `忘过 ${c.lapses} 次 · ` : ''}下次 {c.due}</div>}
           </article>
