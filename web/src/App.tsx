@@ -8,6 +8,7 @@ import { Expressions } from './screens/Expressions'
 import { Mission } from './screens/Mission'
 import { Review } from './screens/Review'
 import { Profile } from './screens/Profile'
+import { Progress } from './screens/Progress'
 import { ProgressSync } from './screens/ProgressSync'
 import { useLearnerSync } from './state/learnerSync'
 import { TabBook, TabFeed, TabMe, TabReview } from './components/Icons'
@@ -70,6 +71,7 @@ export default function App() {
               bankSize={Object.keys(learner.expressions).length}
               usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
             />
+            <Progress learner={learner} />
             <ProgressSync sync={progressSync} />
           </>
         )}
