@@ -50,6 +50,7 @@ async function chatJson({ system, user, temperature, messages: history = [] } = 
     { role: 'user', content: user },
   ];
   const bodyBase = {
+    ...(config.llm.extraBody || {}),
     model: config.llm.model,
     messages,
     temperature: temperature ?? config.llm.temperature,
@@ -73,7 +74,7 @@ async function chatJson({ system, user, temperature, messages: history = [] } = 
     } catch (err) {
       // Node's fetch only says "fetch failed"; the useful part is err.cause.
       const cause = err && err.cause ? err.cause.code || err.cause.message : '';
-      const why = err && err.name === 'TimeoutError' ? `timed out after ${config.llm.timeoutMs} ms` : cause || (err && err.message);
+      const why = err && (err.name === 'TimeoutError' || err.name === 'AbortError') ? `no full answer within ${config.llm.timeoutMs} ms; raise LLM_TIMEOUT_MS or turn off thinking mode via LLM_EXTRA_BODY` : cause || (err && err.message);
       throw new LlmError(`could not reach ${new URL(url).host} (${why}). Check LLM_BASE_URL, your internet/VPN/proxy, or try another provider.`);
     }
     if (!res.ok) {
@@ -82,7 +83,15 @@ async function chatJson({ system, user, temperature, messages: history = [] } = 
       e.status = res.status;
       throw e;
     }
-    const data = await res.json();
+    let data;
+    try {
+      data = await res.json();
+    } catch (err) {
+      if (err && (err.name === 'TimeoutError' || err.name === 'AbortError')) {
+        throw new LlmError(`the model took longer than ${config.llm.timeoutMs} ms. Raise LLM_TIMEOUT_MS, or turn off the model's thinking mode (see LLM_EXTRA_BODY in .env.example).`);
+      }
+      throw err;
+    }
     const content = data && data.choices && data.choices[0] && data.choices[0].message
       ? data.choices[0].message.content
       : null;
