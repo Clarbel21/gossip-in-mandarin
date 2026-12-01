@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-003",
+  "seriesId": "flat-01",
+  "episode": 3,
+  "level": 5,
+  "title": "阿豪又来了",
+  "teaser": "阿豪一周来五天，澡一洗半小时，这回大雨忍不了了。",
+  "teaserEn": "A-Hao stays over five days a week and takes half-hour showers — and Dayu has had enough.",
+  "previously": "上周大雨的酸奶被喝掉，三人因为冰箱里的纸条闹得不愉快，大雨还在纠结要不要当面挑明。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，十一点半了，那水声还没停。我刚才敲门，人家跟没听见一样。",
+      "en": "I'm telling you, it's 11:30 and the water's still running. I knocked and he acted like he couldn't hear me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "半个多小时了，这是洗澡呢还是把家搬浴室里了？",
+      "en": "Over half an hour. Is he showering or moving into the bathroom?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我刚算了下，这周他来了五天。五天。",
+      "en": "Um... I just counted — he stayed over five days this week. Five.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "五天？那水电费他交过一回吗？",
+      "en": "Five days? And has he ever paid utilities once?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "好像……没有。",
+      "en": "I think... no.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？这明摆着就是占便宜啊。",
+      "en": "Is that even a question? He's clearly taking advantage.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhan-pian-yi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "回来啦？怎么都坐这儿呢。",
+      "en": "Hey, I'm back. Why's everyone sitting out here?",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "先说好，我今天不吵架啊，就是随便聊聊。",
+      "en": "First let's agree — no fighting tonight, just casual chat.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xian-shuo-hao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "阿豪最近加班到特别晚，回家顺路洗个澡嘛，没别的意思哈。",
+      "en": "A-Hao's been working overtime really late, so he stops by to shower on the way home. No offense meant, okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "顺路？他家在城东，咱家在城西，这路是绕着地球走的吧？",
+      "en": "On the way? His place is east, ours is west. What kind of route is that, around the globe?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，可能是我想多了，但八成他也觉得这儿挺方便的……",
+      "en": "I mean, maybe I'm overthinking, but he probably finds it pretty convenient here too...",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ba-cheng"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……算了，你们懂的。",
+      "en": "Or maybe... never mind, you know what I mean.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "说白了，问题是他也来得太勤了，比咱仨谁都勤。",
+      "en": "Honestly, the thing is he comes over way too often — more than any of us three.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wen-ti-shi",
+        "expr:shuo-bai-le"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "说句不好听的，这跟多了一个室友有什么区别？",
+      "en": "To put it bluntly — how is this any different from having a fourth roommate?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-ju-bu-hao-ting-de"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "打住，别的不说，他这周真的只是加班才过来的。",
+      "en": "Stop right there — putting everything else aside, he only came over this week because of overtime.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-zhu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "加班能加出五天过夜？",
+      "en": "Overtime that produces five nights here?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说，你们继续。",
+      "en": "I was just saying, casually. Carry on.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我说句公道话行吗？",
+      "en": "Um... can I say something fair here?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "说到底，大家不舒服的不是钱，是没人提前打个招呼。",
+      "en": "At the end of the day, what bothers everyone isn't the money — it's that nobody gave a heads-up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-dao-di"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "……说不定，你说得有点道理。",
+      "en": "...Maybe you've got a point.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-bu-ding"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "其实我也是看群里张叔抱怨噪音才有点烦的，你们懂的。",
+      "en": "Actually it was Uncle Zhang complaining about noise in the group chat that got to me, you know.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "你看，窗户纸一捅就破。这事儿不能惯着。",
+      "en": "See? It only took a little push. We can't let this slide.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "再憋着犯不着，憋出病来还得自己花钱看病。",
+      "en": "No point bottling it up — you'll just pay for the doctor later.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-bu-zhao"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我宣布，下个月水电费，按四个人算。整明白了没？",
+      "en": "I hereby announce: next month's utilities get split four ways. Are we clear?",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "完了，群里还有刘阿姨呢，她最爱发语音……这事儿八成要传遍两个小区。",
+      "en": "Oh no, Auntie Liu's in the group chat, and she loves voice messages... this is going to spread across both neighborhoods.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ba-cheng"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……我先去楼下躲一会儿？",
+      "en": "Maybe... I'll go hide downstairs for a bit?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "等下，先让我给阿豪发条温馨提示……",
+      "en": "Wait, let me send A-Hao a little friendly reminder first...",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "行了行了，你们说，要换成你室友这么干，你站谁？",
+      "en": "Alright, tell me — if your roommate did this, whose side would you take?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhan-pian-yi",
+      "term": "占便宜",
+      "pinyin": "zhàn pián yi",
+      "meaningEn": "to take advantage (of someone); get an unfair benefit",
+      "register": "spoken",
+      "example": "团购群里有人天天白嫖优惠券，真是占便宜没够。",
+      "exampleEn": "Someone in the group-buy chat always grabs the free coupons — they just love taking advantage.",
+      "meaningZh": "获取不该得的好处，让别人吃亏",
+      "usageNote": "Very common in everyday complaints. Casual and slightly accusatory but not rude; usually aimed at small unfairnesses.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-dao-di",
+      "term": "说到底",
+      "pinyin": "shuō dào dǐ",
+      "meaningEn": "at the end of the day; when you get right down to it",
+      "register": "spoken",
+      "example": "说到底，他不肯搬家就是舍不得老邻居。",
+      "exampleEn": "At the end of the day, he won't move just because he can't let go of his old neighbors.",
+      "meaningZh": "把话说到底，指出最根本的原因",
+      "usageNote": "Used to sum up the real core of an issue after going back and forth. Neutral tone, very common in conversation.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-ju-bu-hao-ting-de",
+      "term": "说句不好听的",
+      "pinyin": "shuō jù bù hǎo tīng de",
+      "meaningEn": "to put it bluntly (warning before saying something harsh)",
+      "register": "spoken",
+      "example": "说句不好听的，你这么帮他，他就是觉得理所当然。",
+      "exampleEn": "To put it bluntly, the more you help him, the more he takes it for granted.",
+      "meaningZh": "提前打招呼：接下来要说重话了",
+      "usageNote": "A softener before criticism, so it doesn't sound too rude. Shows the speaker knows the words are harsh but feels they must be said.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-zhu",
+      "term": "打住",
+      "pinyin": "dǎ zhù",
+      "meaningEn": "stop right there; hold it",
+      "register": "spoken",
+      "example": "打住，别提上次的火锅了，我一想起来就难受。",
+      "exampleEn": "Stop right there — don't bring up that hotpot last time, it makes me cringe.",
+      "meaningZh": "让对方停下正在说的话",
+      "usageNote": "Used to interrupt someone before they say more. Firm but not offensive; often followed by 别的不说 or a counterpoint.",
+      "level": 5
+    },
+    {
+      "id": "expr:xian-shuo-hao",
+      "term": "先说好",
+      "pinyin": "xiān shuō hǎo",
+      "meaningEn": "let's agree in advance; just so we're clear first",
+      "register": "spoken",
+      "example": "先说好，借我车可以，加油得你自己加。",
+      "exampleEn": "Let's be clear first — you can borrow my car, but you fill the tank yourself.",
+      "meaningZh": "提前把条件或底线说清楚",
+      "usageNote": "Sets a rule or expectation before a talk or activity. Friendly and practical; common between friends and roommates.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-bu-zhao",
+      "term": "犯不着",
+      "pinyin": "fàn bu zháo",
+      "meaningEn": "not worth it; no need to (do something)",
+      "register": "spoken",
+      "example": "他就一句玩笑话，你犯不着记这么久。",
+      "exampleEn": "It was just a joke — no need to hold onto it this long.",
+      "meaningZh": "不值得、没必要做某事",
+      "usageNote": "Colloquial and a bit dismissive. Often used to talk someone out of overreacting, like 犯不着生气.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-bu-ding",
+      "term": "说不定",
+      "pinyin": "shuō bu dìng",
+      "meaningEn": "maybe; quite possibly",
+      "register": "spoken",
+      "example": "他没回消息，说不定手机又没电了。",
+      "exampleEn": "He hasn't replied — maybe his phone died again.",
+      "meaningZh": "有可能，不确定的推测",
+      "usageNote": "Extremely common way to express an uncertain guess. Light, casual tone, no risk of offense.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:wen-ti-shi",
+    "expr:shuo-bai-le",
+    "expr:ba-cheng"
+  ],
+  "mission": {
+    "question": "你觉得男朋友老来过夜，该不该按四个人分水电费？要是你的室友这么提，你站大雨还是站阿晴？",
+    "questionEn": "Should utilities be split four ways when a boyfriend stays over five nights a week? Are you on Dayu's side or A-Qing's?",
+    "mustUse": [
+      "expr:zhan-pian-yi",
+      "expr:shuo-dao-di"
+    ],
+    "starter": "我觉得吧，说到底……",
+    "partnerRole": "xiaozhou"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T03:59:59.403Z",
+  "grading": {
+    "knownCoverage": 0.9130434782608695,
+    "challengeShare": 0.08695652173913043,
+    "coverageByLevel": {
+      "1": 0.6579710144927536,
+      "2": 0.7855072463768116,
+      "3": 0.8608695652173913,
+      "4": 0.8898550724637682,
+      "5": 0.9130434782608695,
+      "6": 0.9304347826086956,
+      "7": 0.9710144927536232
+    },
+    "aboveLevel": [
+      "浴室",
+      "算了",
+      "啦",
+      "聊",
+      "顺路",
+      "嘛",
+      "要不",
+      "公道",
+      "噪音",
+      "捅",
+      "惯",
+      "憋",
+      "小区",
+      "温馨",
+      "换成"
+    ],
+    "gradedAt": "2026-12-01T04:16:47.564Z"
+  }
+}

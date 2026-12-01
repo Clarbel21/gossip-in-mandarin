@@ -11,7 +11,7 @@ export function useServerSpeech(onText: (text: string) => void, onError: (messag
   useEffect(() => {
     alive.current = true
     const capability = new AbortController()
-    if (typeof navigator.mediaDevices?.getUserMedia === 'function' &&
+    if (import.meta.env.VITE_STATIC !== '1' && typeof navigator.mediaDevices?.getUserMedia === 'function' &&
         typeof MediaRecorder !== 'undefined') {
       fetch('/api/stt', { signal: capability.signal })
         .then((res) => res.ok ? res.json() : null)

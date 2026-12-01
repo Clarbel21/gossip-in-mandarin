@@ -18,6 +18,7 @@ const passphrase = 'test-only study phrase';
 process.env.LEARNER_SYNC_PASSPHRASE = passphrase;
 process.env.LEARNER_DB_PATH = ':memory:';
 process.env.NODE_ENV = 'test';
+process.env.LLM_API_KEY = '';
 const { createApp } = require('../server');
 
 const card = {
@@ -109,6 +110,13 @@ test(
     assert.deepEqual(await write.json(), { revision: 1, state });
     const synced = await request('state', { cookie: phone });
     assert.deepEqual(await synced.json(), { revision: 1, state });
+  const next = await fetch(`${base.replace('/learner', '')}/episodes/next`, {
+    method: 'POST',
+    headers: { Cookie: phone, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ seriesId: 'office-01' }),
+  });
+  assert.equal(next.status, 200);
+  assert.equal((await next.json()).episode.id, 'office-01-002');
     const stale = await request('state', {
       method: 'PUT',
       cookie: phone,

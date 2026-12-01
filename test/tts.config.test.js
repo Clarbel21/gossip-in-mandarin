@@ -57,7 +57,10 @@ test('LLM_EXTRA_BODY is parsed into config and bad JSON is ignored', () => {
   const load = (val) => {
     const p = require.resolve('../server/config');
     const old = process.env.LLM_EXTRA_BODY;
-    if (val === undefined) delete process.env.LLM_EXTRA_BODY;
+    // Set to '' (never delete) when the case is "unset": a local .env may
+    // legitimately provide LLM_EXTRA_BODY, and loadEnvFile re-applies it for
+    // any var absent from process.env. '' always parses to {} deterministically.
+    if (val === undefined) process.env.LLM_EXTRA_BODY = '';
     else process.env.LLM_EXTRA_BODY = val;
     delete require.cache[p];
     const cfg = require(p);

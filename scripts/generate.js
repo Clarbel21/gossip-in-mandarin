@@ -18,7 +18,7 @@ const {
 
 const MAX_ATTEMPTS = 3;
 
-async function generateEpisode(options, { writer = writeEpisode } = {}) {
+async function generateEpisode(options, { writer = writeEpisode, checkTargets } = {}) {
   let difficultyFeedback;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
     const result = await writer({ ...options, difficultyFeedback });
@@ -26,13 +26,19 @@ async function generateEpisode(options, { writer = writeEpisode } = {}) {
     if (!validation.ok) {
       throw new Error(`Episode failed validation: ${validation.errors.join('; ')}`);
     }
-    if (result.gate.ok === true) return result.episode;
+    if (result.gate.ok === true) {
+      difficultyFeedback = checkTargets?.(result.episode);
+      if (!difficultyFeedback) return result.episode;
+      continue;
+    }
     if (result.gate.ok !== false) {
       throw new Error(`Episode difficulty was not checked: ${result.gate.reason}`);
     }
     difficultyFeedback = result.gate.reason;
   }
-  throw new Error(`Difficulty gate failed after ${MAX_ATTEMPTS} attempts: ${difficultyFeedback}`);
+  throw new Error(
+    `Episode difficulty gate or target selection failed after ${MAX_ATTEMPTS} attempts: ${difficultyFeedback}`,
+  );
 }
 
 async function main([seriesId, nArg, ...extra]) {

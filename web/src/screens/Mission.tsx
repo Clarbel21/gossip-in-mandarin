@@ -5,6 +5,8 @@ import { assignVoices } from '../tts/voices'
 import { startMission, missionTurn } from '../api/mission'
 import { useServerSpeech } from '../api/serverSpeech'
 import type { MissionHistoryItem, MissionStart, MissionTurn } from '../api/mission'
+import { CharacterAvatar } from '../components/CharacterAvatar'
+import { ArrowIcon, BulbIcon, CheckIcon, MicIcon, SpeakerIcon, StopIcon } from '../components/Icons'
 
 interface Props {
   episode: EpisodeV2
@@ -57,6 +59,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
   const [sttSupported, setSttSupported] = useState(true)
   const [micError, setMicError] = useState('')
   const serverSpeech = useServerSpeech(setDraft, setMicError)
+  const [demoSeen, setDemoSeen] = useState(false)
   const recRef = useRef<RecognitionLike | null>(null)
   const finalRef = useRef('')
   const chatEndRef = useRef<HTMLDivElement | null>(null)
@@ -164,6 +167,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
       const turn = await missionTurn({ episode }, history, text)
       setHistory((h) => [...h, { role: 'partner', text: turn.reply }])
       setLastTurn(turn)
+      if (turn.demo) setDemoSeen(true)
       if (turn.done) for (const id of turn.usedSoFar) onTypedUse(id)
     } catch {
       setMicError('对话伙伴掉线了，再发一次？')
@@ -173,74 +177,102 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
   }
 
   const usedCount = (id: string) => learner.expressions[id]?.usedInSpeech ?? 0
-
+  // the count badge should move right after a turn, even before the mission
+  // is done (learner state only writes usedInSpeech on done)
+  const displayCount = (id: string) =>
+    usedCount(id) + (lastTurn && !lastTurn.done && lastTurn.usedSoFar.includes(id) ? 1 : 0)
+  const partnerId = start?.partner.id ?? episode.mission.partnerRole ?? episode.cast[0]?.id ?? ''
+  const userTurns = history.filter((h) => h.role === 'user').length
+  const partnerMood = done ? 'smug' : lastTurn?.notChinese ? 'shocked' : userTurns ? 'smug' : 'neutral'
+  const [opener, ...rest] = history
   return (
     <div className="screen">
-      <h1 className="screen-title">开口任务 · 和{partnerName || '搭档'}聊</h1>
-      <div className="mission-question">
-        <div className="mission-q">{episode.mission.question}</div>
-        <div className="mission-qEn">{episode.mission.questionEn}</div>
+      <div className="mission-head">
+        <h1 className="screen-title zh">开口任务</h1>
+        <span className="pill xp">+20 XP</span>
       </div>
 
-      <div className="mustuse">
-        <div className="mustuse-label">必须说出口：</div>
+      <div className="partner-row">
+        <CharacterAvatar id={partnerId} name={partnerName} mood={partnerMood} size={104} />
+        <div className="bubble-big">
+          {opener?.text ?? episode.mission.question}
+          <span className="mission-qEn">{episode.mission.questionEn}</span>
+        </div>
+      </div>
+
+      <div className="tiles" aria-label="必须说出口的表达">
         {terms.map(({ id, expr }) => (
-          <div key={id} className={`mustuse-row${isHit(id) ? ' hit' : ''}`}>
-            <span className="tick">{isHit(id) ? '✅' : '⬜'}</span>
-            <b>{expr.term}</b>
-            <span className="mustuse-pinyin">{expr.pinyin}</span>
-            <span className="mustuse-meaning">{expr.meaningEn}</span>
-            {learner.expressions[id] && <span className="mustuse-count">已说 {usedCount(id)} 次</span>}
+          <div key={id} className={`tile${isHit(id) ? ' hit' : ''}`}>
+            <span className="ring">{isHit(id) && <CheckIcon />}</span>
+            <span>
+              <b>{expr.term}</b>
+              <small>{expr.pinyin}</small>
+              <small>说过 {displayCount(id)} 次</small>
+            </span>
           </div>
         ))}
       </div>
 
+      {demoSeen && (
+        <div className="demo-strip">
+          {import.meta.env.VITE_STATIC === '1'
+            ? '网页版：表达检查是真的，但角色的回复是练习用的固定内容。想和 AI 真聊天，在电脑上运行完整版。'
+            : <>演示模式：服务器还没配 AI 密钥，角色的回复是占位内容。在 <code>.env</code> 里配好密钥后就是真对话。</>}
+        </div>
+      )}
+
       <div className="mission-chat">
-        {history.map((h, i) =>
-          h.role === 'partner' ? (
-            <div key={i} className="bubble partner">
-              <div className="bubble-name">{partnerName}</div>
+        {rest.map((h, k) => {
+          const idx = k + 1
+          return h.role === 'partner' ? (
+            <div key={idx} className="bubble partner">
               <div>{h.text}</div>
-              <button className="bubble-replay" onClick={() => speakPartner(h.text)}>🔊 再听一遍</button>
+              <button className="bubble-replay" onClick={() => speakPartner(h.text)}><SpeakerIcon size={14} />再听一遍</button>
             </div>
           ) : (
-            <div key={i} className="bubble user">
-              <div>{h.text}</div>
-              {lastTurn && i === history.length - 2 && lastTurn.upgrade && (
+            <div key={idx} style={{ display: 'contents' }}>
+              <div className="bubble user">{h.text}</div>
+              {lastTurn && idx === history.length - 2 && lastTurn.upgrade && (
                 <div className="upgrade-card">
-                  💡 <b>母语者会说：</b>
-                  <span className="heard">{lastTurn.upgrade.heard}</span>→ <b>{lastTurn.upgrade.better}</b>
-                  <div className="upgrade-why">{lastTurn.upgrade.why}</div>
+                  <span className="tip-icon"><ArrowIcon color="#FFFFFF" /></span>
+                  <span>
+                    <span className="heard">{lastTurn.upgrade.heard}</span> → <span className="better">{lastTurn.upgrade.better}</span>
+                    <div className="upgrade-why">更地道！{lastTurn.upgrade.why}</div>
+                  </span>
                 </div>
               )}
             </div>
           )
-        )}
-        {thinking && <div className="thinking">{partnerName || '搭档'}正在输入…</div>}
+        })}
+        {thinking && <div className="thinking">{partnerName || '对方'}正在输入…</div>}
         <div ref={chatEndRef} />
       </div>
 
-      {lastTurn?.notChinese && <span className="notzh-tag">😅 用中文再说一遍 — 我在听</span>}
-      {lastTurn?.nudge && !done && <div className="nudge">小抄 · {lastTurn.nudge}</div>}
-      {micError && <div className="stt-note">{micError}</div>}
+      {lastTurn?.notChinese && <span className="notzh-tag">用中文再说一遍吧，我在听</span>}
+      {lastTurn?.nudge && !done && <div className="nudge"><BulbIcon color="#E8A21C" />{lastTurn.nudge}</div>}
+      {micError && <p className="stt-note" role="alert">{micError}</p>}
 
       {!done ? (
-        <>
-          <div className="mic-row">
-            <button
-              className={`mic-btn${listening ? ' rec' : ''}`}
-              onClick={toggleMic}
-              disabled={serverSpeech.phase !== 'idle'}
-              title={listening ? '结束这句' : '按住说话（点击开始/结束）'}
-            >
-              {listening ? '⏹' : '🎤'}
-            </button>
+        <div className="speak-zone">
+          <div className={`wave${listening ? ' live' : ''}`} aria-hidden="true">
+            {[12, 22, 34, 20, 40, 26, 14, 30, 10].map((h, k) => <span key={k} style={{ height: h }} />)}
+          </div>
+          <button className={`mic-btn${listening ? ' rec' : ''}`} onClick={toggleMic} disabled={serverSpeech.phase !== 'idle'} aria-label={listening ? '结束这句' : '开始说话'}>
+            {listening ? <StopIcon size={34} /> : <MicIcon size={40} />}
+          </button>
+          <span className="mic-hint zh">
+            {listening ? '在听……说完再点一下' : `点一下开始说${terms.find(({ id }) => !isHit(id)) ? ` · 用上「${terms.find(({ id }) => !isHit(id))?.expr.term}」` : ''}`}
+          </span>
+          {!sttSupported && <p className="mission-note">这个浏览器不支持语音输入，直接打字也可以。</p>}
+          <div className="type-row">
+            <label htmlFor="mission-input" style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>打字回答</label>
             <textarea
+              id="mission-input"
               className="mission-input"
               value={draft}
-              rows={2}
+              rows={1}
               onChange={(e) => setDraft(e.target.value)}
-              placeholder={listening ? '在听……说吧 🎤' : starterUsed ? '接着说你的看法……' : episode.mission.starter}
+              placeholder={starterUsed ? '或者打字回答……' : episode.mission.starter}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
                   e.preventDefault()
@@ -248,35 +280,32 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
                 }
               }}
             />
+            <button className="send-btn" onClick={() => send()} disabled={thinking || !draft.trim() || serverSpeech.phase !== 'idle'}>发送</button>
           </div>
-          {!sttSupported && <p className="mission-note">此浏览器不支持语音输入，直接打字就行。</p>}
           {serverSpeech.available && (
             <>
-              <button className="stop-btn" type="button" disabled={listening || thinking ||
+              <button className="btn white" type="button" disabled={listening || thinking ||
                 serverSpeech.phase === 'starting' || serverSpeech.phase === 'uploading'} onClick={() => {
                   setMicError('')
                   window.speechSynthesis?.cancel()
                   void serverSpeech.toggle()
                 }}>
                 {serverSpeech.phase === 'recording' ? '停止并识别' : serverSpeech.phase === 'uploading'
-                  ? '服务器识别中…' : serverSpeech.phase === 'starting' ? '正在开启麦克风…' : '🎙 备用语音识别'}
+                  ? '识别中…' : serverSpeech.phase === 'starting' ? '正在开麦克风…' : '听不清？换个识别方式'}
               </button>
-              <p className="mission-note">备用识别会将录音发送给配置的语音服务。识别后可修改文字再发送。</p>
+              <p className="mission-note">这个方式会把录音发给你配置的语音服务，识别完可以先改再发。</p>
             </>
           )}
-          <button className="primary" onClick={() => send()} disabled={thinking || !draft.trim() || serverSpeech.phase !== 'idle'}>
-            {thinking ? '对方在回复…' : '说完了 → 发送'}
-          </button>
-          {!starterUsed && <p className="mission-note">第一句可以拿开场白改一改 — 或者直接🎤说。</p>}
-        </>
+        </div>
       ) : (
         <div className="mission-done">
-          <b>这局聊完了 🍉</b>
-          <p>
-            用上 {lastTurn?.usedSoFar.length ?? 0}/{mustUse.length} 个表达：
-            {terms.filter(({ id }) => saidSoFar.has(id)).map(({ expr }) => expr.term).join('、') || '（还没有）'}
+          <CharacterAvatar id={partnerId} name={partnerName} mood="smug" size={88} />
+          <h2 className="zh">聊得不错！</h2>
+          <p className="zh">
+            用上了 {lastTurn?.usedSoFar.length ?? 0}/{mustUse.length} 个表达
+            {terms.filter(({ id }) => saidSoFar.has(id)).length ? `：${terms.filter(({ id }) => saidSoFar.has(id)).map(({ expr }) => expr.term).join('、')}` : ''}
           </p>
-          <button className="primary" onClick={onDone}>记进度 → 回表达本</button>
+          <button className="btn green block" onClick={onDone}>记进度</button>
         </div>
       )}
     </div>
