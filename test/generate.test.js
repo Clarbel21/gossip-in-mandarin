@@ -8,29 +8,29 @@ const { generateEpisode } = require('../scripts/generate');
 const { checkGate } = require('../server/agents/episodeWriter');
 const episode = require('../content/episodes/office-01/001.json');
 
-test('retries both sides of the gate and feeds each failure into the next write', async () => {
-  const reports = [0.069, 0.131, 0.07];
-  const feedback = [];
-  const writer = async ({ difficultyFeedback }) => {
-    feedback.push(difficultyFeedback);
-    const share = reports.shift();
-    return { episode, gate: checkGate(5, { challengeShare: share }) };
+test('retries once with the gate feedback and reuses the plan (no new showrunner call)', async () => {
+  const reports = [0.069, 0.07];
+  const seen = [];
+  const writer = async ({ difficultyFeedback, outline }) => {
+    seen.push({ difficultyFeedback, outline });
+    return { episode, outline: { plan: 1 }, gate: checkGate(5, { challengeShare: reports.shift() }) };
   };
   assert.equal(await generateEpisode({}, { writer }), episode);
-  assert.equal(feedback.length, 3);
-  assert.equal(feedback[0], undefined);
-  assert.match(feedback[1], /too easy/);
-  assert.match(feedback[2], /too hard/);
+  assert.equal(seen.length, 2);
+  assert.equal(seen[0].difficultyFeedback, undefined);
+  assert.equal(seen[0].outline, undefined);
+  assert.match(seen[1].difficultyFeedback, /too easy/);
+  assert.deepEqual(seen[1].outline, { plan: 1 });
 });
 
-test('fails after three rejected drafts and reports the last gate reason', async () => {
+test('fails after two rejected drafts and reports the last gate reason', async () => {
   let calls = 0;
   const writer = async () => {
     calls++;
     return { episode, gate: checkGate(5, { challengeShare: 0.14 }) };
   };
-  await assert.rejects(generateEpisode({}, { writer }), /after 3 attempts: too hard/);
-  assert.equal(calls, 3);
+  await assert.rejects(generateEpisode({}, { writer }), /after 2 attempts: too hard/);
+  assert.equal(calls, 2);
 });
 
 test('rejects invalid and ungraded output without retrying', async () => {

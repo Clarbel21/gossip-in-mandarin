@@ -257,6 +257,29 @@
     },
     "createdAt": {
       "type": "string"
+    },
+    "focus": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "HSK 5–6 coverage (docs/contracts.md §1b): official words from the episode's focus list that actually appear in the lines, and grammar point ids (data/curriculum/grammar.json) the episode demonstrates.",
+      "properties": {
+        "words": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 40
+        },
+        "grammar": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^g[0-9]+-[a-z0-9-]+$"
+          },
+          "maxItems": 6
+        }
+      }
     }
   },
   "definitions": {

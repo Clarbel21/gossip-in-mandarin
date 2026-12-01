@@ -9,6 +9,8 @@
 - 被八卦的人（offscreen）只能被提到，不能说话。
 - 总共 18–28 句台词，每句不超过 60 个字。新表达比较多，要把它们分散到不同角色、不同段落里，一句台词最多放一个新表达，不要硬塞。
 - 每个新表达至少出现一次，用得自然、在合适的人嘴里；复习表达各自然出现一次。不要在台词里解释表达是什么意思。
+- focusWords：按 outline.beats[].words 的安排，把这些 HSK 词原样（同一个词形）自然地用进台词，至少用上四分之三。它们是普通台词，不要强调，不要解释。放不自然的宁可不用。
+- focusGrammar：每个语法点在台词里自然用一次，像真人聊天，不要像例句。在 grammarUsed 里写明是哪一句（line 是 lines 的下标，从 0 开始）。
 - 最后一句由一个角色把问题抛出来（tone 用 invite），让听众想接话。
 - 禁止：播音腔（"据悉""让我们"）、课本腔（"你好，我是……""这是一个……的故事"）、翻译腔、连续感叹号、成语堆砌、重复同一句式。
 - 语言：全部用标准普通话（中国大陆的日常口语）。不用粤语、台湾用语（如"超…的啦""蛮"作程度副词）、方言词（如东北话"贼""嘎哈"、粤语"咩""佢"）。
@@ -33,5 +35,6 @@
   "lines": [{"speaker": "", "text": "", "en": "", "tone": "", "pauseAfterMs": 0}],
   "targets": [{"term": "", "pinyin": "", "meaningEn": "", "meaningZh": "", "register": "spoken", "usageNote": "", "example": "", "exampleEn": "", "level": 5}],
   "reviewTargets": ["复习表达的 id"],
+  "grammarUsed": [{"id": "语法点 id", "line": 0}],
   "mission": {"question": "", "questionEn": "", "mustUse": ["新表达"], "starter": "", "partnerRole": "角色id"}
 }

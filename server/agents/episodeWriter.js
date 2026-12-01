@@ -18,6 +18,7 @@ const { toExprId } = require('../exprId');
 const { validateEpisode } = require('../schemas/validate');
 
 const LEVELS = [5, 6, 7];
+const MAX_EPISODE = 99; // same cap as scripts/next-episode.js
 // Clarine asked for ~7 new expressions per story (2026-12-01).
 const TARGET_COUNT = { 5: 7, 6: 7, 7: 8 };
 // Share of tokens above HSK 5 or not in the HSK list (docs/contracts.md §1).
@@ -215,24 +216,49 @@ function checkGate(level, report) {
 
 // ---------- the LLM pipeline ----------
 
+/**
+ * The bible's plan for episode n. Past the end of the bible, the showrunner invents the
+ * episode from the running threads, at the bible's last level capped at 6 (Clarine: stay
+ * between HSK 5 and 6 for now).
+ */
+function planFor(series, n) {
+  const plan = series.episodes.find((e) => e.n === n);
+  if (plan) return plan;
+  const last = [...series.episodes].sort((a, b) => b.n - a.n)[0];
+  if (!last || n <= last.n || n > MAX_EPISODE) return null;
+  return {
+    n,
+    title: '',
+    level: Math.min(last.level, 6),
+    beat: '圣经里没有这一集的计划：根据 runningThreads 和上一集的结尾，自己想一个新的、可信的八卦事件，人物关系往前推一步。',
+    cliffhanger: '',
+    expressionIdeas: [],
+    openEnded: true,
+  };
+}
+
 async function writeEpisode({
   series,
   n,
+  focus = null, // {words:[{word,pinyin,en,level}], grammar:[{id,name,summary,level}]} from server/coverage
   previous = null,
   review = [],
   known = [],
   spoken = loadSpoken(),
   grade = null, // (text, level, {exclude}) => report, from server/grading
   difficultyFeedback,
+  outline: reuseOutline = null, // a retry after a difficulty miss keeps the plan: 2 calls instead of 3
   llm = chatJson,
 }) {
-  const plan = series.episodes.find((e) => e.n === n);
+  const plan = planFor(series, n);
   if (!plan) throw new Error(`${series.id} has no episode ${n} in its bible`);
+  const focusWords = (focus && focus.words) || [];
+  const focusGrammar = (focus && focus.grammar) || [];
   const level = plan.level;
   const guide = levelGuide(level);
 
-  // 1. Showrunner: plan the episode.
-  const outline = await llm({
+  // 1. Showrunner: plan the episode (skipped when retrying with an existing outline).
+  const outline = reuseOutline || await llm({
     system: loadPrompt('showrunner', { levelGuide: guide }),
     user: JSON.stringify(
       {
@@ -257,6 +283,8 @@ async function writeEpisode({
         candidates: pickCandidates({ spoken, level, known, ideas: plan.expressionIdeas }),
         review: review.slice(0, 5).map((r) => ({ id: r.id, term: r.term, meaningEn: r.meaningEn })),
         targetCount: TARGET_COUNT[level] || 7,
+        focusWords,
+        focusGrammar,
         difficultyFeedback,
       },
       null,
@@ -275,6 +303,8 @@ async function writeEpisode({
         styleNotes: series.styleNotes,
         level,
         outline,
+        focusWords,
+        focusGrammar,
         difficultyFeedback,
         reviewExpressions: review
           .filter((r) => (outline.reviewTargets || []).includes(r.id))
@@ -302,6 +332,7 @@ async function writeEpisode({
           level: guide,
           cast: series.cast.map((c) => ({ id: c.id, name: c.name, speechHabits: c.speechHabits })),
           mustKeep,
+          keepIfNatural: focusWords.map((w) => w.word),
           lines: draftLines.map((l, i) => ({ i, speaker: l.speaker, text: l.text, en: l.en })),
         },
         null,
@@ -316,6 +347,21 @@ async function writeEpisode({
 
   // 4. Code: assemble, validate, grade.
   const episode = assembleEpisode({ series, n, level, draft: { ...draft, lines: draftLines }, review, spoken });
+  if (focusWords.length || focusGrammar.length) {
+    const text = episode.lines.map((l) => l.text).join('\n');
+    const asked = new Set(focusGrammar.map((g) => g.id));
+    const claimed = Array.isArray(draft.grammarUsed) ? draft.grammarUsed : [];
+    episode.focus = {
+      words: focusWords.map((w) => w.word).filter((w) => text.includes(w)),
+      grammar: [
+        ...new Set(
+          claimed
+            .filter((g) => g && asked.has(g.id) && Number.isInteger(g.line) && episode.lines[g.line])
+            .map((g) => g.id),
+        ),
+      ],
+    };
+  }
   const validation = validateEpisode(episode);
   let gate = { ok: null, reason: 'no grader supplied' };
   if (grade) {
@@ -340,6 +386,7 @@ async function writeEpisode({
 
 module.exports = {
   writeEpisode,
+  planFor,
   assembleEpisode,
   applyEdits,
   checkGate,
