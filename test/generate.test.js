@@ -9,7 +9,7 @@ const { checkGate } = require('../server/agents/episodeWriter');
 const episode = require('../content/episodes/office-01/001.json');
 
 test('retries both sides of the gate and feeds each failure into the next write', async () => {
-  const reports = [0.049, 0.101, 0.05];
+  const reports = [0.069, 0.131, 0.07];
   const feedback = [];
   const writer = async ({ difficultyFeedback }) => {
     feedback.push(difficultyFeedback);
@@ -27,7 +27,7 @@ test('fails after three rejected drafts and reports the last gate reason', async
   let calls = 0;
   const writer = async () => {
     calls++;
-    return { episode, gate: checkGate(5, { challengeShare: 0.11 }) };
+    return { episode, gate: checkGate(5, { challengeShare: 0.14 }) };
   };
   await assert.rejects(generateEpisode({}, { writer }), /after 3 attempts: too hard/);
   assert.equal(calls, 3);

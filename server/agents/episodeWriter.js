@@ -21,7 +21,8 @@ const LEVELS = [5, 6, 7];
 // Clarine asked for ~7 new expressions per story (2026-12-01).
 const TARGET_COUNT = { 5: 7, 6: 7, 7: 8 };
 // Share of tokens above HSK 5 or not in the HSK list (docs/contracts.md §1).
-const GATE = { 4: [0.03, 0.08], 5: [0.05, 0.1], 6: [0.08, 0.15], 7: [0.1, 0.2] };
+// Level 5 = "between HSK 5 and 6" (Clarine, 2026-12-01; was 0.05–0.10).
+const GATE = { 4: [0.03, 0.08], 5: [0.07, 0.13], 6: [0.08, 0.15], 7: [0.1, 0.2] };
 const TONES = new Set([
   'hook', 'setup', 'curious', 'confiding', 'surprised', 'twist',
   'thoughtful', 'invite', 'teasing', 'annoyed', 'deadpan', 'excited',
