@@ -3,6 +3,7 @@ import { EpisodeV2, LearnerState } from '../types'
 import { markUsedInSpeech } from '../state/learner'
 import { assignVoices } from '../tts/voices'
 import { startMission, missionTurn } from '../api/mission'
+import { useServerSpeech } from '../api/serverSpeech'
 import type { MissionHistoryItem, MissionStart, MissionTurn } from '../api/mission'
 import { CharacterAvatar } from '../components/CharacterAvatar'
 import { ArrowIcon, BulbIcon, CheckIcon, MicIcon, SpeakerIcon, StopIcon } from '../components/Icons'
@@ -57,6 +58,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
   const [listening, setListening] = useState(false)
   const [sttSupported, setSttSupported] = useState(true)
   const [micError, setMicError] = useState('')
+  const serverSpeech = useServerSpeech(setDraft, setMicError)
   const [demoSeen, setDemoSeen] = useState(false)
   const recRef = useRef<RecognitionLike | null>(null)
   const finalRef = useRef('')
@@ -255,7 +257,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
           <div className={`wave${listening ? ' live' : ''}`} aria-hidden="true">
             {[12, 22, 34, 20, 40, 26, 14, 30, 10].map((h, k) => <span key={k} style={{ height: h }} />)}
           </div>
-          <button className={`mic-btn${listening ? ' rec' : ''}`} onClick={toggleMic} aria-label={listening ? '结束这句' : '开始说话'}>
+          <button className={`mic-btn${listening ? ' rec' : ''}`} onClick={toggleMic} disabled={serverSpeech.phase !== 'idle'} aria-label={listening ? '结束这句' : '开始说话'}>
             {listening ? <StopIcon size={34} /> : <MicIcon size={40} />}
           </button>
           <span className="mic-hint zh">
@@ -274,12 +276,26 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
               onKeyDown={(e) => {
                 if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
                   e.preventDefault()
-                  send()
+                  if (serverSpeech.phase === 'idle') send()
                 }
               }}
             />
-            <button className="send-btn" onClick={() => send()} disabled={thinking || !draft.trim()}>发送</button>
+            <button className="send-btn" onClick={() => send()} disabled={thinking || !draft.trim() || serverSpeech.phase !== 'idle'}>发送</button>
           </div>
+          {serverSpeech.available && (
+            <>
+              <button className="btn white" type="button" disabled={listening || thinking ||
+                serverSpeech.phase === 'starting' || serverSpeech.phase === 'uploading'} onClick={() => {
+                  setMicError('')
+                  window.speechSynthesis?.cancel()
+                  void serverSpeech.toggle()
+                }}>
+                {serverSpeech.phase === 'recording' ? '停止并识别' : serverSpeech.phase === 'uploading'
+                  ? '识别中…' : serverSpeech.phase === 'starting' ? '正在开麦克风…' : '听不清？换个识别方式'}
+              </button>
+              <p className="mission-note">这个方式会把录音发给你配置的语音服务，识别完可以先改再发。</p>
+            </>
+          )}
         </div>
       ) : (
         <div className="mission-done">

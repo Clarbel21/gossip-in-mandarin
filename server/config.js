@@ -46,6 +46,11 @@ const PROVIDER_BASES = {
 };
 
 const config = {
+  stt: {
+    apiKey: (process.env.STT_API_KEY || '').trim(),
+    baseUrl: (process.env.STT_BASE_URL || 'https://api.openai.com/v1').trim().replace(/\/+$/, ''),
+    model: (process.env.STT_MODEL || 'whisper-1').trim(),
+  },
   port: Number(process.env.PORT || 3000),
   learnerSync: {
     passphrase: process.env.LEARNER_SYNC_PASSPHRASE || '',
