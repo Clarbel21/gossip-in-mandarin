@@ -243,16 +243,16 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T2.4 | Codex | done | #34 | optional server STT fallback (off unless STT key set); button fitted into new Mission design |
 | T3.1 | Claude | done | #24 | docs/levels.md rules + test vectors, 3 placement clips, schema |
 | T3.2 | Codex | done | #28 | server/levels (placement, readiness, stretch, support), /api/placement (answers hidden) + /api/progress; idiom-aware grader |
-| T3.3 | Codex | todo | | moved from Zcode; logic + plain markup, Claude styles; also show HSK 5/6 coverage from server/coverage.js |
+| T3.3 | WorkBuddy | done | #48 | data + logic + plain screen (Codex #52 closed as duplicate); Claude styling + HSK 5/6 coverage next |
 | T3.4 | WorkBuddy | done | #35 | weekly report script |
 | T4.1 | Codex | done | #23 | SQLite sync + passphrase; SQLite is optional, the app runs without it |
 | T4.2 | Claude | done | #37, (this PR) | Pages deploy + installable PWA, offline after first visit |
-| T4.4 | Claude | done | #40, (this PR) | episode generation on GitHub Actions |
-| T4.5 | Codex | todo | | bring-your-own-key AI partner; no real key used in dev |
-| T0.8 | WorkBuddy | todo | | HSK 6 class material → data/private + coverage script |
+| T4.4 | Claude | done | #40, #41, #49 | episode generation on GitHub Actions |
+| T4.5 | Codex | blocked | #50 | Zhipu sends no CORS headers, so the website can't call it directly; needs a proxy or another provider (Clarine to decide) |
+| T0.8 | WorkBuddy | done | #54 | private HSK 6 notes (1,742 words, 105 points, local only) + scripts/private-hsk6-check.js |
 | T0.9 | WorkBuddy | todo | | complete HSK 5–6 grammar list (16+17 → ~71+67) |
-| T5.1 | Claude | done | (this PR) | coverage-steered generation, open-ended episodes |
-| T0.7 | Claude | done | (this PR) | +72 expressions (8 L5, 64 L6), gossip and pushback phrases |
+| T5.1 | Claude | done | #51, #53 | coverage-steered generation, open-ended episodes |
+| T0.7 | Claude, WorkBuddy | done | #45, #47 | +72 expressions (8 L5, 64 L6), gossip and pushback phrases |
 | T4.3 | Claude | todo | | |
 
 Status values: `todo` · `in-progress` · `review` · `done` · `blocked`
