@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-002",
+  "seriesId": "flat-01",
+  "episode": 2,
+  "level": 5,
+  "title": "温馨提示还是阴阳怪气",
+  "teaser": "阿晴在群里发了条三百字的\"温馨提示\"，句句没点名，句句都像在说大雨。",
+  "teaserEn": "Aqing posts a long \"friendly reminder\" in the group chat—nobody is named, but every line sounds like it's about Dayu.",
+  "previously": "上周大雨的酸奶被喝掉了，三个人在冰箱纸条这事上闹得不愉快。大雨正在纠结：是装没看见，还是跟阿晴当面挑明。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，东北人",
+      "voice": "zh-CN-liaoning-XiaobeiNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "小周！你快看群里，出大事了！",
+      "en": "Xiaozhou! Look at the group chat, something huge just happened!",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……咋了？谁的快递又放我门口了？",
+      "en": "Um... what now? Did someone leave another package at my door?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "阿晴在群里发了条三百字的温馨提示，讲公共卫生。",
+      "en": "Aqing posted a three-hundred-character \"friendly reminder\" in the group about shared hygiene.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "三百字？她平时在群里连表情都懒得发。",
+      "en": "Three hundred characters? She never even bothers with emojis in the group.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我念给你听啊——\"个别室友请自觉整理个人物品……\"",
+      "en": "Let me read it to you—\"certain roommates should voluntarily tidy up their own things...\"",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "\"公共空间需要大家共同维护……\"这不明摆着话里有话吗？句句都在说我！",
+      "en": "\"Shared spaces need everyone's effort...\" Isn't it obvious there's a hidden message? Every line is aimed at me!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-li-you-hua"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，她可能就是不好意思当面说。",
+      "en": "I think maybe she just feels too embarrassed to say it to your face.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "不好意思？这叫阴阳怪气！有话直说不行吗？",
+      "en": "Embarrassed? This is pure passive-aggressive! Can't she just say what she means?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yin-yang-guai-qi",
+        "expr:you-hua-zhi-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "问题是她没点名啊，说不定说的根本不是你。",
+      "en": "The thing is, she didn't name anyone. Maybe it's not even about you.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:wen-ti-shi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "不是我是谁？上周酸奶的事她记仇到现在！",
+      "en": "If it's not me, then who? She's held a grudge over the yogurt thing all week!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "话是没点名……就怕有人对号入座。",
+      "en": "She didn't name anyone, true... it's just that someone might see themselves in it.",
+      "tone": "teasing",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:dui-hao-ru-zuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周！你这话啥意思？敢情就是在说我吧？",
+      "en": "Xiaozhou! What's that supposed to mean? So you're saying it's actually me?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "没没没，我就随口一说。",
+      "en": "No no, I was just saying.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "那你说，我到底咋整？装没看见？",
+      "en": "Fine, then tell me—what should I do? Just pretend I didn't see it?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不……算了。",
+      "en": "Um... maybe... never mind.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "不行，今天必须说清楚，你倒是给个主意啊！",
+      "en": "No way, this has to be settled today. Give me an actual suggestion!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "说白了，你俩都心知肚明问题在谁，就是谁都不肯先开口。",
+      "en": "Honestly? You both know perfectly well what the issue is—neither of you just won't speak up first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-bai-le",
+        "expr:xin-zhi-du-ming"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "……你接着说。",
+      "en": "...Keep going.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "就事论事的话，厨房确实挺乱的，鞋柜上也是。可能是我想多了啊。",
+      "en": "Objectively speaking, the kitchen really is messy, and the shoe rack too. Maybe I'm overthinking it.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiu-shi-lun-shi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "行，这话我爱听。她八成也在等我先开口呢。",
+      "en": "Fine, that I can accept. She's probably waiting for me to speak first, most likely.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ba-cheng"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那你去聊？我可啥也没说啊哈。",
+      "en": "So you'll go talk to her? I never said anything, okay?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "去！但这种绕弯的作风，这事儿不能惯着。",
+      "en": "I'm going! But this roundabout style? Can't let it slide.",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-neng-guan-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "好好好，你说话注意点语气就行，别又吵起来。",
+      "en": "Okay okay, just watch your tone so you two don't end up fighting again.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "放心，我就事论事，不带情绪。我这就去敲门。",
+      "en": "Relax, I'll stick to the facts, no drama. I'm going to knock right now.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiu-shi-lun-shi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等……群里弹出刘阿姨的语音了。六十秒。",
+      "en": "Wait... Auntie Liu just sent a voice message in the group. Sixty seconds.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "不会吧……她到底听到啥了？",
+      "en": "No way... what on earth did she hear?",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我哪知道……要不咱先听完语音再去找阿晴？",
+      "en": "How would I know... maybe listen to the voice message first before going to Aqing?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "如果是你收到这种三百字的温馨提示，你会咋办？是当面问清楚，还是也憋着？",
+      "en": "If you got one of these three-hundred-character \"reminders,\" what would you do—ask them directly, or stay quiet too?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:hua-li-you-hua",
+      "term": "话里有话",
+      "pinyin": "huà lǐ yǒu huà",
+      "meaningEn": "there's a hidden message behind the words",
+      "register": "spoken",
+      "example": "她夸我新发型，我总觉得话里有话。",
+      "exampleEn": "She complimented my new haircut, but I keep feeling there was a hidden message in it.",
+      "meaningZh": "话表面是一层意思，实际还暗指别的",
+      "usageNote": "Used when you suspect someone's words carry an unspoken jab or hint. Neutral, very common in daily gossip.",
+      "level": 5
+    },
+    {
+      "id": "expr:yin-yang-guai-qi",
+      "term": "阴阳怪气",
+      "pinyin": "yīn yáng guài qì",
+      "meaningEn": "passive-aggressive; sarcastic in a sneaky way",
+      "register": "spoken",
+      "example": "他阴阳怪气地说了句\"你可真行\"，我听了特别难受。",
+      "exampleEn": "He sneered, \"Wow, you're really something,\" and it stung.",
+      "meaningZh": "说话不直说，用讽刺、影射的方式让人不舒服",
+      "usageNote": "Common complaint about someone being snide instead of direct. Slightly negative but not rude—safe among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:dui-hao-ru-zuo",
+      "term": "对号入座",
+      "pinyin": "duì hào rù zuò",
+      "meaningEn": "to take a general remark as being about yourself",
+      "register": "neutral",
+      "example": "我没说谁迟到，你自己脸红了，这不是对号入座嘛。",
+      "exampleEn": "I didn't say who was late—you blushed yourself. Isn't that taking it personally?",
+      "meaningZh": "把不点名的批评或描述自动认领到自己身上",
+      "usageNote": "Often used teasingly: if nobody was named but someone gets angry, others say they're 对号入座. Light, playful tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-bai-le",
+      "term": "说白了",
+      "pinyin": "shuō bái le",
+      "meaningEn": "to put it bluntly; honestly",
+      "register": "spoken",
+      "example": "说白了，他就是嫌工资低才辞职的。",
+      "exampleEn": "To put it bluntly, he quit because the pay was too low.",
+      "meaningZh": "把话挑明，说最核心的那一点",
+      "usageNote": "Used before giving the plain truth of a situation. Casual, works in almost any conversation.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiu-shi-lun-shi",
+      "term": "就事论事",
+      "pinyin": "jiù shì lùn shì",
+      "meaningEn": "stick to the issue at hand; don't bring in other stuff",
+      "register": "neutral",
+      "example": "咱们就事论事，先别翻去年的旧账。",
+      "exampleEn": "Let's stick to the issue—we're not digging up last year's grudges.",
+      "meaningZh": "只讨论这件事本身，不扯别的、不针对人",
+      "usageNote": "Used to calm an argument or promise not to make it personal. Neutral and constructive.",
+      "level": 5
+    },
+    {
+      "id": "expr:wen-ti-shi",
+      "term": "问题是",
+      "pinyin": "wèn tí shì",
+      "meaningEn": "the thing is; the problem is",
+      "register": "spoken",
+      "example": "想法挺好，问题是我们没钱啊。",
+      "exampleEn": "The idea is great, but the thing is, we don't have the money.",
+      "meaningZh": "引出真正让人为难的那个点",
+      "usageNote": "A filler to introduce the real obstacle in a situation. Extremely common in speech.",
+      "level": 5
+    },
+    {
+      "id": "expr:ba-cheng",
+      "term": "八成",
+      "pinyin": "bā chéng",
+      "meaningEn": "most likely; probably",
+      "register": "spoken",
+      "example": "他到现在还没回消息，八成是手机没电了。",
+      "exampleEn": "He still hasn't replied—he's probably out of battery.",
+      "meaningZh": "很有可能，八九不离十",
+      "usageNote": "Everyday way to say \"probably\" with a guess. Light and casual, no risk of offense.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-neng-guan-zhe",
+    "expr:xin-zhi-du-ming",
+    "expr:you-hua-zhi-shuo"
+  ],
+  "mission": {
+    "question": "室友有意见又不肯点名，发这种\"温馨提示\"，你觉得是礼貌还是阴阳怪气？",
+    "questionEn": "When a roommate has a complaint but won't name anyone and posts a \"friendly reminder\" instead—is that polite, or is it just passive-aggressive?",
+    "mustUse": [
+      "expr:yin-yang-guai-qi",
+      "expr:shuo-bai-le"
+    ],
+    "starter": "我觉得吧，说白了……",
+    "partnerRole": "xiaozhou"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T03:44:50.747Z",
+  "grading": {
+    "knownCoverage": 0.9059561128526645,
+    "challengeShare": 0.09404388714733543,
+    "coverageByLevel": {
+      "1": 0.5987460815047022,
+      "2": 0.7304075235109718,
+      "3": 0.8275862068965517,
+      "4": 0.8714733542319749,
+      "5": 0.9059561128526645,
+      "6": 0.9184952978056427,
+      "7": 0.9686520376175548
+    },
+    "aboveLevel": [
+      "温馨",
+      "懒得",
+      "物品",
+      "当面",
+      "仇",
+      "敢情",
+      "要不",
+      "算了",
+      "不肯",
+      "开口",
+      "聊",
+      "作风",
+      "语气",
+      "情绪",
+      "哪知道",
+      "憋"
+    ],
+    "gradedAt": "2026-12-01T03:44:50.761Z"
+  }
+}

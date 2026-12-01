@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-002",
+  "seriesId": "uni-01",
+  "episode": 2,
+  "level": 5,
+  "title": "戴眼镜的是谁",
+  "teaser": "表白墙上出现神秘告白：喜欢302戴眼镜的男生，可我们宿舍有俩人戴眼镜！",
+  "teaserEn": "A secret confession on the campus wall: someone likes the boy with glasses in Room 302... but two of us wear glasses!",
+  "previously": "上集大刘在作业里发错了旧版本，婷婷气炸，三个人还在商量怎么收拾这个划水的组员。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，出大事了！表白墙上有人写：喜欢302那个戴眼镜的男生！",
+      "en": "Guys, huge news! Someone on the confession wall wrote: they like the guy with glasses in Room 302!",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。说白了，咱们宿舍俩人戴眼镜，我和你，这怎么对得上？",
+      "en": "Hold on. Plainly put, two people in this room wear glasses—me and you. How does that narrow anything down?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-bai-le"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，会不会是我？你说这女生是谁啊？长头发还是短头发？",
+      "en": "Whoa, could it be me? Who do you think wrote it? Long hair or short hair?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "打住，打住。你连照片都没看清，就开始脑补了？",
+      "en": "Stop, stop. You haven't even seen a picture and you're already imagining the whole thing.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-zhu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正我觉得八成是我。这学期我头发都梳得特别精神。",
+      "en": "Anyway, I'd say it's most likely me. I've been styling my hair really nicely this semester.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ba-cheng"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "有一说一，你最近天天早上洗头，说不定真有情况。",
+      "en": "Honestly though, you've been washing your hair every single morning—maybe something really is going on.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-bu-ding",
+        "expr:you-yi-shuo-yi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "冤枉啊！洗头怎么了？爱干净不行吗？",
+      "en": "That's so unfair! What's wrong with washing my hair? Can't a guy be clean?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "行，那把话题拉回来。你觉得大刘这周到底是怎么回事？",
+      "en": "Fine, back to business. What do you think is actually going on with Da Liu this week?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "说不定他真有事。他这学期好像在准备什么考试。",
+      "en": "Maybe he really is busy. It seems like he's preparing for some exam this semester.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-bu-ding"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，我不信。作业都火烧眉毛了，他还在群里划水装没事，我看他心里有鬼。",
+      "en": "Let's be real, I don't buy it. The deadline is right on top of us, and he's still slacking off in the group chat pretending everything's fine. I think he's got something to hide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-you-gui",
+        "expr:hua-shui",
+        "expr:huo-shao-mei-mao"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "就是，他越说没问题，越像此地无银三百两。",
+      "en": "Right—the more he insists it's fine, the more obviously he's covering something up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ci-di-wu-yin-san-bai-liang"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "你这成语用在这儿，倒也算贴切，我就勉强给你个及格。",
+      "en": "Actually, that idiom fits here pretty well. I'll reluctantly give you a passing grade.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "总之，大刘那边我今晚再催一次。他再不回，我就找陈老师。",
+      "en": "Anyway, I'll ping Da Liu one more time tonight. If he doesn't reply, I'm going to Advisor Chen.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "可以。那现在，回到正题：表白墙那个人到底喜欢谁？",
+      "en": "Fine. Now, back to the main question: who is that confession wall post actually about?",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥……今天食堂吃啥？",
+      "en": "Um... so, what's for dinner at the cafeteria today?",
+      "tone": "deadpan",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laowang",
+      "text": "你去问饭？我们讨论这么大的事呢！等会儿……阿凯，你手上拿的是什么？",
+      "en": "Food? We're discussing a huge matter here! Wait a second... Akai, what's that in your hand?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tingting",
+      "text": "他刚才偷偷把眼镜摘了吧？我全程都看见了。",
+      "en": "Did he just quietly take off his glasses? I saw the whole thing.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "真的假的？阿凯！你什么时候戴的眼镜？！",
+      "en": "No way—Akai! Since when do you wear glasses?!",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，我戴着玩……诶你们说，明天食堂会不会有红烧肉？",
+      "en": "It's nothing, I just wear them for fun... hey, do you think the cafeteria will have braised pork tomorrow?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "转移话题的速度也太明显了。阿凯，你心里到底有鬼没鬼？",
+      "en": "Changing the subject that fast is way too obvious. Akai, are you hiding something or not?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "所以说，表白墙上写的到底是我还是他？你猜？",
+      "en": "So, is that confession post about me or him? What do you think?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ba-cheng",
+      "term": "八成",
+      "pinyin": "bā chéng",
+      "meaningEn": "most likely; probably (eight out of ten odds)",
+      "register": "spoken",
+      "example": "他没回消息，八成又在打游戏。",
+      "exampleEn": "He hasn't replied—he's probably gaming again.",
+      "meaningZh": "很可能；大概",
+      "usageNote": "Very common in casual speech when you're guessing something with fairly high confidence. Neutral tone, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-bu-ding",
+      "term": "说不定",
+      "pinyin": "shuō bu dìng",
+      "meaningEn": "maybe; who knows",
+      "register": "spoken",
+      "example": "今天带伞吧，说不定晚上下雨。",
+      "exampleEn": "Bring an umbrella today—maybe it'll rain tonight.",
+      "meaningZh": "有可能，不确定",
+      "usageNote": "Everyday word for an uncertain possibility. Casual and neutral; softens a guess.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-bai-le",
+      "term": "说白了",
+      "pinyin": "shuō bái le",
+      "meaningEn": "to put it plainly; basically",
+      "register": "spoken",
+      "example": "说白了，他就是不想来。",
+      "exampleEn": "Basically, he just doesn't want to come.",
+      "meaningZh": "直白地说，简单说就是",
+      "usageNote": "Used before you strip away the details and say the real point. Slightly direct but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-zhu",
+      "term": "打住",
+      "pinyin": "dǎ zhù",
+      "meaningEn": "to stop; cut it out (right there)",
+      "register": "spoken",
+      "example": "打住，你又开始吹牛了。",
+      "exampleEn": "Stop—you're bragging again.",
+      "meaningZh": "停下来，别再说了",
+      "usageNote": "Said to stop someone mid-sentence or mid-fantasy. Short and a bit firm, but friendly among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-yi-shuo-yi",
+      "term": "有一说一",
+      "pinyin": "yǒu yī shuō yī",
+      "meaningEn": "to be honest; speaking frankly",
+      "register": "slang",
+      "example": "有一说一，这家店的奶茶确实好喝。",
+      "exampleEn": "Honestly, this shop's bubble tea really is good.",
+      "meaningZh": "实话实说，不夸张",
+      "usageNote": "Popular internet-flavored phrase used before an honest opinion, often slightly against the person. Casual, friendly.",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-you-gui",
+      "term": "心里有鬼",
+      "pinyin": "xīn lǐ yǒu guǐ",
+      "meaningEn": "to have a guilty conscience; to be hiding something",
+      "register": "spoken",
+      "example": "老板一问他就脸红，肯定是心里有鬼。",
+      "exampleEn": "He blushed the moment the boss asked—clearly he's hiding something.",
+      "meaningZh": "心里藏着不可告人的事",
+      "usageNote": "Said about someone acting suspicious or overly defensive. Playful or accusing depending on tone; not polite in formal settings.",
+      "level": 5
+    },
+    {
+      "id": "expr:ci-di-wu-yin-san-bai-liang",
+      "term": "此地无银三百两",
+      "pinyin": "cǐ dì wú yín sān bǎi liǎng",
+      "meaningEn": "a clumsy cover-up that gives itself away (idiom)",
+      "register": "spoken",
+      "example": "他说是路过，却在门口站了十分钟，真是此地无银三百两。",
+      "exampleEn": "He claimed he was just passing by but stood at the door for ten minutes—such an obvious cover-up.",
+      "meaningZh": "越想掩盖，越暴露了",
+      "usageNote": "The one idiom everyone actually uses, for someone whose denial exposes them. Mildly mocking; fine among friends.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:hua-shui",
+    "expr:huo-shao-mei-mao"
+  ],
+  "mission": {
+    "question": "你觉得表白墙上写的戴眼镜的男生是谁？八成是老王，还是心里有鬼的阿凯？",
+    "questionEn": "Who do you think the confession wall post is about? Most likely Lao Wang, or is Akai hiding something?",
+    "mustUse": [
+      "expr:ba-cheng",
+      "expr:xin-li-you-gui"
+    ],
+    "starter": "我觉得八成是……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T03:38:04.528Z",
+  "grading": {
+    "knownCoverage": 0.9389830508474576,
+    "challengeShare": 0.061016949152542375,
+    "coverageByLevel": {
+      "1": 0.6305084745762712,
+      "2": 0.7932203389830509,
+      "3": 0.8576271186440678,
+      "4": 0.911864406779661,
+      "5": 0.9389830508474576,
+      "6": 0.9491525423728814,
+      "7": 0.9796610169491525
+    },
+    "aboveLevel": [
+      "表白",
+      "清",
+      "梳",
+      "冤枉",
+      "有事",
+      "贴切",
+      "勉强",
+      "催",
+      "全程",
+      "啦"
+    ],
+    "gradedAt": "2026-12-01T03:38:04.544Z"
+  }
+}

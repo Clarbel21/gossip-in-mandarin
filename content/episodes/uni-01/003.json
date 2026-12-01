@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-003",
+  "seriesId": "uni-01",
+  "episode": 3,
+  "level": 5,
+  "title": "一等奖凭什么？",
+  "teaser": "奖学金名单一出，老王炸了：凭什么是他？",
+  "teaserEn": "The scholarship list is out, and Laowang is fuming: why HIM?",
+  "previously": "上集大刘在小组作业里发了旧版本，婷婷气炸，三个人还在商量怎么收拾这个总划水的组员。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，出大事了。奖学金名单刚出来，你看这个！",
+      "en": "Guys, huge news. The scholarship list just came out—look at this!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "学生会那个谁，居然拿了一等奖！我去，他成绩不是一般吗？",
+      "en": "That guy from the student council got first prize! What?! Aren't his grades pretty average?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。把手机给我，我看看评分标准。",
+      "en": "Calm down. Hand me the phone, let me check the scoring rules.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "第一，他的课业分数排十几名；第二，综合分却是全院第一。",
+      "en": "One: his academic scores rank fifteenth or so. Two: his overall score is first in the whole college.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "说白了，课业不行，就靠各种加分把分堆上去了。",
+      "en": "Basically, his grades aren't great—he just piled up bonus points for everything else.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-bai-le"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "不会吧，这明显是走后门啊！肯定是提前跟评委打好招呼了！",
+      "en": "No way—that's obviously pulling strings! He must have schmoozed the judges beforehand!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-hou-men"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，你有什么证据？有一说一，没证据别乱扣帽子。",
+      "en": "Be reasonable—what evidence do you have? To be honest, don't throw accusations around without proof.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-yi-shuo-yi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "这种暗箱操作，我看多了！每回名单一出都有猫腻！",
+      "en": "I've seen plenty of this shady backroom dealing! Every time the list comes out there's something fishy!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:an-xiang-cao-zuo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，凭什么不能是人家能力强呢？",
+      "en": "Whatever—why couldn't it just be that he's actually capable?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ping-shen-me"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "得了吧，他的加分表里有三个活动，我查过，根本查无此人。",
+      "en": "Oh please—three of the events on his bonus list, I checked, he's nowhere to be found.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:de-le-ba"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，那就是那啥……那你去找老师问清楚呗。",
+      "en": "Ha, well then, that's like... just go ask the teacher about it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等，我再透个底。我听说，他跟学生会主席是老乡。",
+      "en": "Wait, let me clue you in on something. I heard he's from the same hometown as the student council president.",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "哟，这么一说我心里也犯嘀咕了。这俩要是私下套近乎呢？",
+      "en": "Ooh, now I'm getting suspicious too. What if the two of them got chummy behind the scenes?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "对吧！我就说嘛！不然他心里有鬼，敢这么明目张胆地加分？",
+      "en": "See! I told you! If he weren't hiding something, would he dare fudge his points so openly?",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-you-gui"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "老乡就老乡，说不定人家就是正儿八经参加活动了呢？没证据就是猜。",
+      "en": "Same hometown is just same hometown. Maybe he genuinely joined those events? Without evidence, it's just a guess.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正我是咽不下这口气！凭什么他躺着拿一等奖，我们辛辛苦苦加分？",
+      "en": "Anyway, I just can't swallow this! Why should he get first prize lying down while we grind for points?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ping-shen-me",
+        "expr:yan-bu-xia-zhe-kou-qi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "犯不着自己在这生闷气，气坏了身体不值。",
+      "en": "No need to sit here stewing in anger—it's not worth ruining your health over.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-bu-zhao"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "那你说怎么办？就忍着？",
+      "en": "Then what do you suggest? Just put up with it?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "不过话说回来……有一个人能问清楚。",
+      "en": "Then again... there's one person who can clear this up.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "谁啊？陈老师？",
+      "en": "Who? Teacher Chen?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "陈老师管奖学金，谁加分加了什么，她那儿都有记录。",
+      "en": "Teacher Chen runs the scholarships. She has records of every bonus point.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "哎哟，你这脑子，我怎么没想到！那咱仨一起去？",
+      "en": "Oh nice, how didn't I think of that! Should the three of us go together?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "我去就行。你们俩嘴上没个把门的，去了净添乱。",
+      "en": "I'll go alone. You two can't keep your mouths shut—you'd just make a mess of it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "我收拾一下书包，下午直接去办公室找她。",
+      "en": "Let me pack my bag—I'll head straight to her office this afternoon.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "行吧，那你问完了记得跟我说一声，我搬个板凳听结果。",
+      "en": "Fine, but let me know how it goes—I'll grab a front-row seat for the outcome.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "要是你遇到这种事，你会像老王一样憋不住，还是觉得犯不着去问？",
+      "en": "If this happened to you, would you lose it like Laowang, or figure it's not worth asking?",
+      "tone": "invite",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:fan-bu-zhao"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zou-hou-men",
+      "term": "走后门",
+      "pinyin": "zǒu hòu mén",
+      "meaningEn": "to pull strings; use personal connections to get something unfairly",
+      "register": "spoken",
+      "example": "他没笔试就进公司了，肯定是走后门进去的。",
+      "exampleEn": "He got into the company without a written test—he must have pulled strings.",
+      "meaningZh": "利用私人关系办不正当的事",
+      "usageNote": "Very common for unfair advantages via connections. Mildly critical but everyday; not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:ping-shen-me",
+      "term": "凭什么",
+      "pinyin": "píng shén me",
+      "meaningEn": "why on earth; on what grounds (used to protest unfairness)",
+      "register": "spoken",
+      "example": "大家一起干活，凭什么只有他涨工资？",
+      "exampleEn": "We all worked together—why should only he get a raise?",
+      "meaningZh": "表示不服气、觉得不公平",
+      "usageNote": "Strong protest tone, often emotional. Common in complaints; can sound confrontational.",
+      "level": 5
+    },
+    {
+      "id": "expr:yan-bu-xia-zhe-kou-qi",
+      "term": "咽不下这口气",
+      "pinyin": "yàn bu xià zhè kǒu qì",
+      "meaningEn": "can't let this insult or unfairness go",
+      "register": "spoken",
+      "example": "他明明错了还让我道歉，我实在咽不下这口气。",
+      "exampleEn": "He was clearly wrong yet made me apologize—I really can't swallow that.",
+      "meaningZh": "受了委屈或不公平的事，无法忍受",
+      "usageNote": "Emotional, expresses deep frustration at unfairness. Neutral politeness; very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:an-xiang-cao-zuo",
+      "term": "暗箱操作",
+      "pinyin": "àn xiāng cāo zuò",
+      "meaningEn": "backroom dealing; shady behind-the-scenes manipulation",
+      "register": "neutral",
+      "example": "大家怀疑这次招标有暗箱操作。",
+      "exampleEn": "People suspect there was backroom dealing in this bidding process.",
+      "meaningZh": "私下不透明地操纵结果",
+      "usageNote": "Common HSK6 word, slightly formal but used in daily complaints about unfair processes.",
+      "level": 6
+    },
+    {
+      "id": "expr:de-le-ba",
+      "term": "得了吧",
+      "pinyin": "dé le ba",
+      "meaningEn": "oh come on; give me a break",
+      "register": "spoken",
+      "example": "他说他一次游戏都没玩过？得了吧，我昨天还看见他开黑呢。",
+      "exampleEn": "He says he never plays games? Come on, I saw him in a team match yesterday.",
+      "meaningZh": "表示不信或不同意，别装了",
+      "usageNote": "Dismissive, a bit blunt toward friends. Fine between friends; can sound rude to strangers.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-bu-zhao",
+      "term": "犯不着",
+      "pinyin": "fàn bu zháo",
+      "meaningEn": "not worth it; no need to",
+      "register": "spoken",
+      "example": "为了这点小事跟他吵，犯不着。",
+      "exampleEn": "Arguing with him over such a small thing isn't worth it.",
+      "meaningZh": "不值得，没有必要",
+      "usageNote": "Casual, used to advise someone against bothering with something. Friendly tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-bai-le",
+    "expr:you-yi-shuo-yi",
+    "expr:xin-li-you-gui"
+  ],
+  "mission": {
+    "question": "奖学金评成这样，你会跟我一起去问陈老师，还是觉得犯不着、忍了算了？",
+    "questionEn": "If a scholarship went to someone who clearly didn't deserve it, would you go question the teacher with me, or just let it go?",
+    "mustUse": [
+      "expr:ping-shen-me",
+      "expr:fan-bu-zhao"
+    ],
+    "starter": "要是我，我会觉得……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T03:59:08.437Z",
+  "grading": {
+    "knownCoverage": 0.9073569482288828,
+    "challengeShare": 0.09264305177111716,
+    "coverageByLevel": {
+      "1": 0.5858310626702997,
+      "2": 0.7275204359673024,
+      "3": 0.8147138964577657,
+      "4": 0.8746594005449592,
+      "5": 0.9073569482288828,
+      "6": 0.9400544959128065,
+      "7": 0.9618528610354223
+    },
+    "aboveLevel": [
+      "评",
+      "业",
+      "却是",
+      "评委",
+      "扣",
+      "啦",
+      "老乡",
+      "犯",
+      "私下",
+      "嘛",
+      "经",
+      "闷",
+      "不值",
+      "哎",
+      "净",
+      "添",
+      "憋"
+    ],
+    "gradedAt": "2026-12-01T03:59:08.462Z"
+  }
+}
