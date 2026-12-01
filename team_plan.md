@@ -246,7 +246,7 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T4.2 | Claude | done | #37, (this PR) | Pages deploy + installable PWA, offline after first visit |
 | T4.4 | Claude | done | #40, (this PR) | episode generation on GitHub Actions |
 | T4.5 | Claude | todo | | bring-your-own-key AI partner on the website |
-| T0.7 | Claude | todo | | ~80 more HSK 6 spoken expressions |
+| T0.7 | Claude | done | (this PR) | +72 expressions (8 L5, 64 L6), gossip and pushback phrases |
 | T4.3 | Claude | todo | | |
 
 Status values: `todo` · `in-progress` · `review` · `done` · `blocked`
