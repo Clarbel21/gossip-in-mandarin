@@ -1,73 +1,1586 @@
 [
- {"id":"g4-ba","name":"把字句","nameEn":"ba construction","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"\"Ba\" sentence","summary":"把 + 确定的对象 + 动作 + 结果。说话人关心的是这个对象后来怎么样了，而不是单纯报一个动作。"},
- {"id":"g4-bei","name":"被字句","nameEn":"bei passive","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Using \"bei\" sentences","summary":"受事放到句首，用 被 引出施事；常用于说不太好的遭遇，也可以只说结果不说谁做的。"},
- {"id":"g4-result-comp","name":"结果补语","nameEn":"result complement","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Result complements","summary":"动词后面接 好、完、错、懂 等，把动作造成的结果一起说出来；否定用 没。"},
- {"id":"g4-direction-comp","name":"趋向补语","nameEn":"directional complement","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Direction complement","summary":"来、去、起来、下去 跟在动词后，表示动作方向，也能表示状态开始或继续。"},
- {"id":"g4-potential-comp","name":"可能补语","nameEn":"potential complement","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Potential complement","summary":"看得懂 / 听不清：在结果补语前插 得 或 不，说有没有能力或条件达到那个结果。"},
- {"id":"g4-shi-de","name":"是……的","nameEn":"cleft with shi...de","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing past events with \"shi...de\"","summary":"把已经发生的事的时间、地点、方式、执行者放进 是 和 的 中间，用来强调那一项信息。"},
- {"id":"g4-existential","name":"存现句","nameEn":"existential sentence","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Existential sentences","summary":"处所 + 动词 + 着/了 + 名词，比如 桌上放着一杯咖啡；先给场景，再给人或物。"},
- {"id":"g4-pivot","name":"兼语句","nameEn":"pivot sentence","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Causative verbs","summary":"让/叫/请/派 + 人 + 再做一件事；同一个名词既是前一个动词的宾语，又是后一个动词的主语。"},
- {"id":"g4-yi-bi-yi","name":"一……比……一……","nameEn":"one... after another...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"one by one\" with \"yi\"","summary":"两个量词重复使用，表示程度随时间递进，例如 一天比一天忙。"},
- {"id":"g4-yue-yue","name":"越……越……","nameEn":"the more... the more...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"the more... the more...\"","summary":"前后两项一起变化：越想越不对劲、越说越乱。适合讲八卦时推进情节。"},
- {"id":"g4-yibian","name":"一边……一边……","nameEn":"doing two things at once","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"simultaneously\" with \"yibian\"","summary":"两个动作同时发生；口语里也可只说 边……边……。"},
- {"id":"g4-budan","name":"不但……而且……","nameEn":"not only... but also","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Many types of \"not only... but also...\"","summary":"递进关系：后一层比前一层更进一步，后半句常用 还、也、而且 配合。"},
- {"id":"g4-suiran","name":"虽然……但是……","nameEn":"although... but...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"although\" with \"suiran\"","summary":"先承认一个事实，再转折说出更重要的看法；口语后半句的 但是 常省略。"},
- {"id":"g4-yinwei","name":"因为……所以……","nameEn":"because... so...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Cause/Effect Statements","summary":"说明原因和结果；聊天时常常只说 因为……，让对方自己补结果。"},
- {"id":"g4-jiran","name":"既然……就……","nameEn":"since... then...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"since\" with \"jiran\"","summary":"拿双方都知道的事实当前提，再给出建议或决定，带一点「那就别再纠结」的语气。"},
- {"id":"g4-yaoshi","name":"要是……就……","nameEn":"if... then...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"if... then...\" with \"yaoshi\"","summary":"口语化的假设；探讨别人会怎么做时特别好用：要是你，你会……？"},
- {"id":"g4-zhiyao","name":"只要……就……","nameEn":"as long as...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"as long as\" with \"zhiyao\"","summary":"给出达成某事的最低条件，语气比 只有……才…… 宽松。"},
- {"id":"g4-chufei","name":"除非……才……","nameEn":"unless... only then...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"unless\" with \"chufei\"","summary":"把唯一条件放在前面，暗示其他情况都不会发生。"},
- {"id":"g4-buguan","name":"不管/无论……都……","nameEn":"no matter... still...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"no matter\" with \"buguan\"","summary":"先撇开各种变化，再强调结果不变；疑问词常出现在前半句：不管谁说都不听。"},
- {"id":"g4-jishi","name":"即使……也……","nameEn":"even if... still...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"even if...\" with \"jishi\"","summary":"退一步承认假设成立，结论仍不改变；比 虽然 更假设化。"},
- {"id":"g4-yijiu","name":"一……就……","nameEn":"as soon as...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Events in quick succession with \"yi... jiu...\"","summary":"两件事紧挨着发生；也可表示「只要一……就会……」的规律。"},
- {"id":"g4-lian","name":"连……都/也……","nameEn":"even... (negative)","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"even\" with \"lian\" and \"dou\"","summary":"把最不可能的一项拎出来强调，常配否定：连招呼都没打。"},
- {"id":"g4-bi","name":"比……更/还……","nameEn":"comparison with bi","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Comparing sentences","summary":"比较两种人或事；差量放在 比 字句后面：比我以为的还离谱。"},
- {"id":"g4-youde","name":"有的……有的……","nameEn":"some... others...","level":4,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points","cgwName":"Expressing \"some\" with \"youde\"","summary":"把一群人分成几种情况来列举，讲群里反应时很常用。"},
- {"id":"g5-jinguan","name":"尽管……还是……","nameEn":"despite... still...","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Expressing \"although\" with \"jinguan\"","summary":"语气比 虽然 重，强调阻碍很大但结果没变。"},
- {"id":"g5-dao","name":"倒（反预期）","nameEn":"dao as unexpected contrast","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Expressing contrariness with \"dao\"","summary":"放在动词或形容词前，表示和常理或预期相反：雨没停，倒大起来了。"},
- {"id":"g5-que","name":"却","nameEn":"que adversative adverb","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"The \"however\" adverb \"que\"","summary":"书面色彩稍重的转折，放在主语后、动词前；聊八卦时用来制造反差。"},
- {"id":"g5-guanyu","name":"关于/对于/至于","nameEn":"about / regarding / as for","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Comparing \"guanyu\" and \"duiyu\"","summary":"三个介词都引出话题，但落点不同：关于 是范围，对于 是对象，至于 是转到另一件事。"},
- {"id":"g5-tongguo","name":"通过……来……","nameEn":"by means of","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Expressing \"through\" with \"tongguo\"","summary":"说明用什么办法达到目的；后面常接 来 + 动词。"},
- {"id":"g5-suizhe","name":"随着……","nameEn":"along with...","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Expressing \"along with\" with \"suizhe\"","summary":"两件事同步变化，前半句给背景趋势，后半句给结果。"},
- {"id":"g5-zhi","name":"值得 + 动词","nameEn":"worth doing","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Expressing \"to be worth\" doing with \"zhide\"","summary":"后面直接跟动词或动词短语，表示某件事值得做、值得考虑。"},
- {"id":"g5-chadian","name":"差点儿","nameEn":"almost","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Expressing \"almost\" using \"chadian\"","summary":"说一件事差一点就发生；肯定和否定形式有时意思相反，要按语境判断。"},
- {"id":"g5-feibu","name":"非……不可","nameEn":"insist on / must","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Adding emphasis with \"fei....buke\"","summary":"强调一定要做到，或没有办法避免；口语里也常缩成 非得。"},
- {"id":"g5-weibi","name":"未必/不一定","nameEn":"not necessarily","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Comparing \"kending\" \"queding\" and \"yiding\"","summary":"温和地不同意对方的判断，给讨论留出余地。"},
- {"id":"g5-bingbu","name":"并不……","nameEn":"not at all","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Emphasizing a negation with \"bing\"","summary":"用来纠正对方的推测：这事并不复杂。比 不 多一层反驳意味。"},
- {"id":"g5-haide","name":"害得……","nameEn":"cause someone trouble","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Indicating negative impact with \"haide\"","summary":"前半句给原因，后半句说别人因此吃亏或麻烦，带一点抱怨。"},
- {"id":"g5-zhaozhe","name":"V着V着就……","nameEn":"while doing... suddenly...","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Using \"zhe\" when \"verbing away\"","summary":"同一动词重复加 着，表示动作进行中出现新情况。"},
- {"id":"g5-fenshu","name":"分数：分之","nameEn":"fraction pattern","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Expressing fractions with \"fenzhi\"","summary":"分母在前、分子在后：三分之一。讲比例、概率时常见。"},
- {"id":"g5-bei","name":"倍","nameEn":"times / multiples","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Expressing \"multiples\" with \"bei\"","summary":"比较数量倍数：现在的工资是三年前的两倍。"},
- {"id":"g5-buru","name":"不如/不及","nameEn":"not as good as","level":5,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points","cgwName":"Comparing sentences","summary":"用比较句表达「比不上」，后面接比较对象和第二项。"},
- {"id":"g6-yuqi","name":"与其……不如……","nameEn":"rather than... better to...","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing \"rather than...\" with \"yuqi... buru\"","summary":"在两种做法里明确选后一种，带劝告意味。"},
- {"id":"g6-ningke","name":"宁可……也不……","nameEn":"would rather... than...","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing preference with \"ningke\"","summary":"为了坚持前一项，主动放弃后一项，语气坚决。"},
- {"id":"g6-guran","name":"固然……但……","nameEn":"admittedly... but...","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing \"admittedly\" with \"guran\"","summary":"先让步承认对方说得有道理，再转到自己的重点，适合辩论式聊天。"},
- {"id":"g6-faner","name":"不但不……反而……","nameEn":"on the contrary","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Comparing \"fan'er\" and \"xiangfan\"","summary":"结果和预期正好相反，用来讲事与愿违的转折。"},
- {"id":"g6-hekuang","name":"何况","nameEn":"let alone","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing \"let alone\" with \"hekuang\"","summary":"用更弱的一方作补充论证：他都不信，何况我们。"},
- {"id":"g6-shangqie","name":"尚且……何况……","nameEn":"even... let alone...","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing \"let alone\" with \"hekuang\"","summary":"先举一个程度较深的情况，再推到程度浅的，书面色彩较强。"},
- {"id":"g6-tangruo","name":"倘若/假若","nameEn":"if / supposing","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Use \"tangruo\" to express \"if\"","summary":"比 如果 更书面化的假设，口语里偶尔用来故意讲得郑重。"},
- {"id":"g6-zongshi","name":"纵然/即使","nameEn":"even though","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing \"even if...\" with \"jishi\"","summary":"极端让步，后面常配 也、仍然；小说和评论里比日常对话更常见。"},
- {"id":"g6-yimian","name":"以免/避免","nameEn":"so as to avoid","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"\"In order to avoid\" with \"yimian\"","summary":"前半句说做法，后半句说不希望发生的事。"},
- {"id":"g6-conger","name":"从而/进而","nameEn":"thereby / further","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing \"thus\" with \"cong'er\"","summary":"连接前后两个动作或结果，表示前者带来后者或使事情更进一步。"},
- {"id":"g6-yizhi","name":"以至于/以致","nameEn":"so much so that","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Advanced grammar points","summary":"前半句程度很深，后半句说由此产生的结果，常是不好的结果。"},
- {"id":"g6-wufei","name":"无非","nameEn":"nothing but","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing \"nothing but\" with \"wufei\"","summary":"把事情往简单里说：无非就是想多聊两句。带一点看透了的感觉。"},
- {"id":"g6-wei","name":"未尝不可","nameEn":"not impossible","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Advanced grammar points","summary":"双重否定表示「倒也可以」，语气保留，不把话说死。"},
- {"id":"g6-mian","name":"未免","nameEn":"rather too","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing \"rather\" with \"mian\"","summary":"对程度做委婉的负面评价：未免太较真了。"},
- {"id":"g6-qibushi","name":"岂不是……？","nameEn":"wouldn't that be...?","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"\"Could it be that\" with \"qibushi\"","summary":"反问句，把明显的结论交给对方自己说出来。"},
- {"id":"g6-raner","name":"然而","nameEn":"however","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Expressing \"however\" with \"ran'er\"","summary":"书面转折连词，聊日常时少用；用在正式转述或观点段落里。"},
- {"id":"g6-suo","name":"所……的","nameEn":"nominalizer with suo","level":6,"link":"https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points","cgwName":"Using the \"suo\" structure","summary":"把动词短语名词化，常见于书面语和固定表达：众所周知、所见所闻。"},
- {"id":"g7-nainai","name":"乃至","nameEn":"even / up to","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Advanced grammar points","summary":"递进到更高或更极端的程度，书面语色彩强。"},
- {"id":"g7-huolun","name":"遑论","nameEn":"let alone (formal)","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Expressing \"let alone\" with \"hekuang\"","summary":"比 何况 更文言，先说连基本项都做不到，更别说另一项。"},
- {"id":"g7-yihuo","name":"抑或","nameEn":"or perhaps","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Advanced grammar points","summary":"书面选择连词，连接两种可能性，语气比 或者 郑重。"},
- {"id":"g7-mofei","name":"莫非","nameEn":"could it be that","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"\"Could it be that\" with \"qibushi\"","summary":"表示带着惊讶的猜测：莫非他早就知道了？"},
- {"id":"g7-bukeishi","name":"不愧","nameEn":"deserves to be","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Expressing \"to be worthy of\" with \"bukuishi\"","summary":"名副其实，常配 是、称得上，用于称赞。"},
- {"id":"g7-pianpian","name":"偏偏","nameEn":"contrary to expectations","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Expressing \"contrary to expectations\" with \"pianpian\"","summary":"强调偏偏就是那个人、那件事，带明显的无奈或不满。"},
- {"id":"g7-jingran","name":"竟然","nameEn":"unexpectedly","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Expressing the unexpected with \"jingran\"","summary":"说话人觉得意外，放在动词前；讲八卦转折时很常用。"},
- {"id":"g7-guoran","name":"果然","nameEn":"as expected","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Expressing \"as expected\" with \"guoran\"","summary":"事情和预想一致，常带一点「我就知道」的语气。"},
- {"id":"g7-sihu","name":"似乎","nameEn":"seemingly","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Expressing \"as if\" with \"sihu\"","summary":"比 好像 更书面化的推测，避免把话说满。"},
- {"id":"g7-zheng","name":"纵使","nameEn":"even if (formal)","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Advanced grammar points","summary":"相当于 即使，语气更郑重，多见于评论和书面叙事。"},
- {"id":"g7-weizhi","name":"为之","nameEn":"for it / because of it","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Advanced grammar points","summary":"为 + 之 的凝固形式，书面语里代替「为这件事」。"},
- {"id":"g7-zaibu","name":"再不……也……","nameEn":"even so","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Expressing \"even so\" with \"zaibu... ye...\"","summary":"退到最差的情况也不改变结论，语气比 即使 更强。"},
- {"id":"g7-yishi","name":"未尝/未始","nameEn":"not necessarily (formal)","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Advanced grammar points","summary":"古雅的否定推测，现代口语里少用，读正式材料时会遇到。"},
- {"id":"g7-yilu","name":"一律","nameEn":"without exception","level":7,"link":"https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points","cgwName":"Expressing \"no exception\" with \"yilu\"","summary":"全部按同一方式处理，不留例外，常见于规定和公告。"}
+  {
+    "id": "g4-ba",
+    "name": "把字句",
+    "nameEn": "ba construction",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "\"Ba\" sentence",
+    "summary": "把 + 确定的对象 + 动作 + 结果。说话人关心的是这个对象后来怎么样了，而不是单纯报一个动作。"
+  },
+  {
+    "id": "g4-bei",
+    "name": "被字句",
+    "nameEn": "bei passive",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Using \"bei\" sentences",
+    "summary": "受事放到句首，用 被 引出施事；常用于说不太好的遭遇，也可以只说结果不说谁做的。"
+  },
+  {
+    "id": "g4-bi",
+    "name": "比……更/还……",
+    "nameEn": "comparison with bi",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Comparing sentences",
+    "summary": "比较两种人或事；差量放在 比 字句后面：比我以为的还离谱。"
+  },
+  {
+    "id": "g4-budan",
+    "name": "不但……而且……",
+    "nameEn": "not only... but also",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Many types of \"not only... but also...\"",
+    "summary": "递进关系：后一层比前一层更进一步，后半句常用 还、也、而且 配合。"
+  },
+  {
+    "id": "g4-buguan",
+    "name": "不管/无论……都……",
+    "nameEn": "no matter... still...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"no matter\" with \"buguan\"",
+    "summary": "先撇开各种变化，再强调结果不变；疑问词常出现在前半句：不管谁说都不听。"
+  },
+  {
+    "id": "g4-chufei",
+    "name": "除非……才……",
+    "nameEn": "unless... only then...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"unless\" with \"chufei\"",
+    "summary": "把唯一条件放在前面，暗示其他情况都不会发生。"
+  },
+  {
+    "id": "g4-direction-comp",
+    "name": "趋向补语",
+    "nameEn": "directional complement",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Direction complement",
+    "summary": "来、去、起来、下去 跟在动词后，表示动作方向，也能表示状态开始或继续。"
+  },
+  {
+    "id": "g4-existential",
+    "name": "存现句",
+    "nameEn": "existential sentence",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Existential sentences",
+    "summary": "处所 + 动词 + 着/了 + 名词，比如 桌上放着一杯咖啡；先给场景，再给人或物。"
+  },
+  {
+    "id": "g4-jiran",
+    "name": "既然……就……",
+    "nameEn": "since... then...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"since\" with \"jiran\"",
+    "summary": "拿双方都知道的事实当前提，再给出建议或决定，带一点「那就别再纠结」的语气。"
+  },
+  {
+    "id": "g4-jishi",
+    "name": "即使……也……",
+    "nameEn": "even if... still...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"even if...\" with \"jishi\"",
+    "summary": "退一步承认假设成立，结论仍不改变；比 虽然 更假设化。"
+  },
+  {
+    "id": "g4-lian",
+    "name": "连……都/也……",
+    "nameEn": "even... (negative)",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"even\" with \"lian\" and \"dou\"",
+    "summary": "把最不可能的一项拎出来强调，常配否定：连招呼都没打。"
+  },
+  {
+    "id": "g4-pivot",
+    "name": "兼语句",
+    "nameEn": "pivot sentence",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Causative verbs",
+    "summary": "让/叫/请/派 + 人 + 再做一件事；同一个名词既是前一个动词的宾语，又是后一个动词的主语。"
+  },
+  {
+    "id": "g4-potential-comp",
+    "name": "可能补语",
+    "nameEn": "potential complement",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Potential complement",
+    "summary": "看得懂 / 听不清：在结果补语前插 得 或 不，说有没有能力或条件达到那个结果。"
+  },
+  {
+    "id": "g4-result-comp",
+    "name": "结果补语",
+    "nameEn": "result complement",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Result complements",
+    "summary": "动词后面接 好、完、错、懂 等，把动作造成的结果一起说出来；否定用 没。"
+  },
+  {
+    "id": "g4-shi-de",
+    "name": "是……的",
+    "nameEn": "cleft with shi...de",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing past events with \"shi...de\"",
+    "summary": "把已经发生的事的时间、地点、方式、执行者放进 是 和 的 中间，用来强调那一项信息。"
+  },
+  {
+    "id": "g4-suiran",
+    "name": "虽然……但是……",
+    "nameEn": "although... but...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"although\" with \"suiran\"",
+    "summary": "先承认一个事实，再转折说出更重要的看法；口语后半句的 但是 常省略。"
+  },
+  {
+    "id": "g4-yaoshi",
+    "name": "要是……就……",
+    "nameEn": "if... then...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"if... then...\" with \"yaoshi\"",
+    "summary": "口语化的假设；探讨别人会怎么做时特别好用：要是你，你会……？"
+  },
+  {
+    "id": "g4-yi-bi-yi",
+    "name": "一……比……一……",
+    "nameEn": "one... after another...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"one by one\" with \"yi\"",
+    "summary": "两个量词重复使用，表示程度随时间递进，例如 一天比一天忙。"
+  },
+  {
+    "id": "g4-yibian",
+    "name": "一边……一边……",
+    "nameEn": "doing two things at once",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"simultaneously\" with \"yibian\"",
+    "summary": "两个动作同时发生；口语里也可只说 边……边……。"
+  },
+  {
+    "id": "g4-yijiu",
+    "name": "一……就……",
+    "nameEn": "as soon as...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Events in quick succession with \"yi... jiu...\"",
+    "summary": "两件事紧挨着发生；也可表示「只要一……就会……」的规律。"
+  },
+  {
+    "id": "g4-yinwei",
+    "name": "因为……所以……",
+    "nameEn": "because... so...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Cause/Effect Statements",
+    "summary": "说明原因和结果；聊天时常常只说 因为……，让对方自己补结果。"
+  },
+  {
+    "id": "g4-youde",
+    "name": "有的……有的……",
+    "nameEn": "some... others...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"some\" with \"youde\"",
+    "summary": "把一群人分成几种情况来列举，讲群里反应时很常用。"
+  },
+  {
+    "id": "g4-yue-yue",
+    "name": "越……越……",
+    "nameEn": "the more... the more...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"the more... the more...\"",
+    "summary": "前后两项一起变化：越想越不对劲、越说越乱。适合讲八卦时推进情节。"
+  },
+  {
+    "id": "g4-zhiyao",
+    "name": "只要……就……",
+    "nameEn": "as long as...",
+    "level": 4,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK4_grammar_points",
+    "cgwName": "Expressing \"as long as\" with \"zhiyao\"",
+    "summary": "给出达成某事的最低条件，语气比 只有……才…… 宽松。"
+  },
+  {
+    "id": "g5-a-de-a",
+    "name": "A的A，B的B",
+    "nameEn": "A的A, B的B",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "A的A, B的B",
+    "summary": "把同一类成分分别强调一遍，用来对照两种人或两种做法。"
+  },
+  {
+    "id": "g5-a-lai-a-qu",
+    "name": "A来A去",
+    "nameEn": "A来A去 pattern",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "A来A去 pattern",
+    "summary": "同一个动词重复，中间夹来去，表示动作反复进行，常带一点不耐烦。"
+  },
+  {
+    "id": "g5-ba3",
+    "name": "把字句：处置和结果",
+    "nameEn": "Ba sentences with handling",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Ba sentences with handling",
+    "summary": "把后面的对象要有确定范围，动作后常带结果、趋向或数量，说明对象被怎样处理。"
+  },
+  {
+    "id": "g5-bici-ruci",
+    "name": "彼此、如此（指示代词）",
+    "nameEn": "Demonstrative pronouns",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Demonstrative pronouns",
+    "summary": "用来指双方或前面提到的情况，比单说这、那更明确地回指上下文。"
+  },
+  {
+    "id": "g5-bude-liao",
+    "name": "不得了",
+    "nameEn": "Budeliao",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Budeliao",
+    "summary": "放在形容词或动词后表示程度极深，也可单独说，带夸张和感叹语气。"
+  },
+  {
+    "id": "g5-bugandang",
+    "name": "不敢当",
+    "nameEn": "Bugandang",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Bugandang",
+    "summary": "别人夸奖或客气时用来谦虚回应，意思是自己承受不起这份称赞。"
+  },
+  {
+    "id": "g5-buguan-zenyang",
+    "name": "不管怎样说",
+    "nameEn": "No matter what",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "No matter what",
+    "summary": "先兜住各种说法，再给出自己的结论，语气像是在做最后总结。"
+  },
+  {
+    "id": "g5-chufei-cai",
+    "name": "除非……，才……",
+    "nameEn": "Only if then",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Only if then",
+    "summary": "把某件事说成唯一条件，强调只有满足它才会有后面的结果。"
+  },
+  {
+    "id": "g5-chufei-fouze",
+    "name": "除非……，否则/不然……",
+    "nameEn": "Unless otherwise",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Unless otherwise",
+    "summary": "先给出一个必须满足的条件，再说明不满足会怎样，语气比要是更坚决。"
+  },
+  {
+    "id": "g5-compare5",
+    "name": "比较句：跟……相比、形容词+数量补语",
+    "nameEn": "Comparison patterns",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Comparison patterns",
+    "summary": "比较对象可以放在跟……相比里，也可以在形容词后用数量补语说明差多少。"
+  },
+  {
+    "id": "g5-complex1",
+    "name": "二重复句：单句+复句、复句+单句",
+    "nameEn": "Two-layer complex sentences",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Two-layer complex sentences",
+    "summary": "一个复句里再套一层简单句或复句，理解时先找主转折，再看补充层。"
+  },
+  {
+    "id": "g5-cong-lai-kan",
+    "name": "从……来看",
+    "nameEn": "Judging from",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Judging from",
+    "summary": "先给出观察的角度或依据，再引出自己的判断，常用来引出评价。"
+  },
+  {
+    "id": "g5-conger",
+    "name": "从而、加上、一旦等连词",
+    "nameEn": "Connecting clauses",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Connecting clauses",
+    "summary": "这些词把前后分句连成因果、补充或条件关系，让解释听起来更有层次。"
+  },
+  {
+    "id": "g5-dao",
+    "name": "倒是、居然、明明等语气副词",
+    "nameEn": "Modal adverbs",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Expressing contrariness with \"dao\"",
+    "summary": "这类词给句子加上反预期、意外或强调的口吻；差点儿还表示事情差一点就发生。"
+  },
+  {
+    "id": "g5-dao-weizhi",
+    "name": "到……为止",
+    "nameEn": "Up to",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Up to",
+    "summary": "给动作或状态划一个终点，说明持续到某个时间或程度就停止。"
+  },
+  {
+    "id": "g5-de-liao",
+    "name": "得了",
+    "nameEn": "Dele",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Dele",
+    "summary": "口语里常用来劝止或表示算了，也可放在动词后表示能力强，要看语境。"
+  },
+  {
+    "id": "g5-degree-adverbs",
+    "name": "过于、稍微、尤其（程度副词）",
+    "nameEn": "Degree adverbs",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Degree adverbs",
+    "summary": "放在形容词或心理动词前调节程度，可提醒过分、程度轻或在一类中特别突出。"
+  },
+  {
+    "id": "g5-degree-comp2",
+    "name": "程度补语：不得了、慌、透",
+    "nameEn": "Degree complements",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Degree complements",
+    "summary": "形容词或心理动词后接程度补语，把感受的强烈程度直接说出来。"
+  },
+  {
+    "id": "g5-direction-time",
+    "name": "趋向补语的时间用法",
+    "nameEn": "Directional complements for time",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Directional complements for time",
+    "summary": "上、起来可表示动作开始，下去、下来可表示状态持续，不只是真实方向。"
+  },
+  {
+    "id": "g5-frequency-adverbs",
+    "name": "偶尔、再次（频率副词）",
+    "nameEn": "Frequency adverbs",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Frequency adverbs",
+    "summary": "说明事情发生次数少或又发生一次，位置通常在主语后、动词前。"
+  },
+  {
+    "id": "g5-fuzhi",
+    "name": "用代词复指",
+    "nameEn": "Pronoun reference across sentences",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Pronoun reference across sentences",
+    "summary": "后句用代词回指前句的人或事，让几句连成一段，避免重复名词。"
+  },
+  {
+    "id": "g5-gou-de",
+    "name": "够……的",
+    "nameEn": "Enough to",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Enough to",
+    "summary": "放在形容词后表示程度已经达到某种标准，常带满意或不以为然的口吻。"
+  },
+  {
+    "id": "g5-gui-gui",
+    "name": "X归X，Y归Y",
+    "nameEn": "X is X, Y is Y",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "X is X, Y is Y",
+    "summary": "先承认一方有道理，再强调另一方不能被混为一谈，适合讲条件。"
+  },
+  {
+    "id": "g5-huoshi",
+    "name": "或是……，或是……",
+    "nameEn": "Either or",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Either or",
+    "summary": "给出两个或多个可选情况，语气比或者略书面，常成对出现。"
+  },
+  {
+    "id": "g5-jiang-prep",
+    "name": "将（介词）",
+    "nameEn": "Preposition jiang",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Preposition jiang",
+    "summary": "用于较正式的陈述，引出动作要达到的目的或造成的结果，日常口语里多用把或为。"
+  },
+  {
+    "id": "g5-jinguan",
+    "name": "尽管……但是/可是……",
+    "nameEn": "Although still",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Expressing \"although\" with \"jinguan\"",
+    "summary": "先承认阻碍很大，再说结果没有改变，转折语气比虽然更重。"
+  },
+  {
+    "id": "g5-jishi-ye",
+    "name": "即使……，也……",
+    "nameEn": "Even if still",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Even if still",
+    "summary": "先假设一种极端情况，再强调结果仍不变，常用来表示决心或判断。"
+  },
+  {
+    "id": "g5-kan-ni-x",
+    "name": "看你X的/瞧他X的",
+    "nameEn": "Look at you doing X",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Look at you doing X",
+    "summary": "用看起来像责怪的口吻提醒对方某种行为明显，熟人之间常带玩笑。"
+  },
+  {
+    "id": "g5-ke-emph",
+    "name": "用副词可表示强调",
+    "nameEn": "Emphasis with ke",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Emphasis with ke",
+    "summary": "可放在形容词或动词前加强语气，常带提醒、感叹或反驳意味。"
+  },
+  {
+    "id": "g5-manner-adverbs",
+    "name": "偷偷（方式副词）",
+    "nameEn": "Manner adverbs",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Manner adverbs",
+    "summary": "描写动作怎样进行，强调不让人知道，多用于讲小动作或隐瞒的事。"
+  },
+  {
+    "id": "g5-measure-nouns",
+    "name": "册、朵、幅等量词",
+    "nameEn": "Noun measure words",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Noun measure words",
+    "summary": "这些量词分别搭配书、花、画等名词，用在数词和名词之间，让数量说法更自然。"
+  },
+  {
+    "id": "g5-mei-a-mei-b",
+    "name": "没A没B",
+    "nameEn": "没A没B pattern",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "没A没B pattern",
+    "summary": "用两个并列成分强调全都没有，语气比没有更口语，也更有画面感。"
+  },
+  {
+    "id": "g5-meiyou-jiu-meiyou",
+    "name": "没有……就没有……",
+    "nameEn": "No no",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "No no",
+    "summary": "用两个否定结构强调前者是后者的必要条件，说起来有总结感。"
+  },
+  {
+    "id": "g5-multi-adverbials",
+    "name": "多项状语",
+    "nameEn": "Multiple adverbials",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Multiple adverbials",
+    "summary": "一个动词前可以叠几个状语，顺序一般按时间、处所、范围、方式、程度排列。"
+  },
+  {
+    "id": "g5-na-lai-shuo",
+    "name": "拿……来说",
+    "nameEn": "Take as an example",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Take as an example",
+    "summary": "先点出一个例子，再围绕它展开说明，比比如更强调这个例子有代表性。"
+  },
+  {
+    "id": "g5-object-types1",
+    "name": "施事宾语和受事宾语",
+    "nameEn": "Agent and patient objects",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Agent and patient objects",
+    "summary": "宾语不一定都是动作的承受者，也可以是动作发出者或动作涉及的对象。"
+  },
+  {
+    "id": "g5-passive3",
+    "name": "意念被动句",
+    "nameEn": "Notional passive",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Notional passive",
+    "summary": "句中不用被，但主语明显是受事，靠语义判断被动，常出现在口语叙述里。"
+  },
+  {
+    "id": "g5-ping",
+    "name": "凭",
+    "nameEn": "Preposition ping",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Preposition ping",
+    "summary": "表示依靠某种条件、资格或证据去做某事，后面常接名词短语。"
+  },
+  {
+    "id": "g5-pivot3",
+    "name": "兼语句：叫、令、使、让",
+    "nameEn": "Pivot sentences with causation",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Pivot sentences with causation",
+    "summary": "前一个动词的宾语同时是后一个动词的主语，常用来说明谁让谁做了什么。"
+  },
+  {
+    "id": "g5-potential-bude",
+    "name": "动词+得/不得",
+    "nameEn": "Potential complement with de/bude",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Potential complement with de/bude",
+    "summary": "在动词后加得或不得，说明能不能、该不该做，口语里常见买不得这类说法。"
+  },
+  {
+    "id": "g5-scope-adverbs",
+    "name": "大都（范围副词）",
+    "nameEn": "Scope adverb",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Scope adverb",
+    "summary": "表示大部分情况如此，语气比都留有余地，常用来概括现象。"
+  },
+  {
+    "id": "g5-serial3",
+    "name": "连动句：因果、转折、条件",
+    "nameEn": "Serial verb sentences",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Serial verb sentences",
+    "summary": "两个动词性短语连用时，可以表达前因后果、转折或条件，不能只按先后理解。"
+  },
+  {
+    "id": "g5-shenglue",
+    "name": "带省略成分的句群",
+    "nameEn": "Ellipsis in a sentence group",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Ellipsis in a sentence group",
+    "summary": "后句省去前文已有的主语或宾语，靠上下文补出来，口语里很常见。"
+  },
+  {
+    "id": "g5-shenme-x",
+    "name": "X什么X",
+    "nameEn": "What X",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "What X",
+    "summary": "把对方刚说的词拿来反问，表示不认同或不耐烦，语气要看场合。"
+  },
+  {
+    "id": "g5-shenme-x-bu-x",
+    "name": "什么X不X（的）",
+    "nameEn": "What X or not",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "What X or not",
+    "summary": "用反问式说法否定某个说法的必要，常带不屑或劝止。"
+  },
+  {
+    "id": "g5-shi-ta",
+    "name": "X是它，Y也是它",
+    "nameEn": "It is both X and Y",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "It is both X and Y",
+    "summary": "用同一个指代强调两种说法指的是同一件事，常用来点破绕弯的话。"
+  },
+  {
+    "id": "g5-shuo-a-jiu-a",
+    "name": "说A就A",
+    "nameEn": "说A就A pattern",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "说A就A pattern",
+    "summary": "表示说到做到或动作说发生就发生，常用来夸人痛快或抱怨太突然。"
+  },
+  {
+    "id": "g5-state-comp2",
+    "name": "状态补语：动词/形容词+得+短语",
+    "nameEn": "State complements",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "State complements",
+    "summary": "用得后面的短语描写动作或状态达到的样子，能让叙述更具体。"
+  },
+  {
+    "id": "g5-suizhe",
+    "name": "随着……",
+    "nameEn": "Along with",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Expressing \"along with\" with \"suizhe\"",
+    "summary": "前半句给出一个变化或趋势，后半句说同步出现的结果，常用来铺垫背景。"
+  },
+  {
+    "id": "g5-time-adverbs",
+    "name": "不时、仍旧、一向（时间副词）",
+    "nameEn": "Time adverbs",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Time adverbs",
+    "summary": "说明动作或状态在时间上的重复、持续或一贯性，常放在动词前。"
+  },
+  {
+    "id": "g5-wei-de-shi",
+    "name": "……，为的是……",
+    "nameEn": "So as to",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "So as to",
+    "summary": "把目的放在后半句说明，强调做前面这件事是为了什么。"
+  },
+  {
+    "id": "g5-x-bude",
+    "name": "X也X不得，Y也Y不得",
+    "nameEn": "Can neither do X nor Y",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Can neither do X nor Y",
+    "summary": "两个动作都说做不得，强调怎么做都不合适，常带抱怨。"
+  },
+  {
+    "id": "g5-yaoshi-fouze",
+    "name": "要是……，否则……",
+    "nameEn": "If otherwise",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "If otherwise",
+    "summary": "先说希望发生的情况，再用否则点出不做会怎样，给对方一个选择。"
+  },
+  {
+    "id": "g5-ye-bu-shi",
+    "name": "X也不是，Y也不是",
+    "nameEn": "Neither X nor Y",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Neither X nor Y",
+    "summary": "摆出两种都不满意的选择，表现说话人左右为难或故意挑剔。"
+  },
+  {
+    "id": "g5-yehao",
+    "name": "也好",
+    "nameEn": "Particle yehao",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Particle yehao",
+    "summary": "放在并列的两项后面，表示不管选哪一种都可以，常成对使用。"
+  },
+  {
+    "id": "g5-yibian",
+    "name": "……，以便……",
+    "nameEn": "So that",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "So that",
+    "summary": "前半句说做法，后半句说希望达到的便利或目的，常用于说明安排。"
+  },
+  {
+    "id": "g5-yidan",
+    "name": "一旦……，就……",
+    "nameEn": "Once then",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Once then",
+    "summary": "强调某个条件一旦成立，后面就会有相应结果，常带提醒或警示意味。"
+  },
+  {
+    "id": "g5-yiju",
+    "name": "依据",
+    "nameEn": "Preposition yiju",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Preposition yiju",
+    "summary": "说明判断或行动所根据的材料、规则，语气比根据稍正式。"
+  },
+  {
+    "id": "g5-yin-er",
+    "name": "……，因而……",
+    "nameEn": "Therefore",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Therefore",
+    "summary": "前半句说明原因，后半句用因而引出结果，比所以更连贯正式。"
+  },
+  {
+    "id": "g5-yizhao",
+    "name": "依照",
+    "nameEn": "Preposition yizhao",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Preposition yizhao",
+    "summary": "表示照着某个规定、样子或顺序来做，强调不偏离依据。"
+  },
+  {
+    "id": "g5-yong-bu-zhao",
+    "name": "用不着",
+    "nameEn": "Yongbuzhao",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Yongbuzhao",
+    "summary": "表示不需要做某事，也常说不用，语气直接时略带劝阻。"
+  },
+  {
+    "id": "g5-you-a-you-b",
+    "name": "有A有B",
+    "nameEn": "有A有B pattern",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "有A有B pattern",
+    "summary": "并列列举两类东西或特点，说明内容丰富、样样都有。"
+  },
+  {
+    "id": "g5-you2",
+    "name": "由2",
+    "nameEn": "Preposition you",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Preposition you",
+    "summary": "引出动作的发出者、起点或责任方，强调事情从谁那里开始、由谁负责。"
+  },
+  {
+    "id": "g5-you3",
+    "name": "有字句：有+着、动词+有",
+    "nameEn": "You sentences",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "You sentences",
+    "summary": "用有说明存在、具有或某处附着着东西，比单纯的存在句信息更丰富。"
+  },
+  {
+    "id": "g5-zai-kanlai",
+    "name": "在……看来",
+    "nameEn": "In one's view",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "In one's view",
+    "summary": "引出某人的看法或立场，后面接判断，语气比我觉得更客观。"
+  },
+  {
+    "id": "g5-zai-ye",
+    "name": "再……也……",
+    "nameEn": "No matter how still",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "No matter how still",
+    "summary": "先让步承认程度，再强调结果不受影响，常用来打消对方的顾虑。"
+  },
+  {
+    "id": "g5-zai-ye-bu",
+    "name": "再也不/没",
+    "nameEn": "Never again",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Never again",
+    "summary": "用再加否定强调事情以后不会再发生，常带告别或决心语气。"
+  },
+  {
+    "id": "g5-zenme-dou",
+    "name": "怎么都/也+不/没",
+    "nameEn": "No matter how not",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "No matter how not",
+    "summary": "用疑问词加否定表示无论怎样都达不到，语气比不管怎样更口语。"
+  },
+  {
+    "id": "g5-zhaozhe",
+    "name": "A着A着",
+    "nameEn": "A着A着 pattern",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Using \"zhe\" when \"verbing away\"",
+    "summary": "同一动词带着重复，表示动作持续中出现新情况，常用于讲故事转折。"
+  },
+  {
+    "id": "g5-zhe-ye-shi",
+    "name": "X着也是X着",
+    "nameEn": "Might as well keep doing",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "Might as well keep doing",
+    "summary": "表示既然已经在做，就暂且继续，常带无奈或随它去的语气。"
+  },
+  {
+    "id": "g5-zhen-you-ni",
+    "name": "真有你/他/她的",
+    "nameEn": "That is so like you",
+    "level": 5,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+    "cgwName": "That is so like you",
+    "summary": "表示某人果然做出符合其性格的事，可惊叹也可轻微讽刺。"
+  },
+  {
+    "id": "g6-a-yi-liang",
+    "name": "A一+量词，B一+量词",
+    "nameEn": "Each one each one",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Each one each one",
+    "summary": "两个名词各配一个量词，描写零散分布或逐个出现的样子。"
+  },
+  {
+    "id": "g6-a-zhe-a-na",
+    "name": "A这A那",
+    "nameEn": "A this and A that",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "A this and A that",
+    "summary": "反复提到同类事情，表示东一件西一件地挑毛病或谈论。"
+  },
+  {
+    "id": "g6-ba4",
+    "name": "把字句：致使",
+    "nameEn": "Ba sentences with causation",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Ba sentences with causation",
+    "summary": "把引出被影响的对象，说明谁或什么使它进入某种状态，主语可以是事物。"
+  },
+  {
+    "id": "g6-benci",
+    "name": "本、此（指示代词）",
+    "nameEn": "Demonstratives ben and ci",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Demonstratives ben and ci",
+    "summary": "比这更书面，常指说话人所在范围或刚提到的内容，日常聊天少用。"
+  },
+  {
+    "id": "g6-bian-adv",
+    "name": "便（关联副词）",
+    "nameEn": "Connective adverb bian",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Connective adverb bian",
+    "summary": "连接前后动作或情况，表示接着发生或条件成立后的结果，比就书面。"
+  },
+  {
+    "id": "g6-bian-conj",
+    "name": "……便……",
+    "nameEn": "Then",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Then",
+    "summary": "前一分句说完条件或时间，后用便引出自然发生的结果，书面色彩较重。"
+  },
+  {
+    "id": "g6-bu-bu",
+    "name": "不……不……",
+    "nameEn": "If not then not",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "If not then not",
+    "summary": "两个否定条件连在一起，表示前者是后者的必要前提。"
+  },
+  {
+    "id": "g6-bu-x-yi-x",
+    "name": "不X不……，一X……",
+    "nameEn": "Once one does X",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Once one does X",
+    "summary": "用否定加一次动作强调只有真正做了才知道，常带劝告意味。"
+  },
+  {
+    "id": "g6-bu-zenme",
+    "name": "不怎么",
+    "nameEn": "Not very",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Not very",
+    "summary": "放在形容词或动词前表示程度不高，语气委婉，比不多一层缓冲。"
+  },
+  {
+    "id": "g6-bu-zenmeyang",
+    "name": "不怎么样",
+    "nameEn": "Not up to much",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Not up to much",
+    "summary": "用来评价人或事物平平无奇，略带否定，熟人之间说更自然。"
+  },
+  {
+    "id": "g6-bushi-hai",
+    "name": "不是……，还/还是……",
+    "nameEn": "Not only but also",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Not only but also",
+    "summary": "先否定一种说法，再补充更进一步的情况，带一点责备或惊叹。"
+  },
+  {
+    "id": "g6-chu",
+    "name": "除（介词）",
+    "nameEn": "Except",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Except",
+    "summary": "表示排除某个对象，常和以外、之外搭配，说明其余都算在内。"
+  },
+  {
+    "id": "g6-complex2",
+    "name": "二重复句：复句+复句",
+    "nameEn": "Two-layer complex sentences",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Two-layer complex sentences",
+    "summary": "两层复句套在一起，先找总的关系，再分辨每一层是因果、转折还是条件。"
+  },
+  {
+    "id": "g6-conj-sentences",
+    "name": "不料、可、若（连词）",
+    "nameEn": "Conjunctions buliao ke ruo",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Conjunctions buliao ke ruo",
+    "summary": "分别引出意外转折、转折和假设，连接分句时比但是、如果更有文采。"
+  },
+  {
+    "id": "g6-conj-words",
+    "name": "而、同、与（连词）",
+    "nameEn": "Conjunctions er tong yu",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Conjunctions er tong yu",
+    "summary": "连接词或短语，表示并列、转折或对照，书面语里比口语更常见。"
+  },
+  {
+    "id": "g6-dao-tou-shang",
+    "name": "X到Y头上来了",
+    "nameEn": "X has come down on Y",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "X has come down on Y",
+    "summary": "表示某种结果或责任落到了某人身上，常带一点突然或无奈。"
+  },
+  {
+    "id": "g6-degree-adverbs",
+    "name": "特、异常（程度副词）",
+    "nameEn": "Degree adverbs",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Degree adverbs",
+    "summary": "口语里特很常用，异常更书面，二者都把程度推到明显高于平常。"
+  },
+  {
+    "id": "g6-direction-state",
+    "name": "趋向补语的状态用法",
+    "nameEn": "Directional complements for states",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Directional complements for states",
+    "summary": "下来、下去、起来、过来跟在形容词后，表示状态开始、继续或恢复。"
+  },
+  {
+    "id": "g6-dong-a-xi-a",
+    "name": "东一A，西一A",
+    "nameEn": "Here a bit there a bit",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Here a bit there a bit",
+    "summary": "表示东西或动作分散、没有条理，常带一点调侃。"
+  },
+  {
+    "id": "g6-faner",
+    "name": "不但不……反而……",
+    "nameEn": "Not only not on the contrary",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Comparing \"fan'er\" and \"xiangfan\"",
+    "summary": "结果和预期正好相反，用来讲事与愿违的转折，后句才是重点。"
+  },
+  {
+    "id": "g6-fangfu",
+    "name": "仿佛",
+    "nameEn": "Seem as if",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Seem as if",
+    "summary": "表示看起来像但不是十分确定，语气比好像更书面，常带描写感。"
+  },
+  {
+    "id": "g6-fangzhe",
+    "name": "放着X不Y",
+    "nameEn": "Have X but not use it",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Have X but not use it",
+    "summary": "明明有条件却不用或不去做，常用来表示不理解或批评。"
+  },
+  {
+    "id": "g6-fanshi",
+    "name": "凡是……，都……",
+    "nameEn": "Whenever all that",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Whenever all that",
+    "summary": "用凡是圈定一个完整范围，强调整体没有例外。"
+  },
+  {
+    "id": "g6-feibu",
+    "name": "非……不可",
+    "nameEn": "Must insist on",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Must insist on",
+    "summary": "强调一定要做到，或没有办法避免；口语里也常说非得。"
+  },
+  {
+    "id": "g6-final-particles",
+    "name": "罢了、啦、嘛（语气助词）",
+    "nameEn": "Final particles",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Final particles",
+    "summary": "放在句末给话加上不过如此、提醒或理所当然的语气，很能体现说话态度。"
+  },
+  {
+    "id": "g6-hao-bu-rongyi",
+    "name": "好（不）容易",
+    "nameEn": "With great difficulty",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "With great difficulty",
+    "summary": "表示费了很大劲才做到，肯定和否定形式意思相反，要按语境判断。"
+  },
+  {
+    "id": "g6-hao-ni-ge",
+    "name": "好你个X",
+    "nameEn": "Well you",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Well you",
+    "summary": "熟人之间假装生气地称呼对方，常带玩笑式责怪。"
+  },
+  {
+    "id": "g6-huo-a-huo-b",
+    "name": "或A或B",
+    "nameEn": "Either A or B",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Either A or B",
+    "summary": "在两个选项间来回选择，语气比或者A或者B紧凑，常见于书面叙述。"
+  },
+  {
+    "id": "g6-jiu-shi-shuo",
+    "name": "就是说/这就是说",
+    "nameEn": "That is to say",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "That is to say",
+    "summary": "用更清楚的话解释前面内容，常在讲完复杂情况后补一句。"
+  },
+  {
+    "id": "g6-jiu-x-ba",
+    "name": "X就X吧",
+    "nameEn": "Let it be X then",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Let it be X then",
+    "summary": "表示勉强接受某种安排或身份，语气里常有不甘或自嘲。"
+  },
+  {
+    "id": "g6-jiusuan",
+    "name": "就算/就是……也……",
+    "nameEn": "Even if still",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Even if still",
+    "summary": "先承认最极端的情况，再强调结论不变，比即使更口语。"
+  },
+  {
+    "id": "g6-ju",
+    "name": "据（介词）",
+    "nameEn": "According to",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "According to",
+    "summary": "引出信息的来源或判断依据，常放在句首，如消息、报告、统计后面。"
+  },
+  {
+    "id": "g6-kan-ba-de",
+    "name": "看/瞧把……X得",
+    "nameEn": "Look what X did to",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Look what X did to",
+    "summary": "用把引出受影响的人，再描述结果，常带惊叹或心疼。"
+  },
+  {
+    "id": "g6-lai-qu-dou-shi",
+    "name": "X来X去，都是/就是……",
+    "nameEn": "However you put it is",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "However you put it is",
+    "summary": "表示绕来绕去结论还是一样，常带一点不耐烦。"
+  },
+  {
+    "id": "g6-le-jiu-le",
+    "name": "X了就X了，（没）有……",
+    "nameEn": "Once it is done",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Once it is done",
+    "summary": "表示事情已经发生就算了，后面常接还要不要紧或还能怎样。"
+  },
+  {
+    "id": "g6-lian-geng",
+    "name": "连……都/也……，……更……",
+    "nameEn": "Even let alone",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Even let alone",
+    "summary": "用极端例子作铺垫，再推出更说不过去的另一件事，论证更有力。"
+  },
+  {
+    "id": "g6-manner-adverbs",
+    "name": "不禁、赶忙、亲眼、特地",
+    "nameEn": "Manner adverbs",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Manner adverbs",
+    "summary": "分别说明忍不住、急忙、亲自看见和特意去做，常用来补出动作背后的状态。"
+  },
+  {
+    "id": "g6-measures3",
+    "name": "餐、串、副等量词",
+    "nameEn": "Noun measure words",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Noun measure words",
+    "summary": "这些量词分别用于饭、成串的东西和成对成套的物品，搭配固定，不能随便换。"
+  },
+  {
+    "id": "g6-na-dao-shi",
+    "name": "那倒（也）是",
+    "nameEn": "That is true too",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "That is true too",
+    "summary": "先承认对方说得有道理，再留出让步或转折的余地，很适合聊天接话。"
+  },
+  {
+    "id": "g6-num-adj-measure",
+    "name": "数词+形容词+量词",
+    "nameEn": "Number adjective measure",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Number adjective measure",
+    "summary": "这种结构先给数量再描写性状，常用于书面说明，口语里会换成更简单的说法。"
+  },
+  {
+    "id": "g6-object-types2",
+    "name": "处所宾语和结果宾语",
+    "nameEn": "Place and result objects",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Place and result objects",
+    "summary": "宾语还能表示动作发生的地点或动作造成的结果，理解时要看动词。"
+  },
+  {
+    "id": "g6-passive4",
+    "name": "被动句：被/叫/让……给……",
+    "nameEn": "Passive with gei",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Passive with gei",
+    "summary": "在被、叫、让后再加给，强调动作落在谁身上，口语叙述里常见。"
+  },
+  {
+    "id": "g6-prefix",
+    "name": "类前缀：超、多、反、无",
+    "nameEn": "Prefix-like morphemes",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Prefix-like morphemes",
+    "summary": "这些成分放在词前构成新词，常表示超出、多样、相反或没有某属性。"
+  },
+  {
+    "id": "g6-scope-adverbs",
+    "name": "尽、净、一齐、一同",
+    "nameEn": "Scope adverbs",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Scope adverbs",
+    "summary": "表示全都、只或不约而同，放在动词前，能改变整句的范围感。"
+  },
+  {
+    "id": "g6-shier",
+    "name": "时而……，时而……",
+    "nameEn": "Sometimes sometimes",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Sometimes sometimes",
+    "summary": "两种状态交替出现，语气比一会儿……一会儿……更书面。"
+  },
+  {
+    "id": "g6-suanle",
+    "name": "算了",
+    "nameEn": "Forget it",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Forget it",
+    "summary": "表示放弃原来的打算或不再追究，语气可轻可重，看上下文。"
+  },
+  {
+    "id": "g6-suffix",
+    "name": "类后缀：化、式、型、性",
+    "nameEn": "Suffix-like morphemes",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Suffix-like morphemes",
+    "summary": "放在词后把名词、动词变成表示性质、样式或类别的词，书面和新闻里很多。"
+  },
+  {
+    "id": "g6-sui",
+    "name": "虽……，但/可/却/也……",
+    "nameEn": "Though yet",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Though yet",
+    "summary": "前半句承认事实，后半句转向相反结果；虽比虽然更书面。"
+  },
+  {
+    "id": "g6-suo",
+    "name": "所（结构助词）",
+    "nameEn": "Nominalizer suo",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Using the \"suo\" structure",
+    "summary": "放在动词前把后面的内容名词化，常见于书面语和固定说法，口语中不要太滥用。"
+  },
+  {
+    "id": "g6-time-adverbs",
+    "name": "时时、一时、早晚",
+    "nameEn": "Time adverbs",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Time adverbs",
+    "summary": "分别表示经常、短时和迟早，位置多在主语后动词前，读时要结合语境。"
+  },
+  {
+    "id": "g6-tone-adverbs",
+    "name": "才、刚好、偏、恰好",
+    "nameEn": "Modal adverbs",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Modal adverbs",
+    "summary": "这些词强调时间正好、数量恰巧或事与愿违，放在动词前才读得出态度。"
+  },
+  {
+    "id": "g6-tong-yu",
+    "name": "同、与（介词）",
+    "nameEn": "With (prepositions)",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "With (prepositions)",
+    "summary": "引出共同动作的对象或比较的一方，与和相比更书面。"
+  },
+  {
+    "id": "g6-v-shenme",
+    "name": "动词+什么（就）是什么",
+    "nameEn": "Whatever you call it is",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Whatever you call it is",
+    "summary": "用同一个动词回应对方的说法，表示叫什么都不影响实质。"
+  },
+  {
+    "id": "g6-verb-measures",
+    "name": "番、声、趟（动量词）",
+    "nameEn": "Verbal measures",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Verbal measures",
+    "summary": "放在动词后说明动作次数或经过，常和了连用，让叙述更有过程感。"
+  },
+  {
+    "id": "g6-wei-er",
+    "name": "为了……而……",
+    "nameEn": "For the sake of",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "For the sake of",
+    "summary": "把目的一直接出来，强调某个行动是为一个明确目标做的。"
+  },
+  {
+    "id": "g6-wu-a-wu-b",
+    "name": "无A无B",
+    "nameEn": "Without A or B",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Without A or B",
+    "summary": "用两个否定成分强调什么都没有，常带夸张或总结感。"
+  },
+  {
+    "id": "g6-x-shi-x",
+    "name": "X是X",
+    "nameEn": "X is X after all",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "X is X after all",
+    "summary": "先承认某人或某事的本色，再引出转折，常用来先退一步再说。"
+  },
+  {
+    "id": "g6-yan-zhe",
+    "name": "沿（着）",
+    "nameEn": "Along",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Along",
+    "summary": "表示顺着某条线或某个方向移动，后面接道路、河边、墙边等处所词。"
+  },
+  {
+    "id": "g6-yaoburan",
+    "name": "……，要不然/不然……",
+    "nameEn": "Otherwise",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Otherwise",
+    "summary": "先说该怎么做，再用要不然提醒不这样做会有什么后果。"
+  },
+  {
+    "id": "g6-yaome",
+    "name": "要么……，要么……",
+    "nameEn": "Either or",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Either or",
+    "summary": "给出二选一的明确选项，常带催促对方作决定的语气。"
+  },
+  {
+    "id": "g6-yin-prep",
+    "name": "因（介词）",
+    "nameEn": "Because of",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Because of",
+    "summary": "引出原因，比因为简洁，常接名词短语，后面再说明结果。"
+  },
+  {
+    "id": "g6-yishi-yishi",
+    "name": "一时……一时……",
+    "nameEn": "Now now",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Now now",
+    "summary": "表示情况在短时间内变化，常用来描写情绪或局势不稳。"
+  },
+  {
+    "id": "g6-yu-prep",
+    "name": "于（介词）",
+    "nameEn": "Preposition yu",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Preposition yu",
+    "summary": "引出时间、地点、对象或比较基准，多见于书面语和固定表达。"
+  },
+  {
+    "id": "g6-zao-bu-wan-bu",
+    "name": "早（也）不X，晚（也）不X",
+    "nameEn": "Why now and not then",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Why now and not then",
+    "summary": "对比早和晚两个时机，责怪对方偏偏挑了最不合适的时候。"
+  },
+  {
+    "id": "g6-zhe-ye-bu",
+    "name": "这/那也不X，那/这也不Y",
+    "nameEn": "Neither this nor that",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Neither this nor that",
+    "summary": "连续否定两种做法，表现挑剔或左右都不满意的态度。"
+  },
+  {
+    "id": "g6-zhiyu",
+    "name": "至于",
+    "nameEn": "As for",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "As for",
+    "summary": "把话题转到另一件事上，也可表示达到某种程度，常用于转换谈话方向。"
+  },
+  {
+    "id": "g6-zuo-a-you-b",
+    "name": "左A右B",
+    "nameEn": "Left A right B",
+    "level": 6,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/HSK6_grammar_points",
+    "cgwName": "Left A right B",
+    "summary": "从两边或反复地做同一类动作，常形容忙乱、寻找或打量。"
+  },
+  {
+    "id": "g7-bukeishi",
+    "name": "不愧",
+    "nameEn": "deserves to be",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Expressing \"to be worthy of\" with \"bukuishi\"",
+    "summary": "名副其实，常配 是、称得上，用于称赞。"
+  },
+  {
+    "id": "g7-guoran",
+    "name": "果然",
+    "nameEn": "as expected",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Expressing \"as expected\" with \"guoran\"",
+    "summary": "事情和预想一致，常带一点「我就知道」的语气。"
+  },
+  {
+    "id": "g7-huolun",
+    "name": "遑论",
+    "nameEn": "let alone (formal)",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Expressing \"let alone\" with \"hekuang\"",
+    "summary": "比 何况 更文言，先说连基本项都做不到，更别说另一项。"
+  },
+  {
+    "id": "g7-jingran",
+    "name": "竟然",
+    "nameEn": "unexpectedly",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Expressing the unexpected with \"jingran\"",
+    "summary": "说话人觉得意外，放在动词前；讲八卦转折时很常用。"
+  },
+  {
+    "id": "g7-mofei",
+    "name": "莫非",
+    "nameEn": "could it be that",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "\"Could it be that\" with \"qibushi\"",
+    "summary": "表示带着惊讶的猜测：莫非他早就知道了？"
+  },
+  {
+    "id": "g7-nainai",
+    "name": "乃至",
+    "nameEn": "even / up to",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Advanced grammar points",
+    "summary": "递进到更高或更极端的程度，书面语色彩强。"
+  },
+  {
+    "id": "g7-pianpian",
+    "name": "偏偏",
+    "nameEn": "contrary to expectations",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Expressing \"contrary to expectations\" with \"pianpian\"",
+    "summary": "强调偏偏就是那个人、那件事，带明显的无奈或不满。"
+  },
+  {
+    "id": "g7-sihu",
+    "name": "似乎",
+    "nameEn": "seemingly",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Expressing \"as if\" with \"sihu\"",
+    "summary": "比 好像 更书面化的推测，避免把话说满。"
+  },
+  {
+    "id": "g7-weizhi",
+    "name": "为之",
+    "nameEn": "for it / because of it",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Advanced grammar points",
+    "summary": "为 + 之 的凝固形式，书面语里代替「为这件事」。"
+  },
+  {
+    "id": "g7-yihuo",
+    "name": "抑或",
+    "nameEn": "or perhaps",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Advanced grammar points",
+    "summary": "书面选择连词，连接两种可能性，语气比 或者 郑重。"
+  },
+  {
+    "id": "g7-yilu",
+    "name": "一律",
+    "nameEn": "without exception",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Expressing \"no exception\" with \"yilu\"",
+    "summary": "全部按同一方式处理，不留例外，常见于规定和公告。"
+  },
+  {
+    "id": "g7-yishi",
+    "name": "未尝/未始",
+    "nameEn": "not necessarily (formal)",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Advanced grammar points",
+    "summary": "古雅的否定推测，现代口语里少用，读正式材料时会遇到。"
+  },
+  {
+    "id": "g7-zaibu",
+    "name": "再不……也……",
+    "nameEn": "even so",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Expressing \"even so\" with \"zaibu... ye...\"",
+    "summary": "退到最差的情况也不改变结论，语气比 即使 更强。"
+  },
+  {
+    "id": "g7-zheng",
+    "name": "纵使",
+    "nameEn": "even if (formal)",
+    "level": 7,
+    "link": "https://resources.allsetlearning.com/chinese/grammar/C1_grammar_points",
+    "cgwName": "Advanced grammar points",
+    "summary": "相当于 即使，语气更郑重，多见于评论和书面叙事。"
+  }
 ]
