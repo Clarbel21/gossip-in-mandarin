@@ -2,12 +2,14 @@
 
 你会收到一个 JSON：
 - series：剧集设定（人物、性格、说话习惯、正在发展的剧情线）
-- plan：这一集在大纲里的安排（beat、cliffhanger、expressionIdeas）
+- plan：这一集在大纲里的安排（beat、cliffhanger、expressionIdeas）。如果 plan.openEnded 为 true，大纲里没有这一集：根据 runningThreads 和上一集结尾，自己想一个新的八卦事件，cliffhanger 也由你定。
 - previous：上一集的标题、结尾和"前情提要"（第一集为空）
 - level：这一集的难度
 - candidates：可选的新表达（已按难度筛选），每个有 term / meaningEn / level
 - review：学习者需要复习的旧表达（最多 5 个）
 - targetCount：这一集应该有几个新表达
+- focusWords（可选）：学习者还没在剧里听到过的 HSK 5–6 词，每个有 word / pinyin / en / level
+- focusGrammar（可选）：这一集要示范的 1–2 个语法点，每个有 id / name / summary
 - difficultyFeedback（可选）：上一稿太简单或太难的原因。保留剧情设定，调整台词规划以符合本级难度。
 
 {{levelGuide}}
@@ -19,6 +21,8 @@
 4. 标明每个新表达和复习表达分别由哪个角色、在哪个节拍说出（要符合人设）。
 5. 选一个角色当 partnerRole（之后陪学习者聊天的角色），写一个让人想站队的开放式问题（mission），选 1–2 个 mustUse（必须是这一集的新表达）。
 6. 写 previously：1–2 句中文前情提要（第一集写空字符串）。
+7. focusWords：在节拍里安排好，让至少四分之三的词能在聊天里自然出现（放进 beats[].words）。实在放不进八卦聊天的词就跳过，不要为了凑词写怪句子。它们不是新表达，不出卡片。
+8. focusGrammar：每个语法点安排在一个节拍里，由合适的角色用口语自然说出来（放进 beats[].grammar）。
 
 输出：只输出一个 JSON 对象，不要 markdown：
 {
@@ -28,7 +32,7 @@
   "previously": "",
   "targets": ["新表达1", "新表达2"],
   "reviewTargets": ["复习表达的 id"],
-  "beats": [{"beat": "这一段发生什么", "speakers": ["角色id"], "uses": ["这一段要用的表达"]}],
+  "beats": [{"beat": "这一段发生什么", "speakers": ["角色id"], "uses": ["这一段要用的表达"], "words": ["这一段要用的 focusWords"], "grammar": ["这一段要示范的语法点 id"]}],
   "partnerRole": "角色id",
   "mission": {"question": "中文问题", "questionEn": "英文", "mustUse": ["新表达"], "starter": "学习者可以照着开口的半句话"}
 }

@@ -4,7 +4,8 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const config = require('../server/config');
-const { writeEpisode } = require('../server/agents/episodeWriter');
+const { writeEpisode, planFor } = require('../server/agents/episodeWriter');
+const { buildCoverage, pickFocus, formatReport, loadVocab, loadGrammar } = require('../server/coverage');
 const { validateEpisode, validateSeries } = require('../server/schemas/validate');
 const { loadGrader } = require('../server/grading');
 const {
@@ -13,6 +14,7 @@ const {
   SERIES_ID,
   episodeFilename,
   listSeriesEpisodes,
+  listEpisodes,
   readJson,
 } = require('../server/episodeLibrary');
 
@@ -50,9 +52,8 @@ async function main([seriesId, nArg, ...extra]) {
   if (!series) throw new Error(`Unknown series: ${seriesId}`);
   const validation = validateSeries(series);
   if (!validation.ok) throw new Error(`Invalid series: ${validation.errors.join('; ')}`);
-  if (!series.episodes.some((episode) => episode.n === n)) {
-    throw new Error(`${seriesId} has no episode ${n} in its bible`);
-  }
+  const plan = planFor(series, n);
+  if (!plan) throw new Error(`${seriesId} has no episode ${n} in its bible`);
 
   const earlier = (await listSeriesEpisodes(seriesId)).filter((ep) => ep.episode < n);
   const previous = earlier.find((ep) => ep.episode === n - 1) ?? null;
@@ -63,9 +64,14 @@ async function main([seriesId, nArg, ...extra]) {
     throw new Error(`Episode already exists: ${seriesId}/${episodeFilename(n)}`);
   if (!config.llmConfigured)
     throw new Error('Configure LLM_PROVIDER, LLM_API_KEY and LLM_MODEL before generating');
+  const allEpisodes = await listEpisodes();
+  const coverage = buildCoverage({ episodes: allEpisodes, vocab: loadVocab(), grammar: loadGrammar() });
+  console.log(`Coverage before:\n${formatReport(coverage)}`);
+  const focus = pickFocus(coverage, { level: plan.level, seed: `${seriesId}-${n}` });
   const episode = await generateEpisode({
     series,
     n,
+    focus,
     previous,
     review: [...review.values()].slice(-5),
     known: [...review.keys()],
@@ -74,7 +80,8 @@ async function main([seriesId, nArg, ...extra]) {
   await fs.mkdir(directory, { recursive: true });
   await fs.writeFile(file, `${JSON.stringify(episode, null, 2)}\n`, { flag: 'wx' });
   console.log(
-    `Wrote ${path.relative(contentRoot, file)} (${(episode.grading.challengeShare * 100).toFixed(1)}% challenge share)`,
+    `Wrote ${path.relative(contentRoot, file)} (${(episode.grading.challengeShare * 100).toFixed(1)}% challenge share, ` +
+      `${episode.focus?.words.length ?? 0}/${focus.words.length} focus words, ${episode.focus?.grammar.length ?? 0}/${focus.grammar.length} grammar points)`,
   );
 }
 

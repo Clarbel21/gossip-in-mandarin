@@ -1,6 +1,6 @@
 'use strict';
 // Prints the next episode number for a series (first bible episode with no file yet),
-// or nothing if every planned episode exists. Used by .github/workflows/generate.yml.
+// then continues past the bible up to episode 99. Used by .github/workflows/generate.yml.
 const fs = require('fs');
 const path = require('path');
 
@@ -16,4 +16,11 @@ const next = series.episodes
   .map((ep) => ep.n)
   .sort((a, b) => a - b)
   .find((n) => !fs.existsSync(path.join(dir, `${String(n).padStart(3, '0')}.json`)));
-if (next !== undefined) console.log(next);
+// Past the bible, keep going: the showrunner invents episodes from the running threads.
+const MAX_EPISODES = 99;
+const existing = fs.existsSync(dir)
+  ? fs.readdirSync(dir).filter((f) => /^\d{3}\.json$/.test(f)).map((f) => Number(f.slice(0, 3)))
+  : [];
+const after = Math.max(0, ...existing, ...series.episodes.map((ep) => ep.n)) + 1;
+const result = next ?? (after <= MAX_EPISODES ? after : undefined);
+if (result !== undefined) console.log(result);
