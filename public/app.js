@@ -268,8 +268,6 @@ const AZURE_VOICES = [
   { v: 'zh-CN-YunyangNeural', label: '云扬 · 男声，新闻播报' },
   { v: 'zh-CN-XiaoyiNeural', label: '晓伊 · 女声，温柔' },
   { v: 'zh-CN-liaoning-XiaobeiNeural', label: '晓北 · 东北口音' },
-  { v: 'zh-HK-HiuMaanNeural', label: '曉曼 · 粤语' },
-  { v: 'zh-TW-HsiaoChenNeural', label: '曉臻 · 台湾腔' },
 ];
 
 // Performance-direction chips shown in the transcript.

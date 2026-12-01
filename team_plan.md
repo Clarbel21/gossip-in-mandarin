@@ -191,6 +191,9 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 - **T1.5 · Codex · SRS engine.** `server/srs/` pure functions (SM-2-style): `schedule(card, grade)`, `dueToday(state)`. Shared with the client (export as ES module). → *Done when:* unit tests cover intervals and lapses. · T0.1
 - **T1.6 · Zcode · New frontend.** Screens: Feed (series → episodes, "continue" button) · Player (dialogue view with speaker avatars, tap a line to replay, toggle pinyin/English per line, tap a word for gloss) · Expressions (cards from the episode) · Review (daily SRS queue) · Profile (level, streak, bank size). Mobile-first. Reuse the existing TTS `Player` logic, with a different voice per cast member. → *Done when:* full loop works on library content in Chrome + Edge mobile view; screenshots in PR. · T0.1 (can start with mock JSON)
 
+- **T1.7 · Zcode · Restyle to the approved design.** Apply `docs/design/README.md` across `web/` (feed, player, expressions, mission, review, profile), with a `<CharacterAvatar id mood size>` component holding the SVG placeholders. → *Done when:* screens match `docs/design/mockup-playful.png`; screenshots in the PR. · T1.6
+- **T1.8 · Clarine (+ image AI or illustrator) · Character art.** 9 characters × 4 expressions per `docs/design/characters.md`, dropped into `web/public/characters/`. · T1.7
+
 ### Phase 2: Speaking (weeks 4–5)
 - **T2.1 · Claude · Partner v2 prompt.** Speaking mission mode: partner plays a cast member, pushes Clarine to give an opinion, checks `mustUse` expressions, then feedback in 3 parts: ✅ used / ❌ missed (with a nudge), one "a native would say…" upgrade, one follow-up to keep talking. At HSK 6–7, the partner pushes back and disagrees so Clarine has to argue. → *Done when:* 10 test transcripts reviewed. · T1.1
 - **T2.2 · Codex · Usage detection.** Server-side check whether each `mustUse` expression (and close variants) appears in the user's utterance; update `usedInSpeech` in learner state. Don't rely on the LLM alone. → *Done when:* tests incl. variants (e.g. 翻脸了 / 翻了脸). · T1.5
@@ -226,6 +229,8 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T1.4 | Codex | done | #17 | scripts/generate.js (3 tries on the gate, feedback to the writer) + GET /api/episodes |
 | T1.5 | Codex | done | #11 | server/srs/index.mjs; follow-up in T2.2: speech use should count ≥ a "good" review |
 | T1.6 | Zcode | done | #12 | web/ (Vite + React + TS): feed, player, expressions, mission (typed), review, profile |
+| T1.7 | Zcode | todo | | restyle to docs/design (bright & playful) |
+| T1.8 | Clarine | todo | | character art, see docs/design/characters.md |
 | T2.1 | Claude | done | #10 | mission partner; real-LLM transcripts pending |
 | T2.2 | Codex | done | #14, #22 | usageDetect (general V–O rule, 没沉住气 counts) + /api/missions + speech use = "good" review |
 | T2.3 | Zcode | done | #18, #25 | mic-first mission screen on the real /api/missions; polish pending (checklist spacing, textarea style) |
