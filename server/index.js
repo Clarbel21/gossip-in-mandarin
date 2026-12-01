@@ -3,6 +3,7 @@
 const express = require('express');
 const path = require('path');
 const config = require('./config');
+const learnerRoutes = require('./routes/learner');
 const healthRoutes = require('./routes/health');
 const storiesRoutes = require('./routes/stories');
 const chatRoutes = require('./routes/chat');
@@ -14,6 +15,7 @@ const missionsRoutes = require('./routes/missions');
 function createApp() {
   const app = express();
   app.use(express.json({ limit: '256kb' }));
+  app.use(learnerRoutes);
   app.use(express.static(path.join(__dirname, '..', 'public')));
 
   app.use(healthRoutes);

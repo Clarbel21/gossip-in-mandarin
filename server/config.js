@@ -47,6 +47,11 @@ const PROVIDER_BASES = {
 
 const config = {
   port: Number(process.env.PORT || 3000),
+  learnerSync: {
+    passphrase: process.env.LEARNER_SYNC_PASSPHRASE || '',
+    databasePath: process.env.LEARNER_DB_PATH || path.join(__dirname, '..', 'data', 'private', 'learner.sqlite'),
+    secureCookies: process.env.NODE_ENV === 'production',
+  },
   llm: {
     provider: (process.env.LLM_PROVIDER || '').trim().toLowerCase(),
     baseUrl: (process.env.LLM_BASE_URL || '').trim().replace(/\/+$/, ''),
