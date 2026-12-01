@@ -2,7 +2,7 @@
   "name": "gossip-in-mandarin",
   "version": "0.1.0",
   "private": true,
-  "description": "\u5403\u74dc\u5b66\u4e2d\u6587 Gossip in Mandarin \u2014 learn Mandarin by listening to gossip-worthy stories and talking about them",
+  "description": "吃瓜学中文 Gossip in Mandarin — learn Mandarin by listening to gossip-worthy stories and talking about them",
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
@@ -17,6 +17,9 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "12.10.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

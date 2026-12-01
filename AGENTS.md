@@ -29,5 +29,7 @@ A gossip-drama app that takes Clarine from HSK 4–5 to HSK 7 **spoken** Mandari
 - `npm test` runs every `test/*.test.js`, so new test files need no `package.json` change.
 - Validate content with `validateEpisode` / `validateSeries` from `server/schemas/validate.js`.
 - No secrets, no copyrighted textbook/app/podcast text, no private class material in git.
+- **Design is Claude's.** Don't change `web/src/styles.css`, `web/src/components/` or screen layouts on your own; build logic and data, and ask Claude for UI changes. Follow `docs/design/README.md`.
+- No fonts or scripts from Google or other external CDNs (blocked on Clarine's network): bundle them.
 - Chinese quality bar: if a native speaker wouldn't say it in a casual chat, rewrite it.
 - Unsure about a product decision? Ask Clarine in the PR description instead of guessing.
