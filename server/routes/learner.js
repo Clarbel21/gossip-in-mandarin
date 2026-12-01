@@ -26,7 +26,7 @@ function createLearnerRouter({ passphrase, databasePath, secureCookies = false }
     httpOnly: true,
     secure: req.secure || secureCookies,
     sameSite: 'strict',
-    path: '/api/learner',
+    path: '/api',
   });
 
   function isAuthorized(req) {
@@ -78,11 +78,13 @@ function createLearnerRouter({ passphrase, databasePath, secureCookies = false }
       ...cookieOptions(req),
       maxAge: SESSION_MS,
     });
+    res.clearCookie(SESSION_COOKIE, { ...cookieOptions(req), path: '/api/learner' });
     res.sendStatus(204);
   });
 
   router.delete('/api/learner/session', (req, res) => {
     res.clearCookie(SESSION_COOKIE, cookieOptions(req));
+    res.clearCookie(SESSION_COOKIE, { ...cookieOptions(req), path: '/api/learner' });
     res.sendStatus(204);
   });
 
@@ -94,8 +96,7 @@ function createLearnerRouter({ passphrase, databasePath, secureCookies = false }
   function withStore(handler) {
     return (req, res) => {
       try {
-        store ??= openLearnerStore(databasePath);
-        handler(req, res, store);
+        handler(req, res, database());
       } catch (error) {
         if (error instanceof SqliteUnavailableError) {
           return res.status(503).json({ error: error.message });
@@ -129,7 +130,20 @@ function createLearnerRouter({ passphrase, databasePath, secureCookies = false }
     }),
   );
 
-  return router;
+  function database() {
+    store ??= openLearnerStore(databasePath);
+    return store;
+  }
+
+  function readSyncedState(req) {
+    if (!passphrase) return null;
+    if (!isAuthorized(req)) {
+      throw Object.assign(new Error('Sign in to use learner sync'), { status: 401 });
+    }
+    return database().read().state;
+  }
+
+  return { router, readSyncedState };
 }
 
 module.exports = createLearnerRouter(config.learnerSync);
