@@ -4,6 +4,7 @@ const { readFileSync } = require('node:fs');
 const { resolve } = require('node:path');
 
 const defaultVocabPath = resolve(__dirname, '../../data/vocab/hsk30.json');
+const defaultSpokenPath = resolve(__dirname, '../../data/curriculum/spoken.json');
 const segmenter = new Intl.Segmenter('zh', { granularity: 'word' });
 const han = /\p{Script=Han}/u;
 const levels = [1, 2, 3, 4, 5, 6, 7];
@@ -55,7 +56,11 @@ function* gradeableWords(text, wordLevels, maxLength) {
 
 function episodeExclusions(
   episode,
-  { series, expressions = [], termsById = new Map(expressions.map(({ id, term }) => [id, term])) } = {},
+  {
+    series,
+    expressions = [],
+    termsById = new Map(expressions.map(({ id, term }) => [id, term])),
+  } = {},
 ) {
   const reviewTerms = (episode.reviewTargets ?? []).map((id) => termsById.get(id)).filter(Boolean);
   return [
@@ -66,12 +71,25 @@ function episodeExclusions(
   ];
 }
 
-function createGrader(vocabulary) {
+function escapeRegex(term) {
+  return term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function createGrader(vocabulary, { spoken = [] } = {}) {
   if (!Array.isArray(vocabulary) || !vocabulary.length) {
     throw new TypeError('HSK vocabulary must be a nonempty array');
   }
 
   const wordLevels = new Map();
+  const idioms = [
+    ...new Set(
+      spoken
+        .filter((entry) => entry.level >= 6 && typeof entry.term === 'string')
+        .map((entry) => entry.term.trim().normalize('NFC'))
+        .filter((term) => /^\p{Script=Han}+$/u.test(term)),
+    ),
+  ].sort((a, b) => b.length - a.length);
+  const idiomPattern = idioms.length ? new RegExp(idioms.map(escapeRegex).join('|'), 'gu') : null;
   let maxLength = 0;
   for (const entry of vocabulary) {
     if (typeof entry?.word !== 'string' || !entry.word.trim() || !levels.includes(entry.level)) {
@@ -97,7 +115,7 @@ function createGrader(vocabulary) {
     const excludedTerms = [...new Set(exclude.map((term) => term.trim().normalize('NFC')))]
       .filter(Boolean)
       .sort((a, b) => b.length - a.length);
-    const pattern = excludedTerms.map((term) => term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    const pattern = excludedTerms.map(escapeRegex);
     const normalized = text.normalize('NFC');
     // Keep a boundary where a name or expression was removed.
     const gradeable = pattern.length
@@ -122,10 +140,35 @@ function createGrader(vocabulary) {
       known += counts[level];
       coverageByLevel[level] = total ? known / total : 0;
     }
+    let weightedTotal = total;
+    let weightedChallenge = challenge;
+    if (idiomPattern) {
+      const matches = [...gradeable.matchAll(idiomPattern)];
+      if (matches.length) {
+        weightedTotal = 0;
+        weightedChallenge = 0;
+        for (const word of gradeableWords(
+          gradeable.replace(idiomPattern, ' '),
+          wordLevels,
+          maxLength,
+        )) {
+          if (!han.test(word)) continue;
+          weightedTotal++;
+          const level = wordLevels.get(word);
+          if (level === undefined || level > 5) weightedChallenge++;
+        }
+        for (const [term] of matches) {
+          // Replace the matched span's word counts with its character weight.
+          const weight = [...term].length;
+          weightedTotal += weight;
+          weightedChallenge += weight;
+        }
+      }
+    }
 
     return {
       knownCoverage: coverageByLevel[targetLevel],
-      challengeShare: total ? challenge / total : 0,
+      challengeShare: weightedTotal ? weightedChallenge / weightedTotal : 0,
       coverageByLevel,
       aboveLevel: [...aboveLevel],
       unknown: [...unknown],
@@ -134,14 +177,29 @@ function createGrader(vocabulary) {
   };
 }
 
-function loadGrader(vocabPath = process.env.HSK_VOCAB_PATH || defaultVocabPath) {
+function loadGrader(
+  vocabPath = process.env.HSK_VOCAB_PATH || defaultVocabPath,
+  { spokenPath = defaultSpokenPath } = {},
+) {
+  let vocabulary;
   try {
-    return createGrader(JSON.parse(readFileSync(vocabPath, 'utf8').replace(/^\uFEFF/, '')));
+    vocabulary = JSON.parse(readFileSync(vocabPath, 'utf8').replace(/^\uFEFF/, ''));
+    if (!Array.isArray(vocabulary) || !vocabulary.length)
+      throw new TypeError('Expected a vocabulary array');
   } catch (error) {
     throw new Error(`Could not load HSK vocabulary at ${vocabPath}: ${error.message}`, {
       cause: error,
     });
   }
+  let spoken = [];
+  if (spokenPath) {
+    try {
+      spoken = JSON.parse(readFileSync(spokenPath, 'utf8').replace(/^\uFEFF/, ''));
+    } catch (error) {
+      if (error.code !== 'ENOENT' || spokenPath !== defaultSpokenPath) throw error;
+    }
+  }
+  return createGrader(vocabulary, { spoken });
 }
 
 module.exports = { createGrader, loadGrader, episodeExclusions };

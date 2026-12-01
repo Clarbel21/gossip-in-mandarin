@@ -8,12 +8,15 @@ import { Expressions } from './screens/Expressions'
 import { Mission } from './screens/Mission'
 import { Review } from './screens/Review'
 import { Profile } from './screens/Profile'
+import { ProgressSync } from './screens/ProgressSync'
+import { useLearnerSync } from './state/learnerSync'
 
 type Tab = 'feed' | 'player' | 'mission' | 'expr' | 'review' | 'profile'
 
 export default function App() {
   const [tab, setTab] = useState<Tab>('feed')
   const [learner, setLearner] = useState(loadState)
+  const progressSync = useLearnerSync(learner, setLearner)
   const [openEp, setOpenEp] = useState<EpisodeV2 | null>(null)
   const [missionDone, setMissionDone] = useState(false)
 
@@ -60,11 +63,14 @@ export default function App() {
           <Review bank={bank} learner={learner} onGrade={(g, id) => setLearner((s) => gradeExpression(s, id, g))} />
         )}
         {tab === 'profile' && (
-          <Profile
-            learner={learner}
-            bankSize={Object.keys(learner.expressions).length}
-            usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
-          />
+          <>
+            <Profile
+              learner={learner}
+              bankSize={Object.keys(learner.expressions).length}
+              usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
+            />
+            <ProgressSync sync={progressSync} />
+          </>
         )}
       </main>
 
