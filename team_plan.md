@@ -219,7 +219,7 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T0.3 | WorkBuddy | todo | | |
 | T0.4 | WorkBuddy | blocked | | waiting for Clarine's class files |
 | T0.5 | Codex | todo | | |
-| T0.6 | Codex | todo | | |
+| T0.6 | Codex | review | `codex/T0.6-hsk-grader` | Grader and CLI verified with a fixture. Full lexicon pending T0.2. |
 | T1.1 | Claude | review | claude/T1.1-scriptwriter | 3-step pipeline + 4 HSK-5 sample episodes; real-LLM run pending (Clarine's key) |
 | T1.2 | Claude | review | claude/T0.1-T1.2 | 3 series bibles; also moved prompts to prompts/, added AGENTS.md |
 | T1.3 | Zcode | todo | | |
