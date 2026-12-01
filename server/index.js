@@ -1,6 +1,7 @@
 'use strict';
 
 const express = require('express');
+const fs = require('fs');
 const path = require('path');
 const config = require('./config');
 const levelsRoutes = require('./routes/levels');
@@ -18,6 +19,10 @@ function createApp() {
   const app = express();
   app.use(express.json({ limit: '256kb' }));
   app.use(learnerRoutes);
+  // The new app (web/) once built with `npm run build:web`; the old public/ page stays as a fallback.
+  const webDist = path.join(__dirname, '..', 'web', 'dist');
+  const hasWeb = fs.existsSync(path.join(webDist, 'index.html'));
+  if (hasWeb) app.use(express.static(webDist));
   app.use(express.static(path.join(__dirname, '..', 'public')));
   app.use(levelsRoutes);
 
