@@ -1,0 +1,30 @@
+import { EpisodeV2, Expression, SeriesBible } from './types'
+
+// Real committed content (content/series + content/episodes), loaded at build
+// time via Vite's glob. No mocks: when T1.3 generates the library, new JSON
+// files appear here automatically.
+const seriesModules = import.meta.glob('../../content/series/*.json', { eager: true, import: 'default' }) as Record<string, SeriesBible>
+const episodeModules = import.meta.glob('../../content/episodes/**/*.json', { eager: true, import: 'default' }) as Record<string, EpisodeV2>
+
+export const SERIES: SeriesBible[] = Object.values(seriesModules).sort((a, b) => a.id.localeCompare(b.id))
+
+export const EPISODES: EpisodeV2[] = Object.values(episodeModules)
+  .filter((e) => e && e.id && Array.isArray(e.lines))
+  .sort((a, b) => (a.seriesId === b.seriesId ? a.episode - b.episode : a.seriesId.localeCompare(b.seriesId)))
+
+export function episodeById(id: string): EpisodeV2 | undefined {
+  return EPISODES.find((e) => e.id === id)
+}
+
+export function seriesById(id: string): SeriesBible | undefined {
+  return SERIES.find((s) => s.id === id)
+}
+
+/** Every expression in the library, by id (targets ∪ nothing else needed). */
+export const EXPRESSION_INDEX: Record<string, Expression & { episodeId: string }> = (() => {
+  const out: Record<string, Expression & { episodeId: string }> = {}
+  for (const ep of EPISODES) {
+    for (const t of ep.targets) if (!out[t.id]) out[t.id] = { ...t, episodeId: ep.id }
+  }
+  return out
+})()
