@@ -18,12 +18,15 @@ const {
   readJson,
 } = require('../server/episodeLibrary');
 
-const MAX_ATTEMPTS = 3;
+// Each try costs 3 LLM calls (2 on a retry, which reuses the plan), so 2 tries = at most 5 calls.
+const MAX_ATTEMPTS = 2;
 
 async function generateEpisode(options, { writer = writeEpisode, checkTargets } = {}) {
   let difficultyFeedback;
+  let outline;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-    const result = await writer({ ...options, difficultyFeedback });
+    const result = await writer({ ...options, difficultyFeedback, ...(outline ? { outline } : {}) });
+    outline = result.outline;
     const validation = validateEpisode(result.episode);
     if (!validation.ok) {
       throw new Error(`Episode failed validation: ${validation.errors.join('; ')}`);

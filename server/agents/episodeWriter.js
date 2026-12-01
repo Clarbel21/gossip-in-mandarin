@@ -247,6 +247,7 @@ async function writeEpisode({
   spoken = loadSpoken(),
   grade = null, // (text, level, {exclude}) => report, from server/grading
   difficultyFeedback,
+  outline: reuseOutline = null, // a retry after a difficulty miss keeps the plan: 2 calls instead of 3
   llm = chatJson,
 }) {
   const plan = planFor(series, n);
@@ -256,8 +257,8 @@ async function writeEpisode({
   const level = plan.level;
   const guide = levelGuide(level);
 
-  // 1. Showrunner: plan the episode.
-  const outline = await llm({
+  // 1. Showrunner: plan the episode (skipped when retrying with an existing outline).
+  const outline = reuseOutline || await llm({
     system: loadPrompt('showrunner', { levelGuide: guide }),
     user: JSON.stringify(
       {
