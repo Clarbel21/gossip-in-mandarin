@@ -25,7 +25,8 @@ A gossip-drama app that takes Clarine from HSK 4–5 to HSK 7 **spoken** Mandari
 ## Rules (full list: team_plan.md §10)
 - One task = one branch (`<agent>/<taskId>-name`) = one PR. Never push to `main`.
 - Only touch files your task needs. Changing a contract → say so at the top of the PR.
-- Add `docs/handoff/<taskId>.md` and update the status board in `team_plan.md` in the same PR.
+- Add `docs/handoff/<taskId>.md` in the same PR. **Don't edit the status board** in `team_plan.md`; Claude updates it after merging.
+- `npm test` runs every `test/*.test.js`, so new test files need no `package.json` change.
 - Validate content with `validateEpisode` / `validateSeries` from `server/schemas/validate.js`.
 - No secrets, no copyrighted textbook/app/podcast text, no private class material in git.
 - Chinese quality bar: if a native speaker wouldn't say it in a casual chat, rewrite it.

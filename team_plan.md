@@ -215,18 +215,18 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | ID | Owner | Status | Branch / PR | Notes |
 |---|---|---|---|---|
 | T0.1 | Claude | done | #4 | contracts.md + schemas + validators + sample episode |
-| T0.2 | WorkBuddy | todo | | |
-| T0.3 | WorkBuddy | todo | | |
+| T0.2 | WorkBuddy | done | #6 | data/vocab/hsk30.json (11k words, HSK 1–9) |
+| T0.3 | WorkBuddy | done | #6 | grammar.json, topics.json, spoken.json (210 expressions, 50/30/20 across HSK 5/6/7) |
 | T0.4 | WorkBuddy | blocked | | waiting for Clarine's class files |
-| T0.5 | Codex | review | [#7](https://github.com/Clarbel21/gossip-in-mandarin/pull/7) | Route split, ESLint and Prettier. Shared CI landed in PR #5. |
-| T0.6 | Codex | todo | | |
+| T0.5 | Codex | done | #7 | Route split, ESLint and Prettier. Shared CI landed in PR #5. |
+| T0.6 | Codex | done | #3 | grader + challengeShare; all 4 HSK 5 episodes pass the gate |
 | T1.1 | Claude | done | #8 | 3-step pipeline + 4 HSK-5 sample episodes; real-LLM run pending (Clarine's key) |
 | T1.2 | Claude | done | #4 | 3 series bibles; also moved prompts to prompts/, added AGENTS.md |
 | T1.3 | Zcode | todo | | |
 | T1.4 | Codex | todo | | |
-| T1.5 | Codex | review | `codex/T1.5-srs-engine` | Shared SM-2 scheduler, due queue and speech-use bonus. |
-| T1.6 | Zcode | todo | | |
-| T2.1 | Claude | review | claude/T2.1-partner | mission partner + 10 scripted test conversations; real-LLM transcripts pending Clarine's key |
+| T1.5 | Codex | done | #11 | server/srs/index.mjs; follow-up in T2.2: speech use should count ≥ a "good" review |
+| T1.6 | Zcode | done | #12 | web/ (Vite + React + TS): feed, player, expressions, mission (typed), review, profile |
+| T2.1 | Claude | done | #10 | mission partner; real-LLM transcripts pending |
 | T2.2 | Codex | todo | | |
 | T2.3 | Zcode | todo | | |
 | T2.4 | Codex | optional | | |
@@ -239,6 +239,8 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T4.3 | Claude | todo | | |
 
 Status values: `todo` · `in-progress` · `review` · `done` · `blocked`
+
+> **Only Claude edits this table**, right after each merge. Agents: don't touch it in your PR; put your status in the PR description instead. (Every PR editing the same table caused merge conflicts.)
 
 ---
 
