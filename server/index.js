@@ -30,6 +30,9 @@ function createApp() {
 }
 
 if (require.main === module) {
+  if (config.learnerSync.passphrase && config.learnerSync.passphrase.length < 12) {
+    console.warn('Learner sync passphrase is shorter than 12 characters.');
+  }
   const app = createApp();
   app.listen(config.port, () => {
     console.log(`🍉 吃瓜学中文 listening on http://127.0.0.1:${config.port}`);

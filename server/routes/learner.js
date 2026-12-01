@@ -2,7 +2,7 @@
 
 const { createHash, createHmac, randomBytes, timingSafeEqual } = require('node:crypto');
 const express = require('express');
-const { openLearnerStore, validateLearner } = require('../learnerStore');
+const { openLearnerStore, validateLearner, SqliteUnavailableError } = require('../learnerStore');
 const config = require('../config');
 
 const SESSION_COOKIE = 'gim_session';
@@ -97,6 +97,9 @@ function createLearnerRouter({ passphrase, databasePath, secureCookies = false }
         store ??= openLearnerStore(databasePath);
         handler(req, res, store);
       } catch (error) {
+        if (error instanceof SqliteUnavailableError) {
+          return res.status(503).json({ error: error.message });
+        }
         console.error('[learner sync]', error.code || 'database error');
         res.status(500).json({ error: 'Could not sync learner progress' });
       }

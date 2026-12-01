@@ -30,11 +30,41 @@ export function mergeLearner(local, remote) {
   const streakOrder =
     local.streak.lastDay.localeCompare(remote.streak.lastDay) ||
     local.streak.current - remote.streak.current;
+  const levelHistory = [
+    ...new Map(
+      [...(local.levelHistory ?? []), ...(remote.levelHistory ?? [])].map((entry) => [
+        `${entry.at}/${entry.level}/${entry.reason}`,
+        entry,
+      ]),
+    ).values(),
+  ].sort(
+    (a, b) => a.at.localeCompare(b.at) || a.level - b.level || a.reason.localeCompare(b.reason),
+  );
+  const currentLevel = levelHistory[levelHistory.length - 1]?.level;
+  const feedback = { ...remote.episodeFeedback };
+  for (const [id, entry] of Object.entries(local.episodeFeedback ?? {})) {
+    if (!feedback[id] || entry.at.localeCompare(feedback[id].at) >= 0) feedback[id] = entry;
+  }
+  const placement =
+    (local.placement?.takenAt ?? '') >= (remote.placement?.takenAt ?? '')
+      ? local.placement
+      : remote.placement;
   return {
     version: 2,
-    level: Math.max(local.level, remote.level),
+    level: currentLevel ?? Math.max(local.level, remote.level),
     expressions,
     episodesDone: [...new Set([...local.episodesDone, ...remote.episodesDone])].sort(),
     streak: streakOrder >= 0 ? local.streak : remote.streak,
+    ...(Object.keys(feedback).length ? { episodeFeedback: feedback } : {}),
+    ...(placement ? { placement } : {}),
+    ...(levelHistory.length ? { levelHistory } : {}),
+    ...(local.settings || remote.settings ? { settings: local.settings ?? remote.settings } : {}),
+    ...(local.levelUpSnoozeUntilEpisodes !== undefined ||
+    remote.levelUpSnoozeUntilEpisodes !== undefined
+      ? {
+          levelUpSnoozeUntilEpisodes:
+            local.levelUpSnoozeUntilEpisodes ?? remote.levelUpSnoozeUntilEpisodes,
+        }
+      : {}),
   };
 }

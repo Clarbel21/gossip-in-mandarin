@@ -2,7 +2,6 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const Database = require('better-sqlite3');
 const Ajv = require('ajv');
 
 const count = { type: 'integer', minimum: 0, maximum: Number.MAX_SAFE_INTEGER };
@@ -12,6 +11,14 @@ const timestamp = {
   maxLength: 40,
 };
 const day = { type: 'string', pattern: '^\\d{4}-\\d{2}-\\d{2}$' };
+const rating = { enum: ['easy', 'ok', 'hard'] };
+const level = { enum: [5, 6, 7] };
+const clip = {
+  type: 'object',
+  additionalProperties: false,
+  required: ['level', 'correct', 'rating'],
+  properties: { level, correct: { enum: [0, 1, 2] }, rating },
+};
 const validateLearner = new Ajv().compile({
   type: 'object',
   required: ['version', 'level', 'expressions', 'episodesDone', 'streak'],
@@ -49,12 +56,70 @@ const validateLearner = new Ajv().compile({
       additionalProperties: false,
       properties: { current: count, lastDay: { anyOf: [day, { const: '' }] } },
     },
+    episodeFeedback: {
+      type: 'object',
+      propertyNames: { pattern: '^[a-z0-9]+(?:-[a-z0-9]+)*-\\d{3}$' },
+      additionalProperties: {
+        type: 'object',
+        additionalProperties: false,
+        required: ['rating', 'at'],
+        properties: { rating, at: timestamp },
+      },
+    },
+    placement: {
+      type: 'object',
+      additionalProperties: false,
+      required: ['takenAt', 'clips', 'suggested'],
+      properties: {
+        takenAt: timestamp,
+        clips: { type: 'array', items: clip, maxItems: 3 },
+        suggested: level,
+        sample: { type: 'string' },
+      },
+    },
+    levelHistory: {
+      type: 'array',
+      items: {
+        type: 'object',
+        additionalProperties: false,
+        required: ['level', 'at', 'reason'],
+        properties: {
+          level,
+          at: { anyOf: [day, timestamp] },
+          reason: { enum: ['placement', 'promotion', 'manual', 'stepdown'] },
+        },
+      },
+    },
+    settings: {
+      type: 'object',
+      additionalProperties: false,
+      properties: { supportMode: { type: 'boolean' } },
+    },
+    levelUpSnoozeUntilEpisodes: count,
   },
 });
 
 function openLearnerStore(filename) {
+  let Database;
+  try {
+    Database = require('better-sqlite3');
+  } catch (error) {
+    throw new SqliteUnavailableError(error);
+  }
   if (filename !== ':memory:') fs.mkdirSync(path.dirname(filename), { recursive: true });
-  const db = new Database(filename);
+  let db;
+  try {
+    db = new Database(filename);
+  } catch (error) {
+    // The package can install even when its native binary cannot be loaded.
+    if (
+      error.code === 'ERR_DLOPEN_FAILED' ||
+      /Could not locate the bindings file/i.test(error.message)
+    ) {
+      throw new SqliteUnavailableError(error);
+    }
+    throw error;
+  }
   db.exec(`CREATE TABLE IF NOT EXISTS learner_state (
     id INTEGER PRIMARY KEY CHECK (id = 1),
     revision INTEGER NOT NULL,
@@ -79,4 +144,10 @@ function openLearnerStore(filename) {
   return { read, write: write.immediate, close: () => db.close() };
 }
 
-module.exports = { openLearnerStore, validateLearner };
+class SqliteUnavailableError extends Error {
+  constructor(cause) {
+    super('Progress sync is unavailable on this machine', { cause });
+  }
+}
+
+module.exports = { openLearnerStore, validateLearner, SqliteUnavailableError };

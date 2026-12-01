@@ -5,7 +5,14 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
-const { openLearnerStore } = require('../server/learnerStore');
+const { openLearnerStore, SqliteUnavailableError } = require('../server/learnerStore');
+let skipSqlite = false;
+try {
+  openLearnerStore(':memory:').close();
+} catch (error) {
+  if (!(error instanceof SqliteUnavailableError)) throw error;
+  skipSqlite = 'Optional SQLite driver unavailable';
+}
 
 const passphrase = 'test-only study phrase';
 process.env.LEARNER_SYNC_PASSPHRASE = passphrase;
@@ -56,58 +63,66 @@ async function login() {
   return cookie.split(';')[0];
 }
 
-test('progress needs a legitimate session and rejects invalid payloads', async () => {
-  assert.equal((await request('state')).status, 401);
-  assert.equal(
-    (await request('state', { method: 'PUT', body: { revision: 0, state } })).status,
-    401,
-  );
-  assert.equal(
-    (await request('session', { method: 'POST', body: { passphrase: 'wrong' } })).status,
-    401,
-  );
-  const cookie = await login();
-  const forged = cookie.slice(0, -1) + (cookie.endsWith('A') ? 'B' : 'A');
-  assert.equal((await request('state', { cookie: forged })).status, 401);
-  const invalid = await request('state', {
-    method: 'PUT',
-    cookie,
-    body: { revision: 0, state: { version: 2 } },
-  });
-  assert.equal(invalid.status, 400);
-  const logout = await request('session', { method: 'DELETE', cookie });
-  assert.equal(logout.status, 204);
-  assert.match(logout.headers.get('set-cookie'), /^gim_session=;/);
-});
+test(
+  'progress needs a legitimate session and rejects invalid payloads',
+  { skip: skipSqlite },
+  async () => {
+    assert.equal((await request('state')).status, 401);
+    assert.equal(
+      (await request('state', { method: 'PUT', body: { revision: 0, state } })).status,
+      401,
+    );
+    assert.equal(
+      (await request('session', { method: 'POST', body: { passphrase: 'wrong' } })).status,
+      401,
+    );
+    const cookie = await login();
+    const forged = cookie.slice(0, -1) + (cookie.endsWith('A') ? 'B' : 'A');
+    assert.equal((await request('state', { cookie: forged })).status, 401);
+    const invalid = await request('state', {
+      method: 'PUT',
+      cookie,
+      body: { revision: 0, state: { version: 2 } },
+    });
+    assert.equal(invalid.status, 400);
+    const logout = await request('session', { method: 'DELETE', cookie });
+    assert.equal(logout.status, 204);
+    assert.match(logout.headers.get('set-cookie'), /^gim_session=;/);
+  },
+);
 
-test('two sessions share progress and stale revisions cannot replace it', async () => {
-  const laptop = await login();
-  const phone = await login();
-  const initial = await request('state', { cookie: laptop });
-  assert.equal(initial.headers.get('cache-control'), 'no-store');
-  assert.deepEqual(await initial.json(), { revision: 0, state: null });
-  const write = await request('state', {
-    method: 'PUT',
-    cookie: laptop,
-    body: { revision: 0, state },
-  });
-  assert.equal(write.status, 200);
-  assert.deepEqual(await write.json(), { revision: 1, state });
-  const synced = await request('state', { cookie: phone });
-  assert.deepEqual(await synced.json(), { revision: 1, state });
-  const stale = await request('state', {
-    method: 'PUT',
-    cookie: phone,
-    body: { revision: 0, state: { ...state, episodesDone: [] } },
-  });
-  assert.equal(stale.status, 409);
-  assert.deepEqual(await (await request('state', { cookie: laptop })).json(), {
-    revision: 1,
-    state,
-  });
-});
+test(
+  'two sessions share progress and stale revisions cannot replace it',
+  { skip: skipSqlite },
+  async () => {
+    const laptop = await login();
+    const phone = await login();
+    const initial = await request('state', { cookie: laptop });
+    assert.equal(initial.headers.get('cache-control'), 'no-store');
+    assert.deepEqual(await initial.json(), { revision: 0, state: null });
+    const write = await request('state', {
+      method: 'PUT',
+      cookie: laptop,
+      body: { revision: 0, state },
+    });
+    assert.equal(write.status, 200);
+    assert.deepEqual(await write.json(), { revision: 1, state });
+    const synced = await request('state', { cookie: phone });
+    assert.deepEqual(await synced.json(), { revision: 1, state });
+    const stale = await request('state', {
+      method: 'PUT',
+      cookie: phone,
+      body: { revision: 0, state: { ...state, episodesDone: [] } },
+    });
+    assert.equal(stale.status, 409);
+    assert.deepEqual(await (await request('state', { cookie: laptop })).json(), {
+      revision: 1,
+      state,
+    });
+  },
+);
 
-test('SQLite retains state after closing and reopening the database', (t) => {
+test('SQLite retains state after closing and reopening the database', { skip: skipSqlite }, (t) => {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'gim-learner-'));
   const filename = path.join(directory, 'test.sqlite');
   t.after(() => {
@@ -143,4 +158,30 @@ test('offline merge preserves progress from both devices and is replay-safe', as
   assert.deepEqual(merged.expressions['expr:shuo-bu-ding'], newer);
   assert.deepEqual(merged.expressions['expr:tao-jin-hu'], card);
   assert.deepEqual(mergeLearner(merged, remote), merged);
+});
+
+test('synced progress retains the latest manual level and placement fields', async () => {
+  const { mergeLearner } = await import('../web/src/state/mergeLearner.mjs');
+  const earlier = {
+    ...state,
+    level: 6,
+    levelHistory: [{ level: 6, at: '2026-12-01', reason: 'placement' }],
+  };
+  const later = {
+    ...state,
+    levelHistory: [{ level: 5, at: '2026-12-02', reason: 'manual' }],
+    episodeFeedback: { 'office-01-001': { rating: 'ok', at: '2026-12-02T08:00:00Z' } },
+    placement: {
+      takenAt: '2026-12-01T08:00:00Z',
+      clips: [{ level: 5, correct: 2, rating: 'ok' }],
+      suggested: 5,
+    },
+    settings: { supportMode: true },
+  };
+  const result = mergeLearner(earlier, later);
+  assert.equal(result.level, 5);
+  assert.deepEqual(result.placement, later.placement);
+  assert.deepEqual(result.episodeFeedback, later.episodeFeedback);
+  assert.equal(result.settings.supportMode, true);
+  assert.equal(require('../server/learnerStore').validateLearner(result), true);
 });
