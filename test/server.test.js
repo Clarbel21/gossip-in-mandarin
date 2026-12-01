@@ -173,3 +173,28 @@ test('samples: three labelled episodes with performance directions and friend vo
   assert.ok(realOnes.length >= 1);
   assert.ok(/改编/.test(realOnes[0].source.label));
 });
+
+test('LLM network errors name the host and the real cause', async () => {
+  const cfgPath = require.resolve('../server/config');
+  const llmPath = require.resolve('../server/llm');
+  const config = require(cfgPath);
+  const saved = { ...config.llm, configured: config.llmConfigured };
+  const realFetch = global.fetch;
+  try {
+    Object.assign(config.llm, { baseUrl: 'https://example.invalid/v1', apiKey: 'k', model: 'm', jsonMode: 'off' });
+    Object.defineProperty(config, 'llmConfigured', { value: true, configurable: true, writable: true });
+    global.fetch = async () => {
+      const e = new TypeError('fetch failed');
+      e.cause = { code: 'ENOTFOUND' };
+      throw e;
+    };
+    delete require.cache[llmPath];
+    const { chatJson } = require(llmPath);
+    await assert.rejects(chatJson({ system: 's', user: 'u' }), /could not reach example\.invalid \(ENOTFOUND\)/);
+  } finally {
+    global.fetch = realFetch;
+    Object.assign(config.llm, saved);
+    Object.defineProperty(config, 'llmConfigured', { value: saved.configured, configurable: true, writable: true });
+    delete require.cache[llmPath];
+  }
+});

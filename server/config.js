@@ -1,5 +1,16 @@
 'use strict';
 
+function parseExtraBody(raw) {
+  if (!raw || !raw.trim()) return {};
+  try {
+    const v = JSON.parse(raw);
+    return v && typeof v === 'object' && !Array.isArray(v) ? v : {};
+  } catch {
+    console.warn('LLM_EXTRA_BODY is not valid JSON; ignoring it.');
+    return {};
+  }
+}
+
 const fs = require('fs');
 const path = require('path');
 
@@ -31,6 +42,7 @@ const PROVIDER_BASES = {
   deepseek: 'https://api.deepseek.com/v1',
   zhipu: 'https://open.bigmodel.cn/api/paas/v4',
   moonshot: 'https://api.moonshot.cn/v1',
+  gemini: 'https://generativelanguage.googleapis.com/v1beta/openai',
 };
 
 const config = {
@@ -42,7 +54,10 @@ const config = {
     model: (process.env.LLM_MODEL || '').trim(),
     temperature: Number(process.env.LLM_TEMPERATURE || 0.9),
     jsonMode: (process.env.LLM_JSON_MODE || 'auto').trim().toLowerCase(), // auto|on|off
-    timeoutMs: Number(process.env.LLM_TIMEOUT_MS || 120000),
+    timeoutMs: Number(process.env.LLM_TIMEOUT_MS || 300000),
+    // Extra JSON merged into every chat request, for provider-specific options.
+    // e.g. GLM thinking off: LLM_EXTRA_BODY={"thinking":{"type":"disabled"}}
+    extraBody: parseExtraBody(process.env.LLM_EXTRA_BODY),
   },
   tts: {
     provider: (process.env.VOICE_PROVIDER || 'browser').trim().toLowerCase(), // browser|azure|openai

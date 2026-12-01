@@ -1,0 +1,82 @@
+#!/usr/bin/env node
+'use strict';
+
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const config = require('../server/config');
+const { writeEpisode } = require('../server/agents/episodeWriter');
+const { validateEpisode, validateSeries } = require('../server/schemas/validate');
+const { loadGrader } = require('../server/grading');
+const {
+  contentRoot,
+  episodesRoot,
+  SERIES_ID,
+  episodeFilename,
+  listSeriesEpisodes,
+  readJson,
+} = require('../server/episodeLibrary');
+
+const MAX_ATTEMPTS = 3;
+
+async function generateEpisode(options, { writer = writeEpisode } = {}) {
+  let difficultyFeedback;
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    const result = await writer({ ...options, difficultyFeedback });
+    const validation = validateEpisode(result.episode);
+    if (!validation.ok) {
+      throw new Error(`Episode failed validation: ${validation.errors.join('; ')}`);
+    }
+    if (result.gate.ok === true) return result.episode;
+    if (result.gate.ok !== false) {
+      throw new Error(`Episode difficulty was not checked: ${result.gate.reason}`);
+    }
+    difficultyFeedback = result.gate.reason;
+  }
+  throw new Error(`Difficulty gate failed after ${MAX_ATTEMPTS} attempts: ${difficultyFeedback}`);
+}
+
+async function main([seriesId, nArg, ...extra]) {
+  const n = Number(nArg);
+  if (!seriesId || !SERIES_ID.test(seriesId) || !/^\d{1,3}$/.test(nArg) || n < 1 || extra.length) {
+    throw new Error('Usage: node scripts/generate.js <seriesId> <episodeNumber>');
+  }
+  const series = await readJson(path.join(contentRoot, 'series', `${seriesId}.json`));
+  if (!series) throw new Error(`Unknown series: ${seriesId}`);
+  const validation = validateSeries(series);
+  if (!validation.ok) throw new Error(`Invalid series: ${validation.errors.join('; ')}`);
+  if (!series.episodes.some((episode) => episode.n === n)) {
+    throw new Error(`${seriesId} has no episode ${n} in its bible`);
+  }
+
+  const earlier = (await listSeriesEpisodes(seriesId)).filter((ep) => ep.episode < n);
+  const previous = earlier.find((ep) => ep.episode === n - 1) ?? null;
+  const review = new Map(earlier.flatMap((ep) => ep.targets).map((target) => [target.id, target]));
+  const directory = path.join(episodesRoot, seriesId);
+  const file = path.join(directory, episodeFilename(n));
+  if (await readJson(file))
+    throw new Error(`Episode already exists: ${seriesId}/${episodeFilename(n)}`);
+  if (!config.llmConfigured)
+    throw new Error('Configure LLM_PROVIDER, LLM_API_KEY and LLM_MODEL before generating');
+  const episode = await generateEpisode({
+    series,
+    n,
+    previous,
+    review: [...review.values()].slice(-5),
+    known: [...review.keys()],
+    grade: loadGrader(),
+  });
+  await fs.mkdir(directory, { recursive: true });
+  await fs.writeFile(file, `${JSON.stringify(episode, null, 2)}\n`, { flag: 'wx' });
+  console.log(
+    `Wrote ${path.relative(contentRoot, file)} (${(episode.grading.challengeShare * 100).toFixed(1)}% challenge share)`,
+  );
+}
+
+if (require.main === module) {
+  main(process.argv.slice(2)).catch((error) => {
+    console.error(error.message);
+    process.exitCode = 1;
+  });
+}
+
+module.exports = { generateEpisode };
