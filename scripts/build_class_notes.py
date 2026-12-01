@@ -1,19 +1,36 @@
-"""Private-only extraction of class vocab/usage points from Clarine's HSK5 PDF.
+"""Build private class notes from Clarine's uploaded class files.
 
-Input text was produced from the supplied PDF with pypdf into
-data/private/raw/extract/pypdf_text.txt. Nothing written by this script is
-committed: the output is data/private/class_notes.json (git-ignored).
+All inputs and outputs live under git-ignored data/private/. The script itself
+is safe to commit: it contains no textbook text, only source filenames,
+original summaries, and parsing rules.
+
+Output shape:
+  vocab[i]    = hsk30.json shape + source, hsk5Plus, spokenId
+  grammar[i]  = grammar.json shape + source, hsk5Plus, spokenId
 """
 import hashlib
 import json
 import re
+import sqlite3
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PDF = ROOT / "data/private/raw/HSK5-plus-xia.pdf"
-TEXT = ROOT / "data/private/raw/extract/pypdf_text.txt"
-HSK = ROOT / "data/vocab/hsk30.json"
+RAW = ROOT / "data/private/raw"
+EXTRACT = RAW / "extract"
 OUT = ROOT / "data/private/class_notes.json"
+HSK = ROOT / "data/vocab/hsk30.json"
+SPOKEN = ROOT / "data/curriculum/spoken.json"
+
+XIA_TEXT = EXTRACT / "pypdf_text.txt"
+ANKI_DB = EXTRACT / "apkg/collection.anki2"
+
+FILES = {
+    "xia": ("HSK5+(下)_标准教程.pdf", "HSK5-plus-xia.pdf"),
+    "shang": ("HSK5 (上)_标准教程.pdf", "HSK5-shang.pdf"),
+    "workbook": ("HSK5 (上)_练习册.pdf", "HSK5-shang-workbook.pdf"),
+    "apkg": ("HSK_5_Standard_Course_VOCAB_.apkg", "HSK5-vocab.apkg"),
+}
 
 # (lesson, Chinese usage point, English gloss, original short note)
 USAGE = [
@@ -69,90 +86,200 @@ USAGE = [
     (36, "反正", "fanzheng (anyway)", "副词，表示不管怎样结果都一样，用来简化考虑或表示不在乎。"),
 ]
 
-text = TEXT.read_text(encoding="utf-8")
-start = text.index("===== PAGE 163")
-end = text.index("===== PAGE 187")
-index = text[start:end]
-
-hsk = {e["word"]: e for e in json.loads(HSK.read_text(encoding="utf-8"))}
-
-POS_RE = re.compile(r"\b(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|num\.|m\.|part\.|int\.|onom\.|pref\.|suf\.|mod\.)\b", re.I)
-candidates = []
-for raw in index.splitlines():
-    line = raw.strip()
-    if not line or line.startswith("=====") or line.startswith("Vocabulary") or line.startswith("词语"):
-        continue
-    if re.fullmatch(r"[A-Za-z]", line):
-        continue
-    m = re.match(r"^\*?\s*([^\s]+)", line)
-    if not m or not re.search(r"[\u3400-\u9fff]", m.group(1)):
-        continue
-    lesson = re.search(r"\b(\d{2})\b\s*$", line)
-    if not lesson or not 19 <= int(lesson.group(1)) <= 36:
-        continue
-    token = m.group(1)
-    word = re.split(r"[（(]", token)[0].strip("* ")
-    word = re.sub(r"[^\u3400-\u9fff]", "", word)
-    if not word:
-        continue
-    pos = POS_RE.search(line)
-    candidates.append((word, pos.group(1) if pos else ""))
-
-seen = set()
-vocab = []
-for word, pos_raw in candidates:
-    if word in seen:
-        continue
-    seen.add(word)
-    entry = hsk.get(word)
-    if not entry:
-        # OCR-garbled tokens and proper nouns are deliberately dropped rather
-        # than guessed: this is private class data, not invented vocabulary.
-        continue
-    vocab.append({
-        "word": word,
-        "pinyin": entry["pinyin"],
-        "level": 5,
-        "pos": entry["pos"] or pos_raw,
-        "en": entry["en"],
-    })
-
-grammar = []
-PATTERN_SLUG = {
-    "动词＋得／不＋起": "v-de-bu-qi",
-    "动词＋下来": "v-xialai",
-    "动词＋过": "v-guo",
-    "动词＋开": "v-kai",
+POS_MAP = {
+    "n": "n", "pron": "pron", "adj": "adj", "adv": "adv", "conj": "conj",
+    "prep": "prep", "v": "v", "vi": "v", "vt": "v", "v+o": "v",
+    "vt/n": "v", "num": "num", "m": "m", "part": "part",
 }
-for lesson, name, name_en, note in USAGE:
-    if name in PATTERN_SLUG:
-        slug = PATTERN_SLUG[name]
-    else:
-        slug = re.sub(r"[^a-z0-9]+", "-", name_en.split(" ")[0].lower()).strip("-")
-    grammar.append({
-        "id": f"g5-class-{lesson}-{slug}",
-        "name": name,
-        "nameEn": name_en,
-        "level": 5,
-        "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
-        "cgwName": name_en,
-        "summary": note,
-    })
+POS_ORDER = ("vt/n", "v+o", "adv", "adj", "pron", "conj", "prep", "num", "vi", "vt", "n", "v")
 
-pdf_hash = hashlib.sha256(PDF.read_bytes()).hexdigest()
-result = {
-    "source": {
-        "file": "data/private/raw/HSK5-plus-xia.pdf",
-        "originalName": "HSK5+(下)_标准教程.pdf",
-        "title": "HSK 标准教程 5 下",
-        "isbn": "978-7-5619-4245-1",
-        "lessons": "19-36",
-        "sha256": pdf_hash,
-        "extractedAt": "2026-12-01",
-        "license": "Personal class material; git-ignored; do not redistribute",
-    },
-    "vocab": vocab,
-    "grammar": grammar,
+# Pinyin/POS for Anki-only items that are not in the public HSK list and have
+# no pinyin in the private deck. Plain readings, not textbook prose.
+ANKI_FIX = {
+    "恩爱": ("ēn'ài", "adj", ""),
+    "跟sb离婚": ("gēn sb líhūn", "v", ""),
+    "在~打工": ("zài ~ dǎgōng", "v", ""),
+    "疯了": ("fēng le", "adj", ""),
+    "生火": ("shēng huǒ", "v", ""),
+    "国君": ("guó jūn", "n", ""),
+    "感到喜欢": ("gǎn dào xǐhuan", "v", "to feel affection for; to like"),
+    "文字记载": ("wénzì jìzǎi", "n", ""),
+    "把人接回家": ("bǎ rén jiē huí jiā", "v", ""),
+    "治病救人": ("zhì bìng jiù rén", "v", ""),
+    "从~上反映出来": ("cóng ~ shàng fǎnyìng chūlái", "v", ""),
+    "广大山区": ("guǎngdà shānqū", "n", ""),
+    "另找时间 VERB": ("lìng zhǎo shíjiān VERB", "v", ""),
+    "这一带~": ("zhè yīdài ~", "", ""),
+    "地表": ("dìbiǎo", "n", ""),
+    "得来": ("délái", "v", ""),
 }
-OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print("vocab", len(vocab), "grammar", len(grammar), "sha256", pdf_hash[:12])
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def normalise_pos(prefix, fallback=""):
+    cleaned = re.sub(r"<[^>]+>", "", prefix or "").lower()
+    for key in POS_ORDER:
+        if re.search(rf"\b{re.escape(key)}\b", cleaned):
+            return POS_MAP[key]
+    return fallback
+
+
+def strip_pos(meaning):
+    """Return (prefix, English meaning) from an Anki meaning field."""
+    meaning = re.sub(r"<[^>]+>", "", meaning).strip()
+    if ";" not in meaning:
+        return "", meaning
+    prefix, rest = meaning.split(";", 1)
+    simplified = re.sub(r"[^A-Za-z0-9<>/+ .]", "", prefix).strip()
+    if simplified and len(simplified) <= 16:
+        return prefix.strip(), rest.strip()
+    return "", meaning
+
+
+def parse_anki(hsk):
+    """Read the private Anki package; return vocab candidates with note refs."""
+    if not ANKI_DB.exists():
+        with zipfile.ZipFile(RAW / FILES["apkg"][1]) as archive:
+            archive.extractall(EXTRACT / "apkg")
+    conn = sqlite3.connect(f"file:{ANKI_DB}?mode=ro", uri=True)
+    rows = conn.execute("select id, tags, flds from notes").fetchall()
+    conn.close()
+    out = []
+    for note_id, tags, raw_fields in rows:
+        fields = raw_fields.split("\x1f")
+        if len(fields) < 4:
+            continue
+        meaning_raw, pinyin, word, _traditional = fields[:4]
+        word = re.sub(r"[（(].*?[）)]", "", word).strip()
+        if not re.search(r"[\u3400-\u9fff]", word):
+            continue
+        prefix, en = strip_pos(meaning_raw)
+        known = hsk.get(word)
+        fix_pinyin, fix_pos, fix_en = ANKI_FIX.get(word, ("", "", ""))
+        out.append({
+            "word": word,
+            "pinyin": pinyin.strip() or (known["pinyin"] if known else fix_pinyin),
+            "level": known["level"] if known else 5,
+            "pos": normalise_pos(prefix, known["pos"] if known else fix_pos),
+            "en": fix_en or en or (known["en"] if known else ""),
+            "source": f"{FILES['apkg'][0]} note {note_id} (tag {tags.strip()})",
+        })
+    return out
+
+
+def parse_xia(hsk):
+    """Read the 下 vocabulary index; PDF page numbers become source refs."""
+    lines = XIA_TEXT.read_text(encoding="utf-8").splitlines()
+    start = next(i for i, line in enumerate(lines) if "===== PAGE 163" in line)
+    end = next(i for i, line in enumerate(lines) if "===== PAGE 187" in line)
+    page = 163
+    pos_re = re.compile(r"\b(n\.|v\.|adj\.|adv\.|prep\.|conj\.|pron\.|num\.|m\.|part\.)\b", re.I)
+    out = []
+    for line in lines[start:end]:
+        marker = re.match(r"===== PAGE (\d+)", line)
+        if marker:
+            page = int(marker.group(1))
+            continue
+        line = line.strip()
+        if not line or line.startswith("Vocabulary") or line.startswith("词语") or re.fullmatch(r"[A-Za-z]", line):
+            continue
+        m = re.match(r"^\*?\s*([^\s]+)", line)
+        if not m or not re.search(r"[\u3400-\u9fff]", m.group(1)):
+            continue
+        lesson = re.search(r"\b(\d{2})\b\s*$", line)
+        if not lesson or not 19 <= int(lesson.group(1)) <= 36:
+            continue
+        word = re.split(r"[（(]", m.group(1))[0].strip("* ")
+        word = re.sub(r"[^\u3400-\u9fff]", "", word)
+        known = hsk.get(word)
+        if not word or not known:
+            continue  # never guess from the imperfect OCR text layer
+        pos = pos_re.search(line)
+        out.append({
+            "word": word,
+            "pinyin": known["pinyin"],
+            "level": known["level"],
+            "pos": known["pos"] or (pos.group(1).rstrip(".") if pos else ""),
+            "en": known["en"],
+            "source": f"{FILES['xia'][0]} PDF p.{page} (lesson {lesson.group(1)})",
+        })
+    return out
+
+
+def main():
+    hsk = {e["word"]: e for e in json.loads(HSK.read_text(encoding="utf-8"))}
+    spoken = {e["term"]: e["id"] for e in json.loads(SPOKEN.read_text(encoding="utf-8"))}
+
+    vocab = []
+    seen = set()
+    for candidate in parse_anki(hsk) + parse_xia(hsk):
+        if candidate["word"] in seen:
+            continue
+        seen.add(candidate["word"])
+        candidate["hsk5Plus"] = candidate["level"] >= 5
+        candidate["spokenId"] = spoken.get(candidate["word"])
+        vocab.append(candidate)
+
+    # One 词语例释 heading per lesson, in order, from the 下 text layer.
+    pages = []
+    page = 0
+    for line in XIA_TEXT.read_text(encoding="utf-8").splitlines():
+        marker = re.match(r"===== PAGE (\d+)", line)
+        if marker:
+            page = int(marker.group(1))
+        elif "词语例释" in line and page > 14:
+            pages.append(page)
+    assert len(pages) == 18, f"expected 18 grammar sections, got {len(pages)}"
+
+    pattern_slug = {
+        "动词＋得／不＋起": "v-de-bu-qi",
+        "动词＋下来": "v-xialai",
+        "动词＋过": "v-guo",
+        "动词＋开": "v-kai",
+    }
+    grammar = []
+    for index, (lesson, name, name_en, note) in enumerate(USAGE):
+        slug = pattern_slug.get(name) or re.sub(r"[^a-z0-9]+", "-", name_en.split(" ")[0].lower()).strip("-")
+        grammar.append({
+            "id": f"g5-class-{lesson}-{slug}",
+            "name": name,
+            "nameEn": name_en,
+            "level": 5,
+            "link": "https://resources.allsetlearning.com/chinese/grammar/HSK5_grammar_points",
+            "cgwName": name_en,
+            "summary": note,
+            "source": f"{FILES['xia'][0]} PDF p.{pages[lesson - 19]} (lesson {lesson}, 词语例释)",
+            "hsk5Plus": True,
+            "spokenId": spoken.get(name),
+        })
+
+    roles = {"xia": "vocab index + grammar sections", "apkg": "vocab cards"}
+    result = {
+        "source": {
+            "files": [
+                {"file": original, "local": local, "sha256": sha256(RAW / local),
+                 "role": roles.get(key, "image-only scan; no text layer extracted")}
+                for key, (original, local) in FILES.items()
+            ],
+            "extractedAt": "2026-12-01",
+            "license": "Personal class material; git-ignored; do not redistribute",
+        },
+        "vocab": vocab,
+        "grammar": grammar,
+    }
+    OUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    v5 = sum(1 for e in vocab if e["hsk5Plus"])
+    g5 = sum(1 for e in grammar if e["hsk5Plus"])
+    print(f"vocab {len(vocab)} (HSK5+ {v5}, in spoken {sum(1 for e in vocab if e['spokenId'])})")
+    print(f"grammar {len(grammar)} (HSK5+ {g5}, in spoken {sum(1 for e in grammar if e['spokenId'])})")
+
+
+if __name__ == "__main__":
+    main()
