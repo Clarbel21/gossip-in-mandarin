@@ -161,17 +161,17 @@ export function buildDashboard({ learner, progress, index = {}, terms = {}, epis
   const detail = (key) => {
     const t = thresholds;
     switch (key) {
-      case 'A': return `${counts.episodes}/${t?.episodes ?? counts.episodes} HSK ${level} episodes`;
-      case 'B': return `${counts.hard}/${counts.rated} hard in the last ${t?.ratedWindow ?? 5} rated`;
-      case 'C': return `${counts.spoken}/${t?.spoken ?? counts.spoken} spoken at HSK ${level}+`;
-      default: return `${counts.solid}/${counts.reviewed} solid (${pct(counts.solidShare)}), >=15 reviewed`;
+      case 'A': return `听完 HSK ${level} 剧集 ${counts.episodes}/${t?.episodes ?? counts.episodes} 期`;
+      case 'B': return `最近 ${t?.ratedWindow ?? 5} 期里觉得难的：${counts.hard}/${counts.rated}`;
+      case 'C': return `说出口的 HSK ${level}+ 表达 ${counts.spoken}/${t?.spoken ?? counts.spoken} 个`;
+      default: return `记牢 ${counts.solid}/${counts.reviewed} 个（${pct(counts.solidShare)}），至少复习过 15 个`;
     }
   };
   const signalRows = [
-    { key: 'A', label: 'Listening volume', passed: Boolean(readiness.A), detail: detail('A') },
-    { key: 'B', label: 'Listening comfort', passed: Boolean(readiness.B), detail: detail('B') },
-    { key: 'C', label: 'Speaking', passed: Boolean(readiness.C), detail: detail('C') },
-    { key: 'D', label: 'Retention', passed: Boolean(readiness.D), detail: detail('D') },
+    { key: 'A', label: '听得够多', passed: Boolean(readiness.A), detail: detail('A') },
+    { key: 'B', label: '听得轻松', passed: Boolean(readiness.B), detail: detail('B') },
+    { key: 'C', label: '说得出口', passed: Boolean(readiness.C), detail: detail('C') },
+    { key: 'D', label: '记得住', passed: Boolean(readiness.D), detail: detail('D') },
   ];
 
   return {

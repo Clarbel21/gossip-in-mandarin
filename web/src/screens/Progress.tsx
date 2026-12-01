@@ -1,6 +1,8 @@
 import type { LearnerState } from '../types'
 import type { ProgressSuggestion } from '../progress/model.mjs'
 import { useProgress } from '../progress/useProgress'
+import { hskCoverage } from '../progress/hskCoverage'
+import { EPISODES } from '../content'
 
 interface Props {
   learner: LearnerState
@@ -10,87 +12,101 @@ interface Props {
 
 const suggestionText = (suggestion: ProgressSuggestion | null) => {
   if (!suggestion) return null
-  if (suggestion.kind === 'level-up') return `可以考虑试试 HSK ${suggestion.level}。`
-  if (suggestion.kind === 'support') return '最近听得很吃力，可以打开拼音和英文提示。'
-  return `最近听得很吃力，可以考虑回到 HSK ${suggestion.level}。`
+  if (suggestion.kind === 'level-up') return `准备好了！可以试试 HSK ${suggestion.level} 的剧集。`
+  if (suggestion.kind === 'support') return '最近听得有点吃力，可以打开拼音和英文提示。'
+  return `最近听得有点吃力，可以先回到 HSK ${suggestion.level}。`
 }
 
-/** Plain markup only. Claude owns the visual design (T3.3 follow-up). */
+const pct = (a: number, b: number) => (b ? Math.round((100 * a) / b) : 0)
+
+function Bar({ value, total, tone }: { value: number; total: number; tone: 'green' | 'sky' | 'yellow' | 'coral' }) {
+  return (
+    <div className={`progress tone-${tone}`} role="img" aria-label={`${value} / ${total}`}>
+      <span style={{ width: `${pct(value, total)}%` }} />
+    </div>
+  )
+}
+
 export function Progress({ learner, today, onBack }: Props) {
   const day = today ?? new Date().toISOString().slice(0, 10)
   const data = useProgress(learner, day)
   const suggestion = suggestionText(data.suggestion)
+  const coverage = hskCoverage(EPISODES, learner.episodesDone)
 
   return (
-    <section className="progress-dashboard">
-      <h1>学习进度</h1>
-      <p>
-        HSK {data.level} · {data.source === 'api' ? '服务器数据' : '本地数据'} · {data.day}
-      </p>
+    <div className="screen progress-screen">
+      <div className="progress-head">
+        <button type="button" className="icon-btn" onClick={onBack} aria-label="返回">‹</button>
+        <h1 className="screen-title">学习进度</h1>
+        <span className="pill gem">HSK {data.level}</span>
+      </div>
 
-      <h2>连续学习</h2>
-      <p>{data.streak.current} 天（最近一次：{data.streak.lastDay || '—'}）</p>
+      <div className="stat-grid">
+        <div className="stat c2"><div className="stat-num">{data.streak.current}</div><div className="stat-label">连续天数</div></div>
+        <div className="stat c1"><div className="stat-num">{data.episodes.total}</div><div className="stat-label">听完的期数</div></div>
+        <div className="stat c5"><div className="stat-num">{data.speechUse.used}<small>/{data.speechUse.total}</small></div><div className="stat-label">说出口的表达</div></div>
+        <div className="stat c3"><div className="stat-num">{data.due}</div><div className="stat-label">今天待复习</div></div>
+      </div>
 
-      <h2>各级表达掌握情况</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>等级</th>
-            <th>已学</th>
-            <th>能说出口</th>
-            <th>已稳固</th>
-            <th>课程库</th>
-          </tr>
-        </thead>
-        <tbody>
-          {data.byLevel.map((row) => (
-            <tr key={row.level}>
-              <td>HSK {row.level}</td>
-              <td>{row.known}</td>
-              <td>{row.spoken}</td>
-              <td>{row.solid}</td>
-              <td>{row.available}</td>
-            </tr>
+      {suggestion && <div className="goal suggestion" role="status"><b className="zh">{suggestion}</b></div>}
+
+      <section className="prog-card">
+        <h2 className="section-title">到 HSK 7 的路</h2>
+        <Bar value={data.pathTo7.percent} total={100} tone="green" />
+        <div className="path-steps">
+          {data.pathTo7.steps.map((step) => (
+            <div key={step.level} className={`path-step${step.level === data.level ? ' now' : ''}${step.signals >= step.target ? ' done' : ''}`}>
+              <b>HSK {step.level}</b>
+              <span>{step.signals}/{step.target}</span>
+            </div>
           ))}
-        </tbody>
-      </table>
+        </div>
+        <ul className="signal-list">
+          {data.signals.map((signal) => (
+            <li key={signal.key} className={signal.passed ? 'ok' : ''}>
+              <span className="signal-dot" aria-hidden="true">{signal.passed ? '✓' : ''}</span>
+              <span><b className="zh">{signal.label}</b><small>{signal.detail}</small></span>
+            </li>
+          ))}
+        </ul>
+      </section>
 
-      <h2>听过的剧集和说过的表达</h2>
-      <p>
-        共听完 {data.episodes.total} 期，其中 HSK {data.level} 的 {data.episodes.atLevel.length} 期。
-        表达本里有 {data.speechUse.total} 个，说过 {data.speechUse.used} 个，还没说过 {data.speechUse.never} 个。
-        今天待复习 {data.due} 个。
-      </p>
-      <ul>
-        {data.speechUse.recent.map((entry) => (
-          <li key={entry.id}>
-            {entry.term}（{entry.id}，HSK {entry.level ?? '—'}）：说过 {entry.uses} 次
-          </li>
+      <section className="prog-card">
+        <h2 className="section-title">HSK 5–6 覆盖</h2>
+        <p className="screen-sub">你听过的剧集里出现过的官方词汇和语法点。</p>
+        {coverage.map((row) => (
+          <div key={row.level} className="cov-row">
+            <div className="cov-label"><b>HSK {row.level} 词汇</b><span>{row.heard} / {row.words}</span></div>
+            <Bar value={row.heard} total={row.words} tone={row.level === 5 ? 'sky' : 'yellow'} />
+            <div className="cov-label"><b>HSK {row.level} 语法</b><span>{row.grammarHeard} / {row.grammar}</span></div>
+            <Bar value={row.grammarHeard} total={row.grammar} tone="coral" />
+          </div>
         ))}
-      </ul>
+        <p className="screen-sub">剧集库一共用到 HSK 5 词汇 {coverage[0].inLibrary} 个、HSK 6 词汇 {coverage[1].inLibrary} 个，新剧集会优先补上没出现过的。</p>
+      </section>
 
-      <h2>到 HSK 7 的路</h2>
-      <progress value={data.pathTo7.percent} max={100} aria-label="到 HSK 7 的进度" />
-      <p>{data.pathTo7.percent}% · 现在 HSK {data.level}</p>
-      <ul>
-        {data.pathTo7.steps.map((step) => (
-          <li key={step.level}>
-            HSK {step.level}：{step.signals}/{step.target} 个信号
-          </li>
+      <section className="prog-card">
+        <h2 className="section-title">各级表达</h2>
+        {data.byLevel.map((row) => (
+          <div key={row.level} className="cov-row">
+            <div className="cov-label"><b>HSK {row.level}</b><span>学过 {row.known} · 说过 {row.spoken} · 稳固 {row.solid} / 共 {row.available}</span></div>
+            <Bar value={row.spoken} total={row.available} tone="green" />
+          </div>
         ))}
-      </ul>
+      </section>
 
-      <h2>升级信号</h2>
-      <ul>
-        {data.signals.map((signal) => (
-          <li key={signal.key}>
-            {signal.key} · {signal.label}：{signal.passed ? '达标' : '继续练'} · {signal.detail}
-          </li>
-        ))}
-      </ul>
-      {suggestion && <p role="status">{suggestion}</p>}
+      {data.speechUse.recent.length > 0 && (
+        <section className="prog-card">
+          <h2 className="section-title">最近说出口的</h2>
+          <div className="chip-row">
+            {data.speechUse.recent.map((entry) => (
+              <span key={entry.id} className="chip">{entry.term}<small> ×{entry.uses}</small></span>
+            ))}
+          </div>
+        </section>
+      )}
 
-      <button type="button" onClick={onBack}>返回</button>
-    </section>
+      <p className="screen-sub">{data.source === 'api' ? '数据来自你的服务器' : '数据保存在这个浏览器里'} · {data.day}</p>
+    </div>
   )
 }
