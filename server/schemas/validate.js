@@ -7,10 +7,12 @@
 const Ajv = require('ajv');
 const episodeSchema = require('./episode.v2.json');
 const seriesSchema = require('./series.v1.json');
+const placementSchema = require('./placement.v1.json');
 
 const ajv = new Ajv({ allErrors: true });
 const checkEpisodeShape = ajv.compile(episodeSchema);
 const checkSeriesShape = ajv.compile(seriesSchema);
+const checkPlacementShape = ajv.compile(placementSchema);
 
 function fmt(errors) {
   return (errors || []).map((e) => `${e.instancePath || '(root)'} ${e.message}`);
@@ -70,4 +72,19 @@ function validateSeries(s) {
   return { ok: errors.length === 0, errors };
 }
 
-module.exports = { validateEpisode, validateSeries };
+function validatePlacement(c) {
+  if (!checkPlacementShape(c)) return { ok: false, errors: fmt(checkPlacementShape.errors) };
+  const errors = [];
+  const castIds = new Set(c.cast.map((m) => m.id));
+  if (c.id !== `placement-hsk${c.level}`) errors.push('id must be placement-hsk<level>');
+  c.lines.forEach((l, i) => {
+    if (!castIds.has(l.speaker)) errors.push(`lines[${i}].speaker "${l.speaker}" is not in cast`);
+  });
+  c.questions.forEach((q, i) => {
+    if (q.answer >= q.options.length) errors.push(`questions[${i}].answer is out of range`);
+    if (new Set(q.options).size !== q.options.length) errors.push(`questions[${i}] has duplicate options`);
+  });
+  return { ok: errors.length === 0, errors };
+}
+
+module.exports = { validateEpisode, validateSeries, validatePlacement };
