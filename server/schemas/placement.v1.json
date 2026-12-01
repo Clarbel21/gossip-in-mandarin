@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://gossip-in-mandarin/schemas/placement.v1.json",
+  "title": "Placement clip v1",
+  "description": "One short listening clip for the placement check (docs/levels.md). Two comprehension questions test understanding of what is implied, not just words.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "level", "title", "cast", "lines", "questions"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^placement-hsk[5-7]$" },
+    "level": { "type": "integer", "enum": [5, 6, 7] },
+    "title": { "type": "string", "minLength": 1, "maxLength": 20 },
+    "cast": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+          "name": { "type": "string" },
+          "voice": { "type": "string" }
+        }
+      }
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["speaker", "text", "en"],
+        "properties": {
+          "speaker": { "type": "string" },
+          "text": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "en": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["q", "qEn", "options", "answer"],
+        "properties": {
+          "q": { "type": "string", "minLength": 1 },
+          "qEn": { "type": "string", "minLength": 1 },
+          "options": { "type": "array", "minItems": 3, "maxItems": 4, "items": { "type": "string", "minLength": 1 } },
+          "answer": { "type": "integer", "minimum": 0, "maximum": 3 }
+        }
+      }
+    }
+  }
+}

@@ -230,7 +230,7 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T2.2 | Codex | done | #14 | usageDetect + /api/missions + speech use = "good" review + gemini preset. Follow-up: count 没沉住气, generalize variants |
 | T2.3 | Zcode | done | #18 | mic-first mission screen; still on the fake API, swap to /api/missions next |
 | T2.4 | Codex | optional | | |
-| T3.1 | Claude | todo | | |
+| T3.1 | Claude | review | #? | docs/levels.md rules + test vectors, 3 placement clips, schema |
 | T3.2 | Codex | todo | | |
 | T3.3 | Zcode | todo | | |
 | T3.4 | WorkBuddy | todo | | |

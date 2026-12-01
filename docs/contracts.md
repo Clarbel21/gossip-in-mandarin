@@ -116,7 +116,28 @@ The same shape is used for `data/curriculum/spoken.json` entries (minus anything
 
 Wrap every `localStorage` read/write in `try/catch`; an unreadable state starts fresh, never crashes.
 
-## 7. Data files (built by WorkBuddy, see team_plan §4)
+**Level fields (T3.1, all optional; see `docs/levels.md`):**
+```jsonc
+{
+  "episodeFeedback": { "office-01-001": { "rating": "ok", "at": "2026-12-01T10:00:00Z" } }, // easy | ok | hard
+  "placement": {
+    "takenAt": "2026-12-01T10:00:00Z",
+    "clips": [{ "level": 5, "correct": 2, "rating": "easy" }, { "level": 6, "correct": 2, "rating": "ok" }],
+    "suggested": 6,
+    "sample": "换成我的话……"          // optional spoken baseline transcript, not scored
+  },
+  "levelHistory": [{ "level": 5, "at": "2026-12-01", "reason": "placement" }], // placement | promotion | manual | stepdown
+  "settings": { "supportMode": false },
+  "levelUpSnoozeUntilEpisodes": 0     // episodes left before the level-up suggestion shows again
+}
+```
+`level` stays the single source of truth for the current level; `levelHistory` only records how it got there.
+
+## 7. Placement clips (`content/placement/hsk{5,6,7}.json`)
+
+Shape: `server/schemas/placement.v1.json`; validate with `validatePlacement`. One clip per level: 6–12 dialogue lines `{speaker, text ≤ 60, en}` and exactly 2 questions `{q, qEn, options[3–4], answer}`. Questions test implied meaning, not vocabulary.
+
+## 8. Data files (built by WorkBuddy, see team_plan §4)
 
 | File | Entry shape |
 |---|---|
