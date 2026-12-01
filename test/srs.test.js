@@ -59,18 +59,17 @@ test('again and hard respect the 1.3 ease floor', async () => {
   }
 });
 
-test('each confirmed speech use adds one day without mutating the card', async () => {
+test('a speech use schedules a good review and updates usage without mutating the card', async () => {
   const { recordSpeechUse, schedule } = await scheduler;
   const card = Object.freeze(schedule(fresh, 'good', '2026-11-29'));
   const used = recordSpeechUse(card, '2026-11-29', '2026-11-29T08:05:00Z');
   assert.deepEqual(used, {
-    ...card,
+    ...schedule(card, 'good', '2026-11-29'),
     usedInSpeech: 1,
     lastUsed: '2026-11-29T08:05:00Z',
-    interval: 2,
-    due: '2026-12-01',
   });
-  assert.equal(recordSpeechUse(used, '2026-12-10', '2026-12-10T08:05:00Z').due, '2026-12-11');
+  assert.equal(used.due, '2026-12-02');
+  assert.equal(used.reviews, 2);
   assert.equal(schedule(used, 'good', used.due).usedInSpeech, 1);
 });
 

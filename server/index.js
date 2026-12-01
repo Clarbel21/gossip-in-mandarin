@@ -8,6 +8,7 @@ const storiesRoutes = require('./routes/stories');
 const chatRoutes = require('./routes/chat');
 const samplesRoutes = require('./routes/samples');
 const ttsRoutes = require('./routes/tts');
+const missionsRoutes = require('./routes/missions');
 
 function createApp() {
   const app = express();
@@ -19,6 +20,7 @@ function createApp() {
   app.use(chatRoutes);
   app.use(samplesRoutes);
   app.use(ttsRoutes);
+  app.use(missionsRoutes);
 
   return app;
 }

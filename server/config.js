@@ -42,6 +42,7 @@ const PROVIDER_BASES = {
   deepseek: 'https://api.deepseek.com/v1',
   zhipu: 'https://open.bigmodel.cn/api/paas/v4',
   moonshot: 'https://api.moonshot.cn/v1',
+  gemini: 'https://generativelanguage.googleapis.com/v1beta/openai',
 };
 
 const config = {
