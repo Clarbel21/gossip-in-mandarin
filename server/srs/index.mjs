@@ -49,12 +49,9 @@ export function dueToday(state, today) {
 
 // Apply the bonus when another use is detected. A review alone never repeats it.
 export function recordSpeechUse(card, today, usedAt) {
-  const day = Math.max(dayTimestamp(today), dayTimestamp(card.due));
   return {
-    ...card,
+    ...schedule(card, 'good', today),
     usedInSpeech: card.usedInSpeech + 1,
     lastUsed: usedAt,
-    interval: card.interval + 1,
-    due: addDays(day, 1),
   };
 }
