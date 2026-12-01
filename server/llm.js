@@ -62,12 +62,20 @@ async function chatJson({ system, user, temperature, messages: history = [] } = 
   async function attempt(useJsonMode) {
     const body = { ...bodyBase };
     if (useJsonMode) body.response_format = { type: 'json_object' };
-    const res = await fetch(url, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify(body),
-      signal: AbortSignal.timeout(config.llm.timeoutMs),
-    });
+    let res;
+    try {
+      res = await fetch(url, {
+        method: 'POST',
+        headers,
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(config.llm.timeoutMs),
+      });
+    } catch (err) {
+      // Node's fetch only says "fetch failed"; the useful part is err.cause.
+      const cause = err && err.cause ? err.cause.code || err.cause.message : '';
+      const why = err && err.name === 'TimeoutError' ? `timed out after ${config.llm.timeoutMs} ms` : cause || (err && err.message);
+      throw new LlmError(`could not reach ${new URL(url).host} (${why}). Check LLM_BASE_URL, your internet/VPN/proxy, or try another provider.`);
+    }
     if (!res.ok) {
       const errText = await res.text().catch(() => '');
       const e = new LlmError(`LLM HTTP ${res.status}: ${errText.slice(0, 300)}`);
