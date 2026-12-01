@@ -170,3 +170,45 @@ test('prompts load with no unresolved placeholders', () => {
   }
   assert.doesNotMatch(loadPrompt('editor'), /\{\{\w+\}\}/);
 });
+
+test('writeEpisode passes focus words/grammar and records only what was really used', async () => {
+  const calls = [];
+  const llm = async ({ system, user }) => {
+    calls.push({ system, user: JSON.parse(user) });
+    if (system.includes('（showrunner）')) return { targets: ['划水', '甩锅'], beats: [] };
+    if (system.includes('说话很地道的编辑')) return { edits: [] };
+    return draft({ grammarUsed: [{ id: 'g5-a', line: 3 }, { id: 'g5-not-asked', line: 1 }, { id: 'g5-b', line: 999 }] });
+  };
+  const focus = {
+    words: [{ word: '消息', level: 5 }, { word: '宿舍', level: 5 }, { word: '不在剧里的词', level: 6 }],
+    grammar: [{ id: 'g5-a', name: 'A' }, { id: 'g5-b', name: 'B' }],
+  };
+  const out = await writeEpisode({ series, n: 1, spoken: [], llm, focus });
+  assert.deepEqual(calls[0].user.focusWords, focus.words);
+  assert.deepEqual(calls[1].user.focusGrammar, focus.grammar);
+  assert.deepEqual(calls[2].user.keepIfNatural, ['消息', '宿舍', '不在剧里的词']);
+  assert.deepEqual(out.episode.focus, { words: ['消息', '宿舍'], grammar: ['g5-a'] });
+  assert.ok(out.validation.ok, out.validation.errors.join('\n'));
+});
+
+test('planFor invents an open-ended plan past the bible, capped at level 6', () => {
+  const { planFor } = require('../server/agents/episodeWriter');
+  const last = Math.max(...series.episodes.map((e) => e.n));
+  assert.equal(planFor(series, 1), series.episodes.find((e) => e.n === 1));
+  const extra = planFor(series, last + 1);
+  assert.equal(extra.openEnded, true);
+  assert.ok(extra.level <= 6);
+  assert.equal(planFor(series, 0), null);
+});
+
+test('writeEpisode skips the showrunner when given an outline', async () => {
+  const systems = [];
+  const llm = async ({ system }) => {
+    systems.push(system);
+    if (system.includes('说话很地道的编辑')) return { edits: [] };
+    return draft();
+  };
+  await writeEpisode({ series, n: 1, spoken: [], llm, outline: { targets: ['划水'], beats: [] } });
+  assert.equal(systems.length, 2);
+  assert.ok(!systems.some((s) => s.includes('（showrunner）')));
+});
