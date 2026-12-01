@@ -79,7 +79,6 @@ function azureFetch(ssml) {
 // style fails, plain (style-free) SSML is tried before giving up.
 async function synthesizeAzure({ text, speed, voice, segments, useStyle }) {
   const name = NEURAL_VOICE_RE.test(voice || '') ? voice : config.tts.voice;
-  const rate = prosodyRate(speed);
   const story = buildStorySsml(segments, { voice: name, speed, useStyle });
   const wantStyle = Boolean(useStyle);
 
