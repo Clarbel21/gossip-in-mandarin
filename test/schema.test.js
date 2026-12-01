@@ -4,7 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('fs');
 const path = require('path');
-const { validateEpisode, validateSeries } = require('../server/schemas/validate');
+const { validateEpisode, validateSeries, validatePlacement } = require('../server/schemas/validate');
 
 const CONTENT = path.join(__dirname, '..', 'content');
 const readJson = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
@@ -77,4 +77,21 @@ test('rejects HSK levels outside 4–7 and missing translations', () => {
   const ep2 = sample();
   delete ep2.lines[0].en;
   assert.equal(validateEpisode(ep2).ok, false);
+});
+
+test('placement clips: one per level 5–7, all valid', () => {
+  const files = listJson(path.join(CONTENT, 'placement'));
+  const levels = files.map((f) => readJson(f).level).sort();
+  assert.deepEqual(levels, [5, 6, 7]);
+  for (const f of files) {
+    const r = validatePlacement(readJson(f));
+    assert.ok(r.ok, `${path.relative(CONTENT, f)}:\n  ${r.errors.join('\n  ')}`);
+  }
+});
+
+test('placement: rejects an answer index past the options', () => {
+  const c = readJson(path.join(CONTENT, 'placement', 'hsk5.json'));
+  c.questions[0].answer = 3;
+  c.questions[0].options = c.questions[0].options.slice(0, 3);
+  assert.equal(validatePlacement(c).ok, false);
 });
