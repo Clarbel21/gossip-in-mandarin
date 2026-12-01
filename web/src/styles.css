@@ -139,6 +139,32 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-
 }
 
 /* Mission chat (T2.3 speaking edition) */
+.mission-question { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.mission-q { font-size: 16px; font-weight: 600; line-height: 1.6; }
+.mission-qEn { color: var(--ink-mut); font-size: 12.5px; margin-top: 4px; }
+.mustuse { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 6px 14px; margin: 10px 0; }
+.mustuse-label { color: var(--ink-mut); font-size: 12px; padding: 6px 0 2px; }
+.mustuse-row { padding: 8px 0; border-top: 1px solid var(--line); }
+.mustuse-row:first-of-type { border-top: 0; }
+.mustuse-row.hit { background: rgba(122, 211, 146, .07); margin: 0 -14px; padding: 8px 14px; }
+.mustuse-line { display: flex; align-items: baseline; gap: 8px; }
+.mustuse-line .tick { flex: none; }
+.mustuse-line b { font-size: 16px; }
+.mustuse-pinyin { color: var(--accent-2); font-size: 12px; }
+.mustuse-count { margin-left: auto; color: var(--ink-mut); font-size: 11.5px; }
+.mustuse-row.hit .mustuse-count { color: var(--accent-2); }
+.mustuse-meaning { color: var(--ink-mut); font-size: 12.5px; margin: 2px 0 0 26px; }
+.demo-strip {
+  background: rgba(244, 113, 181, .1);
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  padding: 8px 12px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  text-align: left;
+  margin: 8px 0;
+}
+.demo-strip code { background: var(--panel-2); border-radius: 4px; padding: 0 4px; }
 .mission-chat { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; }
 .bubble { max-width: 88%; padding: 9px 12px; border-radius: 14px; font-size: 15px; line-height: 1.6; text-align: left; }
 .bubble.partner { align-self: flex-start; background: var(--panel-2); border: 1px solid var(--line); }
@@ -163,5 +189,20 @@ body { margin: 0; background: var(--bg); color: var(--ink); font-family: system-
   50% { box-shadow: 0 0 0 8px rgba(244, 113, 181, 0); }
 }
 .stt-note { color: var(--accent); font-size: 12.5px; text-align: left; margin: 6px 0; }
+.mission-input {
+  flex: 1;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--ink);
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 58px;
+}
+.mission-input:focus { outline: none; border-color: var(--accent); }
+.mission-input::placeholder { color: var(--ink-mut); }
 .mission-done { background: var(--panel-2); border: 1px solid var(--accent); border-radius: 14px; padding: 14px; margin-top: 10px; }
 .mission-done p { color: var(--ink-mut); font-size: 13.5px; }

@@ -55,6 +55,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
   const [listening, setListening] = useState(false)
   const [sttSupported, setSttSupported] = useState(true)
   const [micError, setMicError] = useState('')
+  const [demoSeen, setDemoSeen] = useState(false)
   const recRef = useRef<RecognitionLike | null>(null)
   const finalRef = useRef('')
   const chatEndRef = useRef<HTMLDivElement | null>(null)
@@ -162,6 +163,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
       const turn = await missionTurn({ episode }, history, text)
       setHistory((h) => [...h, { role: 'partner', text: turn.reply }])
       setLastTurn(turn)
+      if (turn.demo) setDemoSeen(true)
       if (turn.done) for (const id of turn.usedSoFar) onTypedUse(id)
     } catch {
       setMicError('对话伙伴掉线了，再发一次？')
@@ -171,7 +173,10 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
   }
 
   const usedCount = (id: string) => learner.expressions[id]?.usedInSpeech ?? 0
-
+  // the count badge should move right after a turn, even before the mission
+  // is done (learner state only writes usedInSpeech on done)
+  const displayCount = (id: string) =>
+    usedCount(id) + (lastTurn && !lastTurn.done && lastTurn.usedSoFar.includes(id) ? 1 : 0)
   return (
     <div className="screen">
       <h1 className="screen-title">开口任务 · 和{partnerName || '搭档'}聊</h1>
@@ -184,14 +189,23 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
         <div className="mustuse-label">必须说出口：</div>
         {terms.map(({ id, expr }) => (
           <div key={id} className={`mustuse-row${isHit(id) ? ' hit' : ''}`}>
-            <span className="tick">{isHit(id) ? '✅' : '⬜'}</span>
-            <b>{expr.term}</b>
-            <span className="mustuse-pinyin">{expr.pinyin}</span>
-            <span className="mustuse-meaning">{expr.meaningEn}</span>
-            {learner.expressions[id] && <span className="mustuse-count">已说 {usedCount(id)} 次</span>}
+            <div className="mustuse-line">
+              <span className="tick">{isHit(id) ? '✅' : '⬜'}</span>
+              <b>{expr.term}</b>
+              <span className="mustuse-pinyin">{expr.pinyin}</span>
+              <span className="mustuse-count">{displayCount(id)} 次说出口</span>
+            </div>
+            <div className="mustuse-meaning">{expr.meaningEn}</div>
           </div>
         ))}
       </div>
+
+      {demoSeen && (
+        <div className="demo-strip">
+          🍋 演示模式：服务器没配 API 密钥，搭档回复是内置占位（带【演示】前缀）。
+          在 <code>.env</code> 配好密钥后就是真对话。
+        </div>
+      )}
 
       <div className="mission-chat">
         {history.map((h, i) =>
