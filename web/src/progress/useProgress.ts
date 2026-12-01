@@ -23,6 +23,7 @@ export function useProgress(learner: LearnerState, today: string): Dashboard {
   useEffect(() => {
     const controller = new AbortController()
     setData(view(learner, localProgress(learner, INDEX, { today }), today, 'local'))
+    if (import.meta.env.VITE_STATIC === '1') return () => controller.abort()
 
     fetch('/api/progress', {
       method: 'POST',
