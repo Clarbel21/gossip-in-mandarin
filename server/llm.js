@@ -35,13 +35,18 @@ function extractJson(text) {
 // One chat-completion call against any OpenAI-compatible endpoint,
 // returning parsed JSON. `jsonMode: auto` retries without response_format
 // when the provider rejects it.
-async function chatJson({ system, user, temperature } = {}) {
+// `messages` (optional): earlier turns [{role: 'user'|'assistant', content}],
+// placed between the system prompt and the new user message.
+async function chatJson({ system, user, temperature, messages: history = [] } = {}) {
   if (!config.llmConfigured) {
     throw new LlmError('LLM not configured (demo mode)');
   }
   const url = `${config.llm.baseUrl}/chat/completions`;
   const messages = [
     { role: 'system', content: system },
+    ...history
+      .filter((m) => m && (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string')
+      .map((m) => ({ role: m.role, content: m.content })),
     { role: 'user', content: user },
   ];
   const bodyBase = {
