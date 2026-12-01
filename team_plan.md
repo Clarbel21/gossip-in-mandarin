@@ -224,7 +224,7 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T1.2 | Claude | review | claude/T0.1-T1.2 | 3 series bibles; also moved prompts to prompts/, added AGENTS.md |
 | T1.3 | Zcode | todo | | |
 | T1.4 | Codex | todo | | |
-| T1.5 | Codex | todo | | |
+| T1.5 | Codex | review | `codex/T1.5-srs-engine` | Shared SM-2 scheduler, due queue and speech-use bonus. |
 | T1.6 | Zcode | todo | | |
 | T2.1 | Claude | todo | | |
 | T2.2 | Codex | todo | | |
