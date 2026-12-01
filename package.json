@@ -6,6 +6,7 @@
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
+    "build:web": "npm --prefix web ci && npm --prefix web run build",
     "test": "node --test test/*.test.js",
     "lint": "eslint server public test",
     "format": "prettier --write server/routes",
