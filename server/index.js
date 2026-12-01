@@ -12,6 +12,7 @@ const samplesRoutes = require('./routes/samples');
 const episodesRoutes = require('./routes/episodes');
 const ttsRoutes = require('./routes/tts');
 const missionsRoutes = require('./routes/missions');
+const sttRoutes = require('./routes/stt');
 
 function createApp() {
   const app = express();
@@ -27,6 +28,7 @@ function createApp() {
   app.use(episodesRoutes);
   app.use(ttsRoutes);
   app.use(missionsRoutes);
+  app.use(sttRoutes);
 
   return app;
 }

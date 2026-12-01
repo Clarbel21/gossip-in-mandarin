@@ -3,6 +3,7 @@ import { EpisodeV2, LearnerState } from '../types'
 import { markUsedInSpeech } from '../state/learner'
 import { assignVoices } from '../tts/voices'
 import { startMission, missionTurn } from '../api/mission'
+import { useServerSpeech } from '../api/serverSpeech'
 import type { MissionHistoryItem, MissionStart, MissionTurn } from '../api/mission'
 
 interface Props {
@@ -55,6 +56,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
   const [listening, setListening] = useState(false)
   const [sttSupported, setSttSupported] = useState(true)
   const [micError, setMicError] = useState('')
+  const serverSpeech = useServerSpeech(setDraft, setMicError)
   const recRef = useRef<RecognitionLike | null>(null)
   const finalRef = useRef('')
   const chatEndRef = useRef<HTMLDivElement | null>(null)
@@ -228,6 +230,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
             <button
               className={`mic-btn${listening ? ' rec' : ''}`}
               onClick={toggleMic}
+              disabled={serverSpeech.phase !== 'idle'}
               title={listening ? '结束这句' : '按住说话（点击开始/结束）'}
             >
               {listening ? '⏹' : '🎤'}
@@ -241,13 +244,27 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
               onKeyDown={(e) => {
                 if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
                   e.preventDefault()
-                  send()
+                  if (serverSpeech.phase === 'idle') send()
                 }
               }}
             />
           </div>
           {!sttSupported && <p className="mission-note">此浏览器不支持语音输入，直接打字就行。</p>}
-          <button className="primary" onClick={() => send()} disabled={thinking || !draft.trim()}>
+          {serverSpeech.available && (
+            <>
+              <button className="stop-btn" type="button" disabled={listening || thinking ||
+                serverSpeech.phase === 'starting' || serverSpeech.phase === 'uploading'} onClick={() => {
+                  setMicError('')
+                  window.speechSynthesis?.cancel()
+                  void serverSpeech.toggle()
+                }}>
+                {serverSpeech.phase === 'recording' ? '停止并识别' : serverSpeech.phase === 'uploading'
+                  ? '服务器识别中…' : serverSpeech.phase === 'starting' ? '正在开启麦克风…' : '🎙 备用语音识别'}
+              </button>
+              <p className="mission-note">备用识别会将录音发送给配置的语音服务。识别后可修改文字再发送。</p>
+            </>
+          )}
+          <button className="primary" onClick={() => send()} disabled={thinking || !draft.trim() || serverSpeech.phase !== 'idle'}>
             {thinking ? '对方在回复…' : '说完了 → 发送'}
           </button>
           {!starterUsed && <p className="mission-note">第一句可以拿开场白改一改 — 或者直接🎤说。</p>}
