@@ -38,15 +38,16 @@ jobs:
       - run: npm ci
       - name: Write episodes
         env:
-          LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_MODEL: ${{ secrets.LLM_MODEL }}
-          LLM_EXTRA_BODY: ${{ secrets.LLM_EXTRA_BODY }}
+          # Only the key is required (secret API_KEY or LLM_API_KEY); the rest default to Zhipu GLM-5.3-Flash.
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY || secrets.API_KEY }}
+          LLM_PROVIDER: ${{ secrets.LLM_PROVIDER || 'zhipu' }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL || 'glm-5.3-flash' }}
+          LLM_EXTRA_BODY: ${{ secrets.LLM_EXTRA_BODY || '{"thinking":{"type":"disabled"}}' }}
           SERIES: ${{ inputs.series }}
           COUNT: ${{ inputs.count }}
         run: |
           if [ -z "$LLM_API_KEY" ]; then
-            echo "::error::Add the LLM_API_KEY secret first (Settings → Secrets and variables → Actions)."
+            echo "::error::Add the API_KEY secret first (Settings → Secrets and variables → Actions)."
             exit 1
           fi
           if [ "$SERIES" = all ]; then list="flat-01 uni-01 office-01"; else list="$SERIES"; fi
