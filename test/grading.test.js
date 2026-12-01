@@ -4,10 +4,23 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { spawnSync } = require('node:child_process');
 const path = require('node:path');
-const { episodeExclusions, loadGrader } = require('../server/grading');
+const { createGrader, episodeExclusions, loadGrader } = require('../server/grading');
 
 const fixture = path.join(__dirname, 'fixtures', 'hsk30.json');
 const grade = loadGrader(fixture);
+
+test('advanced spoken idioms contribute character weight per nonoverlapping occurrence', () => {
+  const create = createGrader(
+    ['我', '拆', '台', '了'].map((word) => ({ word, level: 1 })),
+    { spoken: [{ term: '拆台', level: 6 }, { term: '拆台了', level: 7 }, { term: '我', level: 5 }] },
+  );
+  const result = create('我拆台了。又拆台。', 5);
+  // 3 + 2 characters from the two idioms, plus 1 unknown 又 and 1 known 我.
+  assert.equal(result.challengeShare, 6 / 7);
+  assert.deepEqual(result.unknown, ['又']);
+  assert.equal(result.knownCoverage, 6 / 7);
+  assert.equal(create('我拆台了', 5, { exclude: ['拆台'] }).challengeShare, 0);
+});
 
 function withoutTimestamp(result) {
   const { gradedAt, ...report } = result;
