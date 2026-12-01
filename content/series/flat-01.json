@@ -3,8 +3,8 @@
   "id": "flat-01",
   "title": "合租日记",
   "titleEn": "Flatmates",
-  "premise": "深圳一套三室一厅，住着直爽的东北女生大雨、敏感又精致的设计师阿晴，和刚毕业、谁都不想得罪的小周。冰箱里的酸奶、群里的\"温馨提示\"、总来过夜的男朋友……小事一件接一件。",
-  "premiseEn": "A three-bedroom flat in Shenzhen: blunt northeasterner Dayu, sensitive designer Aqing, and fresh-grad Xiaozhou who never wants to offend anyone. Missing yogurt, passive-aggressive group-chat 'reminders', a boyfriend who never leaves... one small drama after another.",
+  "premise": "深圳一套三室一厅，住着直爽的销售大雨、敏感又精致的设计师阿晴，和刚毕业、谁都不想得罪的小周。冰箱里的酸奶、群里的\"温馨提示\"、总来过夜的男朋友……小事一件接一件。",
+  "premiseEn": "A three-bedroom flat in Shenzhen: blunt saleswoman Dayu, sensitive designer Aqing, and fresh-grad Xiaozhou who never wants to offend anyone. Missing yogurt, passive-aggressive group-chat 'reminders', a boyfriend who never leaves... one small drama after another.",
   "setting": "深圳南山区，一套三室一厅的合租房，有一个四人的微信群（包括房东刘阿姨）",
   "levelRange": [
     5,
@@ -15,19 +15,19 @@
       "id": "dayu",
       "name": "大雨",
       "age": 26,
-      "role": "销售，东北人",
+      "role": "销售，说话直来直去",
       "personality": "直爽，嗓门大，讲义气，看不惯就直说。吵架从来不过夜。",
       "speechHabits": [
-        "带一点东北味：\"咋了\"\"整\"\"贼好\"\"嘎哈呢\"（每集最多两处，不要满篇方言）",
         "说话直接，常用\"我跟你说\"\"这事儿不能惯着\"",
         "爱用比喻吐槽",
-        "一激动就用反问（\"这还用问？\"）"
+        "一激动就用反问（\"这还用问？\"）",
+        "句子短，语气重，不绕弯子"
       ],
       "catchphrases": [
         "这事儿不能惯着。",
-        "整明白了没？"
+        "听明白了没？"
       ],
-      "voice": "zh-CN-liaoning-XiaobeiNeural"
+      "voice": "zh-CN-XiaomoNeural"
     },
     {
       "id": "aqing",
@@ -94,7 +94,7 @@
     "冲突都是生活小事，但要让人想站队。",
     "大雨和阿晴的对比是核心：直说 vs 绕弯。小周负责夹在中间。",
     "群聊截图、语音消息、便利贴都可以作为剧情道具，在对话里被提到。",
-    "大雨的东北话只是点缀，主体是标准普通话。"
+    "全部角色都说标准普通话（大陆口语），不用方言词、粤语或台湾用语。"
   ],
   "episodes": [
     {

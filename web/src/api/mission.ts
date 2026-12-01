@@ -1,0 +1,81 @@
+// Speaking-mission API — the ONE import the Mission screen uses.
+//
+// REAL backend (Codex T2.2, PR #14): `GET /api/missions/:episodeId` and
+// `POST /api/missions/:episodeId/turn`, both returning the contracts shape
+// from docs/handoff/T2.1.md. The dev server proxies /api → localhost:3000
+// (see vite.config.ts), so `npm start` + `npm run dev` is all you need.
+//
+// The FAKE implementation (web/src/api/missionFake.ts) is kept only for
+// tests / offline tinkering — nothing imports it in the app.
+
+import type { EpisodeV2 } from '../types'
+
+export interface MissionPartner {
+  id: string
+  name: string
+  voice: string
+}
+
+export interface MissionStart {
+  partner: MissionPartner
+  reply: string // the opener — the episode's mission question
+  replyEn: string
+  starter: string
+  mustUse: { id: string; term: string }[]
+}
+
+export interface MissionUpgrade {
+  heard: string // a real substring of what the learner said
+  better: string // "a native would say…"
+  why: string
+}
+
+export interface MissionTurn {
+  reply: string // in character, ≤ 120 chars
+  replyEn: string
+  nudge: string | null // English hint toward the next missing expression
+  upgrade: MissionUpgrade | null
+  usedNow: string[]
+  usedSoFar: string[]
+  stillMissing: string[]
+  turnNumber: number
+  notChinese: boolean // learner answered in English/pinyin → partner asks again in Chinese
+  done: boolean // all mustUse used (after ≥ 2 turns) OR turn 4 reached
+  partner: MissionPartner
+  fallback?: true // present only when the backend's LLM call failed
+  demo?: true // present when the server runs without an LLM key
+}
+
+export interface MissionHistoryItem {
+  role: 'user' | 'partner'
+  text: string
+}
+
+export interface MissionEpisodeContext {
+  episode: EpisodeV2
+}
+
+async function readError(r: Response): Promise<string> {
+  const data = await r.json().catch(() => ({}))
+  return (data as { error?: string }).error ?? `HTTP ${r.status}`
+}
+
+export async function startMission({ episode }: MissionEpisodeContext): Promise<MissionStart> {
+  const r = await fetch(`/api/missions/${encodeURIComponent(episode.id)}`)
+  if (!r.ok) throw new Error(await readError(r))
+  return (await r.json()) as MissionStart
+}
+
+export async function missionTurn(
+  { episode }: MissionEpisodeContext,
+  history: MissionHistoryItem[],
+  userText: string,
+): Promise<MissionTurn> {
+  const r = await fetch(`/api/missions/${encodeURIComponent(episode.id)}/turn`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ history, userText }),
+  })
+  if (!r.ok) throw new Error(await readError(r))
+  return (await r.json()) as MissionTurn
+}

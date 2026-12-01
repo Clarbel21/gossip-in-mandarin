@@ -130,16 +130,19 @@ test('checkGate is two-sided', () => {
 
 test('writeEpisode runs showrunner → writer → editor and returns a valid episode', async () => {
   const calls = [];
-  const llm = async ({ system }) => {
-    calls.push(system);
+  const llm = async ({ system, user }) => {
+    calls.push({ system, user: JSON.parse(user) });
     if (system.includes('（showrunner）')) return { targets: ['划水', '甩锅'], beats: [], reviewTargets: [] };
     if (system.includes('说话很地道的编辑')) return { edits: [{ i: 1, text: '先别急，谁还没交？', en: "Hold on — who hasn't submitted?", why: 'more natural' }] };
     return draft();
   };
   const grade = () => ({ knownCoverage: 0.93, challengeShare: 0.07, coverageByLevel: { 5: 0.93 }, aboveLevel: [] });
-  const out = await writeEpisode({ series, n: 1, spoken: [], llm, grade });
+  const difficultyFeedback = 'too easy: challengeShare 0.040 < 0.05';
+  const out = await writeEpisode({ series, n: 1, spoken: [], llm, grade, difficultyFeedback });
   assert.equal(calls.length, 3);
-  assert.match(calls[0], /HSK 5/, 'level guide is injected');
+  assert.match(calls[0].system, /HSK 5/, 'level guide is injected');
+  assert.equal(calls[0].user.difficultyFeedback, difficultyFeedback);
+  assert.equal(calls[1].user.difficultyFeedback, difficultyFeedback);
   assert.ok(out.validation.ok, out.validation.errors.join('\n'));
   assert.equal(out.gate.ok, true);
   assert.equal(out.episode.lines[1].text, '先别急，谁还没交？');
