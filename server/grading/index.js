@@ -53,13 +53,11 @@ function* gradeableWords(text, wordLevels, maxLength) {
   yield* matchRun(run, wordLevels, maxLength);
 }
 
-function episodeExclusions(episode, { series, expressions = [] } = {}) {
-  const termsById = new Map(expressions.map(({ id, term }) => [id, term]));
-  const reviewTerms = (episode.reviewTargets ?? []).map((id) => {
-    const term = termsById.get(id);
-    if (!term) throw new Error(`No term found for review target ${id}`);
-    return term;
-  });
+function episodeExclusions(
+  episode,
+  { series, expressions = [], termsById = new Map(expressions.map(({ id, term }) => [id, term])) } = {},
+) {
+  const reviewTerms = (episode.reviewTargets ?? []).map((id) => termsById.get(id)).filter(Boolean);
   return [
     ...(episode.targets ?? []).map(({ term }) => term),
     ...reviewTerms,

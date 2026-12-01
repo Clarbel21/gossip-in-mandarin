@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 'use strict';
 
-const { readFileSync } = require('node:fs');
-const { extname, resolve } = require('node:path');
+const { readdirSync, readFileSync } = require('node:fs');
+const { dirname, extname, resolve } = require('node:path');
 const { parseArgs } = require('node:util');
 const { episodeExclusions, loadGrader } = require('../server/grading');
 
@@ -11,6 +11,30 @@ const usage =
 
 function readJson(file) {
   return JSON.parse(readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
+}
+
+function reviewTerms(file, episode, catalogPath) {
+  const terms = new Map();
+  if (!episode.reviewTargets?.length) return terms;
+
+  let catalog;
+  try {
+    catalog = readJson(catalogPath ?? resolve(__dirname, '../data/curriculum/spoken.json'));
+  } catch (error) {
+    if (catalogPath || error.code !== 'ENOENT') throw error;
+    catalog = [];
+  }
+  for (const { id, term } of catalog) terms.set(id, term);
+
+  if (!episode.seriesId || !Number.isInteger(episode.episode)) return terms;
+  const directory = dirname(resolve(file));
+  for (const name of readdirSync(directory).sort()) {
+    if (!/^\d{3}\.json$/.test(name) || Number(name.slice(0, 3)) >= episode.episode) continue;
+    const previous = readJson(resolve(directory, name));
+    if (previous.seriesId !== episode.seriesId) continue;
+    for (const { id, term } of previous.targets ?? []) terms.set(id, term);
+  }
+  return terms;
 }
 
 function main() {
@@ -50,14 +74,9 @@ function main() {
       (typeof episode.seriesId === 'string' && /^[a-z0-9-]+$/.test(episode.seriesId)
         ? resolve(__dirname, '../content/series', `${episode.seriesId}.json`)
         : undefined);
-    const expressionsPath =
-      values.expressions ??
-      (episode.reviewTargets?.length
-        ? resolve(__dirname, '../data/curriculum/spoken.json')
-        : undefined);
     exclude = episodeExclusions(episode, {
       series: seriesPath ? readJson(seriesPath) : undefined,
-      expressions: expressionsPath ? readJson(expressionsPath) : undefined,
+      termsById: reviewTerms(file, episode, values.expressions),
     });
   }
 

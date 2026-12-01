@@ -104,7 +104,7 @@ test('episode exclusions resolve review IDs and remove selected terms and names'
   const expressions = require('./fixtures/grading-expressions.json');
   const exclude = episodeExclusions(episode, { series, expressions });
   assert.deepEqual(exclude, ['尴尬', '敷衍', '小林', '丽丽', 'Kevin']);
-  assert.throws(() => episodeExclusions(episode), /No term found for review target/);
+  assert.deepEqual(episodeExclusions(episode), ['尴尬', '小林']);
   assert.equal(grade('小林，丽丽和Kevin：尴尬！敷衍！苹果', 5, { exclude }).knownCoverage, 0.5);
 
   const result = spawnSync(
@@ -128,4 +128,18 @@ test('episode exclusions resolve review IDs and remove selected terms and names'
       grade(episode.lines.map(({ text }) => text).join('\n'), episode.level, { exclude }),
     ),
   );
+});
+
+test('office-01/002 skips unresolved review IDs and excludes known review terms', () => {
+  const first = require('../content/episodes/office-01/001.json');
+  const episode = require('../content/episodes/office-01/002.json');
+  const targetsAndCast = [...episode.targets.map(({ term }) => term), ...episode.cast.map(({ name }) => name)];
+  assert.ok(episode.reviewTargets.includes('expr:shuo-bu-ding'));
+  assert.deepEqual(episodeExclusions(episode), targetsAndCast);
+  const termsById = new Map(first.targets.map(({ id, term }) => [id, term]));
+  const reviewed = episode.reviewTargets.map((id) => termsById.get(id)).filter(Boolean);
+  assert.ok(reviewed.includes('说不定'));
+  assert.deepEqual(episodeExclusions(episode, { termsById }), [
+    ...episode.targets.map(({ term }) => term), ...reviewed, ...episode.cast.map(({ name }) => name),
+  ]);
 });
