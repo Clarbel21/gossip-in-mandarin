@@ -49,7 +49,8 @@ router.post('/api/episodes/next', async (req, res) => {
       !done.has(`${seriesId}-${String(number).padStart(3, '0')}`);
     const local = library.filter((episode) => episode.seriesId === seriesId);
     const existing = local.find((episode) => eligible(episode.episode, episode.level));
-    if (existing && (!config.llmConfigured || !learner)) {
+    // Library first: only call the LLM when there is no ready episode (saves GLM quota).
+    if (existing) {
       return res.json({ episode: existing, source: 'library', personalized: false });
     }
     const plan = series.episodes.find(({ n, level }) => eligible(n, level));

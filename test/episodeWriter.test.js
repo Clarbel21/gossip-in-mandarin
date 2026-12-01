@@ -200,3 +200,15 @@ test('planFor invents an open-ended plan past the bible, capped at level 6', () 
   assert.ok(extra.level <= 6);
   assert.equal(planFor(series, 0), null);
 });
+
+test('writeEpisode skips the showrunner when given an outline', async () => {
+  const systems = [];
+  const llm = async ({ system }) => {
+    systems.push(system);
+    if (system.includes('说话很地道的编辑')) return { edits: [] };
+    return draft();
+  };
+  await writeEpisode({ series, n: 1, spoken: [], llm, outline: { targets: ['划水'], beats: [] } });
+  assert.equal(systems.length, 2);
+  assert.ok(!systems.some((s) => s.includes('（showrunner）')));
+});
