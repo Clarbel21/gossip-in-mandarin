@@ -214,19 +214,19 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 
 | ID | Owner | Status | Branch / PR | Notes |
 |---|---|---|---|---|
-| T0.1 | Claude | review | claude/T0.1-T1.2 | contracts.md + schemas + validators + sample episode |
+| T0.1 | Claude | done | #4 | contracts.md + schemas + validators + sample episode |
 | T0.2 | WorkBuddy | todo | | |
 | T0.3 | WorkBuddy | todo | | |
 | T0.4 | WorkBuddy | blocked | | waiting for Clarine's class files |
-| T0.5 | Codex | todo | | |
-| T0.6 | Codex | review | [#3](https://github.com/Clarbel21/gossip-in-mandarin/pull/3) | Longest-match grading, episode exclusions and challenge share for the two-sided gate. |
-| T1.1 | Claude | review | claude/T1.1-scriptwriter | 3-step pipeline + 4 HSK-5 sample episodes; real-LLM run pending (Clarine's key) |
-| T1.2 | Claude | review | claude/T0.1-T1.2 | 3 series bibles; also moved prompts to prompts/, added AGENTS.md |
+| T0.5 | Codex | review | [#7](https://github.com/Clarbel21/gossip-in-mandarin/pull/7) | Route split, ESLint and Prettier. Shared CI landed in PR #5. |
+| T0.6 | Codex | todo | | |
+| T1.1 | Claude | done | #8 | 3-step pipeline + 4 HSK-5 sample episodes; real-LLM run pending (Clarine's key) |
+| T1.2 | Claude | done | #4 | 3 series bibles; also moved prompts to prompts/, added AGENTS.md |
 | T1.3 | Zcode | todo | | |
 | T1.4 | Codex | todo | | |
 | T1.5 | Codex | todo | | |
 | T1.6 | Zcode | todo | | |
-| T2.1 | Claude | todo | | |
+| T2.1 | Claude | review | claude/T2.1-partner | mission partner + 10 scripted test conversations; real-LLM transcripts pending Clarine's key |
 | T2.2 | Codex | todo | | |
 | T2.3 | Zcode | todo | | |
 | T2.4 | Codex | optional | | |
