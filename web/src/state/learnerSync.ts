@@ -20,6 +20,10 @@ export function useLearnerSync(learner: LearnerState, setLearner: Dispatch<SetSt
   const [signedIn, setSignedIn] = useState(false)
 
   const sync = useCallback(async () => {
+    if (import.meta.env.VITE_STATIC === '1') {
+      setStatus('disabled') // GitHub Pages build: no server, progress stays on this device
+      return
+    }
     if (busy.current) return
     busy.current = true
     const session = epoch.current
