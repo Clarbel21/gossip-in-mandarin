@@ -12,9 +12,9 @@ on:
         options: [all, flat-01, uni-01, office-01]
         default: all
       count:
-        description: New episodes per series (1-3)
+        description: New episodes per series
         type: choice
-        options: ['1', '2', '3']
+        options: ['1', '2', '3', '5', '10']
         default: '1'
 
 permissions:
@@ -67,6 +67,7 @@ jobs:
             done
           done
           echo "made=$made" >> "$GITHUB_ENV"
+          node scripts/coverage.js >> "$GITHUB_STEP_SUMMARY" || true
           if [ "$made" = 0 ] && [ "${failed:-0}" = 1 ]; then
             echo "::error::No episode was written. See the message above."
             exit 1

@@ -210,6 +210,8 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 - **T4.1 · Codex · Server persistence.** SQLite (or a hosted DB) so progress syncs across phone and laptop. Simple single-user auth. · T3.2
 - **T4.2 · Claude (was Zcode) · PWA.** The site is already on GitHub Pages (#37). Make it installable: manifest + service worker that caches the app and episodes for offline listening, works under the `/gossip-in-mandarin/` base path. No external CDNs. Icons: use placeholders; Claude supplies final art. · T1.6
 - **T0.8 · WorkBuddy · HSK 6 class material (private).** Clarine uploaded her HSK 6 class content to WorkBuddy. Same rules as T0.4: everything derived from it goes in `data/private/` (git-ignored), never in a commit or PR. Commit only a script (e.g. `scripts/private-hsk6-check.js`) that, when the private files exist, reports which class words/grammar already appear in `data/curriculum/spoken.json` and `content/episodes/`, and lists the class items not yet covered, so the generate step can prefer them. The script must do nothing (exit 0 with a note) when `data/private/` is missing, e.g. on CI. No class text in code, tests or fixtures. · T0.4
+- **T5.1 · Claude · HSK 5–6 coverage.** Done (this PR): generation steers each episode to uncovered HSK 5/6 words and grammar points, episodes continue past the bible, coverage report in every generate run. See docs/contracts.md §1b.
+- **T0.9 · WorkBuddy · Full HSK 5–6 grammar list.** `data/curriculum/grammar.json` has only 16 HSK 5 and 17 HSK 6 points; the official standard has about 71 and 67. Add the missing ones (same fields, ids `g5-…` / `g6-…`, our own one-line Chinese summary, no copied text; the ivankra CSV may be used as a level/name reference as before). Use Clarine's HSK 6 class material only privately to check you haven't missed anything; never commit it. Update `data/curriculum/SOURCE.md`. · T0.3
 - **T4.4 · Claude · Generate episodes on GitHub.** Done (#40): Actions → "generate episodes" writes episodes with the key in repo secrets and redeploys the site.
 - **T4.5 · Codex · Live AI partner on the website (bring your own key).** On the static site, a "My AI key" field in Profile (key stored only in this browser's localStorage, never sent anywhere but the LLM provider, with a "forget key" button). When set, the mission screen calls the provider directly (OpenAI-compatible `/chat/completions`, default Zhipu `glm-5.3-flash`) using the same `prompts/partner/*` text bundled at build time, plus the client-side usage check. **First check** that Zhipu allows browser (CORS) calls from `https://clarbel21.github.io` with a keyless preflight (`OPTIONS` with `Origin` + `Access-Control-Request-Headers: authorization,content-type`); if not, stop and report in the PR. **No real API key is used anywhere in this task**: tests mock the provider, and Clarine tests with her own key on the live site after merge. Plain markup only; Claude styles it. Tests for prompt assembly and key handling. · T2.1, T2.2
 - **T0.7 · Claude · More HSK 5–6 expressions.** Clarine's level is now "between HSK 5 and 6". Add ~80 spoken expressions at HSK 6 level to `data/curriculum/spoken.json` (open/own sources only, no textbook or app text), each with a natural example line a native would say in a casual chat. Keep the 50/30/20 balance notes up to date. Validate with `npm test`. · T0.3
@@ -241,13 +243,15 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T2.4 | Codex | done | #34 | optional server STT fallback (off unless STT key set); button fitted into new Mission design |
 | T3.1 | Claude | done | #24 | docs/levels.md rules + test vectors, 3 placement clips, schema |
 | T3.2 | Codex | done | #28 | server/levels (placement, readiness, stretch, support), /api/placement (answers hidden) + /api/progress; idiom-aware grader |
-| T3.3 | Codex | todo | | moved from Zcode; logic + plain markup, Claude styles |
+| T3.3 | Codex | todo | | moved from Zcode; logic + plain markup, Claude styles; also show HSK 5/6 coverage from server/coverage.js |
 | T3.4 | WorkBuddy | done | #35 | weekly report script |
 | T4.1 | Codex | done | #23 | SQLite sync + passphrase; SQLite is optional, the app runs without it |
 | T4.2 | Claude | done | #37, (this PR) | Pages deploy + installable PWA, offline after first visit |
 | T4.4 | Claude | done | #40, (this PR) | episode generation on GitHub Actions |
 | T4.5 | Codex | todo | | bring-your-own-key AI partner; no real key used in dev |
 | T0.8 | WorkBuddy | todo | | HSK 6 class material → data/private + coverage script |
+| T0.9 | WorkBuddy | todo | | complete HSK 5–6 grammar list (16+17 → ~71+67) |
+| T5.1 | Claude | done | (this PR) | coverage-steered generation, open-ended episodes |
 | T0.7 | Claude | done | (this PR) | +72 expressions (8 L5, 64 L6), gossip and pushback phrases |
 | T4.3 | Claude | todo | | |
 
