@@ -10,6 +10,8 @@ const TONE_LABELS: Record<string, string> = {
 
 const AVATAR_COLORS = ['#f471b5', '#5ba8f5', '#7ad392', '#e0b04f']
 
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
 interface Props {
   episode: EpisodeV2
   onBack(): void
@@ -36,6 +38,31 @@ export function Player({ episode, onBack, onFinished }: Props) {
     episode.targets.forEach((t) => { m[t.id] = t })
     return m
   }, [episode.targets])
+
+  // Highlight target terms inside the sentence (dotted underline, tap = card).
+  const renderZh = (text: string, targetIds?: string[]) => {
+    const terms = (targetIds ?? [])
+      .map((id) => exprById[id])
+      .filter((t, i, arr): t is Expression => Boolean(t) && text.includes(t.term) && arr.findIndex((x) => x.id === t.id) === i)
+      .sort((a, b) => b.term.length - a.term.length)
+    if (!terms.length) return text
+    const re = new RegExp(`(${terms.map((t) => escapeRe(t.term)).join('|')})`, 'g')
+    return text.split(re).map((part, i) => {
+      const hit = terms.find((t) => t.term === part)
+      return hit ? (
+        <button
+          key={i}
+          className="term-hit"
+          title="点开表达卡片"
+          onClick={(ev) => { ev.stopPropagation(); setCard(hit) }}
+        >
+          {part}
+        </button>
+      ) : (
+        <span key={i}>{part}</span>
+      )
+    })
+  }
 
   return (
     <div className="screen player">
@@ -82,14 +109,7 @@ export function Player({ episode, onBack, onFinished }: Props) {
               <span className="line-name">{castName(line.speaker)}</span>
               {line.tone && <span className="line-tone">{TONE_LABELS[line.tone] ?? line.tone}</span>}
             </div>
-            <div className="line-zh">
-              {line.text}
-              {(line.targets ?? []).map((id) => exprById[id] && (
-                <button key={id} className="expr-chip" onClick={(ev) => { ev.stopPropagation(); setCard(exprById[id]) }}>
-                  {exprById[id].term}
-                </button>
-              ))}
-            </div>
+            <div className="line-zh">{renderZh(line.text, line.targets)}</div>
             {showPinyin && line.pinyin && <div className="line-pinyin">{line.pinyin}</div>}
             {showEn && <div className="line-en">{line.en}</div>}
           </div>
