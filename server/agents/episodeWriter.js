@@ -221,6 +221,7 @@ async function writeEpisode({
   known = [],
   spoken = loadSpoken(),
   grade = null, // (text, level, {exclude}) => report, from server/grading
+  difficultyFeedback,
   llm = chatJson,
 }) {
   const plan = series.episodes.find((e) => e.n === n);
@@ -254,6 +255,7 @@ async function writeEpisode({
         candidates: pickCandidates({ spoken, level, known, ideas: plan.expressionIdeas }),
         review: review.slice(0, 5).map((r) => ({ id: r.id, term: r.term, meaningEn: r.meaningEn })),
         targetCount: TARGET_COUNT[level] || 4,
+        difficultyFeedback,
       },
       null,
       2
@@ -271,6 +273,7 @@ async function writeEpisode({
         styleNotes: series.styleNotes,
         level,
         outline,
+        difficultyFeedback,
         reviewExpressions: review
           .filter((r) => (outline.reviewTargets || []).includes(r.id))
           .map((r) => ({ id: r.id, term: r.term, meaningEn: r.meaningEn })),

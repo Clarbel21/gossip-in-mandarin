@@ -7,6 +7,7 @@ const healthRoutes = require('./routes/health');
 const storiesRoutes = require('./routes/stories');
 const chatRoutes = require('./routes/chat');
 const samplesRoutes = require('./routes/samples');
+const episodesRoutes = require('./routes/episodes');
 const ttsRoutes = require('./routes/tts');
 
 function createApp() {
@@ -18,6 +19,7 @@ function createApp() {
   app.use(storiesRoutes);
   app.use(chatRoutes);
   app.use(samplesRoutes);
+  app.use(episodesRoutes);
   app.use(ttsRoutes);
 
   return app;

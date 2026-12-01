@@ -8,6 +8,7 @@
 - candidates：可选的新表达（已按难度筛选），每个有 term / meaningEn / level
 - review：学习者需要复习的旧表达（最多 5 个）
 - targetCount：这一集应该有几个新表达
+- difficultyFeedback（可选）：上一稿太简单或太难的原因。保留剧情设定，调整台词规划以符合本级难度。
 
 {{levelGuide}}
 
