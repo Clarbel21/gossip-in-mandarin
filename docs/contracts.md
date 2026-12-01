@@ -16,14 +16,14 @@ Reference example: `content/episodes/office-01/001.json`.
 
 `level` is the **HSK 3.0** level as an integer: `4 | 5 | 6 | 7`. `7` means the 7–9 band. (Vocab data in `data/vocab/` still covers 1–9, because the grader needs to know easy words count as "known".)
 
-**Clarine's level is HSK 5.** All new content starts at **5**. Content at 6 and 7 unlocks as Clarine levels up (T3.1). Reference episodes: `content/episodes/office-01/001.json` (HSK 5, ~7% above HSK 5) and `docs/samples/office-01-001.hsk7.json` (HSK 7, ~13%, which Clarine said is hard: the target for later).
+**Clarine's level is HSK 5+ (between 5 and 6).** All new content starts at **5**, whose gate now leans toward 6. Content at 6 and 7 unlocks as Clarine levels up (T3.1). Reference episodes: `content/episodes/office-01/001.json` (HSK 5, ~7% above HSK 5) and `docs/samples/office-01-001.hsk7.json` (HSK 7, ~13%, which Clarine said is hard: the target for later).
 
 ### Difficulty gate (enforced by the generation pipeline, T1.4)
 After excluding the episode's own target/review terms and character names:
 
 | Episode level | `challengeShare` (tokens above HSK 5 or not in the HSK list) | New targets |
 |---|---|---|
-| 5 | 5–10% | 7 |
+| 5 | 7–13% ("between HSK 5 and 6": raised 2026-12-01 from 5–10%, which Clarine found too easy) | 7, incl. 2–3 HSK 6 words |
 | 6 | 8–15% | 7 |
 | 7 | 10–20% | 8, incl. ≥ 2 俗语/惯用语/成语 used the way people actually talk |
 

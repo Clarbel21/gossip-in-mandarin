@@ -119,9 +119,9 @@ test('applyEdits rejects edits that remove a must-keep expression', () => {
 });
 
 test('checkGate is two-sided', () => {
-  assert.equal(checkGate(5, { challengeShare: 0.02 }).ok, false);
-  assert.equal(checkGate(5, { challengeShare: 0.07 }).ok, true);
-  assert.equal(checkGate(5, { challengeShare: 0.13 }).ok, false);
+  assert.equal(checkGate(5, { challengeShare: 0.05 }).ok, false);
+  assert.equal(checkGate(5, { challengeShare: 0.1 }).ok, true);
+  assert.equal(checkGate(5, { challengeShare: 0.14 }).ok, false);
   assert.equal(checkGate(7, { challengeShare: 0.13 }).ok, true);
   assert.equal(checkGate(5, { knownCoverage: 0.9 }).ok, null);
 });
