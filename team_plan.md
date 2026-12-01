@@ -220,7 +220,7 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T0.1 | Claude | done | #4 | contracts.md + schemas + validators + sample episode |
 | T0.2 | WorkBuddy | done | #6 | data/vocab/hsk30.json (11k words, HSK 1–9) |
 | T0.3 | WorkBuddy | done | #6 | grammar.json, topics.json, spoken.json (210 expressions, 50/30/20 across HSK 5/6/7) |
-| T0.4 | WorkBuddy | review | #21 | private class notes built (649 words, 50 grammar points); changes requested: textbook lesson index must move into data/private/ |
+| T0.4 | WorkBuddy | done | #21 | private class notes (649 words, 50 grammar points); all class-derived data stays in data/private/ |
 | T0.5 | Codex | done | #7 | Route split, ESLint and Prettier. Shared CI landed in PR #5. |
 | T0.6 | Codex | done | #3 | grader + challengeShare; all 4 HSK 5 episodes pass the gate |
 | T1.1 | Claude | done | #8 | 3-step pipeline + 4 HSK-5 sample episodes; real-LLM run pending (Clarine's key) |
@@ -236,10 +236,10 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T2.3 | Zcode | done | #18, #25 | mic-first mission screen on the real /api/missions; polish pending (checklist spacing, textarea style) |
 | T2.4 | Codex | optional | | |
 | T3.1 | Claude | done | #24 | docs/levels.md rules + test vectors, 3 placement clips, schema |
-| T3.2 | Codex | todo | | |
+| T3.2 | Codex | done | #28 | server/levels (placement, readiness, stretch, support), /api/placement (answers hidden) + /api/progress; idiom-aware grader |
 | T3.3 | Zcode | todo | | |
 | T3.4 | WorkBuddy | todo | | |
-| T4.1 | Codex | review | #23 | SQLite sync + passphrase; changes requested: make the native SQLite module optional |
+| T4.1 | Codex | done | #23 | SQLite sync + passphrase; SQLite is optional, the app runs without it |
 | T4.2 | Zcode | todo | | |
 | T4.3 | Claude | todo | | |
 
