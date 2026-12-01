@@ -32,3 +32,16 @@ test('serves an exact episode and rejects unknown or malformed IDs', async () =>
   assert.equal((await fetch(`${base}/office-01-123`)).status, 404);
   assert.equal((await fetch(`${base}/..%2Foffice-01-001`)).status, 404);
 });
+
+test('next episode serves the committed library without a generation key', async () => {
+  const response = await fetch(`${base}/next`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ seriesId: 'office-01', after: 1 }),
+  });
+  assert.equal(response.status, 200);
+  const { episode, source, personalized } = await response.json();
+  assert.equal(episode.id, 'office-01-002');
+  assert.equal(source, 'library');
+  assert.equal(personalized, false);
+});
