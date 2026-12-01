@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-007",
+  "seriesId": "office-01",
+  "episode": 7,
+  "level": 7,
+  "title": "乌龙了个大的",
+  "teaser": "Kevin和小美居然是表兄妹！小林这回闹乌龙闹大了，可HR单独约小美，又是为什么？",
+  "teaserEn": "Kevin and Xiaomei turn out to be cousins — Xiaolin's gossip was a huge mix-up. But why did HR call Xiaomei in for a private talk?",
+  "previously": "Kevin上任就和HR关门密谈，裁员传闻满天飞，小林手里还攥着一张要命的截图。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，我跟你说个事儿，你别往外传啊——昨天我看见小美和Kevin下班以后进了同一家餐厅，还挽着胳膊！",
+      "en": "Hey hey, I gotta tell you something, don't go spreading it — yesterday I saw Xiaomei and Kevin walk into the same restaurant after work, arm in arm!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "十有八九有情况，完了完了，公司恋情，狗血剧开场了。",
+      "en": "Nine times out of ten something's going on. Oh no, oh no — office romance, the drama begins.",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "不然呢？挽个胳膊就私定终身了？",
+      "en": "Or what? An arm lock means they're engaged now?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，先别吵。这事儿……姐早知道了。",
+      "en": "You two, settle down. This thing... I've known for a while.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊？你知道？什么时候知道的？为什么不说？",
+      "en": "What? You knew? Since when? Why didn't you say anything?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "人家俩是表兄妹。小美刚来上海，住Kevin那儿，免得一个人扛房价呗。",
+      "en": "Those two are cousins. Xiaomei just moved to Shanghai and lives at Kevin's place — saves her from shouldering rent alone.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "……我尴尬到脚趾抠地了，跟你们说真的，我脑补了一整部连续剧。",
+      "en": "...My toes are curling from embarrassment, I swear. I mentally wrote an entire drama series.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-zao-dao-jiao-zhi-kou-di"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完——那我那截图呢？他是不是新官上任，要拿市场部开刀？",
+      "en": "No wait, hear me out — then what about my screenshot? Is he, as the new boss, planning to make an example of the marketing department?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，人家亲戚吃个饭，你咸吃萝卜淡操心，图啥？",
+      "en": "Listen to me. Two relatives having dinner, and you're worrying over nothing. What for?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xian-chi-luo-bo-dan-cao-xin"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "而且你这半个月满嘴跑火车，截图那事纯属闹乌龙，现在被打脸了吧。",
+      "en": "Plus you've been spouting nonsense for two weeks — the screenshot thing was a total mix-up. There's your face-slap, huh.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-wu-long",
+        "expr:da-lian",
+        "expr:man-zui-pao-huo-che"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行行行，是我自作多情，行了吧……",
+      "en": "Fine, fine, I flattered myself. Happy now...",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zi-zuo-duo-qing"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "不过有件事你没编。昨天电梯里丽丽问小美，她急得直说'我们真没关系'。",
+      "en": "But here's one thing you didn't make up. Yesterday in the elevator Lili asked Xiaomei something, and she panicked, kept saying 'we're really not involved.'",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这就是此地无银三百两。越解释，别人越要多想。",
+      "en": "That's a classic 'there's no silver buried here' move. The more you explain, the more people wonder.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ci-di-wu-yin-san-bai-liang"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。真没事的话，解释什么？",
+      "en": "Think about it. Really think. If nothing's going on, why explain?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "人家是刻意低调，表面上各忙各的，其实互相照应着。",
+      "en": "They're keeping a deliberately low profile — on the surface each minds their own business, but they've got each other's backs.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那HR怎么不找Kevin，单约小美？是不是让她统一口径，免得传到总裁耳朵里？",
+      "en": "Then how come HR's calling in only Xiaomei, not Kevin? Maybe to get their stories straight, so it doesn't reach the CEO's ears?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "现在分析？马后炮。你早干嘛去了。",
+      "en": "Analyzing now? That's hindsight. Where were you earlier?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ma-hou-pao"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "用不着你操心裁员的事，八成是转正的流程，别自己吓自己。",
+      "en": "You don't need to worry about layoffs — it's probably just her conversion-to-fulltime paperwork. Don't scare yourself.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "转正好啊，那小美可得请客——哎不对，你们别打断我思考，我总觉得哪儿不对。",
+      "en": "Full-time is great, Xiaomei should treat us — wait no, don't interrupt my thinking, something still feels off.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧。反正下次编故事之前，先查查户口。",
+      "en": "Fine. Just check the family tree before you write your next story.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "嘘——都别说话。我刚看见丽丽拿着一张表格，正往小美工位走……",
+      "en": "Shh — everyone quiet. I just saw Lili carrying a form, heading straight for Xiaomei's desk...",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "表格？什么表格？你倒是说啊！",
+      "en": "A form? What form? Come on, say it!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单。",
+      "en": "This thing is not that simple.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "ajie",
+      "text": "……我承认，这瓜我吃定了。你们猜是啥表？",
+      "en": "...Fine, I admit it, I'm all in on this gossip. You guess what the form is.",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:nao-wu-long",
+      "term": "闹乌龙",
+      "pinyin": "nào wūlóng",
+      "meaningEn": "to make a mix-up; to get things hilariously wrong",
+      "register": "spoken",
+      "example": "记错了面试时间，我白跑一趟，闹了个大乌龙。",
+      "exampleEn": "I got the interview time wrong and made the trip for nothing — a total mix-up.",
+      "meaningZh": "搞错了事情，闹了误会",
+      "usageNote": "Common for mix-ups that turn out embarrassing but harmless. Light, self-deprecating tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zi-zuo-duo-qing",
+      "term": "自作多情",
+      "pinyin": "zì zuò duōqíng",
+      "meaningEn": "to flatter oneself; to imagine someone is interested when they're not",
+      "register": "spoken",
+      "example": "他只是顺手帮我带了杯咖啡，我居然以为他喜欢我，真是自作多情。",
+      "exampleEn": "He just grabbed me a coffee on the way, and I actually thought he liked me — I was flattering myself.",
+      "meaningZh": "自以为别人对自己有意思或重视自己，其实不是",
+      "usageNote": "Often self-mocking, but teasing someone with it can sting a little. Not rude among close friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-lian",
+      "term": "打脸",
+      "pinyin": "dǎ liǎn",
+      "meaningEn": "to be proven wrong after boasting; embarrassment of being contradicted",
+      "register": "slang",
+      "example": "我昨天刚说这队肯定输，今天就赢了，脸打得啪啪响。",
+      "exampleEn": "I said yesterday this team would definitely lose, and today they won. Total facepalm.",
+      "meaningZh": "之前说的话很快被事实否定，很丢面子",
+      "usageNote": "Very common online and offline. Often used for oneself ('被打脸了') in a half-joking way.",
+      "level": 6
+    },
+    {
+      "id": "expr:gan-zao-dao-jiao-zhi-kou-di",
+      "term": "尴尬到脚趾抠地",
+      "pinyin": "gānzào dào jiǎozhǐ kōu dì",
+      "meaningEn": "so embarrassed your toes are digging into the floor",
+      "register": "slang",
+      "example": "我把领导认成了外卖员，当场面批了他，尴尬到脚趾抠地。",
+      "exampleEn": "I mistook my boss for a delivery guy and scolded him to his face — I wanted to disappear.",
+      "meaningZh": "形容尴尬得不行，恨不得找个地缝钻进去",
+      "usageNote": "Young, internet-flavored hyperbole. Playful, very casual; use among friends, not at work.",
+      "level": 7
+    },
+    {
+      "id": "expr:man-zui-pao-huo-che",
+      "term": "满嘴跑火车",
+      "pinyin": "mǎn zuǐ pǎo huǒchē",
+      "meaningEn": "to talk nonsense; to make things up shamelessly",
+      "register": "slang",
+      "example": "他跟你说他认识那个明星？别信，他就爱满嘴跑火车。",
+      "exampleEn": "He told you he knows that celebrity? Don't believe him — he loves making things up.",
+      "meaningZh": "说话没谱，张嘴就编，不可信",
+      "usageNote": "Colorful and teasing; implies someone exaggerates habitually. Can sound harsh to strangers.",
+      "level": 6
+    },
+    {
+      "id": "expr:xian-chi-luo-bo-dan-cao-xin",
+      "term": "咸吃萝卜淡操心",
+      "pinyin": "xián chī luóbo dàn cāoxīn",
+      "meaningEn": "to worry about things that are none of your business",
+      "register": "spoken",
+      "example": "我姐三十了没结婚碍着谁了？亲戚们真是咸吃萝卜淡操心。",
+      "exampleEn": "My sister's thirty and unmarried — who does that bother? The relatives just love sticking their noses in.",
+      "meaningZh": "瞎操心不该自己管的事",
+      "usageNote": "A folksy, slightly sarcastic put-down. Fine between friends; use carefully with elders or strangers.",
+      "level": 7
+    },
+    {
+      "id": "expr:ci-di-wu-yin-san-bai-liang",
+      "term": "此地无银三百两",
+      "pinyin": "cǐ dì wú yín sānbǎi liǎng",
+      "meaningEn": "protesting too much reveals the truth; the denial itself is the giveaway",
+      "register": "neutral",
+      "example": "他说没生气还连发三条语音解释，这不是此地无银三百两吗？",
+      "exampleEn": "He says he's not angry but sends three voice messages explaining — isn't that protesting too much?",
+      "meaningZh": "越想掩饰，越暴露了真相",
+      "usageNote": "A classic idiom for clumsy cover-ups. Often used with '这不是……吗' or as a comment on someone's denial.",
+      "level": 7
+    },
+    {
+      "id": "expr:ma-hou-pao",
+      "term": "马后炮",
+      "pinyin": "mǎ hòu pào",
+      "meaningEn": "hindsight; a move that comes too late to help",
+      "register": "spoken",
+      "example": "早提醒你不听，现在说'我早知道'，那不全是马后炮嘛。",
+      "exampleEn": "I warned you and you didn't listen — now saying 'I knew it' is pure hindsight.",
+      "meaningZh": "事情过去以后才发表意见或采取行动",
+      "usageNote": "Neutral-ish teasing for late advice or analysis. Very common in daily chat.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shi-you-ba-jiu"
+  ],
+  "mission": {
+    "question": "HR不找Kevin，偏偏单独约小美谈话——你觉得是要小美'对口径'，还是转正、裁员另有安排？站个队，说说你的理由。",
+    "questionEn": "HR called Xiaomei in alone, not Kevin. Do you think they want her to get the story straight, or is there something else going on — promotion, layoff? Pick a side and explain.",
+    "mustUse": [
+      "expr:ci-di-wu-yin-san-bai-liang",
+      "expr:xian-chi-luo-bo-dan-cao-xin"
+    ],
+    "starter": "我觉得十有八九是……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T15:16:25.609Z",
+  "focus": {
+    "words": [
+      "用不着",
+      "总裁",
+      "免得",
+      "房价",
+      "表面上"
+    ],
+    "grammar": [
+      "g6-yaoburan",
+      "g6-conj-words"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9580838323353293,
+    "challengeShare": 0.13095238095238096,
+    "coverageByLevel": {
+      "1": 0.5479041916167665,
+      "2": 0.6586826347305389,
+      "3": 0.7634730538922155,
+      "4": 0.8353293413173652,
+      "5": 0.8772455089820359,
+      "6": 0.9011976047904192,
+      "7": 0.9580838323353293
+    },
+    "aboveLevel": [],
+    "gradedAt": "2026-12-01T15:16:25.617Z"
+  }
+}

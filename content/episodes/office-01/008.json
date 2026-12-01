@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-008",
+  "seriesId": "office-01",
+  "episode": 8,
+  "level": 7,
+  "title": "年终奖水有多深",
+  "teaser": "年终奖要发了，人人都在打听谁拿多少，周姐一句话点破：闷声发大财才是正经。",
+  "teaserEn": "Bonus season is here — everyone's secretly comparing numbers, but Sister Zhou has one piece of advice: keep quiet and get rich.",
+  "previously": "Kevin一上任就和HR关门密谈，裁员传闻满天飞，小林手里还攥着一张没搞清楚的截图。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，我跟你说个事儿，你别往外传啊——年终奖名单已经在走流程了。",
+      "en": "Hey hey, don't spread this around, but the bonus list is already in the approval process.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "哦。然后呢？",
+      "en": "Oh. And then?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你猜谁拿得最多？王总自己会不会留一份？小美一个实习生能分几个钱儿？",
+      "en": "Guess who gets the most? Will the boss keep a share for himself? How much can Xiaomei even get as an intern?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别吧，问这些干嘛。……小美能拿几个儿？",
+      "en": "Don't be like that. Why even ask? ...So how much does Xiaomei get?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，听姐一句，闷声发大财才是正经，到处打听早晚惹祸。",
+      "en": "You two, listen to me. Quietly getting rich is the proper way. Asking around will get you in trouble sooner or later.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:men-sheng-fa-da-cai"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可我就是想知道嘛！打听一下又不犯法。",
+      "en": "But I just want to know! Asking around isn't illegal.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "还有，Kevin昨天专门找丽丽对了半天口径，还不让往外说。",
+      "en": "Also, Kevin spent ages aligning their story with Lili yesterday, and told her not to spread it.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "不让说，结果全公司都知道。此地无银三百两，你品，你细品。",
+      "en": "Said don't tell anyone, and now the whole company knows. Classic overprotest. Think about it, really think about it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ci-di-wu-yin-san-bai-liang"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我刚才真去问了丽丽，问一句她答三句全是场面话，这不是打官腔是什么？",
+      "en": "I actually went to ask Lili. One question, three vague answers full of pleasantries. If that's not HR-speak, what is?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-guan-qiang"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "人家裁不裁轮得着你心疼吗？咸吃萝卜淡操心。",
+      "en": "Whether they lay people off is not yours to feel sorry about. Worrying about things that aren't your business.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xian-chi-luo-bo-dan-cao-xin"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我就是一时好奇、一时手痒，控制不住嘛！",
+      "en": "I was just curious, my hand just itched. I can't help it!",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "今年蛋糕就这么大，Kevin新官上任三把火还没烧完，一碗水端平？难。",
+      "en": "The pie is only so big this year. Kevin hasn't even finished his first burst of new-boss energy. Treat everyone equally? Hard.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yi-wan-shui-duan-ping"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "谁多拿一点，旁边就有人眼红。同事之间，迟早出事。",
+      "en": "Whoever gets a bit more, someone next to them turns green with envy. Between coworkers, trouble comes sooner or later.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yan-hong"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "所以别哪壶不开提哪壶。真跑去问领导，等于自己挖坑自己跳。",
+      "en": "So don't bring up the topic nobody wants touched. Go ask the boss and you're digging your own pit to jump into.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:na-hu-bu-kai-ti-na-hu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行吧行吧……诶对了，市场部已经有人见风使舵了，开会全在捧Kevin。",
+      "en": "Fine, fine... Oh right, some people in marketing are already sailing with the wind — all meetings are just praising Kevin.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-feng-shi-duo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "嘴上不点名，谁都听得出来在踩老团队，指桑骂槐呗。",
+      "en": "Never names anyone, but everyone can tell they're trashing the old team. Classic pointing at the mulberry to curse the locust.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:zhi-sang-ma-huai"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "而且他的外部渠道一大把，客户全是他带来的。",
+      "en": "Plus he's got a huge pile of outside channels. All the clients came with him.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "咱那个多媒体项目，素材早被那些盗版账号给搬烂了，一汇报倒成他牵头的正规项目了。",
+      "en": "That multimedia project of ours — the material got strip-mined by pirate accounts ages ago — yet in his report it's suddenly his official flagship project.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "昨晚半决赛看了吗？绝了！",
+      "en": "Did you watch the semifinal last night? Incredible!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "没看。改了一天bug，颈椎快断了。",
+      "en": "Didn't. Fixed bugs all day, my neck's about to give out.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶，我去打印室取东西，打印机上躺着一份名单，没人拿。第一行……是个熟人的名字。",
+      "en": "Oh — I went to the print room, and there's a list just sitting on the printer, nobody claimed it. First line... is a name I know.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我伸手又缩回来了，不敢拿。你说，我看还是不看？",
+      "en": "I reached out and pulled my hand back, didn't dare take it. Tell me, should I look or not?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "你眼睛都黏打印机上了。现在劝你别看也是马后炮，接着呗。",
+      "en": "Your eyes are already glued to the printer. Telling you not to look now would be hindsight anyway. Go on.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ma-hou-pao"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "别动。这事儿没那么简单。",
+      "en": "Don't touch it. This is not as simple as it looks.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "所以——要是你站在打印机前面，这份名单你拿不拿？",
+      "en": "So — if you were standing at that printer, would you take the list or not?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:men-sheng-fa-da-cai",
+      "term": "闷声发大财",
+      "pinyin": "mèn shēng fā dà cái",
+      "meaningEn": "to get rich quietly; keep your gains low-key so nobody envies or interferes",
+      "register": "spoken",
+      "example": "他中了彩票谁都没告诉，闷声发大财。",
+      "exampleEn": "He won the lottery and told nobody — quietly raking it in.",
+      "meaningZh": "不声张地赚钱或得好处，不招人注意",
+      "usageNote": "Common advice about money or benefits. Friendly, slightly folksy tone; often told to someone who's about to brag or ask too many questions.",
+      "level": 6
+    },
+    {
+      "id": "expr:yan-hong",
+      "term": "眼红",
+      "pinyin": "yǎn hóng",
+      "meaningEn": "to be jealous (especially of someone's money or success)",
+      "register": "spoken",
+      "example": "同事升职加了薪，难免有人眼红。",
+      "exampleEn": "When a coworker gets promoted with a raise, naturally some people get jealous.",
+      "meaningZh": "嫉妒别人的收入、机会或成功",
+      "usageNote": "Very common and casual. Usually about money, perks or opportunities; a bit negative toward the jealous person but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-wan-shui-duan-ping",
+      "term": "一碗水端平",
+      "pinyin": "yì wǎn shuǐ duān píng",
+      "meaningEn": "to treat everyone equally and fairly",
+      "register": "spoken",
+      "example": "两个孩子打架，当妈的得一碗水端平。",
+      "exampleEn": "When two kids fight, a mother has to be fair to both.",
+      "meaningZh": "对各方面一视同仁，处理得公平",
+      "usageNote": "Often used about bosses, parents or referees. Common in questions or negatives: 'He can't possibly treat everyone fairly.'",
+      "level": 6
+    },
+    {
+      "id": "expr:zhi-sang-ma-huai",
+      "term": "指桑骂槐",
+      "pinyin": "zhǐ sāng mà huái",
+      "meaningEn": "to criticize someone indirectly by attacking something or someone else",
+      "register": "spoken",
+      "example": "他开会不点名，句句冲着领导去，明摆着指桑骂槐。",
+      "exampleEn": "In the meeting he never named anyone, but every sentence was aimed at the boss — clearly an indirect attack.",
+      "meaningZh": "表面骂这个，实际骂那个；指名道姓地绕弯子骂人",
+      "usageNote": "Describes passive-aggressive behavior. Neutral judgment; listeners often say it to call out what someone is obviously doing.",
+      "level": 7
+    },
+    {
+      "id": "expr:na-hu-bu-kai-ti-na-hu",
+      "term": "哪壶不开提哪壶",
+      "pinyin": "nǎ hú bù kāi tí nǎ hú",
+      "meaningEn": "to bring up exactly the topic that will upset someone; tactless timing",
+      "register": "spoken",
+      "example": "人家刚失恋，你偏聊婚礼，真是哪壶不开提哪壶。",
+      "exampleEn": "She just went through a breakup and you keep talking about weddings — that's exactly the wrong thing to bring up.",
+      "meaningZh": "专挑别人最忌讳、最不想听的话题说",
+      "usageNote": "Playfully critical. Points out someone's poor social instincts; not swearing, but it does criticize the person's tact.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-guan-qiang",
+      "term": "打官腔",
+      "pinyin": "dǎ guān qiāng",
+      "meaningEn": "to talk in officious, evasive official-speak; give bureaucratic non-answers",
+      "register": "spoken",
+      "example": "我投诉了三次，客服每次都打官腔，问题一点没解决。",
+      "exampleEn": "I complained three times and customer service gave me bureaucratic runaround every time — nothing got solved.",
+      "meaningZh": "说场面话、套话，不正面回答问题",
+      "usageNote": "Mildly mocking. Used about officials, HR, customer service — anyone who answers with empty formalities instead of real answers.",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-feng-shi-duo",
+      "term": "见风使舵",
+      "pinyin": "jiàn fēng shǐ duò",
+      "meaningEn": "to change one's stance according to which way the wind blows; opportunistic",
+      "register": "spoken",
+      "example": "新领导一上任，他就见风使舵，把老同事全晾在一边。",
+      "exampleEn": "As soon as the new boss arrived he switched sides, leaving all his old coworkers out in the cold.",
+      "meaningZh": "看形势、看谁得势就倒向谁，没有立场",
+      "usageNote": "Clearly negative but common in office gossip. Describes people who switch loyalty to whoever is currently in favor.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ci-di-wu-yin-san-bai-liang",
+    "expr:xian-chi-luo-bo-dan-cao-xin",
+    "expr:ma-hou-pao"
+  ],
+  "mission": {
+    "question": "如果你发现同事的年终奖比你高不少，你会像周姐说的那样闷声发大财，还是忍不住去打听、去理论？",
+    "questionEn": "If you found out a coworker's bonus is much bigger than yours, would you follow Sister Zhou's advice and 'get rich quietly', or would you go digging and make a scene?",
+    "mustUse": [
+      "expr:men-sheng-fa-da-cai",
+      "expr:yan-hong"
+    ],
+    "starter": "要是我的年终奖比别人低，我肯定有点眼红，不过我可能……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T15:17:44.025Z",
+  "focus": {
+    "words": [
+      "正规",
+      "心疼",
+      "蛋糕",
+      "个儿",
+      "外部",
+      "半决赛",
+      "多媒体",
+      "盗版",
+      "渠道",
+      "颈椎"
+    ],
+    "grammar": [
+      "g6-yishi-yishi",
+      "g6-passive4"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9643835616438357,
+    "challengeShare": 0.17438692098092642,
+    "coverageByLevel": {
+      "1": 0.5561643835616439,
+      "2": 0.7178082191780822,
+      "3": 0.7808219178082192,
+      "4": 0.8164383561643835,
+      "5": 0.8547945205479452,
+      "6": 0.9095890410958904,
+      "7": 0.9643835616438357
+    },
+    "aboveLevel": [],
+    "gradedAt": "2026-12-01T15:17:44.033Z"
+  }
+}

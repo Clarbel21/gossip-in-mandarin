@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-006",
+  "seriesId": "office-01",
+  "episode": 6,
+  "level": 6,
+  "title": "阿杰去看的是牙吗",
+  "teaser": "阿杰请假去看牙，却在竞争对手楼下的大街上被人拍到了。对方开的工资，比现在高三成。",
+  "teaserEn": "Ajie took leave to 'see the dentist' — and got spotted outside a rival company. The offer? 30% more.",
+  "previously": "Kevin上任就和HR关门密谈，裁员传闻满天飞，小林手里还攥着一张要命的截图。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，我跟你说个事儿，你别往外传啊。昨天有人在我对家公司楼下的大街上，看见阿杰了。",
+      "en": "Hey hey, let me tell you something, don't spread it around. Yesterday someone saw Ajie on the street below our rival company's building.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "手里还拎着人家的工牌袋。可他今天请的是看牙的假啊！",
+      "en": "And he was carrying their employee badge bag. But his leave today was for a dentist appointment!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "看牙还挑地方吗？小林，话到嘴边先咽一下，十有八九是你看错人了。",
+      "en": "Does it matter where he got his tooth checked? Xiaolin, hold your tongue — it's nine out of ten a case of mistaken identity.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完。对方拍了照片，我有电子版！咱放大看看。",
+      "en": "No no, hear me out. Someone took a photo, I've got the digital version! Let's zoom in.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这照片糊得跟打了马赛克似的，人家大夫怎么治病啊，脸都快认不出来了。",
+      "en": "The photo's so blurry it looks pixelated — how's the dentist supposed to treat anyone when he can barely see the face?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那倒是，不过这侧脸、这发型……",
+      "en": "Fair point, but this side profile, this hairstyle...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "……你们俩在这儿看我照片呢？",
+      "en": "...Are you two looking at photos of me?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊——不是，我就是问问！你昨天不是去看牙了吗？",
+      "en": "Ah — no, just asking! Didn't you go see the dentist yesterday?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "智齿发炎。",
+      "en": "Wisdom tooth infection.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哪颗？在哪家医院？怎么去的？",
+      "en": "Which tooth? Which hospital? How did you get there?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "左边……坐地铁。等会儿，先消炎再拔的，本来不打算说这么细。",
+      "en": "Left side... took the subway. Wait — I got the inflammation down first, extraction later. I wasn't planning on this much detail.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可照片上你是在城南，那边没有直达的线路啊。完了，穿帮了吧？",
+      "en": "But in the photo you're in the south of the city — no direct subway line there. Oh no, you've been caught out, haven't you?",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:chuan-bang"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，我交底。是去那儿聊了聊，毕竟人家招聘的一直约我，也不好总推。",
+      "en": "Fine, I'll come clean. I did go talk with them — after all, their recruiter kept asking, hard to keep declining.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "敢情你一直在骑驴找马？！你可是老员工啊，他们这叫挖墙脚！",
+      "en": "So you've been riding the donkey while shopping for a horse?! You're a veteran here — that's them poaching!",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:qi-lv-zhao-ma",
+        "expr:wa-qiang-jiao",
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "来来去去都是钱的事，感情是感情，工资是工资。",
+      "en": "At the end of the day it's all about money. Feelings are feelings; salary is salary.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "纸包不住火。人在裁员传闻的节骨眼上留条后路，不丢人。",
+      "en": "Paper can't wrap fire. When layoff rumors are flying, keeping a backup plan is nothing to be ashamed of.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhi-bao-bu-zhu-huo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那倒是，可公司对我们也不算差吧，长远看……",
+      "en": "True, but the company hasn't treated us badly, has it? Long-term...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。别到处说风凉话，传到阿杰耳朵里，只会越描越黑。",
+      "en": "Listen to me. Don't go around making snarky comments — if it reaches Ajie, explaining will only make it worse.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yue-miao-yue-hei",
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我没说风凉话！我就是……哎，那我要不要跟Kevin提一嘴？",
+      "en": "I wasn't being snarky! I just... hey, should I mention it to Kevin?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "提吧。良禽择木而栖，真到那天，谁也拦不住谁。",
+      "en": "Go ahead. A good bird chooses its tree — when that day comes, no one can stop anyone.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liang-qin-ze-mu-er-qi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "别吧，我还在幻想年底有年终奖呢。",
+      "en": "Don't! I'm still fantasizing about a year-end bonus.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单，你们俩先别把话说死。",
+      "en": "This is more complicated than it looks. Don't write anything in stone yet, you two.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，我去干活了。哦对，也不是没谈成。",
+      "en": "Fine, back to work. Oh, by the way — it's not like the talks fell through.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等等！对方开多少？！",
+      "en": "Wait! How much did they offer?!",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "比现在高三成。",
+      "en": "Thirty percent more than I make now.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……门关上了。你品，你细品。",
+      "en": "...And the door's closed. Well, chew on that. Chew on it slowly.",
+      "tone": "deadpan",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "换你在那个节骨眼上，你会怎么选？说说看。",
+      "en": "If you were at that crossroads, what would you do? Tell me.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:qi-lv-zhao-ma",
+      "term": "骑驴找马",
+      "pinyin": "qí lǘ zhǎo mǎ",
+      "meaningEn": "to keep one's current job while looking for a better one",
+      "register": "spoken",
+      "example": "他一边上班一边投简历，典型的骑驴找马。",
+      "exampleEn": "He sends out resumes while still employed — classic riding the donkey while looking for a horse.",
+      "meaningZh": "一边干着现有的工作，一边偷偷找更好的机会",
+      "usageNote": "Very common for job-hunting; neutral to slightly playful, not offensive.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhi-bao-bu-zhu-huo",
+      "term": "纸包不住火",
+      "pinyin": "zhǐ bāo bú zhù huǒ",
+      "meaningEn": "the truth will come out; you can't hide it forever",
+      "register": "spoken",
+      "example": "他天天装病不上班，纸包不住火，最后还是被发现了。",
+      "exampleEn": "He kept faking illness to skip work — you can't wrap paper around fire; he was found out in the end.",
+      "meaningZh": "事情迟早会暴露，瞒不住",
+      "usageNote": "A common proverb used when a secret is exposed; neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:wa-qiang-jiao",
+      "term": "挖墙脚",
+      "pinyin": "wā qiáng jiǎo",
+      "meaningEn": "to poach someone (from another company/relationship)",
+      "register": "spoken",
+      "example": "竞争对手开出双倍工资，专门来挖墙脚。",
+      "exampleEn": "The rival offered double the salary specifically to poach people.",
+      "meaningZh": "把别人那边的人挖过来",
+      "usageNote": "Mostly used for companies poaching staff; casual, slightly reproachful.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-bang",
+      "term": "穿帮",
+      "pinyin": "chuān bāng",
+      "meaningEn": "to be exposed; to slip up and get caught",
+      "register": "slang",
+      "example": "他说在开会，结果朋友在商场碰见他，当场穿帮。",
+      "exampleEn": "He said he was in a meeting, but a friend spotted him at the mall — busted on the spot.",
+      "meaningZh": "说法或伪装对不上，露馅了",
+      "usageNote": "Casual, often used for lies, performances, or photoshop fails; not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-you-ba-jiu",
+      "term": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "meaningEn": "nine times out of ten; most likely",
+      "register": "spoken",
+      "example": "他不接电话，十有八九又在打游戏。",
+      "exampleEn": "He's not answering — nine times out of ten he's gaming again.",
+      "meaningZh": "可能性非常大",
+      "usageNote": "Everyday way to say something is very likely; neutral.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-di",
+      "term": "交底",
+      "pinyin": "jiāo dǐ",
+      "meaningEn": "to come clean; to reveal what's really going on",
+      "register": "spoken",
+      "example": "老板今天跟我们交底了，说项目资金确实紧张。",
+      "exampleEn": "The boss came clean with us today: the project really is short on funds.",
+      "meaningZh": "把真实情况说出来，不藏着",
+      "usageNote": "Used when someone finally explains the real situation; neutral.",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-qin-ze-mu-er-qi",
+      "term": "良禽择木而栖",
+      "pinyin": "liáng qín zé mù ér qī",
+      "meaningEn": "a good bird chooses its tree — talented people pick the right employer",
+      "register": "written",
+      "example": "他跳槽去大厂时说，良禽择木而栖嘛。",
+      "exampleEn": "When he jumped to the big tech firm, he said: a good bird chooses its tree.",
+      "meaningZh": "有本事的人会选择更好的平台",
+      "usageNote": "A classical proverb used in job-change talk; sounds educated, slightly formal.",
+      "level": 7
+    }
+  ],
+  "reviewTargets": [
+    "expr:yue-miao-yue-hei",
+    "expr:shuo-feng-liang-hua",
+    "expr:gan-qing"
+  ],
+  "mission": {
+    "question": "裁员传闻满天飞，像阿杰这样先骑驴找马给自己留后路，你是理解还是觉得他对公司不够意思？",
+    "questionEn": "With layoff rumors flying, do you think Ajie's 'riding the donkey while looking for a horse' is smart, or is it a betrayal of the company?",
+    "mustUse": [
+      "expr:qi-lv-zhao-ma",
+      "expr:liang-qin-ze-mu-er-qi"
+    ],
+    "starter": "我觉得骑驴找马……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T15:15:25.258Z",
+  "focus": {
+    "words": [
+      "电子版",
+      "毕竟",
+      "线路",
+      "大街",
+      "治病",
+      "长远",
+      "幻想"
+    ],
+    "grammar": [
+      "g6-na-dao-shi",
+      "g6-lai-qu-dou-shi"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9331550802139037,
+    "challengeShare": 0.0962566844919786,
+    "coverageByLevel": {
+      "1": 0.6256684491978609,
+      "2": 0.7566844919786097,
+      "3": 0.820855614973262,
+      "4": 0.8636363636363636,
+      "5": 0.9037433155080213,
+      "6": 0.9331550802139037,
+      "7": 0.9705882352941176
+    },
+    "aboveLevel": [
+      "拎",
+      "咽",
+      "糊",
+      "发型",
+      "消",
+      "直达",
+      "裁员",
+      "传闻",
+      "丢人",
+      "不算",
+      "哎",
+      "拦",
+      "年终",
+      "哦"
+    ],
+    "gradedAt": "2026-12-01T15:15:25.264Z"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-004",
+  "seriesId": "office-01",
+  "episode": 4,
+  "level": 6,
+  "title": "团建必须去",
+  "teaser": "Kevin要在周末搞团建，阿杰死都不去，周姐一句俗语让全场安静——团建当天要宣布一件大事。",
+  "teaserEn": "Kevin announces a weekend team-building trip. Ajie flatly refuses, Zhou Jie smooths things over—until Kevin drops a bombshell: something big will be announced there.",
+  "previously": "新总监Kevin上任就和HR关门密谈，裁员传闻满天飞，小美还换了和Kevin一模一样的头像。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶诶，我跟你说个事儿，你别往外传啊——Kevin在大群里发团建通知了！周六日，去山里！",
+      "en": "Hey hey hey, let me tell you something, don't spread it around—Kevin posted a team-building notice in the big group! Weekend, up in the mountains!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "主题还起了个名字，叫什么……\"探索远方、凝聚友谊\"。",
+      "en": "And the theme has a name—something like \"Explore the Far Away, Strengthen Friendship.\"",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "不然呢？下一个是不是得配篝火和吉他，浪漫得一批。",
+      "en": "What else? Next he'll add a bonfire and a guitar. So romantic.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你别阴阳怪气的，我就问一句：去不去？",
+      "en": "Don't be sarcastic. I'm just asking one thing: are you going?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不去。周末是我的时间，谁也拿不走。",
+      "en": "Not going. The weekend is my time. Nobody's taking it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "这种团建就是走过场：吃顿饭，拍几张照，喊两句口号，完了。",
+      "en": "This kind of team-building is just going through the motions: one meal, some photos, a couple of slogans. Done.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-guo-chang"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "坐在那儿，谁敢当着总监的面说真话？说真话有用吗？",
+      "en": "Sitting there, who dares to speak honestly right in front of the director? And would honesty even do anything?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行了行了，你别跟他较劲行不行，他就那个说话风格，你懂的。",
+      "en": "Okay okay, stop going head-to-head with him. That's just how he talks, you know that.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，小点声。听姐一句，Kevin也不是针对谁，他刚来，总得搞点动静出来。",
+      "en": "You two, keep it down. Listen to me—Kevin isn't targeting anyone. He just arrived, he needs to make some noise.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "去就去呗，就当山里空气好，放松放松。",
+      "en": "Just go. Consider it fresh mountain air, a little break.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，周姐，你这是替他说话还是劝阿杰啊？你这明摆着在和稀泥。",
+      "en": "Hold on, Zhou Jie—are you speaking up for him or persuading Ajie? You're clearly just smoothing things over.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:huo-xi-ni"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我承认。但小朋友，别跟总监当众顶，胳膊拧不过大腿，吃亏的永远是下面的人。",
+      "en": "Guilty. But kid, don't clash with the director in public. A bent arm can't win against the thigh—the little people always lose.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ge-bo-ning-bu-guo-da-tui"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哦对了我还听说一个事儿——行政那边私下叫苦，说Kevin选的度假村去年被水淹过。",
+      "en": "Oh right, I heard something else—Admin's been complaining privately: the resort Kevin picked got flooded last year.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "说环境跟灾区似的，床单都是潮的。想不到吧？",
+      "en": "They say it looks like a disaster area—the sheets are still damp. Who would've thought?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "就这么个地方，全组愣是没一个人吱声？",
+      "en": "And with a place like that, not a single person in the group said a word?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "一个都没有，敢怒不敢言。Kevin还发消息让大家提前统一感想。",
+      "en": "Not one. Everyone's furious but keeps quiet. Kevin even messaged everyone to align their \"reflections\" in advance.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-nu-bu-gan-yan"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "瞧把大家吓得，感想都要统一发放。",
+      "en": "Look how scared everyone is—they even get their feelings pre-issued.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单。丽丽前两天其实给我放过风：团建是烟雾弹，打掩护用的。",
+      "en": "It's not that simple. Lili actually tipped me off a couple of days ago: the team-building is a smokescreen, a cover.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "掩护什么，我怕的从来不是团建，是团建上那顿饭。",
+      "en": "Cover for what? I was never scared of the team-building—it's that dinner at the team-building I'm afraid of.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等会儿……那顿饭上不会要宣布裁员名单吧？完了完了，我上周才交完月报。",
+      "en": "Wait... are they going to announce the layoff list at that dinner? This is bad, this is bad—I just turned in my monthly report last week.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "要是当着全公司的面念名字，那不是……谁下得来台啊？",
+      "en": "If they read out names in front of the whole company, then... how would anyone keep face?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以才不干那种事。真要裁人，领导比谁都怕下不来台。",
+      "en": "Which is why they'd never do it that way. If they really want to cut people, the bosses fear losing face more than anyone.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那……我是不是周六装个病？你帮我参谋参谋，哪种病最像？",
+      "en": "Then... should I fake being sick on Saturday? Help me out—which illness is most believable?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "别吧。强制出席的话，装病是糊弄不过去的，人家迟早知道。",
+      "en": "Don't. If attendance is mandatory, faking sick won't fool anyone—they'll find out sooner or later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "强制？谁说强制的？不是，你听我说完——手机又响了！Kevin补了条留言。",
+      "en": "Mandatory? Who said mandatory? No wait, hear me out—my phone just buzzed! Kevin added a follow-up message.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "他写的：\"团建为强制出席，因为到时候要宣布一件事。\"就这一句。",
+      "en": "It says: \"Team-building attendance is mandatory, because something will be announced there.\" That's the whole thing.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "ajie",
+      "text": "……宣布一件事。连什么事都不说。行吧。",
+      "en": "...\"Something will be announced.\" Doesn't even say what. Fine.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "都别猜了，周六一到，答案自己会来。",
+      "en": "Stop guessing. When Saturday comes, the answer will arrive on its own.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "要是你的周末被团建占了，你是硬顶，还是胳膊拧不过大腿、先随大溜？跟我说说呗。",
+      "en": "If your weekend got eaten by team-building, would you push back, or figure you can't win and just go along? Tell me!",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:ge-bo-ning-bu-guo-da-tui"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ge-bo-ning-bu-guo-da-tui",
+      "term": "胳膊拧不过大腿",
+      "pinyin": "gē bo nǐng bú guò dà tuǐ",
+      "meaningEn": "a small arm can't overpower a big thigh—the weak can't win against the powerful",
+      "register": "spoken",
+      "example": "公司规定就是这么定的，你告到哪儿也没用，胳膊拧不过大腿。",
+      "exampleEn": "That's just company policy—complaining anywhere won't help; you can't win against them.",
+      "meaningZh": "比喻弱者斗不过强者，硬顶没有好处",
+      "usageNote": "Very common proverb-level idiom, used to advise someone to stop fighting a stronger opponent. Neutral, often practical rather than harsh.",
+      "level": 6
+    },
+    {
+      "id": "expr:huo-xi-ni",
+      "term": "和稀泥",
+      "pinyin": "huó xī ní",
+      "meaningEn": "to muddy the waters; to smooth things over without taking sides",
+      "register": "spoken",
+      "example": "两孩子打架，家长别急着和稀泥，得先弄清楚谁对谁错。",
+      "exampleEn": "When two kids fight, don't rush to paper over it—first find out who was actually wrong.",
+      "meaningZh": "不分是非，双方各打五十大板，把矛盾糊弄过去",
+      "usageNote": "Slightly critical when describing someone avoiding a real judgment, but everyday and not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:xia-bu-lai-tai",
+      "term": "下不来台",
+      "pinyin": "xià bu lái tái",
+      "meaningEn": "to be unable to save face; stuck in an embarrassing position",
+      "register": "spoken",
+      "example": "他在会上被当场指出数据全是错的，弄得挺下不来台。",
+      "exampleEn": "He was called out in the meeting for getting all the numbers wrong—it was really awkward for him.",
+      "meaningZh": "当众陷入尴尬，收不了场，面子上过不去",
+      "usageNote": "Everyday phrase about public embarrassment; often paired with 让/弄得某人下不来台.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-jin",
+      "term": "较劲",
+      "pinyin": "jiào jìn",
+      "meaningEn": "to lock horns; to stubbornly contend with someone",
+      "register": "spoken",
+      "example": "他就是个杠精，你别跟他较劲，气坏自己不值得。",
+      "exampleEn": "He's just a contrarian—don't lock horns with him; it's not worth making yourself mad.",
+      "meaningZh": "跟人对着干、不服气地争，也指跟自己或事情死磕",
+      "usageNote": "Very common colloquial verb; often used to tell someone not to fight over something small.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-guo-chang",
+      "term": "走过场",
+      "pinyin": "zǒu guò chǎng",
+      "meaningEn": "to go through the motions; a token formality",
+      "register": "spoken",
+      "example": "这次的培训就是走过场，签到拍照就散了，啥也没学到。",
+      "exampleEn": "This training was just for show—sign in, take a photo, and disperse. We learned nothing.",
+      "meaningZh": "做样子、敷衍了事，不解决实际问题",
+      "usageNote": "Common and mildly cynical; used for meetings, inspections, evaluations that are for show.",
+      "level": 6
+    },
+    {
+      "id": "expr:gan-nu-bu-gan-yan",
+      "term": "敢怒不敢言",
+      "pinyin": "gǎn nù bù gǎn yán",
+      "meaningEn": "furious but not daring to say a word",
+      "register": "written",
+      "example": "那个主管脾气特别大，手底下的人个个敢怒不敢言。",
+      "exampleEn": "That supervisor has a terrible temper—everyone under him is furious but nobody dares speak up.",
+      "meaningZh": "心里很生气，但因为害怕不敢说出来",
+      "usageNote": "A four-character idiom, common in workplace and news talk. Describes a whole group well.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-yan-hu"
+  ],
+  "mission": {
+    "question": "如果是你，这种周末团建你去不去？你会硬顶，还是胳膊拧不过大腿、先随大溜？",
+    "questionEn": "If it were you, would you go to this weekend team-building event? Would you push back, or figure that you can't win against the boss and just go with the crowd?",
+    "mustUse": [
+      "expr:ge-bo-ning-bu-guo-da-tui",
+      "expr:zou-guo-chang"
+    ],
+    "starter": "要是我啊，我肯定觉得这是走过场，不过……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T15:13:29.595Z",
+  "focus": {
+    "words": [
+      "友谊",
+      "浪漫",
+      "灾区",
+      "想不到",
+      "留言",
+      "远方",
+      "探索"
+    ],
+    "grammar": [
+      "g6-bushi-hai",
+      "g6-kan-ba-de"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9188640973630832,
+    "challengeShare": 0.10303030303030303,
+    "coverageByLevel": {
+      "1": 0.5699797160243407,
+      "2": 0.7099391480730223,
+      "3": 0.8194726166328601,
+      "4": 0.8661257606490872,
+      "5": 0.9046653144016227,
+      "6": 0.9188640973630832,
+      "7": 0.973630831643002
+    },
+    "aboveLevel": [
+      "凝聚",
+      "吉他",
+      "当着",
+      "动静",
+      "当众",
+      "吃亏",
+      "哦",
+      "行政",
+      "私下",
+      "度假",
+      "淹",
+      "愣",
+      "放过",
+      "雾",
+      "掩护",
+      "裁员",
+      "裁",
+      "参谋",
+      "强制",
+      "糊",
+      "迟早",
+      "随大溜"
+    ],
+    "gradedAt": "2026-12-01T15:13:29.604Z"
+  }
+}

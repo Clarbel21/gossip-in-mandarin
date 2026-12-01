@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-005",
+  "seriesId": "office-01",
+  "episode": 5,
+  "level": 6,
+  "title": "撤回的那条消息",
+  "teaser": "有人在大群里吐槽Kevin，两分钟后撤回了——但小林手快，截图了。",
+  "teaserEn": "Someone dissed Kevin in the company group chat and unsent it two minutes later — but Xiaolin grabbed a screenshot.",
+  "previously": "新总监Kevin上任就和HR关门密谈，裁员传闻满天飞，周六的团建还搅得人心惶惶。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶诶，我跟你说个事儿，你别往外传啊——大群里有人骂Kevin了！",
+      "en": "Hey hey hey, I gotta tell you something, don't spread it around — someone trashed Kevin in the main group chat!",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "发了不到两分钟就撤回了！你俩看见没有？看见没有啊？",
+      "en": "It got unsent in under two minutes! Did you two see it? Did you see it?!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "看见了。没看清。",
+      "en": "Saw it. Didn't read it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完——是不是要离职的人干的？是不是憋久了敢怒不敢言？到底写了啥啊？",
+      "en": "No wait, hear me out — was it someone about to quit? Someone furious but too scared to speak up? What did it actually say?",
+      "tone": "curious",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:gan-nu-bu-gan-yan"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，先喝口水。那条消息呢，八成待会儿解释说是手滑，发错群了。",
+      "en": "You two, take a breath first. That message — most likely they'll claim it was a slip of the finger, sent to the wrong group.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shou-hua"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "手滑？两分钟才撤回。你品，你细品。",
+      "en": "A slip of the finger? They unsent it after two whole minutes. Think about it. Think really hard.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shou-hua"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "就是。哪有那么巧。这条消息专门往收购传闻上引，手段不低。",
+      "en": "Exactly. What a coincidence that would be. That message was clearly crafted to feed the acquisition rumors — pretty clever tactic.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，我有个大胆的猜测：是小美！她今天一上午都没在工位上！",
+      "en": "Oh no oh no, I have a bold theory: it's Xiaomei! She wasn't at her desk all morning!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "不然呢？她天天最后一个走，被裁名单第一个有她？这操作太反常了。",
+      "en": "Or what? She's always the last to leave — she'd top the layoff list? That logic makes no sense at all.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "社死了社死了，Kevin来了！",
+      "en": "Total cringe, total cringe — Kevin's coming!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:she-si"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "Kevin总监，喝咖啡呢？",
+      "en": "Director Kevin, getting coffee?",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶，我们聊天气预报呢，今年空调开得真早！",
+      "en": "Oh, we were just chatting about the weather — the AC's on so early this year!",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "他顺手来一句：周六团建，team building，大家align一下。打圆场打得挺熟练啊。",
+      "en": "He casually goes: 'Saturday team building, let's all align.' Pretty smooth move smoothing things over.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-yuan-chang"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "公司花大价钱聘请的总监，好容易憋出一句完整中文，还是在甩锅团建安排。",
+      "en": "The company paid a fortune to hire this director, and the one full Chinese sentence he manages is just him pushing the blame onto the team-building schedule.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuai-guo"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "大家不买账啊。他越描越黑，本来没人多想，现在全在猜。",
+      "en": "Nobody's buying it. The more he explains, the worse it gets — people weren't overthinking before, now everyone's guessing.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yue-miao-yue-hei"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单。",
+      "en": "There's more to this than meets the eye.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我猜是个知道自己要被裁的老员工，破罐破摔了！周姐你说呢？",
+      "en": "I bet it's a veteran who knows they're getting laid off and just stopped caring! What do you think, Zhou-jie?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，他这话就是在打圆场加和稀泥，你俩别跟着瞎起哄了。敢情你们真觉得截图能当证据？",
+      "en": "Listen to me — what he said was just hedging, playing both sides. Stop egging this on, you two. Don't tell me you actually think a screenshot counts as evidence?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-yuan-chang",
+        "expr:gan-qing",
+        "expr:huo-xi-ni"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "祸从口出，四个字送给你俩。",
+      "en": "Loose lips sink ships — four words, a gift to you both.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "切，撤回了就是没发过，法律上等于零。行吧。",
+      "en": "Please. Unsent means never sent — legally it's zero. Fine.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "某人隔着屏幕说风凉话，自己群里一个标点都不敢多打。",
+      "en": "Says the one making snarky comments from the sidelines, who wouldn't dare type an extra comma in that group himself.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "就是，敢怒不敢言的人多了，敢下手的不多。",
+      "en": "Right — plenty of people are furious and silent; few actually dare to act.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-nu-bu-gan-yan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "阿杰你别说风凉话了……我截图了。",
+      "en": "A-jie, quit the smug commentary... I screenshotted it.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "……看内容。现在。",
+      "en": "...Show me. Now.",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "要是截图里那句话是真的，你觉得周六团建你还敢去吗？留言跟我说说！",
+      "en": "If what's in that screenshot is true, would you still dare to show up to Saturday's team building? Leave a comment and tell me!",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shou-hua",
+      "term": "手滑",
+      "pinyin": "shǒu huá",
+      "meaningEn": "slip of the finger (accidental tap/click); used as an excuse for posting something by mistake",
+      "register": "spoken",
+      "example": "他刚发完工资数字就说是手滑发的，谁信啊。",
+      "exampleEn": "He posted his salary number then claimed it was a slip of the finger — who'd believe that?",
+      "meaningZh": "手指不小心滑到、误操作，常被拿来当发错消息的借口",
+      "usageNote": "Very common online. People say \"手滑了\" to play off an accidental send, though listeners often suspect it's an excuse. Light, playful tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:she-si",
+      "term": "社死",
+      "pinyin": "shè sǐ",
+      "meaningEn": "social death; extreme public embarrassment",
+      "register": "slang",
+      "example": "点名的时候我把老师叫成妈，当场社死。",
+      "exampleEn": "During roll call I called the teacher 'Mom' — instant social death.",
+      "meaningZh": "社会性死亡，指在大庭广众下尴尬到想消失",
+      "usageNote": "Internet slang, very popular among young people. Exaggerated and humorous, not offensive.",
+      "level": 6
+    },
+    {
+      "id": "expr:yue-miao-yue-hei",
+      "term": "越描越黑",
+      "pinyin": "yuè miáo yuè hēi",
+      "meaningEn": "the more you explain, the worse it sounds",
+      "register": "spoken",
+      "example": "他越解释迟到原因越像编的，真是越描越黑。",
+      "exampleEn": "The more he explained why he was late, the more it sounded made up — digging himself deeper.",
+      "meaningZh": "越解释越让人怀疑，反而把事情弄得更糟",
+      "usageNote": "Used when someone's excuse makes things worse. Mildly critical of the person explaining.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yuan-chang",
+      "term": "打圆场",
+      "pinyin": "dǎ yuán chǎng",
+      "meaningEn": "to smooth things over; to ease an awkward moment",
+      "register": "spoken",
+      "example": "俩人吵得快翻脸了，还是经理出来打的圆场。",
+      "exampleEn": "The two were about to fall out — in the end the manager stepped in and smoothed things over.",
+      "meaningZh": "调解尴尬气氛，把僵局圆过去",
+      "usageNote": "Neutral to positive; describes someone stepping in to defuse tension.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuai-guo",
+      "term": "甩锅",
+      "pinyin": "shuǎi guō",
+      "meaningEn": "to shift the blame onto someone else",
+      "register": "slang",
+      "example": "项目黄了，他第一反应就是甩锅给实习生。",
+      "exampleEn": "The moment the project failed, his first move was to pin it on the intern.",
+      "meaningZh": "把责任推给别人",
+      "usageNote": "Very common workplace slang, clearly negative toward the blamer.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-feng-liang-hua",
+      "term": "说风凉话",
+      "pinyin": "shuō fēng liáng huà",
+      "meaningEn": "to make snarky comments from the sidelines; to gloat or mock without helping",
+      "register": "spoken",
+      "example": "人家忙得脚不沾地，你在这儿说风凉话合适吗？",
+      "exampleEn": "They're run off their feet, and you're standing here making snarky comments?",
+      "meaningZh": "站在一边说讥讽、不负责任的话",
+      "usageNote": "Criticizes someone who mocks while doing nothing. Pointed but not vulgar.",
+      "level": 6
+    },
+    {
+      "id": "expr:gan-qing",
+      "term": "敢情",
+      "pinyin": "gǎn qíng",
+      "meaningEn": "so it turns out; oh, so that's how it is (often with mild sarcasm)",
+      "register": "spoken",
+      "example": "敢情你早就知道票卖完了，还让我去排队？",
+      "exampleEn": "So you knew all along the tickets were sold out, and you still sent me to queue up?",
+      "meaningZh": "原来、难怪如此，常带一点恍然或调侃的语气",
+      "usageNote": "Northern colloquial flavor but standard Mandarin. Often sarcastic: 'so YOU actually think...' Not rude.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:huo-xi-ni",
+    "expr:gan-nu-bu-gan-yan"
+  ],
+  "mission": {
+    "question": "有人吐槽老板又秒撤回，你说他该装手滑混过去，还是干脆认了？要是你手里有截图，你敢发给我吗？",
+    "questionEn": "Someone dissed the boss and unsent it — should they play it off as a slip of the finger, or own up? And if you had the screenshot, would you dare share it?",
+    "mustUse": [
+      "expr:shou-hua",
+      "expr:yue-miao-yue-hei"
+    ],
+    "starter": "要是我，我就……",
+    "partnerRole": "xiaolin"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-01T15:14:30.704Z",
+  "focus": {
+    "words": [
+      "手段",
+      "收购",
+      "聘请"
+    ],
+    "grammar": [
+      "g6-prefix",
+      "g6-hao-bu-rongyi"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.919889502762431,
+    "challengeShare": 0.1132596685082873,
+    "coverageByLevel": {
+      "1": 0.5883977900552486,
+      "2": 0.7044198895027625,
+      "3": 0.8232044198895028,
+      "4": 0.8591160220994475,
+      "5": 0.8922651933701657,
+      "6": 0.919889502762431,
+      "7": 0.9751381215469613
+    },
+    "aboveLevel": [
+      "撤",
+      "离职",
+      "憋",
+      "口水",
+      "传闻",
+      "裁",
+      "反常",
+      "顺手",
+      "罐",
+      "瞎",
+      "起哄",
+      "截",
+      "标点",
+      "下手"
+    ],
+    "gradedAt": "2026-12-01T15:14:30.711Z"
+  }
+}
