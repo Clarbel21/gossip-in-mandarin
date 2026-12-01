@@ -212,7 +212,11 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
       </div>
 
       {demoSeen && (
-        <div className="demo-strip">演示模式：服务器还没配 AI 密钥，角色的回复是占位内容。在 <code>.env</code> 里配好密钥后就是真对话。</div>
+        <div className="demo-strip">
+          {import.meta.env.VITE_STATIC === '1'
+            ? '网页版：表达检查是真的，但角色的回复是练习用的固定内容。想和 AI 真聊天，在电脑上运行完整版。'
+            : <>演示模式：服务器还没配 AI 密钥，角色的回复是占位内容。在 <code>.env</code> 里配好密钥后就是真对话。</>}
+        </div>
       )}
 
       <div className="mission-chat">
