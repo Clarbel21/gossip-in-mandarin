@@ -95,6 +95,7 @@ function createGrader(vocabulary) {
     const aboveLevel = new Set();
     const unknown = new Set();
     let total = 0;
+    let challenge = 0;
     const excludedTerms = [...new Set(exclude.map((term) => term.trim().normalize('NFC')))]
       .filter(Boolean)
       .sort((a, b) => b.length - a.length);
@@ -108,6 +109,7 @@ function createGrader(vocabulary) {
       if (!han.test(word)) continue;
       total++;
       const level = wordLevels.get(word);
+      if (level === undefined || level > 5) challenge++;
       if (level === undefined) {
         unknown.add(word);
       } else {
@@ -125,6 +127,7 @@ function createGrader(vocabulary) {
 
     return {
       knownCoverage: coverageByLevel[targetLevel],
+      challengeShare: total ? challenge / total : 0,
       coverageByLevel,
       aboveLevel: [...aboveLevel],
       unknown: [...unknown],

@@ -18,6 +18,7 @@ function withoutTimestamp(result) {
 test('three level-1 words are fully covered and punctuation is ignored', () => {
   assert.deepEqual(withoutTimestamp(grade('我喜欢苹果。', 1)), {
     knownCoverage: 1,
+    challengeShare: 0,
     coverageByLevel: { 1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1 },
     aboveLevel: [],
     unknown: [],
@@ -27,6 +28,7 @@ test('three level-1 words are fully covered and punctuation is ignored', () => {
 test('three level-1 words, one level-5 word and one advanced word', () => {
   assert.deepEqual(withoutTimestamp(grade('我喜欢苹果。尴尬！敷衍！', 5)), {
     knownCoverage: 0.8,
+    challengeShare: 0.2,
     coverageByLevel: { 1: 0.6, 2: 0.6, 3: 0.6, 4: 0.6, 5: 0.8, 6: 0.8, 7: 1 },
     aboveLevel: ['敷衍'],
     unknown: [],
@@ -36,6 +38,7 @@ test('three level-1 words, one level-5 word and one advanced word', () => {
 test('unknown words lower coverage and repeated words count per occurrence', () => {
   assert.deepEqual(withoutTimestamp(grade('苹果、苹果、香蕉，香蕉。OK 2026', 4)), {
     knownCoverage: 2 / 6,
+    challengeShare: 4 / 6,
     coverageByLevel: Object.fromEntries([1, 2, 3, 4, 5, 6, 7].map((level) => [level, 2 / 6])),
     aboveLevel: [],
     unknown: ['香', '蕉'],
@@ -45,6 +48,7 @@ test('unknown words lower coverage and repeated words count per occurrence', () 
 test('empty Chinese input and missing vocabulary have explicit results', () => {
   assert.deepEqual(withoutTimestamp(grade('OK 123！', 5)), {
     knownCoverage: 0,
+    challengeShare: 0,
     coverageByLevel: { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0 },
     aboveLevel: [],
     unknown: [],
@@ -54,6 +58,17 @@ test('empty Chinese input and missing vocabulary have explicit results', () => {
     /Could not load HSK vocabulary/,
   );
   assert.throws(() => grade('苹果', 8), /Target level/);
+});
+
+test('challenge share uses a fixed HSK 5 cutoff after exclusions', () => {
+  const result = grade('我、尴尬、来头、敷衍、敷衍、蕉、小林。OK 2026', 7, {
+    exclude: ['敷衍', '小林'],
+  });
+  assert.equal(result.challengeShare, 2 / 4);
+  assert.equal(result.knownCoverage, 3 / 4);
+  assert.deepEqual(result.aboveLevel, []);
+  assert.deepEqual(result.unknown, ['蕉']);
+  assert.equal(grade('我、敷衍、敷衍', 7).challengeShare, 2 / 3);
 });
 
 test('这人来头不小啊 counts 来头 as one above-level word', () => {
