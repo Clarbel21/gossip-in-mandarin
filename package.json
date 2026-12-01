@@ -6,7 +6,10 @@
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
-    "test": "node --test test/server.test.js test/tts.config.test.js test/ssml.test.js test/schema.test.js test/episodeWriter.test.js"
+    "lint": "eslint server public test",
+    "format": "prettier --write server/routes",
+    "format:check": "prettier --check server/routes",
+    "test": "node --test test/*.test.js"
   },
   "dependencies": {
     "ajv": "^8.20.0",
@@ -14,5 +17,11 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^16.5.0",
+    "prettier": "^3.10.1"
   }
 }
