@@ -74,6 +74,7 @@ export interface EpisodeV2 {
   reviewTargets: string[]
   mission: EpisodeMission
   grading?: EpisodeGrading // filled by server/grading (T0.6), may be absent
+  focus?: { words?: string[]; grammar?: string[] } // HSK 5–6 coverage (contracts §1b)
   source: { type: 'fiction' | 'real'; note?: string; facts?: string[]; disclaimer?: string }
 }
 
