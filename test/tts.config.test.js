@@ -52,3 +52,21 @@ test('browser provider (default) does not report server TTS', () => {
   assert.equal(config.tts.provider, 'browser');
   assert.equal(config.ttsConfigured, false);
 });
+
+test('LLM_EXTRA_BODY is parsed into config and bad JSON is ignored', () => {
+  const load = (val) => {
+    const p = require.resolve('../server/config');
+    const old = process.env.LLM_EXTRA_BODY;
+    if (val === undefined) delete process.env.LLM_EXTRA_BODY;
+    else process.env.LLM_EXTRA_BODY = val;
+    delete require.cache[p];
+    const cfg = require(p);
+    if (old === undefined) delete process.env.LLM_EXTRA_BODY;
+    else process.env.LLM_EXTRA_BODY = old;
+    delete require.cache[p];
+    return cfg.llm.extraBody;
+  };
+  assert.deepEqual(load('{"thinking":{"type":"disabled"}}'), { thinking: { type: 'disabled' } });
+  assert.deepEqual(load('not json'), {});
+  assert.deepEqual(load(undefined), {});
+});
