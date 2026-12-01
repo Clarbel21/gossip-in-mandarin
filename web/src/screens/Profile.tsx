@@ -5,9 +5,10 @@ interface Props {
   learner: LearnerState
   bankSize: number
   usedInSpeech: number
+  onProgress: () => void
 }
 
-export function Profile({ learner, bankSize, usedInSpeech }: Props) {
+export function Profile({ learner, bankSize, usedInSpeech, onProgress }: Props) {
   const due = dueToday(learner).length
   return (
     <div className="screen center">
@@ -29,6 +30,7 @@ export function Profile({ learner, bankSize, usedInSpeech }: Props) {
         <div className="progress" aria-hidden="true"><span style={{ width: `${Math.round(((learner.level - 4) / 3) * 100)}%` }} /></div>
         <span className="screen-sub">会说，不是看懂。每个表达，都试着说出口。</span>
       </div>
+      <button type="button" onClick={onProgress}>详细进度</button>
     </div>
   )
 }

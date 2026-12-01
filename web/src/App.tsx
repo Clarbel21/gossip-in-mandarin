@@ -8,11 +8,12 @@ import { Expressions } from './screens/Expressions'
 import { Mission } from './screens/Mission'
 import { Review } from './screens/Review'
 import { Profile } from './screens/Profile'
+import { Progress } from './screens/Progress'
 import { ProgressSync } from './screens/ProgressSync'
 import { useLearnerSync } from './state/learnerSync'
 import { TabBook, TabFeed, TabMe, TabReview } from './components/Icons'
 
-type Tab = 'feed' | 'player' | 'mission' | 'expr' | 'review' | 'profile'
+type Tab = 'feed' | 'player' | 'mission' | 'expr' | 'review' | 'profile' | 'progress'
 
 export default function App() {
   const [tab, setTab] = useState<Tab>('feed')
@@ -69,10 +70,12 @@ export default function App() {
               learner={learner}
               bankSize={Object.keys(learner.expressions).length}
               usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
+              onProgress={() => setTab('progress')}
             />
             <ProgressSync sync={progressSync} />
           </>
         )}
+        {tab === 'progress' && <Progress learner={learner} onBack={() => setTab('profile')} />}
       </main>
 
       <nav className="tabbar" aria-label="主导航">
