@@ -34,4 +34,4 @@ The official standard referenced by both HSK lists is 《国际中文教育中�
 ## Licence notes
 
 - The drkameleon repository is MIT and redistributes processed data; its README credits CC-CEDICT as the source of dictionary definitions. CC-CEDICT is CC BY-SA 4.0, so the English glosses in `hsk30.json` are attributed here and remain under that licence for those portions.
-- Do **not** add textbook, app, or private class material to this folder. Edbert's own materials belong in `data/private/` (git-ignored).
+- Do **not** add textbook, app, or private class material to this folder. Clarine's own materials belong in `data/private/` (git-ignored).
