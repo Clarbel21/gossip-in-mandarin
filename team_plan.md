@@ -217,7 +217,7 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T0.1 | Claude | done | #4 | contracts.md + schemas + validators + sample episode |
 | T0.2 | WorkBuddy | done | #6 | data/vocab/hsk30.json (11k words, HSK 1–9) |
 | T0.3 | WorkBuddy | done | #6 | grammar.json, topics.json, spoken.json (210 expressions, 50/30/20 across HSK 5/6/7) |
-| T0.4 | WorkBuddy | blocked | | waiting for Clarine's class files |
+| T0.4 | WorkBuddy | review | #21 | private class notes built (649 words, 50 grammar points); changes requested: textbook lesson index must move into data/private/ |
 | T0.5 | Codex | done | #7 | Route split, ESLint and Prettier. Shared CI landed in PR #5. |
 | T0.6 | Codex | done | #3 | grader + challengeShare; all 4 HSK 5 episodes pass the gate |
 | T1.1 | Claude | done | #8 | 3-step pipeline + 4 HSK-5 sample episodes; real-LLM run pending (Clarine's key) |
@@ -227,14 +227,14 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T1.5 | Codex | done | #11 | server/srs/index.mjs; follow-up in T2.2: speech use should count ≥ a "good" review |
 | T1.6 | Zcode | done | #12 | web/ (Vite + React + TS): feed, player, expressions, mission (typed), review, profile |
 | T2.1 | Claude | done | #10 | mission partner; real-LLM transcripts pending |
-| T2.2 | Codex | done | #14 | usageDetect + /api/missions + speech use = "good" review + gemini preset. Follow-up: count 没沉住气, generalize variants |
-| T2.3 | Zcode | done | #18 | mic-first mission screen; still on the fake API, swap to /api/missions next |
+| T2.2 | Codex | done | #14, #22 | usageDetect (general V–O rule, 没沉住气 counts) + /api/missions + speech use = "good" review |
+| T2.3 | Zcode | done | #18, #25 | mic-first mission screen on the real /api/missions; polish pending (checklist spacing, textarea style) |
 | T2.4 | Codex | optional | | |
 | T3.1 | Claude | done | #24 | docs/levels.md rules + test vectors, 3 placement clips, schema |
 | T3.2 | Codex | todo | | |
 | T3.3 | Zcode | todo | | |
 | T3.4 | WorkBuddy | todo | | |
-| T4.1 | Codex | todo | | |
+| T4.1 | Codex | review | #23 | SQLite sync + passphrase; changes requested: make the native SQLite module optional |
 | T4.2 | Zcode | todo | | |
 | T4.3 | Claude | todo | | |
 
