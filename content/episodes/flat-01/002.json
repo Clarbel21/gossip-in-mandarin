@@ -12,8 +12,8 @@
     {
       "id": "dayu",
       "name": "大雨",
-      "role": "销售，东北人",
-      "voice": "zh-CN-liaoning-XiaobeiNeural"
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
     },
     {
       "id": "xiaozhou",
@@ -32,7 +32,7 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……咋了？谁的快递又放我门口了？",
+      "text": "那个……怎么了？谁的快递又放我门口了？",
       "en": "Um... what now? Did someone leave another package at my door?",
       "tone": "curious",
       "pauseAfterMs": 200
@@ -115,7 +115,7 @@
     },
     {
       "speaker": "dayu",
-      "text": "小周！你这话啥意思？敢情就是在说我吧？",
+      "text": "小周！你这话什么意思？说来说去不就是在说我吗？",
       "en": "Xiaozhou! What's that supposed to mean? So you're saying it's actually me?",
       "tone": "surprised",
       "pauseAfterMs": 400
@@ -129,7 +129,7 @@
     },
     {
       "speaker": "dayu",
-      "text": "那你说，我到底咋整？装没看见？",
+      "text": "那你说，我到底该怎么办？装没看见？",
       "en": "Fine, then tell me—what should I do? Just pretend I didn't see it?",
       "tone": "curious",
       "pauseAfterMs": 300
@@ -188,7 +188,7 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那你去聊？我可啥也没说啊哈。",
+      "text": "那你去聊？我可什么都没说啊。",
       "en": "So you'll go talk to her? I never said anything, okay?",
       "tone": "teasing",
       "pauseAfterMs": 300
@@ -229,7 +229,7 @@
     },
     {
       "speaker": "dayu",
-      "text": "不会吧……她到底听到啥了？",
+      "text": "不会吧……她到底听到什么了？",
       "en": "No way... what on earth did she hear?",
       "tone": "surprised",
       "pauseAfterMs": 700
@@ -243,7 +243,7 @@
     },
     {
       "speaker": "dayu",
-      "text": "如果是你收到这种三百字的温馨提示，你会咋办？是当面问清楚，还是也憋着？",
+      "text": "如果是你收到这种三百字的温馨提示，你会怎么办？是当面问清楚，还是也憋着？",
       "en": "If you got one of these three-hundred-character \"reminders,\" what would you do—ask them directly, or stay quiet too?",
       "tone": "invite",
       "pauseAfterMs": 0
@@ -357,16 +357,16 @@
   },
   "createdAt": "2026-12-01T03:44:50.747Z",
   "grading": {
-    "knownCoverage": 0.9059561128526645,
-    "challengeShare": 0.09404388714733543,
+    "knownCoverage": 0.9230769230769231,
+    "challengeShare": 0.07692307692307693,
     "coverageByLevel": {
-      "1": 0.5987460815047022,
-      "2": 0.7304075235109718,
-      "3": 0.8275862068965517,
-      "4": 0.8714733542319749,
-      "5": 0.9059561128526645,
-      "6": 0.9184952978056427,
-      "7": 0.9686520376175548
+      "1": 0.6153846153846154,
+      "2": 0.7569230769230769,
+      "3": 0.8492307692307692,
+      "4": 0.8923076923076924,
+      "5": 0.9230769230769231,
+      "6": 0.9353846153846154,
+      "7": 0.9815384615384616
     },
     "aboveLevel": [
       "温馨",
@@ -374,7 +374,6 @@
       "物品",
       "当面",
       "仇",
-      "敢情",
       "要不",
       "算了",
       "不肯",
@@ -386,6 +385,6 @@
       "哪知道",
       "憋"
     ],
-    "gradedAt": "2026-12-01T03:44:50.761Z"
+    "gradedAt": "2026-12-01T04:16:47.562Z"
   }
 }
