@@ -16,8 +16,8 @@ interface Props {
 // (Web Speech API, zh-CN) with a typing fallback; partner replies are spoken
 // with their cast voice; the mustUse checklist ticks live; upgrade shows as
 // 「母语者会说：…」 and the nudge as a small hint. All partner traffic goes
-// through src/api/mission.ts — currently the FAKE module with the exact
-// T2.1 response shape; swapping in Codex's real T2.2 client is one line there.
+// through src/api/mission.ts — the real T2.2 backend (PR #14), proxied to
+// localhost:3000 in dev; the fake stays in src/api/missionFake.ts for tests.
 
 interface RecognitionLike {
   lang: string

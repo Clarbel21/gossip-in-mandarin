@@ -1,8 +1,8 @@
-// FAKE speaking-mission partner (T2.3) — same shape as docs/handoff/T2.1.md.
-// Deterministic, no network: swapping in Codex's real T2.2 client is one line
-// in `mission.ts`. Everything the REAL backend decides in code (used/missing,
-// done, notChinese) is decided here in code too; only the conversational
-// `reply`/`upgrade`/`nudge` texts are canned stand-ins for the LLM prompt.
+// FAKE speaking-mission partner — kept for TESTS / offline tinkering only.
+// The app now talks to the real backend (Codex T2.2) via `mission.ts`.
+// Same shape as docs/handoff/T2.1.md. Deterministic, no network. Everything
+// the REAL backend decides in code (used/missing, done, notChinese) is
+// decided here in code too; only `reply`/`upgrade`/`nudge` are canned.
 
 import type { EpisodeV2, Expression } from '../types'
 import type { MissionHistoryItem, MissionStart, MissionTurn } from './mission'

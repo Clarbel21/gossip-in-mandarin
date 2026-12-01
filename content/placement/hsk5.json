@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "placement-hsk5",
+  "level": 5,
+  "title": "深夜朋友圈",
+  "cast": [
+    {
+      "id": "a",
+      "name": "小雨",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "b",
+      "name": "阿明",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "a",
+      "text": "你看到小陈昨晚发的朋友圈没？",
+      "en": "Did you see what Xiao Chen posted last night?"
+    },
+    {
+      "speaker": "b",
+      "text": "又是那张深夜办公室的照片吧？",
+      "en": "The late-night office photo again?"
+    },
+    {
+      "speaker": "a",
+      "text": "对，配文\"又是充实的一天\"。可我十点路过公司，灯早就关了。",
+      "en": "Yep, captioned 'Another fulfilling day.' But I walked past the office at ten and the lights were already off."
+    },
+    {
+      "speaker": "b",
+      "text": "啊？那照片哪来的？",
+      "en": "Huh? Then where's the photo from?"
+    },
+    {
+      "speaker": "a",
+      "text": "我估计是上个月拍的，存着慢慢发。",
+      "en": "My guess: he took it last month and is posting it bit by bit."
+    },
+    {
+      "speaker": "b",
+      "text": "他这是做给领导看的吧。说白了，就是想让大家觉得他最努力。",
+      "en": "It's a show for the boss. Basically he wants everyone to think he works the hardest."
+    },
+    {
+      "speaker": "a",
+      "text": "关键是，领导还真信了，昨天开会还表扬他。",
+      "en": "And the thing is, the boss actually bought it — praised him in yesterday's meeting."
+    },
+    {
+      "speaker": "b",
+      "text": "行吧，那我明天也拍几张存着。",
+      "en": "Fine. Then tomorrow I'm taking a few photos to save up too."
+    }
+  ],
+  "questions": [
+    {
+      "q": "小雨为什么觉得那张照片有问题？",
+      "qEn": "Why does Xiaoyu think the photo is suspicious?",
+      "options": [
+        "照片拍得太模糊",
+        "她晚上路过时公司已经关灯了",
+        "小陈不在那个部门",
+        "照片是别人拍的"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "阿明说\"那我明天也拍几张存着\"，是什么意思？",
+      "qEn": "What does Aming mean by 'tomorrow I'm taking a few photos to save up too'?",
+      "options": [
+        "他真的很想加班",
+        "他在开玩笑，讽刺小陈的做法",
+        "他想帮小陈拍照",
+        "他打算向领导举报"
+      ],
+      "answer": 1
+    }
+  ]
+}

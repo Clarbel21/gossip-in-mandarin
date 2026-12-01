@@ -18,7 +18,8 @@ const { toExprId } = require('../exprId');
 const { validateEpisode } = require('../schemas/validate');
 
 const LEVELS = [5, 6, 7];
-const TARGET_COUNT = { 5: 4, 6: 5, 7: 6 };
+// Clarine asked for ~7 new expressions per story (2026-12-01).
+const TARGET_COUNT = { 5: 7, 6: 7, 7: 8 };
 // Share of tokens above HSK 5 or not in the HSK list (docs/contracts.md §1).
 const GATE = { 4: [0.03, 0.08], 5: [0.05, 0.1], 6: [0.08, 0.15], 7: [0.1, 0.2] };
 const TONES = new Set([
@@ -254,7 +255,7 @@ async function writeEpisode({
         level,
         candidates: pickCandidates({ spoken, level, known, ideas: plan.expressionIdeas }),
         review: review.slice(0, 5).map((r) => ({ id: r.id, term: r.term, meaningEn: r.meaningEn })),
-        targetCount: TARGET_COUNT[level] || 4,
+        targetCount: TARGET_COUNT[level] || 7,
         difficultyFeedback,
       },
       null,

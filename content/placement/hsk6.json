@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "placement-hsk6",
+  "level": 6,
+  "title": "份子钱",
+  "cast": [
+    {
+      "id": "a",
+      "name": "佳佳",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "b",
+      "name": "林姐",
+      "voice": "zh-CN-XiaohanNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "a",
+      "text": "下个月小雅结婚，请柬你收到没？",
+      "en": "Xiaoya's getting married next month — did you get the invitation?"
+    },
+    {
+      "speaker": "b",
+      "text": "收到了。说实话，我有点左右为难，份子钱给多少合适？",
+      "en": "I did. Honestly, I'm torn — how much should I put in the red envelope?"
+    },
+    {
+      "speaker": "a",
+      "text": "你们俩以前不是走得挺近的吗？",
+      "en": "Weren't you two pretty close?"
+    },
+    {
+      "speaker": "b",
+      "text": "那是大学时候。毕业以后一年到头都联系不上一回，这回突然请我，我都不知道她是真想请我，还是凑个人数撑场面。",
+      "en": "That was in college. Since graduating we barely talk once a year. Now she suddenly invites me — I can't tell if she really wants me there or just needs to fill seats."
+    },
+    {
+      "speaker": "a",
+      "text": "嗐，现在都这样。人到了就行，礼数上过得去，别让人挑理就行。",
+      "en": "Eh, that's how it is now. Just show up and be polite enough that nobody can find fault."
+    },
+    {
+      "speaker": "b",
+      "text": "可上回我结婚，她连句恭喜都没说，红包就更甭提了。",
+      "en": "But when I got married, she didn't even say congratulations, let alone give a red envelope."
+    },
+    {
+      "speaker": "a",
+      "text": "礼尚往来嘛，她当初怎么待你，你就怎么还她呗。",
+      "en": "It's give and take — treat her the way she treated you."
+    },
+    {
+      "speaker": "b",
+      "text": "她当初一分都没给啊。",
+      "en": "She didn't give a single cent."
+    },
+    {
+      "speaker": "a",
+      "text": "……那你这可就难办了。",
+      "en": "...Well, then you've got a tricky one."
+    }
+  ],
+  "questions": [
+    {
+      "q": "林姐为什么犯难？",
+      "qEn": "Why is Lin-jie torn?",
+      "options": [
+        "她没时间去婚礼",
+        "她们关系变淡了，不知道份子钱该给多少",
+        "她不喜欢小雅的新郎",
+        "她没收到请柬"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "最后佳佳为什么说\"那你这可就难办了\"？",
+      "qEn": "Why does Jiajia end with 'then you've got a tricky one'?",
+      "options": [
+        "按\"礼尚往来\"，林姐就一分都不用给，可这样又说不过去",
+        "佳佳觉得林姐太小气",
+        "佳佳自己也不打算去婚礼",
+        "小雅已经取消了婚礼"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -23,9 +23,9 @@ After excluding the episode's own target/review terms and character names:
 
 | Episode level | `challengeShare` (tokens above HSK 5 or not in the HSK list) | New targets |
 |---|---|---|
-| 5 | 5–10% | 3–5 |
-| 6 | 8–15% | 4–6 |
-| 7 | 10–20% | 5–8, incl. ≥ 2 俗语/惯用语/成语 used the way people actually talk |
+| 5 | 5–10% | 7 |
+| 6 | 8–15% | 7 |
+| 7 | 10–20% | 8, incl. ≥ 2 俗语/惯用语/成语 used the way people actually talk |
 
 Too low = too easy → regenerate. Too high = not listenable → regenerate. "Hard" means **native-speed spoken Chinese** (俗语, 儿化, 反问, sarcasm, things left unsaid), not 书面语 or news vocabulary.
 
@@ -50,7 +50,7 @@ The **same expression must always have the same ID** across episodes, `data/curr
 | `previously` | 1–2 sentence recap of last episode (Chinese). `""` for episode 1. |
 | `cast[]` | 2–4 speakers `{id, name, role?, voice?}`. IDs must exist in the series bible. |
 | `lines[]` | 8–40 lines `{speaker, text ≤ 80 chars, en, pinyin?, tone?, pauseAfterMs? (0–1200), targets?[]}` |
-| `targets[]` | **3–8 new** expressions (full objects, §5); see the difficulty gate in §1 |
+| `targets[]` | **3–8 new** expressions (generated episodes aim for 7–8 since 2026-12-01; older episodes have 4) (full objects, §5); see the difficulty gate in §1 |
 | `reviewTargets[]` | 0–5 IDs of **old** expressions deliberately reused |
 | `mission` | `{question, questionEn, mustUse[1–3 IDs], starter, partnerRole?}` |
 | `grading` | **Filled by code (`server/grading`), never by the LLM.** `{knownCoverage, challengeShare, coverageByLevel, aboveLevel[], gradedAt}` |
@@ -116,7 +116,28 @@ The same shape is used for `data/curriculum/spoken.json` entries (minus anything
 
 Wrap every `localStorage` read/write in `try/catch`; an unreadable state starts fresh, never crashes.
 
-## 7. Data files (built by WorkBuddy, see team_plan §4)
+**Level fields (T3.1, all optional; see `docs/levels.md`):**
+```jsonc
+{
+  "episodeFeedback": { "office-01-001": { "rating": "ok", "at": "2026-12-01T10:00:00Z" } }, // easy | ok | hard
+  "placement": {
+    "takenAt": "2026-12-01T10:00:00Z",
+    "clips": [{ "level": 5, "correct": 2, "rating": "easy" }, { "level": 6, "correct": 2, "rating": "ok" }],
+    "suggested": 6,
+    "sample": "换成我的话……"          // optional spoken baseline transcript, not scored
+  },
+  "levelHistory": [{ "level": 5, "at": "2026-12-01", "reason": "placement" }], // placement | promotion | manual | stepdown
+  "settings": { "supportMode": false },
+  "levelUpSnoozeUntilEpisodes": 0     // episodes left before the level-up suggestion shows again
+}
+```
+`level` stays the single source of truth for the current level; `levelHistory` only records how it got there.
+
+## 7. Placement clips (`content/placement/hsk{5,6,7}.json`)
+
+Shape: `server/schemas/placement.v1.json`; validate with `validatePlacement`. One clip per level: 6–12 dialogue lines `{speaker, text ≤ 60, en}` and exactly 2 questions `{q, qEn, options[3–4], answer}`. Questions test implied meaning, not vocabulary.
+
+## 8. Data files (built by WorkBuddy, see team_plan §4)
 
 | File | Entry shape |
 |---|---|
