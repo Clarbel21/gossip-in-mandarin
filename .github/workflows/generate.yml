@@ -1,0 +1,75 @@
+name: generate episodes
+
+# Writes new episodes with Clarine's LLM key (stored as repo secrets, never in code),
+# commits them to main, then redeploys the website.
+# Run it from GitHub: Actions → "generate episodes" → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      series:
+        description: Which series
+        type: choice
+        options: [all, flat-01, uni-01, office-01]
+        default: all
+      count:
+        description: New episodes per series (1-3)
+        type: choice
+        options: ['1', '2', '3']
+        default: '1'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Write episodes
+        env:
+          LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          LLM_EXTRA_BODY: ${{ secrets.LLM_EXTRA_BODY }}
+          SERIES: ${{ inputs.series }}
+          COUNT: ${{ inputs.count }}
+        run: |
+          if [ -z "$LLM_API_KEY" ]; then
+            echo "::error::Add the LLM_API_KEY secret first (Settings → Secrets and variables → Actions)."
+            exit 1
+          fi
+          if [ "$SERIES" = all ]; then list="flat-01 uni-01 office-01"; else list="$SERIES"; fi
+          made=0
+          for s in $list; do
+            for i in $(seq 1 "$COUNT"); do
+              n=$(node scripts/next-episode.js "$s")
+              if [ -z "$n" ]; then echo "$s: all planned episodes exist"; break; fi
+              if node scripts/generate.js "$s" "$n"; then made=$((made+1)); else echo "::warning::$s episode $n failed, skipping"; break; fi
+            done
+          done
+          echo "made=$made" >> "$GITHUB_ENV"
+      - name: Check
+        if: env.made != '0'
+        run: npm test
+      - name: Commit and redeploy
+        if: env.made != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "episode-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/episodes
+          git commit -m "New episodes (generated with workflow run ${{ github.run_id }})"
+          git push
+          gh workflow run pages.yml --ref main
