@@ -1,3 +1,4 @@
+import { startMissionAsync, missionTurnAsync } from './missionFake'
 // Speaking-mission API — the ONE import the Mission screen uses.
 //
 // REAL backend (Codex T2.2, PR #14): `GET /api/missions/:episodeId` and
@@ -55,12 +56,17 @@ export interface MissionEpisodeContext {
   episode: EpisodeV2
 }
 
+// The GitHub Pages build has no server (VITE_STATIC=1). Missions then run on the
+// built-in practice partner: expression checks still work, replies are canned.
+const STATIC = import.meta.env.VITE_STATIC === '1'
+
 async function readError(r: Response): Promise<string> {
   const data = await r.json().catch(() => ({}))
   return (data as { error?: string }).error ?? `HTTP ${r.status}`
 }
 
 export async function startMission({ episode }: MissionEpisodeContext): Promise<MissionStart> {
+  if (STATIC) return startMissionAsync({ episode })
   const r = await fetch(`/api/missions/${encodeURIComponent(episode.id)}`)
   if (!r.ok) throw new Error(await readError(r))
   return (await r.json()) as MissionStart
@@ -71,6 +77,7 @@ export async function missionTurn(
   history: MissionHistoryItem[],
   userText: string,
 ): Promise<MissionTurn> {
+  if (STATIC) return { ...(await missionTurnAsync({ episode }, history, userText)), demo: true }
   const r = await fetch(`/api/missions/${encodeURIComponent(episode.id)}/turn`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
