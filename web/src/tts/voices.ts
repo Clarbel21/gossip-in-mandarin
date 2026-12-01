@@ -19,10 +19,19 @@ function rank(v: SpeechSynthesisVoice): number {
   return i === -1 ? 0 : ZH_VOICE_PREFS.length - i
 }
 
+// Standard mainland Mandarin only (Clarine, 2026-12-01): no Cantonese (zh-HK / yue),
+// no Taiwan accent (zh-TW), no regional dialect voices (e.g. zh-CN-liaoning).
+const NOT_MANDARIN = /hong ?kong|cantonese|粤|廣東|广东|taiwan|台灣|台湾|liaoning|shaanxi|sichuan|henan|shandong|guangxi|dialect/i
+
+export function isMandarin(v: { lang: string; name: string }): boolean {
+  const lang = v.lang.replace('_', '-')
+  if (!/^(zh-CN|zh-Hans|cmn)/i.test(lang)) return false
+  return !NOT_MANDARIN.test(v.name) && !NOT_MANDARIN.test(lang)
+}
+
 export function zhVoices(): ZhVoice[] {
   if (!('speechSynthesis' in window)) return []
-  const all = window.speechSynthesis.getVoices()
-    .filter((v) => /^zh/i.test(v.lang) || /chinese|mandarin|普通话|中文/i.test(v.name))
+  const all = window.speechSynthesis.getVoices().filter(isMandarin)
   const ranked = [...all].sort((a, b) => rank(b) - rank(a))
   return ranked.map((v) => ({ name: v.name, lang: v.lang, voice: v }))
 }
