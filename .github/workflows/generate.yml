@@ -88,6 +88,13 @@ jobs:
       - name: Check
         if: env.made != '0'
         run: npm test
+      - name: Keep a copy of the new episodes
+        if: env.made != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: episodes-${{ github.run_id }}
+          path: content/episodes
+          retention-days: 14
       - name: Commit and redeploy
         if: env.made != '0'
         env:
@@ -97,5 +104,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add content/episodes
           git commit -m "New episodes (generated with workflow run ${{ github.run_id }})"
-          git push
+          # main may have moved during the run (other merges): rebase our new files on top and retry.
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push && break
+            echo "push failed, retrying ($i)"; sleep 10
+          done
+          git fetch origin main && git diff --quiet HEAD origin/main -- content/episodes
           gh workflow run pages.yml --ref main
