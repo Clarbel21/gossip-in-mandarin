@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "诶诶，我跟你说个事儿，你别往外传啊。昨天有人在我对家公司楼下的大街上，看见阿杰了。",
-      "en": "Hey hey, let me tell you something, don't spread it around. Yesterday someone saw Ajie on the street below our rival company's building.",
+      "text": "你们猜我昨天听说什么了？有人在竞争对手公司楼下看见阿杰了。",
+      "en": "Guess what I heard yesterday? Someone saw Ajie outside a competitor's office.",
       "tone": "hook",
       "pauseAfterMs": 400
     },
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "这照片糊得跟打了马赛克似的，人家大夫怎么治病啊，脸都快认不出来了。",
-      "en": "The photo's so blurry it looks pixelated — how's the dentist supposed to treat anyone when he can barely see the face?",
+      "text": "这照片糊得跟打了马赛克似的，脸都看不清，你凭什么说是他？",
+      "en": "This photo's as blurry as if it were pixelated—you can't even see the face. How can you say it's him?",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -143,8 +143,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "来来去去都是钱的事，感情是感情，工资是工资。",
-      "en": "At the end of the day it's all about money. Feelings are feelings; salary is salary.",
+      "text": "说到底都是钱的事。感情是感情，工资是工资。",
+      "en": "In the end it's all about money. Feelings are feelings, pay is pay.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -167,8 +167,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句。别到处说风凉话，传到阿杰耳朵里，只会越描越黑。",
-      "en": "Listen to me. Don't go around making snarky comments — if it reaches Ajie, explaining will only make it worse.",
+      "text": "听姐一句，这事别到处说，传到阿杰耳朵里，只会越描越黑。",
+      "en": "Take it from me: don't spread this. If it gets back to Ajie, it'll only look worse.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -178,8 +178,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我没说风凉话！我就是……哎，那我要不要跟Kevin提一嘴？",
-      "en": "I wasn't being snarky! I just... hey, should I mention it to Kevin?",
+      "text": "我没到处说！我就是……哎，那我要不要跟Kevin提一嘴？",
+      "en": "I'm not spreading it! I just... hmm, should I mention it to Kevin?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -233,8 +233,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "……门关上了。你品，你细品。",
-      "en": "...And the door's closed. Well, chew on that. Chew on it slowly.",
+      "text": "……啧，这下有意思了。",
+      "en": "...Tsk. Now this is getting interesting.",
       "tone": "deadpan",
       "pauseAfterMs": 900
     },
@@ -369,16 +369,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9331550802139037,
-    "challengeShare": 0.0962566844919786,
+    "knownCoverage": 0.9329608938547486,
+    "challengeShare": 0.09497206703910614,
     "coverageByLevel": {
-      "1": 0.6256684491978609,
-      "2": 0.7566844919786097,
-      "3": 0.820855614973262,
-      "4": 0.8636363636363636,
-      "5": 0.9037433155080213,
-      "6": 0.9331550802139037,
-      "7": 0.9705882352941176
+      "1": 0.6229050279329609,
+      "2": 0.7597765363128491,
+      "3": 0.8240223463687151,
+      "4": 0.8631284916201117,
+      "5": 0.9050279329608939,
+      "6": 0.9329608938547486,
+      "7": 0.9748603351955307
     },
     "aboveLevel": [
       "拎",
@@ -387,6 +387,7 @@
       "发型",
       "消",
       "直达",
+      "说到底",
       "裁员",
       "传闻",
       "丢人",
@@ -396,6 +397,6 @@
       "年终",
       "哦"
     ],
-    "gradedAt": "2026-12-01T15:15:25.264Z"
+    "gradedAt": "2026-12-02T15:34:48.776Z"
   }
 }

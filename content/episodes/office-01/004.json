@@ -45,8 +45,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "不然呢？下一个是不是得配篝火和吉他，浪漫得一批。",
-      "en": "What else? Next he'll add a bonfire and a guitar. So romantic.",
+      "text": "还挺文艺。下一步是不是得配篝火和吉他？",
+      "en": "How artsy. What's next, a bonfire and a guitar?",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -158,8 +158,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "瞧把大家吓得，感想都要统一发放。",
-      "en": "Look how scared everyone is—they even get their feelings pre-issued.",
+      "text": "瞧把大家吓得，连感想都要统一口径。",
+      "en": "Look how scared everyone is—even the 'reflections' need an agreed script.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -175,8 +175,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "掩护什么，我怕的从来不是团建，是团建上那顿饭。",
-      "en": "Cover for what? I was never scared of the team-building—it's that dinner at the team-building I'm afraid of.",
+      "text": "掩护什么？难不成那顿饭上有事？",
+      "en": "A cover for what? Is something going down at that dinner?",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -196,8 +196,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "所以才不干那种事。真要裁人，领导比谁都怕下不来台。",
-      "en": "Which is why they'd never do it that way. If they really want to cut people, the bosses fear losing face more than anyone.",
+      "text": "不至于。真要裁人，领导也怕当众下不来台。",
+      "en": "Unlikely. If they're cutting people, the bosses don't want an awkward public scene either.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -213,22 +213,22 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "别吧。强制出席的话，装病是糊弄不过去的，人家迟早知道。",
-      "en": "Don't. If attendance is mandatory, faking sick won't fool anyone—they'll find out sooner or later.",
+      "text": "别吧。万一是强制出席，装病糊弄不过去的，人家迟早知道。",
+      "en": "Don't. If attendance turns out to be mandatory, faking sick won't fly—they'll find out sooner or later.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaolin",
-      "text": "强制？谁说强制的？不是，你听我说完——手机又响了！Kevin补了条留言。",
-      "en": "Mandatory? Who said mandatory? No wait, hear me out—my phone just buzzed! Kevin added a follow-up message.",
+      "text": "说曹操曹操到——手机又响了！Kevin补了条消息。",
+      "en": "Speak of the devil—my phone just buzzed! Kevin added a message.",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
     {
       "speaker": "xiaolin",
-      "text": "他写的：\"团建为强制出席，因为到时候要宣布一件事。\"就这一句。",
-      "en": "It says: \"Team-building attendance is mandatory, because something will be announced there.\" That's the whole thing.",
+      "text": "他写的：「本次团建全员参加，到时候要宣布一件事。」就这一句。",
+      "en": "He wrote: 'Everyone must attend; an announcement will be made.' That's it.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -366,16 +366,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9188640973630832,
-    "challengeShare": 0.10303030303030303,
+    "knownCoverage": 0.9088983050847458,
+    "challengeShare": 0.12184873949579832,
     "coverageByLevel": {
-      "1": 0.5699797160243407,
-      "2": 0.7099391480730223,
-      "3": 0.8194726166328601,
-      "4": 0.8661257606490872,
-      "5": 0.9046653144016227,
-      "6": 0.9188640973630832,
-      "7": 0.973630831643002
+      "1": 0.5614406779661016,
+      "2": 0.6991525423728814,
+      "3": 0.809322033898305,
+      "4": 0.8516949152542372,
+      "5": 0.8919491525423728,
+      "6": 0.9088983050847458,
+      "7": 0.9639830508474576
     },
     "aboveLevel": [
       "凝聚",
@@ -390,6 +390,7 @@
       "度假",
       "淹",
       "愣",
+      "口径",
       "放过",
       "雾",
       "掩护",
@@ -401,6 +402,6 @@
       "迟早",
       "随大溜"
     ],
-    "gradedAt": "2026-12-01T15:13:29.604Z"
+    "gradedAt": "2026-12-02T15:34:48.604Z"
   }
 }
