@@ -212,3 +212,15 @@ test('writeEpisode skips the showrunner when given an outline', async () => {
   assert.equal(systems.length, 2);
   assert.ok(!systems.some((s) => s.includes('（showrunner）')));
 });
+
+test('planFor caps bible levels at GEN_MAX_LEVEL (default 6)', () => {
+  const { planFor } = require('../server/agents/episodeWriter');
+  const s = { ...series, episodes: [{ ...series.episodes[0], n: 1, level: 7 }] };
+  assert.equal(planFor(s, 1).level, 6);
+  process.env.GEN_MAX_LEVEL = '7';
+  try {
+    assert.equal(planFor(s, 1).level, 7);
+  } finally {
+    delete process.env.GEN_MAX_LEVEL;
+  }
+});

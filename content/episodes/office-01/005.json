@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "诶诶诶，我跟你说个事儿，你别往外传啊——大群里有人骂Kevin了！",
-      "en": "Hey hey hey, I gotta tell you something, don't spread it around — someone trashed Kevin in the main group chat!",
+      "text": "出大事了！大群里有人骂Kevin了！",
+      "en": "Big news! Someone just went off at Kevin in the main group chat!",
       "tone": "hook",
       "pauseAfterMs": 400
     },
@@ -96,8 +96,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "不然呢？她天天最后一个走，被裁名单第一个有她？这操作太反常了。",
-      "en": "Or what? She's always the last to leave — she'd top the layoff list? That logic makes no sense at all.",
+      "text": "她？她天天最后一个走，裁员名单轮得到她？不太像。",
+      "en": "Her? She's always the last to leave—she'd hardly be on the layoff list. Doesn't fit.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -127,8 +127,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "他顺手来一句：周六团建，team building，大家align一下。打圆场打得挺熟练啊。",
-      "en": "He casually goes: 'Saturday team building, let's all align.' Pretty smooth move smoothing things over.",
+      "text": "他一来就硬聊周六团建，打圆场打得挺熟练啊。",
+      "en": "He walks over and goes straight to Saturday's team building—pretty practised at smoothing things over.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -137,8 +137,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "公司花大价钱聘请的总监，好容易憋出一句完整中文，还是在甩锅团建安排。",
-      "en": "The company paid a fortune to hire this director, and the one full Chinese sentence he manages is just him pushing the blame onto the team-building schedule.",
+      "text": "群里那条消息跟他没关系似的，一句「大家align一下」就想甩锅。",
+      "en": "Acts like that message has nothing to do with him—one 'let's all align' and he's passing the buck.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -171,8 +171,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句，他这话就是在打圆场加和稀泥，你俩别跟着瞎起哄了。敢情你们真觉得截图能当证据？",
-      "en": "Listen to me — what he said was just hedging, playing both sides. Stop egging this on, you two. Don't tell me you actually think a screenshot counts as evidence?",
+      "text": "听姐一句，他那是打圆场加和稀泥，你俩别跟着瞎起哄。敢情你们还想当侦探啊？",
+      "en": "Take it from me: he's smoothing it over and muddying the water. Don't join the fuss. So you two want to play detective now?",
       "tone": "annoyed",
       "pauseAfterMs": 500,
       "targets": [
@@ -358,16 +358,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.919889502762431,
-    "challengeShare": 0.1132596685082873,
+    "knownCoverage": 0.9337349397590361,
+    "challengeShare": 0.0963855421686747,
     "coverageByLevel": {
-      "1": 0.5883977900552486,
-      "2": 0.7044198895027625,
-      "3": 0.8232044198895028,
-      "4": 0.8591160220994475,
-      "5": 0.8922651933701657,
-      "6": 0.919889502762431,
-      "7": 0.9751381215469613
+      "1": 0.5963855421686747,
+      "2": 0.7228915662650602,
+      "3": 0.8283132530120482,
+      "4": 0.8674698795180723,
+      "5": 0.9096385542168675,
+      "6": 0.9337349397590361,
+      "7": 0.9849397590361446
     },
     "aboveLevel": [
       "撤",
@@ -375,16 +375,16 @@
       "憋",
       "口水",
       "传闻",
+      "裁员",
       "裁",
-      "反常",
-      "顺手",
       "罐",
       "瞎",
       "起哄",
-      "截",
+      "侦探",
       "标点",
-      "下手"
+      "下手",
+      "截"
     ],
-    "gradedAt": "2026-12-01T15:14:30.711Z"
+    "gradedAt": "2026-12-02T15:34:48.685Z"
   }
 }

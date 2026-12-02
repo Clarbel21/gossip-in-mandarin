@@ -221,15 +221,19 @@ function checkGate(level, report) {
  * episode from the running threads, at the bible's last level capped at 6 (Clarine: stay
  * between HSK 5 and 6 for now).
  */
+// Highest level new episodes are written at, whatever the bible says (Clarine 2026-12-01:
+// "between HSK 5 and 6 for now"). Raise with GEN_MAX_LEVEL=7 when she's ready.
+const maxLevel = () => Number(process.env.GEN_MAX_LEVEL || 6);
+
 function planFor(series, n) {
   const plan = series.episodes.find((e) => e.n === n);
-  if (plan) return plan;
+  if (plan) return plan.level > maxLevel() ? { ...plan, level: maxLevel() } : plan;
   const last = [...series.episodes].sort((a, b) => b.n - a.n)[0];
   if (!last || n <= last.n || n > MAX_EPISODE) return null;
   return {
     n,
     title: '',
-    level: Math.min(last.level, 6),
+    level: Math.min(last.level, maxLevel()),
     beat: '圣经里没有这一集的计划：根据 runningThreads 和上一集的结尾，自己想一个新的、可信的八卦事件，人物关系往前推一步。',
     cliffhanger: '',
     expressionIdeas: [],
@@ -276,6 +280,7 @@ async function writeEpisode({
           ? {
               title: previous.title,
               previously: previous.previously,
+              opening: previous.lines.slice(0, 2).map((l) => l.text),
               ending: previous.lines.slice(-3).map((l) => l.text),
             }
           : null,
@@ -303,6 +308,7 @@ async function writeEpisode({
         styleNotes: series.styleNotes,
         level,
         outline,
+        previousOpening: previous ? previous.lines.slice(0, 2).map((l) => l.text) : [],
         focusWords,
         focusGrammar,
         difficultyFeedback,
