@@ -10,7 +10,9 @@ Nothing to install. It updates by itself after every merge. On the website the s
 
 ## Get new episodes (no laptop needed)
 
-GitHub → **Actions** tab → **generate episodes** (left list) → **Run workflow** → pick a series and how many → **Run workflow**.
+**Automatic:** every night at 02:17 (China time) GitHub writes 5 new episodes, spread over the series (the ones with fewest episodes first), and updates the website.
+
+**By hand, any time:** GitHub → **Actions** tab → **generate episodes** (left list) → **Run workflow** → pick a series and how many → **Run workflow**.
 
 It writes the next episode(s) with the LLM key stored in the repo secret `API_KEY` (Zhipu `glm-5.3-flash` by default; optional secrets `LLM_PROVIDER`, `LLM_MODEL`, `LLM_EXTRA_BODY` override that), checks difficulty and format, commits, and redeploys the website (~10 min). It uses at most 5 GLM requests per episode and stops the whole run as soon as GLM reports the quota is used up. Nothing calls GLM automatically: only this button, and the local server when you use it.
 

@@ -2,8 +2,11 @@ name: generate episodes
 
 # Writes new episodes with Clarine's LLM key (stored as repo secrets, never in code),
 # commits them to main, then redeploys the website.
-# Run it from GitHub: Actions → "generate episodes" → Run workflow.
+# Runs by itself every night (5 episodes, spread over the series), or by hand:
+# Actions → "generate episodes" → Run workflow.
 on:
+  schedule:
+    - cron: '17 18 * * *' # 02:17 Asia/Shanghai
   workflow_dispatch:
     inputs:
       series:
@@ -14,7 +17,7 @@ on:
       count:
         description: New episodes per series
         type: choice
-        options: ['1', '2', '3', '5', '10']
+        options: ['1', '2', '3', '5']
         default: '1'
 
 permissions:
@@ -43,8 +46,9 @@ jobs:
           LLM_PROVIDER: ${{ secrets.LLM_PROVIDER || 'zhipu' }}
           LLM_MODEL: ${{ secrets.LLM_MODEL || 'glm-5.3-flash' }}
           LLM_EXTRA_BODY: ${{ secrets.LLM_EXTRA_BODY || '{"thinking":{"type":"disabled"}}' }}
-          SERIES: ${{ inputs.series }}
-          COUNT: ${{ inputs.count }}
+          SERIES: ${{ inputs.series || 'all' }}
+          COUNT: ${{ inputs.count || '1' }}
+          NIGHTLY: ${{ github.event_name == 'schedule' && '5' || '' }}
         run: |
           # Accept a secret that holds just the key, or several .env lines (LLM_API_KEY=...).
           raw="$LLM_API_KEY"
@@ -58,26 +62,40 @@ jobs:
             exit 1
           fi
           if [ "$SERIES" = all ]; then list="flat-01 uni-01 office-01"; else list="$SERIES"; fi
-          # Budget: at most 5 GLM calls per requested episode, and stop everything on a quota error.
-          export LLM_DAILY_LIMIT=$(( $(echo $list | wc -w) * COUNT * 5 ))
+          # The plan: one entry per episode to write.
+          jobs=""
+          if [ -n "$NIGHTLY" ]; then
+            # Nightly: $NIGHTLY episodes, round-robin, series with the fewest episodes first.
+            order=$(for s in $list; do echo "$(ls content/episodes/$s 2>/dev/null | wc -l) $s"; done | sort -n | awk '{print $2}')
+            while [ $(echo $jobs | wc -w) -lt "$NIGHTLY" ]; do
+              for s in $order; do [ $(echo $jobs | wc -w) -lt "$NIGHTLY" ] && jobs="$jobs $s"; done
+            done
+          else
+            for s in $list; do for i in $(seq 1 "$COUNT"); do jobs="$jobs $s"; done; done
+          fi
+          echo "Plan:$jobs"
+          # Budget: at most 5 GLM calls per planned episode, and stop everything on a quota error.
+          export LLM_DAILY_LIMIT=$(( $(echo $jobs | wc -w) * 5 ))
           export LLM_USAGE_FILE="$RUNNER_TEMP/llm-usage.json"
           echo "GLM call budget for this run: $LLM_DAILY_LIMIT"
           quota=0
           made=0
-          for s in $list; do
-            for i in $(seq 1 "$COUNT"); do
-              n=$(node scripts/next-episode.js "$s")
-              if [ -z "$n" ]; then echo "$s: all planned episodes exist"; break; fi
-              if node scripts/generate.js "$s" "$n" 2>&1 | tee "$RUNNER_TEMP/out.txt"; test "${PIPESTATUS[0]}" = 0; then
-                made=$((made+1))
-              else
-                failed=1
-                echo "::warning::$s episode $n failed, skipping"
-                if grep -qE 'HTTP 429|daily AI limit|quota' "$RUNNER_TEMP/out.txt"; then quota=1; fi
+          skip=" "
+          for s in $jobs; do
+            case "$skip" in *" $s "*) continue ;; esac
+            n=$(node scripts/next-episode.js "$s")
+            if [ -z "$n" ]; then echo "$s: all episodes exist"; skip="$skip$s "; continue; fi
+            if node scripts/generate.js "$s" "$n" 2>&1 | tee "$RUNNER_TEMP/out.txt"; test "${PIPESTATUS[0]}" = 0; then
+              made=$((made+1))
+            else
+              failed=1
+              skip="$skip$s "
+              echo "::warning::$s episode $n failed, skipping the rest of $s this run"
+              if grep -qE 'HTTP 429|daily AI limit|quota' "$RUNNER_TEMP/out.txt"; then
+                echo "::error::GLM usage limit reached; stopping. Try again after it resets."
                 break
               fi
-            done
-            if [ "$quota" = 1 ]; then echo "::error::GLM usage limit reached; stopping. Try again after it resets."; break; fi
+            fi
           done
           echo "made=$made" >> "$GITHUB_ENV"
           node scripts/coverage.js >> "$GITHUB_STEP_SUMMARY" || true
