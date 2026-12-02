@@ -120,6 +120,10 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
     window.speechSynthesis.speak(u)
   }
 
+  const NO_RESULT_HINT = isChromeNotEdge()
+    ? '语音识别没反应：Chrome 的语音识别要连 Google，你的网络可能连不上。用 Microsoft Edge 打开这个网站再试，或者直接打字。'
+    : '语音识别没反应，可能是网络连不上识别服务。先直接打字吧。'
+
   function toggleMic() {
     setMicError('')
     if (listening) { recRef.current?.stop(); return }
@@ -131,8 +135,17 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
     }
     recRef.current = rec
     finalRef.current = ''
+    let heard = false
+    // Chrome's speech recognition runs on Google's servers; on a network that blocks Google it
+    // "listens" forever and returns nothing, often without any error. Say so after a few seconds.
+    const watchdog = window.setTimeout(() => {
+      if (!heard) setMicError(NO_RESULT_HINT)
+    }, 7000)
     rec.onstart = () => { setListening(true); setSttSupported(true) }
     rec.onresult = (ev) => {
+      heard = true
+      window.clearTimeout(watchdog)
+      setMicError('')
       let interim = ''
       for (let i = ev.resultIndex; i < ev.results.length; i++) {
         const r = ev.results[i]
@@ -144,8 +157,11 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
     rec.onerror = (ev) => {
       if (ev.error === 'not-allowed') setMicError('麦克风权限被拒了 — 在浏览器地址栏允许后重试。')
       else if (ev.error === 'no-speech') setMicError('没听到声音，再按一次试试。')
+      else if (ev.error === 'network' || ev.error === 'service-not-allowed') setMicError(NO_RESULT_HINT)
+      else if (ev.error === 'audio-capture') setMicError('找不到麦克风，检查一下耳机或电脑的麦克风设置。')
     }
     rec.onend = () => {
+      window.clearTimeout(watchdog)
       setListening(false)
       const said = finalRef.current.trim()
       if (said) send(said) // speaking finishes → auto-send, like talking to a friend
@@ -313,3 +329,8 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
 }
 
 export { markUsedInSpeech }
+
+function isChromeNotEdge() {
+  const ua = navigator.userAgent
+  return /Chrome\//.test(ua) && !/Edg\//.test(ua)
+}
