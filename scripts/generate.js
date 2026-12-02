@@ -29,7 +29,11 @@ async function generateEpisode(options, { writer = writeEpisode, checkTargets } 
     outline = result.outline;
     const validation = validateEpisode(result.episode);
     if (!validation.ok) {
-      throw new Error(`Episode failed validation: ${validation.errors.join('; ')}`);
+      const errors = validation.errors.join('; ');
+      if (attempt === MAX_ATTEMPTS) throw new Error(`Episode failed validation: ${errors}`);
+      // Usually the model left something out (mission, targets): try once more with the reason.
+      difficultyFeedback = `上一稿不完整，请补齐：${errors}`;
+      continue;
     }
     if (result.gate.ok === true) {
       difficultyFeedback = checkTargets?.(result.episode);

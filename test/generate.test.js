@@ -33,14 +33,15 @@ test('fails after two rejected drafts and reports the last gate reason', async (
   assert.equal(calls, 2);
 });
 
-test('rejects invalid and ungraded output without retrying', async () => {
-  let calls = 0;
-  const invalid = async () => {
-    calls++;
+test('retries an incomplete draft once with the errors, then gives up; ungraded output fails at once', async () => {
+  const feedback = [];
+  const invalid = async ({ difficultyFeedback }) => {
+    feedback.push(difficultyFeedback);
     return { episode: { ...episode, lines: [] }, gate: { ok: true } };
   };
   await assert.rejects(generateEpisode({}, { writer: invalid }), /failed validation/);
-  assert.equal(calls, 1);
+  assert.equal(feedback.length, 2);
+  assert.match(feedback[1], /上一稿不完整/);
   await assert.rejects(
     generateEpisode({}, { writer: async () => ({ episode, gate: checkGate(5, {}) }) }),
     /difficulty was not checked/,

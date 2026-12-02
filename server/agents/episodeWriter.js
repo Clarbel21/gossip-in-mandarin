@@ -124,7 +124,8 @@ function assembleEpisode({ series, n, level, draft, review = [], spoken = [] }) 
   const targets = (Array.isArray(draft.targets) ? draft.targets : [])
     .filter((t) => t && str(t.term))
     .map((t) => normalizeTarget(t, spokenByTerm))
-    .filter((t) => lines.some((l) => usesTerm(l.text, t.term)));
+    .filter((t) => lines.some((l) => usesTerm(l.text, t.term)))
+    .slice(0, 8); // cap before tagging lines, so no line points at a dropped target
 
   // Review expressions count only if they really appear in a line.
   const reviewTerms = new Map(review.map((r) => [r.id, r.term]));
@@ -170,7 +171,7 @@ function assembleEpisode({ series, n, level, draft, review = [], spoken = [] }) 
     previously: n === 1 ? '' : str(draft.previously),
     cast,
     lines,
-    targets: targets.slice(0, 8),
+    targets,
     reviewTargets: reviewTargets.slice(0, 5),
     mission: {
       question: str(m.question),
