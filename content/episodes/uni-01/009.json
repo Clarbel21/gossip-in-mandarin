@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-009",
+  "seriesId": "uni-01",
+  "episode": 9,
+  "level": 5,
+  "title": "电锅差点被端",
+  "teaser": "陈老师突击检查，老王的电锅差点在柜子里被抓个正着！",
+  "teaserEn": "A surprise dorm inspection — Laowang's secret hot pot cooker almost gets caught red-handed!",
+  "previously": "上集停电夜聊，婷婷决定亲自去找老师问奖学金的事，还约了大刘当面谈，阿凯还差点说漏嘴——表白墙那条帖子好像是他自己写的。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说个事儿，陈老师带学生会突击查宿舍，五分钟后就到咱楼下了！",
+      "en": "Guys, listen up — Teacher Chen's bringing the student council for a surprise dorm inspection, they'll be downstairs in five minutes!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "完了完了，我柜子里还藏着电锅呢，这要是被抓个正着就真完了！",
+      "en": "This is bad, my hot pot cooker is still hidden in the cabinet — if she catches us red-handed, we're done for!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhua-ge-zheng-zhao"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。陈老师是刚博士毕业留校的，人其实挺温和的。",
+      "en": "Calm down. Teacher Chen just finished her PhD and stayed on to teach — she's actually pretty mild.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "就是随着期末越来越近，查得比以前严多了。现在跑也来不及了，赶紧把违规的收起来。",
+      "en": "It's just that with finals getting closer, she's checking way more strictly than before. There's no time to bail now — hide the banned stuff, quick.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "等会儿……我柜子里好像也有个电锅，还有一堆漫画，本来想转让来着。",
+      "en": "Wait a sec... I think I've got a cooker in my cabinet too, plus a pile of manga. I was planning to sell them off.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，说句不好听的，就你柜子里那堆东西，够咱们全宿舍被通报了。",
+      "en": "Oh man, honestly speaking, the stuff in your cabinet alone is enough to get the whole dorm reported.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-ju-bu-hao-ting-de"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "那倒不至于，先收起来再说。",
+      "en": "It's not quite that serious. Just hide everything first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:na-dao-bu-zhi-yu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "脚步声！来了来了，我先暂停我这局游戏啊！",
+      "en": "Footsteps! They're here, they're here — pausing my game right now!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "漫画全塞床底下……好，搞定，无所谓啦。",
+      "en": "Manga all stuffed under the bed... done. No biggie.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "淡定，我继续看书就行，你们俩动作麻利点。",
+      "en": "Stay calm, I'll just keep reading. You two, move faster.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "电锅塞柜子里……柜子里还搁了俩吉祥挂件，说不定能挡一挡！",
+      "en": "Cooker goes in the cabinet... I've got two lucky charms in there, maybe they'll ward her off!",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "我给你泼冷水啊：挂件挡不住老师，只能挡住你自己的心虚。",
+      "en": "Let me pour cold water on that: lucky charms can't stop a teacher, they only cover up your own guilt.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:po-leng-shui"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "脚步声在门口暂停了一下……她进来了，完了完了。",
+      "en": "The footsteps paused at the door... she's coming in. We're doomed.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "别说话，她来了……哎呀，一脸严肃，开始挨个挑毛病了：这也不行，那也不行。",
+      "en": "Quiet, she's here... ugh, stone-faced, and she's already going down the list picking at everything: this is wrong, that's wrong.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-mao-bing"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "她还半开玩笑说，别把宿舍当成养老院啊——气氛一下紧张到极点。",
+      "en": "Then she half-joked, 'Don't treat the dorm like a retirement home' — and the tension shot through the roof.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "你们看见没，她一步一步往柜子那边走……",
+      "en": "Did you see that? She's walking toward the cabinet, one step at a time...",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "打开了。看了一眼电锅，停了整整两秒。",
+      "en": "She opened it. Glanced at the cooker. Paused for a full two seconds.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tingting",
+      "text": "然后就说了四个字：下不为例。转身走了。",
+      "en": "Then just four words: 'Don't let it happen again.' And she walked out.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xia-bu-wei-li"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我直接瘫椅子上了……这就是睁一只眼闭一只眼，给咱们面子啊！",
+      "en": "I just collapsed into my chair... She totally turned a blind eye — she was giving us face!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zheng-yi-zhi-yan-bi-yi-zhi-yan"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，肯定是看在我篮球队的份上，她场场都来看。",
+      "en": "Hilarious — she definitely went easy because of the basketball team. She comes to every game.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "哎你别说，刚才多亏阿凯手快，漫画塞得一点没露。",
+      "en": "Actually, you know what — thanks to Akai's quick hands just now, none of the manga showed at all.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-bie-shuo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "不敢当不敢当，主要是锅藏得好，藏的位置有讲究。",
+      "en": "Oh please, don't mention it — the real credit goes to whoever hid that cooker. Placement matters.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "我倒觉得，她早就知道这锅在谁的柜子里。",
+      "en": "I actually think she already knew whose cabinet that cooker was in.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "真的假的？那她干嘛还查一遍，直接说不行吗？",
+      "en": "Seriously? Then why did she even inspect it — couldn't she just tell us upfront?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "说不定就是故意来一趟，就是要让你们自己长记性，这比批评管用。",
+      "en": "Maybe she came on purpose precisely so you'd learn the lesson yourselves — that works better than scolding.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "所以问题来了：换成是你，被老师这么放一马，下次还敢偷偷用吗？",
+      "en": "So here's the question: if you were let off the hook like that, would you dare sneak it out again next time?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhua-ge-zheng-zhao",
+      "term": "抓个正着",
+      "pinyin": "zhuā ge zhèngzháo",
+      "meaningEn": "to catch someone red-handed",
+      "register": "spoken",
+      "example": "他翘课去网吧，结果被班主任抓个正着。",
+      "exampleEn": "He skipped class to go to the internet café and got caught red-handed by the homeroom teacher.",
+      "meaningZh": "当场抓住做坏事的人",
+      "usageNote": "Very common in daily speech, mildly negative for the person caught but not rude. Used when someone is caught in the act.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-ju-bu-hao-ting-de",
+      "term": "说句不好听的",
+      "pinyin": "shuō jù bù hǎotīng de",
+      "meaningEn": "to put it bluntly / to be frank (before saying something unpleasant)",
+      "register": "spoken",
+      "example": "说句不好听的，你这么熬夜，身体迟早垮。",
+      "exampleEn": "To put it bluntly, if you keep staying up like this, your health will break down sooner or later.",
+      "meaningZh": "说直话之前先打个招呼，缓和语气",
+      "usageNote": "A softener before honest or harsh words. Polite and common; shows you know it might sting.",
+      "level": 5
+    },
+    {
+      "id": "expr:tiao-mao-bing",
+      "term": "挑毛病",
+      "pinyin": "tiāo máobing",
+      "meaningEn": "to nitpick; to find fault",
+      "register": "spoken",
+      "example": "我做的方案被领导挑了一晚上毛病。",
+      "exampleEn": "My boss nitpicked my proposal for a whole evening.",
+      "meaningZh": "专门找出缺点、问题来批评",
+      "usageNote": "Neutral to slightly negative. Often used about picky bosses, parents, or teachers.",
+      "level": 5
+    },
+    {
+      "id": "expr:xia-bu-wei-li",
+      "term": "下不为例",
+      "pinyin": "xià bù wéi lì",
+      "meaningEn": "this is the last time; don't let it happen again",
+      "register": "neutral",
+      "example": "这次迟到我就不扣你分了，下不为例。",
+      "exampleEn": "I won't dock points for being late this time, but don't let it happen again.",
+      "meaningZh": "这次算了，下次不能再这样",
+      "usageNote": "Said by someone in authority letting a small offense slide once. Stern but forgiving tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zheng-yi-zhi-yan-bi-yi-zhi-yan",
+      "term": "睁一只眼闭一只眼",
+      "pinyin": "zhēng yī zhī yǎn bì yī zhī yǎn",
+      "meaningEn": "to turn a blind eye; pretend not to see",
+      "register": "spoken",
+      "example": "宿舍养猫违反规定，但宿管阿姨一直睁一只眼闭一只眼。",
+      "exampleEn": "Keeping a cat in the dorm breaks the rules, but the dorm supervisor has always turned a blind eye.",
+      "meaningZh": "看见了但装作没看见，不追究",
+      "usageNote": "Very common idiom for tolerated rule-breaking. Neutral tone, no offense meant.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:po-leng-shui",
+    "expr:na-dao-bu-zhi-yu",
+    "expr:ni-bie-shuo"
+  ],
+  "mission": {
+    "question": "陈老师明明看见了电锅却只说'下不为例'，你觉得她是真的心软给面子，还是早就知道、故意放我们一马？要是你，下次还会偷偷用吗？",
+    "questionEn": "Teacher Chen clearly saw the cooker but only said 'don't let it happen again' — is she genuinely being soft and saving face, or did she already know and chose to let it slide? Would you secretly do it again?",
+    "mustUse": [
+      "expr:zheng-yi-zhi-yan-bi-yi-zhi-yan",
+      "expr:xia-bu-wei-li"
+    ],
+    "starter": "我觉得她是……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:44:34.626Z",
+  "focus": {
+    "words": [
+      "博士",
+      "暂停",
+      "漫画",
+      "温和",
+      "随着",
+      "转让",
+      "养老",
+      "吉祥"
+    ],
+    "grammar": [
+      "g5-conger",
+      "g5-bugandang"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9164556962025316,
+    "challengeShare": 0.09343434343434344,
+    "coverageByLevel": {
+      "1": 0.5265822784810127,
+      "2": 0.6784810126582278,
+      "3": 0.7493670886075949,
+      "4": 0.7924050632911392,
+      "5": 0.9164556962025316,
+      "6": 0.959493670886076,
+      "7": 0.9924050632911392
+    },
+    "aboveLevel": [
+      "突击",
+      "藏",
+      "通报",
+      "再说",
+      "塞",
+      "啦",
+      "麻",
+      "利",
+      "搁",
+      "吉祥",
+      "虚",
+      "哎呀",
+      "挨",
+      "当成",
+      "养老院",
+      "气氛",
+      "一眼",
+      "瘫",
+      "哎",
+      "多亏",
+      "露",
+      "嘛",
+      "趟",
+      "记性",
+      "管用",
+      "换成"
+    ],
+    "gradedAt": "2026-12-03T06:44:34.636Z"
+  }
+}
