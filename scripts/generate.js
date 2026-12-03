@@ -5,7 +5,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const config = require('../server/config');
 const { writeEpisode, planFor } = require('../server/agents/episodeWriter');
-const { buildCoverage, pickFocus, formatReport, loadVocab, loadGrammar } = require('../server/coverage');
+const { buildCoverage, pickFocus, focusLevel, formatReport, loadVocab, loadGrammar } = require('../server/coverage');
 const { validateEpisode, validateSeries } = require('../server/schemas/validate');
 const { loadGrader } = require('../server/grading');
 const {
@@ -74,10 +74,14 @@ async function main([seriesId, nArg, ...extra]) {
   const allEpisodes = await listEpisodes();
   const coverage = buildCoverage({ episodes: allEpisodes, vocab: loadVocab(), grammar: loadGrammar() });
   console.log(`Coverage before:\n${formatReport(coverage)}`);
-  const focus = pickFocus(coverage, { level: plan.level, seed: `${seriesId}-${n}` });
+  // The story's difficulty follows the coverage phase: HSK 5 until it's mostly covered, then 6.
+  const level = Math.min(focusLevel(coverage), Number(process.env.GEN_MAX_LEVEL || 6));
+  console.log(`Writing at HSK ${level} (focus on HSK ${level} words and grammar)`);
+  const focus = pickFocus(coverage, { level, seed: `${seriesId}-${n}` });
   const episode = await generateEpisode({
     series,
     n,
+    level,
     focus,
     previous,
     review: [...review.values()].slice(-5),
