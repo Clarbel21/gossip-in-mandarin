@@ -37,7 +37,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
+      # Latest main, not the commit the run was queued on: a queued run must see the
+      # episodes the run before it just added, or it rewrites the same numbers.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -137,9 +141,14 @@ jobs:
           git add content/episodes
           git commit -m "New episodes (generated with workflow run ${{ github.run_id }})"
           # main may have moved during the run (other merges): rebase our new files on top and retry.
+          pushed=0
           for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push && break
+            if git pull --rebase origin main && git push; then pushed=1; break; fi
+            git rebase --abort 2>/dev/null || true
             echo "push failed, retrying ($i)"; sleep 10
           done
-          git fetch origin main && git diff --quiet HEAD origin/main -- content/episodes
+          if [ "$pushed" != 1 ]; then
+            echo "::error::Could not save the new episodes (conflict with main). They are in this run's artifact."
+            exit 1
+          fi
           gh workflow run pages.yml --ref main
