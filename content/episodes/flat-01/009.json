@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-009",
+  "seriesId": "flat-01",
+  "episode": 9,
+  "level": 5,
+  "title": "大雨要走了？",
+  "teaser": "小周无意中发现，大雨偷偷接了老家公司的电话，事情没那么简单。",
+  "teaserEn": "Xiaozhou accidentally overhears Dayu taking a call from back home — and it turns out she's been keeping a big secret.",
+  "previously": "上集小周的猫被张叔当场看见，酸奶原来一直是阿豪喝的，三人正愁房子到底搬还是不搬。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……下午我在家办公，听见大雨在阳台打电话，语气跟平时完全不一样，我就偷偷缩回房间了。",
+      "en": "Um… this afternoon I was working from home and heard Dayu on the balcony on a call — her tone was totally different, so I quietly snuck back into my room.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "真的假的？她平时接电话嗓门那么大，还有什么好藏的？",
+      "en": "Really? She's usually so loud on the phone — what would she have to hide?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我好像听到'集团''职位'什么的，可能是我听错了，你们别说是我说的哈……我差点儿说漏嘴。",
+      "en": "I think I heard 'the group' and 'position' or something — maybe I misheard. Don't tell her it was me… I almost let it slip.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-lou-zui"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "干嘛呢？俩人盯着我看什么，我脸上有字啊？",
+      "en": "What's going on? Why are you both staring at me — is something written on my face?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "没事没事，我就随口一说，你最近……气色挺好的嘛。",
+      "en": "Nothing, nothing, just saying — you've been looking… pretty good lately.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "行了行了，是不是小周跟你们说什么了？就是老家同学随便聊聊，用不着大惊小怪。",
+      "en": "Alright, alright — did Xiaozhou tell you something? It was just an old classmate from home chatting. No need to make a big deal.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "哦——这么一说，你最近老躲阳台接电话，都是在跟同学聊天哈？",
+      "en": "Oh—so that explains it. You've been hiding on the balcony taking calls lately, all just chatting with classmates?",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhe-me-yi-shuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "……行行行，我还嘴硬什么呀。不瞒你说，老家的一个集团想让我回去带团队。",
+      "en": "…Fine, fine, no point keeping up the act. I'll be honest with you: a group company back home wants me to come back and lead a team.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bu-man-ni-shuo",
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "带团队？哇。谈多久了？",
+      "en": "Leading a team? Whoa. How long have they been talking to you?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "一个多月了。长话短说，待遇不差，还能陪爸妈，我那一身销售的本事在那边正好用得上。",
+      "en": "Over a month now. Long story short: the pay's decent, I'd be near my parents, and my sales skills would be put to good use there.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chang-hua-duan-shuo"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "没别的意思哈，我就是觉得……你走了，这屋子会安静很多。",
+      "en": "No offense, but… if you left, this apartment would be a lot quieter.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？你这是舍不得我，还是嫌我吵？",
+      "en": "Do you even need to ask? Do you miss me or are you just annoyed by me?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我可是很欣赏你的直来直去的好嘛……就是嘴上有点跟不上你的节奏。",
+      "en": "I actually really appreciate how direct you are… my mouth just can't keep up with your pace.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "你们俩一个直说一个绕弯，我是真有点哭笑不得。那个……我的意思是，都行都行。",
+      "en": "One of you is direct, one beats around the bush — I honestly don't know whether to laugh or cry. I mean… whatever works.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周，你别打岔。你觉得我该走吗？",
+      "en": "Xiaozhou, stop dodging. Do you think I should go?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "有一说一，谁都有权利选自己的生活，我们不能光在这儿说风凉话。",
+      "en": "Honestly, everyone has the right to choose their own life — we shouldn't just make snarky comments from the sidelines.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:you-yi-shuo-yi",
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "哟，小周你可算是说了句人话，比你们物业贴的温馨提示有力多了。",
+      "en": "Well, Xiaozhou, you finally said something decent — way more forceful than those polite notices the property office puts up.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "敢情你刚才铺垫半天，就等着夸他这一句呢？",
+      "en": "So all that build-up was just so you could compliment him with that one line?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "他们的职能就是收钱，收完钱连楼道的灯都不修。",
+      "en": "Their only function is collecting fees — after that they won't even fix the hallway lights.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "哎哎，别扯远了。晴姐问你正事呢，你到底去不去？",
+      "en": "Hey hey, let's not get sidetracked. Aqing asked you a real question: are you going or not?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "说实话我也在纠结。合同都寄过来了，就差签名……",
+      "en": "Honestly, I'm still torn. They've already sent the contract — all that's missing is my signature…",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "那还纠结什么呀，合同都到家门口了嘛。",
+      "en": "Then what's there to hesitate about? The contract's already at your door.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "没准儿……下个月我就不在这儿了。",
+      "en": "Who knows… maybe I won't be here next month.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:mei-zhunr"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等，那我跟张叔道歉的事儿，是不是……算了，先说重要的。",
+      "en": "Wait — then what about me apologizing to Uncle Zhang, does that even… never mind, more important things first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎，你要真走，房租少一个人摊，我钱包得哭。这句话我可没别的意思哈。",
+      "en": "Hey, if you really go, I'd be splitting rent one person short — my wallet would cry. No offense meant, really.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "听明白了没？我现在还没签，一切没准儿。你们先说说，换你们怎么选？",
+      "en": "Got it? I haven't signed yet — anything could happen. So tell me first: if it were you, what would you pick?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:mei-zhunr"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bu-man-ni-shuo",
+      "term": "不瞒你说",
+      "pinyin": "bù mán nǐ shuō",
+      "meaningEn": "to be honest with you; I won't hide it from you",
+      "register": "spoken",
+      "example": "不瞒你说，这份工作我其实已经提离职了。",
+      "exampleEn": "To be honest with you, I've actually already handed in my notice at this job.",
+      "meaningZh": "坦白地告诉对方，引出实话",
+      "usageNote": "Opening a confession; signals you're about to reveal something you kept quiet. Friendly, slightly serious tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-lou-zui",
+      "term": "说漏嘴",
+      "pinyin": "shuō lòu zuǐ",
+      "meaningEn": "to accidentally reveal a secret",
+      "register": "spoken",
+      "example": "他一激动把生日惊喜说漏嘴了，白准备了一个星期。",
+      "exampleEn": "He got excited and let the birthday surprise slip — a whole week of prep wasted.",
+      "meaningZh": "不小心把不该说的秘密说了出来",
+      "usageNote": "Used for accidental slips, not intentional revealing. Neutral, common in everyday gossip.",
+      "level": 5
+    },
+    {
+      "id": "expr:chang-hua-duan-shuo",
+      "term": "长话短说",
+      "pinyin": "cháng huà duǎn shuō",
+      "meaningEn": "to make a long story short",
+      "register": "spoken",
+      "example": "长话短说，我面试过了，下个月入职。",
+      "exampleEn": "Long story short — I passed the interview and start next month.",
+      "meaningZh": "把复杂的事简单扼要地说",
+      "usageNote": "Used before summarizing something long. Neutral, keeps conversation moving.",
+      "level": 5
+    },
+    {
+      "id": "expr:zui-ying",
+      "term": "嘴硬",
+      "pinyin": "zuǐ yìng",
+      "meaningEn": "to refuse to admit something even though it's obvious",
+      "register": "spoken",
+      "example": "她明明喜欢那家店，还嘴硬说只是顺路。",
+      "exampleEn": "She clearly loves that shop, but keeps insisting she was just passing by.",
+      "meaningZh": "心里知道但不肯承认，嘴上不认账",
+      "usageNote": "Teasing someone who won't admit the truth. Not rude, but a bit pointed — often said with a smile.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-me-yi-shuo",
+      "term": "这么一说",
+      "pinyin": "zhè me yī shuō",
+      "meaningEn": "now that you mention it; so that explains it",
+      "register": "spoken",
+      "example": "这么一说，他昨天请假肯定是为了这事。",
+      "exampleEn": "Now that you mention it, he must have taken yesterday off for this.",
+      "meaningZh": "听你这么讲，我才明白过来",
+      "usageNote": "Connects new info to a realization. Very common in conversation, neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-zhunr",
+      "term": "没准儿",
+      "pinyin": "méi zhǔnr",
+      "meaningEn": "maybe; it's quite possible; who knows",
+      "register": "spoken",
+      "example": "你等十分钟再去，没准儿他已经出门了。",
+      "exampleEn": "Wait ten minutes before going — he might have already left by then.",
+      "meaningZh": "有可能，说不定",
+      "usageNote": "Casual way to say something is possible but uncertain. Very colloquial, friendly.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-yi-shuo-yi",
+      "term": "有一说一",
+      "pinyin": "yǒu yī shuō yī",
+      "meaningEn": "to be honest; to speak frankly / stick to the facts",
+      "register": "slang",
+      "example": "有一说一，这家店的装修一般，但菜是真好吃。",
+      "exampleEn": "Honestly, the décor here is mediocre, but the food is genuinely great.",
+      "meaningZh": "实事求是地讲，不夸张不偏袒",
+      "usageNote": "Popular internet-flavored phrase to preface an honest opinion. Casual, sounds fair-minded.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:gan-qing",
+    "expr:shuo-feng-liang-hua"
+  ],
+  "mission": {
+    "question": "如果是你，回老家陪爸妈但工资低一点，还是留在大城市拼？你会怎么选？",
+    "questionEn": "If it were you — go home to be with your parents for a bit less money, or stay in the big city to hustle? What would you pick?",
+    "mustUse": [
+      "expr:you-yi-shuo-yi",
+      "expr:zhe-me-yi-shuo"
+    ],
+    "starter": "有一说一，我会……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:41:40.461Z",
+  "focus": {
+    "words": [
+      "有力",
+      "差点儿",
+      "签名",
+      "欣赏",
+      "职能",
+      "一身",
+      "集团",
+      "物业"
+    ],
+    "grammar": [
+      "g5-manner-adverbs",
+      "g5-yong-bu-zhao"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8988505747126436,
+    "challengeShare": 0.10550458715596331,
+    "coverageByLevel": {
+      "1": 0.6505747126436782,
+      "2": 0.7540229885057471,
+      "3": 0.8,
+      "4": 0.8436781609195402,
+      "5": 0.8988505747126436,
+      "6": 0.9448275862068966,
+      "7": 0.9862068965517241
+    },
+    "aboveLevel": [
+      "办公",
+      "语气",
+      "缩",
+      "藏",
+      "别说",
+      "嘛",
+      "盯",
+      "气色",
+      "聊",
+      "大惊小怪",
+      "哦",
+      "团队",
+      "哇",
+      "嫌",
+      "跟不上",
+      "节奏",
+      "哭笑不得",
+      "打岔",
+      "算是",
+      "温馨",
+      "铺",
+      "垫",
+      "夸",
+      "楼道",
+      "哎",
+      "扯",
+      "说实话",
+      "道歉",
+      "算了",
+      "摊"
+    ],
+    "gradedAt": "2026-12-03T11:41:40.472Z"
+  }
+}

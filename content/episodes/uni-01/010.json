@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-010",
+  "seriesId": "uni-01",
+  "episode": 10,
+  "level": 5,
+  "title": "毕业旅行带上谁",
+  "teaser": "学期结束，302终于商量暑假去哪玩，阿凯却突然举手说要带一个人……",
+  "teaserEn": "Semester's over and 302 finally plans a summer trip—until Akai raises his hand and says he wants to bring someone.",
+  "previously": "上集陈老师突击查宿舍放了大刘一马，婷婷决定亲自去问奖学金的事，阿凯还差点说漏嘴——表白墙那条帖子好像是他写的。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，好消息！最后一门考完了！咱302各回各家之前，是不是得搞一次毕业旅行？",
+      "en": "Guys, great news! Last exam's done! Before we all head back home, shouldn't 302 do one graduation trip?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。预算、天数、路线，一二三，都得先算清楚。",
+      "en": "Hold on. Budget, days, route—one, two, three, we need to figure it all out first.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "你这人太扫兴了，我这个人是说走就走的那种！",
+      "en": "You're such a buzzkill. Me, I'm the kind of guy who just packs up and goes!",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "我攻略都做好了，路线、时间全排好了，问题不大。问题是，钱谁来管？",
+      "en": "I already made the whole plan—routes, timing, all set, no big deal. The question is, who handles the money?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wen-ti-shi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "那必须你管啊，你靠谱。我管钱的话，咱们第一天就得破产。",
+      "en": "You've got to handle it, you're reliable. If I managed the money we'd be broke on day one.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，去哪儿都行，除了爬山都行。",
+      "en": "Don't care, anywhere's fine—except mountain climbing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "怎么，山惹你了？",
+      "en": "What, did a mountain hurt your feelings or something?",
+      "tone": "teasing",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "akai",
+      "text": "爬山多累啊。虽然我在篮球队练出了体力，但那种雄伟的山，看看照片就行了。",
+      "en": "Climbing is exhausting. Sure I built up stamina on the basketball team, but majestic mountains are best admired in photos.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "谁信啊，你天天翘课，体力是躺在宿舍练出来的？",
+      "en": "Who'd believe that? You skip class every day—did you build stamina lying in the dorm?",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shui-xin-a"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死。诶，那啥……能不能带一个人？",
+      "en": "Hilarious. Uh, so... could we bring one more person?",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "什么人？不会是隔壁班的小雨吧？！",
+      "en": "Who? Don't tell me it's Xiaoyu from the other class!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "别瞎说！我……诶，今天食堂吃啥？",
+      "en": "Don't be ridiculous! I... uh, what's for dinner at the canteen today?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "别转移话题，快说！",
+      "en": "Don't change the subject, spit it out!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "好吧……其实连人家有没有对象我都不知道，八字还没一撇呢。",
+      "en": "Fine... honestly I don't even know if she's dating anyone. It's nowhere near a done deal.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ba-zi-hai-mei-yi-pie"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，那你还想带人家去旅行？",
+      "en": "Whoa, and you want to take her on a trip?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "就……礼貌地问一下嘛，万一呢。",
+      "en": "I'd just... politely ask. You never know.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，说句不好听的，费用AA，先说好，别到时候为了钱起摩擦。",
+      "en": "Let's be reasonable. To put it bluntly—costs split evenly, agreed in advance, so we don't get into friction over money later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xian-shuo-hao",
+        "expr:shuo-ju-bu-hao-ting-de"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "这时候就轮到我出场了，撮合这种事交给我！这趟要是有戏，比什么都值。",
+      "en": "Now it's my moment—leave the matchmaking to me! If this trip works out for them, it'll be worth more than anything.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-xi",
+        "expr:cuo-he"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "你悠着点，人家女孩子心里有数，你别帮倒忙。",
+      "en": "Take it easy. She knows what she's doing—don't make things worse.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "行，那就一言为定，暑假出发！",
+      "en": "Alright, it's a deal then—we leave this summer!",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:yi-yan-wei-ding"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "那得签个协议书，白纸黑字，省得有人反悔。",
+      "en": "Then we sign a written agreement, black on white, so nobody backs out.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "什么协议书不协议书的，多麻烦。",
+      "en": "Agreement, schmagreement—what a hassle.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "等下……小雨回消息了。她说，她也想去。",
+      "en": "Wait... Xiaoyu just replied. She says she wants to come too.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "laowang",
+      "text": "我就说嘛！这趟旅行，有意思了。听众朋友们，要是你们寝室有人暗恋的对象也想去，你会怎么撮合？",
+      "en": "See, I called it! This trip just got interesting. Listeners—if a crush in your dorm wanted to join too, how would you play matchmaker?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:cuo-he"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xian-shuo-hao",
+      "term": "先说好",
+      "pinyin": "xiān shuō hǎo",
+      "meaningEn": "to agree on something in advance / let's get this straight first",
+      "register": "spoken",
+      "example": "咱们先说好，输了的人今天请奶茶。",
+      "exampleEn": "Let's agree beforehand: whoever loses buys bubble tea today.",
+      "meaningZh": "提前把条件或约定讲清楚",
+      "usageNote": "Very common in daily talk before making a plan, to set rules or expectations upfront. Neutral, friendly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-xi",
+      "term": "有戏",
+      "pinyin": "yǒu xì",
+      "meaningEn": "there's a chance it'll work out / promising",
+      "register": "slang",
+      "example": "我昨天面试完，HR说下周通知我，感觉有点戏。",
+      "exampleEn": "I finished the interview yesterday and HR said they'd let me know next week—feels like there's a chance.",
+      "meaningZh": "有希望、有可能成",
+      "usageNote": "Casual slang for saying something has a real chance of succeeding—often about relationships, job applications, or plans. Very colloquial, positive tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:ba-zi-hai-mei-yi-pie",
+      "term": "八字还没一撇",
+      "pinyin": "bā zì hái méi yī piě",
+      "meaningEn": "it's way too early; nothing has taken shape yet",
+      "register": "spoken",
+      "example": "他刚投了简历就跟我说工资怎么花，我说你八字还没一撇呢。",
+      "exampleEn": "He just sent his resume and already told me how he'll spend the salary—I said, that's way too early.",
+      "meaningZh": "事情还毫无眉目，离成功远得很",
+      "usageNote": "A common idiom for saying a plan or relationship is still far from reality. Casual, slightly self-deprecating or dismissive. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:cuo-he",
+      "term": "撮合",
+      "pinyin": "cuō hé",
+      "meaningEn": "to play matchmaker; to set two people up",
+      "register": "spoken",
+      "example": "我室友天天想撮合我和她表哥，烦死了。",
+      "exampleEn": "My roommate keeps trying to set me up with her cousin—it's so annoying.",
+      "meaningZh": "从中介绍、促成两人的关系",
+      "usageNote": "Used when someone helps two people get together romantically or makes a deal happen. Neutral, often playful among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-yan-wei-ding",
+      "term": "一言为定",
+      "pinyin": "yī yán wéi dìng",
+      "meaningEn": "it's a deal; that's settled",
+      "register": "spoken",
+      "example": "周六早上八点老地方见，一言为定。",
+      "exampleEn": "Saturday 8 a.m. at the usual spot—it's a deal.",
+      "meaningZh": "说定了，不再改变",
+      "usageNote": "Said to seal an agreement, often with a handshake or a promise. Friendly and firm, never rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:wen-ti-shi",
+      "term": "问题是",
+      "pinyin": "wèntí shì",
+      "meaningEn": "the thing is / the problem is",
+      "register": "spoken",
+      "example": "这家店是挺好吃，问题是排队得两个小时。",
+      "exampleEn": "The food there is great, but the thing is you queue for two hours.",
+      "meaningZh": "引出真正困难或关键的一点",
+      "usageNote": "A discourse marker to introduce the real obstacle after some good news. Everyday speech, neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:shui-xin-a",
+      "term": "谁信啊",
+      "pinyin": "shéi xìn a",
+      "meaningEn": "who'd believe that? / yeah right",
+      "register": "slang",
+      "example": "他说他昨天跑了十公里？谁信啊，他跑步机都落灰了。",
+      "exampleEn": "He says he ran ten kilometers yesterday? Yeah right—his treadmill's covered in dust.",
+      "meaningZh": "表示不相信对方说的话",
+      "usageNote": "A sarcastic retort when someone brags or makes an implausible claim. Playful among friends, can sound dismissive to strangers.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-ju-bu-hao-ting-de"
+  ],
+  "mission": {
+    "question": "旅行里有个人的暗恋对象要一起来的话，你会撮合他们，还是觉得八字还没一撇先别管？",
+    "questionEn": "If someone's crush joins your group trip, would you play matchmaker, or say it's way too early and leave them alone?",
+    "mustUse": [
+      "expr:cuo-he",
+      "expr:ba-zi-hai-mei-yi-pie"
+    ],
+    "starter": "要是我，我肯定……",
+    "partnerRole": "laowang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:44:31.697Z",
+  "focus": {
+    "words": [
+      "摩擦",
+      "协议书",
+      "雄伟",
+      "礼貌"
+    ],
+    "grammar": [
+      "g5-shuo-a-jiu-a",
+      "g5-shenme-x-bu-x"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9240506329113924,
+    "challengeShare": 0.08832807570977919,
+    "coverageByLevel": {
+      "1": 0.5854430379746836,
+      "2": 0.7436708860759493,
+      "3": 0.8354430379746836,
+      "4": 0.8829113924050633,
+      "5": 0.9240506329113924,
+      "6": 0.9462025316455697,
+      "7": 0.9778481012658228
+    },
+    "aboveLevel": [
+      "预算",
+      "扫兴",
+      "攻",
+      "略",
+      "谱",
+      "啦",
+      "惹",
+      "翘",
+      "瞎",
+      "有没有",
+      "不知",
+      "嘛",
+      "出场",
+      "趟",
+      "寝室"
+    ],
+    "gradedAt": "2026-12-03T11:44:31.706Z"
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-013",
+  "seriesId": "office-01",
+  "episode": 13,
+  "level": 5,
+  "title": "名单上第一个是周姐",
+  "teaser": "裁员名单流出来了，第一个名字居然是待了八年的周姐——她本人知道了，却一点都不慌？",
+  "teaserEn": "The layoff list leaks out, and the first name on it is Zhou-jie — eight years at the company, yet she doesn't seem worried at all.",
+  "previously": "裁员名单流出，第一个名字是周姐；周姐看到后不慌不忙，说这事儿才刚开始。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，名单真传出去了，第一个名字你们猜是谁？",
+      "en": "It's over, the list really got out. Guess whose name is first?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不然呢？名单上第一个不是周姐还能是谁。",
+      "en": "Who else? Of course the first name on the list is Zhou-jie.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "八年啊！她要是被裁了咱部门还有活路吗？她本人知道吗？先别急——不对，我急，你倒是说啊！",
+      "en": "Eight years! If she's cut, is our department doomed? Does she even know? Don't rush—wait, I'm the one rushing, just tell me!",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xian-bie-ji"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，声音小点儿，整层楼都听见了。",
+      "en": "You two, keep it down, the whole floor can hear you.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐！闹了半天你都知道了？你居然还能端着杯子喝水？",
+      "en": "Zhou-jie! So you already knew all along? And you can still calmly drink your water?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "丽丽今早给我发消息了，让我十点半去小会议室。名单我自己早就看过了。",
+      "en": "Li-li messaged me this morning—I'm to go to the small meeting room at 10:30. I saw the list myself a while ago.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那……那谁把名单递出去的？",
+      "en": "Then... who passed the list out?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "信息是从Kevin办公室传起来的。没准儿是他故意放出来的，看谁先慌。",
+      "en": "The info started spreading from Kevin's office. Maybe he leaked it on purpose, to see who panics first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mei-zhunr"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "试探？说白了就是钓鱼执法呗？这人也太阴了！",
+      "en": "Testing us? Bluntly put, it's entrapment. This guy is sneaky!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-bai-le"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单。说句不好听的，裁我，赔偿金额全公司最高，最贵也最省事——摆明了有人在递刀。",
+      "en": "This isn't that simple. To put it harshly, cutting me means the biggest severance payout in the company—most expensive and most convenient. Someone's clearly handing Kevin the knife.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-ju-bu-hao-ting-de",
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。名单从他那出来，刀又指向你——成也是他，败也是他。",
+      "en": "Think about it, really think. The list comes from him, and the knife points at you—he wins either way.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，周姐，你是不是跟王总有旧交情？是不是当年一起救灾……",
+      "en": "Hey hey, Zhou-jie, do you have history with the boss? Like, did you two do disaster relief together back in the day...",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "打住。我们只是先后带过几个立过功的项目，别的保密。",
+      "en": "Stop right there. We just led some award-winning projects one after another. Everything else is confidential.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "问题是保密最让人想猜啊！我今晚肯定睡不着。",
+      "en": "The problem is, secrecy makes people want to guess! I definitely won't sleep tonight.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wen-ti-shi"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "行了，房间里的大象是裁员，不是你俩的八卦。",
+      "en": "Enough. The elephant in the room is the layoffs, not your gossip.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "要不咱联名写封信？人多力量大，好让王总重新考虑——",
+      "en": "How about we write a joint letter? Strength in numbers, so the boss reconsiders—",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "先别急。这一仗有得打呢，我才刚开局。",
+      "en": "Don't rush. This battle is going to drag on—I've only just started.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xian-bie-ji"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我打算先尝试跟他们谈一谈，八成没你们想的那么糟。",
+      "en": "I plan to first try talking it through. Ninety percent chance it's not as bad as you think.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ba-cheng"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧。谈崩了记得喊我们，午饭我请。",
+      "en": "Fine. If talks fall apart, call us—lunch is on me.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "不谈崩就请你俩吃饭。我先过去了。",
+      "en": "If it doesn't fall apart, I'll treat you both. I'm heading over now.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等一下——门开那一下我看见了，里面坐着个人，不是王总，是小美？！",
+      "en": "Wait a second—when the door opened I saw someone inside. Not the boss—Xiao-mei?!",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "ajie",
+      "text": "实习生坐在裁员会议室里？你品，你细品。",
+      "en": "An intern sitting in the layoff meeting room? Think about it. Really think.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我昨晚在健身俱乐部还碰见小美跟丽丽一块儿跑步呢……她们俩到底什么关系啊？",
+      "en": "I even ran into Xiao-mei jogging with Li-li at the gym club last night... what exactly is their relationship?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-bai-le",
+      "term": "说白了",
+      "pinyin": "shuō bái le",
+      "meaningEn": "to put it bluntly; simply put",
+      "register": "spoken",
+      "example": "说白了，他就是嫌工资太低才辞职的。",
+      "exampleEn": "Bluntly put, he quit just because the pay was too low.",
+      "meaningZh": "直截了当地说",
+      "usageNote": "Used before restating something more directly; slightly informal but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:wen-ti-shi",
+      "term": "问题是",
+      "pinyin": "wèntí shì",
+      "meaningEn": "the thing is...; the problem is...",
+      "register": "spoken",
+      "example": "trip听起来不错，问题是 deadline 就在下周。",
+      "exampleEn": "The trip sounds great, but the thing is, the deadline is next week.",
+      "meaningZh": "用来引出真正的困难或转折",
+      "usageNote": "Very common in conversation to introduce an objection or complication; neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-ju-bu-hao-ting-de",
+      "term": "说句不好听的",
+      "pinyin": "shuō jù bù hǎotīng de",
+      "meaningEn": "to put it harshly; if I may say something unpleasant",
+      "register": "spoken",
+      "example": "说句不好听的，你这么熬夜，身体迟早垮。",
+      "exampleEn": "To put it harshly, if you keep staying up like this, your health will break down sooner or later.",
+      "meaningZh": "提前打招呼：下面的话可能不好听",
+      "usageNote": "A softener before saying something critical; shows the speaker isn't trying to be mean.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-zhu",
+      "term": "打住",
+      "pinyin": "dǎzhù",
+      "meaningEn": "to stop (talking); hold it right there",
+      "register": "spoken",
+      "example": "别猜我工资多少了，打住打住。",
+      "exampleEn": "Stop guessing my salary—hold it right there.",
+      "meaningZh": "叫停别人的话",
+      "usageNote": "Sharp but not rude; often used to cut off speculation or an embarrassing topic.",
+      "level": 5
+    },
+    {
+      "id": "expr:ba-cheng",
+      "term": "八成",
+      "pinyin": "bāchéng",
+      "meaningEn": "most likely; ninety percent sure",
+      "register": "spoken",
+      "example": "他今天没来，八成是又睡过头了。",
+      "exampleEn": "He didn't show up today—most likely he overslept again.",
+      "meaningZh": "很可能",
+      "usageNote": "Everyday way to express a strong guess; lighter than 肯定.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-zhunr",
+      "term": "没准儿",
+      "pinyin": "méizhǔnr",
+      "meaningEn": "maybe; there's a chance",
+      "register": "spoken",
+      "example": "你等着吧，没准儿他一会儿自己就回来道歉了。",
+      "exampleEn": "Just wait—maybe he'll come back and apologize on his own.",
+      "meaningZh": "有可能，说不定",
+      "usageNote": "Casual northern-flavored spoken word for uncertainty; friendly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:xian-bie-ji",
+      "term": "先别急",
+      "pinyin": "xiān bié jí",
+      "meaningEn": "don't rush; hold your horses first",
+      "register": "spoken",
+      "example": "先别急报名，等价格降下来再说。",
+      "exampleEn": "Don't rush to sign up—wait until the price drops.",
+      "meaningZh": "先冷静一下，别急着行动",
+      "usageNote": "Gentle way to calm someone down before acting; caring, not bossy.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:nao-le-ban-tian",
+    "expr:bai-ming-le"
+  ],
+  "mission": {
+    "question": "周姐该不该在裁员谈判前先去跟老板王总私下摊牌？说白了，你觉得她是硬刚到底，还是先服个软保住位置？",
+    "questionEn": "Should Zhou-jie privately confront the boss before her layoff negotiation? Put bluntly: does she fight it out, or swallow her pride to keep her job?",
+    "mustUse": [
+      "expr:shuo-bai-le",
+      "expr:ba-cheng"
+    ],
+    "starter": "要我说，说白了这事儿……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:47:28.108Z",
+  "focus": {
+    "words": [
+      "俱乐部",
+      "尝试",
+      "先后",
+      "救灾",
+      "大象"
+    ],
+    "grammar": [
+      "g5-direction-time",
+      "g5-shi-ta"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.92,
+    "challengeShare": 0.08285714285714285,
+    "coverageByLevel": {
+      "1": 0.6028571428571429,
+      "2": 0.7314285714285714,
+      "3": 0.8114285714285714,
+      "4": 0.8514285714285714,
+      "5": 0.92,
+      "6": 0.9285714285714286,
+      "7": 0.9657142857142857
+    },
+    "aboveLevel": [
+      "传出",
+      "裁",
+      "端",
+      "试探",
+      "钓鱼",
+      "执法",
+      "金额",
+      "省事",
+      "指向",
+      "交情",
+      "功",
+      "裁员",
+      "八卦",
+      "要不"
+    ],
+    "gradedAt": "2026-12-03T11:47:28.118Z"
+  }
+}

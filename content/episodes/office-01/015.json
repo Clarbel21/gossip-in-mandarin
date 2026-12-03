@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-015",
+  "seriesId": "office-01",
+  "episode": 15,
+  "level": 5,
+  "title": "周姐终于松口了",
+  "teaser": "周姐被追问到底，一不小心说漏嘴——那份名单，好像根本不是裁员名单？",
+  "teaserEn": "Sister Zhou finally cracks and lets something slip — that list might not be a layoff list at all?",
+  "previously": "裁员名单流出，周姐的名字居然排第一个；小美被看见从裁员会议室出来，昨晚还和HR丽丽一起健身。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，快进来快进来，关门！我跟你们说，周姐今早被丽丽叫进小会议室，谈了整整四十分钟。",
+      "en": "Hey hey, come in, close the door! Listen — Sister Zhou got called into the small meeting room by Lily this morning, a whole forty minutes.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "四十分钟？然后呢？",
+      "en": "Forty minutes? And?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "出来的时候脸拉得老长，一句话没有！你说她是不是要被裁了？完了完了，名单上她排第一个啊。",
+      "en": "When she came out, her face was all sour — not a word! Is she getting laid off? Oh no, she's first on the list!",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，在这儿研究我呢？",
+      "en": "You two — studying me, are you?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐！你老实说，你跟丽丽到底聊什么了？",
+      "en": "Sister Zhou! Honestly, what did you and Lily talk about?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "先给你们泼个冷水：外面传的那个名单，别的不说，一半都是瞎编的。",
+      "en": "Let me pour cold water on this first: that list going around — never mind anything else, half of it is made up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-de-bu-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那另一半呢？是真的吧？你倒是说啊，到底裁谁？",
+      "en": "Then the other half? That's real, right? Come on, who's actually getting cut?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "急什么。这事儿啊，得看 Kevin 那边怎么安排，你们先别瞎猜。",
+      "en": "What's the rush? This depends on how Kevin arranges things. Don't guess wildly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "又来，每次都说到一半。Kevin 安排什么？他要安排谁？你快说呀！",
+      "en": "Here we go again, always half the story. What's Kevin arranging? Who? Just tell us!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，你从早上兜圈子兜到现在，不累吗？那份名单，到底是什么？",
+      "en": "Okay. You've been beating around the bush since morning — aren't you tired? What is that list, actually?",
+      "tone": "deadpan",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:dou-quan-zi"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我本来不想说的……哎呀，我说漏嘴了是不是——那名单根本不是裁员名单，是 Kevin 新项目的选人名单。",
+      "en": "I didn't mean to say this... oh no, did I just let it slip — that list isn't a layoff list at all. It's Kevin's candidate list for his new project.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:shuo-lou-zui"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "什么？！不是裁人？那是选人？选去干嘛？",
+      "en": "What?! Not layoffs? Picking people? Picking them for what?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "名单上的人，要么调岗，要么留用，跟裁不裁没关系。",
+      "en": "People on the list will either transfer or stay on — it has nothing to do with being cut.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "等一下。选人，谁选的？",
+      "en": "Hold on. Picking people — who's doing the picking?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "长话短说：Kevin 下周要带队去城里出差，见个大客户。",
+      "en": "To make a long story short: Kevin is leading a team to the city next week to meet a big client.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chang-hua-duan-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "这几天高温三十九度，坐高铁跑客户，多吃力啊。跟名单有什么关系？",
+      "en": "It's thirty-nine degrees these days — running around visiting clients by train is rough. What does that have to do with the list?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小美在帮他整理资料，材料都提前给他备好了，说出差的时候用得上。就这么简单。",
+      "en": "Xiaomei is helping him organize the materials — everything's ready in advance, for the trip. That's all.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可是周姐，名单上你排第一个，都传成这样了，你还在这儿快活什么呢？",
+      "en": "But Sister Zhou, you were first on the list, and it spread that far — how are you so cheerful about it?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那倒不至于。王总提前跟我打过招呼，说这是在鼓励我带新人，让我放宽心。",
+      "en": "It's not that serious. The boss talked to me in advance — he said it's meant to encourage me to mentor newcomers. He told me not to worry.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:na-dao-bu-zhi-yu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "哦，所以谁上榜谁吃香。怪不得我昨晚也接了个猎头电话——不是，我意思是，跟我没关系。",
+      "en": "Oh, so whoever's on the list is in favor. No wonder I got a call from a headhunter last night — wait, I mean, that has nothing to do with me.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "猎头？！阿杰你嘴硬什么，你偷偷看机会多久了？",
+      "en": "A headhunter?! Ajie, why are you denying it — how long have you been secretly looking?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "别吧，就是个普通电话。你品，你细品，谁走谁留，还不一定呢。",
+      "en": "Come on, just an ordinary call. Think about it, think carefully — who goes and who stays is still up in the air.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。说到底，公司不裁人，是换打法。你别说，阿杰这机会说不定真有戏。",
+      "en": "Listen to me. At the end of the day, the company isn't cutting people — it's changing strategy. I have to admit, Ajie, this opportunity might really go somewhere.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-dao-di",
+        "expr:you-xi",
+        "expr:ni-bie-shuo"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我想再找丽丽确认一下，结果她电话一下午都占线，不知道在跟谁打。",
+      "en": "I wanted to check with Lily, but her line's been busy all afternoon — no idea who she's talking to.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "占线？跟王总？跟猎头？该不会是在聊什么违法的事儿吧，哈哈。",
+      "en": "Busy? With the boss? With a headhunter? Surely not plotting something illegal, ha.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "离谱。她一个HR，能违什么法。",
+      "en": "Ridiculous. She's an HR — what law could she be breaking?",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶等等——小美刚在门口探头，说王总明天要亲自来公司，直奔 Kevin 的办公室！这事儿，还真不好说啊，你们说呢？",
+      "en": "Wait — Xiaomei just peeked in from the door: the boss is coming to the office in person tomorrow, straight to Kevin's office! Honestly, hard to say how this'll play out. What do you two think?",
+      "tone": "invite",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:bu-hao-shuo"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bie-de-bu-shuo",
+      "term": "别的不说",
+      "pinyin": "bié de bù shuō",
+      "meaningEn": "never mind anything else; putting other things aside",
+      "register": "spoken",
+      "example": "这家店别的不说，服务态度是真不错。",
+      "exampleEn": "Never mind anything else about this place — the service attitude is genuinely good.",
+      "meaningZh": "先不管其他方面，单说某一点",
+      "usageNote": "口语里用来引出自己最想强调的一点，常带一点让步语气，不礼貌程度为零。",
+      "level": 5
+    },
+    {
+      "id": "expr:chang-hua-duan-shuo",
+      "term": "长话短说",
+      "pinyin": "cháng huà duǎn shuō",
+      "meaningEn": "to make a long story short",
+      "register": "spoken",
+      "example": "长话短说，面试过了，下周一入职。",
+      "exampleEn": "Long story short: I passed the interview and start next Monday.",
+      "meaningZh": "把复杂的事简单扼要地说",
+      "usageNote": "要说重点前用，表示“我不啰嗦了”，很日常，正式场合也能用。",
+      "level": 5
+    },
+    {
+      "id": "expr:dou-quan-zi",
+      "term": "兜圈子",
+      "pinyin": "dōu quānzi",
+      "meaningEn": "to beat around the bush",
+      "register": "spoken",
+      "example": "你有话就直说，别跟我兜圈子。",
+      "exampleEn": "If you have something to say, say it — stop beating around the bush with me.",
+      "meaningZh": "说话绕弯子，不直接说重点",
+      "usageNote": "抱怨或催促别人直说时用，略带不耐烦，但不算粗鲁。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-lou-zui",
+      "term": "说漏嘴",
+      "pinyin": "shuō lòu zuǐ",
+      "meaningEn": "to accidentally reveal a secret",
+      "register": "spoken",
+      "example": "他一不小心说漏嘴，把惊喜派对的事提前说了。",
+      "exampleEn": "He accidentally let it slip and spilled the surprise party ahead of time.",
+      "meaningZh": "不小心把不该说的秘密说了出来",
+      "usageNote": "强调“不是故意的”，说的人或旁人都能用，语气通常是懊悔或惊讶。",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-hao-shuo",
+      "term": "不好说",
+      "pinyin": "bù hǎo shuō",
+      "meaningEn": "hard to say; can't be sure",
+      "register": "spoken",
+      "example": "这次比赛谁能赢？不好说，两队实力差不多。",
+      "exampleEn": "Who'll win this match? Hard to say — the two teams are evenly matched.",
+      "meaningZh": "情况不明朗，无法下结论",
+      "usageNote": "对不确定的事表态时用，也可以是委婉的回避，非常日常。",
+      "level": 5
+    },
+    {
+      "id": "expr:na-dao-bu-zhi-yu",
+      "term": "那倒不至于",
+      "pinyin": "nà dào bù zhìyú",
+      "meaningEn": "it's not that bad / it won't go that far",
+      "register": "spoken",
+      "example": "“你俩吵架了？” “那倒不至于，就是意见不一样。”",
+      "exampleEn": "\"Did you two fight?\" \"It's not that bad — we just disagreed.\"",
+      "meaningZh": "事情还没严重或夸张到那个程度",
+      "usageNote": "回应别人夸张的说法，表示“没那么严重”，语气轻松，带一点反驳。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-dao-di",
+    "expr:you-xi",
+    "expr:ni-bie-shuo"
+  ],
+  "mission": {
+    "question": "周姐说名单是假的，小林觉得里面肯定有戏。你信谁？周姐是真什么都不知道，还是在兜圈子保护小美？",
+    "questionEn": "Sister Zhou says the list is fake, Xiaolin thinks there's more to it. Who do you believe — is Zhou really out of the loop, or is she beating around the bush to protect Xiaomei?",
+    "mustUse": [
+      "expr:dou-quan-zi",
+      "expr:shuo-lou-zui"
+    ],
+    "starter": "我觉得周姐肯定没说漏嘴，她是在兜圈子，因为……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:49:44.406Z",
+  "focus": {
+    "words": [
+      "吃力",
+      "快活",
+      "鼓励",
+      "高温",
+      "出差",
+      "违法",
+      "城里",
+      "占线"
+    ],
+    "grammar": [
+      "g5-huoshi",
+      "g5-yibian"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9076923076923077,
+    "challengeShare": 0.1010989010989011,
+    "coverageByLevel": {
+      "1": 0.6175824175824176,
+      "2": 0.7626373626373626,
+      "3": 0.8263736263736263,
+      "4": 0.8593406593406593,
+      "5": 0.9076923076923077,
+      "6": 0.9252747252747253,
+      "7": 0.967032967032967
+    },
+    "aboveLevel": [
+      "裁",
+      "老实说",
+      "聊",
+      "冷水",
+      "瞎",
+      "另",
+      "兜",
+      "哎呀",
+      "裁员",
+      "嘛",
+      "要么",
+      "带队",
+      "新人",
+      "哦",
+      "怪不得",
+      "不知",
+      "谱",
+      "探",
+      "直奔"
+    ],
+    "gradedAt": "2026-12-03T11:49:44.418Z"
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-014",
+  "seriesId": "office-01",
+  "episode": 14,
+  "level": 5,
+  "title": "小美手里那份合同",
+  "teaser": "小美从裁员会议室出来，手里拿着一份像是要签订的东西——她到底是谁的人？",
+  "teaserEn": "Xiaomei walks out of the layoff meeting room holding what looks like a contract to sign — whose side is she really on?",
+  "previously": "裁员名单流出，第一个名字竟是周姐；更离谱的是，小美被看见坐在裁员会议室里，还和丽丽昨晚一起去健身房——她们俩到底什么关系？",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，你们俩听我说个事儿，你别打断我啊——小美刚从裁员会议室出来，手里捏着一沓纸。",
+      "en": "Hey hey, you two, listen—don't interrupt me. Xiaomei just came out of the layoff meeting room clutching a stack of papers.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "打住。你跟到人家门口了？",
+      "en": "Hold it. Did you follow her to the door?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我差点跟过去了，走到一半自己打住了。但我发誓那沓纸挺厚的，不像通知。",
+      "en": "I almost did, but stopped myself halfway. But I swear that stack was thick—not like a notice.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-zhu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "厚就代表合同？你这推理水平，离谱。",
+      "en": "Thick means contract? Your reasoning skills are ridiculous.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "还有呢！昨晚我在健身房那一带跑步，看见小美和丽丽一块儿。那边光线暗，我差点认成别人。",
+      "en": "There's more! Last night I was running around the gym area and saw Xiaomei and Lili together. The lighting there is dim, I almost mistook them for someone else.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这么一说，她们俩确实走得近。上周闭幕晚会上也是，坐一桌。",
+      "en": "Now that you mention it, they have been close. At the closing gala last week too—same table.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhe-me-yi-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "对对对！就是那个闭幕晚会！有人戴假胡子、摇着扇子表演，特别搞笑，小美在旁边鼓掌鼓得最起劲。",
+      "en": "Yes yes, that closing gala! Someone wore a fake mustache and performed with a fan—hilarious. Xiaomei clapped hardest of anyone.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "鼓掌能说明什么？实习生在外头等候、做记录，不都很正常吗？",
+      "en": "What does clapping prove? An intern waiting outside and taking notes—that's all perfectly normal.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们听姐一句。她在外头等着，我信。可她手里那份，八成是要签订的东西，不是通知。",
+      "en": "Listen to me for a second. Waiting outside, fine, I buy that. But what's in her hand is most likely something to be signed, not a notice.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ba-cheng"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "签——等会儿，签什么？实习生能签什么？",
+      "en": "Sign—wait, sign what? What could an intern sign?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这不就有意思了嘛。",
+      "en": "Well, now it gets interesting.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我跟你说，我怀疑她是王总派来的卧底！专门盯着市场部的！",
+      "en": "I'm telling you, I bet she's a mole sent by the boss! Specifically to watch the marketing department!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别逗了。实习生哪有这待遇？",
+      "en": "Come on. When does an intern ever get that kind of treatment?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "别看人家职级低，说到底，谁跟谁走得近才是关键。",
+      "en": "Don't be fooled by her low rank—at the end of the day, who's close to whom is what matters.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-dao-di",
+        "expr:bie-kan"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你别说，上次系统权限，她居然有市场部全组的访问权。这事儿我越想越不对。",
+      "en": "I have to admit though—last time, she had access to the whole marketing team's files. The more I think about it, the weirder it gets.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-bie-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "看吧看吧！我就说有戏！阿杰你也开始怀疑了？",
+      "en": "See, see! I told you there's something to it! A-Jie, you're getting suspicious too?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-xi"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "我没怀疑。行吧，有一点。不瞒你说，我昨晚算了下自己的存款，真裁到我，撑不了半年。",
+      "en": "I'm not suspicious. Fine, a little. Honestly, I calculated my savings last night—if I get cut, I can't last six months.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-man-ni-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "半年？你工资不低啊——",
+      "en": "Six months? Isn't your salary pretty good—",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以再省也省不出多少钱。到时候估计得天天吃盒饭，再也不敢点外卖了。",
+      "en": "So no matter how much I save, it won't amount to much. I'd probably be eating boxed lunches every day and never dare order delivery again.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "所以啊，犯不着把心思全花在猜小美身上。把自己那份活儿做好，才是正经。",
+      "en": "Exactly—so there's no point putting all your energy into guessing about Xiaomei. Doing your own job well is what counts.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-bu-zhao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "道理我懂，可我这好奇心它不听话啊。",
+      "en": "I get the logic, but my curiosity just won't listen.",
+      "tone": "teasing",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。她一个实习生，泡在这儿比谁都久。",
+      "en": "Think about it, really think. An intern, spending more time here than anyone.",
+      "tone": "teasing",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "嘘——丽丽来了！",
+      "en": "Shh—Lili's coming!",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "各位小朋友，干活去了。",
+      "en": "Kids, back to work.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你们看见没，小美刚走过去，看了我们仨一眼，一句话没说……",
+      "en": "Did you see that? Xiaomei just walked past and glanced at the three of us without saying a word...",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "还有，她手里那份东西，封面上……好像印着周姐的名字。",
+      "en": "And that thing in her hand—on the cover... it looked like Zhou-jie's name was printed on it.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "ajie",
+      "text": "……你再说一遍？",
+      "en": "...Say that again?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我现在是真好奇了。你说，这事有没有戏外还有一出戏？",
+      "en": "Now I'm genuinely curious. Is there another play hidden behind this one?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:you-xi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐，你到底知道多少？透个底呗？",
+      "en": "Zhou-jie, how much do you actually know? Give us a hint?",
+      "tone": "invite",
+      "pauseAfterMs": 900
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bu-man-ni-shuo",
+      "term": "不瞒你说",
+      "pinyin": "bù mán nǐ shuō",
+      "meaningEn": "to be honest with you; I won't hide it from you",
+      "register": "spoken",
+      "example": "不瞒你说，这部剧我看了三遍了。",
+      "exampleEn": "To be honest, I've watched this show three times already.",
+      "meaningZh": "老实告诉你，坦白说",
+      "usageNote": "Used when you're about to admit something a bit private or embarrassing. Friendly, slightly confiding tone. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-me-yi-shuo",
+      "term": "这么一说",
+      "pinyin": "zhè me yī shuō",
+      "meaningEn": "now that you put it that way / now that you mention it",
+      "register": "spoken",
+      "example": "这么一说，我好像确实把钥匙落在公司了。",
+      "exampleEn": "Now that you mention it, I think I really did leave my keys at the office.",
+      "meaningZh": "听你这么一说，我倒是想起来/明白了",
+      "usageNote": "A connector used when someone's comment suddenly makes things click. Very common in conversation, casual and friendly.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-dao-di",
+      "term": "说到底",
+      "pinyin": "shuō dào dǐ",
+      "meaningEn": "at the end of the day; when it comes down to it",
+      "register": "spoken",
+      "example": "说到底，学语言还是得多开口。",
+      "exampleEn": "At the end of the day, learning a language comes down to speaking more.",
+      "meaningZh": "归根结底，最关键的一点",
+      "usageNote": "Used to cut through details and point to the core issue. Neutral tone, works in casual chat and mild arguments alike.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-bu-zhao",
+      "term": "犯不着",
+      "pinyin": "fàn bu zháo",
+      "meaningEn": "no need to; not worth it",
+      "register": "spoken",
+      "example": "他迟到五分钟而已，你犯不着生这么大气。",
+      "exampleEn": "He was only five minutes late—you don't need to get this angry.",
+      "meaningZh": "没必要，不值得",
+      "usageNote": "Slightly advises someone against overdoing something. Casual, mildly reassuring or dismissive. Not rude between friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:you-xi",
+      "term": "有戏",
+      "pinyin": "yǒu xì",
+      "meaningEn": "there's something to it; there's a real chance; it's promising",
+      "register": "slang",
+      "example": "面试完HR又约了二面，我觉得有戏。",
+      "exampleEn": "HR scheduled a second interview—I think I've got a real shot.",
+      "meaningZh": "有希望、有苗头；或暗示事情另有文章",
+      "usageNote": "Very colloquial. Used when a plan seems likely to succeed or when something smells interesting. Positive and casual.",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-kan",
+      "term": "别看",
+      "pinyin": "bié kàn",
+      "meaningEn": "don't be fooled by; even though (someone seems...)",
+      "register": "spoken",
+      "example": "别看他年纪小，处理问题特别老练。",
+      "exampleEn": "Don't be fooled by his age—he handles problems really maturely.",
+      "meaningZh": "不要因为表面情况就小看/误判",
+      "usageNote": "Used to point out that appearances are misleading. Often followed by a contrast. Common and natural in speech.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-bie-shuo",
+      "term": "你别说",
+      "pinyin": "nǐ bié shuō",
+      "meaningEn": "actually, I have to admit... / funnily enough",
+      "register": "spoken",
+      "example": "你别说，这家小店的咖啡还真不错。",
+      "exampleEn": "Actually, I have to admit—the coffee at this little shop is really good.",
+      "meaningZh": "你还真别说，居然有点道理/有点意外",
+      "usageNote": "Used when reluctantly agreeing or admitting something surprising. Very natural in casual chat, often starts a sentence.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-zhu",
+    "expr:ba-cheng"
+  ],
+  "mission": {
+    "question": "你觉得小美到底是自己人，还是王总派来盯着大家的卧底？说到底，你会站哪边？",
+    "questionEn": "Do you think Xiaomei is really one of us, or a mole sent by the boss to watch everyone? Whose side are you on, at the end of the day?",
+    "mustUse": [
+      "expr:shuo-dao-di",
+      "expr:you-xi"
+    ],
+    "starter": "说到底，我觉得小美……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:48:30.208Z",
+  "focus": {
+    "words": [
+      "扇子",
+      "胡子",
+      "签订",
+      "闭幕",
+      "盒饭",
+      "存款",
+      "等候",
+      "一带",
+      "光线"
+    ],
+    "grammar": [
+      "g5-zai-ye",
+      "g5-zai-ye-bu"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8967136150234741,
+    "challengeShare": 0.11267605633802817,
+    "coverageByLevel": {
+      "1": 0.5563380281690141,
+      "2": 0.7183098591549296,
+      "3": 0.7769953051643192,
+      "4": 0.8309859154929577,
+      "5": 0.8967136150234741,
+      "6": 0.9225352112676056,
+      "7": 0.9671361502347418
+    },
+    "aboveLevel": [
+      "打断",
+      "裁员",
+      "捏",
+      "发誓",
+      "推理",
+      "谱",
+      "搞笑",
+      "起劲",
+      "外头",
+      "嘛",
+      "卧",
+      "盯",
+      "逗",
+      "权",
+      "限",
+      "算了",
+      "裁",
+      "撑",
+      "心思",
+      "活儿",
+      "正经",
+      "好奇心",
+      "听话",
+      "泡",
+      "一眼",
+      "封面",
+      "印",
+      "再说"
+    ],
+    "gradedAt": "2026-12-03T11:48:30.218Z"
+  }
+}

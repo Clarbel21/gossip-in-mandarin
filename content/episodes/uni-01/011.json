@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-011",
+  "seriesId": "uni-01",
+  "episode": 11,
+  "level": 5,
+  "title": "表白墙又爆了",
+  "teaser": "有人拍到阿凯和小雨一起查旅行攻略，表白墙炸了——可发帖的人，好像另有其人？",
+  "teaserEn": "Someone spots Akai and Xiaoyu comparing travel plans together — the confession wall explodes. But who actually wrote that post?",
+  "previously": "上集陈老师突击查宿舍放了大刘一马，婷婷决定亲自去问奖学金的事，阿凯还差点说漏嘴——表白墙那条帖子好像是他写的。考完最后一门，三人正商量毕业旅行，小雨居然说她也想去。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说个事儿，表白墙又爆了！有人发帖说，302某人的室友，跟隔壁班小雨在图书馆看旅行攻略！",
+      "en": "Guys, big news — the confession wall just blew up! Someone posted that 302's somebody's roommate was in the library looking at travel plans with Xiaoyu!",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "咳咳……咳！无所谓啦，笑死，看个攻略怎么了，我签证明天就开始办。",
+      "en": "Cough—cough! Whatever, hilarious. What's wrong with looking at travel plans? I'll apply for a visa tomorrow.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "耳朵都红了还无所谓？现在全系都在传你俩恋爱了！",
+      "en": "Your ears are red and you're saying 'whatever'? The whole department is saying you two are dating!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "恋爱？开玩笑吧你，八字还没一撇呢。",
+      "en": "Dating? You've got to be kidding. There's nothing there yet.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-wan-xiao-ba-ni",
+        "expr:ba-zi-hai-mei-yi-pie"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。帖子又没写名字，什么都证实不了。讲道理啊，一，照片糊得看不清脸。",
+      "en": "Hold on. The post doesn't name anyone, it proves nothing. Rationally speaking: one, the photo is too blurry to see faces.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "可是随后好几个人都转发说亲眼看——",
+      "en": "But right after, several people reposted saying they saw it with their own—",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "二，攻略谁都能看。三，这个时间点也太巧了吧。你们不觉得有人故意带节奏吗？",
+      "en": "Two, anyone can look at travel plans. Three, the timing is suspiciously perfect. Don't you think someone's stirring this up on purpose?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我脑补一下：毕业旅行，海边，婚礼请柬——",
+      "en": "Let me picture it: graduation trip, the beach, wedding invitations—",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "够离谱的啊你。瞎操心都操过头了，人家就是个普通的行程规划。",
+      "en": "That's ridiculously far. You're over-worrying about nothing — it's just a normal itinerary.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-cao-xin"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "行行行。那阿凯，你老实说，那帖子……是不是你写的？",
+      "en": "Fine, fine. So Akai, honestly — was that post written by you?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "诶今天食堂吃啥？我听说二楼的锅包肉绝了。",
+      "en": "Hey, what's for lunch today? I heard the second-floor sweet-and-sour pork is amazing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "别绕弯子了！就问一句，是不是你？",
+      "en": "Stop beating around the bush! Just one question — was it you?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:rao-wan-zi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我来摸个底吧。手机给我看看，编辑记录还在不在。",
+      "en": "Let me check the truth. Show me your phone — is the editing history still there?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥……差一点儿就是我，但真不是我发的。草稿我写了，后来想想八字没一撇，删了。",
+      "en": "Well... it was almost me, but I really didn't post it. I wrote a draft, then figured nothing was set yet and deleted it.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "编辑记录还留着呢，删是删不干净的。能知道你写帖、又知道小雨要去旅行的人，范围很小。",
+      "en": "The editing history is still there; deleting doesn't fully erase it. Only a very small circle knew you'd drafted it and that Xiaoyu was joining the trip.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "我数数：我、婷婷、大刘……数着数着我突然想起来一件事。",
+      "en": "Let me count: me, Tingting, Da Liu... as I'm counting I suddenly remember something.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "想起什么？你别吓我啊。",
+      "en": "Remember what? Don't scare me.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "那晚……我借你手机查火车票来着。那个帖子，其实是我手滑发出去的，本来想帮你们撮合一下。",
+      "en": "That night... I borrowed your phone to look up train tickets. That post — I actually posted it by accident; I was trying to set you two up.",
+      "tone": "confiding",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:cuo-he"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "谁信啊！帮？我脸都被你丢光了！",
+      "en": "Who'd believe that! Help? You've completely embarrassed me!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shui-xin-a"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "气死我了。人家俩人八字没一撇，被你搞成人尽皆知，这剧本都成喜剧了。",
+      "en": "I'm furious. There was nothing between them yet, and now the whole school knows. This script has turned into a comedy.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "气氛你倒是调节一下啊，怎么现在全屋就我最惨？",
+      "en": "Aren't you supposed to lighten the mood? How come I'm the most miserable one here?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "要不……我给个台阶：我删帖，再发个澄清，就说发错了？旧帖嘛，回收也来不及了，全截图了。",
+      "en": "How about... I give you an out: I delete the post and publish a clarification saying it was a mistake? The old post can't be fully recalled — everyone's screenshotted it.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，你看你手机。",
+      "en": "Hold on — look at your phone.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "小雨发来的……'那个帖子，是你发的吧？'完了完了，怎么回啊。",
+      "en": "It's from Xiaoyu... 'That post was yours, wasn't it?' I'm doomed. How do I even reply?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "她该不会……是吃醋了吧？",
+      "en": "Could she be... jealous?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chi-cu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "没准儿真是呢！那这澄清帖，到底还发不发？",
+      "en": "Maybe she really is! So this clarification post — do we publish it or not?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:mei-zhunr"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xia-cao-xin",
+      "term": "瞎操心",
+      "pinyin": "xiā cāo xīn",
+      "meaningEn": "to worry for nothing; to fuss over things that aren't your business",
+      "register": "spoken",
+      "example": "他儿子都三十了，你天天操心他找对象，真是瞎操心。",
+      "exampleEn": "His son is already thirty; worrying every day about him finding a girlfriend is worrying for nothing.",
+      "meaningZh": "白白地、没必要地担心操心",
+      "usageNote": "常用来说别人多管闲事或担心没用的事，语气偏轻松，不太伤人，朋友之间很常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:kai-wan-xiao-ba-ni",
+      "term": "开玩笑吧你",
+      "pinyin": "kāi wán xiào ba nǐ",
+      "meaningEn": "You've got to be kidding me / you're joking, right?",
+      "register": "spoken",
+      "example": "让你请客？开玩笑吧你，上次说好我请的。",
+      "exampleEn": "You're treating us? You've got to be kidding — last time we agreed it was my treat.",
+      "meaningZh": "表示不相信、觉得对方说的事太夸张",
+      "usageNote": "朋友之间表示'我不信'的轻松说法，语气随语调可轻可重，不冒犯。",
+      "level": 5
+    },
+    {
+      "id": "expr:rao-wan-zi",
+      "term": "绕弯子",
+      "pinyin": "rào wān zi",
+      "meaningEn": "to beat around the bush; to talk in circles",
+      "register": "spoken",
+      "example": "别绕弯子了，你到底借不借我车？",
+      "exampleEn": "Stop beating around the bush — are you lending me the car or not?",
+      "meaningZh": "说话不直接，故意不切入正题",
+      "usageNote": "催对方直说时用，常配'别'：'别绕弯子了'，语气可以是催促也可以是不耐烦。",
+      "level": 5
+    },
+    {
+      "id": "expr:chi-cu",
+      "term": "吃醋",
+      "pinyin": "chī cù",
+      "meaningEn": "to be jealous (in romance)",
+      "register": "spoken",
+      "example": "看到他跟别的女生吃饭，她明显吃醋了。",
+      "exampleEn": "Seeing him eat dinner with another girl, she was clearly jealous.",
+      "meaningZh": "因感情关系产生的嫉妒",
+      "usageNote": "专指恋爱中的嫉妒，日常聊天开玩笑都很常用，不带贬义。",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-zhunr",
+      "term": "没准儿",
+      "pinyin": "méi zhǔnr",
+      "meaningEn": "maybe; quite possibly",
+      "register": "spoken",
+      "example": "天这么阴，没准儿下午会下雨。",
+      "exampleEn": "The sky's so overcast — it might well rain this afternoon.",
+      "meaningZh": "有可能，说不准",
+      "usageNote": "北方口语常见，等于'说不定'，随便聊天的场合都能用，很自然。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:cuo-he",
+    "expr:ba-zi-hai-mei-yi-pie",
+    "expr:shui-xin-a"
+  ],
+  "mission": {
+    "question": "如果你是阿凯，发现发帖的居然是自己的好兄弟老王，你会给他台阶原谅他，还是觉得他瞎操心帮了倒忙要他删帖公开道歉？",
+    "questionEn": "If you were Akai and found out your buddy Laowang posted the confession-wall message, would you give him an out and forgive him, or make him delete the post and apologize publicly?",
+    "mustUse": [
+      "expr:xia-cao-xin"
+    ],
+    "starter": "要我说，老王也不算故意的，我可能会……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:45:35.238Z",
+  "focus": {
+    "words": [
+      "证实",
+      "编辑",
+      "调节",
+      "回收",
+      "签证",
+      "差一点儿",
+      "喜剧",
+      "随后"
+    ],
+    "grammar": [
+      "g5-gou-de",
+      "g5-zhaozhe"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8790697674418605,
+    "challengeShare": 0.12558139534883722,
+    "coverageByLevel": {
+      "1": 0.5813953488372093,
+      "2": 0.7232558139534884,
+      "3": 0.786046511627907,
+      "4": 0.8162790697674419,
+      "5": 0.8790697674418605,
+      "6": 0.9046511627906977,
+      "7": 0.9674418604651163
+    },
+    "aboveLevel": [
+      "表白",
+      "爆",
+      "攻",
+      "略",
+      "啦",
+      "帖子",
+      "糊",
+      "清",
+      "亲眼",
+      "节奏",
+      "请柬",
+      "谱",
+      "过头",
+      "行程",
+      "老实说",
+      "绝",
+      "撇",
+      "删",
+      "尽",
+      "皆",
+      "气氛",
+      "惨",
+      "要不",
+      "澄清",
+      "嘛",
+      "截"
+    ],
+    "gradedAt": "2026-12-03T11:45:35.248Z"
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-012",
+  "seriesId": "uni-01",
+  "episode": 12,
+  "level": 5,
+  "title": "大刘诈尸了",
+  "teaser": "消失一学期的大刘突然冒泡，还说他要跟我们一起旅行？",
+  "teaserEn": "Da Liu, missing all semester, suddenly texts the group—and says he's coming on the trip?",
+  "previously": "上集小雨问阿凯表白墙帖子是不是他发的，阿凯不知道怎么回，婷婷说没准儿小雨是吃醋了，那篇澄清帖发不发还没定。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "婷婷，澄清帖你改到第几版了？我建议这回直接发，省得阿凯天天躲着小雨走。",
+      "en": "Tingting, which draft of the clarification post are you on? I say we just post it this time, so Akai can stop hiding from Xiaoyu.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "谁躲着她了？我那是……路线规划，懂吗，绕开图书馆效率高。",
+      "en": "Who's hiding? I'm just... planning routes. Walking around the library is more efficient.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，你就是吃醋那事儿还没消化完，先别急，这事儿我来处理。",
+      "en": "Honestly, you just haven't gotten over the jealousy thing. Don't rush, I'll handle it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chi-cu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "家人们，出大事了！旅行群里……大刘说话了！他说旅行算我一个！",
+      "en": "Guys, something huge! In the trip group chat... Da Liu just spoke! He said 'count me in on the trip'!",
+      "tone": "excited",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "akai",
+      "text": "哪个大刘？不会吧，他一学期没回过消息，账号被盗了吧？",
+      "en": "Which Da Liu? No way—he hasn't replied once all semester. His account must be stolen.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "别逗了，盗号的人会关心旅行分房吗？先别急，让他把话说清楚。",
+      "en": "Come on, would a hacker care about room assignments? Calm down, let him explain.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-dou-le"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "他解释了！说他电脑中了病毒，作业全没了，不好意思开口，就一直躲着。",
+      "en": "He explained! His computer got a virus, all his homework was gone, he was too embarrassed to say anything, so he hid.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "无奈归无奈，躲了一学期也太久了。我还听说奖学金评选的事，他去问过？",
+      "en": "I get he felt stuck, but hiding a whole semester is a lot. Also, about the scholarship—did he go ask about it?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "问了，他去找陈老师，结果碰钉子，一个字都没问出来。",
+      "en": "He did—went to see Teacher Chen, hit a wall, couldn't get a single word out of her.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:peng-ding-zi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "所以这评选是由学生会那边说了算……难怪，我上次也白忙一场，什么都没打听到。",
+      "en": "So the decision rests with the student council side... No wonder—I wasted my effort last time too, found out nothing.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bai-mang-yi-chang"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等，他还在打字。他说这学期一直在开夜车，准备转专业考试！白天上课晚上打工！",
+      "en": "Wait, he's still typing. He says he's been pulling all-nighters all semester, prepping for the major-transfer exam! Classes by day, work by night!",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:kai-ye-che"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，转专业？就他还转？我跟你说，这借口编得……",
+      "en": "Ha, change majors? Him? Let me tell you, that excuse is made up—",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "他把复习资料截图发出来了，阿凯，那笔记比你的脸还厚。",
+      "en": "He just sent screenshots of his study materials—Akai, those notes are thicker than your face.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "……行吧。那成绩下滑他怎么不说？",
+      "en": "...Fine. Then why didn't he say anything about his grades dropping?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "他说有苦说不出，讲了怕大家觉得他找借口，就干脆什么都不讲。",
+      "en": "He says he had troubles he couldn't voice—he was afraid we'd think he was making excuses, so he just said nothing.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:you-ku-shuo-bu-chu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我们真看走眼了，我一直以为他纯粹是懒。",
+      "en": "We really misjudged him—I always thought he was just plain lazy.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kan-zou-yan"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "可不是嘛，玩的玩，忙的忙，咱俩天天惦记火锅，人家在图书馆开夜车。",
+      "en": "Right? Some of us were having fun, some were grinding—while we obsessed over hotpot, he was pulling all-nighters at the library.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-ye-che"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，多一个人热闹。就是说，旅行五个人的话，房间得重新排，我得记一下……",
+      "en": "Whatever, more people is more fun. I mean, if it's five of us, we'll need to redo the rooms, let me note that...",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "行了，我给他个台阶：作业补交的事我来想办法，跟老师说清楚就行，别再躲了。",
+      "en": "Alright, I'll give him a way out: I'll figure out the make-up homework, just explain it to the teacher, and stop hiding.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正，这事儿说出来又不丢人，早说大家也不用瞎操心一学期。",
+      "en": "Anyway, saying it out loud isn't embarrassing—he could've saved us a semester of worrying for nothing.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-cao-xin"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "对了，他打工那家奶茶店我常去，那位师傅的珍珠做得一绝，我上次摔了一跤都想来一杯压压惊。",
+      "en": "Oh right, I go to that bubble tea shop where he works all the time. The owner's tapioca is amazing—last time I took a tumble, even then I wanted one to calm my nerves.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "你这家伙的比喻永远不在点上。……胶带呢，广告牌掉了拿胶带粘的那个？",
+      "en": "Your metaphors are always off. ...You mean the sign that fell and they taped it back with adhesive tape?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等，阿凯，你打工的店……是不是小雨也在那儿？",
+      "en": "Wait, Akai—the shop he works at... isn't that where Xiaoyu is too?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "akai",
+      "text": "啊？我、我不知道啊，我怎么知道她去哪打工——",
+      "en": "Huh? I—I didn't know that, how would I know where she works—",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "大刘发了张排班表：小雨周六的班跟他全重合！备注还写着，她要带一个朋友来喝奶茶！",
+      "en": "Da Liu just sent a shift schedule: Xiaoyu's Saturday shift fully overlaps his! And the note says she's bringing a friend for bubble tea!",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "哪个朋友？！……诶，今天食堂吃啥？",
+      "en": "Which friend?! ...Hey, so what's for dinner at the cafeteria today?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "又转移话题。没准儿那个朋友就是正主呢——阿凯，周六你去不去？",
+      "en": "Changing the subject again. Maybe that friend is the one involved—Akai, are you going Saturday or not?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-zhunr"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "换你来说：要是你朋友什么都不说躲了一学期，你是先生气，还是先问他怎么了？",
+      "en": "Your turn: if a friend went silent and hid for a whole semester, would you get angry first, or ask them what happened first?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bie-dou-le",
+      "term": "别逗了",
+      "pinyin": "bié dòu le",
+      "meaningEn": "oh come on / you're kidding me",
+      "register": "spoken",
+      "example": "你说你一天能背五百个单词？别逗了，先把今天的背完。",
+      "exampleEn": "You say you can memorize five hundred words a day? Come on, finish today's first.",
+      "meaningZh": "表示不相信对方说的话，语气轻松，带点调侃",
+      "usageNote": "朋友之间开玩笑或不信对方的话时用，语气轻，不礼貌程度低。",
+      "level": 5
+    },
+    {
+      "id": "expr:peng-ding-zi",
+      "term": "碰钉子",
+      "pinyin": "pèng dīngzi",
+      "meaningEn": "to be rebuffed; to hit a wall when asking for something",
+      "register": "spoken",
+      "example": "我想提前下班去接孩子，结果跟老板一开口就碰钉子。",
+      "exampleEn": "I wanted to leave work early to pick up my kid, but got shot down the moment I asked the boss.",
+      "meaningZh": "求人办事被拒绝，话没说成",
+      "usageNote": "常用在去请求、打听某事却遭到拒绝或冷遇时，语气中性偏无奈。",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-mang-yi-chang",
+      "term": "白忙一场",
+      "pinyin": "bái máng yī chǎng",
+      "meaningEn": "to work hard for nothing; efforts wasted",
+      "register": "spoken",
+      "example": "排了三小时队买演唱会门票，到我这儿没了，白忙一场。",
+      "exampleEn": "Queued three hours for concert tickets and they sold out before my turn—what a waste.",
+      "meaningZh": "花了力气和时间，结果什么都没得到",
+      "usageNote": "事情结果落空时用，带点遗憾但不严重，很口语。",
+      "level": 5
+    },
+    {
+      "id": "expr:kai-ye-che",
+      "term": "开夜车",
+      "pinyin": "kāi yè chē",
+      "meaningEn": "to stay up late working or studying; to burn the midnight oil",
+      "register": "spoken",
+      "example": "下周考试，这几天我天天开夜车，黑眼圈都出来了。",
+      "exampleEn": "Exams next week—I've been burning the midnight oil every day, dark circles and all.",
+      "meaningZh": "熬夜学习或工作",
+      "usageNote": "学生和上班族都常用，一般指临时赶工或备考熬夜，不带贬义。",
+      "level": 6
+    },
+    {
+      "id": "expr:you-ku-shuo-bu-chu",
+      "term": "有苦说不出",
+      "pinyin": "yǒu kǔ shuō bù chū",
+      "meaningEn": "to have troubles one can't voice; suffering in silence",
+      "register": "spoken",
+      "example": "帮同事背了锅，领导还批评我，我这是有苦说不出。",
+      "exampleEn": "I took the blame for a coworker and the boss criticized me for it—I had no way to explain myself.",
+      "meaningZh": "心里有难处，但说不出口或说了别人也不理解",
+      "usageNote": "形容委屈、难处没法讲出来，聊天里常带同情语气。",
+      "level": 6
+    },
+    {
+      "id": "expr:kan-zou-yan",
+      "term": "看走眼",
+      "pinyin": "kàn zǒu yǎn",
+      "meaningEn": "to misjudge someone or something; to be wrong about what you saw",
+      "register": "spoken",
+      "example": "我以为他很小气，没想到他抢着买单，真是我看走眼了。",
+      "exampleEn": "I thought he was stingy, but he grabbed the bill—guess I misjudged him.",
+      "meaningZh": "判断错了，原本的看法不对",
+      "usageNote": "发现自己以前看错人、看错事时用，常带自嘲。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:chi-cu",
+    "expr:mei-zhunr",
+    "expr:xia-cao-xin"
+  ],
+  "mission": {
+    "question": "你觉得大刘早该跟大家说实话，还是他偷偷开夜车、什么都不说也情有可原？站哪边？",
+    "questionEn": "Do you think Da Liu should have told everyone the truth earlier, or is it understandable that he kept quiet while secretly studying and working? Whose side are you on?",
+    "mustUse": [
+      "expr:kai-ye-che",
+      "expr:you-ku-shuo-bu-chu"
+    ],
+    "starter": "我觉得吧，他之所以不说，是因为……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:46:38.235Z",
+  "focus": {
+    "words": [
+      "无奈",
+      "病毒",
+      "师傅",
+      "胶带"
+    ],
+    "grammar": [
+      "g5-you2",
+      "g5-a-de-a"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.92578125,
+    "challengeShare": 0.07421875,
+    "coverageByLevel": {
+      "1": 0.6328125,
+      "2": 0.794921875,
+      "3": 0.85546875,
+      "4": 0.88671875,
+      "5": 0.92578125,
+      "6": 0.939453125,
+      "7": 0.982421875
+    },
+    "aboveLevel": [
+      "澄清",
+      "账号",
+      "盗",
+      "开口",
+      "评选",
+      "难怪",
+      "借口",
+      "截",
+      "纯粹",
+      "懒",
+      "可不是",
+      "嘛",
+      "惦记",
+      "火锅",
+      "啦",
+      "就是说",
+      "丢人",
+      "绝",
+      "惊",
+      "家伙",
+      "比喻",
+      "粘",
+      "不知",
+      "重合",
+      "注",
+      "主"
+    ],
+    "gradedAt": "2026-12-03T11:46:38.244Z"
+  }
+}
