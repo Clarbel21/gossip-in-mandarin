@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-011",
+  "seriesId": "flat-01",
+  "episode": 11,
+  "level": 5,
+  "title": "群里来了个林姐",
+  "teaser": "群里突然多了个想搬进来的陌生人，她到底是真租客，还是刘阿姨派来摸底的？",
+  "teaserEn": "A stranger suddenly joins the group chat wanting to move in — is she a real tenant, or Auntie Liu's spy?",
+  "previously": "上集小周的猫被张叔当场看见，酸奶原来一直是阿豪喝的，三人正愁房子到底搬还是不搬。昨晚群里还多了一个自称想租房的陌生人。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都别睡了，睁眼看手机！那个林姐，半夜一点还在群里发消息。",
+      "en": "Nobody sleep, open your eyes and check your phones! That Lin Jie was still messaging the group at one in the morning.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……她是不是想让我们提前搬走啊？",
+      "en": "Um... is she trying to get us to move out early?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "先别急！她问房租、问水电，还问能不能养宠物。养宠物！这是冲着谁来的？",
+      "en": "Hold your horses! She asked about rent, utilities, and whether pets are allowed. Pets! Who do you think that's aimed at?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xian-bie-ji"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，问宠物这种事，房东为难也正常……可能是我想多了。",
+      "en": "I mean, it's normal for a landlord to feel awkward about pet questions... maybe I'm overthinking it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "那个……我昨晚其实已经偷偷摸过底了哈。翻了林姐的朋友圈。",
+      "en": "Well... I actually already quietly did some digging on her last night. Went through Lin Jie's Moments.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "哟？说说，查到啥了？",
+      "en": "Oh? Go on, what did you find?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "aqing",
+      "text": "硕士毕业，在外企做文案，自我介绍写得跟散文似的，特别靠谱嘛。",
+      "en": "Master's degree, copywriter at a foreign company. Her self-intro reads like prose — super legit.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "学位比我们仨加起来都高，这可是外界来的精英啊。",
+      "en": "Her degree beats all three of us combined. An elite from the outside world, huh.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "别看学历，先看人品。人的直觉这东西，我可是选修过的。",
+      "en": "Forget credentials, look at character first. Reading people — I minored in that.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "你这直觉是哪门课修来的嘛，我就随口一问哈。",
+      "en": "Which class did that intuition of yours come from, hm? Just asking casually.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "所以昨晚我直接在群里问她：你怎么知道我们在招室友？",
+      "en": "So last night I just asked her straight in the group: how did you know we're looking for a roommate?",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "然后呢？她怎么说？",
+      "en": "And then? What did she say?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "dayu",
+      "text": "她跟我兜圈子！一会儿说朋友介绍的，一会儿说看到中介发的。",
+      "en": "She kept beating around the bush with me! First a friend told her, then she saw an agent's listing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dou-quan-zi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我把聊天记录都甩群里了，你们自己看，回答跟背公式似的。",
+      "en": "I tossed the chat log right into the group — see for yourselves, her answers were like reciting formulas.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "可不是嘛，刚认识那会儿客客气气，一问关键的就开始打太极了哈。",
+      "en": "Right? All polite at the start, but the moment you hit the key question, she starts dodging.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ke-bu-shi-ma"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "往好了说，她就是个中介。往坏了说，这房子八成要卖。",
+      "en": "Best case, she's just an agent. Worst case, this place is probably being sold.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wang-hao-le-shuo"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "大雨，话不能说死嘛，现在都不好说。",
+      "en": "Dayu, don't talk in absolutes — it's hard to say at this point.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-hao-shuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周，你呢？别告诉我也是都行都行。",
+      "en": "Xiao Zhou, you? Don't tell me it's another 'either works'.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行……要不，走一步看一步？",
+      "en": "Either works either works... how about we take it one step at a time?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "得了吧，都行能行出个啥来？猫还等着放风呢！",
+      "en": "Oh please, what's 'either works' ever going to accomplish? The cat's dying to get out!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:de-le-ba"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……说到猫，要是林姐真搬进来，肯定藏不住。现在最要紧的是保卫猫。",
+      "en": "Um... speaking of the cat, if Lin Jie really moves in, we can't hide it. The top priority right now is defending the cat.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "保卫猫？你这话说得跟要打仗似的。",
+      "en": "Defend the cat? You make it sound like we're going to war.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "我在群里给她回了句'欢迎聊聊哈'，客客气气的，先看看她态度嘛。",
+      "en": "I replied to her in the group with 'happy to chat' — all polite, just to see her attitude first.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "你……行，这事儿不能惯着，看她怎么接。",
+      "en": "You... fine. We can't let this slide — let's see how she responds.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "等等，她刚发来一条语音……你们听。",
+      "en": "Wait, she just sent a voice message... listen.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "'刘阿姨让我来问问，你们是不是还养着一只猫呀？'……",
+      "en": "'Auntie Liu asked me to check — are you still keeping a cat?'...",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "猫的事连张叔都刚知道，她从哪儿听来的？",
+      "en": "Even Uncle Zhang only just found out about the cat. Where did she hear it from?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要是你们，是先回她，还是先去找刘阿姨问清楚？",
+      "en": "If it were you — reply to her first, or go straight to Auntie Liu to get the full story?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xian-bie-ji",
+      "term": "先别急",
+      "pinyin": "xiān bié jí",
+      "meaningEn": "hold on, don't rush; calm down first",
+      "register": "spoken",
+      "example": "先别急，快递丢了可以找客服，说不定明天就到了。",
+      "exampleEn": "Don't panic yet — you can contact customer service about the lost package; it might arrive tomorrow.",
+      "meaningZh": "先冷静一下，别着急下结论或行动",
+      "usageNote": "朋友之间安抚对方、让对方慢一点再判断时用，语气温和，也可以带点命令感，不礼貌程度低。",
+      "level": 5
+    },
+    {
+      "id": "expr:dou-quan-zi",
+      "term": "兜圈子",
+      "pinyin": "dōu quān zi",
+      "meaningEn": "to beat around the bush; to talk in circles",
+      "register": "spoken",
+      "example": "你到底借不借钱？别跟我兜圈子了。",
+      "exampleEn": "Are you lending me the money or not? Stop beating around the bush.",
+      "meaningZh": "说话绕来绕去，不直接说重点",
+      "usageNote": "抱怨或指出对方不肯直说时用，带轻微不耐烦的语气，不粗鲁。",
+      "level": 6
+    },
+    {
+      "id": "expr:ke-bu-shi-ma",
+      "term": "可不是嘛",
+      "pinyin": "kě bú shì ma",
+      "meaningEn": "exactly! you're so right; tell me about it",
+      "register": "spoken",
+      "example": "可不是嘛，这天气一出门就出汗。",
+      "exampleEn": "Tell me about it — you start sweating the second you step outside in this weather.",
+      "meaningZh": "表示强烈同意对方刚才说的话",
+      "usageNote": "接别人话头表示赞同，语气热烈自然，任何场合都合适。",
+      "level": 5
+    },
+    {
+      "id": "expr:wang-hao-le-shuo",
+      "term": "往好了说",
+      "pinyin": "wǎng hǎo le shuō",
+      "meaningEn": "best-case scenario; putting it kindly",
+      "register": "spoken",
+      "example": "往好了说他是忘了，往坏了说他是故意不想还钱。",
+      "exampleEn": "Best case, he forgot; worst case, he deliberately doesn't want to pay you back.",
+      "meaningZh": "从最好的角度估计情况（暗示实际情况可能更糟）",
+      "usageNote": "分析情况时先给出最乐观的估计，暗示后面要说不好的，语气带点无奈。",
+      "level": 5
+    },
+    {
+      "id": "expr:de-le-ba",
+      "term": "得了吧",
+      "pinyin": "dé le ba",
+      "meaningEn": "oh come on; give me a break",
+      "register": "slang",
+      "example": "得了吧，你说你天天健身，我上周末还看见你躺沙发上打游戏。",
+      "exampleEn": "Come on, you claim you work out every day, but I saw you gaming on the couch last weekend.",
+      "meaningZh": "表示不相信或不耐烦，觉得对方说的话不靠谱",
+      "usageNote": "反驳朋友或吐槽时用，语气随意带点不耐烦，熟人之间没问题，对长辈或领导别说。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-hao-shuo",
+    "expr:zou-yi-bu-kan-yi-bu"
+  ],
+  "mission": {
+    "question": "林姐问猫的事，你觉得该先回她，还是先去找刘阿姨把话问清楚？",
+    "questionEn": "Lin Jie is asking about the cat — should we reply to her first, or go straight to Auntie Liu to get the full story?",
+    "mustUse": [
+      "expr:xian-bie-ji"
+    ],
+    "starter": "我觉得吧，得先……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:53:55.077Z",
+  "focus": {
+    "words": [
+      "公式",
+      "硕士",
+      "为难",
+      "散文",
+      "选修",
+      "学位",
+      "外界",
+      "保卫"
+    ],
+    "grammar": [
+      "g5-state-comp2",
+      "g5-ba3"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8894348894348895,
+    "challengeShare": 0.12009803921568628,
+    "coverageByLevel": {
+      "1": 0.6314496314496314,
+      "2": 0.7518427518427518,
+      "3": 0.8132678132678133,
+      "4": 0.8452088452088452,
+      "5": 0.8894348894348895,
+      "6": 0.9238329238329238,
+      "7": 0.9631449631449631
+    },
+    "aboveLevel": [
+      "睁",
+      "眼看",
+      "宠物",
+      "外企",
+      "文",
+      "自我",
+      "谱",
+      "嘛",
+      "精英",
+      "别看",
+      "学历",
+      "人品",
+      "直觉",
+      "招",
+      "聊",
+      "甩",
+      "太极",
+      "要不",
+      "藏",
+      "要紧",
+      "打仗",
+      "惯"
+    ],
+    "gradedAt": "2026-12-03T11:53:55.088Z"
+  }
+}

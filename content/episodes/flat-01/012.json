@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-012",
+  "seriesId": "flat-01",
+  "episode": 12,
+  "level": 5,
+  "title": "林姐到底是来干嘛的",
+  "teaser": "神秘林姐半夜追问猫的事，三人一查，发现她根本不认识刘阿姨！",
+  "teaserEn": "Mystery Lin Jie keeps asking about the cat at midnight — but it turns out she doesn't even know the landlord!",
+  "previously": "上集小周的猫被张叔当场看见，酸奶原来一直是阿豪喝的，昨晚群里还多了个自称想租房的林姐，半夜还在打听猫的事。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "起来起来！林姐又发语音了，半夜十二点半，问的还是猫。",
+      "en": "Get up! Lin Jie sent another voice message at half past midnight — still asking about the cat.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我说怎么手机一直震……她一个人一晚上发了五条，我不敢点开。",
+      "en": "So that's why my phone kept buzzing... She sent five messages tonight alone, I didn't dare open them.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用怕？我跟你说，她就是在摸底。房租一个字不问，光问猫。",
+      "en": "What's to be scared of? I'm telling you, she's just probing. Doesn't ask a word about rent, only about the cat.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mo-di"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "先别急哈。可能人家真想租房，就是有点怕猫毛，随口问问嘛。",
+      "en": "Hold on. Maybe she really does want to rent, she's just a bit wary of cat fur, casually asking.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xian-bie-ji"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "怕猫毛的人半夜问猫？这日子过得跟研究所做课题似的。",
+      "en": "Someone worried about cat fur asking about it at midnight? She's living like she's running a research project.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "要说嘛……她每次都不直接问，全绕弯子，我还真有点毛了。",
+      "en": "Come to think of it... she never asks directly, always goes around in circles. I'm getting a bit creeped out.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:rao-wan-zi",
+        "expr:yao-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不咱直接问刘阿姨？算了算了，大半夜的。",
+      "en": "Um... maybe we should just ask Liu Ayi directly? Never mind, it's the middle of the night.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "问就问，我这不打了？这事儿不能拖。",
+      "en": "Then let's ask — I'm calling her right now. This can't wait.",
+      "tone": "setup",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "通了。刘阿姨说她根本不认识什么林姐，也从没让谁来看房。",
+      "en": "She picked up. Liu Ayi says she doesn't know any Lin Jie at all, and never sent anyone to view the place.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "不会吧……那她进群是干嘛的？",
+      "en": "No way... then why is she in the group?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "自称想租房？谁信啊。合租群还能混进外人，这安全管理跟没锁门似的。",
+      "en": "Claims she wants to rent? Who'd believe that. An outsider got into our group chat — our security's basically an unlocked door.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shui-xin-a"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "……等等，我翻到聊天记录了。林姐的头像，跟上回来'看房'那个租客，是同一张照片。",
+      "en": "...Wait, I found it in the chat history. Lin Jie's profile picture is the same photo as that 'prospective tenant' from last time.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！八成是中介放进来的人，想把咱们挑毛病，好赶人收房。",
+      "en": "I knew it! Probably someone the agent sent in, hunting for faults so they can kick us out and take the place back.",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-mao-bing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "往好了说，人家只是提前看房。可这么问猫……我住了一年，酸甜苦辣都在这儿，突然被当成随时能搬走的人，真有苦说不出。",
+      "en": "Best case, she's just viewing the place early. But asking about the cat like that... I've lived here a year, all my ups and downs are here, and suddenly I'm treated like someone who could move out any day. I don't even know where to start complaining.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:you-ku-shuo-bu-chu",
+        "expr:wang-hao-le-shuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "哎哎，不至于。猫的事合同里写了，依照合同来，谁也不能强迫咱搬。这是法制社会，听明白了没？",
+      "en": "Hey, it's not that bad. The cat's covered in the contract. We go by the contract, nobody can force us out. This is a society of laws, got it?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，合同确实写了……可能是我想多了，年度最佳室友还是得靠合同保命。",
+      "en": "I think the contract does say so... maybe I'm overthinking, but this year's best roommate award goes to the contract for saving our lives.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "行了别贫了。房租交齐、猫有合同，中介想挑毛病也挑不出来，咱怕什么？",
+      "en": "Enough joking. Rent's paid, the cat's in the contract — the agent can't find a single fault, so what are we afraid of?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-mao-bing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "道理是这个道理哈。可这心里……你们懂的，总觉得被人盯着。",
+      "en": "That's true, but emotionally... you know how it is, feels like someone's watching us.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "手机响了。坏了，林姐在群里@所有人了。",
+      "en": "My phone's buzzing. Uh-oh, Lin Jie just @-mentioned everyone in the group.",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她写……'你们别查了，我不是租客——我是张叔的女儿，我爸让我来给你们透个底的。'",
+      "en": "It says... 'Stop investigating. I'm not a tenant — I'm Uncle Zhang's daughter. Dad sent me to tip you off.'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "aqing",
+      "text": "你别说，张叔平时看猫的眼神那么凶，居然偷偷让女儿来报信……",
+      "en": "You don't say — Zhang always glares at the cat so fiercely, yet he secretly sent his daughter to warn us...",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-bie-shuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "话是这么说，可他到底想干嘛？明天回林姐，还是直接上楼找张叔？你们说说看。",
+      "en": "That may be so, but what does he actually want? Reply to Lin Jie tomorrow, or go upstairs and talk to Zhang face to face? What do you all think?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:mo-di",
+      "term": "摸底",
+      "pinyin": "mō dǐ",
+      "meaningEn": "to probe, to size someone up secretly",
+      "register": "spoken",
+      "example": "面试之前，老板先找同事聊了聊，想摸摸我的底。",
+      "exampleEn": "Before the interview, my boss chatted with my coworkers first to size me up.",
+      "meaningZh": "暗中了解对方情况",
+      "usageNote": "Common when someone is quietly gathering info before making a move; neutral, slightly suspicious tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:rao-wan-zi",
+      "term": "绕弯子",
+      "pinyin": "rào wān zi",
+      "meaningEn": "to beat around the bush",
+      "register": "spoken",
+      "example": "他有话就直说，从来不爱绕弯子。",
+      "exampleEn": "He says what he means and never beats around the bush.",
+      "meaningZh": "说话不直接",
+      "usageNote": "Used when someone avoids saying what they really mean; mildly annoyed tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:shui-xin-a",
+      "term": "谁信啊",
+      "pinyin": "shéi xìn a",
+      "meaningEn": "who would believe that?",
+      "register": "slang",
+      "example": "他说自己天天五点起床锻炼？谁信啊。",
+      "exampleEn": "He says he gets up at five every day to work out? Who'd believe that.",
+      "meaningZh": "表示不相信",
+      "usageNote": "Rhetorical dismissal of a claim; casual, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:tiao-mao-bing",
+      "term": "挑毛病",
+      "pinyin": "tiāo máo bìng",
+      "meaningEn": "to nitpick, to find fault",
+      "register": "spoken",
+      "example": "我妈总挑我的毛病，连袜子放哪儿都要管。",
+      "exampleEn": "My mom always nitpicks — even where I put my socks.",
+      "meaningZh": "故意找缺点",
+      "usageNote": "Common complaint about someone being overly critical; negative but everyday.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-ku-shuo-bu-chu",
+      "term": "有苦说不出",
+      "pinyin": "yǒu kǔ shuō bù chū",
+      "meaningEn": "to suffer in silence, unable to voice your grievance",
+      "register": "spoken",
+      "example": "帮朋友带娃一周，累得不行还不好意思抱怨，真是有苦说不出。",
+      "exampleEn": "I babysat my friend's kid for a week, was exhausted but felt too awkward to complain — total silent suffering.",
+      "meaningZh": "心里委屈但没法说",
+      "usageNote": "For situations where complaining would be awkward or useless; sympathetic tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:yao-shuo",
+      "term": "要说",
+      "pinyin": "yào shuō",
+      "meaningEn": "if you ask me, when it comes to...",
+      "register": "spoken",
+      "example": "要说这家店的火锅，还是他家的毛肚最好吃。",
+      "exampleEn": "If you ask me about this hotpot place, the beef tripe is the best thing on the menu.",
+      "meaningZh": "提起某话题发表看法",
+      "usageNote": "Opens an opinion naturally in conversation; neutral.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-bie-shuo",
+      "term": "你别说",
+      "pinyin": "nǐ bié shuō",
+      "meaningEn": "actually, surprisingly (introducing an unexpected observation)",
+      "register": "spoken",
+      "example": "你别说，楼下那家小面馆味道还挺正宗。",
+      "exampleEn": "Actually, that little noodle shop downstairs is surprisingly authentic.",
+      "meaningZh": "引出意外的发现",
+      "usageNote": "Marks mild surprise at something that turned out better or different than expected.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:xian-bie-ji",
+    "expr:wang-hao-le-shuo"
+  ],
+  "mission": {
+    "question": "张叔明明讨厌猫，却偷偷让女儿来给我们透底——你说他到底是好心还是另有目的？如果是你，会先回林姐，还是直接找张叔当面聊？",
+    "questionEn": "Uncle Zhang hates the cat, yet secretly sent his daughter to tip you off — is he kind-hearted, or does he have another motive? Would you reply to Lin Jie first, or talk to Zhang face to face?",
+    "mustUse": [
+      "expr:mo-di",
+      "expr:you-ku-shuo-bu-chu"
+    ],
+    "starter": "要说张叔这个人吧，我觉得……",
+    "partnerRole": "xiaozhou"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:54:56.776Z",
+  "focus": {
+    "words": [
+      "酸甜苦辣",
+      "法制",
+      "强迫",
+      "年度",
+      "研究所"
+    ],
+    "grammar": [
+      "g5-passive3",
+      "g5-yizhao"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8969555035128806,
+    "challengeShare": 0.11007025761124122,
+    "coverageByLevel": {
+      "1": 0.585480093676815,
+      "2": 0.7353629976580797,
+      "3": 0.8220140515222483,
+      "4": 0.8618266978922716,
+      "5": 0.8969555035128806,
+      "6": 0.936768149882904,
+      "7": 0.955503512880562
+    },
+    "aboveLevel": [
+      "震",
+      "嘛",
+      "要不",
+      "算了",
+      "拖",
+      "从没",
+      "自称",
+      "混",
+      "聊",
+      "跟上",
+      "同",
+      "当成",
+      "哎",
+      "不至于",
+      "最佳",
+      "命",
+      "盯",
+      "眼神",
+      "凶"
+    ],
+    "gradedAt": "2026-12-03T11:54:56.787Z"
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-010",
+  "seriesId": "flat-01",
+  "episode": 10,
+  "level": 5,
+  "title": "不卖了，但大雨要走",
+  "teaser": "房子不卖了，大雨却铁了心要走，剩下的室友该凑合还是宁缺毋滥？",
+  "teaserEn": "The landlord's not selling anymore — but Dayu's still leaving. Wait for the right roommate, or just make do?",
+  "previously": "上集小周的猫被张叔当场看见，酸奶原来一直是阿豪喝的，三人正愁房子到底搬还是不搬。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你们说，我刚从刘阿姨那儿回来，猜猜她答复是啥？",
+      "en": "Guess what Liu Ayi's answer was — I just got back from her place.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……是不是让我们下个月就搬走？",
+      "en": "Um... is she making us move out next month?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "不会吧，难道房租要涨？我先说好，我可付不起。",
+      "en": "No way — rent going up? Just saying now, I can't afford that.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "房子不卖了！买家那边反悔，这买卖直接黄了。",
+      "en": "The house isn't being sold! The buyer backed out — the whole deal fell through.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "真的假的？那我们能继续住——",
+      "en": "Seriously? Then we can keep living—",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "先别高兴，话还没说完呢——我要搬走。",
+      "en": "Don't celebrate yet, I'm not done — I'm moving out.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "aqing",
+      "text": "啊？房子不卖了你还走？这是为什么嘛。",
+      "en": "What? The house isn't being sold and you're still leaving? Why though?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "福田那边给了我个岗位，能往上走一走，我不能耽误自己。",
+      "en": "There's a position for me in Futian, a chance to move up. I can't hold myself back.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "唉，天下没有不散的筵席哈……我就随口一说，你们懂的。",
+      "en": "Sigh, all good things must come to an end... just saying, you know how it is.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tian-xia-mei-you-bu-san-de-yan-xi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "分离这种事……可能是我想多了哈，但我觉得早晚都免不了。",
+      "en": "Separation... maybe I'm overthinking, but I feel like it's unavoidable sooner or later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "其实……哪怕以后房租再艰难，我还是想留下来，没别的意思哈。",
+      "en": "Actually... even if rent gets really tough later, I still want to stay. No other meaning, just saying.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "你这叫嘴硬，舍不得就直说，这还用绕？",
+      "en": "That's just being stubborn — if you'll miss us, say it. Why beat around the bush?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "谁舍不得了！我就是觉得这个房子……风水好。",
+      "en": "Who said I'll miss anyone! I just think this apartment has... good feng shui.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那……要不要再找一个人进来？要不……算了，你们决定。",
+      "en": "So... should we find another person? Or... never mind, you two decide.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "找可以，但得宁缺毋滥。宁可空着，也不能随便塞一个进来。",
+      "en": "We can look, but quality over quantity. Better to leave the room empty than take just anyone.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ning-que-wu-lan"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎呀，先找个能将就的嘛，回头碰到合适的再换嘛，你们懂的。",
+      "en": "Come on, find someone we can make do with first, then swap them out later when someone better comes along. You get me.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiang-jiu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "将就？我跟你说，到时候中介肯定走后门，塞他七大姑八大姨进来。",
+      "en": "Make do? I'm telling you, the agent will pull strings and stuff his relatives in here.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiang-jiu"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "别看她嗓门大，其实心细得很，这种人不好找的嘛。",
+      "en": "Don't judge her by her loud voice — she's actually really thoughtful. People like that are hard to find.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-kan"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "哟，人都没影儿呢你就替她说话了。这事儿不能惯着，进来住的必须靠谱。",
+      "en": "Oh, she's not even here yet and you're already sticking up for her. We can't let this slide — whoever moves in has to be reliable.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行，我觉得吧，咱走一步看一步，先把大雨送走……",
+      "en": "Either's fine, either's fine. I think let's take it one step at a time — first, send Dayu off...",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "说归说，你们俩其实谁都不想真搬，对吧？",
+      "en": "But all jokes aside — neither of you actually wants to move, right?",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:shuo-gui-shuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "……",
+      "en": "...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "这么一说……好像还真是哈。",
+      "en": "Now that you mention it... that might actually be true.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhe-me-yi-shuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "行行行，我不吵了，我去给我那堆电池打包。",
+      "en": "Fine, fine, I'll stop arguing — I'll go pack up my pile of batteries.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……你新小区治安怎么样？我担心猫……不是，我是说大家。",
+      "en": "Um... how's security in your new neighborhood? I'm worried about the cat... I mean, about everyone.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "放心，那边小区治安好得很，就是物业费贵，我半个月工资都交给物业了。",
+      "en": "Relax, security there is great — the property fees are brutal though, half a month's salary goes to them.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "咦，手机响了一下……咱仨的群里多了个陌生人，你们看。",
+      "en": "Huh, the phone just beeped... there's a stranger in our three-person group chat. Look.",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "“你好，我看到你们在找室友，方便聊聊吗？”……这人谁啊？什么来头还不好说。",
+      "en": "\"Hi, I saw you're looking for a roommate — mind if we chat?\" ...Who is this? Hard to say where they came from.",
+      "tone": "hook",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:bu-hao-shuo"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "没准儿是好事呢？不过……你们说，我们该先回她，还是先问刘阿姨？",
+      "en": "Maybe it's a good thing? But tell me — do we reply to her first, or ask Liu Ayi first?",
+      "tone": "invite",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:mei-zhunr"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tian-xia-mei-you-bu-san-de-yan-xi",
+      "term": "天下没有不散的筵席",
+      "pinyin": "tiānxià méiyǒu bú sàn de yánxí",
+      "meaningEn": "all good things must come to an end; no feast lasts forever",
+      "register": "spoken",
+      "example": "同事离职那天大家都说，天下没有不散的筵席，聚一聚算送行了。",
+      "exampleEn": "When our coworker quit, everyone said all feasts must end, and got together as a send-off.",
+      "meaningZh": "相聚总有结束的时候，用来感叹分别",
+      "usageNote": "聊天里感叹分别时用，语气感慨但不沉重，很常用。",
+      "level": 6
+    },
+    {
+      "id": "expr:ning-que-wu-lan",
+      "term": "宁缺毋滥",
+      "pinyin": "nìng quē wú làn",
+      "meaningEn": "would rather have a gap than accept something inferior",
+      "register": "neutral",
+      "example": "招人这事我们一直宁缺毋滥，空了三个月也没随便签。",
+      "exampleEn": "We've always preferred leaving a hiring spot empty over settling — it stayed open three months.",
+      "meaningZh": "宁可缺少，也不要不合适的来凑数",
+      "usageNote": "谈选人、选物时用，表示标准不能降低，语气认真。",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-yi-bu-kan-yi-bu",
+      "term": "走一步看一步",
+      "pinyin": "zǒu yī bù kàn yī bù",
+      "meaningEn": "take it one step at a time; figure it out as we go",
+      "register": "spoken",
+      "example": "毕业以后去哪个城市？走一步看一步吧，先把手头实习做完。",
+      "exampleEn": "Which city after graduation? I'll take it one step at a time — first finish this internship.",
+      "meaningZh": "先做眼前的事，以后的情况以后再说",
+      "usageNote": "计划没定、不想想太远时用，带点无奈但轻松。",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-kan",
+      "term": "别看",
+      "pinyin": "bié kàn",
+      "meaningEn": "don't be fooled by; even though it may seem...",
+      "register": "spoken",
+      "example": "别看这家店门面小，老板做的面是全城最好吃的。",
+      "exampleEn": "Don't be fooled by the tiny storefront — the owner makes the best noodles in town.",
+      "meaningZh": "不要因为表面现象就下判断，后面接真实情况",
+      "usageNote": "口语里为某人或某事'正名'时用，如：别看他年轻，本事不小。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-gui-shuo",
+      "term": "说归说",
+      "pinyin": "shuō guī shuō",
+      "meaningEn": "that said; joking aside",
+      "register": "spoken",
+      "example": "说归说，玩笑归玩笑，明天交报告的事你可别忘。",
+      "exampleEn": "That said, jokes aside — don't forget the report's due tomorrow.",
+      "meaningZh": "承认前面说的话，然后转到更重要的点上",
+      "usageNote": "常成对用：说归说，做归做。用来把话题拉回正事。",
+      "level": 6
+    },
+    {
+      "id": "expr:jiang-jiu",
+      "term": "将就",
+      "pinyin": "jiāngjiu",
+      "meaningEn": "to make do; to put up with something less than ideal",
+      "register": "spoken",
+      "example": "沙发还没到货，这两个月我们就在地上铺个垫子将就一下。",
+      "exampleEn": "The sofa hasn't arrived, so we'll make do with a floor mattress for a couple of months.",
+      "meaningZh": "条件不理想也勉强接受、凑合着用",
+      "usageNote": "非常常用的口语词，语气随意，常带无奈。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-hao-shuo",
+      "term": "不好说",
+      "pinyin": "bù hǎo shuō",
+      "meaningEn": "hard to say; can't tell yet",
+      "register": "spoken",
+      "example": "明天会不会下雨？不好说，天气预报天天变。",
+      "exampleEn": "Will it rain tomorrow? Hard to say — the forecast changes every day.",
+      "meaningZh": "情况还不清楚，不好下结论",
+      "usageNote": "被问到不确定的事时用，语气中性，很日常。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zui-ying",
+    "expr:zhe-me-yi-shuo",
+    "expr:mei-zhunr"
+  ],
+  "mission": {
+    "question": "找新室友，你是像大雨一样宁缺毋滥，还是像阿晴那样先凑合？说说你的底线。",
+    "questionEn": "When looking for a new roommate, would you hold out for the right person like Dayu, or make do for now like Aqing? What's your bottom line?",
+    "mustUse": [
+      "expr:ning-que-wu-lan",
+      "expr:jiang-jiu"
+    ],
+    "starter": "我觉得吧，室友这事儿……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T11:52:50.478Z",
+  "focus": {
+    "words": [
+      "分离",
+      "艰难",
+      "答复",
+      "治安",
+      "电池",
+      "买卖"
+    ],
+    "grammar": [
+      "g5-pivot3",
+      "g5-jinguan"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9093137254901961,
+    "challengeShare": 0.09068627450980392,
+    "coverageByLevel": {
+      "1": 0.6495098039215687,
+      "2": 0.7622549019607843,
+      "3": 0.8308823529411765,
+      "4": 0.8504901960784313,
+      "5": 0.9093137254901961,
+      "6": 0.9387254901960784,
+      "7": 0.9730392156862745
+    },
+    "aboveLevel": [
+      "嘛",
+      "田",
+      "岗位",
+      "耽误",
+      "唉",
+      "早晚",
+      "免不了",
+      "风水",
+      "要不",
+      "算了",
+      "宁可",
+      "塞",
+      "哎呀",
+      "走后门",
+      "姨",
+      "惯",
+      "谱",
+      "小区",
+      "陌生",
+      "聊"
+    ],
+    "gradedAt": "2026-12-03T11:52:50.486Z"
+  }
+}
