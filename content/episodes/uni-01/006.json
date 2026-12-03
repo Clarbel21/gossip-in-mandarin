@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-006",
+  "seriesId": "uni-01",
+  "episode": 6,
+  "level": 5,
+  "title": "阿凯的神秘外卖",
+  "teaser": "阿凯每天晚上多点一份外卖送到女生宿舍楼下，这单到底是谁的？",
+  "teaserEn": "Akai has been ordering an extra takeout every night, delivered to the girls' dorm. Who's it for?",
+  "previously": "上集食堂涨价吵了半天，婷婷为了奖学金的事决定亲自去找老师问清楚。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说个事儿，楼下取外卖的兄弟告诉我，阿凯每晚多点一份，送到女生宿舍楼下。",
+      "en": "Guys, listen. The guy who picks up takeout downstairs told me Akai orders an extra one every night, delivered to the girls' dorm.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "啊？那个啊，无所谓啦，小事儿，帮人带的而已。",
+      "en": "Huh? Oh that. No big deal, just picking it up for someone.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "帮人带的？那你神神秘秘的干嘛，问你一句你跟做贼似的。",
+      "en": "Picking it up for someone? Then why so secretive? Ask you one thing and you act like a thief.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shen-shen-mi-mi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，我们讲道理，把线索列一下。第一，时间固定，天天不断。",
+      "en": "Hold on, let's be logical and list the clues. First, fixed timing, every single day.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "第二，你最近准点下线。比方说昨天小组讨论，你八点半准时跑了。",
+      "en": "Second, you've been logging off right on time. Like yesterday's group meeting—you bolted at 8:30 sharp.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "等等等等，那天是我——",
+      "en": "Wait wait wait, that day I was—",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "别打断我，我还没说完呢。第三，你自己想想这三条加起来像什么。",
+      "en": "Don't cut me off, I'm not done. Third, think about what these three add up to.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "就是帮朋友带的！我说真的，你们别瞎猜。",
+      "en": "It's for a friend, I swear! Stop guessing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "那我问你，那份外卖是啥？",
+      "en": "Then tell me, what was in that takeout?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "就……一份奶茶加甜品呗。我自己都饿得能吃下一头牛了，才不点这个。",
+      "en": "Just... milk tea and dessert. I'm so hungry I could eat a whole cow, I'd never order that for myself.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "家人们，露馅儿了吧！哪个饿疯的男生给自己点奶茶加甜品？",
+      "en": "Guys, busted! What starving guy orders milk tea and dessert for himself?",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我嘴硬了吗？我哪有嘴硬，我说的是事实。",
+      "en": "I'm not being stubborn! What I said is the truth.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "这不就是献殷勤吗，越解释越像，欲盖弥彰啊我跟你讲。",
+      "en": "This is textbook buttering someone up—the more you explain, the worse it looks. You're only making it more obvious.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xian-yin-qin",
+        "expr:yu-gai-mi-zhang"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，你别把事儿说得这么夸张。表白墙那个'302戴眼镜的男生'，说不定大家把两件事混一起了。",
+      "en": "Be reasonable, you're exaggerating. That wall post about 'the guy with glasses in 302'—maybe people mixed up two different things.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "聊八卦归聊八卦，我这可有可靠人士给的情报，比你那个墙可靠多了。",
+      "en": "Gossip is gossip, but I've got intel from a reliable source—way more solid than some wall post.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "行，那我给你算笔账。一份外卖二十，一个月六百。何苦呢？",
+      "en": "Fine, let me do the math. Twenty per order, six hundred a month. Why put yourself through that?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:he-ku-ne"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥……诶，今天食堂吃啥？我突然好饿。",
+      "en": "Uh... hey, what's the cafeteria serving today? I'm suddenly starving.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "你看你看，一提这个你就转移话题，这不就是心虚吗。",
+      "en": "See, see? The second we bring this up, you change the subject. That's guilt, plain and simple.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "话是这么说，但你也没证据啊，纯属想象。",
+      "en": "Fair point, but you've got zero evidence. This is pure imagination.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-shi-zhe-me-shuo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我跟你说，我认识一个女生宿舍的知情人士，她给我透了个底：收外卖的姓沈，不是隔壁班的。",
+      "en": "Listen, I know an insider in the girls' dorm. She clued me in: the girl receiving the food is surnamed Shen, not from the neighboring class.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "姓沈？不是……哦，哦这样啊。那没事儿，无所谓啦。",
+      "en": "Shen? Not— oh. Oh, I see. Then it's fine, no big deal.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "奇怪，他怎么反而松了口气？老王，这情报该不会是你自己加工过的吧。",
+      "en": "Weird, why did he look relieved? Lao Wang, did you embellish that intel a bit?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我这可是交了底的，情报优质得很，你还怀疑我？",
+      "en": "I've laid it all out here—top-quality intel—and you still doubt me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "行，那看证据。外卖照片我截了，备注这儿有字——'给小雨，别说是我送的。'",
+      "en": "Fine, let's look at evidence. I screenshotted the order—there's a note: 'For Xiaoyu. Don't tell her it's from me.'",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等，那谁是中间人？阿凯，你脸怎么红了？",
+      "en": "Wait, then who's the middleman? Akai, why is your face turning red?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "食堂……今天食堂到底吃啥啊，我真的很饿……",
+      "en": "The cafeteria... what's for lunch today, seriously, I'm starving...",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "好了好了，那把问题留给听众：要是阿凯天天送外卖这套献殷勤是你男朋友干的，你觉得有戏还是白花钱？",
+      "en": "Okay okay, let's leave the question to our listeners: if your boyfriend pulled this daily-takeout move, would it work on you or is it money down the drain?",
+      "tone": "invite",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xian-yin-qin",
+        "expr:you-xi"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shen-shen-mi-mi",
+      "term": "神神秘秘",
+      "pinyin": "shén shén mì mì",
+      "meaningEn": "mysterious, secretive (in behavior)",
+      "register": "spoken",
+      "example": "他这两天神神秘秘的，手机一亮就捂住，肯定有事儿。",
+      "exampleEn": "He's been all secretive these past two days, covering his phone whenever it lights up—something's definitely up.",
+      "meaningZh": "形容行为 secretive，不让人知道在干什么",
+      "usageNote": "AABB reduplication, mild teasing tone; used when someone is being cagey about something. Not rude, just playful.",
+      "level": 5
+    },
+    {
+      "id": "expr:lou-xianr",
+      "term": "露馅儿",
+      "pinyin": "lòu xiànr",
+      "meaningEn": "to give oneself away, to be exposed",
+      "register": "spoken",
+      "example": "他假装没去过北京，结果一句地道京腔就露馅儿了。",
+      "exampleEn": "He pretended he'd never been to Beijing, but one sentence of authentic Beijing accent gave him away.",
+      "meaningZh": "隐瞒的事暴露出来了",
+      "usageNote": "Very common in casual talk when someone's secret or lie accidentally comes out. Playful, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:xian-yin-qin",
+      "term": "献殷勤",
+      "pinyin": "xiàn yīn qín",
+      "meaningEn": "to suck up to someone, to curry favor (especially romantically)",
+      "register": "spoken",
+      "example": "他天天帮那个女生占座，明摆着在献殷勤。",
+      "exampleEn": "He saves a seat for that girl every day—he's obviously trying to win her over.",
+      "meaningZh": "为了讨好某人（常指追人）而主动做各种事",
+      "usageNote": "Often slightly teasing or judgmental when talking about someone courting another person. Common in gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-ying",
+      "term": "嘴硬",
+      "pinyin": "zuǐ yìng",
+      "meaningEn": "to refuse to admit something even when obviously wrong",
+      "register": "spoken",
+      "example": "都哭了还嘴硬说电影不好看，谁信啊。",
+      "exampleEn": "You're crying and still insisting the movie wasn't sad—who believes that?",
+      "meaningZh": "明知道错了或者心里承认，嘴上就是不认",
+      "usageNote": "Teasing, common between friends. Says the person's words don't match their true feelings.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-xi",
+      "term": "有戏",
+      "pinyin": "yǒu xì",
+      "meaningEn": "there's hope, it might work out",
+      "register": "slang",
+      "example": "面试官对我笑了三次，感觉这工作有戏。",
+      "exampleEn": "The interviewer smiled at me three times—feels like I've got a shot at this job.",
+      "meaningZh": "有希望成功（常指感情或事情有眉目）",
+      "usageNote": "Very colloquial; used about romance, job applications, any chance of success. Positive and casual.",
+      "level": 5
+    },
+    {
+      "id": "expr:yu-gai-mi-zhang",
+      "term": "欲盖弥彰",
+      "pinyin": "yù gài mí zhāng",
+      "meaningEn": "the more you try to cover it up, the more obvious it gets",
+      "register": "written",
+      "example": "他删了聊天记录还想装没事，欲盖弥彰。",
+      "exampleEn": "He deleted the chat history and tried to act normal—the more he hid it, the more obvious it became.",
+      "meaningZh": "想掩盖真相，结果反而更明显",
+      "usageNote": "A chengyu but common in gossip and teasing. Slightly literary flavor, used when someone's excuse backfires.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:he-ku-ne",
+    "expr:hua-shi-zhe-me-shuo"
+  ],
+  "mission": {
+    "question": "你觉得阿凯天天给小雨送外卖这一套献殷勤有用吗？如果他问你支不支持，你站哪边？",
+    "questionEn": "Do you think Akai's daily takeout-for-Xiaoyu schtick will actually work? If he asked for your support, which side are you on?",
+    "mustUse": [
+      "expr:xian-yin-qin",
+      "expr:you-xi"
+    ],
+    "starter": "我觉得这种献殷勤……",
+    "partnerRole": "laowang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:30:32.226Z",
+  "focus": {
+    "words": [
+      "人士",
+      "比方",
+      "优质"
+    ],
+    "grammar": [
+      "g5-degree-adverbs",
+      "g5-gui-gui"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9092872570194385,
+    "challengeShare": 0.09071274298056156,
+    "coverageByLevel": {
+      "1": 0.6112311015118791,
+      "2": 0.7667386609071274,
+      "3": 0.8315334773218143,
+      "4": 0.8833693304535637,
+      "5": 0.9092872570194385,
+      "6": 0.9287257019438445,
+      "7": 0.9719222462203023
+    },
+    "aboveLevel": [
+      "啦",
+      "而已",
+      "嘛",
+      "贼",
+      "打断",
+      "说真的",
+      "瞎",
+      "一头",
+      "夸张",
+      "表白",
+      "混",
+      "聊",
+      "八卦",
+      "情报",
+      "账",
+      "虚",
+      "情",
+      "哦",
+      "口气",
+      "优质",
+      "截",
+      "注",
+      "别说"
+    ],
+    "gradedAt": "2026-12-03T06:30:32.231Z"
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-008",
+  "seriesId": "uni-01",
+  "episode": 8,
+  "level": 5,
+  "title": "停电夜聊真心话",
+  "teaser": "考试周突然停电，三个人摸黑聊天，阿凯居然说漏了嘴。",
+  "teaserEn": "A sudden blackout during exam week turns into a candle-lit heart-to-heart—and Akai lets a secret slip.",
+  "previously": "上集婷婷为了奖学金评选的事，决定亲自去找老师问清楚，还约了时间要当面问大刘。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，出大事了，咱们楼停电了，群里已经炸了。",
+      "en": "Guys, huge news—our building just lost power and the group chat is blowing up.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，我手机还有电，这考试周停电也太要命了吧。",
+      "en": "Calm down first, my phone still has battery. A blackout during exam week is brutal.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "等会儿，谁把门关了？我刚从食堂回来，摸黑差点撞墙上。",
+      "en": "Wait, who closed the door? I just got back from the dining hall and nearly walked into the wall in the dark.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "你们猜是哪个干的？",
+      "en": "Guess who did this?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "tingting",
+      "text": "老王你打住，讲道理肯定是硬件问题，后勤的人正在远处检修呢，跟哪个没关系。",
+      "en": "Stop right there, Wang. Honestly, it's obviously a hardware issue—facilities are fixing it somewhere far off. It's not some culprit.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "可这黑得不得了啊！咱302可是消息基地，现在彻底瘫痪了，频道全断了。",
+      "en": "But it's crazy dark in here! Room 302 is our news base, and now it's totally offline—every channel cut off.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，正好早点睡，我爬床上去了啊。",
+      "en": "Whatever, good chance to sleep early. I'm climbing into bed.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "诶对了，表白墙上那条",
+      "en": "Oh right, that post on the confession wall",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "……哪条？",
+      "en": "...Which one?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "就是302戴眼镜那个男生的那条，又火了。",
+      "en": "The one about the guy with glasses in 302. It's blowing up again.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "等一下，302，戴眼镜……阿凯，你不就戴眼镜吗？",
+      "en": "Hold on—302, glasses... Akai, don't you wear glasses?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥，诶你们说今天食堂吃啥？我刚才那个窗口的鸡排真不错。",
+      "en": "Uh, hey, what did you guys eat today? That chicken cutlet at the dining hall was really good.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "别兜圈子了，一问你感情就转移话题，讲道理啊，这反应太明显了。",
+      "en": "Stop beating around the bush—every time we mention romance you change the subject. Honestly, that reaction is way too obvious.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dou-quan-zi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "不瞒你说，我也挺好奇的。屋里这么黑谁也看不见谁，你就说一句呗？",
+      "en": "Honestly, I'm pretty curious too. It's so dark nobody can see anybody—come on, just tell us.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-man-ni-shuo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "唉……其实这事我憋在心里挺久了，一直不好意思开口。",
+      "en": "Ugh... honestly I've been keeping this bottled up for a while. I just felt too embarrassed to bring it up.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bie-zai-xin-li",
+        "expr:bu-hao-yi-si-kai-kou"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "现在黑得连脸都摸不着，正好掏心窝子说，说完整个人一吐为快。",
+      "en": "Right now it's so dark nobody can even find your face—perfect time to open up. Once it's out, you'll feel so much better.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tao-xin-wo-zi",
+        "expr:yi-tu-wei-kuai"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "好吧……那条帖子里说的女生，你们有没有意识到可能是谁？",
+      "en": "Fine... the girl mentioned in that post—did you two realize who it might be?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，不会吧！小雨？！隔隔壁班那个？",
+      "en": "Whoa, no way! Xiaoyu?! The one in the class next door?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "老王你先别泼冷水，悠着点。那倒不至于直接认定是小雨，说不定人家就是随手写的。",
+      "en": "Wang, don't pour cold water on it just yet, slow down. We can't jump straight to Xiaoyu—maybe the poster just wrote it casually.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:po-leng-shui",
+        "expr:na-dao-bu-zhi-yu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "跟她不相干！我就是……我就是想问问大家怎么看这种帖子。",
+      "en": "It has nothing to do with her! I just... I just wanted to ask what you think of that kind of post.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "他慌了慌了，这话都兜来兜去了，明显就是嘴硬。",
+      "en": "He's panicking—now he's talking in circles. That's obviously stubborn denial.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，你要真喜欢人家，明天电来了就直接去说，别等错过了再后悔。",
+      "en": "The way I see it, if you really like her, go tell her the moment the power's back tomorrow. Don't wait until you miss your chance and regret it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "你别说……这话还真有点道理，我居然被你说动了。",
+      "en": "You know what... that actually makes sense. You've kind of convinced me.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ni-bie-shuo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "来了来了，我手机手电都准备好了，阿凯你掏啊。",
+      "en": "Here we go, my phone's flashlight is ready—come on, Akai, out with it.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "……其实，那条帖子是我自己写的……哎刚才差点说漏嘴，对，就是我发的。",
+      "en": "...Actually, that confession wall post was written by me... oops, I almost let it slip just now. Yeah, I posted it myself.",
+      "tone": "twist",
+      "pauseAfterMs": 1000,
+      "targets": [
+        "expr:shuo-lou-zui"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "嗯，那就把问题留给听众：要是你，明天你敢去跟小雨本人说吗？",
+      "en": "Well then, let's leave the question to our listeners: if it were you, would you dare tell Xiaoyu in person tomorrow?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bu-man-ni-shuo",
+      "term": "不瞒你说",
+      "pinyin": "bù mán nǐ shuō",
+      "meaningEn": "to tell you the truth / not to hide it from you",
+      "register": "spoken",
+      "example": "不瞒你说，我一个月没去健身房了。",
+      "exampleEn": "To be honest, I haven't been to the gym in a month.",
+      "meaningZh": "表示下面说的是真心话，不藏着掖着",
+      "usageNote": "常用来引出一件平时不好意思说的事，语气坦诚，很口语。",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-zai-xin-li",
+      "term": "憋在心里",
+      "pinyin": "biē zài xīn lǐ",
+      "meaningEn": "to keep something bottled up inside",
+      "register": "spoken",
+      "example": "这话他憋在心里三年了，一直没敢跟她讲。",
+      "exampleEn": "He'd kept those words bottled up for three years, never daring to tell her.",
+      "meaningZh": "把话或情绪压在心里不说出来",
+      "usageNote": "多形容长期压抑感情或心事，带点难受的意味，不含贬义。",
+      "level": 5
+    },
+    {
+      "id": "expr:tao-xin-wo-zi",
+      "term": "掏心窝子",
+      "pinyin": "tāo xīn wō zi",
+      "meaningEn": "to speak from the heart / to open up completely",
+      "register": "slang",
+      "example": "喝了两杯之后，他开始跟大家掏心窝子了。",
+      "exampleEn": "After a couple of drinks, he started really opening up to everyone.",
+      "meaningZh": "说出最真实、最贴心的想法",
+      "usageNote": "很口语、很亲切，表示毫无保留地说心里话，常用在好朋友之间。",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-tu-wei-kuai",
+      "term": "一吐为快",
+      "pinyin": "yī tǔ wéi kuài",
+      "meaningEn": "to feel relieved after finally getting something off one's chest",
+      "register": "spoken",
+      "example": "那封投诉信发出去，他总算一吐为快。",
+      "exampleEn": "Once the complaint letter was sent, he finally felt relieved.",
+      "meaningZh": "把憋着的话说出来才痛快",
+      "usageNote": "强调说出憋已久的话之后那种轻松痛快，多用于心事、不满。",
+      "level": 5
+    },
+    {
+      "id": "expr:po-leng-shui",
+      "term": "泼冷水",
+      "pinyin": "pō lěng shuǐ",
+      "meaningEn": "to pour cold water on something / to dampen enthusiasm",
+      "register": "spoken",
+      "example": "大家正兴奋呢，你别上来就泼冷水。",
+      "exampleEn": "Everyone's excited—don't start by pouring cold water on it.",
+      "meaningZh": "打击别人的热情或计划",
+      "usageNote": "常用于劝人别太兴奋或太乐观，语气可以开玩笑也可以认真。",
+      "level": 5
+    },
+    {
+      "id": "expr:na-dao-bu-zhi-yu",
+      "term": "那倒不至于",
+      "pinyin": "nà dào bù zhìyú",
+      "meaningEn": "it's not quite that serious / no need to go that far",
+      "register": "spoken",
+      "example": "迟到五分钟就把早饭全扔了？那倒不至于吧。",
+      "exampleEn": "You threw away your whole breakfast for being five minutes late? That's a bit much.",
+      "meaningZh": "表示事情还没到那个程度",
+      "usageNote": "用来缓和别人的夸张判断，语气轻松，聊天里非常常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-bie-shuo",
+      "term": "你别说",
+      "pinyin": "nǐ bié shuō",
+      "meaningEn": "actually, you know what... (admitting something unexpectedly works)",
+      "register": "spoken",
+      "example": "这家小店看着破，你别说，味道真不错。",
+      "exampleEn": "That little place looks shabby, but you know what, the food's actually great.",
+      "meaningZh": "表示本来不以为然，结果发现还真有道理、还真不错",
+      "usageNote": "用于被打动或被惊艳时的口头转折，语气带点惊讶和服气。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-hao-yi-si-kai-kou",
+    "expr:dou-quan-zi",
+    "expr:shuo-lou-zui"
+  ],
+  "mission": {
+    "question": "阿凯的真心话到底该憋在心里，还是找机会一吐为快、直接告诉小雨？你站哪边？",
+    "questionEn": "Should Akai keep his feelings bottled up, or take a deep breath and tell Xiaoyu the truth? Which side are you on?",
+    "mustUse": [
+      "expr:bie-zai-xin-li",
+      "expr:yi-tu-wei-kuai"
+    ],
+    "starter": "我觉得吧，这种事憋在心里……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:32:51.589Z",
+  "focus": {
+    "words": [
+      "意识",
+      "基地",
+      "频道",
+      "硬件",
+      "远处"
+    ],
+    "grammar": [
+      "g5-bude-liao",
+      "g5-multi-adverbials"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.921875,
+    "challengeShare": 0.078125,
+    "coverageByLevel": {
+      "1": 0.5989583333333334,
+      "2": 0.7447916666666666,
+      "3": 0.8203125,
+      "4": 0.8697916666666666,
+      "5": 0.921875,
+      "6": 0.9401041666666666,
+      "7": 0.9739583333333334
+    },
+    "aboveLevel": [
+      "停电",
+      "炸",
+      "要命",
+      "后勤",
+      "瘫痪",
+      "啦",
+      "表白",
+      "窗口",
+      "不见",
+      "唉",
+      "帖子",
+      "有没有",
+      "兜",
+      "错过",
+      "掏",
+      "哎"
+    ],
+    "gradedAt": "2026-12-03T06:32:51.595Z"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-010",
+  "seriesId": "office-01",
+  "episode": 10,
+  "level": 6,
+  "title": "周姐要带走谁",
+  "teaser": "团建饭局上Kevin突然宣布周姐升职，还放话可以带走一个人——她一句“你那颗牙还要不要看”，把所有人的心都提到嗓子眼了。",
+  "teaserEn": "At the team building, Kevin announces Zhou Jie's promotion — and that she'll take one person with her. Her parting line about Ajie's tooth leaves everyone hanging.",
+  "previously": "Kevin和HR密谈后裁员传闻四起，财务打印机还吐出一份带名字和数字的名单，第一页第一个名字让周姐脸色一变。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，阿杰，你看Kevin举杯了，保不齐就是要宣布裁员名单，完了完了，我这手都开始抖了。",
+      "en": "Hey Ajie, look, Kevin's raising his glass — quite possibly about to announce the layoff list. I'm done for, my hands are shaking.",
+      "tone": "hook",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你话别说太早。上一回打印机的事，你脑补得比剧本还精彩。",
+      "en": "Don't speak too soon. Last time with the printer, your imagination was better than a screenplay.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-bie-shuo-tai-zao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完，他那表情，那眼神，绝对有事！",
+      "en": "No no, hear me out — that expression, that look, something's definitely up!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，饭后消食，你的想象力也算个节目。",
+      "en": "Fine. After-dinner entertainment — your imagination counts as part of the show.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我跟你讲，团建这个地方就有毒，上回来这儿，财务打印机才吐那份名单的。",
+      "en": "I'm telling you, this team-building spot is cursed — it's where the finance printer spat out that list last time.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶诶他开口了！女士们先生们……完了，他开始夹英文了。",
+      "en": "Hey hey, he's speaking! Ladies and gentlemen... it's over, he's mixing in English.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "“new事业部明日挂牌，负责人Zhou姐，a fresh starting point”——学到了吗？",
+      "en": "\"New division opens tomorrow, head is Zhou Jie, a fresh starting point\" — did you learn something?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "绝了。“起点”俩字让他一说，跟发布会似的，一瓶饮料讲出上市的感觉。",
+      "en": "Unbelievable. The way he says \"starting point,\" like a product launch — one bottle of soda and it feels like an IPO.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等等，等等，他说什么？周姐可以带走一个人？公司随时开绿灯？",
+      "en": "Wait, wait — what did he just say? Zhou Jie can take one person with her? The company will green-light it anytime?",
+      "tone": "surprised",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:kai-lv-deng"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "这是打预防针吧？先给甜头再让人选人，合着上次那名单是配合走形式的？",
+      "en": "This is a heads-up shot, right? Sweeten the deal first, then let her pick — so that list was just for show?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-yu-fang-zhen"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你这逻辑我都懒得反驳。这是Kevin在卖人情，收买人心罢了。",
+      "en": "Your reasoning is too weak to bother refuting. This is Kevin doing favors to buy loyalty, that's all.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你少来！那你说，早不宣布晚不宣布，偏偏挑团建这种场合？",
+      "en": "Oh come off it! Then tell me — why announce now of all times, at a team dinner of all places?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "因为明天挂牌，今天不说，明天说，你又要闹。不然呢？",
+      "en": "Because it opens tomorrow. If he waits till tomorrow, you'd make a scene anyway. What else?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "摆明了不想让人有时间多想嘛！哎我们别抬杠了，你看周姐，她要说话了。",
+      "en": "Clearly so no one has time to think it over! Okay, stop bickering — look at Zhou Jie, she's about to speak.",
+      "tone": "curious",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，一个说收买人心，一个说走形式。听姐一句，这事儿没那么简单。",
+      "en": "You two — one says he's buying loyalty, one says it's all for show. Listen to me: this is not that simple.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "一朝天子一朝臣。新领导来了，用人肯定有一套自己的思路。",
+      "en": "A new emperor brings new ministers. When a new boss arrives, they'll have their own way of picking people.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yi-chao-tian-zi-yi-chao-chen"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小林，你注重安稳，还是注重机会？想好了再答。",
+      "en": "Xiaolin, do you value stability or opportunity? Think before you answer.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我……我都要不行吗？",
+      "en": "I... can't I have both?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "人往高处走，这话没错。可人往高处走，也得知道自己爬的是哪座山。",
+      "en": "People climb toward higher ground, that's true. But you should also know which mountain you're climbing.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ren-wang-gao-chu-zou"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "姐，那你要带谁？是不是小美？她总是最后一个走，是不是早就内定了？",
+      "en": "Jie, who are you taking? Is it Xiaomei? She's always the last to leave — was it decided long ago?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "树挪死，人挪活。有些机会，过了这个村没这个店。",
+      "en": "A tree dies when moved, a person thrives. Some chances won't come around twice.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shu-nuo-si-ren-nuo-huo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那我们部门怎么办？那阿杰怎么办？",
+      "en": "Then what about our department? What about Ajie?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "问那么多做什么。反正……后会有期。",
+      "en": "Why so many questions? Anyway... until we meet again.",
+      "tone": "teasing",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:hou-hui-you-qi"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "她跟你打太极呢，你别追问了。事后你自己再品。",
+      "en": "She's dodging you. Stop pressing. Figure it out yourself later.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "阿杰，出去时停一下。你那颗牙还要不要接着看？专家号姐明天帮你挂，牙科那边我有自己的路子。",
+      "en": "Ajie, pause a second on your way out. Do you still want that tooth looked at? I'll book the specialist slot for you tomorrow — I have my own connections at the dental clinic.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "ajie",
+      "text": "……你品，你细品。一颗牙，值得她亲自帮你挂号？",
+      "en": "...Think about it. Think carefully. A tooth — worth her personally booking the appointment for you?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我就说嘛！阿杰你手机里那个没回的offer，回还是不回？",
+      "en": "I knew it! Ajie, that offer you haven't replied to on your phone — are you taking it or not?",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "……让我先想想，怎么回这颗牙。",
+      "en": "...Let me first think about how to reply to this tooth.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小朋友，要是你，你是跟姐走，还是留下？说说你的道理。",
+      "en": "Young friend — if it were you, would you come with me or stay? Tell me your reasoning.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ren-wang-gao-chu-zou",
+      "term": "人往高处走",
+      "pinyin": "rén wǎng gāo chù zǒu",
+      "meaningEn": "people naturally strive for better things; everyone wants to move up",
+      "register": "spoken",
+      "example": "他辞掉老家稳定的工作去大城市，就是人往高处走嘛。",
+      "exampleEn": "He quit his stable job back home to move to the big city — people just naturally climb.",
+      "meaningZh": "人都想追求更高的位置和更好的条件",
+      "usageNote": "常用俗语，解释跳槽、搬家等选择时使用，语气中性偏鼓励。",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-chao-tian-zi-yi-chao-chen",
+      "term": "一朝天子一朝臣",
+      "pinyin": "yī cháo tiān zǐ yī cháo chén",
+      "meaningEn": "a new ruler brings new ministers; new leadership replaces old staff",
+      "register": "spoken",
+      "example": "新经理一来就把老团队换了一半，真是一朝天子一朝臣。",
+      "exampleEn": "The new manager replaced half the old team right away — new ruler, new ministers.",
+      "meaningZh": "换了领导，往往跟着换一批下属",
+      "usageNote": "俗语，职场里讨论领导换人对人事影响时用，略带无奈的感慨。",
+      "level": 6
+    },
+    {
+      "id": "expr:shu-nuo-si-ren-nuo-huo",
+      "term": "树挪死，人挪活",
+      "pinyin": "shù nuó sǐ, rén nuó huó",
+      "meaningEn": "a tree dies when transplanted, but a person thrives on change; change can be good for people",
+      "register": "spoken",
+      "example": "别怕换个行业重新开始，树挪死，人挪活。",
+      "exampleEn": "Don't be afraid to start over in a new field — people thrive on change.",
+      "meaningZh": "换个环境对人往往是好事",
+      "usageNote": "俗语，鼓励别人换工作、换城市时用，语气是劝、是鼓励。",
+      "level": 6
+    },
+    {
+      "id": "expr:hou-hui-you-qi",
+      "term": "后会有期",
+      "pinyin": "hòu huì yǒu qī",
+      "meaningEn": "we'll meet again someday; until we meet again",
+      "register": "neutral",
+      "example": "这次合作就到这儿，后会有期。",
+      "exampleEn": "This collaboration ends here — we'll meet again.",
+      "meaningZh": "以后还有再见面的机会，告别用语",
+      "usageNote": "告别时用，比再见更正式、更有画面感，有时带深意或留悬念。",
+      "level": 5
+    },
+    {
+      "id": "expr:da-yu-fang-zhen",
+      "term": "打预防针",
+      "pinyin": "dǎ yù fáng zhēn",
+      "meaningEn": "to give someone a heads-up; to prepare someone in advance for bad news",
+      "register": "spoken",
+      "example": "妈，我先给你打个预防针，这次考试我可能考得不太好。",
+      "exampleEn": "Mom, let me warn you in advance — I might not do well on this exam.",
+      "meaningZh": "提前打招呼，让人有心理准备",
+      "usageNote": "口语常用，指提前透个信儿让人有心理准备，语气中性。",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-ren-qing",
+      "term": "卖人情",
+      "pinyin": "mài rén qíng",
+      "meaningEn": "to trade on a favor; to do someone a favor to win them over",
+      "register": "spoken",
+      "example": "他帮你是想卖人情，以后好让你替他干活。",
+      "exampleEn": "He helped you to cash in a favor later, so you'll work for him.",
+      "meaningZh": "故意施恩给人，好换取好处或人心",
+      "usageNote": "略带贬义，暗示这个“人情”是有目的的，常用在职场和人际评价上。",
+      "level": 6
+    },
+    {
+      "id": "expr:kai-lv-deng",
+      "term": "开绿灯",
+      "pinyin": "kāi lǜ dēng",
+      "meaningEn": "to give the green light; to make exceptions so something can proceed",
+      "register": "spoken",
+      "example": "这个项目公司开了绿灯，预算随便报。",
+      "exampleEn": "The company gave this project the green light — budget whatever you need.",
+      "meaningZh": "放行、批准，让事情顺利进行",
+      "usageNote": "口语常用，指为某人某事破例放行，语气中性。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:hua-bie-shuo-tai-zao",
+    "expr:bao-bu-qi",
+    "expr:da-tai-ji"
+  ],
+  "mission": {
+    "question": "如果周姐要带走一个人，你觉得她心里选的是谁？如果是你，你会跟周姐走吗——人往高处走，可树挪死，人挪活，你说哪个道理更硬？",
+    "questionEn": "Who do you think Zhou Jie has picked to take with her? If it were you, would you go with her — is climbing higher or a fresh start the stronger logic?",
+    "mustUse": [
+      "expr:ren-wang-gao-chu-zou",
+      "expr:shu-nuo-si-ren-nuo-huo"
+    ],
+    "starter": "我觉得周姐想带走的是……因为……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:33:59.562Z",
+  "focus": {
+    "words": [
+      "有毒",
+      "注重",
+      "明日",
+      "起点",
+      "事后"
+    ],
+    "grammar": [
+      "g6-zao-bu-wan-bu",
+      "g6-complex2"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9300225733634312,
+    "challengeShare": 0.12808988764044943,
+    "coverageByLevel": {
+      "1": 0.6094808126410836,
+      "2": 0.7223476297968398,
+      "3": 0.8126410835214447,
+      "4": 0.8555304740406321,
+      "5": 0.9051918735891648,
+      "6": 0.9300225733634312,
+      "7": 0.9774266365688488
+    },
+    "aboveLevel": [
+      "裁员",
+      "抖",
+      "眼神",
+      "消",
+      "财务",
+      "开口",
+      "发布会",
+      "甜头",
+      "人选",
+      "懒得",
+      "反驳",
+      "收买",
+      "偏偏",
+      "哎",
+      "用人",
+      "思路",
+      "安稳",
+      "追问",
+      "路子",
+      "挂号"
+    ],
+    "gradedAt": "2026-12-03T06:33:59.569Z"
+  }
+}

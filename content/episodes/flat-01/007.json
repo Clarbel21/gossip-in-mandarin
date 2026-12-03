@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-007",
+  "seriesId": "flat-01",
+  "episode": 7,
+  "level": 6,
+  "title": "这房子，保不齐要卖",
+  "teaser": "一周三拨人来看房，房东葫芦里卖的什么药？最后一拨看房的人，竟是……",
+  "teaserEn": "Three groups of viewers in one week — is the landlord selling? And the last viewer turns out to be... A'hao.",
+  "previously": "上集半夜猫叫引来张叔敲门，小周的猫被当场看见，三人推来推去，明早谁去道歉还没个说法。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你们说，中介小哥这礼拜又来了，第三拨！我心里没底啊。",
+      "en": "Guys, that agent came again this week — third group already! I honestly don't feel sure about this.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-mei-di"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "第三拨？我也在走廊撞见过一回，没别的意思哈，这动静是不是有点太大了。",
+      "en": "Third group? I ran into one in the hallway too — no offense, but that's a lot of activity.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？房子一有变动，咱仨最先被折腾，这事儿不能惯着。",
+      "en": "Is that even a question? Any change to the house hits us three first. We can't let this slide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不我直接在群里问刘阿姨？",
+      "en": "Um... should I just ask Auntie Liu in the group chat?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "先别急着问嘛，得先打个预防针，问得太急，显得咱们多管闲事。我就随口一说，涉及搬家这么大的事，总得有人交底吧哈？",
+      "en": "Don't rush to ask — we should soften the ground first. Asking too bluntly makes us nosy. Just saying: something big like moving out, someone owes us an explanation, right?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "有道理……那我措辞写得委婉一点，可能是我想多了，我就觉得她最近语音都发得勤了。",
+      "en": "Fair point... I'll word it politely. Maybe I'm overthinking, but she's been sending voice messages a lot lately.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "等一下，你们注意一个细节没？上周那拨人量了房间尺寸，还把厨房拍了。",
+      "en": "Wait — did you two catch the detail? Last week's group measured the rooms and photographed the kitchen.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "量尺寸？租房子谁量尺寸啊，你们懂的。",
+      "en": "Measuring? Who measures rooms for a rental? You know what that means.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "十有八九不是带人租，是准备挂牌卖房。",
+      "en": "Nine times out of ten they're not renting it out — they're getting ready to list it for sale.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "也可能是中介故意放风试探咱们反应，看咱们会不会提前搬。",
+      "en": "Or the agent could be floating rumors on purpose, testing whether we'd move out early.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "猜来猜去没用，小周，你在群里出面问一句，问明白。",
+      "en": "Guessing gets us nowhere. Xiao Zhou, you step up and ask her in the group. Get it clear.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "问了。她回了条六十秒语音，听我复述：说卖了就卖了呗，能有啥变动，该住住，别的以后再说。",
+      "en": "I asked. She sent a 60-second voice message. Let me recap: 'Sold is sold, what change could there be, keep living here, we'll talk later.'",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "从头到尾打太极，一句实的没有。她这压根儿就没打算回答，就是拖着。",
+      "en": "She dodged the whole way through — not one straight answer. She never planned to answer at all, just stalling.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这就明了，她心里早就定了，就是不告诉咱们。走，现在就去她家当面问！",
+      "en": "That settles it — her mind's made up, she's just hiding it. Let's go knock on her door right now!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "去之前先买点水果慰问一下嘛，空着手上门，关系一下就僵了，你们懂的。",
+      "en": "Before going, let's bring some fruit to show goodwill. Showing up empty-handed just freezes the relationship, you know?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "水果是敲门砖是吧？行，听你的，但话得问死。",
+      "en": "Fruit as an ice-breaker, huh? Fine, we'll do it your way — but we still nail the question down.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行……那个，咱们先沉住气行吗？话别一下说满，万一人家只是换个中介呢。",
+      "en": "Either's fine... could we just keep calm? Don't say too much too soon — maybe she's only switching agents.",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "保不齐她早就想卖了，一直没人提前交底，拖到现在才走漏风声。",
+      "en": "She may well have wanted to sell for ages — nobody told us up front, and it's only leaking out now.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-di",
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周，下次看房你眼睛放亮点，顺便把猫看好，别露馅儿，我在外头给你们打掩护。",
+      "en": "Xiao Zhou, next viewing, keep your eyes open — and watch the cat, don't let it give us away. I'll cover for you outside.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:lou-xianr",
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我、我这不是有手电筒嘛……等等，门铃响了？这么快就第四拨了？",
+      "en": "I—I do have a flashlight, you know... wait, doorbell? The fourth group already?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "……那个，你们先别出声。这个人，怎么有点像阿豪？",
+      "en": "...Um, nobody make a sound. That guy — why does he look kind of like A'hao?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "不会吧？阿豪来看房？他想干嘛，把你也一块儿买下来？",
+      "en": "No way. A'hao viewing the apartment? What's he planning — to buy you along with the place?",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "……我就随口一说，他上周问过我房租是多少哈。",
+      "en": "...Just saying — he did ask me last week what the rent was.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xin-li-mei-di",
+      "term": "心里没底",
+      "pinyin": "xīnlǐ méi dǐ",
+      "meaningEn": "to feel unsure; to have no confidence about something",
+      "register": "spoken",
+      "example": "明天面试要用英文，我心里一点底都没有。",
+      "exampleEn": "The interview tomorrow is in English — I'm totally unsure of myself.",
+      "meaningZh": "心里不确定，缺乏把握",
+      "usageNote": "Very common in daily speech when you're anxious because you don't know how something will turn out. Neutral tone, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-di",
+      "term": "交底",
+      "pinyin": "jiāo dǐ",
+      "meaningEn": "to disclose the real situation; to level with someone",
+      "register": "spoken",
+      "example": "买房之前，中介得把房子的真实情况跟买家交个底。",
+      "exampleEn": "Before buying, the agent should level with the buyer about the property's real condition.",
+      "meaningZh": "把真实情况说清楚，不隐瞒",
+      "usageNote": "Used when you expect someone to be honest about their real plans or bottom line. Neutral; often in negotiations or among family.",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-you-ba-jiu",
+      "term": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "meaningEn": "nine times out of ten; most likely",
+      "register": "spoken",
+      "example": "他今天没来上班，十有八九是睡过头了。",
+      "exampleEn": "He didn't come to work today — nine times out of ten he overslept.",
+      "meaningZh": "非常有把握的推测，可能性很大",
+      "usageNote": "A set phrase for confident guesses. Casual and common; sounds natural in gossip and predictions.",
+      "level": 6
+    },
+    {
+      "id": "expr:fang-feng",
+      "term": "放风",
+      "pinyin": "fàng fēng",
+      "meaningEn": "to leak information on purpose; to float a rumor",
+      "register": "spoken",
+      "example": "公司还没官宣，但已经有人在放风说要裁员。",
+      "exampleEn": "The company hasn't announced it officially, but someone's already leaking word about layoffs.",
+      "meaningZh": "故意放出消息，试探别人的反应",
+      "usageNote": "Used when someone deliberately spreads word to test reactions or set up something. Slightly scheming flavor, but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-tai-ji",
+      "term": "打太极",
+      "pinyin": "dǎ tàijí",
+      "meaningEn": "to dodge questions; to give evasive non-answers",
+      "register": "spoken",
+      "example": "问他到底什么时候还钱，他每次都打太极。",
+      "exampleEn": "Ask him when he'll pay you back, and he dodges every single time.",
+      "meaningZh": "回避问题，不正面回应",
+      "usageNote": "From tai chi's slow circling moves. Complaining tone about someone who won't give a straight answer. Informal, mildly critical.",
+      "level": 6
+    },
+    {
+      "id": "expr:bao-bu-qi",
+      "term": "保不齐",
+      "pinyin": "bǎo bu qí",
+      "meaningEn": "you never know; it's quite possible",
+      "register": "spoken",
+      "example": "天气预报不准，保不齐下午又下雨。",
+      "exampleEn": "The forecast isn't reliable — it might rain again this afternoon.",
+      "meaningZh": "说不定，有可能",
+      "usageNote": "Very colloquial northern-flavored but standard Mandarin. Used for open possibilities, often slightly negative ones. Casual.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:chen-zhu-qi",
+    "expr:lou-xianr",
+    "expr:da-yan-hu"
+  ],
+  "mission": {
+    "question": "房东卖房前不跟租客交底，你觉得这事儿能惯着吗？要是你，是当面去问个明白，还是像阿晴那样先在群里“温馨提示”？",
+    "questionEn": "If the landlord plans to sell without telling tenants first, would you confront her directly, or send a polite group-chat 'gentle reminder' like A'qing?",
+    "mustUse": [
+      "expr:jiao-di"
+    ],
+    "starter": "要我说，房东不交底，保不齐……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:28:16.023Z",
+  "focus": {
+    "words": [
+      "变动",
+      "慰问",
+      "涉及",
+      "出面"
+    ],
+    "grammar": [
+      "g6-ba4",
+      "g6-le-jiu-le"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9157175398633257,
+    "challengeShare": 0.125,
+    "coverageByLevel": {
+      "1": 0.6082004555808656,
+      "2": 0.7403189066059226,
+      "3": 0.8109339407744874,
+      "4": 0.8542141230068337,
+      "5": 0.8906605922551253,
+      "6": 0.9157175398633257,
+      "7": 0.9658314350797267
+    },
+    "aboveLevel": [
+      "拨",
+      "走廊",
+      "动静",
+      "折腾",
+      "惯",
+      "要不",
+      "辞",
+      "委婉",
+      "试探",
+      "从头",
+      "当面",
+      "着手",
+      "僵",
+      "砖",
+      "走漏",
+      "亮点",
+      "顺便",
+      "筒",
+      "门铃"
+    ],
+    "gradedAt": "2026-12-03T06:28:16.029Z"
+  }
+}

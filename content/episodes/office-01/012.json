@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-012",
+  "seriesId": "office-01",
+  "episode": 12,
+  "level": 6,
+  "title": "纸条上写了啥",
+  "teaser": "那张被折起来的纸条终于有下文了——丽丽主动找上门，名单上的第一个名字让人傻眼。",
+  "teaserEn": "The folded paper finally gets a follow-up — Lili comes to them first, and the first name on the list leaves everyone speechless.",
+  "previously": "裁员名单流出，第一个名字让周姐脸色大变；散会后有人看见了他们在传阅那张纸，折起来塞进口袋扭头就走——那个人是HR丽丽。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，你们俩谁看见丽丽了？她一早上没露面，是不是在弄那份名单？完了完了。",
+      "en": "Hey hey, either of you seen Lili? She hasn't shown up all morning — is she working on that list? This is it.",
+      "tone": "hook",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完——她昨天明明看见纸了，为啥当时不说？要是真要裁人，是不是今天就有消息？",
+      "en": "No wait, hear me out — she clearly saw the paper yesterday, so why didn't she say anything? If cuts are really coming, won't there be news today?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "你先把心态稳住。慌有什么用？HR要真想动手，昨天就不只是折起来。",
+      "en": "Steady your nerves first. What's panicking gonna do? If HR really wanted to act, they'd have done more than fold it up yesterday.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "道理我都懂，可我这心里……",
+      "en": "I get the logic, but my heart's still...",
+      "tone": "annoyed",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。这事儿没那么简单，等着就行。",
+      "en": "Listen to me. This thing isn't that simple — just wait.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等？等不了了！丽丽刚才叫我去小会议室，说聊两句。你们说，这是不是要劝退我？",
+      "en": "Wait? Can't! Lili just asked me to the small meeting room for a quick chat. Tell me, isn't this them easing me out?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不一定。劝退一般不会只聊两句。",
+      "en": "Not necessarily. An exit push usually takes more than two sentences.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你放心去。她要是想忽悠你，反倒说明你还值得聊。",
+      "en": "Go, don't worry. If she's trying to sweet-talk you, that means you're still worth talking to.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行，我去了。五分钟就回来，要是我没回来……你们记得帮我收拾工位。",
+      "en": "Fine, going. Back in five minutes — if I don't come back... remember to pack up my desk.",
+      "tone": "teasing",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，比我想的还离谱！她压根没提名单，反而问我对公司对外沟通流程有什么意见！",
+      "en": "This is it — crazier than I thought! She never mentioned the list. Instead she asked my opinion on our external communication process!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "还暗示让我起草一份部门职责划分的新文档，说是要我“发挥影响力”？我听糊涂了。",
+      "en": "And she hinted I should draft a new doc on how department duties get divided up — saying I should \"exercise my influence\"? I'm lost.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "闹了半天，是让你们部门自己写裁员口径。到时候真裁了人，锅就是你们的。",
+      "en": "So after all that, they want your department to write the layoff wording yourselves. When the cuts actually land, the blame lands on you.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那我不写不就行了？",
+      "en": "Then I just won't write it, right?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "说得轻巧。你不写，这文档就落到别人头上。",
+      "en": "Easy for you to say. If you don't, the doc falls on someone else.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你若接了又糊弄，回头出了问题，第一个怪的还是你。不亲自划一划线，你怎么知道线在哪儿？",
+      "en": "If you take it but do it half-heartedly, when things go wrong you're still blamed first. Unless you draw the line yourself, how do you know where it is?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我就说嘛！肯定是Kevin和小美在后面操作，想把烂账推到老员工头上，给周姐泼脏水！",
+      "en": "I knew it! It's gotta be Kevin and Xiaomei behind this, dumping the mess on the veterans — splashing mud on Zhou-jie!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:po-zang-shui"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "合着人人都得围着他们转？人家才来几天，能有这么大影响力？",
+      "en": "So everyone has to orbit around them? They've been here what, days — how big an influence could they have?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小朋友，别把事情想太深，伤和气。丽丽那种人，不买账这些小动作。",
+      "en": "Kids, don't read too deep into it — it hurts the harmony. Someone like Lili doesn't buy into these little moves.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐你是不是知道点什么？你说啊！别老一句话点到为止！",
+      "en": "Zhou-jie, do you know something? Tell us! Stop cutting it off mid-sentence!",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "知道得越多，越睡不好。这话你们记心里最好。",
+      "en": "The more you know, the worse you sleep. Best keep that in mind.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "……行吧。可我心里就是不踏实。",
+      "en": "...Fine. But I still feel uneasy.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哎，丽丽来了！",
+      "en": "Hey — Lili's coming over!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "她把那张纸拍桌上了……还说了句，这份是假的，真正的在这儿。",
+      "en": "She slapped that paper on the table... and said this one's fake — the real one's here.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "ajie",
+      "text": "摆明了是有人上头放消息，下面踢皮球呗。不然呢？",
+      "en": "Clearly someone upstairs leaked it and now everyone's kicking the ball around. What else?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ti-pi-qiu",
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我展开了……你们……你们自己看第一个名字。",
+      "en": "I opened it... you two... look at the first name yourselves.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "是……周姐。",
+      "en": "It's... Zhou-jie.",
+      "tone": "twist",
+      "pauseAfterMs": 1000
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……呵，我猜也是这步棋。你俩先别急，听姐一句——这事儿，才刚开始。",
+      "en": "...Heh. I figured this move was coming. Don't panic, you two — listen to me. This has only just begun.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ti-pi-qiu",
+      "term": "踢皮球",
+      "pinyin": "tī píqiú",
+      "meaningEn": "to pass the buck; to kick responsibility back and forth",
+      "register": "spoken",
+      "example": "这事问了一周，三个部门互相踢皮球，到现在没人管。",
+      "exampleEn": "I've been asking for a week — three departments keep passing the buck and nobody handles it.",
+      "meaningZh": "互相推卸责任，谁都不想管",
+      "usageNote": "Used when departments or people push a problem around instead of solving it. Mildly critical tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:po-zang-shui",
+      "term": "泼脏水",
+      "pinyin": "pō zāngshuǐ",
+      "meaningEn": "to smear someone; to sling mud",
+      "register": "spoken",
+      "example": "他离职前在网上泼前公司脏水，闹得挺大。",
+      "exampleEn": "Before quitting, he smeared his old company online and it blew up.",
+      "meaningZh": "造谣中伤，故意败坏别人的名声",
+      "usageNote": "Accusatory but everyday phrase; used when you think someone is unfairly damaging another's reputation.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-mai-zhang",
+      "term": "不买账",
+      "pinyin": "bù mǎi zhàng",
+      "meaningEn": "to not buy it; to refuse to be fooled or won over",
+      "register": "spoken",
+      "example": "我对客户说了半天好话，人家就是不买账。",
+      "exampleEn": "I complimented the client for ages but they just wouldn't buy it.",
+      "meaningZh": "不接受、不吃那一套",
+      "usageNote": "Casual; used when someone refuses to be persuaded or impressed by tricks or flattery.",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-you",
+      "term": "忽悠",
+      "pinyin": "hūyou",
+      "meaningEn": "to bamboozle; to sweet-talk someone into something",
+      "register": "slang",
+      "example": "中介把我忽悠得签了合同，回头才发现坑全是我的。",
+      "exampleEn": "The agent talked me into signing, and only later did I find all the traps were on me.",
+      "meaningZh": "用花言巧语骗人、糊弄人",
+      "usageNote": "Very common northern colloquialism, now nationwide. Playful to mildly critical; can be light or serious depending on context.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-le-ban-tian",
+      "term": "闹了半天",
+      "pinyin": "nào le bàntiān",
+      "meaningEn": "so after all that...; turns out (with mild exasperation)",
+      "register": "spoken",
+      "example": "闹了半天你根本没订餐厅？那咱们吃什么！",
+      "exampleEn": "So after all that you never booked the restaurant? Then what are we eating!",
+      "meaningZh": "折腾了半天，结果原来是……",
+      "usageNote": "Shows mild frustration when the true situation is finally revealed after confusion.",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-ming-le",
+      "term": "摆明了",
+      "pinyin": "bǎimíng le",
+      "meaningEn": "clearly, obviously (with an edge)",
+      "register": "spoken",
+      "example": "他连会议都不来，摆明了不想接这个项目。",
+      "exampleEn": "He won't even come to meetings — clearly he doesn't want this project.",
+      "meaningZh": "明摆着，意图很明显",
+      "usageNote": "Used when someone's intention is obvious, often with slight annoyance or resignation.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:he-zhe",
+    "expr:shuo-de-qing-qiao"
+  ],
+  "mission": {
+    "question": "要是你发现有人想让你起草'裁员口径'的文档，你回去写还是直接找丽丽把话说开？你觉得小林该接这个锅吗？",
+    "questionEn": "If someone tried to get you to draft the official 'layoff wording', would you go home and write it, or go straight to HR and talk it out? Do you think Xiaolin should take the fall?",
+    "mustUse": [
+      "expr:bai-ming-le"
+    ],
+    "starter": "要是我，我肯定不……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:36:08.786Z",
+  "focus": {
+    "words": [
+      "心态",
+      "划分",
+      "对外",
+      "影响力"
+    ],
+    "grammar": [
+      "g6-conj-sentences",
+      "g6-bu-x-yi-x"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9400921658986175,
+    "challengeShare": 0.09655172413793103,
+    "coverageByLevel": {
+      "1": 0.6059907834101382,
+      "2": 0.7419354838709677,
+      "3": 0.8248847926267281,
+      "4": 0.8594470046082949,
+      "5": 0.9101382488479263,
+      "6": 0.9400921658986175,
+      "7": 0.9815668202764977
+    },
+    "aboveLevel": [
+      "露面",
+      "裁",
+      "反倒",
+      "谱",
+      "流程",
+      "起草",
+      "文",
+      "糊涂",
+      "裁员",
+      "口径",
+      "糊",
+      "和气",
+      "哎",
+      "上头",
+      "呵",
+      "棋"
+    ],
+    "gradedAt": "2026-12-03T06:36:08.793Z"
+  }
+}

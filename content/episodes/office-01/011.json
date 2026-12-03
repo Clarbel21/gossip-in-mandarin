@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-011",
+  "seriesId": "office-01",
+  "episode": 11,
+  "level": 6,
+  "title": "小美进HR了",
+  "teaser": "阿杰的offer终于摊牌，可小美突然被叫进HR——这次要背黑锅的是她？",
+  "teaserEn": "Ajie finally spills about his offer, but then Xiaomei gets summoned to HR—is she the one taking the fall?",
+  "previously": "裁员名单流出，第一个名字让周姐脸色大变；散会后周姐问小林：要是你，是跟姐走还是留下？",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "阿杰，那封offer邮件你到底回了没有？回没回？你要是还没回，我劝你现在就回，晚了人家真不要你了。",
+      "en": "Ajie, did you ever reply to that offer email? If you haven't, I'd reply now—they really will pass on you.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别吧。一大早就催，你这是替我上班还是替我跳槽？",
+      "en": "Come on. Pushing me first thing in the morning—are you working my job or my job hunt?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我就问问嘛。那家公司抠得要命，你去了准后悔。我说句难听的，够呛能待长。",
+      "en": "I'm just asking. That company is stingy as hell—you'd totally regret it. Honestly, I doubt you'd last long there.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "……行吧，跟你们说实话。是他们想挖我回去带一个新组，职位不小。",
+      "en": "...Fine, I'll be straight with you. They want me back to lead a new team—decent title.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "新组？带人的？等等，那不就是他们新开创的一条业务线？你直接当负责人？",
+      "en": "A new team? Managing people? Wait—isn't that a whole new business line they're launching? You'd be the lead?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩小点声。……阿杰，人家那边的负责人，跟Kevin是老战友吧？",
+      "en": "Keep it down, you two. ...Ajie, isn't their team lead an old buddy of Kevin's?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "ajie",
+      "text": "你连这个都知道？",
+      "en": "How do you even know that?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "人家来之前，路早就铺好了。我这才给你打预防针：这事儿没那么简单，你自己做决策的时候，多想一步。",
+      "en": "They paved the road before Kevin even arrived. Consider that your heads-up: it's not that simple. Think one step further when you decide.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-yu-fang-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶诶，先别分析阿杰了！我跟你们说个事儿，你们别往外传啊——小美今早被丽丽叫进HR小会议室了。",
+      "en": "Hey hey, hold the Ajie analysis! Listen, don't go spreading this—Xiaomei got called into the HR meeting room this morning.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "不会吧。她？",
+      "en": "No way. Her?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "进去之前Kevin刚找她聊完，还让她回去统一口径。你说邪门不邪门？",
+      "en": "Right before that, Kevin had just talked to her and told her to get their story straight. Creepy, right?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "裁员真要落地，总得有人背黑锅。实习生最好开口子。",
+      "en": "If the layoffs actually happen, someone has to take the fall. The intern's the easiest opening.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不能吧！小美天天加班到最晚，Kevin还让她一个人替整个项目组作战，这都照办了还不知足，得寸进尺啊这是！",
+      "en": "No way! Xiaomei stays latest every night, and Kevin even has her fight battles for the whole project team on her own—he wants even more. Talk about pushing it!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。要是名单上第一个名字是真的，那小美顶多是个幌子，不足以动大局。",
+      "en": "Listen to me. If the first name on that list is real, Xiaomei's at most a decoy—not enough to shake anything big.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那阿杰你到底回不回offer？你现在说句话行不行？回还是不回？",
+      "en": "So Ajie, are you taking the offer or not? Just say it, one word. Yes or no?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "说得轻巧。你说什么就是什么？我这儿牵着一串人的活儿呢。",
+      "en": "Easy for you to say. Like whatever you say goes? A whole string of people's work hangs on me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "树挪死，人挪活，道理我懂。我就是不想踩着朋友的肩膀往上爬。",
+      "en": "A tree dies when it's moved, a person thrives—I get it. I just don't want to climb over a friend's shoulders.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shu-nuo-si-ren-nuo-huo"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "再跟你们透个底：中秋节王总办饭局，名单上的人必须到。有人在那儿卖人情、打点关系呢。",
+      "en": "One more thing: Wang is hosting a Mid-Autumn dinner, and everyone on that list must attend. Somebody's trading favors there.",
+      "tone": "setup",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "合着这顿饭就是宣判会？一边吃月饼一边通知走人，这循环也太狠了吧。",
+      "en": "So this dinner IS the verdict? Handing out mooncakes and pink slips together—what a brutal cycle.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "依照王总的性子，那天之前谁都不会知道结果。小林，你手上的联络名单先稳住，别乱发消息。",
+      "en": "Knowing Wang, nobody finds out before that day. Xiaolin, keep your contact list steady—don't go messaging around.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶，门开了门开了……小美出来了，眼圈红的，手里还捏着张纸。",
+      "en": "Hey, the door's opening... Xiaomei's out—red-eyed, clutching a piece of paper.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "她看见咱们了。",
+      "en": "She just saw us.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，她把纸折起来塞口袋里了，扭头就走。招呼都不打。",
+      "en": "Oh no—she folded the paper, stuffed it in her pocket, and turned away. Didn't even say hi.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "别追。纸上写的什么，急也没用。走，该干嘛干嘛去。",
+      "en": "Don't chase her. Whatever's on that paper, rushing won't help. Let's go—act normal.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tong-yi-kou-jing",
+      "term": "统一口径",
+      "pinyin": "tǒng yī kǒu jìng",
+      "meaningEn": "to get everyone's story straight; align what people say",
+      "register": "spoken",
+      "example": "出事之前老板先把几个主管叫去统一口径，明眼人都看得出来。",
+      "exampleEn": "Before the incident blew up, the boss got all the managers' stories aligned—anyone could see what that meant.",
+      "meaningZh": "让大家的说法一致，免得露出破绽",
+      "usageNote": "常见于职场八卦和公关场合，带一点'串供'的意味，但本身不粗俗。",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-hei-guo",
+      "term": "背黑锅",
+      "pinyin": "bēi hēi guō",
+      "meaningEn": "to take the blame for something you didn't do; be the scapegoat",
+      "register": "spoken",
+      "example": "项目黄了，最后是实习生背黑锅，负责人一点事儿没有。",
+      "exampleEn": "The project flopped, and in the end the intern took the fall while the lead got off scot-free.",
+      "meaningZh": "替别人承担过错、挨骂",
+      "usageNote": "口语常用，语气可以委屈也可以愤愤不平，几乎任何场合都能用。",
+      "level": 5
+    },
+    {
+      "id": "expr:de-cun-jin-chi",
+      "term": "得寸进尺",
+      "pinyin": "dé cùn jìn chǐ",
+      "meaningEn": "to give an inch and take a mile; push for more after getting something",
+      "register": "neutral",
+      "example": "我借他两百他还要五百，真是得寸进尺。",
+      "exampleEn": "I lent him 200 and he asked for 500—talk about giving an inch and taking a mile.",
+      "meaningZh": "得到一点好处后还想索取更多",
+      "usageNote": "用来抱怨别人贪心、不知足，带明显不满，但不是骂人话。",
+      "level": 6
+    },
+    {
+      "id": "expr:gou-qiang",
+      "term": "够呛",
+      "pinyin": "gòu qiàng",
+      "meaningEn": "doubtful; unlikely to work out; tough",
+      "register": "slang",
+      "example": "这么大的雨，航班还飞得起来？够呛。",
+      "exampleEn": "In rain this heavy, will the flight even take off? Not a chance.",
+      "meaningZh": "表示希望不大、很难办成",
+      "usageNote": "非常口语，北方常用，表示'悬、不看好'，熟人之间用，不算粗话。",
+      "level": 5
+    },
+    {
+      "id": "expr:he-zhe",
+      "term": "合着",
+      "pinyin": "hé zhe",
+      "meaningEn": "so it turns out...; in other words (often with annoyance)",
+      "register": "slang",
+      "example": "合着你昨天请假是为了去看演唱会？",
+      "exampleEn": "So you took the day off yesterday to go to a concert?",
+      "meaningZh": "表示'原来是这样'，常带不满或恍然大悟",
+      "usageNote": "口语标志词，常用来揭穿真相，语气偏吐槽，如'合着你就没打算来'。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-de-qing-qiao",
+      "term": "说得轻巧",
+      "pinyin": "shuō de qīng qiǎo",
+      "meaningEn": "easy for you to say; you make it sound simple",
+      "register": "spoken",
+      "example": "让我三周写完整个报告？说得轻巧。",
+      "exampleEn": "You want me to finish the whole report in three weeks? Easy for you to say.",
+      "meaningZh": "反驳对方把事情说得太容易",
+      "usageNote": "口语反驳语，带一点不服气，但不粗鲁，熟人之间很常用。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-yu-fang-zhen",
+    "expr:shu-nuo-si-ren-nuo-huo",
+    "expr:mai-ren-qing"
+  ],
+  "mission": {
+    "question": "小朋友，听姐一句：如果你在小林的位置上，中秋饭局你是跟姐一起稳稳当当留下来，还是赌一把，趁现在联络下家先走人？说说你的道理，别和稀泥。",
+    "questionEn": "Kid, listen to me: if you were Xiaolin, would you stay through the Mid-Autumn dinner and see it through with me, or gamble and line up your next move now? Give me your reasoning—no sitting on the fence.",
+    "mustUse": [
+      "expr:de-cun-jin-chi",
+      "expr:gou-qiang"
+    ],
+    "starter": "要是我的话，我会……因为",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:35:10.219Z",
+  "focus": {
+    "words": [
+      "中秋节",
+      "联络",
+      "依照",
+      "决策",
+      "作战",
+      "战友",
+      "循环",
+      "足以",
+      "开创"
+    ],
+    "grammar": [
+      "g6-faner",
+      "g6-v-shenme"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9375,
+    "challengeShare": 0.11607142857142858,
+    "coverageByLevel": {
+      "1": 0.625,
+      "2": 0.7455357142857143,
+      "3": 0.8125,
+      "4": 0.859375,
+      "5": 0.8950892857142857,
+      "6": 0.9375,
+      "7": 0.9799107142857143
+    },
+    "aboveLevel": [
+      "一大早",
+      "催",
+      "跳槽",
+      "抠",
+      "要命",
+      "邪",
+      "裁员",
+      "落地",
+      "开口",
+      "照办",
+      "不知",
+      "顶多",
+      "以",
+      "大局",
+      "活儿",
+      "肩膀",
+      "捏",
+      "扭头"
+    ],
+    "gradedAt": "2026-12-03T06:35:10.227Z"
+  }
+}

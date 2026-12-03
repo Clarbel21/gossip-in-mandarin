@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-008",
+  "seriesId": "flat-01",
+  "episode": 8,
+  "level": 6,
+  "title": "阿晴分手了？！",
+  "teaser": "阿豪偷偷来看房想买下这套房子，阿晴当场分手，大雨嘴上活该手上煮面。",
+  "teaserEn": "Ahao secretly tried to buy the apartment out from under everyone—Aqing dumps him, and Dayu says 'serves you right' while cooking her noodles.",
+  "previously": "上集半夜猫叫引来张叔敲门，小周的猫被当场看见，三人推来推去，明早谁去道歉还没个说法。走廊里还撞见中介带人看房，那看房的人，好像有点像阿豪……",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……昨晚猫的事，我想好了，今天我亲自去找张叔道歉，你们看行不？",
+      "en": "So... about the cat thing last night. I've decided—I'll go apologize to Uncle Zhang myself today. Is that okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "行啊，总算有点担当了。哎等等，群里晴姐刚发的消息，先看这个！",
+      "en": "Good, finally taking responsibility. Wait—Aqing just posted in the group chat, look at this first!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "「我和阿豪结束了，谢谢大家照顾。」……这、这是分手的意思吧？！",
+      "en": "'Ahao and I are done. Thanks for looking after me.'... That means they broke up, right?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我还以为谁写小作文呢！就一句话？我一口酸奶差点喷出来，然后呢？",
+      "en": "I thought someone wrote an essay—it's one line? I nearly sprayed my yogurt out. And then what?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们都在啊。上周中介带来看房的那个人，你们猜是谁？就是阿豪本人。",
+      "en": "You're both here. The person the agent brought to view the flat last week—guess who? Ahao himself.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！怪不得那背影越看越眼熟。他看什么房？他自己没地方住？",
+      "en": "I knew it! No wonder the figure looked familiar. Why was he viewing our place? Doesn't he have somewhere to live?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "他偷偷在申请贷款，想自己把这套房买下来，再让刘阿姨只租给他一个人。",
+      "en": "He'd secretly been applying for a loan to buy this flat himself, then get Auntie Liu to rent it only to him.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "等等，还差点忘了，他上礼拜问我房东脾气好不好，原来是在套话！",
+      "en": "Hold on, almost forgot—he asked me last week if the landlady had a temper. So he was fishing for info!",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "他跟我打过预防针，说什么「先斩后奏是为了惊喜」。我昨晚跟他交底，全吵翻了。",
+      "en": "He'd warned me in advance, saying 'acting first and announcing later is for the surprise.' I leveled with him last night—we fought all out.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "惊喜？这叫算计！十有八九他还想当二房东，把咱们仨赶走转租赚差价。",
+      "en": "Surprise? This is scheming! Nine times out of ten he wants to be a sub-landlord—kick us out and re-let for profit.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我觉得吧，他可能也有自己的困扰，还款压力什么的，要不……算了。",
+      "en": "Um... I think maybe he had his own troubles too, like repayment pressure. Or... never mind.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "说得轻巧！合着被他算计的不是你，是吧？这事就你在中间和稀泥。",
+      "en": "Easy for you to say! It's not you he's scheming against, right? You're the one smoothing things over in the middle.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "好好好，我闭嘴我闭嘴，都行都行，你们说怎么处理就怎么处理。",
+      "en": "Okay okay, I'll shut up. Whatever works, whatever you two decide is fine.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "没别的意思哈，我跟他好聚好散。以后水电费不用他交，我还省心了呢。",
+      "en": "No offense meant, but we parted on good terms. He won't be paying utilities anymore—saves me the worry.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hao-ju-hao-san"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "省心？你这就叫客气过头了。要我说他活该，敢情他喝的那些酸奶都记你账上。",
+      "en": "Saves you worry? You're being polite to a fault. Serves him right—so all that yogurt he drank was on your tab.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "行行行，都怪我行了吧。这么大的事，我哪想得到啊，你们懂的。",
+      "en": "Fine, fine, it's all my fault. Who could've seen something this big coming? You know how it is.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "晴姐，厨房……好像有股煮面的味儿？大雨你在这儿啊？",
+      "en": "Aqing... there's a smell of noodles cooking from the kitchen? Dayu, you're still here?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "看什么看，我饿了自己煮面，顺手多下了一把，爱吃不吃！",
+      "en": "What are you looking at? I was hungry, cooked noodles, tossed in an extra handful. Take it or leave it!",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我就随口一说哈——你这刀子嘴豆腐心的，全小区谁不知道。",
+      "en": "Just saying—sharp tongue, soft heart. The whole neighborhood knows that about you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dao-zi-zui-dou-fu-xin"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "吃你的面！晴姐，塞翁失马，这种人也配不上你，往前看。",
+      "en": "Eat your noodles! Aqing, when one door closes another opens—someone like him didn't deserve you. Look forward.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:sai-weng-shi-ma"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "真是哭笑不得。他答应过的，全变成了空头支票，一句没兑现。",
+      "en": "I don't know whether to laugh or cry. Every promise he made turned out to be an empty check—not a single one kept.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ku-xiao-bu-de"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "更麻烦的是，保不齐刘阿姨真把房卖了，一个月之内，咱仨租房更悬了。",
+      "en": "The bigger problem is, Auntie Liu might really sell within a month—our renting situation just got shakier.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "悬什么悬，真到那步咱们搬远点儿呗，天塌了先吃饱。哎，冰箱那酸奶到底谁喝的？",
+      "en": "Shaky nothing—if it comes to that we just move farther out. Eat first, panic later. Hey, whose were those yogurts in the fridge anyway?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "其实我早想……哎不对，算了算了，当我没说。",
+      "en": "Actually I've long wanted to—wait, no, never mind, forget I said anything.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "话说一半最烦人！你俩要是互相说风凉话，我面都白煮了，到底谁喝的？",
+      "en": "Half-sentences drive me crazy! If you two are just going to snipe at each other, my noodles were wasted. Whose were they?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "唉，其实那些酸奶……一直是阿豪喝的。你们俩吵了好几个月，怪可惜的哈。",
+      "en": "Sigh... those yogurts were Ahao's all along. You two argued about them for months. Kind of a shame, isn't it.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "……行，这顿面算我白煮。那你们说，咱们仨接下来到底搬还是不搬？",
+      "en": "...Fine, those noodles I cooked for nothing. So tell me—do we three move out next, or stay?",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:dao-zi-zui-dou-fu-xin",
+      "term": "刀子嘴豆腐心",
+      "pinyin": "dāo zi zuǐ dòu fu xīn",
+      "meaningEn": "sharp tongue but soft heart",
+      "register": "spoken",
+      "example": "我妈骂我骂得最凶，可我每次回家她都做一桌子菜，典型刀子嘴豆腐心。",
+      "exampleEn": "My mom scolds me the harshest, but cooks a feast every time I come home—a classic sharp tongue, soft heart.",
+      "meaningZh": "说话厉害，心肠其实很软",
+      "usageNote": "常用来调侃嘴硬心软的人，语气带笑，不算批评。",
+      "level": 6
+    },
+    {
+      "id": "expr:ku-xiao-bu-de",
+      "term": "哭笑不得",
+      "pinyin": "kū xiào bù dé",
+      "meaningEn": "not knowing whether to laugh or cry",
+      "register": "spoken",
+      "example": "我给猫买了豪华猫窝，它偏偏睡快递箱，真是让我哭笑不得。",
+      "exampleEn": "I bought my cat a luxury bed and it sleeps in the delivery box instead—I didn't know whether to laugh or cry.",
+      "meaningZh": "又好气又好笑，不知怎么反应",
+      "usageNote": "形容被荒唐事弄得无语，语气比「气死我」轻。",
+      "level": 5
+    },
+    {
+      "id": "expr:hao-ju-hao-san",
+      "term": "好聚好散",
+      "pinyin": "hǎo jù hǎo sàn",
+      "meaningEn": "to part on good terms",
+      "register": "spoken",
+      "example": "合伙开餐厅亏了钱，两个人签了协议好聚好散，现在还是朋友。",
+      "exampleEn": "Their restaurant venture lost money, but they signed an agreement and parted on good terms—they're still friends.",
+      "meaningZh": "分开时友好体面，不闹翻",
+      "usageNote": "多用于分手、散伙，强调不撕破脸；有时带一点自我安慰的意味。",
+      "level": 6
+    },
+    {
+      "id": "expr:sai-weng-shi-ma",
+      "term": "塞翁失马",
+      "pinyin": "sài wēng shī mǎ",
+      "meaningEn": "a blessing in disguise; a loss may turn out to be a gain",
+      "register": "neutral",
+      "example": "公司裁员把他裁了，结果他创业成功，真是塞翁失马，焉知非福。",
+      "exampleEn": "He got laid off, then built a successful startup—a blessing in disguise.",
+      "meaningZh": "坏事可能变好事",
+      "usageNote": "安慰别人时用，常接「焉知非福」；有点书面，朋友间用来宽人也常见。",
+      "level": 6
+    },
+    {
+      "id": "expr:gan-qing",
+      "term": "敢情",
+      "pinyin": "gǎn qing",
+      "meaningEn": "so it turns out; as it happens",
+      "register": "spoken",
+      "example": "你天天劝我别买，敢情你自己早下单了？",
+      "exampleEn": "You kept telling me not to buy it—turns out you'd already ordered one yourself?",
+      "meaningZh": "原来如此，恍然大悟时的口头语",
+      "usageNote": "北方口语，带点恍然大悟甚至讽刺的语气，如「敢情你早就知道了」。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-feng-liang-hua",
+      "term": "说风凉话",
+      "pinyin": "shuō fēng liáng huà",
+      "meaningEn": "to make sarcastic remarks from the sidelines",
+      "register": "spoken",
+      "example": "你倒是来帮忙搬东西啊，光在旁边说风凉话有什么用。",
+      "exampleEn": "Come help move this stuff—sarcasm from the sidelines doesn't help.",
+      "meaningZh": "站在一边说挖苦、不负责任的话",
+      "usageNote": "批评别人不干活只嘴上挖苦，语气不满但常见于熟人之间。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shi-you-ba-jiu",
+    "expr:jiao-di",
+    "expr:bao-bu-qi"
+  ],
+  "mission": {
+    "question": "阿豪想偷偷买下你们住的房，你觉得阿晴跟他分手分得对吗？还是说阿豪也就是想有个自己的窝，没想害谁？",
+    "questionEn": "Ahao secretly tried to buy the apartment you all live in. Do you think Aqing was right to dump him—or was he just trying to get a place of his own, not really hurting anyone?",
+    "mustUse": [
+      "expr:dao-zi-zui-dou-fu-xin",
+      "expr:hao-ju-hao-san"
+    ],
+    "starter": "我觉得吧，阿晴……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:29:17.269Z",
+  "focus": {
+    "words": [
+      "贷款",
+      "困扰",
+      "之内",
+      "客气"
+    ],
+    "grammar": [
+      "g6-dong-a-xi-a",
+      "g6-fanshi"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9360902255639098,
+    "challengeShare": 0.12030075187969924,
+    "coverageByLevel": {
+      "1": 0.6015037593984962,
+      "2": 0.7424812030075187,
+      "3": 0.8327067669172933,
+      "4": 0.8627819548872181,
+      "5": 0.8966165413533834,
+      "6": 0.9360902255639098,
+      "7": 0.9736842105263158
+    },
+    "aboveLevel": [
+      "担当",
+      "哎",
+      "怪不得",
+      "斩",
+      "算计",
+      "还款",
+      "要不",
+      "稀",
+      "过头",
+      "活该",
+      "顺手",
+      "小区",
+      "不知",
+      "支票",
+      "兑现",
+      "塌",
+      "唉"
+    ],
+    "gradedAt": "2026-12-03T06:29:17.278Z"
+  }
+}

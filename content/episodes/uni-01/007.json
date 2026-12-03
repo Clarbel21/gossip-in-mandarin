@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-007",
+  "seriesId": "uni-01",
+  "episode": 7,
+  "level": 5,
+  "title": "大刘居然在打工？",
+  "teaser": "婷婷本来要去投诉大刘，结果在便利店看到他值班，事情彻底反转了。",
+  "teaserEn": "Tingting is ready to report Dalin to the teacher — until she spots him working the night shift at a convenience store.",
+  "previously": "上集食堂涨价吵了半天，婷婷为了奖学金的事决定亲自去找老师问清楚。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说个事儿，婷婷明天真要去陈老师那儿投诉大刘了，都约好时间了。",
+      "en": "Guys, I've got news. Tingting's actually going to see Teacher Chen tomorrow to report Dalin. The meeting's already booked.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，我讲道理啊，就事论事：他一个月不回消息，作业也没交，我发消息发到绝望了。",
+      "en": "Hold on. Let me be fair and stick to the facts: he hasn't replied for a month, hasn't submitted his part. I texted him until I basically gave up hope.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，他说不定有什么难言之隐呢？比如家里出事了之类的。",
+      "en": "Chill. Maybe he's got something he can't talk about, like trouble at home or something.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nan-yan-zhi-yin"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "难言之隐？一个月了，一个字都没有，我凭什么替他找理由？",
+      "en": "Can't talk about it? A whole month, not one word. Why should I make excuses for him?",
+      "tone": "annoyed",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:nan-yan-zhi-yin"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "诶等等，婷婷，你不是明天才去吗？怎么今天脸色就这么差？",
+      "en": "Wait, Tingting, isn't it tomorrow? Why do you look so wrecked already today?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "今天下午我去打印店，路过便利店，你们猜我看见谁在值班？",
+      "en": "This afternoon I went to the print shop and passed the convenience store — guess who I saw working a shift?",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laowang",
+      "text": "不会吧！大刘？",
+      "en": "No way! Dalin?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "对，穿着工服在收银。我慌忙躲到货架后面，手一抖碰倒了一堆奶粉，响声可大了。",
+      "en": "Yes, in a work uniform at the register. I rushed to hide behind the shelves, knocked over a stack of milk powder — made a huge noise.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，人家还没露馅儿，你自己先弄出个响声。",
+      "en": "LOL, he hadn't given himself away yet — you made the noise yourself.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "别打岔！墙上还贴着排班表，他半夜值班，白天上课，一口气干到十二点。",
+      "en": "Stop interrupting! There was a shift schedule on the wall. He works nights and goes to class by day, working straight through until midnight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，他白天得上课，晚上打工……那还有时间睡觉吗？卧室估计就是随便一躺。",
+      "en": "So class by day, work by night... does he even sleep? His bedroom's probably just wherever he drops.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，我们可能真的错怪他了。人家靠自己打工赚学费，我们还在背后念叨他不回消息不交作业。",
+      "en": "Whoa, we might've really wronged him. He's out there earning his own tuition, and we were going on about how he ignores messages and doesn't hand in work.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:cuo-guai"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "……现在让我去道歉，我反而不好意思开口了。",
+      "en": "...Now that I think about apologizing, I actually feel too awkward to bring it up.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-hao-yi-si-kai-kou"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "你这人啊，平时说话爱兜圈子，这次直接去问不就完了？",
+      "en": "You know, you always beat around the bush. Just go ask him directly this time, done.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dou-quan-zi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理，我光顾着生气了，没换位思考。要是我天天打工，我可能连消息都懒得看。",
+      "en": "Honestly, I was too busy being angry to put myself in his shoes. If I worked every day, I might not even check my messages either.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:huan-wei-si-kao"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "诶我想起来了，之前跟他打过一场球，他好像说漏嘴，提过家里让他自己挣奶粉钱……",
+      "en": "Oh wait, I remember — we played ball once and he let something slip about his family making him earn the milk money himself...",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-lou-zui"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等，他自己挣？那他家是不是……算了，这种事不能瞎猜。",
+      "en": "Wait, earn it himself? So his family... never mind, we shouldn't speculate about that.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "这么一说，我更好奇他为啥从来不吭声了，群里发个",
+      "en": "Now that you say that, I'm even more curious why he never says anything — not even a",
+      "tone": "curious",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:zhe-me-yi-shuo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "这么一说，我更好奇他为啥从来不吭声了，群里发个表情包都不发。",
+      "en": "Now that you say that, I'm even more curious why he never says anything — he won't even drop an emoji in the group chat.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-me-yi-shuo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "家人们！！大刘刚在群里冒泡了！！",
+      "en": "Guys!! Dalin just popped up in the group chat!!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "他说什么？",
+      "en": "What did he say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "他说作业的部分其实早写完了，就是一直不好意思发。半年了，嘴硬到现在。",
+      "en": "He says his part of the assignment was actually done ages ago — he just felt too embarrassed to send it. Six months of stubborn silence.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "写完了不发？那他到底在别扭什么啊？",
+      "en": "Done but not sent? What exactly is he being awkward about?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "我猜啊，他是不是跟老师签了什么勤工俭学的协议，怕说出去影响评分？",
+      "en": "My guess is, did he sign some work-study agreement with the teacher and was scared to mention it in case it affected his grade?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "……我先不说话，我盯着那条消息看了半天，总觉得哪儿不对。",
+      "en": "...I'll stay quiet for now. I stared at that message forever — something feels off.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "等等，我发现一个问题：婷婷今天才看到他值班，可这学期好多人都在传大刘打工的事……到底是谁露馅儿说出去的？",
+      "en": "Hold on, here's the thing: Tingting only spotted him today, but half the campus has been talking about Dalin's job all semester... who leaked it?",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正这事不查清楚我睡不着。要是被学生会主席知道了，奖学金评选会不会有变数？",
+      "en": "Either way I won't sleep till we figure this out. If the student council president gets wind of it, could it affect the scholarship?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "好了好了，都随意猜吧，反正明天我去找大刘，当面问清楚。",
+      "en": "Okay okay, speculate all you want — tomorrow I'm going to Dalin and asking him face to face.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "那你们说，要是大刘家里真有困难，咱们仨该怎么帮他还不伤他面子？评论区聊聊？",
+      "en": "So tell me — if Dalin's family really is struggling, how could the three of us help without hurting his pride? Drop a comment.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:cuo-guai",
+      "term": "错怪",
+      "pinyin": "cuò guài",
+      "meaningEn": "to blame someone wrongly",
+      "register": "spoken",
+      "example": "对不起，我错怪你了，其实是小猫把杯子碰倒的。",
+      "exampleEn": "Sorry, I blamed you wrongly — it was the cat that knocked over the cup.",
+      "meaningZh": "错误地责怪了别人",
+      "usageNote": "Very common in daily talk when you realize you accused the wrong person. Often followed by 了. Not rude, often said with guilt or regret.",
+      "level": 5
+    },
+    {
+      "id": "expr:nan-yan-zhi-yin",
+      "term": "难言之隐",
+      "pinyin": "nán yán zhī yǐn",
+      "meaningEn": "something one finds hard to talk about; a hidden reason",
+      "register": "neutral",
+      "example": "他最近老是请假，我猜他有什么难言之隐，也不好细问。",
+      "exampleEn": "He keeps taking days off recently — I guess there's something he can't talk about, so I won't press.",
+      "meaningZh": "不方便说出口的原因或苦衷",
+      "usageNote": "Slightly formal but common in gossip and dramas. Often used with 有. Not rude; sounds a bit understanding or sympathetic.",
+      "level": 6
+    },
+    {
+      "id": "expr:huan-wei-si-kao",
+      "term": "换位思考",
+      "pinyin": "huàn wèi sī kǎo",
+      "meaningEn": "to put yourself in someone else's shoes",
+      "register": "spoken",
+      "example": "你先换位思考一下，如果被骂的是你，你什么感受？",
+      "exampleEn": "Put yourself in their shoes first — how would you feel if you were the one being yelled at?",
+      "meaningZh": "站在对方的角度想问题",
+      "usageNote": "Common in everyday advice and self-reflection. Neutral, slightly thoughtful tone; often used when someone admits they were unfair.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-hao-yi-si-kai-kou",
+      "term": "不好意思开口",
+      "pinyin": "bù hǎo yìsi kāi kǒu",
+      "meaningEn": "to feel too embarrassed to bring something up",
+      "register": "spoken",
+      "example": "借了同事的钱一直没还，我都不好意思开口提加班的事了。",
+      "exampleEn": "I still owe a coworker money, so now I feel too embarrassed to even mention working overtime.",
+      "meaningZh": "因为尴尬或愧疚而不敢说",
+      "usageNote": "Very natural spoken phrase. Used when embarrassment stops you from saying something. Casual and common.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-me-yi-shuo",
+      "term": "这么一说",
+      "pinyin": "zhè me yī shuō",
+      "meaningEn": "now that you put it that way; come to think of it",
+      "register": "spoken",
+      "example": "这么一说，我妈上次神秘兮兮地收拾行李，估计是准备旅游去了。",
+      "exampleEn": "Now that you mention it, my mom secretly packed a suitcase last week — she's probably planning a trip.",
+      "meaningZh": "听你这样一讲，我（更/就）……",
+      "usageNote": "A super common connector in conversation, used when new info changes how you see things. Casual, natural.",
+      "level": 5
+    },
+    {
+      "id": "expr:dou-quan-zi",
+      "term": "兜圈子",
+      "pinyin": "dōu quānzi",
+      "meaningEn": "to beat around the bush",
+      "register": "spoken",
+      "example": "你别跟我兜圈子了，到底借不借车？",
+      "exampleEn": "Stop beating around the bush — are you lending me the car or not?",
+      "meaningZh": "说话绕弯子，不直接说重点",
+      "usageNote": "Very common spoken idiom, often with 爱 or 别. Mildly impatient tone but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-lou-zui",
+      "term": "说漏嘴",
+      "pinyin": "shuō lòu zuǐ",
+      "meaningEn": "to accidentally reveal a secret",
+      "register": "spoken",
+      "example": "我本来想给你个惊喜，结果我妈说漏嘴了。",
+      "exampleEn": "I wanted to surprise you, but my mom let it slip.",
+      "meaningZh": "不小心把不该说的话说出来了",
+      "usageNote": "Very common in gossip. Neutral, no bad feeling implied — the speaker just let a secret slip by accident.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zui-ying",
+    "expr:lou-xianr"
+  ],
+  "mission": {
+    "question": "如果你是大刘，作业写完了却不好意思发，你会怎么跟组员解释？你觉得婷婷一开始直接投诉，是不是错怪他了？",
+    "questionEn": "If you were Dalin, with the assignment done but too embarrassed to send it, how would you explain to your group? Do you think Tingting was wrong to want to report him right away?",
+    "mustUse": [
+      "expr:cuo-guai",
+      "expr:huan-wei-si-kao"
+    ],
+    "starter": "讲道理，我觉得婷婷有点错怪他了，因为……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:31:39.939Z",
+  "focus": {
+    "words": [
+      "一口气",
+      "慌忙",
+      "卧室",
+      "绝望",
+      "值班",
+      "随意",
+      "奶粉",
+      "响声",
+      "天下"
+    ],
+    "grammar": [
+      "g5-ping",
+      "g5-measure-nouns"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.92,
+    "challengeShare": 0.08383233532934131,
+    "coverageByLevel": {
+      "1": 0.598,
+      "2": 0.754,
+      "3": 0.832,
+      "4": 0.858,
+      "5": 0.92,
+      "6": 0.956,
+      "7": 0.978
+    },
+    "aboveLevel": [
+      "啦",
+      "出事",
+      "之类",
+      "路过",
+      "便利店",
+      "穿着",
+      "服",
+      "抖",
+      "奶粉",
+      "响声",
+      "打岔",
+      "就是说",
+      "赚",
+      "道歉",
+      "光顾",
+      "懒得",
+      "算了",
+      "瞎",
+      "泡",
+      "别扭",
+      "勤工俭学",
+      "评",
+      "盯",
+      "评选",
+      "当面",
+      "聊"
+    ],
+    "gradedAt": "2026-12-03T06:31:39.947Z"
+  }
+}

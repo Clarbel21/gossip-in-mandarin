@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-006",
+  "seriesId": "flat-01",
+  "episode": 6,
+  "level": 6,
+  "title": "半夜猫叫，谁干的？",
+  "teaser": "张叔半夜上门讨说法，大雨和阿晴互相怀疑，直到门缝里伸出一只猫爪……",
+  "teaserEn": "Uncle Zhang comes up at midnight about cat yowls; Dayu and Aqing suspect each other—until a paw pokes out of Xiaozhou's door.",
+  "previously": "上集电费单高达一千二，三人差点闹掰，刘阿姨还想让大雨帮忙带人看房，大雨把难题抛给了大家。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，猫叫刚停，敲门声就响了。张叔站在门口，就穿一件睡衣。",
+      "en": "I'm telling you, the cat yowling just stopped when the knocking started. Uncle Zhang stood there in nothing but pajamas.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "他一开口就要个说法，我台灯都没来得及关，火气一下子就上来了。",
+      "en": "He demanded answers right off the bat—I hadn't even turned off my desk lamp, and my temper flared instantly.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "他指着门口一袋猫粮说证据确凿，跟犯罪现场似的。",
+      "en": "He pointed at a bag of cat food by the door, saying the evidence was conclusive—like a crime scene.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？肯定是小区里跑进来的野猫，我当场就把锅甩出去了。",
+      "en": "Was there any doubt? Obviously a stray that wandered in—I shifted the blame on the spot.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "大半夜的，张叔您先别激动哈。猫叫声嘛，家家都可能有，没别的意思哈。",
+      "en": "It's the middle of the night, Uncle Zhang, please calm down. Cat sounds could come from anyone's place—no offense meant.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就是觉得嘛，有些人做事总喜欢先斩后奏哈，你们懂的。",
+      "en": "I just feel that some people always act first and talk later... you know what I mean.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "你这话什么意思？嘴上说打圆场，其实是在给真正的嫌疑人打掩护吧。",
+      "en": "What's that supposed to mean? You claim you're smoothing things over, but you're actually running cover for the real suspect.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说嘛，谁对号入座是谁的事。我这可是追求正义，还特别勤奋呢。",
+      "en": "I was just saying. Whoever takes it personally, that's on them. I'm all about justice—and really hardworking about it, too.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "张叔不买账，说上周楼道里就叫过。他让我们透个底：这屋里到底养没养猫？",
+      "en": "Uncle Zhang wouldn't buy it—he heard yowling in the hallway last week. He wanted us to come clean: is there a cat in this apartment or not?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-mai-zhang",
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我说得明明白白：没有任何猫，一只都没有。",
+      "en": "I stated it loud and clear: no cats whatsoever. Not a single one.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "小周，过来，咱俩先统一口径，他说什么你跟着说，行嘛？",
+      "en": "Xiaozhou, come here—let's get our story straight first. Whatever he says, you echo it, okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不我把情况如下说一下……算了，都行都行。",
+      "en": "Um... maybe I could lay out the situation as follows... never mind, whatever works.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "你支支吾吾的，把张叔都整尴尬了，人家下不来台，摔门就走。",
+      "en": "You kept stammering and made Uncle Zhang so awkward he lost face and slammed the door on his way out.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "现在就咱仨了，说吧，谁偷偷养猫，让我们仨一起背黑锅？",
+      "en": "Now it's just the three of us. Spill it—who's secretly keeping a cat and making all three of us take the blame?",
+      "tone": "hook",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "纸包不住火，瞒着刘阿姨能瞒多久？早晚会露馅儿。",
+      "en": "The truth can't stay wrapped up forever. How long can we hide it from Auntie Liu? It'll leak out sooner or later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "咱们在这儿讲信用，刘阿姨那边却得寸进尺，你有火冲她发去，别冲自己人撒气啊。",
+      "en": "We're keeping our word here while Auntie Liu keeps pushing for more—aim your anger at her, not at your own people.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "你先沉住气嘛，瞪着眼睛解决不了问题，眉毛都要飞出去了。",
+      "en": "Keep your cool first—glaring won't solve anything, and your eyebrows are about to fly off.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "沉不住气的是你才对。看管一只猫，这事儿小周一个人能干？",
+      "en": "You're the one losing your cool. Looking after a cat—could Xiaozhou really manage that all alone?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "……是流浪猫。它生病了，我带它去治病，一直养在我房间。",
+      "en": "...It's a stray. It got sick, I took it to get treated, and I've been keeping it in my room.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我求你们的就一件事：帮我打掩护，别让房东知道，别的我真不求了。",
+      "en": "There's just one thing I'm asking of you: help cover for me and keep the landlord from finding out. That's truly all I ask.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "你……行，你这舌头是够紧的，半夜都问不出半个字。",
+      "en": "You... fine, you keep your lips sealed tight—not half a word out of you even under midnight questioning.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "其实……它也挺可怜的嘛。大雨，你就别较劲了，这就是个小议题。",
+      "en": "Honestly... the poor thing. Dayu, stop making it a big fight—it's really a small issue.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "小议题？行了行了，选个办法出来，是留着还是送走，今晚必须定。",
+      "en": "A small issue? Fine, fine—let's pick a solution then: keep it or send it away, we decide tonight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……先投票……等等，我房间……猫爪子从门缝里伸出来了！",
+      "en": "Maybe... let's vote first... wait, my room—the cat's paw is poking out from under the door!",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "完了……张叔没走远，就站在楼道里，他全看见了。",
+      "en": "Oh no... Uncle Zhang never left—he's standing right in the hallway, and he saw everything.",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "明早谁去给张叔道歉，最好再送点东西——你们俩，谁去？",
+      "en": "Someone has to apologize to Uncle Zhang tomorrow morning, maybe with a gift—which of you two is going?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:de-cun-jin-chi",
+      "term": "得寸进尺",
+      "pinyin": "dé cùn jìn chǐ",
+      "meaningEn": "to give someone an inch and they take a mile; to push one's luck",
+      "register": "spoken",
+      "example": "我借他五百他没还，昨天又开口借两千，真是得寸进尺。",
+      "exampleEn": "I lent him 500 yuan and he never paid it back, and yesterday he asked to borrow 2,000—he really pushes his luck.",
+      "meaningZh": "得到一点好处还想得到更多，贪心不足",
+      "usageNote": "Complains that someone keeps asking for more after you've already given in. Mildly critical, very common in daily life.",
+      "level": 6
+    },
+    {
+      "id": "expr:lou-xianr",
+      "term": "露馅儿",
+      "pinyin": "lòu xiànr",
+      "meaningEn": "to give oneself away; the secret to come out",
+      "register": "spoken",
+      "example": "他假装会弹吉他，一上台就露馅儿了。",
+      "exampleEn": "He pretended he could play guitar, but the moment he got on stage the truth came out.",
+      "meaningZh": "隐藏的事情暴露了，被识破",
+      "usageNote": "Used when a secret or lie is accidentally exposed. Casual and neutral, no offense.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-yan-hu",
+      "term": "打掩护",
+      "pinyin": "dǎ yǎn hù",
+      "meaningEn": "to cover for someone; to provide cover",
+      "register": "spoken",
+      "example": "同事迟到，我在打卡机上帮他打掩护，说他在开会。",
+      "exampleEn": "My coworker was late, so I covered for him, telling everyone he was in a meeting.",
+      "meaningZh": "替别人隐瞒、挡着，不让真相被发现",
+      "usageNote": "Often used for helping someone hide something from a boss, parent, or teacher. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-hei-guo",
+      "term": "背黑锅",
+      "pinyin": "bēi hēi guō",
+      "meaningEn": "to take the blame for something one didn't do",
+      "register": "spoken",
+      "example": "方案是经理改坏的，最后却让实习生背黑锅。",
+      "exampleEn": "The manager ruined the proposal, but in the end it was the intern who took the blame.",
+      "meaningZh": "替别人承担过错和责任",
+      "usageNote": "Expresses unfairness—the speaker is the innocent victim. Very common, slightly emotional.",
+      "level": 5
+    },
+    {
+      "id": "expr:chen-zhu-qi",
+      "term": "沉住气",
+      "pinyin": "chén zhù qì",
+      "meaningEn": "to keep calm; to hold one's nerve",
+      "register": "spoken",
+      "example": "面试时沉住气，别一紧张语无伦次。",
+      "exampleEn": "Stay calm during the interview—don't get flustered and start rambling.",
+      "meaningZh": "遇到事情不慌张、不着急",
+      "usageNote": "Often an instruction to someone about to lose their temper or act too fast. Positive, encouraging.",
+      "level": 5
+    },
+    {
+      "id": "expr:xia-bu-lai-tai",
+      "term": "下不来台",
+      "pinyin": "xià bu lái tái",
+      "meaningEn": "to be unable to save face; stuck in an awkward position",
+      "register": "spoken",
+      "example": "你在这么多人面前拆穿他，让他怎么下得来台？",
+      "exampleEn": "You exposed him in front of everyone—how was he supposed to save face?",
+      "meaningZh": "处境尴尬，没办法收场，面子挂不住",
+      "usageNote": "Describes someone trapped in public embarrassment. Neutral, often with 使/让/把.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tong-yi-kou-jing",
+    "expr:bu-mai-zhang",
+    "expr:tou-ge-di"
+  ],
+  "mission": {
+    "question": "小周偷偷养猫还让大家背黑锅，你觉得该帮他打掩护，还是让纸包不住火、干脆跟刘阿姨透个底？",
+    "questionEn": "Xiaozhou secretly kept a cat and let everyone take the blame—should you cover for him, or tell the landlord the truth before it all leaks out?",
+    "mustUse": [
+      "expr:da-yan-hu",
+      "expr:lou-xianr"
+    ],
+    "starter": "我觉得吧，这件事要是一直瞒着，迟早会……",
+    "partnerRole": "aqing"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:27:16.703Z",
+  "focus": {
+    "words": [
+      "如下",
+      "正义",
+      "勤奋",
+      "信用",
+      "舌头",
+      "犯罪",
+      "议题",
+      "台灯",
+      "看管",
+      "治病"
+    ],
+    "grammar": [
+      "g6-suffix",
+      "g6-suo"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9267241379310345,
+    "challengeShare": 0.12903225806451613,
+    "coverageByLevel": {
+      "1": 0.5818965517241379,
+      "2": 0.7349137931034483,
+      "3": 0.8017241379310345,
+      "4": 0.834051724137931,
+      "5": 0.8793103448275862,
+      "6": 0.9267241379310345,
+      "7": 0.9676724137931034
+    },
+    "aboveLevel": [
+      "开口",
+      "确凿",
+      "小区",
+      "甩",
+      "斩",
+      "嫌疑",
+      "白白",
+      "要不",
+      "尴尬",
+      "瞒",
+      "撒",
+      "瞪",
+      "眉毛",
+      "流浪",
+      "较劲",
+      "爪子",
+      "缝"
+    ],
+    "gradedAt": "2026-12-03T06:27:16.710Z"
+  }
+}
