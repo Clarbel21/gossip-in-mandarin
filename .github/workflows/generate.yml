@@ -6,7 +6,11 @@ name: generate episodes
 # Actions → "generate episodes" → Run workflow.
 on:
   schedule:
+    # GitHub sometimes skips or delays scheduled runs, so there are 3 slots;
+    # a slot does nothing if tonight's episodes are already in.
     - cron: '17 18 * * *' # 02:17 Asia/Shanghai
+    - cron: '43 20 * * *' # 04:43
+    - cron: '23 23 * * *' # 07:23
   workflow_dispatch:
     inputs:
       series:
@@ -38,8 +42,18 @@ jobs:
         with:
           node-version: 20
           cache: npm
+      - name: Skip if tonight's episodes are already in
+        if: github.event_name == 'schedule'
+        run: |
+          git fetch --quiet --shallow-since="14 hours ago" origin main || git fetch --quiet --depth=50 origin main
+          if git log origin/main --since="14 hours ago" --author="episode-bot" --format=%h | grep -q .; then
+            echo "Already generated in the last 14 hours; nothing to do."
+            echo "SKIP_RUN=1" >> "$GITHUB_ENV"
+          fi
       - run: npm ci
+        if: env.SKIP_RUN != '1'
       - name: Write episodes
+        if: env.SKIP_RUN != '1'
         env:
           # Only the key is required (secret API_KEY or LLM_API_KEY); the rest default to Zhipu GLM-5.3-Flash.
           LLM_API_KEY: ${{ secrets.LLM_API_KEY || secrets.API_KEY }}
@@ -104,17 +118,17 @@ jobs:
             exit 1
           fi
       - name: Check
-        if: env.made != '0'
+        if: env.made > 0
         run: npm test
       - name: Keep a copy of the new episodes
-        if: env.made != '0'
+        if: env.made > 0
         uses: actions/upload-artifact@v4
         with:
           name: episodes-${{ github.run_id }}
           path: content/episodes
           retention-days: 14
       - name: Commit and redeploy
-        if: env.made != '0'
+        if: env.made > 0
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
