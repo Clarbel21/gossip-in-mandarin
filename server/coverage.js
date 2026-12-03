@@ -78,13 +78,32 @@ function sample(list, count, rand) {
 }
 
 /**
+ * Which HSK level the next episodes should cover (Clarine 2026-12-03: finish HSK 5 first,
+ * and let the story's difficulty follow). Moves to 6 once HSK 5 is mostly covered; some
+ * words never fit a gossip chat, so the bar is below 100%.
+ */
+const PHASE_BAR = {
+  words: Number(process.env.HSK5_WORDS_BAR || 0.85),
+  grammar: Number(process.env.HSK5_GRAMMAR_BAR || 0.9),
+};
+function focusLevel(coverage) {
+  const w = coverage.words[5];
+  const g = coverage.grammar[5];
+  if (!w) return 6;
+  const wordsDone = w.total ? w.covered / w.total >= PHASE_BAR.words : true;
+  const grammarDone = !g || !g.total || g.covered / g.total >= PHASE_BAR.grammar;
+  return wordsDone && grammarDone ? 6 : 5;
+}
+
+/**
  * Pick uncovered items for the next episode. Episode level 5 leans on HSK 5 words with a
  * few HSK 6 ones; level 6+ flips that. Multi-character words first (they read naturally
  * in dialogue and are counted reliably).
  */
 function pickFocus(coverage, { level = 5, seed = '', words, grammar = 2 } = {}) {
   const rand = seeded(seed);
-  const mix = words || (level >= 6 ? { 5: 4, 6: 8 } : { 5: 8, 6: 4 });
+  // HSK 5 phase: all focus words from HSK 5. HSK 6 phase: mostly 6, plus leftover 5s.
+  const mix = words || (level >= 6 ? { 5: 3, 6: 9 } : { 5: 12 });
   const focusWords = [];
   for (const [lvl, count] of Object.entries(mix)) {
     const pool = (coverage.words[lvl] && coverage.words[lvl].uncovered) || [];
@@ -94,7 +113,7 @@ function pickFocus(coverage, { level = 5, seed = '', words, grammar = 2 } = {}) 
       ...picked.map((w) => ({ word: w.word, pinyin: w.pinyin, en: w.en, level: w.level })),
     );
   }
-  const grammarLevels = level >= 6 ? [6, 5] : [5, 6];
+  const grammarLevels = level >= 6 ? [6, 5] : [5];
   let focusGrammar = [];
   for (const lvl of grammarLevels) {
     const pool = (coverage.grammar[lvl] && coverage.grammar[lvl].uncovered) || [];
@@ -116,4 +135,4 @@ function formatReport(coverage) {
     .join('\n');
 }
 
-module.exports = { buildCoverage, pickFocus, formatReport, loadVocab, loadGrammar, episodeText, LEVELS };
+module.exports = { buildCoverage, pickFocus, focusLevel, PHASE_BAR, formatReport, loadVocab, loadGrammar, episodeText, LEVELS };

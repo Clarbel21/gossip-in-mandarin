@@ -224,3 +224,16 @@ test('planFor caps bible levels at GEN_MAX_LEVEL (default 6)', () => {
     delete process.env.GEN_MAX_LEVEL;
   }
 });
+
+test('writeEpisode level override wins over the bible level', async () => {
+  const users = [];
+  const llm = async ({ system, user }) => {
+    users.push(JSON.parse(user));
+    if (system.includes('（showrunner）')) return { targets: ['划水'], beats: [] };
+    if (system.includes('说话很地道的编辑')) return { edits: [] };
+    return draft();
+  };
+  const out = await writeEpisode({ series, n: 1, spoken: [], llm, level: 5 });
+  assert.equal(out.episode.level, 5);
+  assert.equal(users[0].plan.level, 5);
+});

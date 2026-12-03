@@ -245,6 +245,7 @@ function planFor(series, n) {
 async function writeEpisode({
   series,
   n,
+  level: levelOverride = null, // the coverage phase decides the level (scripts/generate.js)
   focus = null, // {words:[{word,pinyin,en,level}], grammar:[{id,name,summary,level}]} from server/coverage
   previous = null,
   review = [],
@@ -255,8 +256,9 @@ async function writeEpisode({
   outline: reuseOutline = null, // a retry after a difficulty miss keeps the plan: 2 calls instead of 3
   llm = chatJson,
 }) {
-  const plan = planFor(series, n);
-  if (!plan) throw new Error(`${series.id} has no episode ${n} in its bible`);
+  const bible = planFor(series, n);
+  if (!bible) throw new Error(`${series.id} has no episode ${n} in its bible`);
+  const plan = levelOverride ? { ...bible, level: levelOverride } : bible;
   const focusWords = (focus && focus.words) || [];
   const focusGrammar = (focus && focus.grammar) || [];
   const level = plan.level;

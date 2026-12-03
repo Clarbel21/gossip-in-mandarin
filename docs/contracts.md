@@ -33,7 +33,8 @@ Too low = too easy → regenerate. Too high = not listenable → regenerate. "Ha
 Goal (Clarine, 2026-12-01): over time the episodes should use every official HSK 5 and 6 word (`data/vocab/hsk30.json`) and every HSK 5–6 grammar point (`data/curriculum/grammar.json`).
 
 - `server/coverage.js` counts a word as covered once it appears in any committed episode's lines or target terms; a grammar point once an episode lists it in `focus.grammar`.
-- Before writing, `scripts/generate.js` picks ~12 uncovered words (level 5 episode: 8 HSK 5 + 4 HSK 6; level 6: 4 + 8) and 2 uncovered grammar points, and the writer is asked to use at least ¾ of the words naturally and each grammar point once. Words that don't fit a gossip chat are skipped, never forced.
+- **HSK 5 first** (Clarine, 2026-12-03): while less than 85% of HSK 5 words or 90% of HSK 5 grammar points are covered, new episodes are written at level 5 whatever the bible says, with all 12 focus words and both grammar points from HSK 5. After that, level 6 with 9 HSK 6 + 3 leftover HSK 5 words (`focusLevel` in `server/coverage.js`; bars via `HSK5_WORDS_BAR`, `HSK5_GRAMMAR_BAR`).
+- Before writing, `scripts/generate.js` picks ~12 uncovered words and 2 uncovered grammar points for that phase, and the writer is asked to use at least ¾ of the words naturally and each grammar point once. Words that don't fit a gossip chat are skipped, never forced.
 - The episode stores what really happened: `focus.words` = focus words present in the final lines (checked in code), `focus.grammar` = requested grammar ids the writer placed on an existing line.
 - `node scripts/coverage.js [--missing 5]` prints the totals and the gaps.
 - Past the end of a series bible, episodes continue (up to 99) with the showrunner inventing each plot from the running threads, at the bible's last level capped at 6.
