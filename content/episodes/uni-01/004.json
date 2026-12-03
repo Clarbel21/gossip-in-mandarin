@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-004",
+  "seriesId": "uni-01",
+  "episode": 4,
+  "level": 5,
+  "title": "阿凯被抓包了",
+  "teaser": "老王帮翘课的阿凯答到，结果老师点了两遍名，这下两人都要进办公室了。",
+  "teaserEn": "Lao Wang covers for Akai's skipped class, but the teacher calls roll twice — now they're BOTH summoned to the office.",
+  "previously": "上集奖学金名单出了争议，婷婷决定亲自去办公室找老师问清楚。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说个事儿，我们俩这回算是出名了，在隔壁班都传开了。",
+      "en": "Guys, I have to tell you something — we're famous now. Even the next class over is talking about it.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，什么事？你俩又惹什么了？",
+      "en": "Slow down. What happened? What did you two do this time?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "阿凯翘课，我帮他答到，结果老师点了两遍名，当场把这事挑明了。阿凯被抓包，我也跑不掉。",
+      "en": "Akai skipped class, I answered roll for him, but the teacher called roll twice and called it out on the spot. Akai got caught — and I'm not getting out of it either.",
+      "tone": "annoyed",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bei-zhua-bao"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，闲着也是闲着，我就去球场打了个球，怎么了嘛。",
+      "en": "Lol, I had nothing going on anyway, so I went to shoot hoops. What's the big deal?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "什么叫怎么了？你还让我替你打掩护！我以为四周没人，结果呢？",
+      "en": "What do you mean, big deal? You had me cover for you! I thought nobody was around — and then what?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "球场边上真一个人都没有啊，我邻居都不在那儿，谁知道老师突然杀回来。",
+      "en": "There really was nobody by the court — even my neighbor wasn't there. Who knew the teacher would suddenly come back?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "我听明白了，给你们捋一下。老师说点两遍名：第一遍阿凯没应，第二遍老王答'到'，俩人声音一模一样。",
+      "en": "Okay, I get it now, let me walk you through it. The teacher called roll twice: first time, Akai didn't answer. Second time, Lao Wang said 'here' — in the exact same voice.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "所以全班笑了一整节课，跟看小品似的。",
+      "en": "So the whole class laughed through the entire lesson — it was like watching a comedy sketch.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "挺好的，你们俩也算同台演出过。",
+      "en": "Not bad — you two got to perform on the same stage together.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "凭什么连我也叫去办公室？讲道理，我就是替兄弟讲义气一下！",
+      "en": "Why am I being summoned to the office too? Seriously, I was just being loyal to a friend!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiang-yi-qi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，犯不着喊冤。长话短说，你替人背锅了。",
+      "en": "Seriously, no need to cry injustice. To put it briefly — you took the fall for someone.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bei-guo",
+        "expr:chang-hua-duan-shuo",
+        "expr:fan-bu-zhao"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "对，老师最烦这种事，放话说下课要找我们好好聊聊。",
+      "en": "Right. The teacher hates this kind of thing — she said she wants a good talk with us after class.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，去就去呗，反正我也翘来翘去习惯了。",
+      "en": "Whatever. Go if we must — I'm used to skipping back and forth anyway.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "诶，你兜里掏出来的那个袖珍小本是什么？",
+      "en": "Hey, what's that tiny pocket notebook you just pulled out?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，这上面记的全是小雨的课表吧？",
+      "en": "Whoa, isn't this a full schedule of Xiaoyu's classes?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥，今天食堂吃啥？",
+      "en": "Uh, so what's for lunch at the canteen today?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "转移话题也没用。玩笑说归说，正经问你一句：你今天翘课到底去干嘛了？",
+      "en": "Changing the subject won't help. Jokes aside, I'm asking you seriously: what were you actually doing while you skipped class?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-gui-shuo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "打球啊！真就打球！",
+      "en": "Playing ball! I really was just playing ball!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，别看你在同学里人缘好，老师早就没耐心了。点两遍名，就是给你机会自己站出来。",
+      "en": "Akai, just because you're popular with classmates doesn't mean anything — the teacher ran out of patience long ago. Calling roll twice was her giving you a chance to step up yourself.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-kan"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "行了行了，回头我请老王喝白酒，压压惊。",
+      "en": "Fine, fine. Later I'll treat Lao Wang to some baijiu to calm his nerves.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "得了吧，上午十点的错儿，中午喝白酒？你当自己是奶牛啊，喝了能挤出奶来？",
+      "en": "Oh come on, you messed up at ten in the morning and you want baijiu at noon? What are you, a dairy cow?",
+      "tone": "teasing",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:de-le-ba"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "总之，老师最后放话了：下节课，阿凯和老王，一起来我办公室。",
+      "en": "Anyway, the teacher's final word was: next class, Akai and Lao Wang, come to my office together.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "……老王，到时候你多帮我说话啊。",
+      "en": "...Lao Wang, please speak up for me in there.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "我担待你？我才是最冤的那个！",
+      "en": "Look out for YOU? I'm the wronged one here!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "风光一时，代价这不就来了嘛。",
+      "en": "You enjoyed your moment of glory — and now the price has come due.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "你们说，好朋友让替他答到，帮一次是讲义气，还是直接拒绝？要是被抓了，这锅算谁的？",
+      "en": "Tell me — when a good friend asks you to answer roll for them, is doing it once loyalty, or should you just refuse? And if you get caught, whose fault is it?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:jiang-yi-qi"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bei-zhua-bao",
+      "term": "被抓包",
+      "pinyin": "bèi zhuā bāo",
+      "meaningEn": "to get caught red-handed",
+      "register": "slang",
+      "example": "他说自己在家学习，结果被妈妈抓包在打游戏。",
+      "exampleEn": "He said he was studying at home, but got caught by his mom playing video games.",
+      "meaningZh": "做坏事被人当场发现",
+      "usageNote": "口语，指偷偷做事被发现，语气轻松，不带严重批评，常带一点尴尬或好笑。",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-guo",
+      "term": "背锅",
+      "pinyin": "bēi guō",
+      "meaningEn": "to take the blame for someone else",
+      "register": "slang",
+      "example": "项目出了问题，最后是实习生背锅，大家都替他不平。",
+      "exampleEn": "When the project went wrong, the intern ended up taking the blame, and everyone felt it was unfair.",
+      "meaningZh": "替别人承担责任、挨批评",
+      "usageNote": "很常用的口语，带委屈或不服气的语气，网络和日常都说。",
+      "level": 5
+    },
+    {
+      "id": "expr:jiang-yi-qi",
+      "term": "讲义气",
+      "pinyin": "jiǎng yìqì",
+      "meaningEn": "to be loyal to friends",
+      "register": "spoken",
+      "example": "他半夜开车去机场接我，真是够讲义气的。",
+      "exampleEn": "He drove to the airport in the middle of the night to pick me up — that's real loyalty.",
+      "meaningZh": "对朋友忠诚，愿意为朋友付出",
+      "usageNote": "中性偏褒义，夸人对朋友够意思；有时也被用来给不太明智的行为找理由。",
+      "level": 5
+    },
+    {
+      "id": "expr:chang-hua-duan-shuo",
+      "term": "长话短说",
+      "pinyin": "cháng huà duǎn shuō",
+      "meaningEn": "to make a long story short",
+      "register": "spoken",
+      "example": "面试过程很曲折，长话短说，我被录取了。",
+      "exampleEn": "The interview process was a rollercoaster — long story short, I got the job.",
+      "meaningZh": "把复杂的事简单地说",
+      "usageNote": "中性，开始总结或省略细节时用，语气干脆。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-gui-shuo",
+      "term": "说归说",
+      "pinyin": "shuō guī shuō",
+      "meaningEn": "joking aside; saying that, but...",
+      "register": "spoken",
+      "example": "笑归笑，说归说，你到底什么时候还我钱？",
+      "exampleEn": "Laugh all you want, but jokes aside — when exactly are you paying me back?",
+      "meaningZh": "玩笑归玩笑，接下来要说正经的",
+      "usageNote": "口语过渡语，前面开玩笑，后面转认真话题，常成对用：A归A，B归B。",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-kan",
+      "term": "别看",
+      "pinyin": "bié kàn",
+      "meaningEn": "don't be fooled by; even though (someone seems...)",
+      "register": "spoken",
+      "example": "别看这家店小，味道是我们这条街最好的。",
+      "exampleEn": "Don't be fooled by how small this shop is — it has the best food on the street.",
+      "meaningZh": "不要因为表面情况就下结论",
+      "usageNote": "口语，引出跟表面印象相反的事实，语气自然，不带批评。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:de-le-ba",
+    "expr:fan-bu-zhao"
+  ],
+  "mission": {
+    "question": "好朋友让你替他答到，你会帮一次讲义气，还是直接拒绝？要是被抓包了，这锅算谁的？",
+    "questionEn": "If a good friend asks you to answer roll for them, would you do it once out of loyalty, or refuse outright? And if you get caught, whose fault is it?",
+    "mustUse": [
+      "expr:jiang-yi-qi",
+      "expr:bei-guo"
+    ],
+    "starter": "要我说，第一次可以帮，因为……",
+    "partnerRole": "laowang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:12:37.333Z",
+  "focus": {
+    "words": [
+      "风光",
+      "邻居",
+      "白酒",
+      "耐心",
+      "四周",
+      "奶牛",
+      "袖珍",
+      "出名"
+    ],
+    "grammar": [
+      "g5-zhe-ye-shi",
+      "g5-a-lai-a-qu"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9088669950738916,
+    "challengeShare": 0.10565110565110565,
+    "coverageByLevel": {
+      "1": 0.6354679802955665,
+      "2": 0.7586206896551724,
+      "3": 0.8152709359605911,
+      "4": 0.8571428571428571,
+      "5": 0.9088669950738916,
+      "6": 0.9433497536945813,
+      "7": 0.9778325123152709
+    },
+    "aboveLevel": [
+      "算是",
+      "出名",
+      "惹",
+      "翘",
+      "嘛",
+      "掩护",
+      "谁知道",
+      "一模一样",
+      "小品",
+      "同",
+      "冤",
+      "聊",
+      "啦",
+      "兜",
+      "掏",
+      "袖珍",
+      "正经",
+      "惊",
+      "奶牛",
+      "担",
+      "一时"
+    ],
+    "gradedAt": "2026-12-03T06:12:37.340Z"
+  }
+}

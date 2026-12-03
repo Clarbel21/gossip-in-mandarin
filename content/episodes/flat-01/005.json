@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-005",
+  "seriesId": "flat-01",
+  "episode": 5,
+  "level": 6,
+  "title": "刘阿姨要涨租",
+  "teaser": "刘阿姨突然发话下月涨租一成，三个天天互怼的室友，头一回站到了同一边。",
+  "teaserEn": "Aunt Liu suddenly announces a ten percent rent hike—and for once, the three bickering roommates stand on the same side.",
+  "previously": "上集电费单一千二炸了锅，三人吵到差点说分开住，最后大雨把话题抛给了大家。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaozhou",
+      "text": "大雨，你别刷手机了……刘阿姨群里连发三条语音，我点开第三条，手都抖了。",
+      "en": "Dayu, put your phone down... Aunt Liu sent three voice messages in a row. I played the third one and my hands were shaking.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "怎么了怎么了？她又催电费？我说呢，她这人从不打折，催账倒是准时得很。",
+      "en": "What now? Chasing us for the electricity bill again? No wonder—she never gives discounts, but she's always on time chasing money.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "不是电费。她说下个月房租涨一成，群里还发了个附件，截图上涨多少写得清清楚楚。",
+      "en": "Not the bill. She says rent goes up ten percent next month, and she attached a screenshot—the numbers are all spelled out.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "涨一成？！往年一分没涨过，现在说涨就涨？这不是狮子大开口吗？",
+      "en": "Ten percent?! She never raised it a cent in all these years, and now just like that? That's daylight robbery!",
+      "tone": "surprised",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shi-zi-da-kai-kou"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我难得狠一回哈，关键是咱们合约还没到期呢，涨什么涨。",
+      "en": "Um... let me be tough for once—the thing is, our contract hasn't even expired yet. Raise what, exactly?",
+      "tone": "twist",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:guan-jian-shi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我在房间都听见你嗓门了，大雨。先给你打个预防针哈，没别的意思，就是冲劲儿别太猛。",
+      "en": "I could hear you yelling from my room, Dayu. Just a heads-up—no offense, just don't go in too hot.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我嗓门怎么了？不拿出白纸黑字来，咱不走也不搬。听明白了没？",
+      "en": "What's wrong with my voice? Until she shows it in writing, we're not moving out, not going anywhere. Got it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "行行行。至于中介小哥嘛，最近老带人来看房，还夸咱家采光好——什么意思，你们懂的哈。",
+      "en": "Fine, fine. As for the agent, he keeps bringing people to view the place and even compliments our lighting—draw your own conclusions.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等……这个我得跟你们透个底。我上周倒垃圾，听见刘阿姨在楼下打电话，说这房子准备卖了。",
+      "en": "Wait... I need to let you in on something. Last week while taking out the trash, I heard Aunt Liu on the phone downstairs saying she's planning to sell.",
+      "tone": "confiding",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "卖房？！所以涨租是假的，逼我们搬走是真的？我就说嘛，她哪能这么好心。",
+      "en": "Selling?! So the rent hike is fake, and kicking us out is the real deal? I knew it—she'd never be that nice for nothing.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "可能是我想多了……但她那个语气我听出来了，不像随口一提。",
+      "en": "Maybe I'm overthinking... but I could tell from her tone—it didn't sound like small talk.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用鉴定？合着咱仨在她眼里就是绊脚石呗！行，这回咱仨头一回同仇敌忾。",
+      "en": "Why appraise anything? So we three are just obstacles in her way! Fine—for once, the three of us fight on the same side.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-chou-di-kai"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "同仇敌忾我赞成，但咱们内部先统一口径哈，别她一个电话过来，有人说涨点也行。",
+      "en": "I'm all for standing together, but let's get our story straight first—so nobody folds when she calls and says a small raise is fine.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-chou-di-kai",
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行……不对，这次不能都行。我想想啊……我站硬扛那边。",
+      "en": "Either way works... no, not this time. Let me think... I'm on team hold-the-line.",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我方案简单：不买账，一分不涨，让她找别人去。",
+      "en": "My plan's simple: don't cave, not one cent, let her find someone else.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说嘛——亲兄弟明算账，咱仨水电费还没理清呢，先谈立场有点太较真了。",
+      "en": "Just saying—even close brothers keep clear accounts. We haven't even sorted our utility bills, and we're already drawing battle lines? Kind of over-serious, no?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qin-xiong-di-ming-suan-zhang"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "关键时刻你就和稀泥！小周你说，咱硬扛到底，到底有没有戏？",
+      "en": "Always muddying the waters at the crucial moment! Xiaozhou, tell us—if we hold firm to the end, do we even stand a chance?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-xi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要按合同说，有戏。但她真要卖房的话……搬不搬，其实都是帮她腾地方。",
+      "en": "Contract-wise, yes. But if she really wants to sell... whether we move or not, we're clearing the place for her either way.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:you-xi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们听，要是这事儿真是为了卖房，那帮谁搬走还不是帮嘛。话糙理不糙哈。",
+      "en": "See—if this really is about selling, then moving for her is moving for anyone. Blunt words, but true.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "哎，群里又弹出来一条语音！第四条……这回的语气，完全是讨好人的模样。",
+      "en": "Hey, another voice message just popped up! The fourth one... and this time her tone is completely sweet-talking.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她说……不想涨也行，但你们得帮我一个忙。",
+      "en": "She says... she could skip the raise—but we'd have to do her a favor.",
+      "tone": "deadpan",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "什么忙？帮忙搬家她倒是想得美！这算盘都打到我们头上了？",
+      "en": "What favor? Helping her move, dream on! Now she's scheming on our backs too?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "先别回哈，让我缓缓。这软得也太快了，跟变脸似的。",
+      "en": "Hold off on replying, let me process. That's a fast turn—like flipping a switch.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "说吧，要是你，这忙你帮不帮？还是跟她讨价还价，死扛到底？",
+      "en": "So—tell me, if it were you, would you do the favor? Or bargain her down and hold out to the end?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:tao-jia-huan-jia"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shi-zi-da-kai-kou",
+      "term": "狮子大开口",
+      "pinyin": "shī zi dà kāi kǒu",
+      "meaningEn": "to make an outrageous demand; ask way too much",
+      "register": "spoken",
+      "example": "装修队一报价五万，我知道他是狮子大开口。",
+      "exampleEn": "The renovation crew quoted fifty thousand—I knew they were asking way too much.",
+      "meaningZh": "要价或要求高得离谱",
+      "usageNote": "Informal, used when someone demands far more than reasonable, especially money. Mildly disapproving but common and not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu gè dǐ",
+      "meaningEn": "to reveal the inside story; let someone in on the real situation",
+      "register": "spoken",
+      "example": "跟你透个底，这件衣服进价才八十。",
+      "exampleEn": "Let me let you in on a secret—the wholesale price of this shirt is only eighty.",
+      "meaningZh": "把内情或真实情况说出来",
+      "usageNote": "Casual, often used when sharing info you weren't supposed to say, or lowering the mystery before a negotiation.",
+      "level": 6
+    },
+    {
+      "id": "expr:tong-chou-di-kai",
+      "term": "同仇敌忾",
+      "pinyin": "tóng chóu dí kài",
+      "meaningEn": "to share the same enemy and stand together against it",
+      "register": "neutral",
+      "example": "部门要砍年终奖，同事们立刻同仇敌忾。",
+      "exampleEn": "When they announced cuts to year-end bonuses, the whole team instantly banded together.",
+      "meaningZh": "大家一致痛恨共同的敌人，团结一致",
+      "usageNote": "Slightly formal chengyu, but used playfully in daily life for any shared grievance, even small ones. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:tong-yi-kou-jing",
+      "term": "统一口径",
+      "pinyin": "tǒng yī kǒu jìng",
+      "meaningEn": "to get one's story straight; agree on what to say",
+      "register": "spoken",
+      "example": "见家长之前，咱俩先统一口径，别说漏了。",
+      "exampleEn": "Before meeting my parents, let's get our story straight so we don't slip up.",
+      "meaningZh": "商量好大家对外说法一致",
+      "usageNote": "Common in daily life and work, often with a slightly scheming flavor—agreeing on a version before facing outsiders. Neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-mai-zhang",
+      "term": "不买账",
+      "pinyin": "bù mǎi zhàng",
+      "meaningEn": "to refuse to go along with something; not accept someone's terms",
+      "register": "spoken",
+      "example": "他吹得天花乱坠，同事们根本不买账。",
+      "exampleEn": "He hyped it up endlessly, but his coworkers weren't buying it at all.",
+      "meaningZh": "不接受、不理会对方的做法或说法",
+      "usageNote": "Very common and casual. Shows resistance or defiance toward someone's offer, authority, or charm. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:tao-jia-huan-jia",
+      "term": "讨价还价",
+      "pinyin": "tǎo jià huán jià",
+      "meaningEn": "to bargain; haggle over terms or price",
+      "register": "neutral",
+      "example": "在菜市场买菜，我妈总能讨价还价便宜两块。",
+      "exampleEn": "At the vegetable market, my mom can always bargain two yuan off.",
+      "meaningZh": "商量价格或条件，互相让步",
+      "usageNote": "Standard expression for haggling at markets or negotiating terms; also used figuratively for negotiating conditions.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:qin-xiong-di-ming-suan-zhang",
+    "expr:you-xi",
+    "expr:guan-jian-shi"
+  ],
+  "mission": {
+    "question": "刘阿姨让我们帮忙才不涨租，你觉得该不该答应她这个忙？帮，还是跟她讨价还价死扛到底？",
+    "questionEn": "Aunt Liu says no hike if we do her a favor—should we agree to help her, or refuse and bargain hard?",
+    "mustUse": [
+      "expr:tao-jia-huan-jia",
+      "expr:shi-zi-da-kai-kou"
+    ],
+    "starter": "要我说，这一成涨得就是狮子大开口，所以……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:11:22.593Z",
+  "focus": {
+    "words": [
+      "附件",
+      "模样",
+      "往年",
+      "合约",
+      "鉴定",
+      "从不"
+    ],
+    "grammar": [
+      "g6-bu-bu",
+      "g6-zhiyu"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9281437125748503,
+    "challengeShare": 0.1317365269461078,
+    "coverageByLevel": {
+      "1": 0.6047904191616766,
+      "2": 0.7305389221556886,
+      "3": 0.8023952095808383,
+      "4": 0.8323353293413174,
+      "5": 0.8902195608782435,
+      "6": 0.9281437125748503,
+      "7": 0.9640718562874252
+    },
+    "aboveLevel": [
+      "抖",
+      "催",
+      "截",
+      "夸",
+      "采",
+      "好心",
+      "语气",
+      "扛",
+      "稀",
+      "腾",
+      "哎",
+      "讨",
+      "算盘",
+      "缓缓"
+    ],
+    "gradedAt": "2026-12-03T06:11:22.602Z"
+  }
+}

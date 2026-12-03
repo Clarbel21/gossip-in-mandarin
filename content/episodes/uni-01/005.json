@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-005",
+  "seriesId": "uni-01",
+  "episode": 5,
+  "level": 5,
+  "title": "食堂涨价了",
+  "teaser": "鸡腿饭从十二涨到十五，三个人为点不点外卖吵了半天。",
+  "teaserEn": "The canteen raised the chicken leg rice from 12 to 15 yuan, and the three roommates argue over whether to just order delivery.",
+  "previously": "上集奖学金名单出了争议，婷婷决定亲自去办公室找老师问清楚。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "都别说话，听我说。长话短说，鸡腿饭，十二块，涨到十五了。",
+      "en": "Everyone quiet, listen. Long story short: chicken leg rice went from 12 yuan to 15.",
+      "tone": "hook",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chang-hua-duan-shuo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "啊？就涨三块，你至于拍桌子吗。",
+      "en": "Huh? It's only three yuan, why are you slamming the table?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "三块怎么了？我们可是消费者！这是趁开学集体涨价，性质很严重！",
+      "en": "What do you mean three yuan? We're consumers! They're raising prices en masse at the start of term — that's serious!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，我给你们算一下。一，别看才涨三块，一天三顿，一个月多两百多。",
+      "en": "Hold on, let me do the math. One: don't be fooled by just three yuan — three meals a day is over 200 extra a month.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-kan"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "二，生活费本来就不宽裕，对学生来说真吃不消。说到底，这就是变相收钱。",
+      "en": "Two: our budgets are already tight. For students it's really hard to bear. At the end of the day, it's sneaky extra charges.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-dao-di"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "那点外卖不就得了，还不用排队，显得多有风度。",
+      "en": "Then just order delivery, no queue, and you look so dignified doing it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，讲道理啊，你就是懒得下楼，别扯什么风度。",
+      "en": "Akai, honestly, you're just too lazy to go downstairs — don't talk to me about dignity.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "诶不是，我连解释一句都不行了吗？我真的觉得外卖方便！",
+      "en": "Hey come on, am I not even allowed to explain? I genuinely think delivery is convenient!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "行了行了。婷婷，你今天去办公室了？老师怎么说？",
+      "en": "Alright, alright. Tingting, you went to the office today? What did the teacher say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "问了。说是上级让各校食堂自己想办法，减轻人工成本，他们就砍了打饭窗口。",
+      "en": "I asked. They said higher-ups told each school to figure it out themselves and cut labor costs, so they removed serving windows.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "砍窗口跟涨价有什么关系？",
+      "en": "What does removing windows have to do with raising prices?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "羊毛出在羊身上啊，省下来的人工，最后还是我们买单。",
+      "en": "The wool comes off the sheep's back — the labor they save, we end up paying for.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yang-mao-chu-zai-yang-shen-shang"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "可我算来算去，怎么都省不出三块的成本啊，账目特模糊。",
+      "en": "But no matter how I calculate, I can't find three yuan of saved cost — the numbers are super vague.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "关键是没人给我们看账本啊。要不这样，咱们班投票，集体点外卖一周试试？",
+      "en": "The key is nobody shows us the books. How about this: our class votes, and we order delivery together for a week as a test?",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:guan-jian-shi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "好主意，我现在就打外卖客服电话，问问满减优惠。",
+      "en": "Great idea, I'll call the delivery customer service line right now and ask about their discount deals.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "……客服说得挺好听，可满减算下来一单也就便宜一块多。",
+      "en": "...Customer service sounded nice, but the discounts come to barely one yuan off per order.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "一块多也是钱啊，无所谓啦，我天天点。",
+      "en": "A yuan is still money. Whatever, I'm ordering every day.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "话是这么说，可你算过没有？天天点外卖，一个月生活费月中就见底了。",
+      "en": "Fair enough, but have you done the math? Ordering daily, your monthly budget dies mid-month.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hua-shi-zhe-me-shuo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我在计算器上按了半天——天天点外卖，一个月得多花三百块！",
+      "en": "I punched the calculator forever — ordering delivery every day means 300 yuan extra a month!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "你还别说，外卖是真省事，我上周连着点了五天，没排过一次队。",
+      "en": "I have to admit though, delivery really is convenient — I ordered five days straight last week, never queued once.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-hai-bie-shuo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "省事是省事，可为了躲三块钱的队伍，多花三百，何苦呢？",
+      "en": "Convenient, sure. But spending 300 to avoid a three-yuan queue — why bother?",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:he-ku-ne"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "总之，投票的事今晚群里发，大家想清楚再选。",
+      "en": "Anyway, I'll post the vote in the group chat tonight — everyone think it over before choosing.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "嗯……说归说，道理我都懂。但今晚这顿，我还是先点一份外卖吧。",
+      "en": "Mm... all jokes aside, I get the logic. But for tonight's meal, I'm still ordering delivery first.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:shuo-gui-shuo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "婷婷？！你刚才那两百多的账白算了是吧？！",
+      "en": "Tingting?! Did all that math about 200 yuan just go out the window?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，我就说嘛，饿的时候人人都是我。",
+      "en": "Hilarious. Told you — when you're hungry, everyone becomes me.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tingting",
+      "text": "换你选，你会天天点外卖多花三百，还是回食堂将就？",
+      "en": "If it were you — order delivery daily and spend 300 more, or make do back at the canteen?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:jiang-jiu"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-dao-di",
+      "term": "说到底",
+      "pinyin": "shuō dào dǐ",
+      "meaningEn": "at the end of the day; when you get down to it",
+      "register": "spoken",
+      "example": "别管他怎么说，说到底他就是不想来。",
+      "exampleEn": "Never mind what he says — at the end of the day, he just doesn't want to come.",
+      "meaningZh": "把话说到最根本的地方；归根结底",
+      "usageNote": "Used to pull a conversation back to the core point after details. Neutral tone, very common in arguments and analysis.",
+      "level": 6
+    },
+    {
+      "id": "expr:guan-jian-shi",
+      "term": "关键是",
+      "pinyin": "guānjiàn shì",
+      "meaningEn": "the key is; the crux of the matter is",
+      "register": "spoken",
+      "example": "房子贵不贵是小事，关键是位置。",
+      "exampleEn": "Whether the apartment is expensive is a small matter — the key is the location.",
+      "meaningZh": "最重要的是；问题的核心在于",
+      "usageNote": "Used to point out the most important factor in a discussion. Casual and frequent in everyday speech.",
+      "level": 5
+    },
+    {
+      "id": "expr:hua-shi-zhe-me-shuo",
+      "term": "话是这么说",
+      "pinyin": "huà shì zhè me shuō",
+      "meaningEn": "that's true, but...; fair point, though...",
+      "register": "spoken",
+      "example": "话是这么说，可你真的请得下来假吗？",
+      "exampleEn": "That's true, but can you actually get the time off?",
+      "meaningZh": "承认对方说得有道理，但话锋一转提出疑问",
+      "usageNote": "Concedes the other person's point before adding a doubt or objection. Mild, polite pushback.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-hai-bie-shuo",
+      "term": "你还别说",
+      "pinyin": "nǐ hái bié shuō",
+      "meaningEn": "actually, you know what — (surprisingly true)",
+      "register": "spoken",
+      "example": "你还别说，他做的红烧肉真挺好吃。",
+      "exampleEn": "You know what, his braised pork is actually pretty good.",
+      "meaningZh": "表示意外地承认某事确实有道理或真的发生了",
+      "usageNote": "Introduces a surprising admission. Friendly, slightly impressed tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiang-jiu",
+      "term": "将就",
+      "pinyin": "jiāngjiu",
+      "meaningEn": "to make do; to put up with something not ideal",
+      "register": "spoken",
+      "example": "沙发旧了点，你先将就坐一下。",
+      "exampleEn": "The sofa's a bit old — just make do with it for now.",
+      "meaningZh": "对不太满意的条件勉强接受、凑合一下",
+      "usageNote": "Very common everyday word for tolerating something less than ideal. Neutral, no negative judgment.",
+      "level": 5
+    },
+    {
+      "id": "expr:he-ku-ne",
+      "term": "何苦呢",
+      "pinyin": "hékǔ ne",
+      "meaningEn": "why put yourself through that?; what's the point?",
+      "register": "spoken",
+      "example": "为了抢两块钱的红包熬到半夜，何苦呢？",
+      "exampleEn": "Staying up till midnight for a two-yuan red packet — what's the point?",
+      "meaningZh": "不值得这样做，何必这么折腾",
+      "usageNote": "Rhetorical question showing something isn't worth the trouble. Can sound slightly dismissive of the other's choice.",
+      "level": 6
+    },
+    {
+      "id": "expr:yang-mao-chu-zai-yang-shen-shang",
+      "term": "羊毛出在羊身上",
+      "pinyin": "yángmáo chū zài yáng shēn shang",
+      "meaningEn": "the wool comes from the sheep — costs always come back to you",
+      "register": "spoken",
+      "example": "商场说送你礼品，其实羊毛出在羊身上，都算在价格里了。",
+      "exampleEn": "The mall says the gift is free, but the wool comes from the sheep's back — it's all baked into the price.",
+      "meaningZh": "表面上给你的好处或省下的钱，最终都由你自己承担",
+      "usageNote": "Common idiom for 'there's no free lunch'. Slightly cynical but everyday tone, not rude.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:chang-hua-duan-shuo",
+    "expr:shuo-gui-shuo",
+    "expr:bie-kan"
+  ],
+  "mission": {
+    "question": "食堂涨价以后，你会天天点外卖多花三百块，还是继续在食堂将就？说说你的账怎么算。",
+    "questionEn": "Now that the canteen raised prices, would you order delivery every day and spend 300 yuan more a month, or just make do at the canteen? Explain your math.",
+    "mustUse": [
+      "expr:jiang-jiu",
+      "expr:yang-mao-chu-zai-yang-shen-shang"
+    ],
+    "starter": "要是我啊，我肯定……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:13:38.494Z",
+  "focus": {
+    "words": [
+      "减轻",
+      "风度",
+      "上级",
+      "消费者",
+      "模糊",
+      "投票"
+    ],
+    "grammar": [
+      "g5-de-liao",
+      "g5-zenme-dou"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9108433734939759,
+    "challengeShare": 0.0891566265060241,
+    "coverageByLevel": {
+      "1": 0.619277108433735,
+      "2": 0.7710843373493976,
+      "3": 0.8265060240963855,
+      "4": 0.8626506024096385,
+      "5": 0.9108433734939759,
+      "6": 0.9518072289156626,
+      "7": 0.9759036144578314
+    },
+    "aboveLevel": [
+      "至于",
+      "趁",
+      "生活费",
+      "消",
+      "懒得",
+      "扯",
+      "砍",
+      "窗口",
+      "账",
+      "特",
+      "要不",
+      "投票",
+      "服",
+      "啦",
+      "省事",
+      "队伍",
+      "算了",
+      "嘛"
+    ],
+    "gradedAt": "2026-12-03T06:13:38.500Z"
+  }
+}

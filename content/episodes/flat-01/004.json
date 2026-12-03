@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-004",
+  "seriesId": "flat-01",
+  "episode": 4,
+  "level": 5,
+  "title": "电费单炸了",
+  "teaser": "两个月电费一千二，三个人三种算法，越算越乱。",
+  "teaserEn": "The electricity bill is out: three roommates, three ways to split it, and the math only gets messier.",
+  "previously": "上集酸奶被喝掉，三人因为冰箱里的纸条闹得不愉快，大雨还在纠结要不要当面挑明。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都别玩手机了！刘阿姨在群里发电费截图了，两个月，一千二！",
+      "en": "Put your phones down! Aunt Liu just posted the electricity bill in the group—two months, twelve hundred yuan!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "关键是，这数比我自己工资涨得都快，你说气人不气人？",
+      "en": "The thing is, this number is growing faster than my own salary. Isn't that infuriating?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:guan-jian-shi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……其实我看了下，三家用电差异挺大的，不能全怪一个人吧？",
+      "en": "Um... actually I looked, our three households use electricity quite differently. We can't blame one person entirely, right?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周，你说谁呢？有话直说。",
+      "en": "Xiaozhou, who are you talking about? Just say it.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我可能是想多了……就是阿豪，他天天用电热水壶烧开水，吹风机、加热卷发棒一堆，东西比咱们齐全多了。",
+      "en": "Maybe I'm overthinking... it's just A-hao. He boils water with a kettle every day, plus a hairdryer and a heated curling iron—his stuff is more complete than any of ours.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "还有呢！那哥们儿穿个西装在家拍形象照，补光灯一开就是俩小时，还反过来问咱屋里怎么这么暗？",
+      "en": "And that's not all! That guy puts on a suit and shoots profile photos at home, ring light on for two hours—and then turns around and asks why our place is so dim?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎呀，先别急着泼冷水嘛。刘阿姨刚才又发了条语音，你们听了没？",
+      "en": "Hey, don't pour cold water on this just yet. Aunt Liu just sent another voice message—did you two listen to it?",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:po-leng-shui"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "没听，她一说就是两分钟，谁顶得住？说的啥？",
+      "en": "Nope—her voice messages run two minutes. Who can sit through that? What'd she say?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "楼下张叔怕电器着火闹火灾，专门买了台录音机，天天录咱们的动静当证据呢。",
+      "en": "Uncle Zhang is worried the appliances could start a fire, so he bought a tape recorder specifically to record our noise every day as evidence.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "不过嘛，倒是有人天天开空调盖被子，居然一点都不心疼电。",
+      "en": "Though, funny enough, someone sleeps under a blanket with the AC blasting and doesn't feel bad about the electricity at all.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "哎哎哎，阿晴，你这话里有话啊，说谁呢？",
+      "en": "Hey hey, A-qing, you're hinting at something. Who are you talking about?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说，你们懂的哈。",
+      "en": "Just saying, off the record. You know what I mean.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……我写个小程序？按人头、按小时、按功率算，说不准能算得特别公平。",
+      "en": "How about... I write a little program? By headcount, by hours, by wattage—maybe it could be really fair.",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-bu-zhun"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "哟，程序员高手要露一手？我觉得有戏！算！",
+      "en": "Oh, our programmer expert wants to show off his skills? Sounds promising! Do it!",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:you-xi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "算是算出来了……三个版本，每个人分摊的钱都不一样。",
+      "en": "I did calculate it... three versions, and everyone's share comes out different in each.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "三种结果？那到底交多少啊？",
+      "en": "Three results? So how much do we actually pay?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "不瞒你说，我自己都算懵了。功率高的人反而用电少，这么一算，谁看了都头疼。",
+      "en": "Honestly, even I got confused. The high-wattage person used less electricity—and calculated this way, it gives anyone a headache.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "你这哪是算账，是把一笔糊涂账算成了更大的糊涂账！算账这事儿哪是写程序，是门学科，你这半吊子水平算不明白。",
+      "en": "That's not settling accounts—that's turning one muddled account into an even bigger muddled account! Settling accounts is practically an academic discipline; your half-baked skills won't get you there.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yi-bi-hu-tu-zhang"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，亲兄弟明算账，阿豪住五天就该交五天的钱，这还用讨论？",
+      "en": "Listen, even brothers settle accounts clearly. If A-hao stays five days, he pays for five days. Is this even up for debate?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qin-xiong-di-ming-suan-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我说句不好听的啊……阿豪不是租客，说不准人家觉得自己是家属，不归这个账管。",
+      "en": "To put it bluntly... A-hao isn't a tenant. Maybe in his mind he's family, and this account doesn't apply to him.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-bu-zhun",
+        "expr:shuo-ju-bu-hao-ting-de"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "家属？家属用水用电都不花钱啊？",
+      "en": "Family? Since when does family get free water and electricity?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "话说到这份上，那我也明说了哈。客厅那些装饰都是我掏钱弄的，水电这块凭什么让我全额摊？",
+      "en": "Since we're being this frank, let me be clear too. I paid for all the living room decorations myself—so why should I have to cover utilities in full?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "哎？你怎么突然门儿这么清了？刚才不是还随口一说嘛？",
+      "en": "Hey? How come you're suddenly so crystal clear about your accounts? Weren't you 'just saying' a minute ago?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "先说好，我不是冲你，我就是讲道理嘛。",
+      "en": "Let's be clear first—I'm not attacking you. I'm just reasoning.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xian-shuo-hao"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……算了，都行都行，你们俩说了算。",
+      "en": "How about... never mind. Whatever works, whatever works. You two decide.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "其实说到底，犯不着为一度电伤彼此感情……",
+      "en": "Honestly, at the end of the day, it's not worth hurting each other's feelings over one kilowatt...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:fan-bu-zhao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "要不，我们干脆分开住吧。",
+      "en": "Or... how about we just live apart.",
+      "tone": "twist",
+      "pauseAfterMs": 1200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "……啊？",
+      "en": "...Huh?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "诶等等，这事先停停。换成你们，电费一千二，你们会怎么算？说说看。",
+      "en": "Hey wait, hold that thought. If it were you—twelve hundred in utilities—how would you split it? Tell us.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:yi-bi-hu-tu-zhang",
+      "term": "一笔糊涂账",
+      "pinyin": "yì bǐ hútu zhàng",
+      "meaningEn": "a muddled account; a mess of numbers nobody can untangle",
+      "register": "spoken",
+      "example": "三年了，谁借了谁多少钱，早就是一笔糊涂账了。",
+      "exampleEn": "Three years on, who borrowed how much from whom has long become a total muddle.",
+      "meaningZh": "算不清楚、理不明白的账或事情",
+      "usageNote": "Used when numbers or responsibilities are so tangled that no one can figure out who owes what. Casual, slightly self-deprecating tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:qin-xiong-di-ming-suan-zhang",
+      "term": "亲兄弟明算账",
+      "pinyin": "qīn xiōngdì míng suàn zhàng",
+      "meaningEn": "even close brothers keep clear accounts; money matters should be settled openly between loved ones",
+      "register": "spoken",
+      "example": "咱俩合伙开店也得签合同，亲兄弟明算账嘛。",
+      "exampleEn": "Even if we open a shop together, we should sign a contract—clear accounts even between brothers.",
+      "meaningZh": "关系再好，钱也要算清楚",
+      "usageNote": "A very common saying used to justify asking friends or family to settle money matters properly. Not rude; often said with a shrug.",
+      "level": 6
+    },
+    {
+      "id": "expr:you-xi",
+      "term": "有戏",
+      "pinyin": "yǒu xì",
+      "meaningEn": "promising; there's a chance it'll work",
+      "register": "slang",
+      "example": "面试官对我印象不错，这工作应该有戏。",
+      "exampleEn": "The interviewer liked me—this job looks promising.",
+      "meaningZh": "有希望、有可能成功",
+      "usageNote": "Very common optimistic colloquialism. Opposite is 没戏. Light and casual.",
+      "level": 5
+    },
+    {
+      "id": "expr:po-leng-shui",
+      "term": "泼冷水",
+      "pinyin": "pō lěngshuǐ",
+      "meaningEn": "to pour cold water on something; to dampen enthusiasm",
+      "register": "spoken",
+      "example": "我 不是泼冷水，这方案老板八成不会批。",
+      "exampleEn": "Not to pour cold water on this, but the boss probably won't approve this plan.",
+      "meaningZh": "打击别人的热情或计划",
+      "usageNote": "Common idiom, slightly negative toward the person pouring the water. Often used self-aware: '我不是泼冷水啊'.",
+      "level": 6
+    },
+    {
+      "id": "expr:guan-jian-shi",
+      "term": "关键是",
+      "pinyin": "guānjiàn shì",
+      "meaningEn": "the thing is; the key point is",
+      "register": "spoken",
+      "example": "钱不是问题，关键是时间来不及了。",
+      "exampleEn": "Money isn't the issue—the thing is, there's no time left.",
+      "meaningZh": "最重要的是、问题在于",
+      "usageNote": "Extremely common spoken connector to introduce the real point after some background. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-bu-zhun",
+      "term": "说不准",
+      "pinyin": "shuō bu zhǔn",
+      "meaningEn": "can't say for sure; maybe",
+      "register": "spoken",
+      "example": "他今天心情好，说不准会答应。",
+      "exampleEn": "He's in a good mood today—maybe he'll say yes.",
+      "meaningZh": "不确定、有可能",
+      "usageNote": "Everyday hedge for uncertainty. Softer and more casual than 不一定.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:fan-bu-zhao",
+    "expr:xian-shuo-hao",
+    "expr:shuo-ju-bu-hao-ting-de"
+  ],
+  "mission": {
+    "question": "阿豪到底该不该交电费？你觉得合租就该亲兄弟明算账，还是像小周说的，犯不着把每度电都算这么门儿清？",
+    "questionEn": "Should A-hao pay for utilities? Do you think roommates should settle every account clearly, or is it not worth counting every kilowatt?",
+    "mustUse": [
+      "expr:qin-xiong-di-ming-suan-zhang"
+    ],
+    "starter": "要我说，这事就是一笔糊涂账，因为……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-03T06:10:06.203Z",
+  "focus": {
+    "words": [
+      "学科",
+      "加热",
+      "装饰",
+      "火灾",
+      "齐全",
+      "西装",
+      "录音机",
+      "高手",
+      "差异"
+    ],
+    "grammar": [
+      "g5-dao",
+      "g5-bici-ruci"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8863636363636364,
+    "challengeShare": 0.11570247933884298,
+    "coverageByLevel": {
+      "1": 0.5702479338842975,
+      "2": 0.71900826446281,
+      "3": 0.8057851239669421,
+      "4": 0.8471074380165289,
+      "5": 0.8863636363636364,
+      "6": 0.9235537190082644,
+      "7": 0.9772727272727273
+    },
+    "aboveLevel": [
+      "发电",
+      "截",
+      "家用",
+      "差异",
+      "水壶",
+      "反过来",
+      "哎呀",
+      "嘛",
+      "电器",
+      "录音机",
+      "动静",
+      "哎",
+      "要不",
+      "功率",
+      "高手",
+      "露",
+      "一手",
+      "算是",
+      "版本",
+      "摊",
+      "瞒",
+      "头疼",
+      "算账",
+      "糊涂",
+      "账",
+      "吊",
+      "掏钱",
+      "清",
+      "算了",
+      "说到底",
+      "一度",
+      "换成"
+    ],
+    "gradedAt": "2026-12-03T06:10:06.211Z"
+  }
+}
