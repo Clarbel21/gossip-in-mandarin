@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-013",
+  "seriesId": "uni-01",
+  "episode": 13,
+  "level": 5,
+  "title": "大刘在送外卖？",
+  "teaser": "有人在中药店门口碰见大刘穿着外卖服，三个人的群直接炸了。",
+  "teaserEn": "Someone spots Dalin in a food delivery jacket outside a herbal medicine shop — and the group chat explodes.",
+  "previously": "上集小雨问阿凯表白墙帖子是不是他发的，阿凯不知道怎么回，婷婷说没准儿小雨是吃醋了，那篇澄清帖发不发还没定。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "婷婷阿凯，快看图！我刚路过中药店，大刘穿着外卖服站在门口取餐，亲眼看见的！",
+      "en": "Tingting, Akai, check this photo! I just walked past a herbal medicine shop and saw Dalin in a delivery jacket picking up an order. Saw it with my own eyes!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，把照片发群里，咱们就事论事，别一上来就喊出大事。",
+      "en": "Hold on. Send the photo to the group first, let's stick to the facts instead of yelling 'big news' right away.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiu-shi-lun-shi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，这不就是打份工嘛，赚点零花钱，有什么好看的。",
+      "en": "LOL, isn't this just a part-time job? Making some pocket money, what's there to look at?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，他这举动挺反常的。一个连小组消息都不回的人，哪来的时间天天跑单？",
+      "en": "The way I see it, this is pretty odd. Someone who never replies to group messages suddenly has time to do deliveries every day?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "对对，你们放大看，招牌上写着'兼职代煎配送'，他这几天怕是跑了好几趟了吧。",
+      "en": "Right, zoom in — the shop sign says 'part-time decocting and delivery.' He's probably made quite a few runs these days.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "更奇怪的是奖学金名单，公示的加分项里根本没提打工这回事。",
+      "en": "And here's the weirder part — the scholarship list's bonus points don't mention part-time work at all.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，所以他可能背地里干了一堆活，谁都没告诉？",
+      "en": "Whoa, so he might've been doing a ton of work behind everyone's backs and told nobody?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bei-di-li"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "会不会家里出事了？要不我去辅导员那儿问一下？",
+      "en": "What if something happened to his family? Should I ask the counselor about it?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "别的不说，你直接去问，人家连找台阶的机会都没有，最后肯定碰钉子的是你。",
+      "en": "Setting everything else aside — if you go ask directly, you're leaving him no room to save face, and you'll be the one getting shut down.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-de-bu-shuo",
+        "expr:zhao-tai-jie",
+        "expr:peng-ding-zi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "诶说到这个，今天食堂是不是有新窗口？我饿得能吃下一头牛……",
+      "en": "Oh speaking of that, didn't the cafeteria open a new stall today? I'm hungry enough to eat a whole cow...",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，别转移话题。你上周是不是在食堂也见过他？",
+      "en": "Akai, stop changing the subject. Didn't you see him at the cafeteria last week too?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "忙什么忙……诶你还别说，我好像真见过一次，当时看走眼了，以为是长得像的人。",
+      "en": "What do you mean, busy?... Hey, now that you mention it, I think I did see him once. I misjudged at the time — thought it was someone who just looked like him.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-zou-yan"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "也可能是模仿他穿衣风格的路人，不好说啊。",
+      "en": "Could also be a stranger imitating his style, hard to say.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-hao-shuo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我猜他有苦说不出。你忘了有传闻说奖学金评选有人开后门？",
+      "en": "My guess is he's suffering in silence. Did you forget the rumor that someone pulled strings in the scholarship selection?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kai-hou-men",
+        "expr:you-ku-shuo-bu-chu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "要是真的，他要靠自己赚生活费，又拉不下脸说，可不就有苦说不出嘛。",
+      "en": "If it's true, he'd rather earn his living expenses himself than lower himself to say it — that's exactly suffering in silence.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-ku-shuo-bu-chu"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，这事儿要是他自己暂时不想讲，我们就先别去戳，给人家留点空间。",
+      "en": "Honestly, if he doesn't want to talk about it for now, we shouldn't poke at it either. Give him some space.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "行，那澄清帖的事也先放一放，别在这个节骨眼上乱踩。",
+      "en": "Fine, then let's put the clarification post aside too — don't step on it at a sensitive moment like this.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "同意，反正这冬天冷得跟北极似的，我连被窝都不想出，更别说管别人的闲事。",
+      "en": "Agreed. Anyway this winter's cold as the North Pole — I don't even want to leave my blanket, let alone mind other people's business.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等！群里弹消息了——是大刘！他从来没在群里说过话啊！",
+      "en": "Wait! A new group message — it's Dalin! He's NEVER texted in this group!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "他写：'照片是你们拍的吧。周六中午，食堂二楼，我请你们吃饭，有件事想跟你们说。'",
+      "en": "He wrote: 'You guys took that photo, right? Saturday noon, second floor of the cafeteria, my treat. There's something I want to tell you.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "不会吧，他全知道了？那周六这顿饭，去还是不去？",
+      "en": "No way, he knows everything? So this Saturday meal — do we go or not?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "去，当然去。他要真想说，躲着不如当面听，你们俩别迟到就行。",
+      "en": "We go, obviously. If he really wants to talk, hearing it face to face beats dodging it. Just don't be late, you two.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "嘿，那说好了，谁都不许提前瞎猜，周六听完再议。",
+      "en": "Deal then — nobody speculates beforehand. We discuss after we hear him out on Saturday.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "要是你的朋友有苦说不出，你会直接问他，还是先给他找个台阶？评论区说说呗。",
+      "en": "If your friend was suffering in silence, would you ask them directly, or give them an out first? Tell us in the comments.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:you-ku-shuo-bu-chu"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jiu-shi-lun-shi",
+      "term": "就事论事",
+      "pinyin": "jiù shì lùn shì",
+      "meaningEn": "to stick to the facts; discuss the matter itself without exaggerating or dragging in other things",
+      "register": "spoken",
+      "example": "开会的时候咱们就事论事，别翻旧账。",
+      "exampleEn": "In the meeting let's stick to the issue, don't bring up old grievances.",
+      "meaningZh": "只按照事情本身来讨论，不夸大也不扯别的",
+      "usageNote": "Common when someone is getting carried away or mixing emotions into a discussion. Neutral, slightly corrective tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-de-bu-shuo",
+      "term": "别的不说",
+      "pinyin": "bié de bù shuō",
+      "meaningEn": "setting everything else aside; never mind the rest (focuses attention on one key point)",
+      "register": "spoken",
+      "example": "别的不说，就这份报告的字数你先数数。",
+      "exampleEn": "Never mind the rest — first count how short this report is.",
+      "meaningZh": "其他的先不谈，单说最重要的一点",
+      "usageNote": "Used to zero in on one decisive point before criticizing or arguing. Normal, friendly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:kai-hou-men",
+      "term": "开后门",
+      "pinyin": "kāi hòu mén",
+      "meaningEn": "to pull strings; use connections to get an unfair advantage",
+      "register": "spoken",
+      "example": "听说他那个实习是舅舅开后门弄来的。",
+      "exampleEn": "I heard he got that internship through his uncle pulling strings.",
+      "meaningZh": "利用关系走捷径，得到不该得的利益",
+      "usageNote": "Slightly critical or gossipy; describes unfair deals, not literal doors. Fine among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-di-li",
+      "term": "背地里",
+      "pinyin": "bèi dì li",
+      "meaningEn": "behind people's backs; secretly",
+      "register": "spoken",
+      "example": "他背地里报了三个补习班，谁都没告诉。",
+      "exampleEn": "He secretly signed up for three tutoring classes without telling anyone.",
+      "meaningZh": "在别人不知道的地方，私下里",
+      "usageNote": "Neutral but often hints the action is hidden. Common in gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhao-tai-jie",
+      "term": "找台阶",
+      "pinyin": "zhǎo tái jiē",
+      "meaningEn": "to find a face-saving way out; to give someone an easy out",
+      "register": "spoken",
+      "example": "他其实知道错了，你就给他找个台阶，别再逼了。",
+      "exampleEn": "He knows he was wrong — just give him a face-saving way out, stop pushing.",
+      "meaningZh": "给对方（或自己）一个保住面子的退出方式",
+      "usageNote": "Very common in daily talk about saving face. Warm, considerate tone when giving someone an out.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-hao-shuo",
+      "term": "不好说",
+      "pinyin": "bù hǎo shuō",
+      "meaningEn": "hard to say; can't be sure",
+      "register": "spoken",
+      "example": "明天会不会下雨？不好说，带上伞吧。",
+      "exampleEn": "Will it rain tomorrow? Hard to say — bring an umbrella.",
+      "meaningZh": "难以确定，不好下结论",
+      "usageNote": "Hedges uncertainty in a casual way. Softens a claim; totally polite.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:peng-ding-zi",
+    "expr:you-ku-shuo-bu-chu",
+    "expr:kan-zou-yan"
+  ],
+  "mission": {
+    "question": "大刘明明有困难却一个字都不说，你觉得我们周六该去赴约，还是先假装什么都没看见？要是你朋友背地里打工有苦说不出，你会直接问他，还是给他找台阶？",
+    "questionEn": "Dalin clearly has something going on but hasn't said a word. Should we show up to Saturday's meal, or pretend we saw nothing? If a friend were secretly working and suffering in silence, would you ask them directly or give them an out?",
+    "mustUse": [
+      "expr:zhao-tai-jie"
+    ],
+    "starter": "要是我的话，我觉得应该……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-04T10:28:44.917Z",
+  "focus": {
+    "words": [
+      "中药",
+      "模仿",
+      "暂时",
+      "北极",
+      "举动"
+    ],
+    "grammar": [
+      "g5-zai-kanlai",
+      "g5-shenme-x"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9013452914798207,
+    "challengeShare": 0.09865470852017937,
+    "coverageByLevel": {
+      "1": 0.6165919282511211,
+      "2": 0.7533632286995515,
+      "3": 0.8295964125560538,
+      "4": 0.8654708520179372,
+      "5": 0.9013452914798207,
+      "6": 0.9327354260089686,
+      "7": 0.9820627802690582
+    },
+    "aboveLevel": [
+      "路过",
+      "穿着",
+      "服",
+      "餐",
+      "亲眼",
+      "嘛",
+      "赚",
+      "零花钱",
+      "反常",
+      "招牌",
+      "兼职",
+      "煎",
+      "配送",
+      "趟",
+      "公示",
+      "出事",
+      "要不",
+      "辅导",
+      "窗口",
+      "一头",
+      "别说",
+      "路人",
+      "传闻",
+      "评选",
+      "生活费",
+      "戳",
+      "澄清",
+      "踩",
+      "窝",
+      "当面",
+      "嘿",
+      "瞎",
+      "议"
+    ],
+    "gradedAt": "2026-12-04T10:28:44.923Z"
+  }
+}

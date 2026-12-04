@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-014",
+  "seriesId": "flat-01",
+  "episode": 14,
+  "level": 5,
+  "title": "阿豪跟张叔有一腿？",
+  "teaser": "审阿豪没审出猫的下落，倒审出个大瓜：他背地里找张叔走后门想低价买房？",
+  "teaserEn": "The interrogation of Ahao backfires: turns out he's been secretly pulling strings with Uncle Zhang to buy the apartment cheap?",
+  "previously": "上集小周的猫被张叔当场看见，酸奶原来一直是阿豪喝的，昨晚群里那个半夜打听猫的林姐，居然自称是张叔的女儿，说爸爸让她来'透个底'。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我叫阿豪下来，开门见山，直接问猫的事，谁也不许替他绕。",
+      "en": "I'll call Ahao down and get straight to the point—ask him about the cat, no dodging.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-men-jian-shan"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不我先回林姐一条？她半夜发的，一直没理挺不礼貌的。",
+      "en": "Um... maybe I should reply to Sister Lin first? She messaged at midnight and it's kind of rude to ignore her.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "回什么回！她爸就是张叔，你先稳住，别打草惊蛇。",
+      "en": "Reply to what? Her dad IS Uncle Zhang. Hold your horses, don't tip them off.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎呀，人我已经'邀请'到客厅了哈。没别的意思，就是聊聊嘛。",
+      "en": "Oh, I've already 'invited' him to the living room. No offense meant, just a chat.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "行。阿豪，我当着面问你一遍：昨晚你是不是跟张叔提起猫了？",
+      "en": "Fine. Ahao, I'm asking you to your face: did you bring up the cat with Uncle Zhang last night?",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:dang-zhe-mian"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "大雨你这么问，人家可要打退堂鼓了哈，吓得话都不敢说了嘛。",
+      "en": "Dayu, asking like that, he'll chicken out—he's too scared to say a word.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-tui-tang-gu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧……阿豪，你就说嘛，我们又不是要审你。",
+      "en": "I think... Ahao, just tell us, we're not interrogating you.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "他震惊个什么劲儿啊，脸都白了。说！聊没聊？",
+      "en": "Why's he so shocked? His face went white. Talk! Did you or didn't you?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等，他刚说——谁跟你聊猫了？这话什么意思？",
+      "en": "Wait, he just said—who talked to you about the cat? What does that mean?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "别逗了，林姐都透底了。你们俩没声没响地折腾一晚上，当我瞎？",
+      "en": "Oh come on, Sister Lin already spilled it. You two schemed all night without a sound—you think I'm blind?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-dou-le"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那可不，林姐半夜发消息，字字句句都冲着猫来的。",
+      "en": "No doubt about it—her midnight messages were all about the cat.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:na-ke-bu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "阿豪，你自己张嘴说：你背地里找张叔，到底图什么？",
+      "en": "Ahao, say it yourself: you went behind our backs to Uncle Zhang—what were you after?",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bei-di-li"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "他刚才小声说了……不是为猫。那是为了什么啊？",
+      "en": "He just whispered... it wasn't about the cat. Then what was it for?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "中介最近老带人看房，他是不是想让张叔走后门，低价把这套房买了？",
+      "en": "The agent keeps showing the place—is he trying to use Uncle Zhang's connections to buy it cheap?",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:zou-hou-men"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们懂的，他还自己评估过房价呢，觉得自己掌握第一手消息，稳赚。",
+      "en": "You know, he even assessed the price himself, figured he had first-hand info—easy money.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我真是看走眼了。水电费没交过一回的人，还想捡这便宜？",
+      "en": "I really misjudged him. A guy who's never paid a cent of utilities wants to grab this bargain?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-zou-yan"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "要真挂出去卖，咱们仨想续租都没戏了哈。我就随口一说。",
+      "en": "If it really goes on the market, the three of us can kiss our lease goodbye. Just saying.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-xi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "可能是我想多了……但林姐半夜打听猫，说不定跟卖房有关。",
+      "en": "Maybe I'm overthinking... but her midnight questions about the cat might be tied to the sale.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "搜索一下就知道：噪音投诉、猫的照片，都是给刘阿姨那边的评估材料。",
+      "en": "Do a quick search and you'll see: noise complaints, cat photos—all assessment material for our landlady.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "等等，我在群里发过阿豪的温馨提示……越想越毛，你们别看我。",
+      "en": "Wait, I posted those polite reminders about Ahao in the group... the more I think, the creeped out I get. Don't look at me.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "都别慌。明儿我当面找刘阿姨问清楚，让她请咱们喝茶，给个说法。",
+      "en": "Nobody panic. Tomorrow I'll ask our landlady face to face—she treats us to tea and gives us answers.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……算了？万一闹僵了，咱们住的地方都没了……",
+      "en": "Or maybe... forget it? If it blows up, we lose the place altogether...",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这事儿不能惯着。听明白了没？就这么定了。",
+      "en": "We can't let this slide. Got it? It's settled.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "那……祝我们好运吧哈，希望刘阿姨好说话。",
+      "en": "Well then... wish us luck, hope the landlady's in a good mood.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "手机响了……林姐在群里发了条语音，声音压得特别低。",
+      "en": "My phone's buzzing... Sister Lin sent a voice message, voice really low.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "语音里说得明明白白：猫的事，最好别闹到报警那步……我爸手里有你们房东的东西。",
+      "en": "The voice message is crystal clear: about the cat, better not take it as far as calling the police... my dad has something on your landlady.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "这……这算威胁吧？咱们……咱们明天还去喝茶吗？",
+      "en": "This... this counts as a threat, right? Do we... do we still go for tea tomorrow?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:kai-men-jian-shan",
+      "term": "开门见山",
+      "pinyin": "kāi mén jiàn shān",
+      "meaningEn": "to get straight to the point",
+      "register": "neutral",
+      "example": "他打电话开门见山：'借钱的事儿你考虑得怎么样了？'",
+      "exampleEn": "He got straight to the point on the phone: 'Have you thought about lending me the money?'",
+      "meaningZh": "一开口就说正题，不绕弯子",
+      "usageNote": "常用来说自己或别人说话直接，语气中性偏褒义。母语者聊天、开会都常用。",
+      "level": 6
+    },
+    {
+      "id": "expr:na-ke-bu",
+      "term": "那可不",
+      "pinyin": "nà kě bù",
+      "meaningEn": "exactly / no doubt about it",
+      "register": "spoken",
+      "example": "——这家店排队两小时了吧？——那可不，工作日都排到马路上。",
+      "exampleEn": "—The line at this place is like two hours, right? —No doubt, even on weekdays it spills onto the street.",
+      "meaningZh": "表示非常同意：'那当然'",
+      "usageNote": "口语里接别人的话表示强烈赞同，很自然，不带攻击性。",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-di-li",
+      "term": "背地里",
+      "pinyin": "bèi dì lǐ",
+      "meaningEn": "behind someone's back; secretly",
+      "register": "spoken",
+      "example": "他背地里跟老板说了不少我们组的坏话。",
+      "exampleEn": "He badmouthed our team to the boss behind our backs.",
+      "meaningZh": "在别人不知道的情况下偷偷做某事",
+      "usageNote": "常带一点不满的语气，暗示'当面一套背后一套'。说别人时略带指责。",
+      "level": 5
+    },
+    {
+      "id": "expr:dang-zhe-mian",
+      "term": "当着面",
+      "pinyin": "dāng zhe miàn",
+      "meaningEn": "to someone's face; in front of them",
+      "register": "spoken",
+      "example": "有什么意见你当着面跟他讲，别回头跟别人抱怨。",
+      "exampleEn": "If you have an issue, tell him to his face—don't go complaining to others afterwards.",
+      "meaningZh": "在本人面前（说或做），不是背后",
+      "usageNote": "强调事情是当面做的，跟'背地里'相对。常用'当着面说/问/承认'。",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-hou-men",
+      "term": "走后门",
+      "pinyin": "zǒu hòu mén",
+      "meaningEn": "to use connections / pull strings to get something",
+      "register": "spoken",
+      "example": "他儿子上学是走后门进去的，名额早被占了一个。",
+      "exampleEn": "His son got into that school through connections—one slot was already taken.",
+      "meaningZh": "靠关系绕过正常程序获得好处",
+      "usageNote": "略带贬义，指用私人关系办本来不该办或办不成的事，聊天里很常见。",
+      "level": 6
+    },
+    {
+      "id": "expr:mei-xi",
+      "term": "没戏",
+      "pinyin": "méi xì",
+      "meaningEn": "no chance / hopeless",
+      "register": "slang",
+      "example": "票开卖十分钟就没了，现在想买肯定没戏。",
+      "exampleEn": "Tickets sold out ten minutes after release—no chance of getting any now.",
+      "meaningZh": "没希望、办不成了",
+      "usageNote": "非常口语，干脆利落地判断一件事成不了，语气轻松或无奈。",
+      "level": 5
+    },
+    {
+      "id": "expr:da-tui-tang-gu",
+      "term": "打退堂鼓",
+      "pinyin": "dǎ tuì táng gǔ",
+      "meaningEn": "to back out; to chicken out",
+      "register": "spoken",
+      "example": "报名的时候挺积极，一看要上台演讲，他立马打退堂鼓。",
+      "exampleEn": "He was eager to sign up, but the moment he saw he'd have to give a speech, he backed out.",
+      "meaningZh": "中途退缩，不敢继续做了",
+      "usageNote": "形容临阵退缩，常用于劝人别怂或吐槽别人怂，语气可轻可重，不算粗鲁。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bie-dou-le",
+    "expr:kan-zou-yan"
+  ],
+  "mission": {
+    "question": "阿豪为了省钱背地里找张叔走后门买房，你站大雨这边直接摊牌，还是学阿晴给他个台阶？",
+    "questionEn": "Ahao secretly tried to use connections to buy the apartment cheap. Are you Team Dayu (confront him directly) or Team Aqing (let him save face)?",
+    "mustUse": [
+      "expr:bei-di-li",
+      "expr:dang-zhe-mian"
+    ],
+    "starter": "我觉得吧，他背地里找张叔这事……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-04T10:31:00.100Z",
+  "focus": {
+    "words": [
+      "邀请",
+      "评估",
+      "搜索",
+      "好运",
+      "震惊",
+      "掌握",
+      "报警",
+      "提起"
+    ],
+    "grammar": [
+      "g5-mei-a-mei-b",
+      "g5-serial3"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8846153846153846,
+    "challengeShare": 0.11538461538461539,
+    "coverageByLevel": {
+      "1": 0.5610859728506787,
+      "2": 0.7262443438914027,
+      "3": 0.7850678733031674,
+      "4": 0.8280542986425339,
+      "5": 0.8846153846153846,
+      "6": 0.918552036199095,
+      "7": 0.9570135746606335
+    },
+    "aboveLevel": [
+      "要不",
+      "理",
+      "惊",
+      "哎呀",
+      "聊",
+      "嘛",
+      "审",
+      "折腾",
+      "瞎",
+      "低价",
+      "房价",
+      "第一手",
+      "赚",
+      "捡",
+      "续",
+      "有关",
+      "噪音",
+      "温馨",
+      "别看",
+      "当面",
+      "算了",
+      "僵",
+      "惯",
+      "白白",
+      "威胁"
+    ],
+    "gradedAt": "2026-12-04T10:31:00.106Z"
+  }
+}

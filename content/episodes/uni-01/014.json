@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-014",
+  "seriesId": "uni-01",
+  "episode": 14,
+  "level": 5,
+  "title": "大刘终于开口了",
+  "teaser": "周六咖啡馆，大刘背包一放就说：我今天全交代——结果最后掏出的东西把三人都看傻了。",
+  "teaserEn": "At Saturday's coffee shop, Dal Liu says he'll come clean about everything — but what he pulls out at the end stuns them all.",
+  "previously": "上集小雨问阿凯表白墙帖子是不是他发的，阿凯不知道怎么回，婷婷说没准儿小雨是吃醋了，那篇澄清帖发不发还没定。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说个事儿，大刘今天这波交代，我到现在脑子还嗡嗡的。",
+      "en": "Guys, I gotta tell you — after Dal Liu's big confession today, my head is still spinning.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，我捋一下：第一，他背地里送外卖快两个月了；第二，家里出了事，怕申请助学金丢面子。",
+      "en": "Hold on, let me sort this out. One: he's been secretly delivering food for almost two months. Two: something happened at home, and he was too proud to apply for financial aid.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-di-li"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，我一直以为他就是单纯懒得理咱们。",
+      "en": "Hilarious — I honestly thought he just couldn't be bothered with us.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理，他要早开口，咱们都能搭把手。现在这样，就是好心办坏事。",
+      "en": "Honestly, if he'd spoken up earlier we could've helped. Doing it this way, he meant well but made things worse.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hao-xin-ban-huai-shi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "要说家里有难处，谁都能理解，可至于瞒得这么死吗？",
+      "en": "Sure, family troubles are understandable, but did he really have to hide it this hard?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yao-shuo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "对啊，跟自己朋友还拐弯抹角的，图什么呢。",
+      "en": "Right — beating around the bush with your own friends, what's the point?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:guai-wan-mo-jiao"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，人家自尊心强嘛。要是我的话……诶中午食堂吃啥？",
+      "en": "Whatever, the guy's got his pride. If it were me… hey, what's for lunch at the canteen?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，说正事。他不是不干作业，是白天上课晚上跑单，写软件的时间跟咱们相比少了一大截。",
+      "en": "Akai, focus. It's not that he skipped the project — classes by day, deliveries by night, so his coding time is way less than ours.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，怪不得他偶尔才回一次消息。",
+      "en": "Whoa, no wonder he only replied to messages once in a while.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "我打算找他好好聊聊，作业重新分工，把他落下的匀出来，这样周末就能补上。",
+      "en": "I'm gonna have a proper talk with him and re-split the work — shift over what he's missed so he can catch up over the weekend.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "小事儿，我那部分分他一半，反正我也搞不明白什么内在逻辑，能跑就行。",
+      "en": "Easy — he can take half my part. I don't get the underlying logic anyway, as long as it runs.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "还有表白墙那事儿。他那表情，得意得不行，说帖子是帮人摸底小雨的心意。",
+      "en": "There's also the confession-wall post. He looked SO smug — said it was to feel out how Xiaoyu really felt.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:mo-di"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "等会儿，帮谁摸底？摸什么底？！",
+      "en": "Wait, helping WHO feel out WHAT exactly?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mo-di"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "他话里有话，我就多问了一句，他就光笑不说了。",
+      "en": "There was something hidden in his words. I pushed one more question and he just grinned and went quiet.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-li-you-hua"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我跟小雨之间有啥好争的？那帖子又不是我发的！",
+      "en": "What's there to compete about between me and Xiaoyu? That post wasn't even mine!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "淡定。他当着面其实一个字都没承认，你越急他越来劲。",
+      "en": "Calm down. To his face he never actually admitted anything — the more you panic, the more he enjoys it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dang-zhe-mian"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "不过他透了个底：上次他看见学生会主席和陈老师在馆子里吃饭，谈的像是奖学金名单公不公正。",
+      "en": "But he did let one thing slip: last time he saw the student council president eating with Counselor Chen, apparently discussing whether the scholarship list was fair.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "好家伙。名单要真被人动了手脚，这水不就浑了？",
+      "en": "Whoa. If the list was really tampered with, things get murky.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "不好说。没证据之前，谁也别往外传。",
+      "en": "Hard to say. Until there's proof, nobody spreads this around.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-hao-shuo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "大刘心知肚明却不说破，肯定有他的顾虑。",
+      "en": "Dal Liu knows exactly what's going on but won't say it — he must have his reasons.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-zhi-du-ming"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我想再问细节，他突然把话岔开，说要不先来杯奶茶。",
+      "en": "I tried asking for details and he suddenly changed the subject — said how about some bubble tea first.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "然后呢？别停啊！",
+      "en": "And then? Don't stop there!",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "然后他从背包里掏出手机：那顿饭，我悄悄拍了张照片，要看吗？",
+      "en": "Then he pulled his phone out of his backpack: that meal — I secretly took a photo. Want to see it?",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tingting",
+      "text": "这算是他给自己找台阶呢。不过这照片，看之前咱得想好看了怎么办。",
+      "en": "He's basically giving himself an out here. But before we look at that photo, we need to decide what we'd do after seeing it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhao-tai-jie"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "换你们，这照片，是看，还是先私下聊聊，问问情况？评论区说说呗。",
+      "en": "If it were you — would you look at the photo, or keep it quiet and ask around first? Tell us in the comments.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:yao-shuo",
+      "term": "要说",
+      "pinyin": "yào shuō",
+      "meaningEn": "as for; if you're talking about (a certain aspect)",
+      "register": "spoken",
+      "example": "要说做饭，我妈在这家里是第一。",
+      "exampleEn": "When it comes to cooking, my mom is number one in this house.",
+      "meaningZh": "要论、要说某个方面的话",
+      "usageNote": "用来把话题聚焦到某一点上，再说看法。语气随意，朋友聊天常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:guai-wan-mo-jiao",
+      "term": "拐弯抹角",
+      "pinyin": "guǎi wān mò jiǎo",
+      "meaningEn": "to beat around the bush; talk in a roundabout way",
+      "register": "spoken",
+      "example": "你想借钱就直接说，别跟我拐弯抹角的。",
+      "exampleEn": "If you want to borrow money, just say it — stop beating around the bush with me.",
+      "meaningZh": "说话绕圈子，不直接说",
+      "usageNote": "常用于抱怨别人不直说，比如“有话直说，别拐弯抹角”。带点不耐烦，但不粗鲁。",
+      "level": 6
+    },
+    {
+      "id": "expr:mo-di",
+      "term": "摸底",
+      "pinyin": "mō dǐ",
+      "meaningEn": "to feel out the real situation; find out what someone really thinks",
+      "register": "spoken",
+      "example": "面试之前，我先找师兄摸底，问问公司氛围怎么样。",
+      "exampleEn": "Before the interview, I asked an older student for the inside scoop on the company's vibe.",
+      "meaningZh": "探清底细、弄清真实想法",
+      "usageNote": "指悄悄打探情况或对方心思，日常口语里很常见，语气中性。",
+      "level": 6
+    },
+    {
+      "id": "expr:dang-zhe-mian",
+      "term": "当着面",
+      "pinyin": "dāng zhe miàn",
+      "meaningEn": "to someone's face; in someone's presence",
+      "register": "spoken",
+      "example": "他当着面答应得好好的，回头就忘了。",
+      "exampleEn": "He agreed to my face, then forgot all about it.",
+      "meaningZh": "在本人面前、当面",
+      "usageNote": "强调事情发生在当事人面前，常和“背地里”对比使用。",
+      "level": 5
+    },
+    {
+      "id": "expr:hao-xin-ban-huai-shi",
+      "term": "好心办坏事",
+      "pinyin": "hǎo xīn bàn huài shì",
+      "meaningEn": "to mean well but end up making things worse",
+      "register": "spoken",
+      "example": "她偷偷帮儿子报了补习班，结果好心办坏事，孩子更厌学了。",
+      "exampleEn": "She secretly signed her son up for tutoring, but good intentions backfired — he hated studying even more.",
+      "meaningZh": "出发点是好的，结果把事情搞砸了",
+      "usageNote": "聊到有人出于好意却造成坏结果时用，一般带点无奈，不含责怪。",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-zhi-du-ming",
+      "term": "心知肚明",
+      "pinyin": "xīn zhī dù míng",
+      "meaningEn": "to know perfectly well but not say it",
+      "register": "spoken",
+      "example": "他考试抄没抄，老师心知肚明，就是没点破。",
+      "exampleEn": "The teacher knew perfectly well whether he cheated — he just never called him out.",
+      "meaningZh": "心里非常清楚，只是不说出来",
+      "usageNote": "聊天里说某人心里全明白却装不知道时用，略带调侃。",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-li-you-hua",
+      "term": "话里有话",
+      "pinyin": "huà lǐ yǒu huà",
+      "meaningEn": "there's more in the words than meets the ear; a hidden meaning",
+      "register": "spoken",
+      "example": "她让我“自己想清楚”，我听出这是话里有话。",
+      "exampleEn": "She told me to 'think it over myself' — I could tell there was a hidden message.",
+      "meaningZh": "话里暗含别的意思",
+      "usageNote": "形容对方话里藏着没明说的意思，常用于“我听出他话里有话”这类句子。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhao-tai-jie",
+    "expr:bei-di-li",
+    "expr:bu-hao-shuo"
+  ],
+  "mission": {
+    "question": "大刘拍了那张照片，你觉得婷婷他们应该看吗？要是你的朋友拍到了可能不公正的证据，你会劝他公布还是先私下调解？",
+    "questionEn": "Dal Liu took a photo of the student council president and the counselor discussing the scholarship list — should the gang look at it? If a friend had evidence of something unfair, would you tell them to go public or mediate privately first?",
+    "mustUse": [
+      "expr:guai-wan-mo-jiao",
+      "expr:hao-xin-ban-huai-shi"
+    ],
+    "starter": "要说这张照片，我觉得……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-04T10:32:44.263Z",
+  "focus": {
+    "words": [
+      "悄悄",
+      "背包",
+      "内在",
+      "公正",
+      "软件"
+    ],
+    "grammar": [
+      "g5-compare5",
+      "g5-frequency-adverbs"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8784119106699751,
+    "challengeShare": 0.12158808933002481,
+    "coverageByLevel": {
+      "1": 0.5856079404466501,
+      "2": 0.7121588089330024,
+      "3": 0.7890818858560794,
+      "4": 0.8411910669975186,
+      "5": 0.8784119106699751,
+      "6": 0.9106699751861043,
+      "7": 0.9578163771712159
+    },
+    "aboveLevel": [
+      "懒得",
+      "理",
+      "开口",
+      "搭",
+      "把手",
+      "难处",
+      "至于",
+      "瞒",
+      "啦",
+      "自尊心",
+      "嘛",
+      "截",
+      "怪不得",
+      "聊",
+      "分工",
+      "落下",
+      "表白",
+      "帖子",
+      "心意",
+      "公",
+      "好家伙",
+      "手脚",
+      "顾虑",
+      "岔",
+      "要不",
+      "掏",
+      "算是",
+      "私下"
+    ],
+    "gradedAt": "2026-12-04T10:32:44.269Z"
+  }
+}

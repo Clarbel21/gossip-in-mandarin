@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-016",
+  "seriesId": "office-01",
+  "episode": 16,
+  "level": 5,
+  "title": "王总明天要来了",
+  "teaser": "王总亲自杀回来，小美要陪着去郊区？这一趟，绝对不只是拜访。",
+  "teaserEn": "The boss is flying back tomorrow, and Xiao Mei is tagging along to the suburbs? This trip is definitely not just a \"visit.\"",
+  "previously": "裁员名单流出，周姐名字居然排第一个，还和丽丽在小会议室谈了四十分钟；小美被看见从裁员会议室出来，昨晚和丽丽一起健身。最后发现丽丽的电话一直占线，而王总明天要直奔Kevin的办公室。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，阿杰，快过来，茶水间，就咱俩。",
+      "en": "Hey hey, A-Jie, come here, the break room, just us two.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "干嘛，这么神神秘秘的。",
+      "en": "What, why so secretive?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我跟你说，王总明天亲自来公司，直奔Kevin的办公室。王总诶，他多久没露面了？",
+      "en": "I'm telling you, the boss himself is coming to the office tomorrow, straight to Kevin's room. The boss! When was the last time he even showed up?",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "老板来自己公司，很正常，不然呢？",
+      "en": "The boss coming to his own company is pretty normal. What else would it be?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，声音小点。小林，我记得你上次也是这么咋咋呼呼的。",
+      "en": "You two, keep it down. Xiao Lin, if I remember right, you were making a scene like this last time too.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐！那你今早跟丽丽谈了四十分钟，到底说了啥？",
+      "en": "Sister Zhou! So what did you and Lili talk about for forty minutes this morning?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "长话短说吧——那份名单本身有问题，你们俩也别绕弯子打听了，没用。",
+      "en": "Long story short — there's something wrong with that list itself. And you two, stop beating around the bush trying to dig it up. Pointless.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:rao-wan-zi",
+        "expr:chang-hua-duan-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哎，你先听我说，我还有个更大的消息！",
+      "en": "Hey, hear me out first — I've got an even bigger piece of news!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我刚撞见小美在订会议室，明天她要陪王总坐车去郊区，拜访承办年会的那家公司！",
+      "en": "I just caught Xiao Mei booking a meeting room. Tomorrow she's riding out to the suburbs with the boss to visit the company putting on the annual party!",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "小美？实习生陪老板出差？我还以为她只是活儿干得快呢。",
+      "en": "Xiao Mei? The intern going on a trip with the boss? I thought she was just a fast worker.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可不是嘛！她还念叨今年团建的花销已经超了，你说这事巧不巧？",
+      "en": "Right?! And she was muttering that the team-building spending is already over this year. Coincidence, huh?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ke-bu-shi-ma"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "行了行了，我得给你们泼冷水——公司年年这么办，流程都一样，看个供应商而已，你们俩脑补太厉害了。",
+      "en": "Alright, I have to pour some cold water here — the company does this every year, same old routine. It's just checking out a vendor. You two are imagining way too much.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:po-leng-shui"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你还别说，往年都是Kevin去，这次老板亲自去。这事儿没那么简单。",
+      "en": "You know what, though — in past years it was always Kevin who went. This time the boss himself. This isn't that simple.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ni-hai-bie-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "对！还有周姐你，名单上你排第一个，你真不慌啊？",
+      "en": "Exactly! And Sister Zhou, you're first on that list — you're really not worried?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我在这八年，好歹算个模范员工，真裁员也轮不到我，你们慌什么？",
+      "en": "I've been here eight years; I'm at least a model employee. If there really are layoffs, I wouldn't be first. Why are you two so nervous?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那你到底跟丽丽聊出什么来了嘛？",
+      "en": "But what did you actually get out of Lili?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那种名单流传出去，可信度本来就得打折扣，我急什么。",
+      "en": "Once a list like that gets passed around, its credibility takes a discount anyway. Why would I panic?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-zhe-kou"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "真有你的，周姐，说了半天等于没说。",
+      "en": "You're really something, Sister Zhou. All that talk and you said nothing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "茶水间的消息嘛，有真有假，你们自己掂量。",
+      "en": "Break-room gossip has some truth, some lies. You two weigh it yourselves.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "说归说，明天大家该干嘛干嘛，别站错队就行。",
+      "en": "Joking aside — tomorrow, everyone just do their job, and don't pick the wrong side.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "阿杰，你这话里有话啊，你是不是又在偷偷看机会？",
+      "en": "A-Jie, there's something behind that. Are you secretly job hunting again?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "不好说，说不准呢。",
+      "en": "Hard to say. Maybe, maybe not.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-bu-zhun",
+        "expr:bu-hao-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行吧，你就嘴硬吧，你那个表情我可都看见了。",
+      "en": "Fine, keep acting tough. I totally saw that face of yours.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "嘘——有人来了。",
+      "en": "Shh — someone's coming.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "明天啊，名单的事，王总还不知道呢。",
+      "en": "Tomorrow, huh — the boss still doesn't know about the list.",
+      "tone": "setup",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "哎呀，我说漏嘴了，当我没说。",
+      "en": "Oh no, my mouth slipped. Forget I said that.",
+      "tone": "surprised",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-lou-zui"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等会儿，周姐！什么叫王总还不知道？！",
+      "en": "Wait, Sister Zhou! What do you mean the boss doesn't know?!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "别喊了，人走了……所以，老板明天是头一回听说？",
+      "en": "Stop shouting, she's gone... So, the boss hears about it for the first time tomorrow?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们说，王总听了名单，第一个找的会是谁？",
+      "en": "So tell me — when the boss hears about that list, whose name will he go for first?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:rao-wan-zi",
+      "term": "绕弯子",
+      "pinyin": "rào wān zi",
+      "meaningEn": "to beat around the bush; to talk in circles",
+      "register": "spoken",
+      "example": "有话你就直说，别跟我绕弯子。",
+      "exampleEn": "Just say what you want to say — don't beat around the bush with me.",
+      "meaningZh": "说话不直接，故意绕来绕去",
+      "usageNote": "Very common in daily speech. Often used with 别 or 不: 别绕弯子 / 有话直说，别绕弯子. Neutral tone, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:ke-bu-shi-ma",
+      "term": "可不是嘛",
+      "pinyin": "kě bù shì ma",
+      "meaningEn": "exactly! / you're so right!",
+      "register": "spoken",
+      "example": "「这家店排队也太久了吧。」「可不是嘛，我上次等了一个小时。」",
+      "exampleEn": "\"The line at this place is way too long.\" \"Right? Last time I waited an hour.\"",
+      "meaningZh": "表示非常同意对方刚说的话",
+      "usageNote": "Used to strongly agree with what someone just said. Warm and casual, often said quickly.",
+      "level": 5
+    },
+    {
+      "id": "expr:po-leng-shui",
+      "term": "泼冷水",
+      "pinyin": "pō lěng shuǐ",
+      "meaningEn": "to pour cold water on; to discourage enthusiasm",
+      "register": "spoken",
+      "example": "我刚说要创业，我爸第一句就给我泼冷水。",
+      "exampleEn": "I'd just said I wanted to start a business, and my dad's first words were a bucket of cold water.",
+      "meaningZh": "打击别人的热情或想法",
+      "usageNote": "Used when someone's excitement gets deflated by a realistic or negative comment. Slightly negative but common among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-hai-bie-shuo",
+      "term": "你还别说",
+      "pinyin": "nǐ hái bié shuō",
+      "meaningEn": "you know what, though... / actually, come to think of it",
+      "register": "spoken",
+      "example": "你还别说，他随便弄的那个方案居然被客户看中了。",
+      "exampleEn": "You know what, though — the plan he threw together casually actually got picked by the client.",
+      "meaningZh": "表示本来不同意，仔细一想对方还真有点道理",
+      "usageNote": "Used when you reluctantly admit someone has a point, often followed by a detail that supports them. Casual, conversational.",
+      "level": 5
+    },
+    {
+      "id": "expr:zui-ying",
+      "term": "嘴硬",
+      "pinyin": "zuǐ yìng",
+      "meaningEn": "to refuse to admit something even when it's obvious; to act tough",
+      "register": "spoken",
+      "example": "他明明喜欢那个女生，还嘴硬说只是同事。",
+      "exampleEn": "He clearly likes that girl, but he keeps insisting they're just coworkers.",
+      "meaningZh": "心里明白却不肯承认",
+      "usageNote": "Said about someone who won't admit the truth to save face. Usually teasing rather than insulting.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-zhe-kou",
+      "term": "打折扣",
+      "pinyin": "dǎ zhé kòu",
+      "meaningEn": "to be discounted; to lose some credibility or value",
+      "register": "neutral",
+      "example": "他迟到了三次，这次汇报大家听的兴趣都打折扣。",
+      "exampleEn": "After being late three times, people's interest in his presentation was discounted.",
+      "meaningZh": "原来的价值或可信度减少了",
+      "usageNote": "Both literal (price discounts) and figurative (credibility, trust). Common in work conversations.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-bu-zhun",
+      "term": "说不准",
+      "pinyin": "shuō bu zhǔn",
+      "meaningEn": "can't say for sure; maybe yes, maybe no",
+      "register": "spoken",
+      "example": "明天会不会下雨？说不准，带把伞吧。",
+      "exampleEn": "Will it rain tomorrow? Can't say for sure — bring an umbrella just in case.",
+      "meaningZh": "不确定，不敢肯定",
+      "usageNote": "Everyday way to dodge a question or express uncertainty. Neutral and safe to use anywhere.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:chang-hua-duan-shuo",
+    "expr:shuo-lou-zui",
+    "expr:bu-hao-shuo"
+  ],
+  "mission": {
+    "question": "小美明天陪王总去郊区拜访承办方，你觉得她是在给自己找退路，还是真的只是干活？你站哪边？",
+    "questionEn": "Xiao Mei is accompanying the boss to visit the event contractor in the suburbs tomorrow — do you think she's securing an escape route, or just doing her job? Which side are you on?",
+    "mustUse": [
+      "expr:shuo-bu-zhun",
+      "expr:po-leng-shui"
+    ],
+    "starter": "我觉得吧，这事说不准，不过我更倾向于……",
+    "partnerRole": "xiaolin"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-04T10:29:54.543Z",
+  "focus": {
+    "words": [
+      "模范",
+      "郊区",
+      "承办",
+      "拜访"
+    ],
+    "grammar": [
+      "g5-zhen-you-ni",
+      "g5-you-a-you-b"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8984375,
+    "challengeShare": 0.1015625,
+    "coverageByLevel": {
+      "1": 0.6145833333333334,
+      "2": 0.7604166666666666,
+      "3": 0.8307291666666666,
+      "4": 0.8619791666666666,
+      "5": 0.8984375,
+      "6": 0.921875,
+      "7": 0.9557291666666666
+    },
+    "aboveLevel": [
+      "嘛",
+      "直奔",
+      "露面",
+      "本身",
+      "哎",
+      "活儿",
+      "销",
+      "超",
+      "流程",
+      "而已",
+      "往年",
+      "好歹",
+      "裁员",
+      "聊",
+      "可信",
+      "不知",
+      "哎呀"
+    ],
+    "gradedAt": "2026-12-04T10:29:54.549Z"
+  }
+}

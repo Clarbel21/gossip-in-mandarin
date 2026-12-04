@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-013",
+  "seriesId": "flat-01",
+  "episode": 13,
+  "level": 5,
+  "title": "张叔到底想干嘛",
+  "teaser": "上楼找张叔问个明白，结果问出来的事比猫大了十倍。",
+  "teaserEn": "They go upstairs to confront Uncle Zhang — and the truth turns out to be ten times bigger than the cat.",
+  "previously": "上集小周的猫被张叔当场看见，酸奶原来一直是阿豪喝的，昨晚群里那个半夜打听猫的林姐，居然自称是张叔的女儿，说爸爸让她来'透个底'。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "行了，别在群里磨蹭了，走，直接上楼问张叔去。",
+      "en": "Enough, let's stop dragging this out in the group chat. Let's go upstairs and ask Uncle Zhang directly.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "话是这么说，要不我先回林姐一条，试探试探？",
+      "en": "Fair enough, but maybe I should reply to Lin Jie first and feel her out a bit?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-shi-zhe-me-shuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "试探什么呀，人家话都摆在那儿了。这事儿不能惯着，走！",
+      "en": "Feel out what? She already put it all out there. We can't let this slide — let's go!",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……敲门之前，猫能先藏一下吗？",
+      "en": "Um... before we knock, could the cat hide for a bit?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "你不是来问猫的，是来听消息的，怕什么。",
+      "en": "You're not here about the cat, you're here to hear things out. What's to be scared of?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "咦，张叔还挺客气的，还让我们进屋坐……",
+      "en": "Huh, Uncle Zhang's being really polite, even inviting us in to sit...",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "你们看墙上这些照片……张叔原来是摄影师啊？",
+      "en": "Look at all these photos on the wall... Uncle Zhang used to be a photographer?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "退休前干的？我还以为他就是个爱挑毛病的老头儿。",
+      "en": "That's what he did before retiring? I thought he was just an old guy who loved nitpicking.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tiao-mao-bing"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等，这张……是我们家猫小时候？趴在窗台这张，太珍贵了吧！",
+      "en": "Wait, this one... is our cat as a kitten? Lounging on the windowsill — this is priceless!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "你还别说，拍得是真好看，跟专业写真的似的。",
+      "en": "You know what, he really did shoot it well — looks like professional portrait work.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-hai-bie-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "张叔刚才说了，猫的事他早知道，一直没提……因为刘阿姨是他一辈子的老朋友。",
+      "en": "Uncle Zhang just said he'd known about the cat all along and never brought it up... because Auntie Liu's been his friend for a lifetime.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "那林姐说要透底……透的是什么底呀？房子，是不是要卖了？",
+      "en": "Then what was Lin Jie supposed to fill us in on...? The house — is it going to be sold?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "张叔没正面回答，一问到房子就回避……我看着都替他难受。",
+      "en": "He didn't answer directly — dodges every time the house comes up... I felt awkward just watching.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "卖房这么大的事，居然一直瞒着咱们？中介老带人看房，看来真不是空穴来风！",
+      "en": "Something as big as selling the house — they kept it from us this whole time? The agent constantly showing people around — so that wasn't just rumor!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "张叔叹了口气，说房价涨成这样，刘阿姨也是没办法……",
+      "en": "Uncle Zhang sighed — with housing prices climbing like this, Auntie Liu didn't really have a choice...",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "没办法就让我们蒙在鼓里？谁信啊！",
+      "en": "No choice, so we get kept in the dark? Who'd believe that!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shui-xin-a"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧……说也不是，不说也不是，其实猫挺乖的，比您上次投诉的脚步声还轻。",
+      "en": "I mean... I'm damned if I speak and damned if I don't. Honestly, the cat's pretty quiet — quieter than the footsteps you complained about last time.",
+      "tone": "deadpan",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "……好家伙。小周，别逗了，这算哪句话？",
+      "en": "...Oh my. Xiaozhou, come on, what kind of line was that?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-dou-le"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "张叔自己认了，说他本以为让女儿来报信是帮忙，弄得神神秘秘，纯属看走眼了。",
+      "en": "Uncle Zhang admitted it himself — he thought sending his daughter to give us a heads-up was helping, but making it so secretive, he totally misjudged it.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kan-zou-yan"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这不就是典型的好心办坏事嘛！打个电话说清楚不就完了。",
+      "en": "That's a textbook case of good intentions backfiring! One clear phone call and it's done.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hao-xin-ban-huai-shi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "没别的意思哈，他就是想帮大家，我给他找个台阶，大家都理解的嘛。",
+      "en": "No offense meant, okay? He just wanted to help everyone — I'm giving him an out here. Everyone understands.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "要说心是好的我认，可瞎操心也得有个限度啊。",
+      "en": "If you ask me, his heart was in the right place, I'll admit — but worrying over nothing has its limits.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xia-cao-xin",
+        "expr:yao-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "临走张叔还说了句……林姐的事，你们也别多问。",
+      "en": "As we left, Uncle Zhang said one more thing... Don't ask too much about Lin Jie.",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "不问？这话什么意思，不让人问还故意提一嘴？",
+      "en": "Don't ask? What's that supposed to mean — bring it up just to tell us not to?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等，我手机……林姐又发消息了。'我爸不知道我真正的目的。我打听猫，是替一个人问的——阿豪。'",
+      "en": "Wait, my phone... Lin Jie messaged again. 'My dad doesn't know my real purpose. I was asking about the cat for someone — Ah Hao.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "aqing",
+      "text": "阿豪？他问猫干嘛，猫跟他有什么关系啊？",
+      "en": "Ah Hao? Why would he ask about the cat — what does the cat have to do with him?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还能有什么，肯定猫看见他干了什么亏心事！明儿我直接去找他，听明白了没？",
+      "en": "What else could it be — the cat must've seen him doing something he shouldn't! Tomorrow I'm going straight to him. You got that?",
+      "tone": "excited",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行……那要真是这样，你们说咱们到底先稳住林姐，还是先审阿豪？",
+      "en": "Whatever works... But if that's really the case, should we keep Lin Jie calm first, or grill Ah Hao first?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:hua-shi-zhe-me-shuo",
+      "term": "话是这么说",
+      "pinyin": "huà shì zhè me shuō",
+      "meaningEn": "that's true, but... (a soft way to partially agree before disagreeing)",
+      "register": "spoken",
+      "example": "话是这么说，可你总不能天天加班吧？",
+      "exampleEn": "That's true, but you can't work overtime every day, can you?",
+      "meaningZh": "承认对方说得有道理，但接着提出不同看法",
+      "usageNote": "Very common conversational pivot; polite, no negative tone. Often followed by 可 / 但是.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-hai-bie-shuo",
+      "term": "你还别说",
+      "pinyin": "nǐ hái bié shuō",
+      "meaningEn": "you know what, actually... (surprised admission that something is better than expected)",
+      "register": "spoken",
+      "example": "这家小馆子看着破，你还别说，味道真不错。",
+      "exampleEn": "This little place looks run-down, but you know what, the food's really good.",
+      "meaningZh": "表示结果出乎意料，比自己以为的好",
+      "usageNote": "Used when admitting something you doubted turned out well. Casual, friendly tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-dou-le",
+      "term": "别逗了",
+      "pinyin": "bié dòu le",
+      "meaningEn": "oh come on / you're kidding me",
+      "register": "slang",
+      "example": "你说你一天能跑二十公里？别逗了。",
+      "exampleEn": "You say you can run twenty kilometers a day? Oh come on.",
+      "meaningZh": "表示不相信或觉得对方说法好笑",
+      "usageNote": "Playful, teasing; can sound dismissive between strangers but fine among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:kan-zou-yan",
+      "term": "看走眼",
+      "pinyin": "kàn zǒu yǎn",
+      "meaningEn": "to misjudge; to get it wrong about someone or something",
+      "register": "spoken",
+      "example": "我还以为他不靠谱，看来是我看走眼了。",
+      "exampleEn": "I thought he was unreliable — looks like I misjudged him.",
+      "meaningZh": "看错了、判断错了",
+      "usageNote": "Neutral, often self-deprecating: 我看走眼了. Not rude at all.",
+      "level": 6
+    },
+    {
+      "id": "expr:xia-cao-xin",
+      "term": "瞎操心",
+      "pinyin": "xiā cāo xīn",
+      "meaningEn": "to worry about nothing; unnecessary worrying",
+      "register": "spoken",
+      "example": "孩子都大了，你操这个心干嘛，纯属瞎操心。",
+      "exampleEn": "The kids are grown — why worry about this? It's worrying over nothing.",
+      "meaningZh": "为不值得的事操心",
+      "usageNote": "Slightly blunt but common and not offensive; can also be used about oneself.",
+      "level": 5
+    },
+    {
+      "id": "expr:hao-xin-ban-huai-shi",
+      "term": "好心办坏事",
+      "pinyin": "hǎo xīn bàn huài shì",
+      "meaningEn": "good intentions that end up making things worse",
+      "register": "spoken",
+      "example": "他本来想帮我改简历，结果越改越乱，真是好心办坏事。",
+      "exampleEn": "He meant to help me fix my résumé, but made it messier — classic case of good intentions backfiring.",
+      "meaningZh": "本来想帮忙，结果把事情搞砸了",
+      "usageNote": "Common everyday expression; slightly critical but sympathetic in tone, not rude.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shui-xin-a",
+    "expr:tiao-mao-bing",
+    "expr:yao-shuo"
+  ],
+  "mission": {
+    "question": "张叔瞒着大家让人来报信，你觉得他这是好心办坏事，还是其实另有打算？阿豪打听猫想干嘛——你站大雨上去问清楚，还是站阿晴先稳住再说？",
+    "questionEn": "Uncle Zhang secretly sent his daughter to warn everyone — well-meaning but botched, or does he have another agenda? And why would Ah Hao ask about the cat? Do you side with Dayu (confront directly) or Aqing (play it cool first)?",
+    "mustUse": [
+      "expr:hao-xin-ban-huai-shi",
+      "expr:hua-shi-zhe-me-shuo"
+    ],
+    "starter": "话是这么说，可我觉得张叔……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-04T10:27:43.312Z",
+  "focus": {
+    "words": [
+      "一辈子",
+      "摄影师",
+      "珍贵",
+      "回避"
+    ],
+    "grammar": [
+      "g5-suizhe",
+      "g5-x-bude"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8997821350762527,
+    "challengeShare": 0.10021786492374728,
+    "coverageByLevel": {
+      "1": 0.5925925925925926,
+      "2": 0.7429193899782135,
+      "3": 0.8082788671023965,
+      "4": 0.8562091503267973,
+      "5": 0.8997821350762527,
+      "6": 0.9150326797385621,
+      "7": 0.9520697167755992
+    },
+    "aboveLevel": [
+      "磨",
+      "蹭",
+      "要不",
+      "试探",
+      "惯",
+      "藏",
+      "趴",
+      "正面",
+      "瞒",
+      "口气",
+      "房价",
+      "蒙",
+      "乖",
+      "好家伙",
+      "嘛",
+      "限度",
+      "临",
+      "不知",
+      "心事",
+      "审"
+    ],
+    "gradedAt": "2026-12-04T10:27:43.318Z"
+  }
+}
