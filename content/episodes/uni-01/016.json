@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-016",
+  "seriesId": "uni-01",
+  "episode": 16,
+  "level": 5,
+  "title": "小雨约我们今晚见面",
+  "teaser": "照片的事小雨怎么会先知道？今晚小卖部，她到底想说什么？",
+  "teaserEn": "How does Xiaoyu already know about the photo? What does she want to tell them tonight?",
+  "previously": "上集大刘终于开口，说自己背地里送外卖是因为家里出了事，还偷偷拍了一张那顿饭的照片，看不看还没定。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，我跟你们说个事儿，小雨前天就找我问照片的事了，前天！",
+      "en": "Guys, I've got to tell you something — Xiaoyu asked me about the photo two days ago. Two days!",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "等等，前天？咱们仨前天才刚看到照片啊。",
+      "en": "Wait, two days ago? We only saw the photo two days ago.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "可不就是嘛！她是怎么提前知道的？这事说不准已经传出去了。",
+      "en": "Exactly! How did she know beforehand? For all we know it's already spread.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-bu-zhun"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，咱们捋一下时间线。照片只在我们仨和大刘之间出现过，对吧？",
+      "en": "Hold on, let's go through the timeline. The photo only circulated among the three of us and Da Liu, right?",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "依据咱们的聊天记录，小雨拿到的唯一渠道就是有人私下里传出去的。",
+      "en": "Based on our chat records, the only way she could've gotten it is if someone passed it along privately.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:si-xia-li"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "那就是说……大刘？不会吧，他自己拍的。",
+      "en": "So that means... Da Liu? No way, he's the one who took it.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "诶等下，我想起来了，那天一大早我在操场跑步，看见大刘跟学生会主席说话。",
+      "en": "Oh wait, now I remember — early that morning I was running on the track and saw Da Liu talking with the student council president.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "瞧你那马虎劲儿，当时怎么不问一句？",
+      "en": "Look at you, careless as ever — why didn't you ask at the time?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "看你急的，我哪知道啊，就打了个招呼。现在越想越不对劲。",
+      "en": "Look who's panicking — how was I supposed to know? I just said hi. Now I think about it, something's off.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "我怀疑小雨是主席那边派来的，来套话的。这姑娘心眼儿多着呢。",
+      "en": "I bet Xiaoyu was sent by the president's side to fish for info. That girl is crafty.",
+      "tone": "hook",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-yanr-duo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，人家特意约你们当面聊，说不定就是想开门见山把话说清楚。",
+      "en": "Let's be reasonable — she specifically asked to meet in person. Maybe she just wants to lay it all out directly.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-men-jian-shan"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我看悬，万一她是绕着圈子探我们的底呢？",
+      "en": "I doubt it. What if she's circling around trying to feel us out?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-kan-xuan"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "评价一个人，动机大于猜测。她到底图什么，见了面才知道。",
+      "en": "When judging someone, motives matter more than guesswork. What she's really after — we'll only know face to face.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "说到大刘，他家里出了事才送外卖的，咱们上学花的还是压岁钱呢，他真挺不易的。",
+      "en": "Speaking of Da Liu — he only delivers food because of trouble at home. We're still spending New Year's gift money; his life is genuinely hard.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "那今晚碰见小雨，大刘那事怎么办？总不能当场逼问吧。",
+      "en": "So tonight when we meet Xiaoyu, what about Da Liu's thing? We can't grill him in front of her.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "给他个台阶呗，就说外卖那事儿我们知道了，但不多问，看他接不接。",
+      "en": "Give him a way out — just let him know we found out about the delivery job, don't push, and see how he takes it.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "这个思路可以。对小雨就点到为止，照片的事先装糊涂，看她主动说多少。",
+      "en": "That works. With Xiaoyu, just hint and stop there — play dumb about the photo and see how much she brings up herself.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhuang-hu-tu",
+        "expr:dian-dao-wei-zhi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "那她要是装模作样绕半天，就是不说正事，怎么办？",
+      "en": "But what if she just puts on an act, beats around the bush forever, and never gets to the point?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhuang-mo-zuo-yang"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，装糊涂是老王的特性，人到了自然就知道。",
+      "en": "Relax — playing dumb is Laowang's specialty. Once she shows up, we'll know.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhuang-hu-tu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "去去去，说正事呢。反正今晚谁都别先开口，懂吧？",
+      "en": "Cut it out, we're being serious. Anyway, nobody speaks first tonight, got it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "七点半，小卖部门口。她来了，抱着个旧盒子。",
+      "en": "Seven thirty, outside the campus store. She's here — holding an old box.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "她拿个盒子干嘛啊？这里头有什么名堂？",
+      "en": "Why's she carrying a box? What's she up to?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "嘘，人过来了。",
+      "en": "Shh, she's coming over.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "小雨，你这是……",
+      "en": "Xiaoyu, this is...",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "她刚跟我说了一句：先说好，这盒子里的事，跟你们想的全不一样。",
+      "en": "She just told me one thing: let's get this straight — what's in this box is nothing like what you think.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "盒子里到底是什么啊？要是你们，这时候会怎么接？",
+      "en": "What on earth is in the box? If it were you, how would you respond right here?",
+      "tone": "invite",
+      "pauseAfterMs": 400
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-bu-zhun",
+      "term": "说不准",
+      "pinyin": "shuō bu zhǔn",
+      "meaningEn": "can't say for sure; hard to tell",
+      "register": "spoken",
+      "example": "天气预报说今天有雨，但到底下不下，还真说不准。",
+      "exampleEn": "The forecast says rain today, but whether it actually falls — who can say.",
+      "meaningZh": "不能确定，不好说",
+      "usageNote": "Very common neutral phrase when you're not certain about an outcome. Polite and casual.",
+      "level": 5
+    },
+    {
+      "id": "expr:kai-men-jian-shan",
+      "term": "开门见山",
+      "pinyin": "kāi mén jiàn shān",
+      "meaningEn": "to get straight to the point",
+      "register": "neutral",
+      "example": "我不太会聊天，就开门见山说了：这钱我可能还不上。",
+      "exampleEn": "I'm not good at small talk, so I got straight to the point: I might not be able to pay the money back.",
+      "meaningZh": "说话直接，不绕弯子",
+      "usageNote": "Idiom used a lot in daily talk when asking someone to be direct. Positive connotation.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-yanr-duo",
+      "term": "心眼儿多",
+      "pinyin": "xīn yǎnr duō",
+      "meaningEn": "scheming; calculating (about a person)",
+      "register": "spoken",
+      "example": "他看着老实，其实心眼儿多得很，别什么都跟他说。",
+      "exampleEn": "He looks honest, but he's actually really calculating — don't tell him everything.",
+      "meaningZh": "形容人想法多、爱算计，不直来直去",
+      "usageNote": "Mildly negative, used in gossip about people who plan things behind the scenes. Not very harsh.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhuang-mo-zuo-yang",
+      "term": "装模作样",
+      "pinyin": "zhuāng mú zuò yàng",
+      "meaningEn": "to put on an act; pretend",
+      "register": "spoken",
+      "example": "他明明会做饭，非要装模作样看菜谱。",
+      "exampleEn": "He obviously knows how to cook, yet he pretends to study the recipe.",
+      "meaningZh": "故意做出某种样子，不真诚",
+      "usageNote": "Criticizing someone for acting a part. Slightly mocking but common among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:si-xia-li",
+      "term": "私下里",
+      "pinyin": "sī xià lǐ",
+      "meaningEn": "privately; behind the scenes",
+      "register": "neutral",
+      "example": "这事咱们私下里商量就行，别拿到会上说。",
+      "exampleEn": "Let's discuss this privately — no need to bring it up at the meeting.",
+      "meaningZh": "不公开、背地里",
+      "usageNote": "Neutral adverb for things done outside official or public channels. No negative tone by itself.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhuang-hu-tu",
+    "expr:wo-kan-xuan",
+    "expr:dian-dao-wei-zhi"
+  ],
+  "mission": {
+    "question": "小雨主动约你们当面聊，你觉得她是真心想帮忙，还是像老王说的那样心眼儿多、另有目的？为什么？",
+    "questionEn": "Xiaoyu asked to meet you in person — do you think she genuinely wants to help, or is she scheming with her own agenda like Laowang says? Why?",
+    "mustUse": [
+      "expr:xin-yanr-duo",
+      "expr:kai-men-jian-shan"
+    ],
+    "starter": "我觉得吧，小雨要是真有心眼儿多，就不会……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-05T01:07:07.600Z",
+  "focus": {
+    "words": [
+      "压岁钱",
+      "不易",
+      "大于",
+      "唯一",
+      "特性",
+      "盒子"
+    ],
+    "grammar": [
+      "g5-yiju",
+      "g5-kan-ni-x"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9126984126984127,
+    "challengeShare": 0.09259259259259259,
+    "coverageByLevel": {
+      "1": 0.6190476190476191,
+      "2": 0.7619047619047619,
+      "3": 0.8306878306878307,
+      "4": 0.8650793650793651,
+      "5": 0.9126984126984127,
+      "6": 0.9417989417989417,
+      "7": 0.9656084656084656
+    },
+    "aboveLevel": [
+      "嘛",
+      "传出",
+      "聊",
+      "渠道",
+      "就是说",
+      "一大早",
+      "马虎",
+      "哪知道",
+      "特意",
+      "当面",
+      "圈子",
+      "探",
+      "逼",
+      "思路",
+      "啦",
+      "开口",
+      "堂"
+    ],
+    "gradedAt": "2026-12-05T01:07:07.608Z"
+  }
+}

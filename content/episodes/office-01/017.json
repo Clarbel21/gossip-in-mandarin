@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-017",
+  "seriesId": "office-01",
+  "episode": 17,
+  "level": 5,
+  "title": "王总来摸底了",
+  "teaser": "王总突然杀到办公室，和Kevin密谈两小时，出来第一件事：请全组喝奶茶？",
+  "teaserEn": "The boss shows up out of nowhere, locks himself in with Kevin for two hours — then buys the whole team bubble tea?",
+  "previously": "裁员名单流出，周姐名字居然排第一个；丽丽的电话一直占线，而王总今天要直奔Kevin的办公室。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "阿杰！放下键盘，跟我来一下，快！",
+      "en": "Jie! Put down the keyboard, come with me, quick!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "……行吧。又怎么了？",
+      "en": "...Fine. What now?",
+      "tone": "deadpan",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "王总！刚到！一身西装，皮鞋擦得锃亮，直奔Kevin办公室，招呼都没打！",
+      "en": "The boss! Just arrived! Full suit, shoes polished to a mirror shine, went straight to Kevin's office — didn't even say hi!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "他来他自己公司，还得跟谁打招呼？",
+      "en": "It's his own company. Does he need to greet people?",
+      "tone": "teasing",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完，此时此刻他就坐在Kevin那儿，都俩小时了！俩人聊什么要聊俩小时？",
+      "en": "No, hear me out — right now he's still in there with Kevin, two hours already! What could they talk about for two hours?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "裁员呗。不然呢？",
+      "en": "Layoffs, obviously. What else?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，躲这儿猜什么呢？",
+      "en": "You two, hiding here guessing about what?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐！你来得正好，王总突然杀回来，是不是要动真格的了？名单？丽丽？谁先走？",
+      "en": "Zhou-jie! Perfect timing — the boss suddenly shows up. Is he really going through with it? The list? Li-li? Who's leaving first?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。他这是来摸底的。丽丽今天挨个部门询问，问的大都是业务和人数，一句多余的都没有。",
+      "en": "Listen to me. He's here to take the pulse of the team. Li-li's been going around asking every department today — mostly about the work and headcount, not one extra word.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mo-di"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以咱们平时那点自由，都要被管起来了？",
+      "en": "So even the little freedom we have is about to be taken away?",
+      "tone": "annoyed",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "别逗了，你哪来的自由，你天天打卡都迟到。",
+      "en": "Come on, what freedom? You're late clocking in every single day.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-dou-le"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等等，我收到消息——王总中午请全组喝奶茶？！还说不裁员了？十周年典礼照办？",
+      "en": "Wait, I just got news — the boss is treating the whole team to bubble tea at lunch?! And no layoffs? The tenth-anniversary ceremony is still on?",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "……你品，你细品。天上掉奶茶，能是好事吗。",
+      "en": "...Think about it. Think carefully. Bubble tea falling from the sky — how is that ever good news?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "还有！有人看到新名单了，周姐，你名字不在上面！到底怎么回事啊？你提前找王总了？你跟他说什么了？",
+      "en": "And! Someone saw the new list — Zhou-jie, your name isn't on it! What's going on? Did you go to the boss early? What did you tell him?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "急什么。这事儿没那么简单。往好了说，王总只是来看看情况，不至于真动谁。",
+      "en": "What's the rush? This isn't that simple. Optimistically, the boss just came to see how things stand — he wouldn't actually touch anyone.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wang-hao-le-shuo",
+        "expr:bu-zhi-yu"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "说不定啊，是想给Kevin一个台阶下。新人嘛，刚来就砍人，他脸上也不好看。",
+      "en": "Maybe he just wants to give Kevin a way to save face. A new guy slashing people on arrival — it wouldn't look good.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "说到底裁不裁跟我没关系，我一旦想走，早就走了。这种小道消息，听不得。",
+      "en": "Honestly, layoffs don't concern me — if I wanted to leave, I'd have left already. This kind of gossip, you shouldn't listen to it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哟，嘴硬。你这简历上周刚更新完，还跟我说不准？",
+      "en": "Oh, acting tough. You just updated your résumé last week and you're telling me I can't tell?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-bu-zhun",
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "对了，还有个事儿，你们发现没？下午小美被单独叫进王总办公室，一待二十分钟。",
+      "en": "Oh right, one more thing — did you notice? Xiao-mei was called into the boss's office alone this afternoon, twenty minutes.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "出来的时候眼圈有点红，可走得特别稳，谁问都不说。你说她是不是受什么刺激了？",
+      "en": "Her eyes were a bit red when she came out, but she walked with real purpose — and she wouldn't say a word to anyone. Did something hit her hard?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "你还别说，那姑娘是真能干，天天最后一个走。要真被牵连了，还挺可惜的。",
+      "en": "You know what, though — she's genuinely capable, always the last to leave. If she gets dragged into this, that'd be a real shame.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-hai-bie-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哎要我说，说不定人家是主动请缨，想在十周年典礼上露一手呢？",
+      "en": "Hey, maybe she volunteered — wants to show off her skills at the anniversary ceremony?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lu-yi-shou"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "眼圈红了还露一手？你这脑补可以出专辑了。",
+      "en": "Red eyes and showing off? Your imagination could release an album.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lu-yi-shou"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……你们俩，有一点修养好不好，人家刚出来就别围着猜了。",
+      "en": "...You two, have some decency — the poor girl just came out, stop crowding around guessing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "丽丽刚给我发了条短信。就一句：你们设想一下，为什么偏偏是今天，让小美单独进去？",
+      "en": "Li-li just texted me. One line: imagine this — why, of all days, did they let Xiao-mei in alone today?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "有一说一，这事儿，没那么简单。我先走了。",
+      "en": "To be honest, this isn't that simple. I'm off.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:you-yi-shuo-yi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哎周姐！周姐你倒是说完啊！到底什么意思？",
+      "en": "Hey Zhou-jie! At least finish the sentence! What does that mean?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "……完了。我就说奶茶不能白喝。",
+      "en": "...It's over. Told you the bubble tea wasn't free.",
+      "tone": "deadpan",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:mo-di",
+      "term": "摸底",
+      "pinyin": "mō dǐ",
+      "meaningEn": "to sound out a situation; to take the pulse of things quietly",
+      "register": "spoken",
+      "example": "面试之前，他先找老员工摸了一下底。",
+      "exampleEn": "Before the interview, he first sounded things out with some veteran employees.",
+      "meaningZh": "暗中了解情况、探清底细",
+      "usageNote": "Common at work — bosses or colleagues quietly gathering facts before acting. Neutral, slightly strategic tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-dou-le",
+      "term": "别逗了",
+      "pinyin": "bié dòu le",
+      "meaningEn": "oh come on / stop kidding yourself",
+      "register": "spoken",
+      "example": "他说他一周能瘦十斤？别逗了。",
+      "exampleEn": "He says he can lose ten jin in a week? Oh come on.",
+      "meaningZh": "表示不相信对方说的话，语气轻松",
+      "usageNote": "Casual and friendly, used among friends to push back on something ridiculous. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-yi-shuo-yi",
+      "term": "有一说一",
+      "pinyin": "yǒu yī shuō yī",
+      "meaningEn": "to be honest / to call it like it is",
+      "register": "spoken",
+      "example": "有一说一，他家奶茶是真的好喝。",
+      "exampleEn": "To be honest, their bubble tea really is good.",
+      "meaningZh": "实事求是地说，不夸张不偏向",
+      "usageNote": "Very popular online and in speech. Signals you're about to give a fair, frank opinion.",
+      "level": 6
+    },
+    {
+      "id": "expr:wang-hao-le-shuo",
+      "term": "往好了说",
+      "pinyin": "wǎng hǎo le shuō",
+      "meaningEn": "to put it optimistically / at best",
+      "register": "spoken",
+      "example": "往好了说，他能按时完工；往坏了说，项目直接黄了。",
+      "exampleEn": "At best he finishes on time; at worst the project dies.",
+      "meaningZh": "从最好的角度估计",
+      "usageNote": "Used when a situation looks bad and you're offering the most hopeful interpretation. Often implies 'but it might not be'.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-zhi-yu",
+      "term": "不至于",
+      "pinyin": "bù zhìyú",
+      "meaningEn": "it won't go that far / it wouldn't come to that",
+      "register": "spoken",
+      "example": "不就是迟到了嘛，不至于开除吧？",
+      "exampleEn": "You were just late — they wouldn't fire you over that, would they?",
+      "meaningZh": "不会严重或夸张到那种程度",
+      "usageNote": "Reassures someone who's overreacting. Casual, slightly calming tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:lu-yi-shou",
+      "term": "露一手",
+      "pinyin": "lòu yī shǒu",
+      "meaningEn": "to show off one's skill; to show what you can do",
+      "register": "spoken",
+      "example": "聚餐时她露了一手，做了四道菜。",
+      "exampleEn": "At the group dinner she showed off her cooking and made four dishes.",
+      "meaningZh": "展示一下自己的本事",
+      "usageNote": "Positive or playful tone, often about impressing others on purpose.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-bu-zhun",
+    "expr:ni-hai-bie-shuo",
+    "expr:zui-ying"
+  ],
+  "mission": {
+    "question": "你觉得周姐该不该在名单正式公布之前，先给王总透个底？换你会怎么做？",
+    "questionEn": "Do you think Zhou-jie was right to tip off the boss before the layoff list was officially announced? What would you do?",
+    "mustUse": [
+      "expr:mo-di",
+      "expr:you-yi-shuo-yi"
+    ],
+    "starter": "要我说，周姐提前摸底……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-05T01:05:06.046Z",
+  "focus": {
+    "words": [
+      "皮鞋",
+      "专辑",
+      "询问",
+      "此时",
+      "一旦",
+      "设想",
+      "典礼",
+      "修养"
+    ],
+    "grammar": [
+      "g5-scope-adverbs",
+      "g5-potential-bude"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9360730593607306,
+    "challengeShare": 0.07289293849658314,
+    "coverageByLevel": {
+      "1": 0.6118721461187214,
+      "2": 0.7648401826484018,
+      "3": 0.8242009132420092,
+      "4": 0.8767123287671232,
+      "5": 0.9360730593607306,
+      "6": 0.9497716894977168,
+      "7": 0.9817351598173516
+    },
+    "aboveLevel": [
+      "直奔",
+      "打招呼",
+      "聊",
+      "裁员",
+      "格",
+      "挨",
+      "多余",
+      "照办",
+      "新人",
+      "嘛",
+      "砍",
+      "说到底",
+      "裁",
+      "牵",
+      "哎",
+      "偏偏"
+    ],
+    "gradedAt": "2026-12-05T01:05:06.055Z"
+  }
+}

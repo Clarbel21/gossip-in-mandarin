@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-016",
+  "seriesId": "flat-01",
+  "episode": 16,
+  "level": 5,
+  "title": "门口的林姐",
+  "teaser": "林姐拎着茶叶上门了，一张嘴就知道——这茶不好喝。",
+  "teaserEn": "Lin Jie shows up at the door with tea gifts — and one sentence in, everyone knows this tea is going to cost them.",
+  "previously": "上集小周的猫被张叔抓个正着，半夜神秘的林姐发语音警告：猫的事别闹大，我爸手里有你们房东的东西。结尾林姐竟然拎着两盒茶叶站在了门口。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都别吵了，猫眼——灰色外套，头发梳得整整齐齐，手里还拎着两盒茶叶。",
+      "en": "Quiet, everyone — through the peephole: gray jacket, hair neatly combed, and she's holding two boxes of tea.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "你认真的吗？不会是昨晚发语音的那位吧？",
+      "en": "You're serious? Don't tell me that's the one who sent the voice message last night?",
+      "tone": "surprised",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ni-ren-zhen-de-ma"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "就是林姐，打扮得跟走亲戚似的。开不开？",
+      "en": "It's Lin Jie, dressed up like she's visiting relatives. Do we open or not?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不，我先开门？都行都行，你们定。",
+      "en": "Um... maybe I should open the door? Either way's fine, whatever you two decide.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "等等，开都开了。她一进门就弟弟妹妹叫得可亲了，这转变也太快了吧？",
+      "en": "Wait, door's open. The second she came in she was calling us little brother and little sister — that's quite a turnaround?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "夸房子、夸人、夸猫，然后茶叶直接往小周手里塞。这女人太会来事了。",
+      "en": "She praised the apartment, praised us, praised the cat, then shoved the tea straight into Xiaozhou's hands. This woman is way too smooth.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hui-lai-shi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说哈，她越是热情，我心越慌，这种人一般心眼儿多。",
+      "en": "Just saying, but the warmer she is, the more my heart sinks — people like that usually have a lot of tricks up their sleeve.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-yanr-duo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "也可能是……人家本来就好客？可能是我想多了。",
+      "en": "Or maybe... she's just a warm person? Maybe I'm overthinking it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "好客？她拉着阿晴聊了二十分钟钢琴，又聊她爸当年在刘阿姨小区修建的事，愣是没提猫一个字。",
+      "en": "A warm person? She spent twenty minutes with Aqing talking piano, then her dad helping build things in Liu Ayi's complex — never once mentioned the cat.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "对，全是拐弯抹角，我就直接问她了：姐，您今天来是想说什么呀？",
+      "en": "Right, she just beat around the bush the whole time, so I asked her straight: Jie, what did you actually come here to say?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:guai-wan-mo-jiao"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "你们猜她怎么着？笑眯眯反问一句：你们家是不是养了只特别可爱的猫呀？",
+      "en": "Guess what she did? She smiled and countered: isn't it true you have a particularly cute cat at home?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "这还用问吗？家里就一只猫，她故意装不知道。",
+      "en": "Did she even need to ask? We have one cat at home — she was pretending not to know on purpose.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "明知故问！我当时火一下就上来了，这事儿不能惯着。",
+      "en": "Asking what she already knows! My temper flared right up — we can't let this slide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ming-zhi-gu-wen"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "然后她掏出手机放了个视频……是半夜从楼下拍的。",
+      "en": "Then she pulled out her phone and played a video... shot from downstairs in the middle of the night.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "不止我们那只，画面里好几只猫，全蹲在刘阿姨那栋楼下。她拍得清清楚楚。",
+      "en": "Not just ours — several cats in the frame, all squatting by Liu Ayi's building. She filmed it crystal clear.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "窗帘都拉着还能拍到，说明她蹲了很久，就等这只猫出来。",
+      "en": "Even with the curtains drawn she got footage — meaning she crouched there a long time, just waiting for the cat to come out.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她把话挑明了吧。说她爸手里有刘阿姨当年的把柄，想让我们在刘阿姨面前说说话，把房子低价卖给她。",
+      "en": "So she laid her cards on the table. Said her dad has leverage on Liu Ayi from years back, and wants us to speak to Liu Ayi so she'll sell the place to her cheap.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "换句话说，就是拿猫跟我们做交易。说真的，我看悬。",
+      "en": "In other words, she's using the cat to trade with us. Honestly, I don't think this will work out.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:huan-ju-hua-shuo",
+        "expr:wo-kan-xuan"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "看什么悬？直接拒绝！差价几十万呢，她还想着天上掉馅饼？",
+      "en": "Shaky what? Just refuse her! The price difference is tens of thousands — she thinks luck falls from the sky?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "答应也好，拒绝也好，先别把话说死嘛，得给台阶，不然以后抬头不见低头见的。",
+      "en": "Whether we agree or refuse, let's not slam the door — we should give her a way out, we still have to see each other around.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gei-tai-jie"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "其实闹到报警也……不至于吧，她自己偷拍的事也没多光彩，要不……算了。",
+      "en": "Actually it wouldn't really... come to her reporting it, would it? Her own sneaky filming isn't exactly honorable either. Or maybe... never mind.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-zhi-yu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周，你私下里想清楚了再开口，别一句话说一半留一半的。",
+      "en": "Xiaozhou, think it through privately before you speak — don't keep leaving sentences half-finished.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:si-xia-li"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "最后她撂下一句就走了：周一之前没答复，猫的事只能报警了。",
+      "en": "At the end she dropped one line and left: no answer by Monday, and the cat matter goes to the police.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等……等一下。我又看了一遍那个视频……楼下喂猫的那个人，穿牛仔裤的……你们过来看。",
+      "en": "Wait... hold on. I watched that video again... the person feeding the cats downstairs, the one in jeans... come look at this.",
+      "tone": "hook",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "我看看——这不阿豪吗？！阿晴，你男朋友半夜不回家，跑这儿喂猫来了？",
+      "en": "Let me see — isn't that Ah-hao?! Aqing, your boyfriend not home at midnight, coming here to feed cats?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "aqing",
+      "text": "……他上周说出差了呀。",
+      "en": "...He said he was on a business trip last week.",
+      "tone": "surprised",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ni-ren-zhen-de-ma",
+      "term": "你认真的吗",
+      "pinyin": "nǐ rènzhēn de ma",
+      "meaningEn": "Are you serious? / Are you for real?",
+      "register": "slang",
+      "example": "公司说加班不给钱还说是福利？你认真的吗？",
+      "exampleEn": "The company says overtime is unpaid and calls it a perk? Are you serious?",
+      "meaningZh": "表示不敢相信，对刚听到或看到的事表示怀疑",
+      "usageNote": "朋友之间听到离谱的事或荒唐要求时的自然反应，语气惊讶但不粗鲁。",
+      "level": 5
+    },
+    {
+      "id": "expr:hui-lai-shi",
+      "term": "会来事",
+      "pinyin": "huì lái shì",
+      "meaningEn": "socially savvy; good at reading the room and flattering people",
+      "register": "spoken",
+      "example": "新同事见谁都发红包，太会来事了，不知道想干嘛。",
+      "exampleEn": "The new coworker sends red packets to everyone — so smooth, I wonder what he's after.",
+      "meaningZh": "善于察言观色、讨人喜欢，常带一点“太圆滑”的贬义",
+      "usageNote": "评价很会说话办事的人，常含“目的性强”的怀疑，不算骂人但不是夸奖。",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-yanr-duo",
+      "term": "心眼儿多",
+      "pinyin": "xīnyǎnr duō",
+      "meaningEn": "scheming; full of hidden motives",
+      "register": "spoken",
+      "example": "跟她合作得留个心眼儿，她心眼儿多，什么都记在小本本上。",
+      "exampleEn": "Be careful working with her — she's scheming and keeps score of everything.",
+      "meaningZh": "心思多、爱算计，贬义",
+      "usageNote": "背后议论爱算计的人时用，不要当面说，比较伤人。",
+      "level": 5
+    },
+    {
+      "id": "expr:ming-zhi-gu-wen",
+      "term": "明知故问",
+      "pinyin": "míngzhī gùwèn",
+      "meaningEn": "to ask a question one already knows the answer to",
+      "register": "neutral",
+      "example": "我脸上还写着字呢？你明知故问。",
+      "exampleEn": "Is it written on my face? You're asking something you already know.",
+      "meaningZh": "明明知道答案还故意问",
+      "usageNote": "指出对方假装不知道，带质问语气，一般用于有点恼火的时候。",
+      "level": 6
+    },
+    {
+      "id": "expr:huan-ju-hua-shuo",
+      "term": "换句话说",
+      "pinyin": "huàn jù huà shuō",
+      "meaningEn": "in other words",
+      "register": "neutral",
+      "example": "他要我们先付全款，换句话说，风险全在我们这边。",
+      "exampleEn": "He wants full payment up front — in other words, all the risk is on us.",
+      "meaningZh": "用另一种说法把刚才的话重新讲清楚",
+      "usageNote": "总结、复述别人观点时用，聊天和正式场合都能用。",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-kan-xuan",
+      "term": "我看悬",
+      "pinyin": "wǒ kàn xuán",
+      "meaningEn": "I think it's unlikely / I don't see it working out",
+      "register": "spoken",
+      "example": "他三天没复习还想考过？我看悬。",
+      "exampleEn": "He hasn't reviewed in three days and still wants to pass? I don't see it happening.",
+      "meaningZh": "我觉得这事不太靠谱、成不了",
+      "usageNote": "对某事能否成功表示怀疑时用，口语常用，语气偏保守。",
+      "level": 6
+    },
+    {
+      "id": "expr:gei-tai-jie",
+      "term": "给台阶",
+      "pinyin": "gěi táijiē",
+      "meaningEn": "to give someone a graceful way out",
+      "register": "spoken",
+      "example": "他已经在道歉了，你就给个台阶，别再说了。",
+      "exampleEn": "He's already apologizing — give him a way out and drop it.",
+      "meaningZh": "给对方留面子，让对方好下台",
+      "usageNote": "劝人别把关系闹僵时用，中性偏善意，常说“给个台阶下”。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:guai-wan-mo-jiao",
+    "expr:si-xia-li",
+    "expr:bu-zhi-yu"
+  ],
+  "mission": {
+    "question": "林姐拿猫要挟你们帮忙压房价，你会怎么接？是当场拒绝，还是先给她个台阶？",
+    "questionEn": "Lin Jie is using the cat to pressure you into helping her lowball the landlord. Would you refuse her on the spot, or give her a way out first?",
+    "mustUse": [
+      "expr:huan-ju-hua-shuo",
+      "expr:gei-tai-jie"
+    ],
+    "starter": "要我的话，我会先给她个台阶，因为换句话说……",
+    "partnerRole": "aqing"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-05T01:06:15.047Z",
+  "focus": {
+    "words": [
+      "灰色",
+      "不止",
+      "窗帘",
+      "视频",
+      "牛仔裤",
+      "钢琴",
+      "打扮",
+      "修建"
+    ],
+    "grammar": [
+      "g5-shenglue",
+      "g5-yehao"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9088937093275488,
+    "challengeShare": 0.09327548806941431,
+    "coverageByLevel": {
+      "1": 0.5856832971800434,
+      "2": 0.7527114967462039,
+      "3": 0.8091106290672451,
+      "4": 0.8459869848156182,
+      "5": 0.9088937093275488,
+      "6": 0.9370932754880694,
+      "7": 0.9848156182212582
+    },
+    "aboveLevel": [
+      "梳",
+      "拎",
+      "亲戚",
+      "要不",
+      "夸",
+      "塞",
+      "好客",
+      "聊",
+      "小区",
+      "愣",
+      "眯",
+      "反问",
+      "不知",
+      "惯",
+      "掏",
+      "蹲",
+      "栋",
+      "清",
+      "把柄",
+      "低价",
+      "说真的",
+      "悬",
+      "嘛",
+      "不见",
+      "低头",
+      "光彩",
+      "算了",
+      "开口"
+    ],
+    "gradedAt": "2026-12-05T01:06:15.056Z"
+  }
+}

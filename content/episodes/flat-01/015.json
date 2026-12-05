@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-015",
+  "seriesId": "flat-01",
+  "episode": 15,
+  "level": 5,
+  "title": "林姐的语音",
+  "teaser": "半夜那条压低嗓子的语音，到底是提醒还是威胁？明天这场茶，喝还是不喝？",
+  "teaserEn": "That late-night whispery voice message — a warning or a threat? Do they show up to tea tomorrow or not?",
+  "previously": "上集小周的猫被张叔当场看见，酸奶原来一直是阿豪喝的。半夜在群里打听猫的林姐自称是张叔的女儿，发来一条语音说：猫的事别闹到报警，我爸手里有你们房东的东西。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "再放一遍。第三遍了，这声音越听越不对劲。",
+      "en": "Play it again. Third time now — that voice gets creepier every listen.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "半夜十二点压着嗓子发语音，这本身就是吓唬人。这事儿不能惯着。",
+      "en": "Sending a whispery voice message at midnight is intimidation in itself. We can't let this slide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我手都凉了。明天要是不去喝茶，猫的事是不是就真闹大了？",
+      "en": "Um... my hands are freezing. If we skip the tea tomorrow, does the cat thing actually blow up?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "闹什么大？猫好好待在阳台，碍着谁了？",
+      "en": "Blow up how? The cat's just chilling on the balcony — who does that bother?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们先别急嘛。她说“我爸手里有你们房东的东西”，这话没别的意思哈，值得琢磨。",
+      "en": "Don't rush, you two. “My dad has something on your landlady” — no offense meant, but that sentence deserves a closer look.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "张叔是门诊退休的护士长，跟刘阿姨认识好多年。平时见面那么热络，背地里肯定也有来往，保不齐知道刘阿姨什么底细。",
+      "en": "Uncle Zhang is a retired head nurse from the outpatient clinic, and he's known Auntie Liu for years. They're so warm to each other in public, they must be in touch behind the scenes too — he probably knows all her secrets.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bei-di-li"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那那个“东西”……该不会跟我们有关吧？",
+      "en": "So that “something”... it wouldn't have anything to do with us, would it?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "我跟你说我的猜测。刘阿姨收了这么多年房租，说不定她本身就是二房东，真正的房东另有其人。",
+      "en": "Let me tell you my theory. Auntie Liu's been collecting rent for years — maybe she IS the sublandlord, and the real owner is someone else entirely.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "别的不说，她天天拿“我代理房东”说事儿，说白了就是自己挣钱，两头吃。",
+      "en": "Not to mention, she's always going on about “I'm acting for the landlord.” Plainly put, she's making money off both ends.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-de-bu-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要是这样……张叔手里那个“东西”，不就是证据吗？",
+      "en": "If that's true... then that “something” Uncle Zhang has is basically evidence, isn't it?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这么讲吧，那根本不是猫的事，是拿这个来拿捏我们。",
+      "en": "Put it this way: it was never about the cat. It's leverage to squeeze us with.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhe-me-jiang-ba"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "不至于吧？张叔都退休的人了，跟几个租客较什么劲……不至于吧。",
+      "en": "It wouldn't go that far, would it? He's retired — why would he go to war with a few tenants... it can't be that serious.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-zhi-yu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？明天去喝茶，我开门见山，当面把话说清楚。",
+      "en": "Is that even a question? Tomorrow at tea, I'll get straight to the point and lay everything out face to face.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-men-jian-shan"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎，大雨，稍等哈。拿邻居这层关系来说，撕破脸多难看嘛。张叔岁数那么大，总得给人找个台阶，别让人当场下不来台。",
+      "en": "Hey, Dayu, hold on. Given the neighbor situation, an ugly blowup would be so awkward. Uncle Zhang's up in years — give the man a graceful way out, don't humiliate him to his face.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "我们忍了他多少回了？这回还要我先给他留面子？",
+      "en": "How many times have we put up with him already? And now I have to save his face first?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说嘛，你别鼻子不是鼻子脸不是脸的。我不是想吵架，是想找个解决办法嘛。",
+      "en": "I was just saying, don't get all scowly on me. I'm not trying to pick a fight, I'm trying to find a solution.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不还是私下里先跟林姐聊？拐弯抹角探探口风，说不定能套出点什么，反正……",
+      "en": "Um... maybe chat with Lin Jie privately first? Feel her out indirectly, see if we can fish something out. Or, whatever—",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:guai-wan-mo-jiao",
+        "expr:si-xia-li"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "探什么口风！人家都拎着茶找上门了，你还绕什么绕？",
+      "en": "Feel her out how? She's literally showing up at our door with tea — what's left to dance around?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "好好好……不提这个了。水电费、酸奶，这些小事拖了我们好几个月，说到底，我们一直太软了，这次是该硬气一回。",
+      "en": "Fine, fine... let's drop it. Utility bills, yogurt — these little issues dragged on for months. Bottom line, we've been way too soft. Time to stand firm for once.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！明天去，我主谈，听明白了没？",
+      "en": "That's what I've been saying! Tomorrow we go, and I do the talking. Clear?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那……那条语音我不删，留着当证据。行，都行都行，就这么定。",
+      "en": "Then... I won't delete that voice message, keep it as evidence. Okay, fine, fine. Settled.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "定了就好，这事儿悬了好几天了，总算能落地……哎，你们听。",
+      "en": "Good, settled. This thing's been hanging for days — finally it can land... Hey, listen.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "门铃？谁会这个点儿来……我，我从猫眼看看。",
+      "en": "The doorbell? Who comes at this hour... I, I'll check the peephole.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "看见了！是林姐！就是老站在楼下张叔家门口桃树底下、穿高跟鞋那个——正站在门外，手里还拎着两盒茶叶！",
+      "en": "I see her! It's Lin Jie — the one in high heels always standing under the peach tree by Uncle Zhang's door downstairs — right outside, carrying two boxes of tea!",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "来得正好，茶都自己送上门了——",
+      "en": "Perfect timing — she's delivering the tea herself—",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "等等……开，还是不开？你说。",
+      "en": "Wait... do we open the door, or not? You tell me.",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bie-de-bu-shuo",
+      "term": "别的不说",
+      "pinyin": "bié de bù shuō",
+      "meaningEn": "not to mention anything else; setting everything else aside",
+      "register": "spoken",
+      "example": "别的不说，就他这个迟到习惯，迟早得罪客户。",
+      "exampleEn": "Forget everything else — his habit of being late alone will cost him clients sooner or later.",
+      "meaningZh": "先不管其他方面，单说最要紧的一点",
+      "usageNote": "用来把话题拉到最关键的一点上，语气干脆，随便聊天的场合都能用，不礼貌程度为零。",
+      "level": 6
+    },
+    {
+      "id": "expr:kai-men-jian-shan",
+      "term": "开门见山",
+      "pinyin": "kāi mén jiàn shān",
+      "meaningEn": "to get straight to the point",
+      "register": "neutral",
+      "example": "我就开门见山了：这项目预算不够。",
+      "exampleEn": "I'll get straight to the point: this project doesn't have enough budget.",
+      "meaningZh": "说话直截了当，一上来就说正题",
+      "usageNote": "很常用的四字说法，说自己或夸别人都行，语气中性偏干脆。",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-me-jiang-ba",
+      "term": "这么讲吧",
+      "pinyin": "zhè me jiǎng ba",
+      "meaningEn": "put it this way; let me put it like this",
+      "register": "spoken",
+      "example": "这么讲吧，他不是不想帮你，是真帮不上。",
+      "exampleEn": "Put it this way: it's not that he doesn't want to help you, he really can't.",
+      "meaningZh": "换一种说法让对方更明白，常引出总结或真相",
+      "usageNote": "口语填充语，想在解释前先定个调时用，很自然，无礼貌问题。",
+      "level": 5
+    },
+    {
+      "id": "expr:guai-wan-mo-jiao",
+      "term": "拐弯抹角",
+      "pinyin": "guǎi wān mò jiǎo",
+      "meaningEn": "to beat around the bush",
+      "register": "spoken",
+      "example": "你有话就直说，别跟我拐弯抹角的。",
+      "exampleEn": "If you have something to say, say it — don't beat around the bush with me.",
+      "meaningZh": "说话绕圈子，不直说",
+      "usageNote": "多用于抱怨别人不直说，或像台词里那样故意反过来用。略带批评语气但不算骂人。",
+      "level": 6
+    },
+    {
+      "id": "expr:si-xia-li",
+      "term": "私下里",
+      "pinyin": "sī xià lǐ",
+      "meaningEn": "privately; off the record",
+      "register": "neutral",
+      "example": "这事儿咱们私下里聊，别在群里说。",
+      "exampleEn": "Let's discuss this privately, not in the group chat.",
+      "meaningZh": "不当着大家的面，私下进行",
+      "usageNote": "说事情在私下进行，中性词，聊天书面都能用。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-zhi-yu",
+      "term": "不至于",
+      "pinyin": "bù zhì yú",
+      "meaningEn": "it won't go that far; it wouldn't come to that",
+      "register": "spoken",
+      "example": "就为了一个停车位闹到报警？不至于吧。",
+      "exampleEn": "Calling the police over a parking spot? It wouldn't come to that, surely.",
+      "meaningZh": "事情没那么严重，不至于到那个程度",
+      "usageNote": "表示觉得对方想得太严重，常重复两遍表不敢相信，语气轻松。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bei-di-li"
+  ],
+  "mission": {
+    "question": "明天这场茶你觉得该去吗？要当面开门见山把话说破，还是私下里先跟林姐套套近乎？",
+    "questionEn": "Should they go to the tea meeting tomorrow — confront things directly face to face, or privately sound out Lin Jie first?",
+    "mustUse": [
+      "expr:kai-men-jian-shan",
+      "expr:si-xia-li"
+    ],
+    "starter": "我觉得吧，明天还是去，但……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-05T01:03:14.684Z",
+  "focus": {
+    "words": [
+      "代理",
+      "挣钱",
+      "高跟鞋",
+      "桃树",
+      "鼻子",
+      "门诊"
+    ],
+    "grammar": [
+      "g5-na-lai-shuo",
+      "g5-cong-lai-kan"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9001996007984032,
+    "challengeShare": 0.11776447105788423,
+    "coverageByLevel": {
+      "1": 0.6287425149700598,
+      "2": 0.7285429141716567,
+      "3": 0.8083832335329342,
+      "4": 0.8522954091816367,
+      "5": 0.9001996007984032,
+      "6": 0.9281437125748503,
+      "7": 0.9700598802395209
+    },
+    "aboveLevel": [
+      "嗓子",
+      "本身",
+      "吓唬",
+      "惯",
+      "嘛",
+      "琢磨",
+      "来往",
+      "有关",
+      "另",
+      "说白了",
+      "捏",
+      "当面",
+      "哎",
+      "撕",
+      "岁数",
+      "要不",
+      "聊",
+      "探",
+      "拎",
+      "拖",
+      "说到底",
+      "主",
+      "删",
+      "悬",
+      "落地",
+      "门铃"
+    ],
+    "gradedAt": "2026-12-05T01:03:14.692Z"
+  }
+}
