@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-018",
+  "seriesId": "office-01",
+  "episode": 18,
+  "level": 5,
+  "title": "周姐的秘密奶茶局",
+  "teaser": "那杯奶茶没白喝——周姐可能早就知道名单的事，甚至……她自己也有一份？",
+  "teaserEn": "That bubble tea wasn't for nothing — Zhou-jie may have known about the layoff list all along... or even had a copy of it herself.",
+  "previously": "裁员名单流出，周姐的名字居然排第一个；丽丽的电话一直占线，王总直奔Kevin的办公室，周姐却在走之前意味深长地说\"这事儿没那么简单\"。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶阿杰，别改bug了，我跟你说个事儿，你别往外传啊。",
+      "en": "Hey A-jie, quit fixing bugs for a sec. I gotta tell you something — don't go spreading it around.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧。这次又是谁？",
+      "en": "Fine. Who is it this time?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐昨晚根本没加班，她跟丽丽在楼下奶茶店坐到九点！",
+      "en": "Zhou-jie didn't work late at all last night — she sat at the bubble tea shop downstairs with Lili until nine!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "俩人坐角落，谁也听不见聊什么。丽丽走的时候，就从我工位跟前过，脸拉着老长。",
+      "en": "They sat in the corner so nobody could hear. When Lili left she walked right past my desk, and her face was like a storm cloud.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "喝个奶茶而已。不然呢？对着珍珠哭一场？",
+      "en": "It's just bubble tea. What else? Cry into the tapioca?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你别打岔！而且昨天来了两个HR那边的人，在会议室待了一下午。",
+      "en": "Don't interrupt! Plus two people from HR showed up yesterday and sat in a meeting room all afternoon.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "关键是，名单上她排第一，今早她照常上班，还笑着给大伙儿带咖啡，你说这正常吗？",
+      "en": "The thing is, she's number one on the list, yet this morning she came in like always and even brought everyone coffee. Does that seem normal to you?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:guan-jian-shi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "是名单写错了？还是咱们消息看走眼了？还是她早跟王总谈好了？",
+      "en": "Is the list wrong? Did we get the wrong info? Or did she already cut a deal with the boss?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kan-zou-yan"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，声音能不能小点儿。",
+      "en": "You two — could you keep it down a little?",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐……那个……我们就随便聊聊，随便聊聊。",
+      "en": "Zhou-jie... um... we were just chatting, just chatting.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我跟丽丽见面，不是聊裁员。公司想调我去带新部门，名头好听，其实是给我台阶，让我体面地走。",
+      "en": "My meeting with Lili wasn't about layoffs. They want to transfer me to head a new department. Sounds nice, but it's really them handing me a face-saving exit.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "除非我点头，那份名单才作数。",
+      "en": "Unless I agree to it, that list doesn't count.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "……那你打算怎么办？",
+      "en": "...So what are you going to do?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "这不算裁员吧？不至于吧？你八年老员工，说调就调？",
+      "en": "This isn't a layoff, right? It wouldn't come to that? Eight years here and they just transfer you out?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-zhi-yu"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "新部门的强度我打听过。说不心动是假的，说心动也不全对。",
+      "en": "I asked around about how intense the new department is. Saying I'm not tempted would be a lie — but saying I'm tempted isn't quite right either.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "有一说一，这是把你包围了，接也难，不接也难。",
+      "en": "Honestly, they've got you surrounded — taking it is hard, refusing it is hard too.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我看悬。多半是想让你自己主动辞职，公司一分钱赔偿都省了。",
+      "en": "I'd say it's shaky. They probably just want you to quit on your own so they don't pay a cent of severance.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wo-kan-xuan"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "说归说，那部门要是真做起来，我倒想给大家示范一下什么叫带团队。",
+      "en": "All that said, if that department actually gets going, I might just show everyone what leading a team really looks like.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-gui-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等等，就事论事——你昨天说\"这事儿没那么简单\"，是早知道名单内容在卖关子吧？",
+      "en": "Wait, speaking strictly on the facts — yesterday you said \"this isn't that simple.\" You already knew what was on the list and were just teasing us, right?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiu-shi-lun-shi"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "呵。小林，与其天天惦记别人的事，不如想想你自己的简历。",
+      "en": "Heh. Xiao Lin, instead of obsessing over everyone else's business, maybe worry about your own résumé.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "别逗了，我简历好得很。",
+      "en": "Oh come on, my résumé is perfectly fine.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-dou-le"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你耳朵红了！我这记忆没毛病，你上周就半夜在改简历。",
+      "en": "Your ears are turning red! My memory is just fine — you were editing your résumé late at night last week.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "……我那是学习。学习范文，懂吗。",
+      "en": "...I was studying. Studying sample résumés. Understand?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊——丽丽电话！等等，我手都在抖，跟刚摔倒爬起来似的……喂？",
+      "en": "Ah — it's Lili calling! Hold on, my hands are shaking like I just took a tumble... Hello?",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "她就说了一句：名单是真的，但不是你们看到的那份。然后……挂了。",
+      "en": "She said just one thing: the list is real, but it's not the one you've seen. Then... she hung up.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以咱们手里这份，八成没戏了。你品，你细品。",
+      "en": "So the copy we have is probably worthless. Think about it. Really think about it.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:mei-xi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哪份才是真的啊？要是你接到丽丽这通电话，你下一句会问她什么？",
+      "en": "So which list is the real one? If you'd gotten that call from Lili, what would you have asked her next?",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:guan-jian-shi",
+      "term": "关键是",
+      "pinyin": "guānjiàn shì",
+      "meaningEn": "the key point is / the thing is",
+      "register": "spoken",
+      "example": "工资高低我不太在乎，关键是工作得有意思。",
+      "exampleEn": "I don't care that much about the salary — the key thing is that the work has to be interesting.",
+      "meaningZh": "引出最重要的一点",
+      "usageNote": "聊天中用来把话题拉到最核心的信息上，语气中性，非常常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-gui-shuo",
+      "term": "说归说",
+      "pinyin": "shuō guī shuō",
+      "meaningEn": "talking is one thing, but...",
+      "register": "spoken",
+      "example": "抱怨归抱怨，说归说，明天的方案还是得交。",
+      "exampleEn": "Complaining is complaining, sure — but the proposal still has to be in tomorrow.",
+      "meaningZh": "承认前面说的话，然后话锋一转",
+      "usageNote": "用来先让一步再转折，表示\"嘴上这么说，实际上……\"，语气平和。",
+      "level": 6
+    },
+    {
+      "id": "expr:kan-zou-yan",
+      "term": "看走眼",
+      "pinyin": "kàn zǒu yǎn",
+      "meaningEn": "to misjudge by sight; to be wrong about someone or something",
+      "register": "spoken",
+      "example": "我还以为他很靠谱，看来是我看走眼了。",
+      "exampleEn": "I thought he was reliable — looks like I misjudged him.",
+      "meaningZh": "看错了、判断失误",
+      "usageNote": "常用\"我看走眼了\"，可以指看错人或事，语气轻，带点自嘲。",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-kan-xuan",
+      "term": "我看悬",
+      "pinyin": "wǒ kàn xuán",
+      "meaningEn": "I'd say it's doubtful / shaky",
+      "register": "spoken",
+      "example": "让他周五之前交材料？我看悬。",
+      "exampleEn": "Getting him to hand in the documents by Friday? I'd say that's doubtful.",
+      "meaningZh": "我觉得这事不太靠谱、成不了",
+      "usageNote": "口语里表达怀疑，比\"不可能\"委婉，常用于预判事情结果。",
+      "level": 6
+    },
+    {
+      "id": "expr:jiu-shi-lun-shi",
+      "term": "就事论事",
+      "pinyin": "jiù shì lùn shì",
+      "meaningEn": "to stick to the matter at hand; judge the issue on its own merits",
+      "register": "neutral",
+      "example": "咱们就事论事，先别扯谁的责任。",
+      "exampleEn": "Let's stick to the matter at hand and not get into whose fault it is.",
+      "meaningZh": "只谈这件事本身，不扯别的",
+      "usageNote": "聊天中用来把跑题的人拉回来，也可以是自己声明\"我不针对人\"。",
+      "level": 6
+    },
+    {
+      "id": "expr:mei-xi",
+      "term": "没戏",
+      "pinyin": "méi xì",
+      "meaningEn": "no chance / it's not happening",
+      "register": "slang",
+      "example": "票早卖光了，今晚想看演出是没戏了。",
+      "exampleEn": "The tickets sold out ages ago — no chance of catching the show tonight.",
+      "meaningZh": "没希望、成不了",
+      "usageNote": "非常口语，干脆利落地否定一件事的可能性，不带恶意。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-zhi-yu",
+    "expr:bie-dou-le"
+  ],
+  "mission": {
+    "question": "如果你是周姐，你会接受这个\"给台阶\"的调岗，还是留下来跟大家一起等真正的名单？说归说，你现在手上有信息优势——你打算怎么选？",
+    "questionEn": "If you were Zhou-jie, would you take the face-saving transfer, or stay and wait for the real list with everyone else? Talk is cheap — you actually have an information advantage here. What would you do?",
+    "mustUse": [
+      "expr:shuo-gui-shuo"
+    ],
+    "starter": "要是我，我肯定……，因为……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-06T00:14:59.101Z",
+  "focus": {
+    "words": [
+      "示范",
+      "强度",
+      "记忆",
+      "跟前",
+      "包围",
+      "摔倒"
+    ],
+    "grammar": [
+      "g5-object-types1",
+      "g5-chufei-cai"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9227053140096618,
+    "challengeShare": 0.0819277108433735,
+    "coverageByLevel": {
+      "1": 0.6111111111111112,
+      "2": 0.7898550724637681,
+      "3": 0.8599033816425121,
+      "4": 0.8864734299516909,
+      "5": 0.9227053140096618,
+      "6": 0.9468599033816425,
+      "7": 0.9782608695652174
+    },
+    "aboveLevel": [
+      "角落",
+      "不见",
+      "聊",
+      "而已",
+      "打岔",
+      "照常",
+      "裁员",
+      "体面",
+      "作",
+      "不算",
+      "多半",
+      "团队",
+      "呵",
+      "与其",
+      "惦记",
+      "文",
+      "抖"
+    ],
+    "gradedAt": "2026-12-06T00:14:59.110Z"
+  }
+}

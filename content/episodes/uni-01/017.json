@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-017",
+  "seriesId": "uni-01",
+  "episode": 17,
+  "level": 5,
+  "title": "盒子一打开全傻了",
+  "teaser": "小雨的盒子终于打开，里面居然是……阿凯当场心态崩了。",
+  "teaserEn": "Xiaoyu's box is finally opened — and what's inside shocks everyone.",
+  "previously": "上集大刘终于开口，说自己背地里送外卖是因为家里出了事，还偷偷拍了一张那顿饭的照片。小雨约三人今晚见面，说盒子里的事跟你们想的全不一样。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "akai",
+      "text": "来了来了，那是不是小雨？她在食堂门口朝咱们招手呢，手里还抱着个箱子。",
+      "en": "There she is — is that Xiaoyu waving at us by the cafeteria entrance? She's holding a box.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "沉住气，别一见面就问东问西的，显得咱们一根筋、什么都没搞清楚就冲上来。",
+      "en": "Keep calm, don't bombard her with questions the second we meet. We'd look like guys with tunnel vision who charge in without knowing anything.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yi-gen-jin"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。趁她还没过来，咱们快速回顾一下：表白墙的帖子、那张照片、还有大刘。到今天为止，这事总算要有答案了。",
+      "en": "Hold on. While she's walking over, let's quickly review: the confession wall post, the photo, and Da Liu. As of today, we're finally getting an answer.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "回顾啥呀，我腿都软了。她笑得那么灿烂，不会要出什么事吧？",
+      "en": "Review nothing, my legs are already shaking. She's smiling so brightly — something weird is about to happen, isn't it?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "小雨，你可算来了。这盒子里到底装的啥啊？",
+      "en": "Xiaoyu, finally! What on earth is in this box?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "她说是土豆烧肉，还配了一份蔬菜，是她做给咱们302的。就这样？",
+      "en": "She says it's braised pork with potatoes, plus a side of vegetables. She made it for our room 302. That's it?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "啊？就一盘菜？那我们这几天担心成那样，不至于吧！我们仨瞎凑什么热闹啊。",
+      "en": "Huh? Just one dish? After all that worrying this week? Come on! Why did we even get all worked up over nothing?",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-zhi-yu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "先别急着笑。家人们，你听她说完——她说这菜是粉丝抽奖的奖品。",
+      "en": "Hold off on laughing. Guys, listen to the rest — she says the dish is a prize from a fan giveaway.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，抽奖抽到土豆烧肉？这奖品也太实惠了吧。",
+      "en": "LMAO, winning braised pork and potatoes in a giveaway? That's the most practical prize ever.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "先笑，别急。她还说她私下里一直在给表白墙做内容，有公司想跟她签约。",
+      "en": "Laugh later. She also says she's been making content for the confession wall privately, and a company wants to sign her.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:si-xia-li"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我懂了，签约之后就有涨粉指标压着她，所以那篇帖子根本不是随手写的。",
+      "en": "I get it — once she signs, follower targets start weighing on her, so that post wasn't written casually at all.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "对，那篇'302戴眼镜的男生'就是她自己写的钓鱼帖！帖底下问'是谁'的就是她本人，这不明知故问嘛！",
+      "en": "Right! That 'guy with glasses in 302' post was her own bait! The person asking 'who is it' under the post was her — asking a question she already knew the answer to!",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ming-zhi-gu-wen"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "啧，不过话说回来，能把情节设计得这么完整，还知道怎么勾人评论，小雨是真会来事。",
+      "en": "Well, to be fair, someone who can plot a story this well and knows how to bait comments — Xiaoyu really knows how to work people.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hui-lai-shi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，人家这叫运营思路，有深度的那种。阿凯，你脸怎么这么红？",
+      "en": "Honestly, that's just smart content strategy — the deep kind. Akai, why is your face so red?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "热的！食堂暖和！再说了，她要剧本有剧本、要深度有深度，跟老王肯定没戏，无所谓啦。",
+      "en": "It's hot! The cafeteria's warm! Besides, with her scripts and her depth, she and Laowang have zero chance. Whatever.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "哦？那你刚才接她话的时候，怎么说得跟说相声似的，一句一个包袱。你这是脸皮薄，还是心虚啊？",
+      "en": "Oh? Then why did you chat with her like you were doing a comedy routine, joke after joke? Is that shyness, or a guilty conscience?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:lian-pi-bao"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "诶那啥……今天食堂晚上吃啥来着？我饿得能吃下一头牛。",
+      "en": "Uh, so anyway... what's for dinner at the cafeteria tonight? I could eat a whole cow.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "别转移话题！小雨刚说，她打心眼里觉得我适合当视频主角，让我出镜拍一个'班长的一天'。",
+      "en": "Stop changing the subject! Xiaoyu just said she genuinely thinks I'd make a good video lead — she wants me on camera for 'A Day in the Life of the Class Monitor.'",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-xin-yan-li"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "你先想清楚。一旦答应了，你的私生活就全在镜头里了，什么时候吃饭、跟谁说话，全网都看得见。",
+      "en": "Think it through first. Once you say yes, your private life is all on camera — when you eat, who you talk to, everyone online can see it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "我知道啊，可反正也没啥见不得人的，我居然……有点心动，根本没想打退堂鼓。",
+      "en": "I know, but I've got nothing to hide anyway. And honestly... I'm a little tempted. Backing out never even crossed my mind.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-tui-tang-gu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我说嘛，你就是爱面子又爱出风头，这种机会你能放过？",
+      "en": "See? You love the spotlight too much to pass up an opportunity like this.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "可她临走前补了一句，说得我心里咯噔一下——那篇帖子发布的那天，是她第一次注意到我的日子。",
+      "en": "But just before she left, she dropped one more thing that made my heart skip — the day that post went up was the day she first noticed me.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tingting",
+      "text": "帖子最后一行她一直没删：'要是他敢当面对我说一句话，这事就算成。'然后她就盯着老王，问他：你到底想对我说什么？",
+      "en": "And the last line of the post, which she never deleted: 'If he dares say one word to my face, this counts as a win.' Then she stared at Laowang and asked, 'So what exactly do you want to say to me?'",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "……所以老王你到底说不说？你倒是给个准话啊，我们仨在这儿干等着呢。",
+      "en": "...So, Laowang, are you going to say it or not? Give us an answer, we're all waiting here.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "她是真喜欢我还是纯为了涨粉，说实话我也说不准。要是你站在我这个位置，你开不开这个口？",
+      "en": "Does she actually like me or is it all for followers? Honestly, I can't say for sure. If you were in my shoes, would you open your mouth?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:shuo-bu-zhun"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ming-zhi-gu-wen",
+      "term": "明知故问",
+      "pinyin": "míng zhī gù wèn",
+      "meaningEn": "to ask a question while already knowing the answer",
+      "register": "spoken",
+      "example": "你自己把手机拿走了还问我手机在哪，这不是明知故问吗？",
+      "exampleEn": "You took my phone yourself and now you're asking where it is — why ask when you already know?",
+      "meaningZh": "明明知道，还故意问",
+      "usageNote": "Slightly reproachful but common among friends; use when someone asks something they obviously already know.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-zhi-yu",
+      "term": "不至于",
+      "pinyin": "bú zhìyú",
+      "meaningEn": "it wouldn't go that far; it's not that serious",
+      "register": "spoken",
+      "example": "不就是迟到五分钟吗，至于被开除？不至于吧。",
+      "exampleEn": "You're five minutes late and you think you'll get expelled? No way it's that serious.",
+      "meaningZh": "不会到那种程度，没那么严重",
+      "usageNote": "Very common in casual speech to tone down someone's worry or exaggeration; friendly, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-tui-tang-gu",
+      "term": "打退堂鼓",
+      "pinyin": "dǎ tuìtáng gǔ",
+      "meaningEn": "to back out; to chicken out",
+      "register": "spoken",
+      "example": "报名以后他天天练，一次都没打退堂鼓。",
+      "exampleEn": "After signing up he practiced every day and never once backed out.",
+      "meaningZh": "中途退缩，不干了",
+      "usageNote": "Common idiom for quitting before or during something you committed to; neutral, often used in the negative like 没打退堂鼓.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-gen-jin",
+      "term": "一根筋",
+      "pinyin": "yì gēn jīn",
+      "meaningEn": "one-track mind; stubborn and unable to think flexibly",
+      "register": "spoken",
+      "example": "劝了他半天他还是要去，这人真是根筋，认准的事九头牛都拉不回来。",
+      "exampleEn": "I talked to him forever and he still went — the guy has such a one-track mind, nothing can change it once he decides.",
+      "meaningZh": "想法死板，不会拐弯",
+      "usageNote": "Playfully critical, describing someone who thinks in a straight line and won't consider other angles; casual, mildly teasing.",
+      "level": 6
+    },
+    {
+      "id": "expr:hui-lai-shi",
+      "term": "会来事",
+      "pinyin": "huì lái shì",
+      "meaningEn": "good at reading the room and handling people smoothly",
+      "register": "spoken",
+      "example": "新来的实习生特别会来事，第一天就把全办公室的人都哄高兴了。",
+      "exampleEn": "The new intern is great at reading people — he charmed the whole office on day one.",
+      "meaningZh": "会察言观色，办事圆滑周到",
+      "usageNote": "Usually a compliment with a hint of 'this person is socially savvy,' sometimes slightly envious; casual.",
+      "level": 6
+    },
+    {
+      "id": "expr:lian-pi-bao",
+      "term": "脸皮薄",
+      "pinyin": "liǎnpí báo",
+      "meaningEn": "thin-skinned; easily embarrassed, afraid to ask or refuse",
+      "register": "spoken",
+      "example": "他脸皮薄，不好意思跟房东提降房租的事。",
+      "exampleEn": "He's too shy to bring up lowering the rent with his landlord.",
+      "meaningZh": "容易不好意思，拉不下脸",
+      "usageNote": "Gentle teasing, describes someone too shy to speak up or ask for things; not offensive.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-xin-yan-li",
+      "term": "打心眼里",
+      "pinyin": "dǎ xīnyǎn li",
+      "meaningEn": "from the bottom of one's heart; genuinely",
+      "register": "spoken",
+      "example": "她打心眼里佩服那位老师，毕业十年还每年去看他。",
+      "exampleEn": "She genuinely admires that teacher and still visits him every year, ten years after graduating.",
+      "meaningZh": "发自内心地，真心地",
+      "usageNote": "Warm, sincere flavor; used to emphasize that a feeling is genuine, not fake.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:si-xia-li",
+    "expr:shuo-bu-zhun"
+  ],
+  "mission": {
+    "question": "小雨搞了这么大一个局，你觉得她打心眼里是喜欢老王，还是就为了涨粉搞剧情？要是你，你会劝老王答应出镜吗？",
+    "questionEn": "Do you think Xiaoyu genuinely likes Laowang, or is this all just content for followers? Would you tell Laowang to agree to be on camera?",
+    "mustUse": [
+      "expr:da-xin-yan-li",
+      "expr:bu-zhi-yu"
+    ],
+    "starter": "我觉得小雨打心眼里……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-06T00:13:51.271Z",
+  "focus": {
+    "words": [
+      "招手",
+      "签约",
+      "回顾",
+      "土豆",
+      "蔬菜",
+      "指标",
+      "相声",
+      "深度",
+      "情节"
+    ],
+    "grammar": [
+      "g5-dao-weizhi",
+      "g5-yidan"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9035714285714286,
+    "challengeShare": 0.10873440285204991,
+    "coverageByLevel": {
+      "1": 0.5857142857142857,
+      "2": 0.7178571428571429,
+      "3": 0.7857142857142857,
+      "4": 0.8375,
+      "5": 0.9035714285714286,
+      "6": 0.9196428571428571,
+      "7": 0.9732142857142857
+    },
+    "aboveLevel": [
+      "趁",
+      "表白",
+      "帖子",
+      "灿烂",
+      "瞎",
+      "凑",
+      "粉丝",
+      "奖品",
+      "粉",
+      "钓鱼",
+      "嘛",
+      "勾",
+      "运营",
+      "思路",
+      "再说",
+      "啦",
+      "哦",
+      "包袱",
+      "虚",
+      "一头",
+      "主角",
+      "看得见",
+      "点心",
+      "爱面子",
+      "出风头",
+      "放过",
+      "临",
+      "一行",
+      "删",
+      "就算",
+      "盯",
+      "说实话"
+    ],
+    "gradedAt": "2026-12-06T00:13:51.282Z"
+  }
+}

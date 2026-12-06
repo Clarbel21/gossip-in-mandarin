@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-018",
+  "seriesId": "uni-01",
+  "episode": 18,
+  "level": 5,
+  "title": "老王你倒是开口啊",
+  "teaser": "小雨当众要老王给个准话，全食堂的人都等着看他怎么摊牌。",
+  "teaserEn": "Xiaoyu demands an answer from Laowang in public — and the whole cafeteria is watching.",
+  "previously": "上集大刘说出送外卖的原因，小雨约三人今晚见面，还当着大家的面问老王：你到底想对我说什么？",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，她怎么把咱们约到食堂中央来了？这儿可是全校人最多的地方。",
+      "en": "Guys, why did she pick the dead center of the cafeteria? This is the most crowded spot on campus.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "嘿，人家挑这儿，就是想让全校看看你今天怎么交代。",
+      "en": "Ha, she picked this spot so the whole school can watch you explain yourself.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "完了完了，我腿都软了，紧张得不得了。",
+      "en": "I'm done for, my legs are shaking — I'm incredibly nervous.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。除非你想清楚要说什么，不然千万别硬着头皮上去。",
+      "en": "Don't panic. Unless you know exactly what you want to say, don't force yourself up there.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "你不会又想打退堂鼓吧？都走到门口了。",
+      "en": "You're not thinking of backing out again, are you? We're already at the door.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-tui-tang-gu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "没有！我这人死心眼儿，答应了就一定到。",
+      "en": "No way! I'm stubborn like that — if I promised, I'll show up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:si-xin-yanr"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "那就在心里把话过一遍，尽可能说得自然点。",
+      "en": "Then run through your lines in your head, and try to say them as naturally as possible.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "行吧，跟你们坦白，表白墙上那个戴眼镜的男生……就是我。",
+      "en": "Fine, I'll come clean — the guy with glasses on the confession wall… is me.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "不会吧，憋了半个月才承认？",
+      "en": "No way, you sat on it for half a month before admitting it?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "我打心眼里喜欢她。",
+      "en": "I like her from the bottom of my heart.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-xin-yan-li"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，你脸皮薄，也别过度解读，她没回消息不等于不喜欢你。",
+      "en": "Let's be reasonable — you're shy, but don't over-read it; her not replying doesn't mean she dislikes you.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lian-pi-bao"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，人家可能也在纠结呢，你光在这儿干着急有什么用。",
+      "en": "Exactly, she's probably torn too — what good is you just fretting here?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，她现在正处在'他是真心还是演戏'的纠结里。",
+      "en": "I think she's stuck wondering whether he's sincere or just putting on an act.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "换我我也懵，谁让你每天清晨绕远路帮她占座。",
+      "en": "I'd be confused too — you do get up at dawn and take the long way to save her a seat.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "换句话说，人家不是想报答你什么，是想弄清楚你的心意。",
+      "en": "In other words, she's not trying to repay you — she wants to know how you really feel.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:huan-ju-hua-shuo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "哎那啥，她来了，抱着箱子直奔咱们！",
+      "en": "Uh, that thing — she's here, coming straight at us with that box!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，你们听见没？她刚才亲口说的，当初开账号就是想涨粉……",
+      "en": "Whoa, did you guys hear that? She just said it herself — she opened the account at first just to get followers…",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "结果她当众摊牌了：后来是真动心的，可她分不清你是真是假。",
+      "en": "So she's laying her cards on the table: she really fell for you later, but couldn't tell if you were genuine.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊。第一，人家后来动了真心，不算三心二意。",
+      "en": "Let's be reasonable. One: her feelings turned real later — that's not being half-hearted.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:san-xin-er-yi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "第二，老王，你耳根子软，别被人一句话又说得动摇了。",
+      "en": "Two, Laowang, you're easily swayed — don't let one comment shake you again.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:er-gen-zi-ruan"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "第三，你俩各退半步，给对方一个台阶，也给自己一个台阶。",
+      "en": "Three: you both take half a step back — give each other a way out, and yourselves one too.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "婷婷一较真起来，一二三谁也拦不住。",
+      "en": "Once Tingting gets serious, nobody can stop her one-two-three breakdown.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "不过小雨说了，除非你当众说句真心话，不然帖子就删，彻底没戏。",
+      "en": "But Xiaoyu said: unless you say something sincere in public, she deletes the post and it's totally over.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "都到这份儿上了，你还想往哪儿溜啊？",
+      "en": "It's come to this — where exactly do you think you're sneaking off to?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "那个……你书包上挂的那只兔子，是新买的吗？",
+      "en": "Um… that rabbit hanging on your backpack — is it new?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "akai",
+      "text": "哈？兔子？我耳朵出问题了，你再说一遍？",
+      "en": "Huh? Rabbit? Did I hear that right — say it again?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我刚才到底说了什么玩意儿啊！",
+      "en": "What on earth did I just say?!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "你们说，他这情况是当场补救再表白一次，还是先躲几天？换成是你，你怎么办？",
+      "en": "So what do you think — should he fix it on the spot and confess again, or hide for a few days? If it were you, what would you do?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:si-xin-yanr",
+      "term": "死心眼儿",
+      "pinyin": "sǐ xīn yǎnr",
+      "meaningEn": "stubborn; unable to bend or adapt; one-track mind",
+      "register": "spoken",
+      "example": "他就是死心眼儿，非要在那家公司等offer，别的都不投。",
+      "exampleEn": "He's so one-track-minded — he insists on waiting for that one company's offer and won't apply anywhere else.",
+      "meaningZh": "固执、不灵活，认准一件事就不变",
+      "usageNote": "Often teasing but can be mildly critical. Commonly used for someone who sticks to one plan no matter what.",
+      "level": 6
+    },
+    {
+      "id": "expr:er-gen-zi-ruan",
+      "term": "耳根子软",
+      "pinyin": "ěr gēn zi ruǎn",
+      "meaningEn": "easily influenced by what others say; weak-willed",
+      "register": "spoken",
+      "example": "我妈耳根子软，邻居说啥保健品好，她就买啥。",
+      "exampleEn": "My mom is easily swayed — whatever supplement the neighbors praise, she buys it.",
+      "meaningZh": "容易听信别人的话，立场不坚定",
+      "usageNote": "Describes someone who changes their mind as soon as someone whispers in their ear. Slightly critical but usually said with affection.",
+      "level": 6
+    },
+    {
+      "id": "expr:san-xin-er-yi",
+      "term": "三心二意",
+      "pinyin": "sān xīn èr yì",
+      "meaningEn": "half-hearted; indecisive; of two minds",
+      "register": "spoken",
+      "example": "健身卡办了三家，你这么三心二意，哪家的钱都白花。",
+      "exampleEn": "You signed up at three gyms — being this indecisive, all that money is wasted.",
+      "meaningZh": "主意不定，不专心，同时对几个选择摇摆",
+      "usageNote": "Common idiom for someone who can't commit to one thing, in work or relationships. Neutral-critical tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:huan-ju-hua-shuo",
+      "term": "换句话说",
+      "pinyin": "huàn jù huà shuō",
+      "meaningEn": "in other words; to put it another way",
+      "register": "neutral",
+      "example": "他说忙，换句话说，就是不想来。",
+      "exampleEn": "He says he's busy — in other words, he just doesn't want to come.",
+      "meaningZh": "用另一种说法把意思再讲一遍",
+      "usageNote": "A neutral connector used in both casual chat and more formal talk, when you restate something more clearly.",
+      "level": 5
+    },
+    {
+      "id": "expr:tan-pai",
+      "term": "摊牌",
+      "pinyin": "tān pái",
+      "meaningEn": "to lay one's cards on the table; to show one's true intentions",
+      "register": "spoken",
+      "example": "谈了三年了他还不提结婚，我打算这周末跟他摊牌。",
+      "exampleEn": "We've dated three years and he still won't mention marriage — this weekend I'm laying my cards on the table.",
+      "meaningZh": "把真实想法或底细公开说出来",
+      "usageNote": "Used when someone finally reveals their real position or feelings after hiding them. Neutral, slightly dramatic.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-zhen",
+      "term": "较真",
+      "pinyin": "jiào zhēn",
+      "meaningEn": "to take things too seriously; to insist on getting every detail right",
+      "register": "spoken",
+      "example": "不就是多找了两块钱嘛，你也太较真了。",
+      "exampleEn": "It's just two extra yuan in change — you're taking it way too seriously.",
+      "meaningZh": "认真到钻细节、不肯含糊",
+      "usageNote": "Usually teasing or mildly critical, for someone who won't let small things slide. Not impolite.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-tui-tang-gu",
+    "expr:lian-pi-bao",
+    "expr:da-xin-yan-li"
+  ],
+  "mission": {
+    "question": "老王当众开口结果说岔了，你觉得他应该马上补救再表白一次，还是先回家躲几天再说？你会给他出什么主意？",
+    "questionEn": "Laowang fumbled his big public moment. Should he try again right away, or hide for a few days first? What would you advise him?",
+    "mustUse": [
+      "expr:tan-pai"
+    ],
+    "starter": "要是我是老王，我就……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-06T00:17:22.324Z",
+  "focus": {
+    "words": [
+      "过度",
+      "尽可能",
+      "处在",
+      "报答",
+      "中央",
+      "兔子",
+      "清晨"
+    ],
+    "grammar": [
+      "g5-degree-comp2",
+      "g5-chufei-fouze"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9116161616161617,
+    "challengeShare": 0.08838383838383838,
+    "coverageByLevel": {
+      "1": 0.5984848484848485,
+      "2": 0.7323232323232324,
+      "3": 0.7954545454545454,
+      "4": 0.8484848484848485,
+      "5": 0.9116161616161617,
+      "6": 0.9191919191919192,
+      "7": 0.9823232323232324
+    },
+    "aboveLevel": [
+      "嘿",
+      "坦白",
+      "表白",
+      "憋",
+      "解读",
+      "就是说",
+      "真心",
+      "演戏",
+      "心意",
+      "哎",
+      "直奔",
+      "账号",
+      "粉",
+      "当众",
+      "清",
+      "不算",
+      "拦",
+      "帖子",
+      "删",
+      "溜",
+      "再说",
+      "玩意儿",
+      "补救",
+      "换成"
+    ],
+    "gradedAt": "2026-12-06T00:17:22.330Z"
+  }
+}

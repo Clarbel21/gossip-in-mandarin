@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-018",
+  "seriesId": "flat-01",
+  "episode": 18,
+  "level": 5,
+  "title": "林姐是阿豪的姐？",
+  "teaser": "送茶叶的林姐居然认识阿豪，还摸了猫——这一家人的关系可不简单哈。",
+  "teaserEn": "Lin-jie, the tea-bearing mystery woman, turns out to know A-Hao—and even petted the cat. This family's connections run deep.",
+  "previously": "上集小周的猫被张叔抓个正着，神秘的林姐警告说",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "躲门后别出声……她跟阿豪那熟络劲儿，不能不让人起疑。",
+      "en": "Hide behind the door and don't make a sound... the way she and A-Hao were so chummy, we can't help being suspicious.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我要打喷嚏了……阿嚏！完了完了，她是不是听见了？",
+      "en": "Um... I'm about to sneeze... Achoo! Great, did she hear that?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "你俩别挤在门缝那儿了，人已经进来了，坐沙发上了哈。",
+      "en": "You two, stop crowding the door crack—she's already in, sitting on the sofa.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "阿豪管她叫姐……他们是一家人？难怪她一进门就直奔我们家来。",
+      "en": "A-Hao called her 'jie'... they're family? No wonder she came straight to our place.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "她一直在夸这房子户型一流，还说他们全家正琢磨着在深圳买房呢。",
+      "en": "She keeps praising this apartment's top-notch layout, saying their whole family is thinking about buying a place in Shenzhen.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我说真的，她连客厅的宽度都拿手量了一遍，跟验收似的。",
+      "en": "I'm telling you, she even measured the living room's width with her hands, like she was inspecting it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "她还跟刘阿姨套近乎呢，一个劲儿夸人家语音发得亲切，你说图啥？",
+      "en": "And she's been schmoozing Auntie Liu too, complimenting how warm her voice messages are. What's she after?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，她是想让刘阿姨到时候给她开后门，先买这套。",
+      "en": "I think she wants Auntie Liu to pull strings for her and buy this place first.",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kai-hou-men"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "等等……阿豪一周来五天，水电费一次没交过……他哪儿是谈恋爱，他是来踩点的！",
+      "en": "Wait... A-Hao comes five days a week, never pays utilities... he's not dating me—he's casing the place!",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！这人脸皮厚得能挡子弹，白吃白住还替全家看房！",
+      "en": "I knew it! The guy's so thick-skinned bullets would bounce off—freeloading while apartment-hunting for his whole family!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lian-pi-hou"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "物价这么贵，他倒是住得心安理得哈，没别的意思，我就是气。",
+      "en": "With prices this high, he still lives here without a shred of guilt—no offense meant, I'm just angry.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我现在就出去，当面戳穿他们，这事儿不能惯着！",
+      "en": "I'm going out there right now to expose them to their faces. We can't let this slide!",
+      "tone": "hook",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "你先坐下！真闹翻了咱们仨住哪儿？他们再装傻，咱们点到为止就行。",
+      "en": "Sit down first! If we blow up, where do the three of us live? If they keep playing dumb, we just drop hints and stop there.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dian-dao-wei-zhi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "可是晴姐……猫的事他们已经知道了，咱们装不知道也是白忙一场。",
+      "en": "But Qing-jie... they already know about the cat, so pretending we don't know is a wasted effort.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bai-mang-yi-chang"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "对，都摊到桌面上了还演什么？我听不下去了，再听对我耳朵有害。",
+      "en": "Right, it's all on the table—why keep acting? I can't take it anymore; any more of this is bad for my ears.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "嘘——林姐在跟他们透个底呢，说房子依法过户到她爸名下，租约未必恢复……",
+      "en": "Shh—Lin-jie is giving them the inside scoop: once the place legally transfers to her dad's name, the lease might not be reinstated...",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "好家伙，话都说到这份儿上了！那我们岂不是得卷铺盖？",
+      "en": "Unbelievable, she's saying it to our faces! So we'd basically have to pack up and leave?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "阿豪还补了一句，说他姐可不是说大话，让我们早做打算……",
+      "en": "And A-Hao added that his sister isn't just talking big, and told us to plan ahead...",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-da-hua"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "别提了，我看悬，他估计连打车钱都想让咱出。",
+      "en": "Don't even get me started—I doubt it; he'd probably make us cover his cab fare too.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-kan-xuan"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们小声点，我得笑着送客……要是现在撕破脸，咱连找房的时间都没有。",
+      "en": "Keep it down, I have to see them off with a smile... If we burn bridges now, we won't even have time to find a new place.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "门关了？行，今晚我就跟阿豪摊牌，往前一步是质问，退一步是搬家！",
+      "en": "Door's closed? Fine, tonight I confront A-Hao—one step forward is the showdown, one step back is moving out!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "别急，要查就查到底，他们一家到底想干什么，总得弄清楚嘛。",
+      "en": "Calm down—if we dig, we dig all the way. We should at least figure out what this family is really after.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……不用拐弯抹角地查了，我刚看了晴姐手机上阿豪的资料……",
+      "en": "Um... no need to dig around indirectly—I just checked A-Hao's info on Qing-jie's phone...",
+      "tone": "curious",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:guai-wan-mo-jiao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "怎么了？他的紧急联系人不是我？那是谁？",
+      "en": "What? His emergency contact isn't me? Then who is it?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "上面写的是……林姐。",
+      "en": "It says... Lin-jie.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:lian-pi-hou",
+      "term": "脸皮厚",
+      "pinyin": "liǎn pí hòu",
+      "meaningEn": "thick-skinned; shameless",
+      "register": "spoken",
+      "example": "借了钱半年不还，还天天来我家吃饭，他脸皮也太厚了。",
+      "exampleEn": "He borrowed money half a year ago and never paid it back, yet still eats at my place daily—so thick-skinned.",
+      "meaningZh": "不顾面子、不知羞",
+      "usageNote": "Very common in daily complaints about someone shameless. Casual, mildly insulting but often said half-jokingly among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:kai-hou-men",
+      "term": "开后门",
+      "pinyin": "kāi hòu mén",
+      "meaningEn": "to use personal connections to get unfair advantage",
+      "register": "spoken",
+      "example": "这个学校名额早满了，他托人开后门才把孩子塞进去。",
+      "exampleEn": "The school's spots were full long ago; he only got his kid in by pulling strings.",
+      "meaningZh": "利用关系绕过正常程序办事",
+      "usageNote": "Refers to getting things done through connections instead of proper channels. Neutral in tone, widely understood; can be critical or matter-of-fact.",
+      "level": 5
+    },
+    {
+      "id": "expr:bai-mang-yi-chang",
+      "term": "白忙一场",
+      "pinyin": "bái máng yī chǎng",
+      "meaningEn": "all that effort for nothing",
+      "register": "spoken",
+      "example": "排了三小时队，到我这儿票刚好卖完，真是白忙一场。",
+      "exampleEn": "I queued for three hours and the tickets sold out right before me—what a waste of effort.",
+      "meaningZh": "辛苦忙碌却没有结果",
+      "usageNote": "Said with a sigh of frustration when effort turns out useless. Common and neutral.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-da-hua",
+      "term": "说大话",
+      "pinyin": "shuō dà huà",
+      "meaningEn": "to talk big; to boast",
+      "register": "spoken",
+      "example": "他说一周能减十斤，我看就是说大话。",
+      "exampleEn": "He says he can lose ten jin in a week—sounds like big talk to me.",
+      "meaningZh": "吹牛，说做不到的话",
+      "usageNote": "Casual criticism of someone bragging. Mildly negative, very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:dian-dao-wei-zhi",
+      "term": "点到为止",
+      "pinyin": "diǎn dào wéi zhǐ",
+      "meaningEn": "to stop at just a hint; touch on it lightly and let it go",
+      "register": "neutral",
+      "example": "他其实听懂了你的暗示，你点到为止就行，别再说了。",
+      "exampleEn": "He actually got your hint—just leave it at that and don't say more.",
+      "meaningZh": "话说到位就停，不深说、不挑明",
+      "usageNote": "Often used for tactful communication—making your point without going too far or embarrassing anyone.",
+      "level": 6
+    },
+    {
+      "id": "expr:guai-wan-mo-jiao",
+      "term": "拐弯抹角",
+      "pinyin": "guǎi wān mò jiǎo",
+      "meaningEn": "to beat around the bush",
+      "register": "spoken",
+      "example": "有话就直说，别跟我拐弯抹角的。",
+      "exampleEn": "If you have something to say, say it—don't beat around the bush with me.",
+      "meaningZh": "说话绕圈子，不直接说",
+      "usageNote": "Very common, slightly negative—used when someone wishes the other person would just be direct.",
+      "level": 6
+    },
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu gè dǐ",
+      "meaningEn": "to reveal the inside story; let someone in on the real situation",
+      "register": "spoken",
+      "example": "我先给你透个底：这次调薪名单里没有咱们部门。",
+      "exampleEn": "Let me give you the inside scoop first: our department isn't on this round's raise list.",
+      "meaningZh": "把底细或实情透露一点",
+      "usageNote": "Used when someone half-officially hints at what's really going on, often before it becomes public.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tao-jin-hu",
+    "expr:wo-kan-xuan"
+  ],
+  "mission": {
+    "question": "要是你是阿晴，今晚就跟阿豪把话挑明，还是先拐弯抹角查清楚他们一家的底细？我看悬的是——不摊牌，我们是不是白忙一场？",
+    "questionEn": "If you were A-qing, would you confront A-Hao tonight, or quietly dig into what his family is really up to first?",
+    "mustUse": [
+      "expr:guai-wan-mo-jiao",
+      "expr:bai-mang-yi-chang"
+    ],
+    "starter": "要我说，现在就……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-06T00:16:00.252Z",
+  "focus": {
+    "words": [
+      "一流",
+      "依法",
+      "恢复",
+      "不能不",
+      "物价",
+      "宽度",
+      "有害"
+    ],
+    "grammar": [
+      "g5-fuzhi",
+      "g5-yaoshi-fouze"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8855140186915887,
+    "challengeShare": 0.12149532710280374,
+    "coverageByLevel": {
+      "1": 0.6121495327102804,
+      "2": 0.7336448598130841,
+      "3": 0.7967289719626168,
+      "4": 0.8341121495327103,
+      "5": 0.8855140186915887,
+      "6": 0.8948598130841121,
+      "7": 0.9509345794392523
+    },
+    "aboveLevel": [
+      "打喷嚏",
+      "缝",
+      "一家人",
+      "难怪",
+      "直奔",
+      "夸",
+      "琢磨",
+      "说真的",
+      "拿手",
+      "验收",
+      "一个劲儿",
+      "踩",
+      "嘛",
+      "心安理得",
+      "当面",
+      "戳",
+      "惯",
+      "不知",
+      "摊",
+      "好家伙",
+      "铺",
+      "可不是",
+      "别提了",
+      "撕",
+      "质问"
+    ],
+    "gradedAt": "2026-12-06T00:16:00.261Z"
+  }
+}

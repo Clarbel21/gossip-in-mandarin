@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-017",
+  "seriesId": "flat-01",
+  "episode": 17,
+  "level": 5,
+  "title": "茶叶与压价",
+  "teaser": "林姐拎着茶叶进门，开口就要我们帮忙给房子'降降价'——这便宜能捡吗？",
+  "teaserEn": "Sister Lin shows up with tea gifts and a shady favor to ask. Do we take the deal?",
+  "previously": "上集小周的猫被张叔抓个正着，神秘的林姐警告说'我爸手里有你们房东的东西'，结尾她竟拎着两盒茶叶站在了门口。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "先前还只是发语音，今天人直接堵门口了，茶叶都备好了。",
+      "en": "Last time it was just voice messages, today she's blocking our door—tea gifts all ready.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不我们装作没人在家，从后门逃跑？",
+      "en": "Um... maybe we pretend no one's home and escape out the back?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？躲一次躲得了一辈子吗？开门！",
+      "en": "Is that even a question? You can hide once, not forever. Open the door!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她说猫的事儿就不提了哈，张叔都跟她解释过了，还是熟人呢。",
+      "en": "She says forget the cat thing—Uncle Zhang already explained, and we're all acquaintances.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "进门三分钟就套近乎，还夸我嗓门有穿透力，这正常吗？",
+      "en": "Three minutes in and she's already schmoozing, even complimenting my loud voice. Is that normal?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "她主要是夸房子采光好、地段好，话锋一转就到我头上来了哈。",
+      "en": "She mostly praised the apartment's light and location, then turned the conversation to me.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "然后她跟我透个底：她爸想买下这套房子。",
+      "en": "Then she let slip her real plan: her dad wants to buy this apartment.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "等等，这房子可是刘阿姨的资产，她凭什么买？",
+      "en": "Wait, this place is Liu Ayi's property—what right does she have to buy it?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "所以她想让我们中介带人来看房的时候，帮着说说房子的坏话嘛。",
+      "en": "So she wants us to badmouth the apartment when the agent brings people over.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "说坏话，让价格打个折扣，然后她爸低价捡走？",
+      "en": "Badmouth it so the price gets knocked down, and her dad picks it up cheap?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "开玩笑吧你？人家房东住得好好的，你们让我拆台？",
+      "en": "You've got to be kidding, right? The landlady's living just fine—you want me to stab her in the back?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-wan-xiao-ba-ni"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "她说会给我们租金优惠哈，听着是能捡便宜，可我总觉得哪儿不对劲嘛。",
+      "en": "She offered a rent discount. Sounds like a bargain, but something feels off.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-pian-yi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "答应也不是，拒绝也不是，我们夹在中间真难受啊。",
+      "en": "Saying yes isn't right, saying no isn't either—stuck in the middle is the worst.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "难受什么？我当场就摇头拒绝了，这事儿不能惯着。",
+      "en": "What's to agonize over? I shook my head and refused on the spot. Can't indulge this.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "大雨你别太冲了哈，人家好歹送了两盒茶叶，多少给点面子嘛。",
+      "en": "Dayu, don't be too harsh—she did bring tea, at least save her some face.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "面子？两盒茶叶就想买我们的良心？这茶也太便宜了吧。",
+      "en": "Face? Two boxes of tea to buy our conscience? That's insulting—tea that cheap.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "林姐看我们都不接话，自己找了个台阶下，说'你们再想想'就走了。",
+      "en": "Seeing us all silent, Lin gave herself a graceful out—'think it over'—and left.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "走之前还丢下那句：我爸手里可有你房东的东西。你们听听。",
+      "en": "And before leaving she dropped that line: 'My dad's got something on your landlady.' Hear that?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我看她那笑，心眼儿多得很，深着呢。",
+      "en": "The way she smiles—I can tell she's really scheming, hard to read at all.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-yanr-duo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "帮她们家压价？我看悬。刘阿姨那边迟早得知道。",
+      "en": "Help her family drive the price down? I don't see it working. Liu Ayi will find out sooner or later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wo-kan-xuan"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "说到刘阿姨……我又忍不住点开那个半夜喂猫的视频了。",
+      "en": "Speaking of Liu Ayi... I couldn't help opening that midnight cat-feeding video again.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "看一遍脸色差一遍，你们都别管我，我就随口一说。",
+      "en": "I look worse with each viewing—leave me alone, I'm just saying.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "阿晴，先别急着下结论，光看视频瞎猜没用，把原始视频留好才是正经。",
+      "en": "Aqing, don't jump to conclusions—just rewatching and guessing won't help; keeping the original video is what matters.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "对，万一以后要掰扯清楚，原始文件最说明问题。",
+      "en": "Right, if we ever need to sort this out, the original file proves the most.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "等一下——我把画面放大，角落里从楼道走出来个人……你们看出是谁了吗？",
+      "en": "Wait—I zoomed in on the corner, someone's walking out of the stairwell... can you see who it is?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她熟练地跟阿豪打招呼，还伸手摸了摸猫……这不是林姐吗？！",
+      "en": "She greets Ahao like an old friend and pets the cat... isn't that Lin?!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "他上周明明跟我说……说出差了……那我这些天算什么哈？",
+      "en": "But last week he told me... he was on a business trip... so what have I been all this time?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "买房子、喂猫、套话全是一家人？阿晴，这事儿你想不想查到底？",
+      "en": "Buying the apartment, feeding cats, pumping for info—all one family? Aqing, do you want to get to the bottom of this?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tao-jin-hu",
+      "term": "套近乎",
+      "pinyin": "tào jìn hū",
+      "meaningEn": "to schmooze; to buddy up to someone (often with an agenda)",
+      "register": "spoken",
+      "example": "他突然请我喝奶茶，八成是想跟我套近乎，好让我帮他值班。",
+      "exampleEn": "He suddenly bought me bubble tea—probably trying to buddy up so I'd cover his shift.",
+      "meaningZh": "主动跟不熟的人拉关系，往往别有目的",
+      "usageNote": "Informal, slightly negative—implies the friendliness isn't genuine. Often used with 跟…套近乎.",
+      "level": 6
+    },
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu ge dǐ",
+      "meaningEn": "to reveal the inside story; to give the lowdown",
+      "register": "spoken",
+      "example": "跟你透个底吧，这批货其实公司马上要停产了。",
+      "exampleEn": "Let me give you the lowdown: the company is about to stop making this product.",
+      "meaningZh": "把原本不想说的真实情况透露出来",
+      "usageNote": "Neutral to friendly; used when someone decides to share the real picture. Common pattern: 跟你透个底.",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-pian-yi",
+      "term": "捡便宜",
+      "pinyin": "jiǎn pián yi",
+      "meaningEn": "to snag a bargain; to take advantage of a good deal",
+      "register": "spoken",
+      "example": "双十一天谁都在捡便宜，我也不例外，囤了半年的纸巾。",
+      "exampleEn": "On Singles' Day everyone's grabbing deals—me too, I stocked up on half a year's worth of tissues.",
+      "meaningZh": "以很低的代价得到好处",
+      "usageNote": "Everyday expression, usually neutral or playful; can sound slightly opportunistic depending on tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:kai-wan-xiao-ba-ni",
+      "term": "开玩笑吧你",
+      "pinyin": "kāi wán xiào ba nǐ",
+      "meaningEn": "You've got to be kidding me!",
+      "register": "slang",
+      "example": "让我一周不喝咖啡？开玩笑吧你！",
+      "exampleEn": "No coffee for a whole week? You've got to be kidding me!",
+      "meaningZh": "表示难以相信或不能接受，带反驳语气",
+      "usageNote": "Very colloquial pushback among friends. Tone can be playful or genuinely annoyed depending on delivery.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:xin-yanr-duo",
+    "expr:wo-kan-xuan"
+  ],
+  "mission": {
+    "question": "要是你是室友，你会帮林姐压价捡这个便宜，还是转头把这事透给刘阿姨？说说你站哪边，为什么。",
+    "questionEn": "If you were a roommate, would you help Lin drive the price down for a discount, or tip off the landlady? Which side are you on, and why?",
+    "mustUse": [
+      "expr:jian-pian-yi"
+    ],
+    "starter": "要我说，这便宜……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-06T00:12:46.013Z",
+  "focus": {
+    "words": [
+      "资产",
+      "逃跑",
+      "摇头",
+      "忍不住",
+      "看出",
+      "原始",
+      "先前"
+    ],
+    "grammar": [
+      "g5-ke-emph",
+      "g5-ye-bu-shi"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9183222958057395,
+    "challengeShare": 0.09691629955947137,
+    "coverageByLevel": {
+      "1": 0.6225165562913907,
+      "2": 0.7328918322295805,
+      "3": 0.7858719646799117,
+      "4": 0.8278145695364238,
+      "5": 0.9183222958057395,
+      "6": 0.9337748344370861,
+      "7": 0.9757174392935982
+    },
+    "aboveLevel": [
+      "要不",
+      "作",
+      "夸",
+      "采",
+      "地段",
+      "嘛",
+      "折扣",
+      "低价",
+      "捡",
+      "租金",
+      "惯",
+      "好歹",
+      "良心",
+      "迟早",
+      "瞎",
+      "正经",
+      "掰",
+      "扯",
+      "角落",
+      "楼道",
+      "打招呼",
+      "伸手",
+      "一家人"
+    ],
+    "gradedAt": "2026-12-06T00:12:46.021Z"
+  }
+}
