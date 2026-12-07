@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-019",
+  "seriesId": "office-01",
+  "episode": 19,
+  "level": 5,
+  "title": "别签任何东西",
+  "teaser": "名单背后另有名单，丽丽深夜发来四个字：别签任何东西。",
+  "teaserEn": "There's a list behind the list — and Lili texts four words late at night: \"Don't sign anything.\"",
+  "previously": "裁员名单流出，周姐的名字居然排第一个；丽丽的电话一直占线，王总直奔Kevin的办公室，周姐却说\"这事儿没那么简单\"。上一集结尾丽丽来了个神秘电话：名单是真的，但不是你们看到的那份。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶你们俩都在啊！丽丽昨晚十一点在公司群里发了句\"明天正常上班\"，两秒就删了！",
+      "en": "Hey, you're both here! Lili posted \"work as normal tomorrow\" in the company group at 11 last night, and deleted it two seconds later!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "半夜十一点发完就删？谁信啊。说不定就是手滑。",
+      "en": "Posting at 11pm then deleting? Who'd believe that. Maybe her finger just slipped.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shui-xin-a"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完，她还把她那条周末烧烤的动态也删了，正常手滑能滑两次？",
+      "en": "No, hear me out — she also deleted her weekend BBQ post. A normal slip deletes twice?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小朋友，这叫安抚军心。先稳住大家，说明名单马上要落地了。",
+      "en": "Kids, that's called calming everyone down. Stabilize the troops first — means the list lands very soon.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "那可不。对了，昨天我路过会议室，王总和Kevin从里面出来，谈了整整一下午。",
+      "en": "No doubt. Oh right, yesterday I passed the meeting room — Wang and Kevin walked out, they'd been talking the whole afternoon.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:na-ke-bu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "一下午？裁员会谈能谈那么久？",
+      "en": "A whole afternoon? Layoff talks take that long?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不像裁员。Kevin出来的时候说了句 value alignment，我猜是合并会谈。",
+      "en": "Doesn't look like layoffs. Kevin said \"value alignment\" on the way out — my guess is merger talks.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "合并？！跟谁合并啊？我们被收购了？完了完了，那名单算怎么回事？",
+      "en": "A merger?! Merging with who? We got acquired? This is bad — then what's with the list?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "得了吧，我还能知道细节？我就看见他们握了个手。",
+      "en": "Come on, how would I know the details? All I saw was them shaking hands.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:de-le-ba"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶对了！我今天在打印室捡到一张揉掉的便条，你们看——",
+      "en": "Oh right! I found a crumpled note in the print room today, look at this —",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "\"新团队名单优先确认，共计十五人，原市场部一人在内。\"",
+      "en": "\"New team list confirmed as priority, fifteen people in total, one from the original marketing dept included.\"",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……这上面有落款吗？没有？那你可捡到要紧的东西了。",
+      "en": "...Is there a signature on it? No? Then you've picked up something serious.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以这不是裁员名单，是留任名单。反过来说，不在十五个人里的，才是要走的。",
+      "en": "So this isn't a layoff list, it's a retention list. Flip it around — anyone NOT among the fifteen is the one leaving.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那咱们仨谁在里面？我们这不都白看了？",
+      "en": "Then which of us three is on it? Did we read all that for nothing?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "无所谓。反正我早就在看下家了，这波等于给我加速了。即使真被裁，我也当提前放长假。",
+      "en": "Doesn't matter. I've been eyeing other jobs anyway — this just speeds things up. Even if I do get cut, I'll treat it as an early long vacation.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你这心态切换得也太快了吧！那周姐呢？你到底在里面吗？名单会变吗？",
+      "en": "Wow, you switched mindsets fast! What about Zhou-jie then? Are you on the list? Will it change?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "沉住气。说归说，名单一天不官宣，一天都有变数。",
+      "en": "Keep your cool. Talk is talk — until the list is officially announced, anything can still change.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-gui-shuo"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，有人是想借这次合并递个台阶，体面离开；有人在里面，是有苦说不出。",
+      "en": "Listen to me — some people want to use this merger as a face-saving way out; some are on the inside with troubles they can't voice.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:you-ku-shuo-bu-chu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "要不……咱们凑钱请丽丽吃顿饭，套套话？",
+      "en": "How about... we chip in for a dinner with Lili and pump her for info?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "省得白忙一场。丽丽那种人，你请她吃日料她也不开口。没戏。",
+      "en": "Save yourself the wasted effort. Someone like Lili won't say a word even if you treat her to sushi. No chance.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bai-mang-yi-chang",
+        "expr:mei-xi"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "就是。这节骨眼上谁也别去打草惊蛇，尤其马上要签字画押了，都老实几天。",
+      "en": "Exactly. At a moment like this, nobody stirs the hornet's nest — especially with signatures about to happen, behave for a few days.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "好好好，那我这条信息就烂在肚子里……欸？我手机响了。",
+      "en": "Fine fine, then this info dies with me... huh? My phone's buzzing.",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "丽丽……丽丽给我发私信了，就四个字：\"别签任何东西。\"",
+      "en": "Lili... Lili just DM'd me. Four words: \"Don't sign anything.\"",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "ajie",
+      "text": "等等，签东西？我们连纸都没见过，签什么？",
+      "en": "Wait, sign what? We haven't even seen any paper — sign what exactly?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊，她头像暗了，人下线了！我还没回呢！何苦呢，发完就走……",
+      "en": "Ah, her avatar just went dark, she's offline! I didn't even reply! Why bother texting and vanishing...",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:he-ku-ne"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……这事儿，比姐想的还复杂。",
+      "en": "...This thing is more complicated than I thought.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:de-le-ba",
+      "term": "得了吧",
+      "pinyin": "dé le ba",
+      "meaningEn": "come on / give me a break",
+      "register": "spoken",
+      "example": "他说他三天学会游泳？得了吧，他连水都不敢下。",
+      "exampleEn": "He says he learned swimming in three days? Give me a break — he doesn't even dare get in the water.",
+      "meaningZh": "表示不相信或不耐烦，觉得对方说的不靠谱",
+      "usageNote": "很口语，朋友之间用，语气轻松带点调侃，不算不礼貌但对长辈慎用。",
+      "level": 5
+    },
+    {
+      "id": "expr:shui-xin-a",
+      "term": "谁信啊",
+      "pinyin": "shéi xìn a",
+      "meaningEn": "who would believe that?",
+      "register": "spoken",
+      "example": "他说自己从来不刷手机？谁信啊。",
+      "exampleEn": "He says he never scrolls his phone? Who'd believe that.",
+      "meaningZh": "表示不相信，觉得事情难以置信",
+      "usageNote": "反问语气，朋友聊天里表达怀疑，语气随意，不带恶意。",
+      "level": 5
+    },
+    {
+      "id": "expr:na-ke-bu",
+      "term": "那可不",
+      "pinyin": "nà kě bù",
+      "meaningEn": "you bet / exactly, no doubt",
+      "register": "spoken",
+      "example": "这家店排队两小时才能吃上？那可不，天天都这样。",
+      "exampleEn": "You have to queue two hours at this place? You bet — it's like that every day.",
+      "meaningZh": "表示强烈同意对方的说法",
+      "usageNote": "北方口语里很常用，表示\"当然是这样\"，语气肯定，很自然。",
+      "level": 5
+    },
+    {
+      "id": "expr:he-ku-ne",
+      "term": "何苦呢",
+      "pinyin": "hé kǔ ne",
+      "meaningEn": "why bother / what's the point",
+      "register": "spoken",
+      "example": "为了省十块钱挤一个小时地铁，何苦呢。",
+      "exampleEn": "Squeezing onto the subway for an hour to save ten yuan — why bother.",
+      "meaningZh": "觉得某件事不值得做、不值得受那份苦",
+      "usageNote": "常带点心疼或不理解的语气，劝人别为难自己，也可以感叹某事不值。",
+      "level": 6
+    },
+    {
+      "id": "expr:you-ku-shuo-bu-chu",
+      "term": "有苦说不出",
+      "pinyin": "yǒu kǔ shuō bu chū",
+      "meaningEn": "having troubles one can't voice",
+      "register": "spoken",
+      "example": "夹在老板和客户中间，他真是有苦说不出。",
+      "exampleEn": "Stuck between the boss and the client, he really has troubles he can't voice.",
+      "meaningZh": "心里委屈或有难处，但没法说出来",
+      "usageNote": "常用惯用语，形容两难或憋屈的处境，语气偏无奈。",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-mang-yi-chang",
+      "term": "白忙一场",
+      "pinyin": "bái máng yī chǎng",
+      "meaningEn": "to work hard for nothing",
+      "register": "spoken",
+      "example": "排了三个小时队，票卖完了，真是白忙一场。",
+      "exampleEn": "Queued for three hours and the tickets sold out — all that effort for nothing.",
+      "meaningZh": "忙了半天，结果什么都没得到",
+      "usageNote": "表示努力白费，语气带点惋惜或吐槽，日常很常用。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-gui-shuo",
+    "expr:mei-xi"
+  ],
+  "mission": {
+    "question": "丽丽让你\"别签任何东西\"，你会听她的先按兵不动，还是当面找她问个清楚？为什么？",
+    "questionEn": "Lili told you \"don't sign anything\" — would you lie low and trust her, or go ask her face to face? Why?",
+    "mustUse": [
+      "expr:he-ku-ne",
+      "expr:bai-mang-yi-chang"
+    ],
+    "starter": "要是我是小林，我肯定……"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-07T00:21:59.311Z",
+  "focus": {
+    "words": [
+      "在内",
+      "便条",
+      "签字",
+      "动态",
+      "合并",
+      "优先",
+      "加速",
+      "会谈",
+      "共计"
+    ],
+    "grammar": [
+      "g5-you3",
+      "g5-jishi-ye"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9115646258503401,
+    "challengeShare": 0.09977324263038549,
+    "coverageByLevel": {
+      "1": 0.5782312925170068,
+      "2": 0.7301587301587301,
+      "3": 0.8072562358276644,
+      "4": 0.8390022675736961,
+      "5": 0.9115646258503401,
+      "6": 0.927437641723356,
+      "7": 0.9705215419501134
+    },
+    "aboveLevel": [
+      "删",
+      "烧烤",
+      "安抚",
+      "落地",
+      "路过",
+      "裁员",
+      "捡",
+      "揉",
+      "团队",
+      "原",
+      "要紧",
+      "反过来",
+      "裁",
+      "长假",
+      "体面",
+      "要不",
+      "凑",
+      "料",
+      "开口",
+      "惊",
+      "押"
+    ],
+    "gradedAt": "2026-12-07T00:21:59.322Z"
+  }
+}

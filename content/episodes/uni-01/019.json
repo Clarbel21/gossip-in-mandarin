@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-019",
+  "seriesId": "uni-01",
+  "episode": 19,
+  "level": 5,
+  "title": "兔子事件后续",
+  "teaser": "老王表白现场翻车说成兔子，全校吃瓜，小雨的回信只看了一行——",
+  "teaserEn": "Lao Wang's confession flopped with one ridiculous slip of the tongue, the whole school is watching the drama, and Xiaoyu's reply gets cut off after one line—",
+  "previously": "上集大刘说出送外卖的原因，小雨约三人今晚见面，还当着大家的面问老王：你到底想对我说什么？结果老王一紧张，把表白说成了别的。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "别看我，谁都别看我。我双手捂着脸从食堂跑回来的，这辈子没这么丢人过。",
+      "en": "Don't look at me, anyone. I ran back from the cafeteria covering my face with both hands. Never been this humiliated in my life.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急……好，我收回这句话，你现在没法不急。看手机，表白墙已经炸了。",
+      "en": "Don't panic... okay, taking that back, you can't not panic now. Look at your phone—the confession wall has exploded.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "完了，全是吃瓜帖。评论区都快被点燃了，一秒钟冒出两百条。",
+      "en": "It's over, it's all gossip posts. The comment section is on fire, two hundred new comments a second.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chi-gua"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "有人说你紧张，也有人说你是故意的，靠兔子凑热闹。我都不知道该信哪条。",
+      "en": "Some say you were nervous, others say you did it on purpose to jump on the bandwagon. I don't know which to believe.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cou-re-nao"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我当时都靠近小雨了，就差最后一句摊牌的话说出口，结果嘴一滑——兔子。",
+      "en": "I was already right next to Xiaoyu, one sentence away from laying my cards on the table, and then my mouth slipped—bunny.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我越解释越乱，越乱越解释，纯属白费力气，等于把全网都教会了。",
+      "en": "The more I explained the worse it got, the worse it got the more I explained—a total waste of effort, basically taught the whole internet the story.",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bai-fei-li-qi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "哟，都在呢？笑死，食堂现场视频传疯了，老王你表白那段我看了八遍。",
+      "en": "Hey, everyone's here? LOL, the cafeteria footage is going viral—I've watched your confession part eight times.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，你能不能有点没眼力见儿？人家都这样了你还乐。",
+      "en": "Akai, can you not be so tactless? He's in pieces and you're laughing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-yan-li-jianr"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我这不是夸他嘛，说真的，他那个表情挺有意思的，特别真诚。",
+      "en": "I was complimenting him! Honestly, his expression was pretty entertaining—very sincere.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "谢了啊，夸人能不能别拐着弯损我。",
+      "en": "Thanks a lot. Can you compliment me without taking a roundabout jab at me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，你明天脸皮厚一点，再当面表白一次，这事就翻篇了。",
+      "en": "Whatever. Just be thick-skinned tomorrow, confess to her face again, and this whole thing blows over.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:lian-pi-hou"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，你这是给他挖坑。全校都看着呢，第二天凑上去，人家想装看不见都不行。",
+      "en": "Be reasonable—you're digging him a hole. The whole school is watching; if he shows up again the next day, she can't even pretend not to see him.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "那有什么关系，脸皮厚吃个够，脸皮薄吃不着，这话你没听过？",
+      "en": "What's the harm? The thick-skinned eat their fill and the thin-skinned go hungry—never heard that saying?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lian-pi-hou"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "听过，但他这人耳根子软，你可别给他出这种主意。照你说的做，明天只会更尴尬。",
+      "en": "I have. But he's easily swayed, so stop feeding him this kind of advice. Do it your way and tomorrow's only more awkward.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:er-gen-zi-ruan"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "行行行，你就是爱较真。那你倒是说说该怎么办？",
+      "en": "Fine, fine, you always insist on doing everything the 'right' way. So tell us, what should he do?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "一，这事躲是躲不掉的；二，得有人主动给台阶；三，先发个消息，把气氛缓下来。",
+      "en": "One, you can't dodge this. Two, someone has to offer an out first. Three, send a message to defuse the mood.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gei-tai-jie"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "不管怎么说，先把话聊起来，后面才有机会解释清楚。",
+      "en": "Anyway, get the conversation going first—only then is there a chance to explain things properly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "食堂那个地形我熟，今晚她八成还在三楼自习，你可以过去偶遇。",
+      "en": "I know the cafeteria layout well—she's probably still studying on the third floor tonight. You could 'run into' her.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "别听他的，偶遇？你今晚出现的风声都比消息先到。",
+      "en": "Don't listen to him. A 'coincidental' encounter? Word of you showing up would arrive before you do.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "行了行了，我听婷婷的。你们……让我安静一分钟，我打这条消息打了十分钟。",
+      "en": "Enough, enough, I'll go with Tingting's way. Give me a quiet minute—I've been typing this message for ten minutes.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "发了。发出去的瞬间我就后悔了，一个字都不敢改回来。",
+      "en": "Sent. The second it went out I regretted it, and I don't dare change a single word.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "那可不，等回信最熬人了。诶，你们说她会多久回？",
+      "en": "No doubt about it—waiting for a reply is the worst part. So, how long do you think she'll take?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:na-ke-bu"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "这种时候一分钟跟一小时一样长。你俩能不能别老盯着手机，眼睛都直了。",
+      "en": "At a time like this one minute feels like an hour. Can you two stop staring at your phones? Your eyes have glazed over.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "今天外面晴朗得吓人，宿舍里却安静得连呼吸都听得见。",
+      "en": "It's terrifyingly sunny outside today, yet the dorm is so quiet you can hear us breathing.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "有了有了！她回了她回了！",
+      "en": "It's here, it's here! She replied!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "我深吸一口气……第一行写着：我们……",
+      "en": "I take a deep breath... the first line says: 'We...'",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "然后呢？卡住了？！谁的手机都刷不出来？",
+      "en": "And then? It's frozen?! It won't load on anyone's phone?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "三个人的手机同时卡住，这不是巧合吧……下半句到底是什么？",
+      "en": "All three phones freeze at once—that's not a coincidence, right... what on earth is the rest of that sentence?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:gei-tai-jie",
+      "term": "给台阶",
+      "pinyin": "gěi táijiē",
+      "meaningEn": "to give someone a way out; to help them save face",
+      "register": "spoken",
+      "example": "他女朋友当众说他做错事了，朋友赶紧给台阶，说这不怪他。",
+      "exampleEn": "When his girlfriend criticized him in public, a friend quickly gave him an out, saying it wasn't his fault.",
+      "meaningZh": "给人一个体面下台的机会",
+      "usageNote": "When someone is embarrassed, you 'give them steps to walk down' so they can exit the situation gracefully. Warm, considerate tone; the opposite of cornering someone.",
+      "level": 6
+    },
+    {
+      "id": "expr:lian-pi-hou",
+      "term": "脸皮厚",
+      "pinyin": "liǎnpí hòu",
+      "meaningEn": "thick-skinned; shameless in a pushy way",
+      "register": "spoken",
+      "example": "他脸皮厚，面试被拒了还打电话问有没有别的岗位。",
+      "exampleEn": "He's thick-skinned—after being rejected in an interview, he still called to ask about other openings.",
+      "meaningZh": "不怕丢脸、不在乎别人怎么看",
+      "usageNote": "Usually teasing or mildly critical, but among friends it can be advice: don't be so afraid of embarrassment. Not rude between friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:bai-fei-li-qi",
+      "term": "白费力气",
+      "pinyin": "bái fèi lìqi",
+      "meaningEn": "a waste of effort; to labour in vain",
+      "register": "spoken",
+      "example": "他根本没看你的建议，你写那么长的邮件纯属白费力气。",
+      "exampleEn": "He never even read your suggestions—writing that long email was a total waste of effort.",
+      "meaningZh": "花了力气却没有任何效果",
+      "usageNote": "Said when something obviously didn't work despite effort. Neutral, slightly frustrated tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:chi-gua",
+      "term": "吃瓜",
+      "pinyin": "chī guā",
+      "meaningEn": "to watch drama as a bystander; spectating gossip",
+      "register": "slang",
+      "example": "办公室两个同事吵架，其他人都在吃瓜，假装没听见。",
+      "exampleEn": "Two coworkers were arguing and everyone else was there for the drama, pretending not to hear.",
+      "meaningZh": "围观别人的八卦或热闹",
+      "usageNote": "Very common internet slang. Saying 'I'm just here eating melon' means you're enjoying the drama without being involved. Casual, playful.",
+      "level": 5
+    },
+    {
+      "id": "expr:cou-re-nao",
+      "term": "凑热闹",
+      "pinyin": "còu rènao",
+      "meaningEn": "to join in the fun; to crowd around where something's happening",
+      "register": "spoken",
+      "example": "人家两口子吵架，你别凑热闹，赶紧回家。",
+      "exampleEn": "A couple is arguing—don't join the crowd, just head home.",
+      "meaningZh": "往人多热闹的地方挤，参与围观",
+      "usageNote": "Neutral to slightly negative. Often used to tell people not to crowd into a situation that doesn't involve them.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-yan-li-jianr",
+      "term": "没眼力见儿",
+      "pinyin": "méi yǎnlijianr",
+      "meaningEn": "tactless; unable to read the room",
+      "register": "spoken",
+      "example": "老板正发火呢，你还在这开玩笑，真没眼力见儿。",
+      "exampleEn": "The boss is furious and you're cracking jokes—seriously tone-deaf.",
+      "meaningZh": "看不出场合和别人的情绪，说话做事不合时宜",
+      "usageNote": "Colloquial northern-flavoured criticism, mildly scolding but not offensive. Used when someone misses obvious social cues.",
+      "level": 6
+    },
+    {
+      "id": "expr:na-ke-bu",
+      "term": "那可不",
+      "pinyin": "nà kěbù",
+      "meaningEn": "you bet; no doubt about it",
+      "register": "spoken",
+      "example": "——准备考试挺累的吧？——那可不，我每天只睡五个小时。",
+      "exampleEn": "\"Studying for the exam is exhausting, right?\" \"You bet—I sleep five hours a day.\"",
+      "meaningZh": "表示完全同意：那当然",
+      "usageNote": "Very common spoken agreement, stronger and more casual than '当然'. Used when you strongly confirm what someone just said.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tan-pai",
+    "expr:jiao-zhen",
+    "expr:er-gen-zi-ruan"
+  ],
+  "mission": {
+    "question": "换成是你表白翻车成那样，你会学阿凯脸皮厚第二天当面再表白一次，还是学婷婷先发消息给对方个台阶下？",
+    "questionEn": "If your confession went that badly wrong, would you follow Akai's way—thick-skinned, confess again in person the next day—or Tingting's way—send a message first and give them an out?",
+    "mustUse": [
+      "expr:lian-pi-hou",
+      "expr:gei-tai-jie"
+    ],
+    "starter": "换成是我，我觉得……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-07T00:23:38.541Z",
+  "focus": {
+    "words": [
+      "点燃",
+      "晴朗",
+      "双手",
+      "回信",
+      "靠近",
+      "地形"
+    ],
+    "grammar": [
+      "g5-time-adverbs",
+      "g5-buguan-zenyang"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9181636726546906,
+    "challengeShare": 0.08582834331337326,
+    "coverageByLevel": {
+      "1": 0.5748502994011976,
+      "2": 0.7385229540918163,
+      "3": 0.8183632734530938,
+      "4": 0.8682634730538922,
+      "5": 0.9181636726546906,
+      "6": 0.936127744510978,
+      "7": 0.9800399201596807
+    },
+    "aboveLevel": [
+      "别看",
+      "捂",
+      "丢人",
+      "表白",
+      "炸",
+      "不知",
+      "夸",
+      "嘛",
+      "说真的",
+      "拐",
+      "损",
+      "啦",
+      "当面",
+      "挖",
+      "坑",
+      "凑",
+      "不见",
+      "尴尬",
+      "气氛",
+      "缓",
+      "聊",
+      "瞬间",
+      "熬",
+      "盯",
+      "吓人",
+      "一行",
+      "巧合"
+    ],
+    "gradedAt": "2026-12-07T00:23:38.546Z"
+  }
+}

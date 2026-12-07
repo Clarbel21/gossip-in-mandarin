@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-020",
+  "seriesId": "flat-01",
+  "episode": 20,
+  "level": 5,
+  "title": "林姐说了啥",
+  "teaser": "林姐单独找阿晴谈完，回来笑得神秘——这一层窗户纸，今晚要捅破了？",
+  "teaserEn": "Lin jie pulled A Qing aside for a private talk — is tonight the night the truth comes out?",
+  "previously": "上集小周的猫被张叔抓个正着，林姐警告大家别多管闲事；小周偷看阿豪手机，发现紧急联系人竟是林姐。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "aqing",
+      "text": "林姐就请我喝了杯茶，随便聊了聊，这不就回来了嘛，你们围着我干嘛？",
+      "en": "Lin jie just bought me a cup of tea, we chatted a bit, and here I am back. Why are you all crowding around me?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "少来！你那笑跟藏了八百块钱似的，快说，林姐跟你透什么了？",
+      "en": "Oh come on! You're smiling like you hid eight hundred bucks somewhere. Come on, what did Lin jie tell you?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "没别的意思哈，我就随口一说——她就是找我聊聊天，聊聊家常。",
+      "en": "Nothing meant by it, I'm just saying — she just wanted to chat with me, you know, everyday stuff.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……越不说我们越睡不着啊，要不你就……算了。",
+      "en": "Um... the more you don't say, the less we can sleep. Maybe just... never mind.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周你别凑热闹行不行？这事儿得我来说——阿晴你今天必须交代！",
+      "en": "Xiao Zhou, stop butting in! Let me handle this — A Qing, you have to come clean today!",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:cou-re-nao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "行行行，被你们磨得没脾气了，我给你们透个底吧。",
+      "en": "Fine, fine, you've worn me down. Let me give you the inside story.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "林姐说，她和阿豪是老熟人。当年出于好意，借了他一笔钱创业。",
+      "en": "Lin jie says she and A Hao are old acquaintances. Back then, out of goodwill, she lent him money to start a business.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等，那她现在老来找阿豪，是想要回报？",
+      "en": "Wait, so now she keeps coming around because she wants something in return?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "差不多是这个意思，人家说不是你们想的那种关系。",
+      "en": "Pretty much. She said it's not the kind of relationship you all were imagining.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "我快听不下去了！借了钱，还天天来蹭吃蹭住，水电费一分不掏，这算哪门子道理？",
+      "en": "I can barely listen to this! He borrowed money AND freeloads food and lodging every day without paying a cent of utilities — what kind of logic is that?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "要我说，直接让他搬出去住宾馆，这事儿不能惯着！",
+      "en": "If you ask me, kick him out to live in a hotel. You can't let this slide!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎呀，他好歹是我男朋友，你别一开口就要轰人嘛。",
+      "en": "Hey, he's still my boyfriend. Don't start by trying to throw him out.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，阿豪可能脸皮薄，还债这种事说不出口，只能装模作样，装得跟没事人似的。",
+      "en": "I think A Hao might just be thin-skinned — he can't bring himself to mention the debt, so he just puts on an act like nothing's wrong.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lian-pi-bao",
+        "expr:zhuang-mo-zuo-yang"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "脸皮薄？他脸皮比咱们这堵墙还厚吧？你还替他说话？",
+      "en": "Thin-skinned? His skin is thicker than this wall! And you're defending him?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lian-pi-bao"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我就是提醒一句，你万一去林姐那儿碰钉子，白跑一趟，何苦呢。",
+      "en": "I'm just saying — if you go to Lin jie and hit a wall, that trip's wasted. Why bother?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:he-ku-ne",
+        "expr:peng-ding-zi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "你呀，就是察言观色惯了，谁都不得罪，累不累？",
+      "en": "You're just used to reading everyone's face and offending nobody. Isn't that exhausting?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cha-yan-guan-se"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那倒不至于累，我就是……可能是我想多了。",
+      "en": "It's not that exhausting. I just... maybe I'm overthinking it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:na-dao-bu-zhi-yu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "阿豪那创业，林姐不是说了吗？钱到底花哪儿了谁知道？发射火箭啊？",
+      "en": "About his startup — didn't Lin jie already say it? Who knows where the money actually went? Was he launching rockets?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "小声点，上次你笑太大声，张叔拿扫把敲了十分钟天花板，你舍得再挨一回？",
+      "en": "Keep it down — last time you laughed too loud, Uncle Zhang banged the ceiling with a broom for ten minutes. You want to risk that again?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "对了，刘阿姨刚在群里发语音，说卖房前将按规定重新核算水电费，一本正经的。",
+      "en": "Oh right, Aunt Liu just sent a voice message in the group — all serious, saying before the sale, utilities will be recalculated according to regulations.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "哎哟，水电费还搞改革呢？她那语音，跟单位开会似的，我跟你说，阿豪这回躲不掉了！",
+      "en": "Oh great, now utilities are getting 'reformed'? Her voice message sounds like an office meeting. I'm telling you, A Hao can't dodge this one!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "顺便说一句哈，他还问我小区游泳池怎么办卡，好像真打算长住似的。",
+      "en": "By the way, he also asked me how to get a membership for the pool downstairs — like he really plans to stay long-term.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "还有，他用我的洗手液给猫消毒，一句招呼都不打，可能是我想多了，但我不太舒服。",
+      "en": "Also, he used my hand sanitizer to clean the cat without even saying anything. Maybe I'm overthinking, but it bothered me.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "行了，我深呼吸一下——今晚阿豪回来，我当面问清楚，不再拐弯抹角了。",
+      "en": "Okay, deep breath — when A Hao comes back tonight, I'm asking him to his face. No more beating around the bush.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "这才像话！听明白了没？早该这样！",
+      "en": "Now we're talking! You got that? Should've done this ages ago!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "嘘——门铃响了，好像他提前回来了，手里还拎着东西……",
+      "en": "Shh — the doorbell. Looks like he's back early, and he's carrying something...",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "他拎着给林姐的回礼呢——刚一进门就开口了，说：正好，有件事我瞒了你们很久。",
+      "en": "He's holding a return gift for Lin jie — the second he walked in, he goes: perfect timing, there's something I've been hiding from you all for a long time.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "瞒了什么？！阿晴，这瓜必须听完再睡觉，你说是不是？",
+      "en": "Hiding WHAT?! A Qing, we have to hear this before anyone sleeps — don't you agree?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu gè dǐ",
+      "meaningEn": "to give someone the inside story; to reveal the bottom line",
+      "register": "spoken",
+      "example": "你到底去不去出差？跟我透个底呗。",
+      "exampleEn": "Are you actually going on that business trip? Give me the inside scoop.",
+      "meaningZh": "把实情或关键信息透露给别人",
+      "usageNote": "Used when someone finally reveals hidden info after others ask. Casual, friendly tone, no rudeness.",
+      "level": 6
+    },
+    {
+      "id": "expr:he-ku-ne",
+      "term": "何苦呢",
+      "pinyin": "hé kǔ ne",
+      "meaningEn": "why go to all that trouble?; what's the point?",
+      "register": "spoken",
+      "example": "明知道他不会回消息，你还发几十条，何苦呢。",
+      "exampleEn": "You know he won't reply — why send him dozens of messages?",
+      "meaningZh": "表示不值得做某事，劝人别折腾",
+      "usageNote": "A rhetorical sigh used to talk someone out of unnecessary effort or suffering. Mild, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:na-dao-bu-zhi-yu",
+      "term": "那倒不至于",
+      "pinyin": "nà dào bú zhìyú",
+      "meaningEn": "it doesn't go that far; that's a bit much",
+      "register": "spoken",
+      "example": "说他懒可以，说他坏，那倒不至于。",
+      "exampleEn": "Calling him lazy, fine — but saying he's a bad person? That's going too far.",
+      "meaningZh": "否认对方说得夸张或过头的判断",
+      "usageNote": "Used to push back on an exaggerated claim. Neutral, softens disagreement.",
+      "level": 6
+    },
+    {
+      "id": "expr:peng-ding-zi",
+      "term": "碰钉子",
+      "pinyin": "pèng dīngzi",
+      "meaningEn": "to get rejected; to hit a wall",
+      "register": "spoken",
+      "example": "我去问经理加薪，结果碰了一鼻子钉子。",
+      "exampleEn": "I asked the manager for a raise and got shot down completely.",
+      "meaningZh": "遭到拒绝或冷遇",
+      "usageNote": "Common when talking about asking favors or negotiating. Neutral, slightly self-deprecating.",
+      "level": 6
+    },
+    {
+      "id": "expr:lian-pi-bao",
+      "term": "脸皮薄",
+      "pinyin": "liǎnpí báo",
+      "meaningEn": "thin-skinned; easily embarrassed to ask or refuse",
+      "register": "spoken",
+      "example": "他脸皮薄，不好意思跟朋友借钱。",
+      "exampleEn": "He's too embarrassed to borrow money from friends.",
+      "meaningZh": "不好意思开口、拒绝或求人",
+      "usageNote": "Everyday way to explain why someone won't speak up. Not insulting if said sympathetically.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:cha-yan-guan-se",
+    "expr:zhuang-mo-zuo-yang",
+    "expr:cou-re-nao"
+  ],
+  "mission": {
+    "question": "你觉得阿晴今晚该当面把话说破，还是先装不知道、暗中观察？换你，你会怎么办？",
+    "questionEn": "Should A Qing confront A Hao face-to-face tonight, or play dumb and watch first? What would you do?",
+    "mustUse": [
+      "expr:he-ku-ne",
+      "expr:na-dao-bu-zhi-yu"
+    ],
+    "starter": "我觉得吧，阿晴要是当面问……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-07T00:24:45.769Z",
+  "focus": {
+    "words": [
+      "游泳池",
+      "舍得",
+      "出于",
+      "回报",
+      "改革",
+      "宾馆",
+      "发射",
+      "消毒"
+    ],
+    "grammar": [
+      "g5-jiang-prep"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8852140077821011,
+    "challengeShare": 0.11478599221789883,
+    "coverageByLevel": {
+      "1": 0.6284046692607004,
+      "2": 0.754863813229572,
+      "3": 0.8132295719844358,
+      "4": 0.8501945525291829,
+      "5": 0.8852140077821011,
+      "6": 0.9221789883268483,
+      "7": 0.9727626459143969
+    },
+    "aboveLevel": [
+      "聊",
+      "嘛",
+      "藏",
+      "家常",
+      "要不",
+      "算了",
+      "磨",
+      "好意",
+      "蹭",
+      "掏",
+      "惯",
+      "哎呀",
+      "好歹",
+      "开口",
+      "轰",
+      "债",
+      "趟",
+      "得罪",
+      "谁知道",
+      "火箭",
+      "挨",
+      "核",
+      "正经",
+      "哎",
+      "顺便",
+      "小区",
+      "当面",
+      "不再",
+      "拐弯",
+      "抹",
+      "门铃",
+      "拎",
+      "瞒"
+    ],
+    "gradedAt": "2026-12-07T00:24:45.778Z"
+  }
+}

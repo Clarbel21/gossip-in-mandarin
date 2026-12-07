@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-019",
+  "seriesId": "flat-01",
+  "episode": 19,
+  "level": 5,
+  "title": "林姐找上门了",
+  "teaser": "阿豪的紧急联系人竟是林姐，大家还没理出头绪，林姐本人就来敲门了。",
+  "teaserEn": "Aha's emergency contact turns out to be Sister Lin—and before anyone can figure it out, Lin herself knocks on the door.",
+  "previously": "上集小周的猫被张叔抓个正着，神秘的林姐警告大家别多管闲事；小周偷看阿豪手机，发现紧急联系人写的竟是林姐。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都起来都起来！我跟你说个大事儿，阿豪手机里那个紧急联系人，写的是林姐。",
+      "en": "Everyone up! Big news. The emergency contact in Aha's phone is Sister Lin.",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "大早上就嚷嚷，你怎么翻他手机了？你这是……",
+      "en": "Shouting first thing in the morning—why were you going through his phone? That's…",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "不是我翻的！号码是昨晚顺手记下来的，你自己看，这事儿能对劲吗？",
+      "en": "I didn't go through it! I just jotted the number down last night. Look at it yourself—is that normal?",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "林姐是我公司以前的客户，帮过我不少忙。你们想多了哈，真没什么。",
+      "en": "Sister Lin was a client at my old company. She's helped me a lot. You're overthinking it, really nothing.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "没什么？那紧急联系人怎么不写你爸妈，写一个外人？这还用问？",
+      "en": "Nothing? Then why isn't the emergency contact your parents instead of some outsider? Do you even need to ask?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "可能是图方便嘛。我回忆了一下，我俩从来没单独见过面，每次都有别人在。",
+      "en": "Probably just for convenience. I've thought back—we've never met one-on-one, there were always other people around.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "你这是自己给自己找台阶呢，还是真不知道啊？",
+      "en": "Are you making an excuse to save face, or do you actually not know?",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhao-tai-jie"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我干吗找台阶？没别的意思哈，你们别一惊一乍的。",
+      "en": "Why would I need to save face? No offense, but you're both overreacting.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhao-tai-jie"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……有件事我犹豫半天了，要不要说……",
+      "en": "Um… there's something I've been hesitating about, should I say it…",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "说！都什么时候了还吞吞吐吐。",
+      "en": "Say it! Now's not the time to hem and haw.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "昨晚我猫跳上桌子偷吃火腿，爪子碰了鼠标，屏幕正好弹出阿豪和林姐的聊天窗口。",
+      "en": "Last night my cat jumped on the desk eating ham, its paw hit the mouse, and Aha's chat window with Sister Lin popped up.",
+      "tone": "setup",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "然后呢？聊的啥？",
+      "en": "And then? What were they chatting about?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "转账记录，好几笔，金额都不小……可能是我想多了。",
+      "en": "Transfer records, several of them, pretty big amounts… maybe I'm imagining things.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "转账？该不会阿豪就是个骗子吧？拿你当幌子，跟林姐那边搞钱？",
+      "en": "Transfers? Could Aha actually be a con artist—using you as cover while he works money with Lin?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "大雨，你吃醋也吃错对象了吧，阿豪是我男朋友，不是你的。",
+      "en": "Dayu, you're being jealous about the wrong thing—Aha's my boyfriend, not yours.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chi-cu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我吃醋？我是替你着急！你自己心里也不免犯嘀咕吧，别装模作样了。",
+      "en": "Jealous? I'm worried for you! You must have your own doubts too—stop putting on an act.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chi-cu",
+        "expr:zhuang-mo-zuo-yang"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "谁装了？就算我脸皮厚，也没厚到这种地步好吗。",
+      "en": "Putting on an act? Even with a thick skin like mine, I'm not THAT thick, okay?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lian-pi-hou"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，阿豪特别会察言观色，林姐又老启发他怎么哄你开心，俩人配合得挺顺的。",
+      "en": "I think Aha's really good at reading people, and Lin keeps giving him ideas on how to please you—they work together smoothly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:cha-yan-guan-se"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "可能是我想多了，但这俩人打心眼里就是一伙的。",
+      "en": "Maybe I'm overthinking it, but those two are on the same team deep down.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:da-xin-yan-li"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！小周你缺乏社会经验，看人倒准。",
+      "en": "I knew it! Xiaozhou, you lack real-world experience, but your read on people is spot-on.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "所以咱们别白忙一场，得让她自己看清楚。点到为止，听明白了没？",
+      "en": "So we shouldn't waste our effort—she needs to see it herself. Just hint at it and stop there. Got it?",
+      "tone": "setup",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bai-mang-yi-chang",
+        "expr:dian-dao-wei-zhi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "好啊，你们俩背着我凑热闹，还商量上战术了？",
+      "en": "Oh great, you two are ganging up behind my back and planning tactics now?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:cou-re-nao"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……算了，其实我也没想捅破，你们别打架就行……",
+      "en": "Or… never mind, I didn't really want to blow things open, just don't you two start fighting…",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "打架？我们仨加起来也不够林姐一个人打的……",
+      "en": "Fighting? The three of us together couldn't take on Lin…",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "等等，门铃响了，谁这时候来啊？",
+      "en": "Wait, the doorbell—who could that be at this hour?",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我猫先躲一下……完了，是林姐，手里还拎着水果。",
+      "en": "Hide the cat first… oh no, it's Lin, and she's holding fruit.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "她一句“阿晴，我有话跟你单独谈”——这算哪出啊？",
+      "en": "She goes, \"Aqing, I have something to discuss with you alone\"—what is this about?",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "单独谈……你说阿晴是该当面问清楚，还是先装不知道？",
+      "en": "Alone… do you think Aqing should ask her straight out, or pretend she knows nothing?",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhao-tai-jie",
+      "term": "找台阶",
+      "pinyin": "zhǎo táijiē",
+      "meaningEn": "to look for a way out to save face",
+      "register": "spoken",
+      "example": "他迟到还怪地铁故障，其实就是给自己找台阶。",
+      "exampleEn": "He blamed a subway breakdown for being late—he's really just looking for a way to save face.",
+      "meaningZh": "给自己找借口下台，避免尴尬",
+      "usageNote": "多用于说别人在尴尬或理亏时找借口，语气可以调侃也可以带点不满。",
+      "level": 6
+    },
+    {
+      "id": "expr:chi-cu",
+      "term": "吃醋",
+      "pinyin": "chī cù",
+      "meaningEn": "to be jealous (usually in romance)",
+      "register": "spoken",
+      "example": "看到女朋友和别的男生聊天，他有点吃醋了。",
+      "exampleEn": "Seeing his girlfriend chatting with another guy, he got a bit jealous.",
+      "meaningZh": "因感情产生嫉妒心理",
+      "usageNote": "非常常用的口语词，语气一般轻松，也常用来开玩笑。",
+      "level": 5
+    },
+    {
+      "id": "expr:zhuang-mo-zuo-yang",
+      "term": "装模作样",
+      "pinyin": "zhuāng mú zuò yàng",
+      "meaningEn": "to put on an act; to pretend",
+      "register": "spoken",
+      "example": "他明明会做饭，非要装模作样翻菜谱，太可笑了。",
+      "exampleEn": "He clearly knows how to cook but pretends to flip through recipes—it's hilarious.",
+      "meaningZh": "故意做出某种样子，装样子",
+      "usageNote": "带批评意味，说对方不真诚、故意表演，朋友之间用不算太冲。",
+      "level": 6
+    },
+    {
+      "id": "expr:cha-yan-guan-se",
+      "term": "察言观色",
+      "pinyin": "chá yán guān sè",
+      "meaningEn": "to read someone's words and expressions carefully",
+      "register": "neutral",
+      "example": "他特别会察言观色，领导一皱眉他就不提加班了。",
+      "exampleEn": "He's great at reading the room—as soon as the boss frowns, he drops the overtime talk.",
+      "meaningZh": "观察别人的话和脸色来猜心思",
+      "usageNote": "常带点精明、会来事儿的意味，可用于夸也可用于暗讽。",
+      "level": 6
+    },
+    {
+      "id": "expr:da-xin-yan-li",
+      "term": "打心眼里",
+      "pinyin": "dǎ xīn yǎn lǐ",
+      "meaningEn": "from the bottom of one's heart; truly",
+      "register": "spoken",
+      "example": "我打心眼里佩服她，一个人带孩子还把工作做得那么好。",
+      "exampleEn": "I admire her from the bottom of my heart—raising a kid alone while doing such great work.",
+      "meaningZh": "发自内心地",
+      "usageNote": "加强语气用，表示不是表面上的，而是真心如此，语气真诚。",
+      "level": 5
+    },
+    {
+      "id": "expr:cou-re-nao",
+      "term": "凑热闹",
+      "pinyin": "còu rènao",
+      "meaningEn": "to join in the fun; to butt in on something",
+      "register": "spoken",
+      "example": "人家两口子吵架，你别去凑热闹。",
+      "exampleEn": "A couple is arguing—don't go sticking your nose in.",
+      "meaningZh": "参与别人的事情图个热闹",
+      "usageNote": "语气轻松，有时带点批评，说别人不该掺和也硬掺和。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:lian-pi-hou",
+    "expr:bai-mang-yi-chang",
+    "expr:dian-dao-wei-zhi"
+  ],
+  "mission": {
+    "question": "林姐主动上门要跟阿晴单独谈，你觉得阿晴应该当面把话说开，还是先装作不知道，自己悄悄查清楚？你会站哪边？",
+    "questionEn": "Sister Lin came to talk to Aqing alone. Should Aqing confront her face to face, or pretend she knows nothing and quietly investigate first? Which side are you on?",
+    "mustUse": [
+      "expr:chi-cu",
+      "expr:zhao-tai-jie"
+    ],
+    "starter": "我觉得吧，阿晴要是当面问，林姐肯定会……",
+    "partnerRole": "xiaozhou"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-07T00:21:09.695Z",
+  "focus": {
+    "words": [
+      "启发",
+      "不免",
+      "回忆",
+      "骗子",
+      "缺乏",
+      "鼠标",
+      "火腿",
+      "打架"
+    ],
+    "grammar": [
+      "g5-complex1",
+      "g5-yin-er"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.8870967741935484,
+    "challengeShare": 0.11290322580645161,
+    "coverageByLevel": {
+      "1": 0.619815668202765,
+      "2": 0.7465437788018433,
+      "3": 0.8064516129032258,
+      "4": 0.8410138248847926,
+      "5": 0.8870967741935484,
+      "6": 0.9262672811059908,
+      "7": 0.9585253456221198
+    },
+    "aboveLevel": [
+      "嚷",
+      "顺手",
+      "嘛",
+      "不知",
+      "惊",
+      "吞",
+      "爪子",
+      "屏幕",
+      "聊",
+      "窗口",
+      "账",
+      "金额",
+      "犯",
+      "就算",
+      "地步",
+      "哄",
+      "顺",
+      "背着",
+      "战术",
+      "要不",
+      "算了",
+      "捅",
+      "门铃",
+      "拎",
+      "当面"
+    ],
+    "gradedAt": "2026-12-07T00:21:09.705Z"
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-020",
+  "seriesId": "office-01",
+  "episode": 20,
+  "level": 5,
+  "title": "真的名单在小美那",
+  "teaser": "小美居然在替Kevin整理真正的裁员名单，你们看到的那份是假的！",
+  "teaserEn": "Xiaomei is secretly compiling the REAL layoff list for Kevin — the one everyone saw is fake!",
+  "previously": "裁员名单流出，周姐的名字排第一；丽丽昨晚打电话说：名单是真的，但不是你们看到的那份。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "都进来都进来，把门关上。我跟你说，我昨晚仔细琢磨丽丽那句话，琢磨到三点。",
+      "en": "Come in, come in, close the door. I'm telling you, I was up till 3 a.m. carefully chewing over Lili's words.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "哪句？",
+      "en": "Which words?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "“名单是真的，但不是你们看到的那份”——这叫话里有话啊！那真的那份在哪儿？",
+      "en": "\"The list is real, but it's not the one you saw\" — there's a hidden meaning there! So where's the real one?",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-li-you-hua"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "丽丽平时说话滴水不漏，这次突然透底？谁信啊。",
+      "en": "Lili never leaks anything, and suddenly she's giving you the inside story? Who'd believe that?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shui-xin-a"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完。不是那份，就说明还有另一份，我有十足的把握！",
+      "en": "No, hear me out. If it's not that one, then there must be another one. I'm a hundred percent sure!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，先别嚷嚷。这么讲吧，丽丽那句话摆明了，真名单确实存在。",
+      "en": "You two, calm down. Let me put it this way: Lili's words made it clear the real list does exist.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhe-me-jiang-ba"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "等会儿，你怎么知道？",
+      "en": "Wait, how do you know?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "昨天我去问丽丽，刚开口就被碰了个钉子。她就一句“周姐，有些事你别问”。",
+      "en": "Yesterday I went to ask Lili, and got shot down the moment I opened my mouth. All she said was \"Zhou jie, some things you shouldn't ask about.\"",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊？然后呢然后呢？",
+      "en": "What? Then what, then what?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我想给她个台阶，说那我少问两句，结果人家根本不接这台阶，直接走了。",
+      "en": "I tried to give her an out, saying I'd ask less — but she wouldn't take it and just walked off.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "呵，HR都这样。问上三天，人家拐弯抹角，半个字都不给你。",
+      "en": "Typical HR. You can pry for three days and they'll dodge around without giving you half a word.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不过我倒是撞见一个东西。昨晚十一点，我去取快递，路过Kevin办公室……",
+      "en": "But I did stumble onto something. Last night at eleven, going to pick up a package, I passed Kevin's office...",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "然后呢？！你快说啊！",
+      "en": "And?! Hurry up and say it!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "小美还在里面。屏幕上开着个表格，她一行一行在删名字。工作日加班到十一点，删名单，你品，你细品。",
+      "en": "Xiaomei was still in there. A spreadsheet on the screen, deleting names one row at a time. Working late on a weekday, deleting names — think about it, really think.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，她背地里在替Kevin整理真名单？！",
+      "en": "Oh no, she's secretly compiling the real list for Kevin behind everyone's backs?!",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bei-di-li"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。这事儿没那么简单。一个实习生能碰到名单，说明她来头不小。",
+      "en": "Listen to me. This isn't that simple. An intern with access to the list means she's not just any intern.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以Kevin开会当着大家的面说漂亮话，好稳住人心，背地里让小美干脏活。逻辑闭环。",
+      "en": "So Kevin says pretty things to everyone's face to keep morale up, while quietly having Xiaomei do the dirty work. Case closed.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-di-li"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可小美平时老帮咱们留饭……她何苦呢？是真心帮坏人，还是有苦说不出？",
+      "en": "But Xiaomei always saves food for us... why would she bother? Is she truly helping the bad guy, or does she have troubles she can't voice?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:he-ku-ne",
+        "expr:you-ku-shuo-bu-chu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "要不我明天直接去问她？",
+      "en": "Should I just go ask her directly tomorrow?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别吧。你去也是白碰钉子，人家凭什么跟你交代？",
+      "en": "Don't. You'd just hit a wall — why would she explain anything to you?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:peng-ding-zi"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "先别打草惊蛇。这么讲吧，名单一天不落定，谁都不敢动。得等王总跟他老板把条件谈成交，才有定论。",
+      "en": "Don't startle the snake yet. Let me put it this way: until the list is finalized, nobody dares move. We have to wait for the boss and his boss to close the deal on the terms.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhe-me-jiang-ba"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行行行，那我不拐弯抹角，开门见山问她得了——",
+      "en": "Fine, fine, then I won't beat around the bush, I'll just ask her straight up—",
+      "tone": "teasing",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:kai-men-jian-shan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊——没、没说什么！说你咖啡好喝！",
+      "en": "Uh — nothing, nothing! That your coffee smells great!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……这事儿，比姐想的还复杂。",
+      "en": "...This is even more complicated than I thought.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 1000
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:hua-li-you-hua",
+      "term": "话里有话",
+      "pinyin": "huà lǐ yǒu huà",
+      "meaningEn": "there's a hidden meaning in what someone says",
+      "register": "spoken",
+      "example": "他嘴上说无所谓，我觉得话里有话。",
+      "exampleEn": "He says he doesn't care, but I think there's more to it.",
+      "meaningZh": "话里暗含着别的意思",
+      "usageNote": "Used when someone suspects a speaker means more than they literally said. Neutral, common in gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:peng-ding-zi",
+      "term": "碰钉子",
+      "pinyin": "pèng dīngzi",
+      "meaningEn": "to get rejected; to hit a wall",
+      "register": "spoken",
+      "example": "我想借他的笔记，结果碰了个钉子。",
+      "exampleEn": "I wanted to borrow his notes but got flatly turned down.",
+      "meaningZh": "遭到拒绝或冷遇",
+      "usageNote": "Very common everyday phrase for being rebuffed. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-me-jiang-ba",
+      "term": "这么讲吧",
+      "pinyin": "zhème jiǎng ba",
+      "meaningEn": "let me put it this way",
+      "register": "spoken",
+      "example": "这么讲吧，这钱要不回来就当交学费了。",
+      "exampleEn": "Let me put it this way: if the money can't come back, consider it tuition.",
+      "meaningZh": "用来重新或更直接地解释一件事",
+      "usageNote": "A discourse marker to rephrase something more plainly. Casual and neutral.",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-di-li",
+      "term": "背地里",
+      "pinyin": "bèidìlǐ",
+      "meaningEn": "behind one's back; secretly",
+      "register": "spoken",
+      "example": "他背地里跟老板说了什么，我们都不清楚。",
+      "exampleEn": "What he told the boss behind our backs, none of us know.",
+      "meaningZh": "私下、别人不知道的时候",
+      "usageNote": "Neutral but often implies something done away from others' eyes; slightly negative in gossip contexts.",
+      "level": 5
+    },
+    {
+      "id": "expr:he-ku-ne",
+      "term": "何苦呢",
+      "pinyin": "hé kǔ ne",
+      "meaningEn": "why bother? what's the point?",
+      "register": "spoken",
+      "example": "为了这点小事吵半天，何苦呢？",
+      "exampleEn": "Arguing half a day over such a small thing — what's the point?",
+      "meaningZh": "不值得这样做，何必呢",
+      "usageNote": "Rhetorical question expressing that something isn't worth it. Sympathetic or puzzled tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:kai-men-jian-shan",
+      "term": "开门见山",
+      "pinyin": "kāimén jiàn shān",
+      "meaningEn": "to get straight to the point",
+      "register": "spoken",
+      "example": "时间不多，我就开门见山说了。",
+      "exampleEn": "We're short on time, so I'll get straight to the point.",
+      "meaningZh": "说话直接，不绕弯子",
+      "usageNote": "Very common idiom for being direct. Positive or neutral.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shui-xin-a",
+    "expr:you-ku-shuo-bu-chu"
+  ],
+  "mission": {
+    "question": "如果你发现小美在背地里帮Kevin整理裁员名单，你会直接开门见山去问她，还是装作不知道、继续观察？",
+    "questionEn": "If you found out Xiaomei was secretly compiling the layoff list for Kevin, would you ask her straight up, or pretend you don't know and keep watching?",
+    "mustUse": [
+      "expr:kai-men-jian-shan",
+      "expr:bei-di-li"
+    ],
+    "starter": "要是我的话，我可能会……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-07T00:25:33.221Z",
+  "focus": {
+    "words": [
+      "工作日",
+      "成交",
+      "仔细",
+      "十足"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.915068493150685,
+    "challengeShare": 0.09041095890410959,
+    "coverageByLevel": {
+      "1": 0.6082191780821918,
+      "2": 0.7698630136986301,
+      "3": 0.8246575342465754,
+      "4": 0.8684931506849315,
+      "5": 0.915068493150685,
+      "6": 0.9342465753424658,
+      "7": 0.9835616438356164
+    },
+    "aboveLevel": [
+      "琢磨",
+      "滴",
+      "另",
+      "嚷",
+      "开口",
+      "钉子",
+      "呵",
+      "拐弯",
+      "抹",
+      "路过",
+      "屏幕",
+      "一行",
+      "删",
+      "当着",
+      "闭",
+      "真心",
+      "要不",
+      "惊",
+      "定论"
+    ],
+    "gradedAt": "2026-12-07T00:25:33.230Z"
+  }
+}
