@@ -150,9 +150,13 @@ export function usePlayer(episode: EpisodeV2) {
       // stall watchdog: Chromium can freeze a long utterance without firing
       // onend/onerror at all. Estimate: ~700ms per char, scaled by rate,
       // with a generous floor.
+      // While the user has paused on purpose the line is not stalled:
+      // re-arm instead of cancelling/skipping (otherwise a long pause would
+      // silently walk through the episode).
       const estMs = Math.max(15000, (line.text.length * 700) / rate + 8000)
-      lineTimer.current = setTimeout(() => {
+      const onStall = () => {
         if (token.cancelled || mySession !== session.current) return
+        if (pausedRef.current) { lineTimer.current = setTimeout(onStall, estMs); return }
         settle()
         window.speechSynthesis.cancel()
         if (attempt + 1 < MAX_ATTEMPTS) {
@@ -160,7 +164,8 @@ export function usePlayer(episode: EpisodeV2) {
         } else {
           advance(0)
         }
-      }, estMs)
+      }
+      lineTimer.current = setTimeout(onStall, estMs)
 
       // Chrome ignores speak() called in the same tick as cancel()
       setTimeout(() => {
