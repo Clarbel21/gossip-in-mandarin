@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-020",
+  "seriesId": "uni-01",
+  "episode": 20,
+  "level": 5,
+  "title": "下半句来了",
+  "teaser": "表白墙的下半句终于刷出来了，可内容让老王当场石化——真正的发帖人另有其人？",
+  "teaserEn": "The second half of the confession wall post finally loads — but what it says leaves Laowang frozen. The real poster is someone else?",
+  "previously": "上集大刘说出送外卖的原因，小雨约三人见面，还当众问老王想说什么。老王紧张说错话，表白墙炸了，三个人的手机同时卡住，下半句一直刷不出来。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "来了来了，网络恢复了！都别说话，让我一个人静静……我不敢看。",
+      "en": "It's loading, the network's back! Nobody talk, let me have a moment... I don't dare look.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "你不敢看我敢，我念啊——『我们仨，都只是替人传话的。』",
+      "en": "If you don't dare, I do. I'll read it out — 'The three of us were just passing on a message.'",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "后来呢？下半句呢？你倒是念完啊！",
+      "en": "And then? What's the rest? Finish the sentence already!",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hou-lai-ne"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "『那个帖子，不是小雨发的。』……服了，吊了我们一天，就这句？",
+      "en": "'That post wasn't posted by Xiaoyu.'... Unbelievable. They kept us hanging all day for just this?",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:fu-le"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "完了完了，替人传话，说的不就是我昨天在食堂说的那些话吗？全校都看到了！",
+      "en": "It's over! Passing on a message — that's got to be about what I said in the cafeteria yesterday. The whole school saw it!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。帖子从头到尾没提你名字，你想多了。",
+      "en": "Hold on. The post never mentioned your name from start to finish. You're overthinking it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-xiang-duo-le"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "那可不，全班就我昨天社死，不说我还能说谁？",
+      "en": "Well obviously, I'm the only one who died of embarrassment yesterday. Who else would they be talking about?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:na-ke-bu"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，重点不是你。你看，小雨刚发消息了。",
+      "en": "Let's be reasonable, the point isn't you. Look — Xiaoyu just messaged us.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "她说，表白墙那个号是她室友老借她手机频繁登录发的。她自己也在找发帖的人！",
+      "en": "She says the confession wall account was her roommate who kept borrowing her phone to log in. She's looking for the poster too!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "也就是说，有人在背后替别人发帖，还把自己搞得神神秘秘，纯属自找麻烦。",
+      "en": "So someone posted on behalf of others behind the scenes and made it all mysterious — they've only created trouble for themselves.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zi-zhao-ma-fan"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，让我用我独特的思维分析一下：发帖人没点名，算是给面子。",
+      "en": "Whatever. Let me analyze with my unique way of thinking: the poster never named names — that was sparing your face.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gei-mian-zi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "诶，这个我还挺感动的……",
+      "en": "Hey, that actually kind of touches me...",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "先别感动，现在又写得这么含糊，我猜就是不敢承认的人在说大话。",
+      "en": "Don't be touched yet. Writing so vaguely now — I bet it's someone who doesn't dare own up, just talking big.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-da-hua"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "说大话？他要是敢当面说，我……我肯定也好好回应！",
+      "en": "Talking big? If they dared say it to my face, I... I'd definitely respond properly!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-da-hua"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，排除一下。第一条：时常在表白墙底下评论的；第二条：认识我们仨的。符合的全校没几个人。",
+      "en": "Hold on, let's narrow it down. One: someone who often comments under confession wall posts. Two: someone who knows all three of us. Very few people in school fit both.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，范围小到伸手就能抓到。",
+      "en": "So the circle is small enough to catch with one hand.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我翻了一下午评论，最早那条匿名的账号名是——『大刘跑腿01』。",
+      "en": "I scrolled the comments all afternoon. The earliest anonymous account name is — 'Daliu Errands 01.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "等会儿，那不就是大刘送外卖接单用的小号？",
+      "en": "Wait, isn't that Daliu's alt account for taking delivery orders?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "真的假的？我白费力气刷了半天墙，发帖人居然就在我们组里！",
+      "en": "No way! I wasted all that effort refreshing the wall, and the poster was in our own group!",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhen-de-jia-de",
+        "expr:bai-fei-li-qi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，他天天不回作业消息，发帖倒是挺勤快。",
+      "en": "Hilarious. He never replies to homework messages, but posting he does diligently.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "我现在就私聊他，看他怎么解释。",
+      "en": "I'm messaging him right now. Let's see how he explains.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "发出去没有？你看头像旁边——『对方正在输入……』",
+      "en": "Did it send? Look next to the profile picture — 'the other person is typing...'",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "都屏住呼吸，他到底要说什么？",
+      "en": "Everyone hold your breath. What is he going to say?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "要是你收到这种消息，你敢不敢直接承认是你发的？评论区告诉我！",
+      "en": "If you got a message like this, would you dare admit it was you? Tell me in the comments!",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:hou-lai-ne",
+      "term": "后来呢",
+      "pinyin": "hòulái ne",
+      "meaningEn": "and then? / what happened next?",
+      "register": "spoken",
+      "example": "你说你昨天面试了？后来呢后来呢！",
+      "exampleEn": "You said you had an interview yesterday? And then? What happened?!",
+      "meaningZh": "追问后面的情节",
+      "usageNote": "听故事时催对方继续讲的口头说法，语气随意，不带批评。",
+      "level": 5
+    },
+    {
+      "id": "expr:zhen-de-jia-de",
+      "term": "真的假的",
+      "pinyin": "zhēn de jiǎ de",
+      "meaningEn": "really? no way!",
+      "register": "spoken",
+      "example": "他说他下周去北京工作了？真的假的？",
+      "exampleEn": "He said he's moving to Beijing for work next week? Really?",
+      "meaningZh": "表示惊讶、不太相信",
+      "usageNote": "听到意外消息时的口头反应，很常用，语气轻松，不算不礼貌。",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-xiang-duo-le",
+      "term": "你想多了",
+      "pinyin": "nǐ xiǎng duō le",
+      "meaningEn": "you're overthinking it",
+      "register": "spoken",
+      "example": "她只是没看到消息，你想多了。",
+      "exampleEn": "She just didn't see the message. You're overthinking it.",
+      "meaningZh": "对方把事情想得太严重、太复杂",
+      "usageNote": "劝别人别多心，语气偏直接，熟人之间说没问题。",
+      "level": 5
+    },
+    {
+      "id": "expr:gei-mian-zi",
+      "term": "给面子",
+      "pinyin": "gěi miànzi",
+      "meaningEn": "to spare someone's face; to show respect",
+      "register": "spoken",
+      "example": "大家没当场指出他的错误，算是给他面子了。",
+      "exampleEn": "Nobody pointed out his mistake on the spot — that was them sparing his face.",
+      "meaningZh": "照顾别人的自尊或体面",
+      "usageNote": "指照顾别人自尊、不让人难堪，日常常用，中性偏正面。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-da-hua",
+      "term": "说大话",
+      "pinyin": "shuō dàhuà",
+      "meaningEn": "to talk big; to brag",
+      "register": "spoken",
+      "example": "他刚说一个月背完五千个词，我看是说大话。",
+      "exampleEn": "He just said he'd memorize five thousand words in a month — I think he's talking big.",
+      "meaningZh": "说做不到的大话、吹牛",
+      "usageNote": "批评别人吹牛、承诺做不到的事，语气略带不满但不粗鲁。",
+      "level": 5
+    },
+    {
+      "id": "expr:zi-zhao-ma-fan",
+      "term": "自找麻烦",
+      "pinyin": "zì zhǎo máfan",
+      "meaningEn": "to ask for trouble; to create problems for oneself",
+      "register": "spoken",
+      "example": "明知道他会多想，你还发那条消息，真是自找麻烦。",
+      "exampleEn": "You knew he'd overthink it, and you still sent that message. You were just asking for trouble.",
+      "meaningZh": "本来没事，自己把事情搞复杂",
+      "usageNote": "说别人把简单事情搞复杂、惹上不必要的麻烦，带点责备但不严重。",
+      "level": 5
+    },
+    {
+      "id": "expr:fu-le",
+      "term": "服了",
+      "pinyin": "fú le",
+      "meaningEn": "I'm speechless; I give up (exasperated)",
+      "register": "slang",
+      "example": "他迟到两个小时还怪路上人多，我真服了。",
+      "exampleEn": "He was two hours late and still blamed the crowds. I'm honestly speechless.",
+      "meaningZh": "对某事又好气又好笑，表示无语",
+      "usageNote": "口语里表示无奈、无语，可以带点好笑的语气，朋友之间很常用。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bai-fei-li-qi",
+    "expr:na-ke-bu"
+  ],
+  "mission": {
+    "question": "你觉得发帖的人真的是大刘吗？还是有人借他的号给老王留面子？要是你，你敢直接承认吗？",
+    "questionEn": "Do you think Daliu is really the one who posted it, or is someone using his account to spare Laowang's face? Would you dare admit it yourself?",
+    "mustUse": [
+      "expr:gei-mian-zi",
+      "expr:zhen-de-jia-de"
+    ],
+    "starter": "我觉得发帖的人就是想给老王留面子，因为……",
+    "partnerRole": "laowang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-08T06:10:02.884Z",
+  "focus": {
+    "words": [
+      "时常",
+      "频繁",
+      "思维"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9086021505376344,
+    "challengeShare": 0.0913978494623656,
+    "coverageByLevel": {
+      "1": 0.5510752688172043,
+      "2": 0.6989247311827957,
+      "3": 0.8064516129032258,
+      "4": 0.8575268817204301,
+      "5": 0.9086021505376344,
+      "6": 0.9247311827956989,
+      "7": 0.956989247311828
+    },
+    "aboveLevel": [
+      "帖子",
+      "吊",
+      "从头",
+      "表白",
+      "也就是说",
+      "啦",
+      "算是",
+      "含糊",
+      "当面",
+      "回应",
+      "就是说",
+      "伸手",
+      "匿名",
+      "账号",
+      "勤快",
+      "聊"
+    ],
+    "gradedAt": "2026-12-08T06:10:02.891Z"
+  }
+}

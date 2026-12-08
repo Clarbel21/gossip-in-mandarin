@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-022",
+  "seriesId": "flat-01",
+  "episode": 22,
+  "level": 5,
+  "title": "刘阿姨发语音了",
+  "teaser": "刘阿姨终于开口：房租要涨，涨幅不小，阿豪却说……他有办法砍价？",
+  "teaserEn": "Aunt Liu finally speaks: rent is going up—a lot. And A'Hao claims he can haggle it down?",
+  "previously": "上集小周的猫被张叔抓个正着，小周还发现阿豪的紧急联系人竟是林姐；大家围着阿豪摊牌的消息正热闹，刘阿姨突然在群里发了条语音。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "别吵别吵，语音开了，都把耳朵竖起来听。",
+      "en": "Quiet, quiet—I've got the voice message playing. Ears open, everyone.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "四十多秒？刘阿姨发个消息跟写论文似的。",
+      "en": "Forty-something seconds? When Aunt Liu sends a message it's like she's writing a thesis.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她说……整个小区的租金好像都要调，然后什么房源、行情，说了半天……",
+      "en": "She says… the rents in the whole complex might be going up, then something about listings, the market… she goes on forever…",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "重点呢？到底想说什么？",
+      "en": "What's the point? What is she actually trying to say?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "……最后一句，'下个季度房租可能要调整一下'。",
+      "en": "…Last line: 'The rent might get adjusted a bit next quarter.'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "aqing",
+      "text": "真的假的？调整一下，那我猜这个'一下'肯定不小。",
+      "en": "Seriously? 'Adjusted a bit'—my guess is that 'a bit' isn't going to be small.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhen-de-jia-de"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "涨百分之十五！这幅度比我们预期的多一倍！这事儿不能惯着。",
+      "en": "Fifteen percent! That's double what we expected. We can't let this slide.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "早知道当初就该签两年合同，我提过吧？我说过吧？",
+      "en": "If I'd known, we should've signed a two-year contract. Didn't I bring it up? I did, right?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zao-zhi-dao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说哈，刘阿姨最近跟中介小哥走得挺近的嘛，上周我还看见他们在楼下聊。",
+      "en": "Just saying casually, but Aunt Liu's been pretty close with the agent lately—I saw them chatting downstairs last week.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……中介这几天确实老带人来看房，看的还就是咱们这栋。",
+      "en": "Um…the agent really has been showing people around these past few days—and it's our building they're looking at.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "合着这是提前给新房客看房，我们还没搬走呢？",
+      "en": "So she's giving tours for new tenants before we've even moved out?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等、等一下，群里阿豪刚发了条消息……他说他认识人，能帮忙砍价，把涨幅压下来。",
+      "en": "Wait, wait—A'Hao just posted in the group… he says he knows someone who can help haggle the rent down.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:kan-jia"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "昨天被我们追问的时候跟躲猫猫似的缩屋里，今天倒主动了？这变脸也太快了吧，我服了。",
+      "en": "Yesterday when we pressed him he scurried into his room like we were playing hide-and-seek, and today he's volunteering? Talk about a quick change of face—I'm speechless.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fu-le"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "时机挑得真好嘛，房租一涨，他立刻就成了有用的人。你们懂的。",
+      "en": "Great timing, right? Rent goes up and suddenly he's the useful one. You know what I mean.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "……不过说真的，他要真认识刘阿姨那边的人，砍价也不是没可能。",
+      "en": "…But honestly, if he really knows someone on Aunt Liu's side, haggling isn't impossible.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:kan-jia"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "没别的意思哈，他这时候献殷勤，是不是想拿砍价抵他该买单的那份水电费呀？",
+      "en": "No offense meant, but him being so helpful right now—is he planning to trade the haggling for the utility bills he should be footing?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-jia",
+        "expr:mai-dan"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "哎，阿晴今天总算有点眼力见儿了！我念叨了一晚上，你一句就点透了。",
+      "en": "Hey, A-Qing finally shows some sense today! I went on about it all night and you nailed it in one sentence.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，他的人脉说不定真靠谱呢……可能是我想多了，但林姐那事儿他还没解释清楚呢。",
+      "en": "I mean, his connections might actually be solid… maybe I'm overthinking, but he still hasn't explained the Lin-jie thing.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "刘阿姨你们还不了解？耳根子软，中介一忽悠她就信，跟她讲道理没用。",
+      "en": "You don't know Aunt Liu? She's easily swayed—the agent sweet-talks her once and she believes it. Reasoning with her is useless.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:er-gen-zi-ruan"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "对了对了，还有个事……张叔那边，猫的事万一这时候暴露，我们正好在换租的节骨眼上……",
+      "en": "Oh right, one more thing… Uncle Zhang—if the cat thing comes out right now, we're at such a delicate moment with the lease…",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "还有装修初期我贴的那些钱，真要换房子，总得算清楚吧，我又不吃亏占便宜。",
+      "en": "And the money I put in for the renovations at the start—if we really change apartments, that has to be sorted out. I'm neither out to lose nor to take advantage.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "你们俩真是一根筋，劲儿全用歪了！我就问一个问题：到底涨多少？",
+      "en": "You two are really single-track minds—putting your energy in totally the wrong place! I've got just one question: how much is the increase?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-gen-jin"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "……都别吃瓜了，阿豪又发了条语音。",
+      "en": "…Enough spectating—A'Hao just sent another voice message.",
+      "tone": "hook",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:chi-gua"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "'谈好了，房租不涨，但我有个条件'……",
+      "en": "'It's settled, the rent won't go up—but I have one condition'…",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……算了，你们先听，我就……",
+      "en": "Maybe… never mind. You guys listen first, I'll just…",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "听明白了没？他这是拿捏咱们了。要是你们，这条件咱们接不接？",
+      "en": "Got that? He's got us in his grip now. If it were you, would you take his condition or not?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhen-de-jia-de",
+      "term": "真的假的",
+      "pinyin": "zhēn de jiǎ de",
+      "meaningEn": "Really? No way!",
+      "register": "spoken",
+      "example": "他要辞职去开咖啡店？真的假的？",
+      "exampleEn": "He's quitting to open a coffee shop? Seriously?",
+      "meaningZh": "表示惊讶、不敢相信的口头反问",
+      "usageNote": "Very common casual reaction to surprising news; friendly and light, no offense.",
+      "level": 5
+    },
+    {
+      "id": "expr:zao-zhi-dao",
+      "term": "早知道",
+      "pinyin": "zǎo zhīdào",
+      "meaningEn": "if I'd known earlier; had I known",
+      "register": "spoken",
+      "example": "早知道今天下雨，我就带伞了。",
+      "exampleEn": "If I'd known it'd rain today, I'd have brought an umbrella.",
+      "meaningZh": "表示对当初不知情的事感到后悔",
+      "usageNote": "Used when regretting a past decision; often followed by '就……'. Common and neutral.",
+      "level": 5
+    },
+    {
+      "id": "expr:kan-jia",
+      "term": "砍价",
+      "pinyin": "kǎn jià",
+      "meaningEn": "to bargain; to haggle down a price",
+      "register": "spoken",
+      "example": "去小商品市场买衣服一定要砍价，不然亏大了。",
+      "exampleEn": "You have to haggle when buying clothes at the market, or you'll overpay.",
+      "meaningZh": "要求降价、把价格谈低",
+      "usageNote": "Everyday word for negotiating prices; casual and neutral.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-gen-jin",
+      "term": "一根筋",
+      "pinyin": "yī gēn jīn",
+      "meaningEn": "one-track mind; stubbornly single-minded",
+      "register": "slang",
+      "example": "他就是一根筋，认定的事十头牛都拉不回来。",
+      "exampleEn": "He's completely one-track—once he's set on something, nothing can change his mind.",
+      "meaningZh": "想问题不会拐弯，认死理",
+      "usageNote": "Mildly teasing, can be affectionate or critical depending on tone; very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:fu-le",
+      "term": "服了",
+      "pinyin": "fú le",
+      "meaningEn": "I'm speechless; I give up; unbelievable",
+      "register": "slang",
+      "example": "他又把钥匙锁屋里了，我真是服了。",
+      "exampleEn": "He locked his keys inside again—I honestly can't with him.",
+      "meaningZh": "表示被对方的行为惊到、无语或服气",
+      "usageNote": "Mostly used sarcastically to show exasperation ('我真是服了'); casual, not rude among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:chi-gua",
+      "term": "吃瓜",
+      "pinyin": "chī guā",
+      "meaningEn": "to watch drama unfold as an onlooker",
+      "register": "slang",
+      "example": "他们俩吵架，办公室的人全在旁边吃瓜。",
+      "exampleEn": "The two of them were arguing and the whole office was just watching the drama unfold.",
+      "meaningZh": "围观别人的八卦或热闹",
+      "usageNote": "Internet slang, playful; calling someone a 吃瓜群众 means they're just watching the show.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:mai-dan",
+    "expr:er-gen-zi-ruan"
+  ],
+  "mission": {
+    "question": "阿豪说要帮忙砍价，你信他吗？信，还是觉得他时机挑得太巧、别有所图？",
+    "questionEn": "A'Hao says he can haggle the rent down. Do you buy it, or is his timing just too convenient?",
+    "mustUse": [
+      "expr:kan-jia"
+    ],
+    "starter": "我觉得吧，他这个时候主动帮忙砍价……",
+    "partnerRole": "aqing"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-08T06:14:08.953Z",
+  "focus": {
+    "words": [
+      "时机",
+      "初期",
+      "预期",
+      "幅度"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9144736842105263,
+    "challengeShare": 0.09190371991247265,
+    "coverageByLevel": {
+      "1": 0.5964912280701754,
+      "2": 0.743421052631579,
+      "3": 0.8223684210526315,
+      "4": 0.868421052631579,
+      "5": 0.9144736842105263,
+      "6": 0.9276315789473685,
+      "7": 0.9627192982456141
+    },
+    "aboveLevel": [
+      "竖",
+      "小区",
+      "租金",
+      "行情",
+      "惯",
+      "嘛",
+      "聊",
+      "栋",
+      "追问",
+      "缩",
+      "说真的",
+      "殷勤",
+      "哎",
+      "谱",
+      "忽悠",
+      "暴露",
+      "吃亏",
+      "歪",
+      "要不",
+      "算了",
+      "捏"
+    ],
+    "gradedAt": "2026-12-08T06:14:08.963Z"
+  }
+}

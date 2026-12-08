@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-021",
+  "seriesId": "uni-01",
+  "episode": 21,
+  "level": 5,
+  "title": "他回了！",
+  "teaser": "大刘终于回复了，但下半句让三个人都傻了——表白墙背后居然还有别人？",
+  "teaserEn": "Daliu finally replies — but his second half reveals someone else is behind the confession wall!",
+  "previously": "上集大刘说出送外卖的原因，小雨约三人见面还当众问老王想说什么，表白墙炸了，下半句一直刷不出来。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，他回了！大刘回消息了！",
+      "en": "Guys, he replied! Daliu finally answered!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "来来来，念！别憋着，快念！",
+      "en": "Come on, read it out! Don't sit on it, read!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "手机在振动……出来了，他就回了一句：『我是替人发帖的。』",
+      "en": "My phone's vibrating... here it comes. One line only: 'I was posting for someone else.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "你认真的吗？发个帖还能替人发？他神经了吧！",
+      "en": "Are you serious? How do you post on someone else's behalf? Is he out of his mind?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-ren-zhen-de-ma"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我就知道没这么简单！替谁啊？我必须问清楚！",
+      "en": "I knew it wasn't that simple! Posting for who? I have to get to the bottom of this!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，都沉住气。你现在连问三个问号，他立马又装死了。",
+      "en": "Slow down, everyone keep calm. You fire off three question marks and he'll go silent again instantly.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "行行行，我发个『哦』。哦……等他回。",
+      "en": "Fine, fine. I'll just send an 'oh.' Oh... now we wait.",
+      "tone": "deadpan",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tingting",
+      "text": "来了。他说：本来不想说，但给你透个底吧——是学生会主席找的他。",
+      "en": "Here it comes. He says he didn't want to say, but he'll let us in on it — it was the student council president who found him.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "主席？！不会吧！",
+      "en": "The president?! No way!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "他说主席找他发帖，围绕奖学金评选的事，说需要'造点舆论'，一单给二十。",
+      "en": "He says the president had him post about the scholarship selection, saying they needed to 'shape public opinion' — twenty yuan a job.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "我说呢！他天天送外卖，饭都快吃不起了，除此之外还得接这种活儿？",
+      "en": "No wonder! He delivers food every day, can barely afford meals — and on top of that he takes jobs like this?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "这不是占便宜吗！拿同学当枪使，表白墙、奖学金，全是演的！",
+      "en": "Isn't that just taking advantage of people? Using classmates as pawns — the confession wall, the scholarship, it was all staged!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhan-pian-yi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，一单二十，对大刘来说也是笔必需的生活费。他也算没办法。",
+      "en": "To be fair, twenty yuan a job — for Daliu that's essential living money. He didn't really have a choice.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "等会儿，那主席最近老找小雨聊天，还老请她喝奶茶，是在套近乎？",
+      "en": "Wait — so the president keeps chatting up Xiaoyu lately, always buying her bubble tea... he's buttering her up?",
+      "tone": "curious",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "……我上周也被请了。他带我去校门口一家新餐馆，问长问短的，我还以为人家给班长面子呢。",
+      "en": "...He got me too last week. Took me to a new restaurant by the school gate, asked about everything. I thought he was just showing the class monitor respect.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "你想多了吧老王，人家跟你套近乎你都看不出来，你这雷达是坏的。",
+      "en": "You're overthinking it? Wang, he was schmoozing you and you didn't even notice. Your radar is broken.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-jin-hu",
+        "expr:ni-xiang-duo-le"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，班长你也太拐弯抹角了，请吃饭都不直说找你干嘛，服了。",
+      "en": "LOL, class monitor, the guy beat around the bush that hard? Bought you dinner without saying what he wanted. I'm done.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:guai-wan-mo-jiao",
+        "expr:fu-le"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "哎呀，谁能想到啊！咱就是说，被解除班长职务都没这么丢人。",
+      "en": "Ugh, who could've guessed! Honestly, getting removed as class monitor wouldn't even be this embarrassing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "可不是嘛，这事必须告诉小雨，不能让她蒙在鼓里。我把截图分享给她。",
+      "en": "Exactly, we have to tell Xiaoyu — she can't be kept in the dark. I'll share the screenshots with her.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ke-bu-shi-ma"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "慢着，她俩好着呢，万一……诶今天食堂有啥新菜？",
+      "en": "Hold on, those two seem close, what if— hey, so what's new at the cafeteria today?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯你别转移话题。发了，小雨说她也觉得主席最近怪怪的。",
+      "en": "Kai, stop changing the subject. Sent it — Xiaoyu says she also felt the president's been acting weird lately.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等，手机又振动了……我去，是主席！他私聊我：『班长，借一步说话，我跟你透个底。』",
+      "en": "Wait, my phone's vibrating again... oh no, it's the president! He DM'd me: 'Class monitor, let's talk in private — I'll give you the inside story.'",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "他跟大刘也透底，跟你还透底，这人嘴上没个把门的啊？",
+      "en": "He spilled to Daliu and now to you too? Does this guy have no filter at all?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "老王，回不回，你自己想清楚。但我提醒你一句：这回真得沉住气。",
+      "en": "Wang, whether you reply is your call. But one reminder: this time you really have to keep your cool.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "……家人们，你们说，我回还是不回？换你们，敢不敢去见他？",
+      "en": "...Guys, tell me — do I reply or not? If it were you, would you dare go see him?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ni-ren-zhen-de-ma",
+      "term": "你认真的吗",
+      "pinyin": "nǐ rènzhēn de ma",
+      "meaningEn": "Are you serious? / Are you for real?",
+      "register": "spoken",
+      "example": "你说你要辞职去开面包店？你认真的吗？",
+      "exampleEn": "You're saying you'll quit your job to open a bakery? Are you serious?",
+      "meaningZh": "表示不敢相信对方说的话",
+      "usageNote": "Used when someone says something unbelievable; tone can be playful or genuinely shocked. Not rude among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:chen-zhu-qi",
+      "term": "沉住气",
+      "pinyin": "chén zhù qì",
+      "meaningEn": "to keep calm; to hold your nerve",
+      "register": "spoken",
+      "example": "面试的时候沉住气，别一紧张就全招了。",
+      "exampleEn": "Keep your cool during the interview — don't spill everything just because you're nervous.",
+      "meaningZh": "遇事冷静，不着急、不暴露情绪",
+      "usageNote": "Common advice when someone is about to act impulsively; neutral, slightly encouraging tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu ge dǐ",
+      "meaningEn": "to reveal the inside story; to give someone the real deal",
+      "register": "spoken",
+      "example": "看在老同学的份上，我跟你透个底：这个职位早内定了。",
+      "exampleEn": "Since we're old classmates, I'll give you the inside scoop: the position was already decided.",
+      "meaningZh": "私下把真实情况告诉对方",
+      "usageNote": "Implies the information is somewhat secret or unofficial; casual, confidential tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhan-pian-yi",
+      "term": "占便宜",
+      "pinyin": "zhàn piányi",
+      "meaningEn": "to take advantage of someone; to get an unfair benefit",
+      "register": "spoken",
+      "example": "每次聚餐他都最后一个到然后啥也不带，净占便宜。",
+      "exampleEn": "He always shows up last to group dinners without bringing anything — just freeloading.",
+      "meaningZh": "利用别人获取不正当的好处",
+      "usageNote": "Critical but everyday word; can also be used jokingly for tiny perks. Not offensive in normal contexts.",
+      "level": 5
+    },
+    {
+      "id": "expr:tao-jin-hu",
+      "term": "套近乎",
+      "pinyin": "tào jìnhū",
+      "meaningEn": "to cozy up to someone; to try to get close for an agenda",
+      "register": "spoken",
+      "example": "他平时理都不理你，一需要帮忙就跑来套近乎。",
+      "exampleEn": "He normally ignores you, but the moment he needs a favor he comes trying to buddy up.",
+      "meaningZh": "为了某种目的故意跟人拉关系",
+      "usageNote": "Usually slightly negative — implies the friendliness has an ulterior motive. Common in gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:guai-wan-mo-jiao",
+      "term": "拐弯抹角",
+      "pinyin": "guǎiwān mòjiǎo",
+      "meaningEn": "to beat around the bush",
+      "register": "spoken",
+      "example": "有事就直接说，别跟我拐弯抹角的。",
+      "exampleEn": "If you have something to say, just say it — stop beating around the bush.",
+      "meaningZh": "说话不直接，绕圈子",
+      "usageNote": "Describes indirect speech; mildly impatient tone, but not rude. Very common in daily talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:ke-bu-shi-ma",
+      "term": "可不是嘛",
+      "pinyin": "kě bùshì ma",
+      "meaningEn": "Exactly! / You can say that again",
+      "register": "spoken",
+      "example": "——今天也太冷了。——可不是嘛，冻得我手都没知觉了。",
+      "exampleEn": "—It's freezing today. —You can say that again, my hands went numb.",
+      "meaningZh": "表示非常同意对方的说法",
+      "usageNote": "Strong agreement marker at the start of a reply; energetic, friendly tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ni-xiang-duo-le",
+    "expr:fu-le"
+  ],
+  "mission": {
+    "question": "大刘替人发帖赚了钱，你觉得该骂他还是该理解他？要是你，二十块钱一单你干不干？",
+    "questionEn": "Daliu got paid to post anonymously for someone else — should we blame him or understand him? Would you do it for 20 yuan a job?",
+    "mustUse": [
+      "expr:zhan-pian-yi",
+      "expr:chen-zhu-qi"
+    ],
+    "starter": "讲道理，我觉得他……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-08T06:13:10.130Z",
+  "focus": {
+    "words": [
+      "解除",
+      "围绕",
+      "餐馆",
+      "分享",
+      "之外",
+      "必需",
+      "振动",
+      "神经"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9365853658536586,
+    "challengeShare": 0.07073170731707316,
+    "coverageByLevel": {
+      "1": 0.6463414634146342,
+      "2": 0.7829268292682927,
+      "3": 0.8439024390243902,
+      "4": 0.9048780487804878,
+      "5": 0.9365853658536586,
+      "6": 0.9536585365853658,
+      "7": 0.9804878048780488
+    },
+    "aboveLevel": [
+      "憋",
+      "哦",
+      "评选",
+      "舆论",
+      "除此之外",
+      "活儿",
+      "表白",
+      "生活费",
+      "聊",
+      "雷达",
+      "嘛",
+      "哎呀",
+      "就是说",
+      "丢人",
+      "蒙",
+      "截"
+    ],
+    "gradedAt": "2026-12-08T06:13:10.140Z"
+  }
+}

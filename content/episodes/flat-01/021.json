@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-021",
+  "seriesId": "flat-01",
+  "episode": 21,
+  "level": 5,
+  "title": "阿豪摊牌了",
+  "teaser": "阿豪一进门就交代：他不光认识林姐，还是帮林姐买房的人。",
+  "teaserEn": "A-hao comes clean: he doesn't just know Sister Lin — he's the agent helping her buy this very apartment.",
+  "previously": "上集小周的猫被张叔抓个正着，林姐警告大家别多管闲事；小周偷看阿豪手机，发现紧急联系人竟是林姐。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都坐下都坐下，跟凑热闹似的围着门口干嘛？阿豪刚跟我摊牌了，我跟你说，这事儿比我想的大。",
+      "en": "Everyone sit down. Why are you crowding around the door like it's a street show? A-hao just came clean with me — and trust me, it's bigger than I thought.",
+      "tone": "hook",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tan-pai",
+        "expr:cou-re-nao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "他……都说了？没别的意思哈，我就是确认一下，这事真的从中介嘴里自己说出来的？",
+      "en": "He told you everything? No offense, I just want to confirm — it really came out of the agent's own mouth?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "自己说的。人家根本不是普通租客，人家是房产中介，林姐就是他最大的客户。",
+      "en": "His own mouth. He's not a regular tenant at all — he's a real estate agent, and Sister Lin is his biggest client.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我说什么来着，紧急联系人就是她。跟我猜的差距也太大了吧，我以为顶多是远房亲戚。",
+      "en": "See, what did I say — the emergency contact was her. That's way off from what I figured; I thought she was at most some distant relative.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎呀我就随口一说嘛，说不定人家就是职业习惯，客户联系方式存得仔细一点。",
+      "en": "That was just an offhand guess — maybe it's just professional habit, storing client contacts carefully.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "习惯？这还用问吗？后半句你还没听到呢——林姐正想买下咱们这套房子！刘阿姨早就在挂牌了！",
+      "en": "Habit? Do you even have to ask? You haven't heard the second half — Sister Lin wants to buy this very apartment! Aunt Liu's had it listed for a while!",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "不会吧……所以我们仨天天在随时有人要来看房的家里面睡？",
+      "en": "No way... so the three of us have been sleeping in a place where people could show up to view it any day?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "对！被蒙在鼓里这么久，我还要忍受他天天蹭饭？这事儿不能惯着。",
+      "en": "Exactly! Kept in the dark this long, and I still have to put up with him freeloading meals every day? We can't let this slide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们也别太凶嘛。人家瞒着我们，也可能是用心良苦，怕我们知道了心里有压力……这也是给我们面子嘛。",
+      "en": "Don't be too harsh, guys. Maybe he kept it from us with good intentions, worried it'd stress us out... it was sort of to save our face.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "给面子？阿晴，这叫给面子？这叫不靠谱！中介住家里，谁都知不道，这是什么模式？卧底模式？",
+      "en": "Saving face? A-qing, you call that saving face? That's just unreliable! An agent living here and nobody knows — what kind of setup is that? An undercover setup?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gei-mian-zi",
+        "expr:bu-kao-pu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……那倒也是，我觉得吧，他可能就是耳根子软，被林姐叮嘱要保密，他又脸皮薄，不好开口。",
+      "en": "Well... I suppose that's true too. I think he's probably just easily swayed — Sister Lin told him to keep it secret, and he's too timid to bring it up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:er-gen-zi-ruan",
+        "expr:na-dao-ye-shi",
+        "expr:lian-pi-bao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "你看，小周都懂他。林姐那种大客户，他跟个助手似的天天陪人家看房，他敢说个不字吗？",
+      "en": "See, even Xiao-zhou gets him. A big client like Sister Lin — he trails along like her assistant to every viewing. Dare he say no?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "行行行，你们替他说话。那咱聊点实际的：房子真卖了，咱们是续租还是搬走？我的搬家经费都得重新盘算了。",
+      "en": "Fine, fine, you defend him. Let's talk practical stuff: if the place sells, do we renew with the new owner or move out? I need to redo my moving-out budget.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "续租也不是不行……新车主换了，啊不是，新房东换了，条件说不定还能谈呢。",
+      "en": "Renewing isn't impossible... new owner, I mean, new landlord — maybe we could even negotiate better terms.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "跟一个说话拐弯抹角的人继续合租？纯属白费力气。我搬，一分钟的犹豫都没有。",
+      "en": "Keep living with someone who talks in circles? A total waste of effort. I'm moving — not a second of hesitation.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bai-fei-li-qi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "那随你。不过话说回来，阿豪一周住五天，水电费一分没交过，这次总该他买单了吧？",
+      "en": "Suit yourself. But back to the point — A-hao's stayed five days a week and never paid a cent of utilities. He should foot the bill this time, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mai-dan"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用说！他能蹭到这间屋子一半的好处，全靠脸皮厚……行，钱的事听明白了没？回头我找他要。",
+      "en": "Obviously! He gets to mooch half the perks of this apartment purely by being thick-skinned... fine, about the money, got it? I'll collect from him later.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行……那个，其实我一直想说什么，你们别笑我。",
+      "en": "Whatever works... um, actually there's something I've been wanting to say. Don't laugh at me.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "你说嘛，抱着你的猫站在书桌边上支支吾吾的，看着怪让人着急的。",
+      "en": "Just say it — you're clutching your cat by the desk, stammering, it's kind of stressing me out watching.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "可能是我想多了……但我一直有个信念：群里的刘阿姨，说不定早就知道阿豪是中介了。",
+      "en": "Maybe I'm overthinking... but I've always had this conviction: Aunt Liu in the group chat probably knew A-hao was an agent all along.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "啥？那她挂牌的时候……",
+      "en": "What? Then when she listed the place...",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "嘘——群里有条新语音，刘阿姨发的：'孩子们，有件事我想跟大家说一下。'",
+      "en": "Shh — there's a new voice message in the group, from Aunt Liu: 'Kids, there's something I want to tell you all.'",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！来，都往前坐，听完这条语音再走，谁也别想溜。",
+      "en": "I knew it! Everyone move up front — nobody leaves before we hear this voice message.",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tan-pai",
+      "term": "摊牌",
+      "pinyin": "tān pái",
+      "meaningEn": "to lay one's cards on the table; to come clean",
+      "register": "spoken",
+      "example": "谈了半年，他终于跟父母摊牌了，说自己想辞职去创业。",
+      "exampleEn": "After half a year, he finally came clean to his parents: he wants to quit his job and start a business.",
+      "meaningZh": "把一直藏着的事直接说出来",
+      "usageNote": "Common when someone finally reveals something they've been hiding. Neutral tone, can be serious or casual.",
+      "level": 6
+    },
+    {
+      "id": "expr:gei-mian-zi",
+      "term": "给面子",
+      "pinyin": "gěi miànzi",
+      "meaningEn": "to show respect / save someone's face",
+      "register": "spoken",
+      "example": "他当着那么多人的面批评我，一点都不给我面子。",
+      "exampleEn": "He criticized me in front of everyone — didn't give me any face at all.",
+      "meaningZh": "照顾别人的感受和尊严",
+      "usageNote": "Very common in daily life. Often used when judging whether someone's behavior was respectful or rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:er-gen-zi-ruan",
+      "term": "耳根子软",
+      "pinyin": "ěr gēnzi ruǎn",
+      "meaningEn": "easily swayed by what others say",
+      "register": "spoken",
+      "example": "我妈本来不同意买狗，结果被我爸说了几句就答应了，真是耳根子软。",
+      "exampleEn": "Mom was against getting a dog at first, but Dad talked her into it in a few sentences — she's so easily swayed.",
+      "meaningZh": "别人一说什么就容易听进去、被影响",
+      "usageNote": "Mildly teasing, not rude. Used to explain why someone changed their mind or did something after being talked into it.",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-fei-li-qi",
+      "term": "白费力气",
+      "pinyin": "bái fèi lìqi",
+      "meaningEn": "a waste of effort; futile",
+      "register": "spoken",
+      "example": "他决定的事九头牛都拉不回来，你再劝也是白费力气。",
+      "exampleEn": "Once he's decided, nothing can change his mind — arguing more is just a waste of breath.",
+      "meaningZh": "花了力气却没有结果",
+      "usageNote": "Everyday phrase for effort that won't pay off. Neutral, slightly resigned tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-kao-pu",
+      "term": "不靠谱",
+      "pinyin": "bù kàopǔ",
+      "meaningEn": "unreliable; can't be counted on",
+      "register": "spoken",
+      "example": "约好八点他十点才到，这也太不靠谱了。",
+      "exampleEn": "We agreed on eight and he showed up at ten — how unreliable can you get?",
+      "meaningZh": "做事让人不放心、不值得信任",
+      "usageNote": "Very common complaint about people or plans. Blunt but not vulgar.",
+      "level": 5
+    },
+    {
+      "id": "expr:na-dao-ye-shi",
+      "term": "那倒也是",
+      "pinyin": "nà dào yě shì",
+      "meaningEn": "that's true, actually; fair point",
+      "register": "spoken",
+      "example": "你说他虽然迟到，但每次都带着道歉的奶茶……那倒也是。",
+      "exampleEn": "Sure he's late every time, but he always brings an apologetic bubble tea... okay, fair point.",
+      "meaningZh": "承认对方说的有一点道理",
+      "usageNote": "Soft concession in an argument. Signals you're partly agreeing without fully giving in.",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-dan",
+      "term": "买单",
+      "pinyin": "mǎi dān",
+      "meaningEn": "to pay the bill; to foot the bill",
+      "register": "spoken",
+      "example": "这次项目搞砸了，最后还是客户买单，真说不过去。",
+      "exampleEn": "The project flopped, yet the client ended up paying for it — that's just not right.",
+      "meaningZh": "付账，也指为某事承担费用或后果",
+      "usageNote": "Originally restaurant slang, now used for any situation where someone should pay or take responsibility.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:cou-re-nao",
+    "expr:lian-pi-bao"
+  ],
+  "mission": {
+    "question": "阿豪瞒了大家这么久，你觉得他是给林姐保密情有可原，还是早就该跟室友摊牌？如果是你室友，你原谅他吗？",
+    "questionEn": "A-hao kept this from everyone for months. Do you think keeping quiet for his client was understandable, or should he have come clean with his roommates long ago? Would you forgive him?",
+    "mustUse": [
+      "expr:tan-pai",
+      "expr:er-gen-zi-ruan"
+    ],
+    "starter": "我觉得阿豪早该摊牌，因为……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-08T06:11:11.086Z",
+  "focus": {
+    "words": [
+      "经费",
+      "模式",
+      "信念",
+      "忍受",
+      "车主",
+      "差距",
+      "书桌",
+      "助手"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9168207024029574,
+    "challengeShare": 0.09040590405904059,
+    "coverageByLevel": {
+      "1": 0.6321626617375231,
+      "2": 0.7523105360443623,
+      "3": 0.8280961182994455,
+      "4": 0.8798521256931608,
+      "5": 0.9168207024029574,
+      "6": 0.9353049907578558,
+      "7": 0.9685767097966729
+    },
+    "aboveLevel": [
+      "嘛",
+      "产",
+      "顶多",
+      "亲戚",
+      "哎呀",
+      "蒙",
+      "蹭",
+      "惯",
+      "凶",
+      "瞒",
+      "用心",
+      "良",
+      "卧",
+      "叮嘱",
+      "开口",
+      "聊",
+      "续",
+      "盘算",
+      "拐弯",
+      "抹",
+      "溜"
+    ],
+    "gradedAt": "2026-12-08T06:11:11.097Z"
+  }
+}

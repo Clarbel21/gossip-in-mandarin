@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-021",
+  "seriesId": "office-01",
+  "episode": 21,
+  "level": 5,
+  "title": "真名单对应的都是老人",
+  "teaser": "小林发现真假名单只差三个人，而且全对上了老项目组——下午三点，全员大会。",
+  "teaserEn": "Xiaolin spots that the real list matches the old project team exactly — and there's an all-hands meeting at 3pm.",
+  "previously": "裁员名单流出，周姐的名字排第一；丽丽说名单是真的，但不是大家看到的那份。小林想去问小美，结果只夸了一句咖啡好喝。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，都别走，茶水间，速来。",
+      "en": "Hey hey, don't go anywhere. Break room, come quick.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，你脸都白了，说吧。",
+      "en": "Fine. Your face is white. Out with it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我在碎纸机旁边捡到半张打印件——先说好，这话不能出这个门。",
+      "en": "I found half a printout next to the shredder — first, this doesn't leave this room.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xian-shuo-hao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "真名单跟网上传的那份，就差三个人。",
+      "en": "The real list differs from the one online by just three names.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "给我看看。……完了。",
+      "en": "Let me see. ...Oh no.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "这三个名字，对应的都是2019年那个老掉牙的项目组。",
+      "en": "These three names all correspond to that creaky-old project team from 2019.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "所以呢？所以呢？",
+      "en": "So what? So what?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "换句话说，这不是裁员名单，是Kevin在检验老团队。",
+      "en": "In other words, this isn't a layoff list — it's Kevin testing the old team.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:huan-ju-hua-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是……他自己排的名单他自己心知肚明？",
+      "en": "Wait... he made the list himself and he knows perfectly well what's up?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-zhi-du-ming"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。这事儿没那么简单。",
+      "en": "Listen to me. This isn't that simple.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "把我的名字放第一，是Kevin故意给我找台阶。",
+      "en": "Putting my name first is Kevin deliberately leaving me an out.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhao-tai-jie"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "他就看我会不会装糊涂，会不会主动撂挑子。",
+      "en": "He's watching whether I play dumb, whether I quit on my own.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhuang-hu-tu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。丽丽那天那句\"名单是真的\"，是不是话里有话？",
+      "en": "Think it over. Lili's \"the list is real\" the other day — wasn't that loaded?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-li-you-hua"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "她背地里跟我提过一嘴，她知道的比这还多。",
+      "en": "She mentioned something to me in private — she knows even more than this.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bei-di-li"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那小美呢？小美天天陪Kevin加班……该不会有什么桃花关系吧？",
+      "en": "What about Xiaomei? She's always working late with Kevin... don't tell me there's something romantic going on?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "是不是走后门进来的？",
+      "en": "Did she get in through connections?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "开玩笑吧你？小美的方案你自己看过，那叫能干。",
+      "en": "Are you kidding me? You've seen Xiaomei's proposals yourself. That's real talent.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kai-wan-xiao-ba-ni"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "不能这么说。别背地里糟蹋一个认真干活的人。",
+      "en": "You can't say that. Don't trash someone who works hard, behind her back.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-neng-zhe-me-shuo",
+        "expr:bei-di-li"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行行行，我瞎猜的，我收回。",
+      "en": "Okay okay, I was guessing, I take it back.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "要不我趁乱去套套丽丽的话？",
+      "en": "Maybe I'll use the chaos to pump Lili for info?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "别去。她那个门槛，你去准碰钉子。",
+      "en": "Don't. With her, you'll just hit a wall.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:peng-ding-zi"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "那咱就干等着呗。行吧。",
+      "en": "So we just sit around waiting. Fine.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等什么等——丽丽群发公告了！三点全员大会，王总亲自到场！",
+      "en": "Wait for what — Lili just sent an all-staff announcement! 3pm, the boss himself is coming!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "连打扫的都被动员了，这阵仗不小。",
+      "en": "Even the cleaners were mobilized. That's a big deal.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了……你们说，下午谁要完？",
+      "en": "Oh no... who do you think is done for this afternoon?",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "你先别脑补。……诶，小美今天根本没来上班，工位上的东西少了。",
+      "en": "Stop imagining things. ...Wait, Xiaomei didn't even come in today. Her desk has stuff missing.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "要真是这样，你们猜，她走之前知道什么？要是你，你先去问，还是先等大会？",
+      "en": "If that's true — guess what she knew before leaving. If it were you, would you ask first, or wait for the meeting?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xian-shuo-hao",
+      "term": "先说好",
+      "pinyin": "xiān shuō hǎo",
+      "meaningEn": "let's agree first / let me be clear upfront",
+      "register": "spoken",
+      "example": "先说好，这次吃饭你请客，别装没带钱包。",
+      "exampleEn": "Let's agree first: you're paying this time. Don't pretend you forgot your wallet.",
+      "meaningZh": "事先说清楚条件或前提",
+      "usageNote": "Used before sharing gossip or making a deal, to set a condition first. Neutral tone, very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:huan-ju-hua-shuo",
+      "term": "换句话说",
+      "pinyin": "huàn jù huà shuō",
+      "meaningEn": "in other words",
+      "register": "neutral",
+      "example": "他没拒绝，只是没回复。换句话说，这事悬了。",
+      "exampleEn": "He didn't refuse, he just never replied. In other words, it's up in the air.",
+      "meaningZh": "换一种说法，意思不变",
+      "usageNote": "Used to rephrase a point more plainly. Slightly formal but fine in conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-zhi-du-ming",
+      "term": "心知肚明",
+      "pinyin": "xīn zhī dù míng",
+      "meaningEn": "to know perfectly well (but not say it)",
+      "register": "spoken",
+      "example": "老板嘴上说不着急，其实他心知肚明合同要黄。",
+      "exampleEn": "The boss says he's not worried, but he knows perfectly well the deal is falling through.",
+      "meaningZh": "心里清楚，嘴上不说",
+      "usageNote": "Says someone clearly knows the truth inside. Neutral, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhao-tai-jie",
+      "term": "找台阶",
+      "pinyin": "zhǎo tái jiē",
+      "meaningEn": "to give (or find) a face-saving way out",
+      "register": "spoken",
+      "example": "他迟到了，你就给他找个台阶，别当众说破。",
+      "exampleEn": "He's late — give him a way out, don't call it out in public.",
+      "meaningZh": "给对方留面子，让尴尬的事好收场",
+      "usageNote": "Often 找台阶下. Giving one means helping someone save face; usually kind, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhuang-hu-tu",
+      "term": "装糊涂",
+      "pinyin": "zhuāng hútu",
+      "meaningEn": "to play dumb",
+      "register": "spoken",
+      "example": "别装糊涂了，你昨天明明看到我发消息了。",
+      "exampleEn": "Stop playing dumb — you clearly saw my message yesterday.",
+      "meaningZh": "明明知道，却假装不知道",
+      "usageNote": "Says someone pretends not to know something they do. Neutral, sometimes teasing.",
+      "level": 6
+    },
+    {
+      "id": "expr:kai-wan-xiao-ba-ni",
+      "term": "开玩笑吧你",
+      "pinyin": "kāi wánxiào ba nǐ",
+      "meaningEn": "are you kidding me?",
+      "register": "slang",
+      "example": "你说这家店一份面要一百块？开玩笑吧你！",
+      "exampleEn": "You're saying noodles here cost a hundred yuan? Are you kidding me?",
+      "meaningZh": "表示不相信对方说的话",
+      "usageNote": "Expresses disbelief at what someone just said. Casual, mildly challenging but friendly.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-neng-zhe-me-shuo",
+      "term": "不能这么说",
+      "pinyin": "bù néng zhè me shuō",
+      "meaningEn": "you can't say that / that's not fair to say",
+      "register": "spoken",
+      "example": "不能这么说，他才来一个月，已经帮了大家不少忙。",
+      "exampleEn": "You can't say that — he's only been here a month and has already helped a lot.",
+      "meaningZh": "不同意对方的说法，认为不合适",
+      "usageNote": "Gently pushes back on someone's claim. Not rude; often used to defend someone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:hua-li-you-hua",
+    "expr:bei-di-li",
+    "expr:peng-ding-zi"
+  ],
+  "mission": {
+    "question": "如果你是周姐，你会直接找小美当面对质，还是先装糊涂、等下午的大会看情况？为什么？",
+    "questionEn": "If you were Zhou Jie, would you confront Xiaomei directly, or play dumb and wait for the all-hands meeting? Why?",
+    "mustUse": [
+      "expr:zhuang-hu-tu",
+      "expr:zhao-tai-jie"
+    ],
+    "starter": "要是我的话，我肯定先……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-08T06:12:15.422Z",
+  "focus": {
+    "words": [
+      "桃花",
+      "对应",
+      "动员",
+      "检验",
+      "公告"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.933993399339934,
+    "challengeShare": 0.07260726072607261,
+    "coverageByLevel": {
+      "1": 0.6732673267326733,
+      "2": 0.7854785478547854,
+      "3": 0.8448844884488449,
+      "4": 0.8877887788778878,
+      "5": 0.933993399339934,
+      "6": 0.9405940594059405,
+      "7": 0.9636963696369637
+    },
+    "aboveLevel": [
+      "捡",
+      "裁员",
+      "团队",
+      "走后门",
+      "糟蹋",
+      "瞎",
+      "要不",
+      "趁",
+      "门槛"
+    ],
+    "gradedAt": "2026-12-08T06:12:15.431Z"
+  }
+}
