@@ -288,7 +288,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
               id="mission-input"
               className="mission-input"
               value={draft}
-              rows={1}
+              rows={Math.min(4, Math.max(1, Math.ceil(draft.length / 14)))}
               onChange={(e) => setDraft(e.target.value)}
               placeholder={starterUsed ? '或者打字回答……' : episode.mission.starter}
               onKeyDown={(e) => {
