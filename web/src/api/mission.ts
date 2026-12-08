@@ -65,10 +65,22 @@ async function readError(r: Response): Promise<string> {
   return (data as { error?: string }).error ?? `HTTP ${r.status}`
 }
 
+// When the laptop server cannot be reached at all (not running, or the app is
+// offline), the mission falls back to the same built-in practice partner as the
+// web build instead of leaving the screen stuck on the opener.
+const practice = new Set<string>()
+
 export async function startMission({ episode }: MissionEpisodeContext): Promise<MissionStart> {
   if (STATIC) return startMissionAsync({ episode })
-  const r = await fetch(`/api/missions/${encodeURIComponent(episode.id)}`)
+  let r: Response
+  try {
+    r = await fetch(`/api/missions/${encodeURIComponent(episode.id)}`)
+  } catch {
+    practice.add(episode.id)
+    return startMissionAsync({ episode })
+  }
   if (!r.ok) throw new Error(await readError(r))
+  practice.delete(episode.id)
   return (await r.json()) as MissionStart
 }
 
@@ -77,7 +89,7 @@ export async function missionTurn(
   history: MissionHistoryItem[],
   userText: string,
 ): Promise<MissionTurn> {
-  if (STATIC) return { ...(await missionTurnAsync({ episode }, history, userText)), demo: true }
+  if (STATIC || practice.has(episode.id)) return { ...(await missionTurnAsync({ episode }, history, userText)), demo: true }
   const r = await fetch(`/api/missions/${encodeURIComponent(episode.id)}/turn`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },

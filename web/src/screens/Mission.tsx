@@ -75,6 +75,8 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
       if (!alive) return
       setStart(s)
       setHistory([{ role: 'partner', text: s.reply }])
+    }).catch(() => {
+      if (alive) setMicError('对话伙伴没连上。返回再点一次「开口任务」试试。')
     })
     return () => { alive = false }
   }, [episode])
@@ -229,11 +231,11 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
         ))}
       </div>
 
-      {demoSeen && (
+      {(demoSeen || import.meta.env.VITE_STATIC === '1') && (
         <div className="demo-strip">
           {import.meta.env.VITE_STATIC === '1'
             ? '网页版：表达检查是真的，但角色的回复是练习用的固定内容。想和 AI 真聊天，在电脑上运行完整版。'
-            : <>演示模式：服务器还没配 AI 密钥，角色的回复是占位内容。在 <code>.env</code> 里配好密钥后就是真对话。</>}
+            : <>练习模式：连不上 AI（服务器没开、没网，或者 <code>.env</code> 里没配密钥），角色的回复是固定内容，表达检查照常。</>}
         </div>
       )}
 

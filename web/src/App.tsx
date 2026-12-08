@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { EpisodeV2 } from './types'
 import { EPISODES, SERIES, EXPRESSION_INDEX } from './content'
 import { addExpressions, completeEpisode, gradeExpression, loadState, markUsedInSpeech, saveState } from './state/learner'
@@ -11,18 +11,72 @@ import { Profile } from './screens/Profile'
 import { Progress } from './screens/Progress'
 import { ProgressSync } from './screens/ProgressSync'
 import { useLearnerSync } from './state/learnerSync'
+import { zhVoices } from './tts/voices'
 import { TabBook, TabFeed, TabMe, TabReview } from './components/Icons'
 
 type Tab = 'feed' | 'player' | 'mission' | 'expr' | 'review' | 'profile' | 'progress'
 
+// Where the phone's back gesture / button goes from each screen. 'feed' is home:
+// back from home leaves the app, like any native app.
+const PARENT: Record<Tab, Tab> = {
+  feed: 'feed', player: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile',
+}
+
+function useOnline() {
+  const [online, setOnline] = useState(() => navigator.onLine)
+  useEffect(() => {
+    const on = () => setOnline(true)
+    const off = () => setOnline(false)
+    window.addEventListener('online', on)
+    window.addEventListener('offline', off)
+    return () => { window.removeEventListener('online', on); window.removeEventListener('offline', off) }
+  }, [])
+  return online
+}
+
 export default function App() {
-  const [tab, setTab] = useState<Tab>('feed')
+  const [tab, setTabState] = useState<Tab>('feed')
+  const tabRef = useRef<Tab>('feed')
+  const skipPop = useRef(false)
+  const mainRef = useRef<HTMLElement | null>(null)
+  const online = useOnline()
+  const [updateReady, setUpdateReady] = useState(false)
   const [learner, setLearner] = useState(loadState)
   const progressSync = useLearnerSync(learner, setLearner)
   const [openEp, setOpenEp] = useState<EpisodeV2 | null>(null)
   const [missionDone, setMissionDone] = useState(false)
 
   useEffect(() => { saveState(learner) }, [learner])
+
+  // In-app navigation goes through browser history, so Android's back button and
+  // the iOS edge swipe move back one screen instead of closing the app.
+  const setTab = (next: Tab) => {
+    tabRef.current = next
+    setTabState(next)
+    const inApp = (window.history.state as { gim?: number } | null)?.gim
+    if (next === 'feed') {
+      if (inApp) { skipPop.current = true; window.history.back() }
+    } else if (!inApp) {
+      window.history.pushState({ gim: 1 }, '')
+    }
+  }
+
+  useEffect(() => {
+    const onPop = () => {
+      if (skipPop.current) { skipPop.current = false; return }
+      const parent = PARENT[tabRef.current]
+      tabRef.current = parent
+      setTabState(parent)
+      if (parent !== 'feed') window.history.pushState({ gim: 1 }, '')
+    }
+    const onUpdate = () => setUpdateReady(true)
+    window.addEventListener('popstate', onPop)
+    window.addEventListener('gim:update', onUpdate)
+    return () => { window.removeEventListener('popstate', onPop); window.removeEventListener('gim:update', onUpdate) }
+  }, [])
+
+  // every new screen starts at the top
+  useEffect(() => { mainRef.current?.scrollTo(0, 0) }, [tab])
 
   const bank = useMemo(() => Object.keys(learner.expressions)
     .map((id) => EXPRESSION_INDEX[id])
@@ -42,12 +96,19 @@ export default function App() {
     window.speechSynthesis.cancel()
     const u = new SpeechSynthesisUtterance(text)
     u.lang = 'zh-CN'
+    const v = zhVoices()[0] // mainland Mandarin only, never a Cantonese/Taiwan default
+    if (v) { u.voice = v.voice; u.lang = v.lang }
     window.speechSynthesis.speak(u)
   }
 
   return (
     <div className="app">
-      <main className="app-main">
+      {updateReady ? (
+        <button className="app-banner update" onClick={() => window.location.reload()}>有新版本 · 点一下更新</button>
+      ) : !online && (
+        <div className="app-banner" role="status">离线中 · 剧集和复盘照样能用</div>
+      )}
+      <main className="app-main" ref={mainRef}>
         {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} />}
         {tab === 'player' && openEp && (
           <Player episode={openEp} onBack={() => setTab('feed')} onFinished={finishedListening} />
@@ -56,7 +117,7 @@ export default function App() {
           <Mission
             episode={openEp}
             learner={learner}
-            onDone={() => setTab('expr')}
+            onDone={() => { setMissionDone(true); setTab('expr') }}
             onTypedUse={(id) => setLearner((s) => markUsedInSpeech(s, id))}
           />
         )}
@@ -72,7 +133,7 @@ export default function App() {
               usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
               onProgress={() => setTab('progress')}
             />
-            <ProgressSync sync={progressSync} />
+            <ProgressSync sync={progressSync} learner={learner} onImport={setLearner} />
           </>
         )}
         {tab === 'progress' && <Progress learner={learner} onBack={() => setTab('profile')} />}

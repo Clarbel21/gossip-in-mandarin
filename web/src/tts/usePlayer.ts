@@ -205,5 +205,34 @@ export function usePlayer(episode: EpisodeV2) {
     }
   }, [episode])
 
+  useScreenAwake(state.playing && !state.paused)
+
   return { state, playAll, playLine, stop, pause, resume, setRate }
+}
+
+// Phones stop speech synthesis when the screen locks, which cut episodes off
+// mid-story. Keep the screen on while an episode is actually playing.
+type WakeLock = { release(): Promise<void> }
+function useScreenAwake(active: boolean) {
+  useEffect(() => {
+    const nav = navigator as Navigator & { wakeLock?: { request(type: 'screen'): Promise<WakeLock> } }
+    if (!active || !nav.wakeLock) return
+    let lock: WakeLock | null = null
+    let alive = true
+    const acquire = () => {
+      if (document.visibilityState !== 'visible') return
+      nav.wakeLock?.request('screen').then((l) => {
+        if (alive) lock = l
+        else l.release().catch(() => {})
+      }).catch(() => {})
+    }
+    acquire()
+    // the lock is dropped whenever the app goes to the background; take it again on return
+    document.addEventListener('visibilitychange', acquire)
+    return () => {
+      alive = false
+      document.removeEventListener('visibilitychange', acquire)
+      lock?.release().catch(() => {})
+    }
+  }, [active])
 }
