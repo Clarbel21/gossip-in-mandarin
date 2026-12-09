@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-023",
+  "seriesId": "uni-01",
+  "episode": 23,
+  "level": 5,
+  "title": "主席约我谈条件",
+  "teaser": "老王鼓起勇气赴约，结果主席开口第一句就不是道歉，而是一个请求。",
+  "teaserEn": "Lao Wang finally shows up to the meeting, but the chairman's first words aren't an apology — it's a request.",
+  "previously": "上集大刘终于回消息，说出自己送外卖的原因，而老王鼓起勇气回复了主席，居然被约今晚食堂二楼见面。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "阿凯，真的，你陪我走一趟呗，给我当个向导，我腿都软了。",
+      "en": "Akai, seriously, come with me — be my guide. My legs are already shaking.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，走两步的事儿。诶，主席请客不？我正好想吃烤鸭子。",
+      "en": "No big deal, it's two steps away. Hey, is the chairman treating? I've been craving roast duck.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "我跟你讲，这回是正事儿！你还想蹭饭？人家约的是我一个人！",
+      "en": "Listen, this is serious business! And you want a free meal? He asked for me alone!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-gen-ni-jiang",
+        "expr:ceng-fan"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "小气，你俩桌上加点一双筷子怎么了嘛，反正都是他买单。",
+      "en": "Stingy. What's adding one pair of chopsticks? He's paying anyway.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "老王，听我说，就三条：一，先听他把话说完；二，别急着表态；三，奖学金必须问清楚。",
+      "en": "Lao Wang, just three things: one, hear him out; two, don't commit too fast; three, you MUST get clarity on the scholarship.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "还有，人家毕竟是主席，你可别不耐烦，人家一句一句来，你就一句一句接。",
+      "en": "Also, he's the chairman after all — don't get impatient. He talks, you respond, step by step.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "知道了知道了……婷婷，你这情形分析得比我班主任都细。",
+      "en": "Got it, got it… Tingting, you've analyzed the situation better than my homeroom teacher.",
+      "tone": "confiding",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "laowang",
+      "text": "家人们，刚回来。你们猜他第一句话说什么？他夸我书法好！说表白墙那手字一眼就认出来了。",
+      "en": "Guys, I'm back. Guess what he said first? He praised my handwriting! Recognized it from the confession wall instantly.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "然后呢然后呢？夸完字呢？",
+      "en": "And then? And then?? After the compliment?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "然后他直说了：奖学金名单有猫腻，想找个不起眼的人帮忙查询当初的评分记录。",
+      "en": "Then he got straight to it: there's something fishy about the scholarship list, and he wants someone inconspicuous to help check the original scoring records.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "查询评分记录？他自己不能查吗？",
+      "en": "Check the scoring records? Can't he do that himself?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "对啊！我就是这么想的。评分处有个主管管着，他说外人一露面就打草惊蛇，我一个普通学生反而方便。",
+      "en": "Exactly! That's what I thought. A supervisor handles the scoring, and he says an outsider showing up would tip people off — an ordinary student like me can move freely.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "我就琢磨啊，我要是帮了，他自己那点奖励会不会也打折扣？或者我这奖学金直接就没了？",
+      "en": "I keep turning it over — if I help, will his little reward get cut too? Or will my scholarship just vanish?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-zhe-kou",
+        "expr:zuo-mo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "你想多了吧？人家这是看你有眼力见儿，觉得找对人了。无所谓啦，帮一把呗。",
+      "en": "You're overthinking. He noticed you're observant and thought you were the right guy. No big deal, just help him out.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:you-yan-li-jianr"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "有你这么安慰人的吗？对了，他桌上还摆着一摞学生会来信，看来真在查。",
+      "en": "Is that your idea of comforting? Oh, and there was a whole stack of student union letters on his desk — looks like he's really investigating.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，先别急着下结论。他要是真想查，为什么自己不出面？我看他也想捡便宜。",
+      "en": "Honestly, don't jump to conclusions. If he really wants to investigate, why won't he do it openly? I think he wants a piece of the pie too.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "我知道你们说我较真儿，可这事儿关系太大了，差一分就能压过好几个人，凭什么让主席牵着走？",
+      "en": "I know you'll say I'm nitpicking, but this matters a lot — one point can put you above several people. Why let the chairman lead us by the nose?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiao-zhenr"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "越想越伤脑筋……哎不对，我还没答应他见第二次呢，他说明天晚上再谈。",
+      "en": "This is such a headache… oh wait, I haven't even agreed to a second meeting — he wants to talk again tomorrow night.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shang-nao-jin"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥，先别头疼了，看我刚拍到的。",
+      "en": "Uh, save the headache — check out what I just snapped.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laowang",
+      "text": "这是……食堂二楼角落？大刘端着外卖站在主席桌边？他俩明显认识啊！",
+      "en": "Is that… the corner of the second floor? Daliu standing at the chairman's table holding a takeout order? They clearly know each other!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "早知道他俩认识，我刚才就凑近点拍了。",
+      "en": "Had I known they knew each other, I would've gotten closer for the shot.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zao-zhi-dao"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "不会吧，连大刘都在这盘棋里？我说他上回回消息怎么那么痛快！",
+      "en": "No way, even Daliu is part of this game? That explains why he replied so quickly last time!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "你先沉住气，别一激动就往群里发，回头人家说你小心眼儿、到处搜集证据。",
+      "en": "Calm down first. Don't get excited and blast it to the group — then people will call you petty and say you're collecting dirt everywhere.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiao-xin-yanr"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "行，那照片我先压着。总之明晚这第二次见，我必须把动机问清楚。",
+      "en": "Fine, I'll hold the photo. Either way, tomorrow night I HAVE to get his motives out in the open.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "所以老王，碰上这种事——主席私下找你帮忙查记录——你到底帮不帮？",
+      "en": "So, Lao Wang — with this happening, the chairman privately asking you to dig into records — are you going to do it or not?",
+      "tone": "invite",
+      "pauseAfterMs": 1000
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wo-gen-ni-jiang",
+      "term": "我跟你讲",
+      "pinyin": "wǒ gēn nǐ jiǎng",
+      "meaningEn": "listen, let me tell you",
+      "register": "spoken",
+      "example": "我跟你讲，这家店的老板娘以前是个歌手。",
+      "exampleEn": "Let me tell you — the owner of this place used to be a singer.",
+      "meaningZh": "引起注意，表示接下来要说的很重要",
+      "usageNote": "口语开场，引起对方注意，带点郑重或兴奋，随便场合都能用。",
+      "level": 5
+    },
+    {
+      "id": "expr:you-yan-li-jianr",
+      "term": "有眼力见儿",
+      "pinyin": "yǒu yǎnlijiànr",
+      "meaningEn": "perceptive; good at reading situations",
+      "register": "spoken",
+      "example": "小张特有眼力见儿，领导杯子一空他就去倒水。",
+      "exampleEn": "Zhang is really perceptive — he refills the boss's cup the second it's empty.",
+      "meaningZh": "会看场合、会察言观色，知道什么时候该做什么",
+      "usageNote": "夸人机灵、会来事儿，北方口语味儿浓，基本是褒义。",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-xin-yanr",
+      "term": "小心眼儿",
+      "pinyin": "xiǎoxīnyǎnr",
+      "meaningEn": "petty; narrow-minded",
+      "register": "spoken",
+      "example": "他就是小心眼儿，一句玩笑记了三天。",
+      "exampleEn": "He's just petty — he held a joke against me for three days.",
+      "meaningZh": "气量小，爱计较",
+      "usageNote": "说人气量小，轻微贬义，朋友之间也能开玩笑用。",
+      "level": 6
+    },
+    {
+      "id": "expr:da-zhe-kou",
+      "term": "打折扣",
+      "pinyin": "dǎ zhékòu",
+      "meaningEn": "to be discounted; reduced",
+      "register": "neutral",
+      "example": "没睡好，第二天工作效率肯定打折扣。",
+      "exampleEn": "If you don't sleep well, your work efficiency definitely takes a hit the next day.",
+      "meaningZh": "降低、减少（好处、效果等）",
+      "usageNote": "既指真的打折，也常比喻效果或好处减少，聊天里多用比喻义。",
+      "level": 6
+    },
+    {
+      "id": "expr:ceng-fan",
+      "term": "蹭饭",
+      "pinyin": "cèng fàn",
+      "meaningEn": "to mooch a meal",
+      "register": "slang",
+      "example": "周末又去我姐家蹭饭，顺便蹭了两袋水果。",
+      "exampleEn": "Went to my sister's for a free meal again this weekend — and scored two bags of fruit too.",
+      "meaningZh": "在别人那儿白吃饭",
+      "usageNote": "玩笑话，说自己或别人在别人家/别人那儿白吃一顿，自嘲时最常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:zao-zhi-dao",
+      "term": "早知道",
+      "pinyin": "zǎo zhīdào",
+      "meaningEn": "had I known earlier…",
+      "register": "spoken",
+      "example": "早知道今天下雨，我就带伞了。",
+      "exampleEn": "Had I known it would rain today, I'd have brought an umbrella.",
+      "meaningZh": "表示后悔没提前知道",
+      "usageNote": "后面常接'就……'，表示后悔，语气可以夸张也可以认真。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zuo-mo",
+    "expr:jiao-zhenr",
+    "expr:shang-nao-jin"
+  ],
+  "mission": {
+    "question": "主席让老王帮忙偷偷查奖学金的评分记录，你觉得老王该不该帮？这是见义勇为还是被人当枪使？",
+    "questionEn": "The chairman wants Lao Wang to secretly dig into the scholarship scoring records. Should he do it — is that doing the right thing, or just being used?",
+    "mustUse": [
+      "expr:wo-gen-ni-jiang",
+      "expr:da-zhe-kou"
+    ],
+    "starter": "要是我的话，我跟你讲……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-09T03:58:55.899Z",
+  "focus": {
+    "words": [
+      "书法",
+      "情形",
+      "主管",
+      "鸭子",
+      "奖励",
+      "查询",
+      "不耐烦",
+      "来信",
+      "向导"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9176706827309237,
+    "challengeShare": 0.09036144578313253,
+    "coverageByLevel": {
+      "1": 0.606425702811245,
+      "2": 0.7449799196787149,
+      "3": 0.8112449799196787,
+      "4": 0.8734939759036144,
+      "5": 0.9176706827309237,
+      "6": 0.9417670682730924,
+      "7": 0.9738955823293173
+    },
+    "aboveLevel": [
+      "趟",
+      "啦",
+      "小气",
+      "嘛",
+      "表态",
+      "夸",
+      "表白",
+      "一眼",
+      "不起眼",
+      "评",
+      "露面",
+      "惊",
+      "出面",
+      "捡",
+      "牵",
+      "哎",
+      "头疼",
+      "角落",
+      "端",
+      "凑",
+      "棋",
+      "搜集",
+      "碰上",
+      "私下"
+    ],
+    "gradedAt": "2026-12-09T03:58:55.908Z"
+  }
+}

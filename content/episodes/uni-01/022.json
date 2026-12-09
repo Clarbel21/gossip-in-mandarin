@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-022",
+  "seriesId": "uni-01",
+  "episode": 22,
+  "level": 5,
+  "title": "他约我今晚见面",
+  "teaser": "老王鼓起勇气回了消息，学生会主席约他食堂见面，结果这顿饭越吃越不对劲。",
+  "teaserEn": "Lao Wang finally replies — the student council president invites him to dinner, and the meal gets weirder by the minute.",
+  "previously": "上集大刘回消息说出送外卖的原因，小雨当众问老王想说什么，最后老王还在纠结要不要回复、敢不敢去见。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，我回了！那个……主席居然秒回我，还约我今晚食堂二楼见面！",
+      "en": "Guys, I replied! And... the president replied instantly and asked to meet me at the canteen tonight, second floor!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，你这反应，搞得跟表白成功了一样。二楼哪家窗口？",
+      "en": "Hilarious, you sound like you just got a confession accepted. Which stall on the second floor?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "不是吃的问题！我手都在抖，万一他另有别的意思呢？",
+      "en": "It's not about the food! My hands are shaking — what if he's got some other motive?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。你想想，以往主席从来不搭理班干部，这回突然约你吃饭，肯定有事。",
+      "en": "Calm down first. Think about it — in the past he never paid attention to class officers. Suddenly inviting you to dinner? Something's up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xian-bie-ji"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "那他是不是想跟我套近乎？啊？",
+      "en": "So is he trying to cozy up to me? Huh?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，二楼五号窗口的香肠绝了，你要去就帮我带一根，别光顾着琢磨点啥。",
+      "en": "Who cares — the sausages at window five on floor two are amazing. Grab me one, just don't spend forever agonizing over what to order.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zuo-mo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "……回来了，家人们，事儿大了。他把碗一推，给我透了个底。",
+      "en": "...I'm back. Guys, this is serious. He pushed his bowl aside and gave me the inside scoop.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tingting",
+      "text": "说，一个字都别漏。",
+      "en": "Tell us. Don't leave out a single word.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "他说奖学金名单其实早就内定了，剩下的名额还有操作空间，让我帮忙稳住班里情绪。",
+      "en": "He said the scholarship list is already fixed internally, and the spots left over have room to be manipulated — he wants me to keep the class calm.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "我去，这比剧情还离谱。",
+      "en": "Whoa, that's wilder than a TV drama.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，这件事有三个不对。第一，为什么找你不找别人？第二，这不就是想让你闭嘴吗？第三……",
+      "en": "Let's be logical. Three things are off. One: why you and not anyone else? Two: this is just asking you to shut up. Three...",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，反正也轮不到我，能捡便宜就捡呗。人家主席多器重你啊。",
+      "en": "Whatever, it wouldn't be me anyway. Might as well grab a freebie. The president clearly thinks so highly of you.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jian-pian-yi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "你还有心思开玩笑？这种事就得较真儿！你要珍惜自己的投票权。",
+      "en": "You're still in the mood for jokes? This is exactly the kind of thing to take seriously! You should value your own right to vote.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhenr"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我连评都没评过，珍不珍惜有啥区别。",
+      "en": "I've never even been nominated — what difference does valuing it make?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "所以得找陈老师调解一下，这事瞒不住的。",
+      "en": "So we should ask Teacher Chen to mediate. This can't stay hidden.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "不行不行，万一搞砸了，大家还以为是我去告状的，太伤脑筋了。",
+      "en": "No way — if it blows up, everyone will think I'm the one who reported it. Such a headache.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shang-nao-jin"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我知道你不想走弯路惹麻烦，可你现在不上报，回头查出来，你就是那个背锅的。",
+      "en": "I know you don't want to take a wrong turn and make a mess of this, but if this comes out later, you're the one who takes the fall.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-wan-lu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "哎呀，让我琢磨琢磨……你让我沉住气想想行不行，别催我！",
+      "en": "Ugh, let me think it over... let me calm down and think, okay? Stop pushing me!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuo-mo",
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥，大刘天天送外卖都不吭声，你们吵什么，这事估计早就这样了。",
+      "en": "Uh, Da Liu delivers food every day without a peep — why are you two fighting? This has probably been the norm forever.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "那倒也是，可大刘知道多少？谁知道他是不是也在里面？",
+      "en": "Fair point — but how much does Da Liu know? What if he's in on it too?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:na-dao-ye-shi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "……别说了，我手机响了。",
+      "en": "...Stop. My phone just buzzed.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "主席发的：'对了，大刘那边我打过招呼了，你懂的。'",
+      "en": "It's from the president: 'Oh right, I've already had a word with Da Liu. You know what I mean.'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "akai",
+      "text": "不会吧，连大刘都在这盘棋里？",
+      "en": "No way — even Da Liu is part of this game?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。老王，你今晚，到底还见不见他第二次？",
+      "en": "Hold on. Lao Wang — are you actually meeting him a second time tonight or not?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xian-bie-ji"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "要是你的话，你敢去吗？评论区跟我说说，这事儿到底该不该管？",
+      "en": "If it were you, would you dare go? Tell me in the comments — should anyone get involved in this or not?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xian-bie-ji",
+      "term": "先别急",
+      "pinyin": "xiān bié jí",
+      "meaningEn": "hold on, don't rush",
+      "register": "spoken",
+      "example": "先别急，我话还没说完呢。",
+      "exampleEn": "Hold on, I haven't finished talking yet.",
+      "meaningZh": "先冷静一下，别着急",
+      "usageNote": "常用来劝人冷静下来再说话或行动，语气温和，朋友之间非常常用",
+      "level": 5
+    },
+    {
+      "id": "expr:na-dao-ye-shi",
+      "term": "那倒也是",
+      "pinyin": "nà dǎo yě shì",
+      "meaningEn": "fair point; I guess that's true",
+      "register": "spoken",
+      "example": "那倒也是，没带钱包确实付不了款。",
+      "exampleEn": "Fair point — without your wallet you really can't pay.",
+      "meaningZh": "承认对方说的有道理",
+      "usageNote": "让步时用，表示'你说得对，但……'，语气不强硬，很口语",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-wan-lu",
+      "term": "走弯路",
+      "pinyin": "zǒu wān lù",
+      "meaningEn": "to take a detour; waste time on a wrong path",
+      "register": "spoken",
+      "example": "自学要是没人指导，很容易走弯路。",
+      "exampleEn": "If you self-study without guidance, you'll easily waste time going down the wrong path.",
+      "meaningZh": "做事方法不对，多花时间精力",
+      "usageNote": "形容学习、办事走了不必要的弯路，很日常的表达",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-zhenr",
+      "term": "较真儿",
+      "pinyin": "jiào zhēnr",
+      "meaningEn": "to take things too seriously; to insist on the details",
+      "register": "spoken",
+      "example": "他这人特别较真儿，菜单上一个错字都能找经理理论半天。",
+      "exampleEn": "He really insists on details — one typo on the menu and he'll argue with the manager forever.",
+      "meaningZh": "认真计较，非要把事情弄清楚",
+      "usageNote": "常带一点'没必要这么认真'的意思，但也可以是夸人认真，中性偏口语",
+      "level": 5
+    },
+    {
+      "id": "expr:zuo-mo",
+      "term": "琢磨",
+      "pinyin": "zuó mo",
+      "meaningEn": "to think over; to ponder",
+      "register": "spoken",
+      "example": "这事儿我琢磨了一晚上，还是没想明白。",
+      "exampleEn": "I thought it over all night and still can't figure it out.",
+      "meaningZh": "反复想、考虑",
+      "usageNote": "口语里非常常用的'想'，比'思考'随意得多",
+      "level": 5
+    },
+    {
+      "id": "expr:shang-nao-jin",
+      "term": "伤脑筋",
+      "pinyin": "shāng nǎo jīn",
+      "meaningEn": "to be a headache; troublesome",
+      "register": "spoken",
+      "example": "选哪门选修课真伤脑筋，两门我都想上。",
+      "exampleEn": "Choosing which elective is such a headache — I want to take both.",
+      "meaningZh": "让人费心思、头疼",
+      "usageNote": "形容事情难办，语气比'麻烦'更无奈一些",
+      "level": 5
+    },
+    {
+      "id": "expr:jian-pian-yi",
+      "term": "捡便宜",
+      "pinyin": "jiǎn pián yi",
+      "meaningEn": "to snag a bargain; benefit without effort",
+      "register": "slang",
+      "example": "双十一他捡了个大便宜，半价买了个新手机。",
+      "exampleEn": "During the sale he snagged a great deal — half price on a new phone.",
+      "meaningZh": "占到便宜、不费劲得到好处",
+      "usageNote": "略带贬义或自嘲，指顺手套到的便宜，朋友之间开玩笑常用",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:chen-zhu-qi",
+    "expr:tao-jin-hu"
+  ],
+  "mission": {
+    "question": "如果你是老王，你会像婷婷一样较真儿去举报，还是先沉住气别声张？名单内定这种事，到底该不该管？",
+    "questionEn": "If you were Lao Wang, would you be like Tingting and take it seriously enough to report it, or keep calm and stay quiet? Should anyone even get involved with a rigged scholarship list?",
+    "mustUse": [
+      "expr:jiao-zhenr",
+      "expr:zou-wan-lu"
+    ],
+    "starter": "讲道理啊，我觉得……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-09T03:51:20.388Z",
+  "focus": {
+    "words": [
+      "以往",
+      "调解",
+      "珍惜",
+      "剩下",
+      "香肠"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8804071246819338,
+    "challengeShare": 0.1297709923664122,
+    "coverageByLevel": {
+      "1": 0.6081424936386769,
+      "2": 0.7150127226463104,
+      "3": 0.7786259541984732,
+      "4": 0.8320610687022901,
+      "5": 0.8804071246819338,
+      "6": 0.926208651399491,
+      "7": 0.9720101781170484
+    },
+    "aboveLevel": [
+      "表白",
+      "窗口",
+      "抖",
+      "另",
+      "从来不",
+      "搭",
+      "理",
+      "干部",
+      "有事",
+      "啦",
+      "绝",
+      "光顾",
+      "名额",
+      "情绪",
+      "剧情",
+      "谱",
+      "闭",
+      "捡",
+      "心思",
+      "投票",
+      "权",
+      "评",
+      "瞒",
+      "砸",
+      "告状",
+      "惹",
+      "上报",
+      "哎呀",
+      "催",
+      "谁知道",
+      "别说",
+      "棋",
+      "不见"
+    ],
+    "gradedAt": "2026-12-09T03:51:20.395Z"
+  }
+}

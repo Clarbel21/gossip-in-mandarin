@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-023",
+  "seriesId": "flat-01",
+  "episode": 23,
+  "level": 5,
+  "title": "刘阿姨的条件",
+  "teaser": "房租不涨的代价来了：元旦之后，房子要挂牌卖，还得配合看房——而阿豪居然跟中介有说有笑？",
+  "teaserEn": "The price of no rent hike: after New Year's Day the place goes on the market — and why is A-Hao chumming up with the agent?",
+  "previously": "上集小周的猫被张叔抓个正着，阿豪的紧急联系人竟是林姐；正当大家围着摊牌的消息吃瓜，刘阿姨突然在群里发了条语音：房租不涨，但她有个条件。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "来了来了，刘阿姨的语音到了，我跟你讲，这条我等了一上午了。",
+      "en": "Here it is! Liu Ayi's voice message — I've been waiting all morning for this one, I'm telling you.",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:wo-gen-ni-jiang"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不先冷静点听？四十多秒呢，别又按了两倍速。",
+      "en": "Um… maybe listen calmly this time? It's over forty seconds — don't put it on double speed again.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "两倍速怎么了？吃瓜要讲效率，慢悠悠听，瓜都凉了。",
+      "en": "What's wrong with double speed? Gossip is all about efficiency — listen too slow and the melon goes cold.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chi-gua"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "好啦好啦，你放你放嘛，我就是提醒一下哈。",
+      "en": "Fine, fine, play it — I was just giving you a heads-up, that's all.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "'房租给你们不涨，涨到元旦……但是元旦之后，这房子要挂牌出售。'",
+      "en": "'I won't raise your rent until New Year's… but after that, the place goes up for sale.'",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "等等，后面还有——'期间请配合中介随时带人看房，保持屋内面貌整洁哈。'",
+      "en": "Wait, there's more — 'during that time please cooperate with viewings anytime, and keep the place tidy.'",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "不会吧？随时带人来看房？那我那猫……",
+      "en": "No way? Viewings anytime? What about my cat…",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-hui-ba"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用听吗？这就是变相赶我们走啊！房租不涨是糖，挂牌卖房才是刀。",
+      "en": "You still need to hear more? This is kicking us out in disguise! The no-hike is the candy, the sale is the knife.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们先别激动嘛。当前这个市场，房子哪那么好卖？说不定能拖个大半年。",
+      "en": "Don't get worked up yet. The market's tough right now — maybe it drags on for half a year or more.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "拖有什么用？你不会是想趁机砍价，把房子买下来吧？",
+      "en": "What good is dragging? Don't tell me you're thinking of lowballing and buying the place?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说嘛，也没别的意思哈，买房又不是什么坏主意……",
+      "en": "I just said it casually, no other meaning — buying isn't such a bad idea…",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "服了，你这一根筋都拐到买房上去了，咱先解决看房的事行不行？",
+      "en": "Unbelievable — your one-track mind has already swerved into buying. Can we deal with the viewings first?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-gen-jin",
+        "expr:fu-le"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我刚下楼取快递，看见阿豪跟中介小哥在小区门口聊天。",
+      "en": "Um… I just went down to grab a package and saw A-Hao chatting with the agent at the gate.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "等会儿，阿豪？他跟中介聊什么？",
+      "en": "Hold on — A-Hao? What was he doing with the agent?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "聊得可热络了，还凑一起看手机，屏幕上像是房源……后来呢我就没敢跟下去。",
+      "en": "Really friendly — they even leaned in over a phone, looked like a listing… after that I didn't dare follow.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hou-lai-ne"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！天天来蹭饭蹭住，一分钱水电不交，现在连房子他都打上主意了！",
+      "en": "Called it! Free meals, free lodging, doesn't pay a cent of utilities — now he's got designs on the apartment too!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ceng-fan"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "话不能这么说嘛，也许人家就是随口聊聊，帮刘阿姨问两句，很正常哈。",
+      "en": "You can't put it that way. Maybe they were just chatting, helping Liu Ayi with a question or two — totally normal.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "正常？你呀，就是死心眼儿，非得把人往好处想，被卖了都不知道。",
+      "en": "Normal? You're hopelessly stubborn — always assuming the best, you wouldn't know if you were being sold off.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:si-xin-yanr"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧……这条件接不接真伤脑筋。不配合，房子卖不掉更麻烦；配合吧，天天有人来看，猫藏哪儿？",
+      "en": "I think… whether to accept this is a real headache. Refuse and the sale stalls, worse for everyone; accept and strangers walk through daily — where do I hide the cat?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shang-nao-jin"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "……他还真问到点子上了，猫的事儿我确实没想到。",
+      "en": "…He actually has a point — I hadn't thought about the cat.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "啊，阿豪发消息了——'今晚我有事跟你们说，关于这套房子的。'",
+      "en": "Oh — A-Hao just messaged: 'Tonight I have something to tell you all, about this apartment.'",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "听明白了没？他果然有猫腻！这人靠谱不靠谱，今晚就见分晓。",
+      "en": "You hear that? He's definitely up to something! Whether he's trustworthy — tonight we'll find out.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kao-pu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行……反正今晚这瓜，我是吃定了。",
+      "en": "Whatever works… either way, I'm not missing tonight's drama.",
+      "tone": "deadpan",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "aqing",
+      "text": "要是换成你，这条四十秒语音，你接还是不接？",
+      "en": "If it were you — a forty-second voice message like that — would you take the deal or not?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wo-gen-ni-jiang",
+      "term": "我跟你讲",
+      "pinyin": "wǒ gēn nǐ jiǎng",
+      "meaningEn": "let me tell you (used to grab attention before a point)",
+      "register": "spoken",
+      "example": "我跟你讲，这家店的老板换了，味道完全不一样了。",
+      "exampleEn": "Let me tell you — the owner of this shop changed, and the food is totally different now.",
+      "meaningZh": "引起对方注意，强调下面的话很重要",
+      "usageNote": "Very common opener when someone wants to emphasize or gossip. Neutral, friendly, slightly dramatic.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-hui-ba",
+      "term": "不会吧",
+      "pinyin": "bù huì ba",
+      "meaningEn": "no way / you're kidding",
+      "register": "spoken",
+      "example": "他今天又迟到？不会吧，这周都第三次了。",
+      "exampleEn": "He's late again today? No way — that's the third time this week.",
+      "meaningZh": "表示惊讶、不敢相信",
+      "usageNote": "Reaction to surprising news. Light, everyday; not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:hou-lai-ne",
+      "term": "后来呢",
+      "pinyin": "hòu lái ne",
+      "meaningEn": "and then? what happened next?",
+      "register": "spoken",
+      "example": "你们俩吵完架呢？后来呢？快说！",
+      "exampleEn": "So you two argued and then? What happened next? Tell me!",
+      "meaningZh": "追问故事的后续",
+      "usageNote": "Used when listening to a story and you want the next part. Shows interest; totally casual.",
+      "level": 5
+    },
+    {
+      "id": "expr:ceng-fan",
+      "term": "蹭饭",
+      "pinyin": "cèng fàn",
+      "meaningEn": "to mooch a meal off someone",
+      "register": "slang",
+      "example": "他又来我家蹭饭了，还嫌我妈做的菜咸。",
+      "exampleEn": "He came to mooch dinner at my place again — and complained my mom's cooking was too salty.",
+      "meaningZh": "吃别人的饭，不出钱不出力",
+      "usageNote": "Playful tease, slightly negative but usually among friends; can be self-deprecating too.",
+      "level": 5
+    },
+    {
+      "id": "expr:shang-nao-jin",
+      "term": "伤脑筋",
+      "pinyin": "shāng nǎo jīn",
+      "meaningEn": "a real headache; troublesome to think about",
+      "register": "spoken",
+      "example": "周末去哪玩真伤脑筋，每个人都想去不同的地方。",
+      "exampleEn": "Where to go this weekend is a real headache — everyone wants somewhere different.",
+      "meaningZh": "让人头疼、难决定",
+      "usageNote": "Common when facing a tricky decision. Mild, everyday complaint.",
+      "level": 5
+    },
+    {
+      "id": "expr:si-xin-yanr",
+      "term": "死心眼儿",
+      "pinyin": "sǐ xīn yǎnr",
+      "meaningEn": "stubbornly single-minded; stubbornly seeing only one side",
+      "register": "slang",
+      "example": "你别死心眼儿了，那家店关门了咱换一家不行吗？",
+      "exampleEn": "Stop being so single-minded — that shop closed, can't we just pick another one?",
+      "meaningZh": "认死理、不变通",
+      "usageNote": "Teasing or mildly critical; said to someone's face among friends but not to strangers.",
+      "level": 6
+    },
+    {
+      "id": "expr:kao-pu",
+      "term": "靠谱",
+      "pinyin": "kào pǔ",
+      "meaningEn": "reliable; dependable",
+      "register": "slang",
+      "example": "新来的实习生挺靠谱的，交代的事从没出过错。",
+      "exampleEn": "The new intern is pretty reliable — nothing he's been assigned has ever gone wrong.",
+      "meaningZh": "可靠、可信",
+      "usageNote": "Extremely common compliment or doubt ('靠谱吗？'). Casual and positive/negative depending on context.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:chi-gua",
+    "expr:yi-gen-jin",
+    "expr:fu-le"
+  ],
+  "mission": {
+    "question": "刘阿姨的条件：房租不涨，但元旦后要配合卖房、随时看房——你会接吗？你觉得阿豪跟中介走那么近，是想帮忙还是想买房？",
+    "questionEn": "Liu Ayi's condition: no rent hike, but cooperate with viewings after New Year's as the place goes up for sale. Would you take the deal? And do you think A-Hao is helping the agent — or planning to buy?",
+    "mustUse": [
+      "expr:shang-nao-jin",
+      "expr:ceng-fan"
+    ],
+    "starter": "要我的话，这个条件……",
+    "partnerRole": "xiaozhou"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-09T03:52:20.375Z",
+  "focus": {
+    "words": [
+      "元旦",
+      "面貌",
+      "当前"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8817966903073287,
+    "challengeShare": 0.12735849056603774,
+    "coverageByLevel": {
+      "1": 0.5791962174940898,
+      "2": 0.6973995271867612,
+      "3": 0.7848699763593381,
+      "4": 0.8439716312056738,
+      "5": 0.8817966903073287,
+      "6": 0.9243498817966903,
+      "7": 0.950354609929078
+    },
+    "aboveLevel": [
+      "要不",
+      "啦",
+      "嘛",
+      "整洁",
+      "拖",
+      "趁机",
+      "砍",
+      "拐",
+      "小区",
+      "聊",
+      "凑",
+      "屏幕",
+      "蹭",
+      "非得",
+      "不知",
+      "藏",
+      "点子",
+      "有事",
+      "换成"
+    ],
+    "gradedAt": "2026-12-09T03:52:20.384Z"
+  }
+}

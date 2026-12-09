@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-022",
+  "seriesId": "office-01",
+  "episode": 22,
+  "level": 5,
+  "title": "小美自己走了？",
+  "teaser": "小美的工位空了，HR说她是自愿走的。真的只是走人这么简单吗？",
+  "teaserEn": "Xiaomei's desk is empty — did she quit on her own, or does she know something everyone else doesn't?",
+  "previously": "裁员名单流出，周姐名字排第一，丽丽说大家看到的不是真正的名单。今天小美没来上班，工位上的东西少了一大半。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "快快快，把门带上。你们俩猜猜今天谁没来？小美！东西全搬走了！",
+      "en": "Hurry, close the door. Guess who didn't show up today? Xiaomei! Her stuff is all gone!",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "不来的多了，王总也不天天来。你认真的吗？",
+      "en": "Plenty of people don't show up. The boss isn't here every day either. Are you serious?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我路过她工位，就剩一个杯子和几根指甲刀那种小东西了，绝了。",
+      "en": "I walked past her desk — only a cup and tiny things like a nail clipper left. Unbelievable.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小点儿声。都这种时候了，东西搬走不代表什么，说不定只是收拾收拾。",
+      "en": "Keep it down. At a time like this, a cleared desk doesn't mean much — she might just have tidied things up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "而且昨晚十二点她还在项目群里发消息，改一个注册页面的bug。像被裁的人吗？",
+      "en": "Besides, at midnight last night she was still posting in the project group, fixing a bug on a sign-up page. Does that look like someone laid off?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "偶然加班也可能是最后赶工啊！被裁前不得交接吗？",
+      "en": "Occasional late nights could just be a final sprint! Don't people hand over work before getting cut?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "说到这个……丽丽早上私下里跟我说，小美是自愿走的。你们琢磨琢磨这个词。",
+      "en": "Speaking of which... Lili told me privately this morning that Xiaomei left voluntarily. Chew on that word for a second.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:si-xia-li",
+        "expr:zi-yuan"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "自愿？行吧。谁被裁是自愿的，除非条件给到位了。",
+      "en": "Voluntary? Fine. Nobody's layoff is voluntary — unless the terms were good enough.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zi-yuan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，会不会是Kevin私下里给她透底了？他们俩最近走得挺近的！",
+      "en": "Wait — could Kevin have tipped her off privately? Those two have been pretty close lately!",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:si-xia-li"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，别瞎猜。我就说一个事实：小美最近老往HR那边跑。",
+      "en": "You two, stop guessing. I'll just state one fact: Xiaomei has been going to HR a lot recently.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "哦？这就有意思了。丽丽嘴严，她能跟小美聊什么？",
+      "en": "Oh? Now that's interesting. Lili keeps her mouth shut — what could she be discussing with Xiaomei?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "公司在推一个方案，自愿离职可以拿补偿。另外听说总部想把业务转向欧洲市场。",
+      "en": "The company is pushing a plan: leave voluntarily and you get compensation. Also, word is headquarters wants to pivot the business toward the European market.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zi-yuan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等等，欧洲区那边是不是有个新项目要注册？我好像在群里瞥过一眼！",
+      "en": "Hold on — isn't there a new project in the Europe region that needs registering? I think I glimpsed it in a group chat!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "小美这眼光可以啊，抢在名单出来前自己走，还可能捞个欧洲项目的推荐名额。这不是被裁，这是捡便宜。",
+      "en": "Well, sharp move by Xiaomei. Quitting before the list drops, possibly grabbing a referral spot on the Europe project. That's not being cut, that's scoring a deal.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不会吧，也太会来事了吧！我们还在猜名单呢，人家早就安排好了？",
+      "en": "No way, that's such smooth operator behavior! We're still guessing about the list and she's already got it all arranged?",
+      "tone": "surprised",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:hui-lai-shi"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。人往高处走，她要真想走，谁拦也没用。这事儿没那么简单，但也不用骂她。",
+      "en": "Listen to me. People climb upward — if she really wanted to go, nobody could stop her. It's more complicated than it looks, but no need to bash her.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那丽丽今天还拦着不让说名单的事，见人就拐弯抹角的。",
+      "en": "And Lili was blocking anyone from talking about the list today, beating around the bush with everyone.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:guai-wan-mo-jiao"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "她是在给Kevin找台阶。这名单一出来，新总监脸上也不好看，给人台阶、点到为止最体面。",
+      "en": "She's looking for a way to save Kevin's face. Once the list comes out, the new director loses face too — throwing people a lifeline and stopping at just a hint is the classiest move.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dian-dao-wei-zhi",
+        "expr:zhao-tai-jie"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "装糊涂呗。这事谁不是心知肚明？名单都要出了，装给空气听吗。",
+      "en": "Playing dumb, that's all. Who here doesn't already know what's up? The list is about to drop — performing for thin air?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-zhi-du-ming",
+        "expr:zhuang-hu-tu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "要不这样，中午我买烤鸭，顺便去问问小美本人？",
+      "en": "How about this — I'll grab roast duck at lunch and casually ask Xiaomei herself?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "开玩笑吧你。她连走都没跟任何人打招呼，会跟你交底？",
+      "en": "You're kidding, right? She didn't even say goodbye to anyone — she'd confide in you?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "买烤鸭诚意满满的好吧！她上回还说想……",
+      "en": "The roast duck is full sincerity, okay! Last time she even said she wanted...",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "嘘——稍等，我手机响了。",
+      "en": "Shh — hold on, my phone just buzzed.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "是小美发的……我念给你们：'周姐，如果HR找你们签任何东西，先别签。'",
+      "en": "It's from Xiaomei... I'll read it to you: 'Zhou-jie, if HR asks you to sign anything, don't sign it yet.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "什么意思？签东西？签什么？她怎么知道HR要找我们？！",
+      "en": "What does that mean? Sign something? Sign what? How does she know HR is coming to us?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "先别喊。她人都走了，还提醒咱们……这已经不是八卦了。",
+      "en": "Keep it down. She's already gone and she's still warning us... this is beyond gossip now.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们记住她这句话，一个字都别多问。走，回工位，装没事。",
+      "en": "Remember exactly what she said, and don't ask a single extra question. Let's go back to our desks and act like nothing happened.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那……烤鸭还买吗？",
+      "en": "So... are we still getting the roast duck?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:si-xia-li",
+      "term": "私下里",
+      "pinyin": "sīxià li",
+      "meaningEn": "privately; off the record",
+      "register": "spoken",
+      "example": "这事他私下里跟我提过，没在会上说。",
+      "exampleEn": "He mentioned this to me privately; he never brought it up in the meeting.",
+      "meaningZh": "不公开地、私下",
+      "usageNote": "Very common in office talk. Neutral, describes conversations or actions that aren't public. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:guai-wan-mo-jiao",
+      "term": "拐弯抹角",
+      "pinyin": "guǎi wān mò jiǎo",
+      "meaningEn": "to beat around the bush",
+      "register": "spoken",
+      "example": "有话直说吧，别拐弯抹角了，我赶时间。",
+      "exampleEn": "Just say it straight, stop beating around the bush — I'm in a hurry.",
+      "meaningZh": "说话绕圈子，不直接说",
+      "usageNote": "Common idiom for indirect speech. Often used with 不: 别拐弯抹角. Casual, slightly impatient tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zi-yuan",
+      "term": "自愿",
+      "pinyin": "zìyuàn",
+      "meaningEn": "voluntary; of one's own will",
+      "register": "neutral",
+      "example": "他自愿报了加班，没人逼他。",
+      "exampleEn": "He signed up for overtime voluntarily; nobody forced him.",
+      "meaningZh": "自己愿意的，不是被迫的",
+      "usageNote": "Neutral word, but in workplace gossip saying someone left 'voluntarily' often hints it wasn't really voluntary.",
+      "level": 5
+    },
+    {
+      "id": "expr:hui-lai-shi",
+      "term": "会来事",
+      "pinyin": "huì lái shì",
+      "meaningEn": "socially savvy; good at reading situations and playing the game",
+      "register": "spoken",
+      "example": "新来的实习生真会来事，第一天就把所有人的咖啡都记住了。",
+      "exampleEn": "The new intern is really socially savvy — on day one she already remembered everyone's coffee order.",
+      "meaningZh": "善于察言观色、把事情办得让人满意",
+      "usageNote": "Colloquial. Can be a compliment or a slightly envious jab depending on tone. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:dian-dao-wei-zhi",
+      "term": "点到为止",
+      "pinyin": "diǎn dào wéi zhǐ",
+      "meaningEn": "to stop at just a hint; say just enough, no more",
+      "register": "spoken",
+      "example": "老板批评他就点到为止，没提具体名字。",
+      "exampleEn": "The boss only hinted at the criticism and stopped there, without naming anyone.",
+      "meaningZh": "只说一点，不说透",
+      "usageNote": "Describes tactful communication — you hint at the issue and stop. Positive, mature tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:xin-zhi-du-ming",
+    "expr:zhao-tai-jie",
+    "expr:zhuang-hu-tu"
+  ],
+  "mission": {
+    "question": "要是你发现小美是自愿走的，还可能拿到了好去处，你觉得她是聪明，还是对同事不够意思？你要不要去问她本人？",
+    "questionEn": "If Xiaomei left voluntarily and possibly landed a better opportunity, is she smart or just looking out for herself? And would you go ask her directly?",
+    "mustUse": [
+      "expr:hui-lai-shi",
+      "expr:guai-wan-mo-jiao"
+    ],
+    "starter": "要我说，小美这波操作……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-09T03:50:11.756Z",
+  "focus": {
+    "words": [
+      "转向",
+      "欧洲",
+      "烤鸭",
+      "注册",
+      "偶然",
+      "自愿",
+      "眼光",
+      "指甲"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9206680584551148,
+    "challengeShare": 0.08977035490605428,
+    "coverageByLevel": {
+      "1": 0.6367432150313153,
+      "2": 0.7599164926931107,
+      "3": 0.8183716075156576,
+      "4": 0.8559498956158664,
+      "5": 0.9206680584551148,
+      "6": 0.9352818371607515,
+      "7": 0.9812108559498957
+    },
+    "aboveLevel": [
+      "路过",
+      "绝",
+      "裁",
+      "交接",
+      "琢磨",
+      "到位",
+      "瞎",
+      "哦",
+      "聊",
+      "离职",
+      "总部",
+      "一眼",
+      "捞",
+      "推荐",
+      "名额",
+      "捡",
+      "拦",
+      "总监",
+      "体面",
+      "要不",
+      "顺便",
+      "打招呼",
+      "诚意",
+      "八卦"
+    ],
+    "gradedAt": "2026-12-09T03:50:11.765Z"
+  }
+}
