@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "你们猜我昨天听说什么了？有人在竞争对手公司楼下看见阿杰了。",
-      "en": "Guess what I heard yesterday? Someone saw Ajie outside a competitor's office.",
+      "text": "你们猜我昨天听说什么了？有人在竞争对手公司的地下车库看见阿杰了。",
+      "en": "Guess what I heard yesterday? Someone saw A-Jie in the underground car park of a competitor's building.",
       "tone": "hook",
       "pauseAfterMs": 400
     },
@@ -108,13 +108,6 @@
       "en": "Left side... took the subway. The doctor gave me an anti-inflammatory injection first, extraction once it went down. I wasn't planning on this much detail.",
       "tone": "annoyed",
       "pauseAfterMs": 500
-    },
-    {
-      "speaker": "xiaolin",
-      "text": "地铁那么挤，你一个乘客哪站上的哪站下的都记得？",
-      "en": "The subway's packed — how does a passenger remember exactly which stop you got on and off?",
-      "tone": "teasing",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -205,8 +198,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "别吧，我还在幻想年底有年终奖呢。",
-      "en": "Don't! I'm still fantasizing about a year-end bonus.",
+      "text": "别吧，我还在幻想年底拿了年终奖去考驾照呢。",
+      "en": "No way, I'm still dreaming of getting a year-end bonus and using it to get my driver's licence.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -365,14 +358,11 @@
       "电子版",
       "毕竟",
       "线路",
-      "大街",
-      "治病",
       "长远",
       "幻想",
       "注射",
       "终点",
       "调动",
-      "乘客",
       "诊断"
     ],
     "grammar": [
@@ -381,16 +371,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9381443298969072,
-    "challengeShare": 0.08762886597938144,
+    "knownCoverage": 0.9363395225464191,
+    "challengeShare": 0.09018567639257294,
     "coverageByLevel": {
-      "1": 0.6237113402061856,
-      "2": 0.7603092783505154,
-      "3": 0.8221649484536082,
-      "4": 0.8582474226804123,
-      "5": 0.9123711340206185,
-      "6": 0.9381443298969072,
-      "7": 0.979381443298969
+      "1": 0.6153846153846154,
+      "2": 0.7506631299734748,
+      "3": 0.8143236074270557,
+      "4": 0.8541114058355438,
+      "5": 0.9098143236074271,
+      "6": 0.9363395225464191,
+      "7": 0.9787798408488063
     },
     "aboveLevel": [
       "拎",
@@ -409,6 +399,6 @@
       "年终",
       "哦"
     ],
-    "gradedAt": "2026-12-10T15:34:26.401Z"
+    "gradedAt": "2026-12-10T15:47:21.002Z"
   }
 }

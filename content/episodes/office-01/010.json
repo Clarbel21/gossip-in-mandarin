@@ -119,16 +119,9 @@
       ]
     },
     {
-      "speaker": "xiaolin",
-      "text": "唉，不是，我是真慌——我基金还亏着呢，这时候失业可怎么办啊？",
-      "en": "Ugh, no, I'm genuinely panicking — my funds are still in the red. What if I lose my job at a time like this?",
-      "tone": "confiding",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "ajie",
-      "text": "你这逻辑我都懒得反驳。这是Kevin在卖人情，想把人情转化成人心罢了。",
-      "en": "Your reasoning is too weak to bother refuting. This is Kevin doing favors, trying to turn those favors into loyalty, that's all.",
+      "text": "你这逻辑我都懒得反驳。这是Kevin在卖人情，收买人心罢了。",
+      "en": "Your reasoning is too weak to bother refuting. This is Kevin doing favors to buy loyalty, that's all.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -393,9 +386,7 @@
       "事后",
       "睡眠",
       "大熊猫",
-      "餐饮",
-      "基金",
-      "转化"
+      "餐饮"
     ],
     "grammar": [
       "g6-zao-bu-wan-bu",
@@ -403,16 +394,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.930327868852459,
-    "challengeShare": 0.12244897959183673,
+    "knownCoverage": 0.9293361884368309,
+    "challengeShare": 0.1257995735607676,
     "coverageByLevel": {
-      "1": 0.5942622950819673,
-      "2": 0.7069672131147541,
-      "3": 0.7971311475409836,
-      "4": 0.8422131147540983,
-      "5": 0.9077868852459017,
-      "6": 0.930327868852459,
-      "7": 0.9754098360655737
+      "1": 0.6017130620985011,
+      "2": 0.7130620985010707,
+      "3": 0.8051391862955032,
+      "4": 0.8479657387580299,
+      "5": 0.9057815845824411,
+      "6": 0.9293361884368309,
+      "7": 0.974304068522484
     },
     "aboveLevel": [
       "裁员",
@@ -424,13 +415,11 @@
       "发布会",
       "甜头",
       "人选",
-      "唉",
       "懒得",
       "反驳",
-      "人情",
+      "收买",
       "偏偏",
       "哎",
-      "收买",
       "用人",
       "思路",
       "安稳",
@@ -438,6 +427,6 @@
       "路子",
       "挂号"
     ],
-    "gradedAt": "2026-12-10T15:35:22.972Z"
+    "gradedAt": "2026-12-10T15:47:21.021Z"
   }
 }

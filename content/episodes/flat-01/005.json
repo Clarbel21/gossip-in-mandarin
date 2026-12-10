@@ -93,8 +93,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "等等……这个我得跟你们透个底。我上周倒垃圾，听见刘阿姨在楼下打电话，说她试图把房子卖了。",
-      "en": "Wait... I need to let you in on something. Last week while taking out the trash, I heard Aunt Liu on the phone downstairs saying she's trying to sell the place.",
+      "text": "等等……这个我得跟你们透个底。我上周倒垃圾，听见刘阿姨在楼下打电话，说这房子准备卖了。",
+      "en": "Wait... I need to let you in on something. Last week while taking out the trash, I heard Aunt Liu on the phone downstairs saying she's planning to sell.",
       "tone": "confiding",
       "pauseAfterMs": 700,
       "targets": [
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "卖房？！所以涨租是假的，从而逼我们搬走才是真的？我就说嘛，她哪能这么好心。",
-      "en": "Selling?! So the rent hike is fake, and squeezing us out is the real deal? I knew it—she'd never be that nice for nothing.",
+      "text": "卖房？！所以涨租是假的，逼我们搬走是真的？我就说嘛，她哪能这么好心。",
+      "en": "Selling?! So the rent hike is fake, and kicking us out is the real deal? I knew it—she'd never be that nice for nothing.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -182,8 +182,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "要按合同说，有戏。咱手里那份合同就是制约她的筹码。但她真要卖房的话……搬不搬，其实都是帮她腾地方。",
-      "en": "Contract-wise, yes. The contract we hold is our leverage over her. But if she really wants to sell... whether we move or not, we're clearing the place for her either way.",
+      "text": "要按合同说，有戏，那份合同多少能制约她一下。但她真要卖房的话……搬不搬，其实都是帮她腾地方。",
+      "en": "Going by the contract, we have a shot; that contract can rein her in a bit. But if she really sells... moving or not, we're just clearing the way for her.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -342,8 +342,6 @@
       "烤肉",
       "灾难",
       "制约",
-      "从而",
-      "试图",
       "搞好"
     ],
     "grammar": [
@@ -352,16 +350,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9258589511754068,
-    "challengeShare": 0.1301989150090416,
+    "knownCoverage": 0.9271402550091075,
+    "challengeShare": 0.12932604735883424,
     "coverageByLevel": {
-      "1": 0.5913200723327305,
-      "2": 0.7179023508137432,
-      "3": 0.7920433996383364,
-      "4": 0.8264014466546112,
-      "5": 0.8896925858951176,
-      "6": 0.9258589511754068,
-      "7": 0.9656419529837251
+      "1": 0.6029143897996357,
+      "2": 0.726775956284153,
+      "3": 0.7978142076502732,
+      "4": 0.8306010928961749,
+      "5": 0.8907103825136612,
+      "6": 0.9271402550091075,
+      "7": 0.9653916211293261
     },
     "aboveLevel": [
       "抖",
@@ -376,13 +374,12 @@
       "要不",
       "耗",
       "稀",
-      "筹码",
       "腾",
       "哎",
       "讨",
       "算盘",
       "缓缓"
     ],
-    "gradedAt": "2026-12-10T15:25:04.056Z"
+    "gradedAt": "2026-12-10T15:47:20.903Z"
   }
 }

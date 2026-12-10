@@ -80,8 +80,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "Kevin上午开会才离谱，搞得跟治理公司似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
-      "en": "Kevin's meeting this morning was the real joke — like he's running some governance campaign. He grilled us about this and that, project data, attendance records, even pulled up Xiaomei's overtime log.",
+      "text": "Kevin上午开会才离谱，搞得跟上面派来治理整顿似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
+      "en": "Kevin's meeting this morning was the real joke. Like he'd been sent from above to clean house, he grilled us on everything: project data, attendance records, he even dug up Xiaomei's overtime records.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -124,15 +124,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "呜，为什么啊！当代打工人的工资就这么不值钱吗？",
-      "en": "Why though! Is a modern worker's salary really worth that little?",
-      "tone": "annoyed",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "xiaolin",
-      "text": "……结果我下午偷偷溜过去看了一眼。名单又躺在出纸口，第一页扫过去我心里就咯噔一下——凶多吉少。完了，是不是连打印机都配备监控了？",
-      "en": "…So I snuck over this afternoon for a look. The list was sitting in the output tray again. One glance at the first page and my heart sank — bad news ahead. Ugh, is even the printer under surveillance now?",
+      "text": "……结果我下午偷偷溜过去看了一眼。那份名单又躺在出纸口，我第一页扫过去，心里就咯噔一下——凶多吉少。",
+      "en": "…So I snuck over this afternoon for a look. The list was sitting in the output tray again. One glance at the first page and my heart sank — bad news ahead.",
       "tone": "confiding",
       "pauseAfterMs": 600,
       "targets": [
@@ -268,13 +261,10 @@
     "words": [
       "传达",
       "损失",
-      "紧紧",
       "查出",
       "往后",
-      "当代",
       "分类",
       "治理",
-      "配备",
       "如同"
     ],
     "grammar": [
@@ -283,16 +273,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9331306990881459,
-    "challengeShare": 0.11246200607902736,
+    "knownCoverage": 0.9361022364217252,
+    "challengeShare": 0.10862619808306709,
     "coverageByLevel": {
-      "1": 0.5531914893617021,
-      "2": 0.7021276595744681,
-      "3": 0.7720364741641338,
-      "4": 0.8237082066869301,
-      "5": 0.8966565349544073,
-      "6": 0.9331306990881459,
-      "7": 0.9635258358662614
+      "1": 0.5623003194888179,
+      "2": 0.7060702875399361,
+      "3": 0.7795527156549521,
+      "4": 0.8338658146964856,
+      "5": 0.9009584664536742,
+      "6": 0.9361022364217252,
+      "7": 0.9648562300319489
     },
     "aboveLevel": [
       "财务",
@@ -303,9 +293,8 @@
       "缓",
       "溜",
       "一眼",
-      "监控",
       "分寸"
     ],
-    "gradedAt": "2026-12-10T15:35:12.265Z"
+    "gradedAt": "2026-12-10T15:47:21.016Z"
   }
 }

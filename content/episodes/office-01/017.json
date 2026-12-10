@@ -45,7 +45,7 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "王总！刚到！一身西装，皮鞋擦得锃亮，身后还率领着俩助理，直奔Kevin办公室，招呼都没打！",
+      "text": "王总！刚到！一身西装，皮鞋擦得锃亮，身后还跟着俩助理，直奔Kevin办公室，招呼都没打！",
       "en": "The boss! Just arrived! Full suit, shoes polished to a mirror shine, with two assistants in tow behind him — went straight to Kevin's office, didn't even say hi!",
       "tone": "hook",
       "pauseAfterMs": 300
@@ -87,8 +87,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句。他这是来摸底的。丽丽今天挨个部门询问业务和人数，就差说一句'以便了解情况'了。",
-      "en": "Listen to me. He's here to take the pulse of the team. Li-li's been going around asking every department about the business and headcount — practically announcing 'so as to better understand the situation' as she goes.",
+      "text": "听姐一句。他这是来摸底的。丽丽今天挨个部门询问，问的大都是业务和人数，一句多余的都没有。",
+      "en": "Listen to me. He's here to take the pulse of the team. Li-li's been going around asking every department today — mostly about the work and headcount, not one extra word.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -359,9 +359,7 @@
       "修养",
       "贺卡",
       "辅助",
-      "率领",
-      "高大",
-      "以便"
+      "高大"
     ],
     "grammar": [
       "g5-scope-adverbs",
@@ -369,16 +367,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9365750528541226,
-    "challengeShare": 0.07172995780590717,
+    "knownCoverage": 0.9347368421052632,
+    "challengeShare": 0.07352941176470588,
     "coverageByLevel": {
-      "1": 0.5961945031712473,
-      "2": 0.7484143763213531,
-      "3": 0.8097251585623678,
-      "4": 0.86892177589852,
-      "5": 0.9365750528541226,
-      "6": 0.9492600422832981,
-      "7": 0.9788583509513742
+      "1": 0.6042105263157894,
+      "2": 0.7557894736842106,
+      "3": 0.8147368421052632,
+      "4": 0.871578947368421,
+      "5": 0.9347368421052632,
+      "6": 0.9473684210526315,
+      "7": 0.9789473684210527
     },
     "aboveLevel": [
       "直奔",
@@ -387,6 +385,7 @@
       "裁员",
       "格",
       "挨",
+      "多余",
       "照办",
       "新人",
       "嘛",
@@ -398,6 +397,6 @@
       "哎",
       "偏偏"
     ],
-    "gradedAt": "2026-12-10T15:37:01.569Z"
+    "gradedAt": "2026-12-10T15:47:21.053Z"
   }
 }

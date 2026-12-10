@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "别看我，谁都别看我。我双手捂着脸从食堂跑回来的，这辈子没这么丢人过。",
-      "en": "Don't look at me, anyone. I ran back from the cafeteria covering my face with both hands. Never been this humiliated in my life.",
+      "text": "别看我，谁都别看我。我双手捂着脸从食堂跑回来的，这辈子没这么丢人过，出丑出到全校了。",
+      "en": "Don't look at me, nobody look at me. I ran back from the canteen with my face in my hands. I've never been so embarrassed; I made a fool of myself in front of the whole school.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -392,21 +392,22 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9211009174311927,
-    "challengeShare": 0.08256880733944955,
+    "knownCoverage": 0.9183303085299456,
+    "challengeShare": 0.0852994555353902,
     "coverageByLevel": {
-      "1": 0.5779816513761468,
-      "2": 0.7394495412844037,
-      "3": 0.8165137614678899,
-      "4": 0.8623853211009175,
-      "5": 0.9211009174311927,
-      "6": 0.9376146788990826,
-      "7": 0.9761467889908257
+      "1": 0.5771324863883848,
+      "2": 0.7386569872958257,
+      "3": 0.8148820326678766,
+      "4": 0.8602540834845736,
+      "5": 0.9183303085299456,
+      "6": 0.9346642468239564,
+      "7": 0.9745916515426497
     },
     "aboveLevel": [
       "别看",
       "捂",
       "丢人",
+      "出丑",
       "表白",
       "炸",
       "不知",
@@ -432,6 +433,6 @@
       "一行",
       "巧合"
     ],
-    "gradedAt": "2026-12-10T15:32:06.552Z"
+    "gradedAt": "2026-12-10T15:47:21.168Z"
   }
 }

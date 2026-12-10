@@ -253,6 +253,7 @@ Format: **ID · Owner · Task** → *Done when…* · depends on
 | T0.9 | WorkBuddy | done | #57 | official 71 + 67 HSK 5/6 grammar points, own summaries |
 | T5.1 | Claude | done | #51, #53 | coverage-steered generation, open-ended episodes |
 | T0.7 | Claude, WorkBuddy | done | #45, #47 | +72 expressions (8 L5, 64 L6), gossip and pushback phrases |
+| T5.2 | Claude | done | #69, #70, #71 | weave pass: "revise episodes" workflow rewrote lines in all 73 episodes with uncovered HSK 5 words; Claude reviewed every changed line. HSK 5 words 57.2% → 85.3% |
 | T4.3 | Claude | todo | | |
 
 Status values: `todo` · `in-progress` · `review` · `done` · `blocked`
