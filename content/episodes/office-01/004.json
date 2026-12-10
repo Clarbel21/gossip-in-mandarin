@@ -45,9 +45,16 @@
     },
     {
       "speaker": "ajie",
-      "text": "还挺文艺。下一步是不是得配篝火和吉他？",
-      "en": "How artsy. What's next, a bonfire and a guitar?",
+      "text": "还挺文艺。下一步是不是得配篝火和吉他，再请几只猴子来表演？",
+      "en": "How artsy. What's next—a bonfire, a guitar, and maybe a trained monkey act?",
       "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "最好再挂条横幅，搞得跟开幕式似的，剪个彩。",
+      "en": "Better yet, hang a banner and turn it into an opening ceremony—ribbon-cutting and all.",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -93,15 +100,15 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "你们俩，小点声。听姐一句，Kevin也不是针对谁，他刚来，总得搞点动静出来。",
-      "en": "You two, keep it down. Listen to me—Kevin isn't targeting anyone. He just arrived, he needs to make some noise.",
+      "text": "你们俩，小点声。听姐一句，总体上Kevin也不是针对谁，他刚来，总得搞点动静出来。",
+      "en": "You two, keep it down. Listen to me—overall, Kevin isn't targeting anyone. He just arrived, he needs to make some noise.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
     {
       "speaker": "zhoujie",
-      "text": "去就去呗，就当山里空气好，放松放松。",
-      "en": "Just go. Consider it fresh mountain air, a little break.",
+      "text": "去就去呗，那地方我熟悉，就当山里空气好，放松放松。",
+      "en": "Just go. I know that place well—consider it fresh mountain air, a little break.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -227,8 +234,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "他写的：「本次团建全员参加，到时候要宣布一件事。」就这一句。",
-      "en": "He wrote: 'Everyone must attend; an announcement will be made.' That's it.",
+      "text": "他写的：「本次团建全员参加，周六早八点在公司门口乘车出发，到时候要宣布一件事。」就这一句。",
+      "en": "He wrote: 'Everyone must attend; the bus departs from the office at eight Saturday morning; an announcement will be made.' That's it.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -358,7 +365,12 @@
       "想不到",
       "留言",
       "远方",
-      "探索"
+      "探索",
+      "乘车",
+      "熟悉",
+      "总体",
+      "开幕式",
+      "猴子"
     ],
     "grammar": [
       "g6-bushi-hai",
@@ -366,16 +378,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9088983050847458,
-    "challengeShare": 0.12184873949579832,
+    "knownCoverage": 0.9135559921414538,
+    "challengeShare": 0.11695906432748537,
     "coverageByLevel": {
-      "1": 0.5614406779661016,
-      "2": 0.6991525423728814,
-      "3": 0.809322033898305,
-      "4": 0.8516949152542372,
-      "5": 0.8919491525423728,
-      "6": 0.9088983050847458,
-      "7": 0.9639830508474576
+      "1": 0.555992141453831,
+      "2": 0.6954813359528488,
+      "3": 0.8015717092337917,
+      "4": 0.8428290766208252,
+      "5": 0.8958742632612967,
+      "6": 0.9135559921414538,
+      "7": 0.9646365422396856
     },
     "aboveLevel": [
       "凝聚",
@@ -402,6 +414,6 @@
       "迟早",
       "随大溜"
     ],
-    "gradedAt": "2026-12-02T15:34:48.604Z"
+    "gradedAt": "2026-12-10T15:34:03.617Z"
   }
 }

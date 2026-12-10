@@ -97,22 +97,29 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "哪颗？在哪家医院？怎么去的？",
-      "en": "Which tooth? Which hospital? How did you get there?",
+      "text": "哪颗？医生的诊断怎么说？怎么去的？",
+      "en": "Which tooth? What did the doctor's diagnosis say? How did you get there?",
       "tone": "curious",
       "pauseAfterMs": 400
     },
     {
       "speaker": "ajie",
-      "text": "左边……坐地铁。等会儿，先消炎再拔的，本来不打算说这么细。",
-      "en": "Left side... took the subway. Wait — I got the inflammation down first, extraction later. I wasn't planning on this much detail.",
+      "text": "左边……坐地铁。医生先注射消炎药，等消下去再拔。本来不打算说这么细。",
+      "en": "Left side... took the subway. The doctor gave me an anti-inflammatory injection first, extraction once it went down. I wasn't planning on this much detail.",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
     {
       "speaker": "xiaolin",
-      "text": "可照片上你是在城南，那边没有直达的线路啊。完了，穿帮了吧？",
-      "en": "But in the photo you're in the south of the city — no direct subway line there. Oh no, you've been caught out, haven't you?",
+      "text": "地铁那么挤，你一个乘客哪站上的哪站下的都记得？",
+      "en": "The subway's packed — how does a passenger remember exactly which stop you got on and off?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可照片上你是在城南，那边没有直达的线路，坐到终点还得倒半天车。完了，穿帮了吧？",
+      "en": "But in the photo you're in the south of the city — no direct line there, you'd ride to the terminus and still have to transfer forever. Oh no, you've been caught out, haven't you?",
       "tone": "twist",
       "pauseAfterMs": 600,
       "targets": [
@@ -205,8 +212,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "这事儿没那么简单，你们俩先别把话说死。",
-      "en": "This is more complicated than it looks. Don't write anything in stone yet, you two.",
+      "text": "这事儿没那么简单，调动的事你们俩先别把话说死。",
+      "en": "This is more complicated than it looks. When it comes to job moves, don't write anything in stone yet, you two.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -361,7 +368,12 @@
       "大街",
       "治病",
       "长远",
-      "幻想"
+      "幻想",
+      "注射",
+      "终点",
+      "调动",
+      "乘客",
+      "诊断"
     ],
     "grammar": [
       "g6-na-dao-shi",
@@ -369,16 +381,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9329608938547486,
-    "challengeShare": 0.09497206703910614,
+    "knownCoverage": 0.9381443298969072,
+    "challengeShare": 0.08762886597938144,
     "coverageByLevel": {
-      "1": 0.6229050279329609,
-      "2": 0.7597765363128491,
-      "3": 0.8240223463687151,
-      "4": 0.8631284916201117,
-      "5": 0.9050279329608939,
-      "6": 0.9329608938547486,
-      "7": 0.9748603351955307
+      "1": 0.6237113402061856,
+      "2": 0.7603092783505154,
+      "3": 0.8221649484536082,
+      "4": 0.8582474226804123,
+      "5": 0.9123711340206185,
+      "6": 0.9381443298969072,
+      "7": 0.979381443298969
     },
     "aboveLevel": [
       "拎",
@@ -397,6 +409,6 @@
       "年终",
       "哦"
     ],
-    "gradedAt": "2026-12-02T15:34:48.776Z"
+    "gradedAt": "2026-12-10T15:34:26.401Z"
   }
 }

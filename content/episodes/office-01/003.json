@@ -52,8 +52,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "车是公司的，油是老板的，你品，你细品。",
-      "en": "The car's a company car, the gas is the boss's money. Chew on that, really chew on it.",
+      "text": "动动你那大脑：车是公司的，油是老板的，你品，你细品。",
+      "en": "Give it a little brainpower: the car's a company car, the gas is the boss's money. Chew on that, really chew on it.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -90,8 +90,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "啊？不会吧……那岂不是有人添油加醋了？",
-      "en": "Huh? No way... so someone embellished the story?",
+      "text": "啊？不会吧……这传闻一天一个样，进化得比病毒还快，那岂不是有人添油加醋了？",
+      "en": "Huh? No way... this rumor changes by the day, evolving faster than a virus — so someone embellished the story?",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -139,8 +139,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "天哪，你是说裁员之前先安抚人心？完了完了，那我们不就是下一个？",
-      "en": "Oh no — you mean soothing morale before layoffs? This is it, we're next!",
+      "text": "天哪，这消息一放出来，不亚于一场地震啊。完了完了，你是说裁员之前先安抚人心？那我们不就是下一个？",
+      "en": "Oh no — once this gets out it'll hit like an earthquake. You mean soothing morale before layoffs? We're next!",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -170,8 +170,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "我只能说，当年那三个人走之前，风声也是这么起来的。这事儿没那么简单。",
-      "en": "All I'll say is, before those three people left back then, the whispers started exactly like this. It's not that simple.",
+      "text": "听姐一句，岁月教会我一件事：当年那三个人走之前，风声也是这么起来的。这事儿没那么简单。",
+      "en": "Trust me, the years have taught me one thing: before those three people left back then, the whispers started exactly like this. It's not that simple.",
       "tone": "thoughtful",
       "pauseAfterMs": 700
     },
@@ -296,16 +296,16 @@
   },
   "createdAt": "2026-12-01T04:02:17.611Z",
   "grading": {
-    "knownCoverage": 0.9364303178484108,
-    "challengeShare": 0.08557457212713937,
+    "knownCoverage": 0.9370786516853933,
+    "challengeShare": 0.09641255605381166,
     "coverageByLevel": {
-      "1": 0.6503667481662592,
-      "2": 0.7652811735941321,
-      "3": 0.8533007334963325,
-      "4": 0.8875305623471883,
-      "5": 0.9144254278728606,
-      "6": 0.9364303178484108,
-      "7": 0.9731051344743277
+      "1": 0.6494382022471911,
+      "2": 0.7640449438202247,
+      "3": 0.8471910112359551,
+      "4": 0.8786516853932584,
+      "5": 0.9146067415730337,
+      "6": 0.9370786516853933,
+      "7": 0.9752808988764045
     },
     "aboveLevel": [
       "而已",
@@ -316,12 +316,22 @@
       "哎",
       "别说",
       "开口",
+      "不亚于",
       "裁员",
       "安抚",
       "真心",
       "震",
       "巧合"
     ],
-    "gradedAt": "2026-12-01T04:16:47.567Z"
+    "gradedAt": "2026-12-10T15:33:51.022Z"
+  },
+  "focus": {
+    "words": [
+      "岁月",
+      "地震",
+      "大脑",
+      "进化"
+    ],
+    "grammar": []
   }
 }

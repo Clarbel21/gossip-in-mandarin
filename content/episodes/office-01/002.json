@@ -44,9 +44,16 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "ajie",
+      "text": "而且这周报的样式，一看就是套模板生成的。",
+      "en": "And the style of that report — one look and you can tell it came off a template.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
-      "text": "哈哈哈，一听就是AI写的！全会议室都在憋笑，我差点憋不住。",
-      "en": "Hahaha, total AI! The whole room was trying not to laugh. I almost lost it.",
+      "text": "哈哈哈，一听就是AI输出的！全会议室都在憋笑，我差点憋不住。",
+      "en": "Hahaha, that's straight-up AI output! The whole room was trying not to laugh. I almost lost it.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -139,6 +146,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "ajie",
+      "text": "不过说真的，开会听Kevin念这种周报，很考验意志。",
+      "en": "But honestly, sitting through Kevin reading that kind of report really tests your willpower.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "zhoujie",
       "text": "行了，你们俩先沉住气。他当众念出来，就是想看谁先坐不住。",
       "en": "Alright, you two, keep your cool. He read it out in front of everyone to see who cracks first.",
@@ -175,6 +189,13 @@
       "en": "...Ours.",
       "tone": "twist",
       "pauseAfterMs": 900
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，糟糕，不会真是咱们组的人写的吧？",
+      "en": "Oh no, oh no. Don't tell me it really was someone on our team?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
@@ -262,5 +283,39 @@
     "type": "fiction",
     "note": "本故事由人工编写（Claude，按 prompts/ 中的编剧规则），人物与情节均为虚构。",
     "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "focus": {
+    "words": [
+      "样式",
+      "意志",
+      "输出",
+      "糟糕"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.946031746031746,
+    "challengeShare": 0.05396825396825397,
+    "coverageByLevel": {
+      "1": 0.6063492063492063,
+      "2": 0.7714285714285715,
+      "3": 0.8793650793650793,
+      "4": 0.8920634920634921,
+      "5": 0.946031746031746,
+      "6": 0.9523809523809523,
+      "7": 0.9746031746031746
+    },
+    "aboveLevel": [
+      "以",
+      "憋",
+      "夸",
+      "损",
+      "用心",
+      "嘛",
+      "口气",
+      "说真的",
+      "当众"
+    ],
+    "gradedAt": "2026-12-10T15:33:41.941Z"
   }
 }

@@ -96,8 +96,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "她？她天天最后一个走，裁员名单轮得到她？不太像。",
-      "en": "Her? She's always the last to leave—she'd hardly be on the layoff list. Doesn't fit.",
+      "text": "她？她天天最后一个走，裁员指标怎么也轮不到她吧。不太像。",
+      "en": "Her? She's always the last to leave—she'd hardly hit the layoff quota. Doesn't fit.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -113,8 +113,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "Kevin总监，喝咖啡呢？",
-      "en": "Director Kevin, getting coffee?",
+      "text": "尊敬的Kevin总监，喝咖啡呢？",
+      "en": "Our esteemed Director Kevin, getting coffee?",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -164,8 +164,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我猜是个知道自己要被裁的老员工，破罐破摔了！周姐你说呢？",
-      "en": "I bet it's a veteran who knows they're getting laid off and just stopped caring! What do you think, Zhou-jie?",
+      "text": "我猜是个知道自己要被裁、跟Kevin有摩擦的老员工，破罐破摔了！周姐你说呢？",
+      "en": "I bet it's a veteran who knows they're getting laid off and has beef with Kevin, and just stopped caring! What do you think, Zhou-jie?",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -227,8 +227,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "……看内容。现在。",
-      "en": "...Show me. Now.",
+      "text": "截图递给我。现在。",
+      "en": "Hand me that screenshot. Now.",
       "tone": "excited",
       "pauseAfterMs": 600
     },
@@ -350,7 +350,11 @@
     "words": [
       "手段",
       "收购",
-      "聘请"
+      "聘请",
+      "递给",
+      "指标",
+      "尊敬",
+      "摩擦"
     ],
     "grammar": [
       "g6-prefix",
@@ -358,16 +362,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9337349397590361,
-    "challengeShare": 0.0963855421686747,
+    "knownCoverage": 0.9329446064139941,
+    "challengeShare": 0.09620991253644315,
     "coverageByLevel": {
-      "1": 0.5963855421686747,
-      "2": 0.7228915662650602,
-      "3": 0.8283132530120482,
-      "4": 0.8674698795180723,
-      "5": 0.9096385542168675,
-      "6": 0.9337349397590361,
-      "7": 0.9849397590361446
+      "1": 0.597667638483965,
+      "2": 0.717201166180758,
+      "3": 0.8192419825072886,
+      "4": 0.8571428571428571,
+      "5": 0.9096209912536443,
+      "6": 0.9329446064139941,
+      "7": 0.9854227405247813
     },
     "aboveLevel": [
       "撤",
@@ -385,6 +389,6 @@
       "下手",
       "截"
     ],
-    "gradedAt": "2026-12-02T15:34:48.685Z"
+    "gradedAt": "2026-12-10T15:34:13.098Z"
   }
 }
