@@ -66,8 +66,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "可能是图方便嘛。我回忆了一下，我俩从来没单独见过面，每次都有别人在。",
-      "en": "Probably just for convenience. I've thought back—we've never met one-on-one, there were always other people around.",
+      "text": "可能是图方便嘛。我回忆了一下，我俩从来没单独接触过，每次都有别人在。",
+      "en": "Probably just for convenience. I've thought back—we've never had any one-on-one contact, there were always other people around.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -128,8 +128,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "转账？该不会阿豪就是个骗子吧？拿你当幌子，跟林姐那边搞钱？",
-      "en": "Transfers? Could Aha actually be a con artist—using you as cover while he works money with Lin?",
+      "text": "转账？该不会阿豪就是个骗子吧？拿你当幌子，跟林姐那边分利润？",
+      "en": "Transfers? Could Aha actually be a con artist—using you as cover while he splits the profits with Lin?",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -166,8 +166,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧，阿豪特别会察言观色，林姐又老启发他怎么哄你开心，俩人配合得挺顺的。",
-      "en": "I think Aha's really good at reading people, and Lin keeps giving him ideas on how to please you—they work together smoothly.",
+      "text": "我觉得吧，阿豪特别会察言观色，哄你开心这事儿从头到尾都是林姐主导的，俩人配合得挺顺的。",
+      "en": "I think Aha's really good at reading people, and Sister Lin's been directing the whole 'make Aqing happy' thing from the start—they work together smoothly.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -214,8 +214,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "要不……算了，其实我也没想捅破，你们别打架就行……",
-      "en": "Or… never mind, I didn't really want to blow things open, just don't you two start fighting…",
+      "text": "要不……算了，其实我也没想捅破，你们别打架就行，我都急出汗了……",
+      "en": "Or… never mind, I didn't really want to blow things open, just don't you two start fighting—I'm sweating over here…",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -359,7 +359,11 @@
       "缺乏",
       "鼠标",
       "火腿",
-      "打架"
+      "打架",
+      "利润",
+      "接触",
+      "出汗",
+      "主导"
     ],
     "grammar": [
       "g5-complex1",
@@ -367,16 +371,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8870967741935484,
-    "challengeShare": 0.11290322580645161,
+    "knownCoverage": 0.8828828828828829,
+    "challengeShare": 0.11711711711711711,
     "coverageByLevel": {
-      "1": 0.619815668202765,
-      "2": 0.7465437788018433,
-      "3": 0.8064516129032258,
-      "4": 0.8410138248847926,
-      "5": 0.8870967741935484,
-      "6": 0.9262672811059908,
-      "7": 0.9585253456221198
+      "1": 0.6216216216216216,
+      "2": 0.740990990990991,
+      "3": 0.7995495495495496,
+      "4": 0.8333333333333334,
+      "5": 0.8828828828828829,
+      "6": 0.9211711711711712,
+      "7": 0.954954954954955
     },
     "aboveLevel": [
       "嚷",
@@ -395,6 +399,7 @@
       "就算",
       "地步",
       "哄",
+      "从头",
       "顺",
       "背着",
       "战术",
@@ -405,6 +410,6 @@
       "拎",
       "当面"
     ],
-    "gradedAt": "2026-12-07T00:21:09.705Z"
+    "gradedAt": "2026-12-10T15:27:34.889Z"
   }
 }

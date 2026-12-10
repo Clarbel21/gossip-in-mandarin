@@ -93,8 +93,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "差不多是这个意思，人家说不是你们想的那种关系。",
-      "en": "Pretty much. She said it's not the kind of relationship you all were imagining.",
+      "text": "哎哎，你们别瞎联想哈，人家说不是你们想的那种关系。",
+      "en": "Hey hey, don't jump to conclusions — she said it's not the kind of relationship you all were imagining.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -107,8 +107,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "要我说，直接让他搬出去住宾馆，这事儿不能惯着！",
-      "en": "If you ask me, kick him out to live in a hotel. You can't let this slide!",
+      "text": "要我说，直接下命令让他搬出去住宾馆，这事儿不能惯着！",
+      "en": "If you ask me, just order him out to live in a hotel. You can't let this slide!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -180,22 +180,22 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "小声点，上次你笑太大声，张叔拿扫把敲了十分钟天花板，你舍得再挨一回？",
-      "en": "Keep it down — last time you laughed too loud, Uncle Zhang banged the ceiling with a broom for ten minutes. You want to risk that again?",
+      "text": "小声点，上次你笑太大声，张叔拿扫把不停地敲天花板，你舍得再挨一回？",
+      "en": "Keep it down — last time you laughed too loud, Uncle Zhang banged the ceiling nonstop with a broom. You want to risk that again?",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
     {
       "speaker": "aqing",
-      "text": "对了，刘阿姨刚在群里发语音，说卖房前将按规定重新核算水电费，一本正经的。",
-      "en": "Oh right, Aunt Liu just sent a voice message in the group — all serious, saying before the sale, utilities will be recalculated according to regulations.",
+      "text": "对了，刘阿姨刚在群里发语音，说卖房前将按规定重新核算水电费总数，多收的还要罚款，一本正经的。",
+      "en": "Oh right, Aunt Liu just sent a voice message in the group — all serious, saying before the sale, the total utilities will be recalculated according to regulations, and any overcharging will be fined.",
       "tone": "curious",
       "pauseAfterMs": 500
     },
     {
       "speaker": "dayu",
-      "text": "哎哟，水电费还搞改革呢？她那语音，跟单位开会似的，我跟你说，阿豪这回躲不掉了！",
-      "en": "Oh great, now utilities are getting 'reformed'? Her voice message sounds like an office meeting. I'm telling you, A Hao can't dodge this one!",
+      "text": "哎哟，水电费还搞改革呢？她那语音跟开幕致辞似的，我跟你说，阿豪这回躲不掉了！",
+      "en": "Oh great, now utilities are getting 'reformed'? Her voice message sounds like an opening ceremony speech. I'm telling you, A Hao can't dodge this one!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -341,23 +341,29 @@
       "改革",
       "宾馆",
       "发射",
-      "消毒"
+      "消毒",
+      "不停",
+      "开幕",
+      "罚款",
+      "命令",
+      "总数",
+      "联想"
     ],
     "grammar": [
       "g5-jiang-prep"
     ]
   },
   "grading": {
-    "knownCoverage": 0.8852140077821011,
-    "challengeShare": 0.11478599221789883,
+    "knownCoverage": 0.8797709923664122,
+    "challengeShare": 0.12022900763358779,
     "coverageByLevel": {
-      "1": 0.6284046692607004,
-      "2": 0.754863813229572,
-      "3": 0.8132295719844358,
-      "4": 0.8501945525291829,
-      "5": 0.8852140077821011,
-      "6": 0.9221789883268483,
-      "7": 0.9727626459143969
+      "1": 0.6221374045801527,
+      "2": 0.7404580152671756,
+      "3": 0.7958015267175572,
+      "4": 0.8320610687022901,
+      "5": 0.8797709923664122,
+      "6": 0.916030534351145,
+      "7": 0.9732824427480916
     },
     "aboveLevel": [
       "聊",
@@ -368,6 +374,8 @@
       "算了",
       "磨",
       "好意",
+      "哎",
+      "瞎",
       "蹭",
       "掏",
       "惯",
@@ -383,7 +391,7 @@
       "挨",
       "核",
       "正经",
-      "哎",
+      "致辞",
       "顺便",
       "小区",
       "当面",
@@ -394,6 +402,6 @@
       "拎",
       "瞒"
     ],
-    "gradedAt": "2026-12-07T00:24:45.778Z"
+    "gradedAt": "2026-12-10T15:27:45.481Z"
   }
 }

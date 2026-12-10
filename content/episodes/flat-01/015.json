@@ -38,8 +38,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "半夜十二点压着嗓子发语音，这本身就是吓唬人。这事儿不能惯着。",
-      "en": "Sending a whispery voice message at midnight is intimidation in itself. We can't let this slide.",
+      "text": "半夜十二点，不顾别人睡觉，压着嗓子发语音，这本身就是吓唬人。这事儿不能惯着。",
+      "en": "Sending a whispery voice message at midnight, with zero regard for anyone sleeping — that's intimidation in itself. We can't let this slide.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -103,6 +103,13 @@
       "text": "要是这样……张叔手里那个“东西”，不就是证据吗？",
       "en": "If that's true... then that “something” Uncle Zhang has is basically evidence, isn't it?",
       "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "不幸中的万幸，这事儿还没真落到咱们头上。",
+      "en": "The silver lining: this thing hasn't actually landed on our heads yet.",
+      "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
@@ -186,6 +193,13 @@
       "text": "我就说嘛！明天去，我主谈，听明白了没？",
       "en": "That's what I've been saying! Tomorrow we go, and I do the talking. Clear?",
       "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周，明天你想说话，先在心里组织组织语言，别到那儿支支吾吾的。",
+      "en": "Xiaozhou, if you want to speak tomorrow, organize your words in your head first — don't go stammering over there.",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -331,7 +345,10 @@
       "高跟鞋",
       "桃树",
       "鼻子",
-      "门诊"
+      "门诊",
+      "不幸",
+      "不顾",
+      "组织"
     ],
     "grammar": [
       "g5-na-lai-shuo",
@@ -339,16 +356,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9001996007984032,
-    "challengeShare": 0.11776447105788423,
+    "knownCoverage": 0.8996282527881041,
+    "challengeShare": 0.1171003717472119,
     "coverageByLevel": {
-      "1": 0.6287425149700598,
-      "2": 0.7285429141716567,
-      "3": 0.8083832335329342,
-      "4": 0.8522954091816367,
-      "5": 0.9001996007984032,
-      "6": 0.9281437125748503,
-      "7": 0.9700598802395209
+      "1": 0.6245353159851301,
+      "2": 0.7267657992565055,
+      "3": 0.8048327137546468,
+      "4": 0.8475836431226765,
+      "5": 0.8996282527881041,
+      "6": 0.9256505576208178,
+      "7": 0.9646840148698885
     },
     "aboveLevel": [
       "嗓子",
@@ -378,6 +395,6 @@
       "落地",
       "门铃"
     ],
-    "gradedAt": "2026-12-05T01:03:14.692Z"
+    "gradedAt": "2026-12-10T15:26:59.545Z"
   }
 }

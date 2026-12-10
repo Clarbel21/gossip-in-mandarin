@@ -89,8 +89,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "也可能是……人家本来就好客？可能是我想多了。",
-      "en": "Or maybe... she's just a warm person? Maybe I'm overthinking it.",
+      "text": "也可能是……人家本来就热情，是我太主观了，可能是我想多了。",
+      "en": "Or maybe... she's just a warm person, and I'm being too subjective here. Maybe I'm overthinking it.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -165,8 +165,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "换句话说，就是拿猫跟我们做交易。说真的，我看悬。",
-      "en": "In other words, she's using the cat to trade with us. Honestly, I don't think this will work out.",
+      "text": "换句话说，就是拿猫跟我们做交易。说真的，我看悬，只不过她自己也不敢撕破脸。",
+      "en": "In other words, she's using the cat to trade with us. Honestly, I don't think this will work out — it's just that she doesn't dare blow things up either.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -183,8 +183,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "答应也好，拒绝也好，先别把话说死嘛，得给台阶，不然以后抬头不见低头见的。",
-      "en": "Whether we agree or refuse, let's not slam the door — we should give her a way out, we still have to see each other around.",
+      "text": "答应也好，拒绝也好，先别把话说死嘛，人跟人总得互相尊重，得给台阶，不然以后抬头不见低头见的。",
+      "en": "Whether we agree or refuse, let's not slam the door — people need to respect each other, so give her a way out; we still have to see each other around.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -356,7 +356,10 @@
       "牛仔裤",
       "钢琴",
       "打扮",
-      "修建"
+      "修建",
+      "尊重",
+      "只不过",
+      "主观"
     ],
     "grammar": [
       "g5-shenglue",
@@ -364,16 +367,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9088937093275488,
-    "challengeShare": 0.09327548806941431,
+    "knownCoverage": 0.9128630705394191,
+    "challengeShare": 0.09336099585062241,
     "coverageByLevel": {
-      "1": 0.5856832971800434,
-      "2": 0.7527114967462039,
-      "3": 0.8091106290672451,
-      "4": 0.8459869848156182,
-      "5": 0.9088937093275488,
-      "6": 0.9370932754880694,
-      "7": 0.9848156182212582
+      "1": 0.5809128630705395,
+      "2": 0.7489626556016598,
+      "3": 0.8112033195020747,
+      "4": 0.8464730290456431,
+      "5": 0.9128630705394191,
+      "6": 0.9398340248962656,
+      "7": 0.9854771784232366
     },
     "aboveLevel": [
       "梳",
@@ -397,6 +400,7 @@
       "把柄",
       "低价",
       "说真的",
+      "撕",
       "悬",
       "嘛",
       "不见",
@@ -405,6 +409,6 @@
       "算了",
       "开口"
     ],
-    "gradedAt": "2026-12-05T01:06:15.056Z"
+    "gradedAt": "2026-12-10T15:27:07.270Z"
   }
 }

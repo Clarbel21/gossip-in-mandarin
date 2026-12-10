@@ -86,7 +86,7 @@
     },
     {
       "speaker": "dayu",
-      "text": "等等，这房子可是刘阿姨的资产，她凭什么买？",
+      "text": "等等，这房子可是刘阿姨的产业，她凭什么买？",
       "en": "Wait, this place is Liu Ayi's property—what right does she have to buy it?",
       "tone": "surprised",
       "pauseAfterMs": 300
@@ -95,6 +95,13 @@
       "speaker": "aqing",
       "text": "所以她想让我们中介带人来看房的时候，帮着说说房子的坏话嘛。",
       "en": "So she wants us to badmouth the apartment when the agent brings people over.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "她还让我劝刘阿姨，说什么早点达成协议对大家都好嘛。",
+      "en": "She even asked me to talk Liu Ayi around, saying reaching a deal early would be good for everyone.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -321,7 +328,9 @@
       "忍不住",
       "看出",
       "原始",
-      "先前"
+      "先前",
+      "达成",
+      "产业"
     ],
     "grammar": [
       "g5-ke-emph",
@@ -329,16 +338,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9183222958057395,
-    "challengeShare": 0.09691629955947137,
+    "knownCoverage": 0.9189765458422174,
+    "challengeShare": 0.09574468085106383,
     "coverageByLevel": {
-      "1": 0.6225165562913907,
-      "2": 0.7328918322295805,
-      "3": 0.7858719646799117,
-      "4": 0.8278145695364238,
-      "5": 0.9183222958057395,
-      "6": 0.9337748344370861,
-      "7": 0.9757174392935982
+      "1": 0.6226012793176973,
+      "2": 0.7334754797441365,
+      "3": 0.7846481876332623,
+      "4": 0.8251599147121536,
+      "5": 0.9189765458422174,
+      "6": 0.9360341151385928,
+      "7": 0.976545842217484
     },
     "aboveLevel": [
       "要不",
@@ -365,6 +374,6 @@
       "伸手",
       "一家人"
     ],
-    "gradedAt": "2026-12-06T00:12:46.021Z"
+    "gradedAt": "2026-12-10T15:27:16.087Z"
   }
 }

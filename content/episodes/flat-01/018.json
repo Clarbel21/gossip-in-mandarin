@@ -100,8 +100,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我就说嘛！这人脸皮厚得能挡子弹，白吃白住还替全家看房！",
-      "en": "I knew it! The guy's so thick-skinned bullets would bounce off—freeloading while apartment-hunting for his whole family!",
+      "text": "我就说嘛！这人脸皮厚得能挡子弹，白吃白住还替全家看房，当房子是赠送的？",
+      "en": "I knew it! The guy's so thick-skinned bullets would bounce off—freeloading while apartment-hunting for his whole family, like the place was a free gift!",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -121,6 +121,13 @@
       "en": "I'm going out there right now to expose them to their faces. We can't let this slide!",
       "tone": "hook",
       "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "冲动是魔鬼哈，你先冷静两秒。",
+      "en": "Impulse is the devil, okay? Take two seconds to cool down first.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -144,8 +151,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "对，都摊到桌面上了还演什么？我听不下去了，再听对我耳朵有害。",
-      "en": "Right, it's all on the table—why keep acting? I can't take it anymore; any more of this is bad for my ears.",
+      "text": "对，连猫是什么品种人家都打听清楚了，咱们装不知道有什么用？",
+      "en": "Exactly—they've even found out what breed the cat is, so what's the point of pretending we don't know?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "对，都摊到桌面上了还演什么？我听不下去了，再听下去对我们很不利。",
+      "en": "Right, it's all on the table—why keep acting? I can't take it anymore; any more of this is bad for us.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -346,7 +360,11 @@
       "不能不",
       "物价",
       "宽度",
-      "有害"
+      "有害",
+      "品种",
+      "赠送",
+      "不利",
+      "冲动"
     ],
     "grammar": [
       "g5-fuzhi",
@@ -354,16 +372,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8855140186915887,
-    "challengeShare": 0.12149532710280374,
+    "knownCoverage": 0.8893709327548807,
+    "challengeShare": 0.11713665943600868,
     "coverageByLevel": {
-      "1": 0.6121495327102804,
-      "2": 0.7336448598130841,
-      "3": 0.7967289719626168,
-      "4": 0.8341121495327103,
-      "5": 0.8855140186915887,
-      "6": 0.8948598130841121,
-      "7": 0.9509345794392523
+      "1": 0.6030368763557483,
+      "2": 0.7288503253796096,
+      "3": 0.7939262472885033,
+      "4": 0.8329718004338394,
+      "5": 0.8893709327548807,
+      "6": 0.8980477223427332,
+      "7": 0.9544468546637744
     },
     "aboveLevel": [
       "打喷嚏",
@@ -383,6 +401,7 @@
       "当面",
       "戳",
       "惯",
+      "魔鬼",
       "不知",
       "摊",
       "好家伙",
@@ -392,6 +411,6 @@
       "撕",
       "质问"
     ],
-    "gradedAt": "2026-12-06T00:16:00.261Z"
+    "gradedAt": "2026-12-10T15:27:26.823Z"
   }
 }
