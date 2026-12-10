@@ -37,6 +37,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "aqing",
+      "text": "他就为了半夜猫叫啊？迷信说猫叫不吉利，张叔该不会真信这个吧哈。",
+      "en": "All that over a cat yowling at night? Superstition says it's bad luck—is Uncle Zhang really buying into that?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "他一开口就要个说法，我台灯都没来得及关，火气一下子就上来了。",
       "en": "He demanded answers right off the bat—I hadn't even turned off my desk lamp, and my temper flared instantly.",
@@ -52,8 +59,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用问？肯定是小区里跑进来的野猫，我当场就把锅甩出去了。",
-      "en": "Was there any doubt? Obviously a stray that wandered in—I shifted the blame on the spot.",
+      "text": "这还用问？肯定是小区里跑进来的野猫，我甩锅的手法你是见识过的，当场就把锅甩出去了。",
+      "en": "Was there any doubt? Obviously a stray that wandered in—my blame-shifting technique is something you've witnessed; I shifted the blame on the spot.",
       "tone": "twist",
       "pauseAfterMs": 400
     },
@@ -66,8 +73,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我就是觉得嘛，有些人做事总喜欢先斩后奏哈，你们懂的。",
-      "en": "I just feel that some people always act first and talk later... you know what I mean.",
+      "text": "我就是觉得嘛，张叔八成是受物业委托来的，有些人做事总喜欢先斩后奏哈，你们懂的。",
+      "en": "I just feel that Uncle Zhang was probably sent by property management on official business... some people always act first and talk later, you know what I mean.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -145,6 +152,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "藏了这么久没被发现，这猫都算藏猫界的冠军了，行吧，你们继续瞒。",
+      "en": "Hidden this long without being found? That cat's the champion of hide-and-seek. Fine, keep covering.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "纸包不住火，瞒着刘阿姨能瞒多久？早晚会露馅儿。",
       "en": "The truth can't stay wrapped up forever. How long can we hide it from Auntie Liu? It'll leak out sooner or later.",
       "tone": "thoughtful",
@@ -175,6 +189,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "沉什么气？瞒不下去了，要不我发个微博公开道个歉得了。",
+      "en": "Cool down? It's past hiding—I might as well post an apology on Weibo and get it over with.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "沉不住气的是你才对。看管一只猫，这事儿小周一个人能干？",
       "en": "You're the one losing your cool. Looking after a cat—could Xiaozhou really manage that all alone?",
       "tone": "curious",
@@ -182,8 +203,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "……是流浪猫。它生病了，我带它去治病，一直养在我房间。",
-      "en": "...It's a stray. It got sick, I took it to get treated, and I've been keeping it in my room.",
+      "text": "……是流浪猫。它生病了，我带它去治病，好之前一直养在我房间。它平时挺活泼的，真没多大事。",
+      "en": "...It's a stray. It got sick, I took it to get treated, and kept it in my room until it recovered. It's usually quite lively—it's really not a big deal.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -346,7 +367,13 @@
       "议题",
       "台灯",
       "看管",
-      "治病"
+      "治病",
+      "冠军",
+      "迷信",
+      "委托",
+      "微博",
+      "活泼",
+      "手法"
     ],
     "grammar": [
       "g6-suffix",
@@ -354,22 +381,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9267241379310345,
-    "challengeShare": 0.12903225806451613,
+    "knownCoverage": 0.9245960502692998,
+    "challengeShare": 0.13082437275985664,
     "coverageByLevel": {
-      "1": 0.5818965517241379,
-      "2": 0.7349137931034483,
-      "3": 0.8017241379310345,
-      "4": 0.834051724137931,
-      "5": 0.8793103448275862,
-      "6": 0.9267241379310345,
-      "7": 0.9676724137931034
+      "1": 0.5583482944344704,
+      "2": 0.718132854578097,
+      "3": 0.7899461400359067,
+      "4": 0.8204667863554758,
+      "5": 0.8779174147217235,
+      "6": 0.9245960502692998,
+      "7": 0.9676840215439856
     },
     "aboveLevel": [
       "开口",
       "确凿",
       "小区",
       "甩",
+      "见识",
       "斩",
       "嫌疑",
       "白白",
@@ -384,6 +412,6 @@
       "爪子",
       "缝"
     ],
-    "gradedAt": "2026-12-03T06:27:16.710Z"
+    "gradedAt": "2026-12-10T15:25:13.932Z"
   }
 }

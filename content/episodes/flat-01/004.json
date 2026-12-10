@@ -38,8 +38,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "关键是，这数比我自己工资涨得都快，你说气人不气人？",
-      "en": "The thing is, this number is growing faster than my own salary. Isn't that infuriating?",
+      "text": "关键是，这数比我自己工资涨得都快。原先两个月才五六百，这电费怕是有水分吧？",
+      "en": "The thing is, this number is growing faster than my own salary. It used to be five or six hundred for two months—I bet there's some padding in this bill?",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "不过嘛，倒是有人天天开空调盖被子，居然一点都不心疼电。",
-      "en": "Though, funny enough, someone sleeps under a blanket with the AC blasting and doesn't feel bad about the electricity at all.",
+      "text": "不过嘛，倒是有人天天开空调还盖着羽绒服睡，居然一点都不心疼电。",
+      "en": "Though, funny enough, someone sleeps in a down jacket with the AC blasting and doesn't feel bad about the electricity at all.",
       "tone": "teasing",
       "pauseAfterMs": 600
     },
@@ -148,8 +148,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "三种结果？那到底交多少啊？",
-      "en": "Three results? So how much do we actually pay?",
+      "text": "三种结果？那到底听谁的？总得有个裁判吧？",
+      "en": "Three results? So which one do we go with? Someone's gotta be the referee here, right?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
@@ -365,7 +365,11 @@
       "西装",
       "录音机",
       "高手",
-      "差异"
+      "差异",
+      "裁判",
+      "原先",
+      "水分",
+      "羽绒服"
     ],
     "grammar": [
       "g5-dao",
@@ -373,16 +377,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8863636363636364,
-    "challengeShare": 0.11570247933884298,
+    "knownCoverage": 0.8904382470119522,
+    "challengeShare": 0.11155378486055777,
     "coverageByLevel": {
-      "1": 0.5702479338842975,
-      "2": 0.71900826446281,
-      "3": 0.8057851239669421,
-      "4": 0.8471074380165289,
-      "5": 0.8863636363636364,
-      "6": 0.9235537190082644,
-      "7": 0.9772727272727273
+      "1": 0.5776892430278885,
+      "2": 0.7191235059760956,
+      "3": 0.8047808764940239,
+      "4": 0.8446215139442231,
+      "5": 0.8904382470119522,
+      "6": 0.9262948207171314,
+      "7": 0.9780876494023905
     },
     "aboveLevel": [
       "发电",
@@ -418,6 +422,6 @@
       "一度",
       "换成"
     ],
-    "gradedAt": "2026-12-03T06:10:06.211Z"
+    "gradedAt": "2026-12-10T15:24:53.551Z"
   }
 }

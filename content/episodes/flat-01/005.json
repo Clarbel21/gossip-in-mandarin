@@ -52,8 +52,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "涨一成？！往年一分没涨过，现在说涨就涨？这不是狮子大开口吗？",
-      "en": "Ten percent?! She never raised it a cent in all these years, and now just like that? That's daylight robbery!",
+      "text": "涨一成？！往年一分没涨过，现在说涨就涨？这对咱来说简直是灾难，这不是狮子大开口吗？",
+      "en": "Ten percent?! She never raised it a cent in all these years, and now just like that? For us that's a disaster—that's daylight robbery!",
       "tone": "surprised",
       "pauseAfterMs": 600,
       "targets": [
@@ -72,8 +72,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我在房间都听见你嗓门了，大雨。先给你打个预防针哈，没别的意思，就是冲劲儿别太猛。",
-      "en": "I could hear you yelling from my room, Dayu. Just a heads-up—no offense, just don't go in too hot.",
+      "text": "我在房间都听见你嗓门了，大雨。先给你打个预防针哈，没别的意思，就是冲劲儿别太猛，跟她搞好关系才是正经。",
+      "en": "I could hear you yelling from my room, Dayu. Just a heads-up—no offense, just don't go in too hot. Getting on her good side is the smarter play.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -93,8 +93,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "等等……这个我得跟你们透个底。我上周倒垃圾，听见刘阿姨在楼下打电话，说这房子准备卖了。",
-      "en": "Wait... I need to let you in on something. Last week while taking out the trash, I heard Aunt Liu on the phone downstairs saying she's planning to sell.",
+      "text": "等等……这个我得跟你们透个底。我上周倒垃圾，听见刘阿姨在楼下打电话，说她试图把房子卖了。",
+      "en": "Wait... I need to let you in on something. Last week while taking out the trash, I heard Aunt Liu on the phone downstairs saying she's trying to sell the place.",
       "tone": "confiding",
       "pauseAfterMs": 700,
       "targets": [
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "卖房？！所以涨租是假的，逼我们搬走是真的？我就说嘛，她哪能这么好心。",
-      "en": "Selling?! So the rent hike is fake, and kicking us out is the real deal? I knew it—she'd never be that nice for nothing.",
+      "text": "卖房？！所以涨租是假的，从而逼我们搬走才是真的？我就说嘛，她哪能这么好心。",
+      "en": "Selling?! So the rent hike is fake, and squeezing us out is the real deal? I knew it—she'd never be that nice for nothing.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -145,6 +145,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "行了行了，别在这儿磨叽。要不先下楼吃顿烤肉，吃饱了才有力气跟她耗。",
+      "en": "Enough dilly-dallying. Let's go grab barbecue downstairs first—can't hold out against her on an empty stomach.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "我方案简单：不买账，一分不涨，让她找别人去。",
       "en": "My plan's simple: don't cave, not one cent, let her find someone else.",
       "tone": "setup",
@@ -175,8 +182,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "要按合同说，有戏。但她真要卖房的话……搬不搬，其实都是帮她腾地方。",
-      "en": "Contract-wise, yes. But if she really wants to sell... whether we move or not, we're clearing the place for her either way.",
+      "text": "要按合同说，有戏。咱手里那份合同就是制约她的筹码。但她真要卖房的话……搬不搬，其实都是帮她腾地方。",
+      "en": "Contract-wise, yes. The contract we hold is our leverage over her. But if she really wants to sell... whether we move or not, we're clearing the place for her either way.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -331,7 +338,13 @@
       "往年",
       "合约",
       "鉴定",
-      "从不"
+      "从不",
+      "烤肉",
+      "灾难",
+      "制约",
+      "从而",
+      "试图",
+      "搞好"
     ],
     "grammar": [
       "g6-bu-bu",
@@ -339,33 +352,37 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9281437125748503,
-    "challengeShare": 0.1317365269461078,
+    "knownCoverage": 0.9258589511754068,
+    "challengeShare": 0.1301989150090416,
     "coverageByLevel": {
-      "1": 0.6047904191616766,
-      "2": 0.7305389221556886,
-      "3": 0.8023952095808383,
-      "4": 0.8323353293413174,
-      "5": 0.8902195608782435,
-      "6": 0.9281437125748503,
-      "7": 0.9640718562874252
+      "1": 0.5913200723327305,
+      "2": 0.7179023508137432,
+      "3": 0.7920433996383364,
+      "4": 0.8264014466546112,
+      "5": 0.8896925858951176,
+      "6": 0.9258589511754068,
+      "7": 0.9656419529837251
     },
     "aboveLevel": [
       "抖",
       "催",
       "截",
+      "正经",
       "夸",
       "采",
       "好心",
       "语气",
       "扛",
+      "要不",
+      "耗",
       "稀",
+      "筹码",
       "腾",
       "哎",
       "讨",
       "算盘",
       "缓缓"
     ],
-    "gradedAt": "2026-12-03T06:11:22.602Z"
+    "gradedAt": "2026-12-10T15:25:04.056Z"
   }
 }

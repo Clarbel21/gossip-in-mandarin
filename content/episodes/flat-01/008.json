@@ -73,8 +73,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "他偷偷在申请贷款，想自己把这套房买下来，再让刘阿姨只租给他一个人。",
-      "en": "He'd secretly been applying for a loan to buy this flat himself, then get Auntie Liu to rent it only to him.",
+      "text": "他偷偷在申请贷款，材料准备得特别详细，想自己把这套房买下来，再让刘阿姨只租给他一个人。",
+      "en": "He'd secretly been applying for a loan—had all the paperwork prepared in detail—to buy this flat himself, then get Auntie Liu to rent it only to him.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -87,8 +87,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "他跟我打过预防针，说什么「先斩后奏是为了惊喜」。我昨晚跟他交底，全吵翻了。",
-      "en": "He'd warned me in advance, saying 'acting first and announcing later is for the surprise.' I leveled with him last night—we fought all out.",
+      "text": "他跟我打过预防针，说什么「先斩后奏是为了惊喜」。我昨晚跟他交底，话说到一半他就把话题中断了，全吵翻了。",
+      "en": "He'd warned me in advance, saying 'acting first and announcing later is for the surprise.' I leveled with him last night—halfway through he cut me off, and we fought all out.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -97,8 +97,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "惊喜？这叫算计！十有八九他还想当二房东，把咱们仨赶走转租赚差价。",
-      "en": "Surprise? This is scheming! Nine times out of ten he wants to be a sub-landlord—kick us out and re-let for profit.",
+      "text": "惊喜？这叫算计！十有八九他还想当二房东，把咱们仨赶走转租赚差价。前提是刘阿姨真肯卖给他。",
+      "en": "Surprise? This is scheming! Nine times out of ten he wants to be a sub-landlord—kick us out and re-let for profit. Assuming Auntie Liu would actually sell to him.",
       "tone": "annoyed",
       "pauseAfterMs": 200,
       "targets": [
@@ -138,8 +138,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "省心？你这就叫客气过头了。要我说他活该，敢情他喝的那些酸奶都记你账上。",
-      "en": "Saves you worry? You're being polite to a fault. Serves him right—so all that yogurt he drank was on your tab.",
+      "text": "省心？你这就叫客气过头了。敢情你以前把他当偶像供着呢？要我说他活该，那些酸奶都记你账上。",
+      "en": "Saves you worry? You're being polite to a fault. Don't tell me you used to worship the guy like an idol? Serves him right—those yogurts were on your tab.",
       "tone": "teasing",
       "pauseAfterMs": 500,
       "targets": [
@@ -346,7 +346,11 @@
       "贷款",
       "困扰",
       "之内",
-      "客气"
+      "客气",
+      "中断",
+      "详细",
+      "前提",
+      "偶像"
     ],
     "grammar": [
       "g6-dong-a-xi-a",
@@ -354,16 +358,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9360902255639098,
-    "challengeShare": 0.12030075187969924,
+    "knownCoverage": 0.9375,
+    "challengeShare": 0.11785714285714285,
     "coverageByLevel": {
-      "1": 0.6015037593984962,
-      "2": 0.7424812030075187,
-      "3": 0.8327067669172933,
-      "4": 0.8627819548872181,
-      "5": 0.8966165413533834,
-      "6": 0.9360902255639098,
-      "7": 0.9736842105263158
+      "1": 0.5946428571428571,
+      "2": 0.7375,
+      "3": 0.8285714285714286,
+      "4": 0.8589285714285714,
+      "5": 0.8982142857142857,
+      "6": 0.9375,
+      "7": 0.975
     },
     "aboveLevel": [
       "担当",
@@ -375,6 +379,7 @@
       "要不",
       "稀",
       "过头",
+      "供",
       "活该",
       "顺手",
       "小区",
@@ -384,6 +389,6 @@
       "塌",
       "唉"
     ],
-    "gradedAt": "2026-12-03T06:29:17.278Z"
+    "gradedAt": "2026-12-10T15:25:31.370Z"
   }
 }

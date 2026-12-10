@@ -41,8 +41,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "第三拨？我也在走廊撞见过一回，没别的意思哈，这动静是不是有点太大了。",
-      "en": "Third group? I ran into one in the hallway too — no offense, but that's a lot of activity.",
+      "text": "第三拨？这礼拜我不时在走廊就能撞见他们，没别的意思哈，这动静是不是有点太大了。",
+      "en": "Third group? This week I kept running into them in the hallway every now and then — no offense, but that's a lot of activity.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "先别急着问嘛，得先打个预防针，问得太急，显得咱们多管闲事。我就随口一说，涉及搬家这么大的事，总得有人交底吧哈？",
-      "en": "Don't rush to ask — we should soften the ground first. Asking too bluntly makes us nosy. Just saying: something big like moving out, someone owes us an explanation, right?",
+      "text": "先别急着问嘛，得先打个预防针，问得过于直接，显得咱们多管闲事。我就随口一说，涉及搬家这么大的事，总得有人交底吧哈？",
+      "en": "Don't rush to ask — soften the ground first. Asking too bluntly makes us look nosy. Just saying: something big like moving out, someone owes us an explanation, right?",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -79,8 +79,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "等一下，你们注意一个细节没？上周那拨人量了房间尺寸，还把厨房拍了。",
-      "en": "Wait — did you two catch the detail? Last week's group measured the rooms and photographed the kitchen.",
+      "text": "等一下，你们注意一个细节没？上周那拨人量了房间尺寸，还把墙壁和厨房都拍了。",
+      "en": "Wait — did you two catch the detail? Last week's group measured the rooms and even photographed the walls and the kitchen.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -127,8 +127,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "从头到尾打太极，一句实的没有。她这压根儿就没打算回答，就是拖着。",
-      "en": "She dodged the whole way through — not one straight answer. She never planned to answer at all, just stalling.",
+      "text": "六十秒语音，我听着真漫长啊。从头到尾打太极，一句实的没有，她这压根儿就没打算回答，就是拖着。",
+      "en": "A sixty-second voice message — listening to it felt endless. She dodged the whole way through, not one straight answer. She never planned to answer at all, just stalling.",
       "tone": "annoyed",
       "pauseAfterMs": 500,
       "targets": [
@@ -139,6 +139,13 @@
       "speaker": "dayu",
       "text": "这就明了，她心里早就定了，就是不告诉咱们。走，现在就去她家当面问！",
       "en": "That settles it — her mind's made up, she's just hiding it. Let's go knock on her door right now!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "对了，当面问的时候把押金和租约也问清楚，真要卖房，这两样一样都不能含糊。",
+      "en": "Oh, and when we ask her face to face, get clear on the deposit and the lease too. If she really is selling, neither of those can be left vague.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -316,7 +323,12 @@
       "变动",
       "慰问",
       "涉及",
-      "出面"
+      "出面",
+      "不时",
+      "过于",
+      "墙壁",
+      "押金",
+      "漫长"
     ],
     "grammar": [
       "g6-ba4",
@@ -324,16 +336,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9157175398633257,
-    "challengeShare": 0.125,
+    "knownCoverage": 0.9168399168399168,
+    "challengeShare": 0.12240663900414937,
     "coverageByLevel": {
-      "1": 0.6082004555808656,
-      "2": 0.7403189066059226,
-      "3": 0.8109339407744874,
-      "4": 0.8542141230068337,
-      "5": 0.8906605922551253,
-      "6": 0.9157175398633257,
-      "7": 0.9658314350797267
+      "1": 0.6070686070686071,
+      "2": 0.7338877338877339,
+      "3": 0.8024948024948025,
+      "4": 0.8440748440748441,
+      "5": 0.8918918918918919,
+      "6": 0.9168399168399168,
+      "7": 0.9667359667359667
     },
     "aboveLevel": [
       "拨",
@@ -347,6 +359,7 @@
       "试探",
       "从头",
       "当面",
+      "含糊",
       "着手",
       "僵",
       "砖",
@@ -356,6 +369,6 @@
       "筒",
       "门铃"
     ],
-    "gradedAt": "2026-12-03T06:28:16.029Z"
+    "gradedAt": "2026-12-10T15:25:23.091Z"
   }
 }

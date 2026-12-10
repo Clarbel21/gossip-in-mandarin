@@ -44,6 +44,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "dayu",
+      "text": "水费都能创纪录了，要不要给他发个祝贺？",
+      "en": "His water bill could set a record — should we send him our congratulations?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaozhou",
       "text": "那个……我刚算了下，这周他来了五天。五天。",
       "en": "Um... I just counted — he stayed over five days this week. Five.",
@@ -73,6 +80,13 @@
       "targets": [
         "expr:zhan-pian-yi"
       ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不我在门口装个摄像机？……算了，算了。",
+      "en": "Um... maybe I should install a video camera at the door? ...Never mind, never mind.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -135,8 +149,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "说句不好听的，这跟多了一个室友有什么区别？",
-      "en": "To put it bluntly — how is this any different from having a fourth roommate?",
+      "text": "说句不好听的，物质上他一分不出，这跟多了一个室友有什么区别？",
+      "en": "To put it bluntly — he doesn't chip in a cent materially, so how is this any different from having a fourth roommate?",
       "tone": "annoyed",
       "pauseAfterMs": 500,
       "targets": [
@@ -145,8 +159,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "打住，别的不说，他这周真的只是加班才过来的。",
-      "en": "Stop right there — putting everything else aside, he only came over this week because of overtime.",
+      "text": "打住，别的不说，他又没违反什么规定，这周真的只是加班才过来的。",
+      "en": "Stop right there — he hasn't broken any rules; putting everything else aside, he only came over this week because of overtime.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -244,15 +258,15 @@
     },
     {
       "speaker": "aqing",
-      "text": "等下，先让我给阿豪发条温馨提示……",
-      "en": "Wait, let me send A-Hao a little friendly reminder first...",
+      "text": "等下，先让我给阿豪发条温馨提示，好歹起到个提醒的作用……",
+      "en": "Wait, let me send A-Hao a little friendly reminder first — at least it'll serve as a heads-up...",
       "tone": "confiding",
       "pauseAfterMs": 600
     },
     {
       "speaker": "dayu",
-      "text": "行了行了，你们说，要换成你室友这么干，你站谁？",
-      "en": "Alright, tell me — if your roommate did this, whose side would you take?",
+      "text": "行了行了，今天在场的都说说，要换成你室友这么干，你站谁？",
+      "en": "Alright, everyone here — tell me, if your roommate did this, whose side would you take?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -365,25 +379,26 @@
   },
   "createdAt": "2026-12-01T03:59:59.403Z",
   "grading": {
-    "knownCoverage": 0.9130434782608695,
-    "challengeShare": 0.08695652173913043,
+    "knownCoverage": 0.9107142857142857,
+    "challengeShare": 0.09438775510204081,
     "coverageByLevel": {
-      "1": 0.6579710144927536,
-      "2": 0.7855072463768116,
-      "3": 0.8608695652173913,
-      "4": 0.8898550724637682,
-      "5": 0.9130434782608695,
-      "6": 0.9304347826086956,
-      "7": 0.9710144927536232
+      "1": 0.6479591836734694,
+      "2": 0.7729591836734694,
+      "3": 0.8469387755102041,
+      "4": 0.875,
+      "5": 0.9107142857142857,
+      "6": 0.9311224489795918,
+      "7": 0.9744897959183674
     },
     "aboveLevel": [
       "浴室",
+      "创",
       "算了",
+      "要不",
       "啦",
       "聊",
       "顺路",
       "嘛",
-      "要不",
       "公道",
       "噪音",
       "捅",
@@ -391,8 +406,20 @@
       "憋",
       "小区",
       "温馨",
+      "好歹",
       "换成"
     ],
-    "gradedAt": "2026-12-01T04:16:47.564Z"
+    "gradedAt": "2026-12-10T15:24:44.516Z"
+  },
+  "focus": {
+    "words": [
+      "祝贺",
+      "在场",
+      "违反",
+      "物质",
+      "摄像机",
+      "起到"
+    ],
+    "grammar": []
   }
 }
