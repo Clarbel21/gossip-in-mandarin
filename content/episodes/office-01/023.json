@@ -52,8 +52,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "意味着你又开始瞎操心了。一条消息而已，能说明什么？",
-      "en": "It means you're worrying over nothing again. It's just one message, what can it prove?",
+      "text": "意味着你又开始如此瞎操心了。一条消息而已，能说明什么？",
+      "en": "It means you're getting this worked up over nothing again. It's just one message, what can it prove?",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -69,8 +69,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "这事儿没那么简单。她是自己辞的，走得体面。公司还特意给她台阶下，对外就说是转行。",
-      "en": "It's not that simple. She resigned herself, left gracefully. The company even gave her a way to save face—officially she 'switched careers.'",
+      "text": "这事儿没那么简单。她是自己辞的，走得如此体面。公司还特意给她台阶下，对外就说是转行。",
+      "en": "It's not that simple. She resigned herself, left this gracefully. The company even gave her a way to save face—officially she 'switched careers.'",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -148,6 +148,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "zhoujie",
+      "text": "你们俩再问，也没什么成效。听姐的，这潭水，别搅。",
+      "en": "You two can keep asking, but it won't get you anywhere. Listen to me—don't stir this muddy water.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "为什么啊？周姐你肯定知道点什么，快透个底！",
       "en": "Why? Zhou Jie, you definitely know something—give us a hint!",
@@ -192,15 +199,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "明天早上九点，全员开会，有重要的事情 to announce。",
-      "en": "Tomorrow nine a.m., all-hands meeting, 'something important to announce.'",
+      "text": "通知就一句话：明天早上九点，全员开会。或是裁员，或是重组，你自己品。",
+      "en": "The notice is just one line: tomorrow nine a.m., all-hands meeting. Either layoffs or restructuring—think about it.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaolin",
-      "text": "后面还有一句，'让我们一起拥抱变化'！拥抱什么变化啊？！",
-      "en": "There's more: 'Let's embrace change together'! Embrace WHAT change?!",
+      "text": "后面还有一句，'让我们积极响应公司号召，拥抱变化'！拥抱什么变化啊？！",
+      "en": "There's more: 'Let's actively respond to the company's call and embrace change'! Embrace WHAT change?!",
       "tone": "excited",
       "pauseAfterMs": 500
     },
@@ -327,21 +334,25 @@
       "疯狂",
       "启事",
       "一向",
-      "拥抱"
+      "拥抱",
+      "号召",
+      "如此",
+      "成效",
+      "或是"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9368131868131868,
-    "challengeShare": 0.07142857142857142,
+    "knownCoverage": 0.9282051282051282,
+    "challengeShare": 0.07948717948717948,
     "coverageByLevel": {
-      "1": 0.6181318681318682,
-      "2": 0.771978021978022,
-      "3": 0.8434065934065934,
-      "4": 0.8763736263736264,
-      "5": 0.9368131868131868,
-      "6": 0.9478021978021978,
-      "7": 0.9835164835164835
+      "1": 0.6,
+      "2": 0.7487179487179487,
+      "3": 0.8179487179487179,
+      "4": 0.8512820512820513,
+      "5": 0.9282051282051282,
+      "6": 0.941025641025641,
+      "7": 0.982051282051282
     },
     "aboveLevel": [
       "而已",
@@ -357,10 +368,14 @@
       "不知",
       "铺",
       "人事",
+      "搅",
       "多余",
       "上头",
-      "表态"
+      "表态",
+      "裁员",
+      "重组",
+      "响应"
     ],
-    "gradedAt": "2026-12-10T07:42:55.450Z"
+    "gradedAt": "2026-12-10T15:38:33.948Z"
   }
 }

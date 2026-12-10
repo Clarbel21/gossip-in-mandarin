@@ -69,10 +69,17 @@
     },
     {
       "speaker": "ajie",
-      "text": "这三个名字，对应的都是2019年那个老掉牙的项目组。",
-      "en": "These three names all correspond to that creaky-old project team from 2019.",
+      "text": "这三个名字，对应的都是2019年那个经费被砍掉的老项目组。",
+      "en": "These three names all correspond to that old 2019 project team whose funding got cut.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "配套的预算不是也砍了吗？这名单到底想干嘛？",
+      "en": "Didn't they cut the whole supporting budget too? What is this list even for?",
+      "tone": "curious",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -110,8 +117,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "把我的名字放第一，是Kevin故意给我找台阶。",
-      "en": "Putting my name first is Kevin deliberately leaving me an out.",
+      "text": "把我的名字放第一，这才是关键所在——是Kevin故意给我找台阶。",
+      "en": "Putting my name first — that's the crux of it. Kevin is deliberately leaving me an out.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -174,8 +181,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "不能这么说。别背地里糟蹋一个认真干活的人。",
-      "en": "You can't say that. Don't trash someone who works hard, behind her back.",
+      "text": "不能这么说。别把认真干活的人跟走后门的对立起来，也别背地里糟蹋人家。",
+      "en": "You can't say that. Don't set someone who works hard against the connection-hires, and don't trash her behind her back.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -223,8 +230,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "连打扫的都被动员了，这阵仗不小。",
-      "en": "Even the cleaners were mobilized. That's a big deal.",
+      "text": "连打扫的都被动员了。怎么，公司这是要办闭幕式啊？",
+      "en": "Even the cleaners were mobilized. What, is the company holding a closing ceremony?",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
@@ -363,24 +370,32 @@
       "对应",
       "动员",
       "检验",
-      "公告"
+      "公告",
+      "闭幕式",
+      "所在",
+      "经费",
+      "对立",
+      "配套"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.933993399339934,
-    "challengeShare": 0.07260726072607261,
+    "knownCoverage": 0.9283582089552239,
+    "challengeShare": 0.07761194029850746,
     "coverageByLevel": {
-      "1": 0.6732673267326733,
-      "2": 0.7854785478547854,
-      "3": 0.8448844884488449,
-      "4": 0.8877887788778878,
-      "5": 0.933993399339934,
-      "6": 0.9405940594059405,
-      "7": 0.9636963696369637
+      "1": 0.6537313432835821,
+      "2": 0.7701492537313432,
+      "3": 0.8328358208955224,
+      "4": 0.8686567164179104,
+      "5": 0.9283582089552239,
+      "6": 0.9373134328358209,
+      "7": 0.9701492537313433
     },
     "aboveLevel": [
       "捡",
+      "砍",
+      "预算",
+      "嘛",
       "裁员",
       "团队",
       "走后门",
@@ -390,6 +405,6 @@
       "趁",
       "门槛"
     ],
-    "gradedAt": "2026-12-08T06:12:15.431Z"
+    "gradedAt": "2026-12-10T15:38:04.989Z"
   }
 }

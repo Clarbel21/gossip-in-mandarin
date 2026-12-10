@@ -66,8 +66,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "我昨天路过小会议室，听见王总和丽丽在聊新子公司。采购和运营那块的预算明显增多，人是要重新招的。",
-      "en": "Yesterday I walked past the small meeting room and heard the boss and Lili discussing a new subsidiary. Budget for procurement and operations is clearly going up—they're hiring fresh.",
+      "text": "我昨天路过小会议室，听见王总和丽丽在聊新子公司，说是要把一部分资产划过去。采购和运营那块的预算明显高于去年，人是要重新招的。",
+      "en": "Yesterday I walked past the small meeting room and heard the boss and Lili discussing a new subsidiary—supposedly moving part of the assets over. Budget for procurement and operations is clearly above last year's, and they're hiring fresh.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -167,8 +167,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "没回。猎头发来的，我看着像群发。",
-      "en": "Never did. A headhunter sent it; looked like a mass message to me.",
+      "text": "没回。猎头发来的，连面试环节都没写清楚，一看就是群发。",
+      "en": "Never did. A headhunter sent it—it didn't even mention the interview stage. Clearly a mass message.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -191,8 +191,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小朋友，这事儿变化这么快，你们要真想跟过去，也得沉住气，先摸清那边的底细。",
-      "en": "Kids, things are moving fast. If you really want to follow her over, stay calm and figure out what's really going on over there.",
+      "text": "小朋友，这事儿变化这么快，你们要真想跟过去，也得沉住气，紧紧盯着那边的动静，先摸清底细。",
+      "en": "Kids, things are moving fast. If you really want to follow her over, stay calm, keep a close eye on what's happening over there, and figure out what's really going on.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -308,21 +308,25 @@
     "words": [
       "增多",
       "采购",
-      "现状"
+      "现状",
+      "高于",
+      "紧紧",
+      "资产",
+      "环节"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9155555555555556,
-    "challengeShare": 0.09111111111111111,
+    "knownCoverage": 0.9147121535181236,
+    "challengeShare": 0.09168443496801706,
     "coverageByLevel": {
-      "1": 0.62,
-      "2": 0.7822222222222223,
-      "3": 0.8377777777777777,
-      "4": 0.8911111111111111,
-      "5": 0.9155555555555556,
-      "6": 0.9444444444444444,
-      "7": 0.9844444444444445
+      "1": 0.6098081023454158,
+      "2": 0.7697228144989339,
+      "3": 0.8294243070362474,
+      "4": 0.8848614072494669,
+      "5": 0.9147121535181236,
+      "6": 0.9424307036247335,
+      "7": 0.9850746268656716
     },
     "aboveLevel": [
       "路过",
@@ -345,11 +349,13 @@
       "样",
       "八卦",
       "出路",
+      "盯",
+      "动静",
       "清",
       "前来",
       "趟",
       "不准"
     ],
-    "gradedAt": "2026-12-10T07:46:11.422Z"
+    "gradedAt": "2026-12-10T15:38:43.349Z"
   }
 }

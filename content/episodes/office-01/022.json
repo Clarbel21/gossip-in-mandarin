@@ -151,6 +151,13 @@
       ]
     },
     {
+      "speaker": "ajie",
+      "text": "行吧。我本来还有点替她悲伤，现在只想拜她为师。",
+      "en": "Fine. I was actually feeling a bit sad for her — now I just want to take her as my mentor.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "zhoujie",
       "text": "听姐一句。人往高处走，她要真想走，谁拦也没用。这事儿没那么简单，但也不用骂她。",
       "en": "Listen to me. People climb upward — if she really wanted to go, nobody could stop her. It's more complicated than it looks, but no need to bash her.",
@@ -191,9 +198,16 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "要不这样，中午我买烤鸭，顺便去问问小美本人？",
-      "en": "How about this — I'll grab roast duck at lunch and casually ask Xiaomei herself?",
+      "text": "要不这样，中午我在社区团购下单买只烤鸭，顺便去问问小美本人？",
+      "en": "How about this — I'll order a roast duck through the neighborhood group-buy at lunch and casually ask Xiaomei herself?",
       "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "而且我就是咱们楼的团购团长，烤鸭能拿团价，一举两得！",
+      "en": "Plus I'm the group-buy organizer for our building — I can get the duck at a group price. Two birds with one stone!",
+      "tone": "excited",
       "pauseAfterMs": 300
     },
     {
@@ -205,8 +219,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "买烤鸭诚意满满的好吧！她上回还说想……",
-      "en": "The roast duck is full sincerity, okay! Last time she even said she wanted...",
+      "text": "买烤鸭诚意满满的好吧！她上回还说想去试那家新开的按摩店……",
+      "en": "The roast duck is full sincerity, okay! Last time she even said she wanted to try that new massage place...",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -345,21 +359,25 @@
       "偶然",
       "自愿",
       "眼光",
-      "指甲"
+      "指甲",
+      "按摩",
+      "悲伤",
+      "社区",
+      "团长"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9206680584551148,
-    "challengeShare": 0.08977035490605428,
+    "knownCoverage": 0.9182509505703422,
+    "challengeShare": 0.09125475285171103,
     "coverageByLevel": {
-      "1": 0.6367432150313153,
-      "2": 0.7599164926931107,
-      "3": 0.8183716075156576,
-      "4": 0.8559498956158664,
-      "5": 0.9206680584551148,
-      "6": 0.9352818371607515,
-      "7": 0.9812108559498957
+      "1": 0.623574144486692,
+      "2": 0.747148288973384,
+      "3": 0.8098859315589354,
+      "4": 0.8479087452471483,
+      "5": 0.9182509505703422,
+      "6": 0.9315589353612167,
+      "7": 0.9790874524714829
     },
     "aboveLevel": [
       "路过",
@@ -382,11 +400,13 @@
       "总监",
       "体面",
       "要不",
+      "购",
       "顺便",
+      "一举两得",
       "打招呼",
       "诚意",
       "八卦"
     ],
-    "gradedAt": "2026-12-09T03:50:11.765Z"
+    "gradedAt": "2026-12-10T15:38:18.534Z"
   }
 }

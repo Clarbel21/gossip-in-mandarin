@@ -155,8 +155,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "所以Kevin开会当着大家的面说漂亮话，好稳住人心，背地里让小美干脏活。逻辑闭环。",
-      "en": "So Kevin says pretty things to everyone's face to keep morale up, while quietly having Xiaomei do the dirty work. Case closed.",
+      "text": "所以Kevin开会当着大家的面说漂亮话，说白了就是用于稳住人心，背地里让小美干脏活。逻辑闭环。",
+      "en": "So Kevin says pretty things to everyone's face — really just to keep morale up — while quietly having Xiaomei do the dirty work. Case closed.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -183,8 +183,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "别吧。你去也是白碰钉子，人家凭什么跟你交代？",
-      "en": "Don't. You'd just hit a wall — why would she explain anything to you?",
+      "text": "别吧。你别这么消极，去了也是白碰钉子，人家凭什么跟你交代？",
+      "en": "Don't. Don't be so pessimistic — you'd just hit a wall. Why would she explain anything to you?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -200,6 +200,13 @@
       "targets": [
         "expr:zhe-me-jiang-ba"
       ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "姐再跟你们透个底——这单要是谈成了，反倒有利于咱们。",
+      "en": "Let me let you in on one more thing — if this deal goes through, it actually works in our favor.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -325,21 +332,24 @@
       "工作日",
       "成交",
       "仔细",
-      "十足"
+      "十足",
+      "用于",
+      "有利于",
+      "消极"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.915068493150685,
-    "challengeShare": 0.09041095890410959,
+    "knownCoverage": 0.9147286821705426,
+    "challengeShare": 0.09819121447028424,
     "coverageByLevel": {
-      "1": 0.6082191780821918,
-      "2": 0.7698630136986301,
-      "3": 0.8246575342465754,
-      "4": 0.8684931506849315,
-      "5": 0.915068493150685,
-      "6": 0.9342465753424658,
-      "7": 0.9835616438356164
+      "1": 0.5943152454780362,
+      "2": 0.7545219638242894,
+      "3": 0.813953488372093,
+      "4": 0.8630490956072352,
+      "5": 0.9147286821705426,
+      "6": 0.9328165374677002,
+      "7": 0.9844961240310077
     },
     "aboveLevel": [
       "琢磨",
@@ -356,12 +366,14 @@
       "一行",
       "删",
       "当着",
+      "说白了",
       "闭",
       "真心",
       "要不",
       "惊",
-      "定论"
+      "定论",
+      "反倒"
     ],
-    "gradedAt": "2026-12-07T00:25:33.230Z"
+    "gradedAt": "2026-12-10T15:37:50.084Z"
   }
 }
