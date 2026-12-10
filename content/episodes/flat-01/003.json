@@ -38,8 +38,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "半个多小时了，这是洗澡呢还是把家搬浴室里了？我看他每次用水的体积，够我洗一个星期了。",
-      "en": "Over half an hour. Is he showering or moving into the bathroom? The volume of water he uses each time could last me a week.",
+      "text": "半个多小时了，这是洗澡呢还是把家搬浴室里了？",
+      "en": "Over half an hour. Is he showering or moving into the bathroom?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -47,13 +47,6 @@
       "speaker": "xiaozhou",
       "text": "那个……我刚算了下，这周他来了五天。五天。",
       "en": "Um... I just counted — he stayed over five days this week. Five.",
-      "tone": "confiding",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "xiaozhou",
-      "text": "那个……可能是我想多了，但严格来说，他这周在咱家的时间，比我……算了。",
-      "en": "Um... maybe I'm overthinking, but strictly speaking, this week he's spent more time in this apartment than I— ...never mind.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -103,13 +96,6 @@
       "text": "阿豪最近加班到特别晚，回家顺路洗个澡嘛，没别的意思哈。",
       "en": "A-Hao's been working overtime really late, so he stops by to shower on the way home. No offense meant, okay?",
       "tone": "confiding",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "dayu",
-      "text": "哎，你别拐弯抹角的，直说吧：你是不是早知道他要来？",
-      "en": "Hey, stop beating around the bush — just tell us straight: did you know he was coming?",
-      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -216,13 +202,6 @@
       "pauseAfterMs": 300
     },
     {
-      "speaker": "aqing",
-      "text": "我跟张叔平时也不熟，他就爱跟我套近乎，抱怨两句噪音，你们懂的。",
-      "en": "Uncle Zhang and I aren't even close — he just likes to butter me up and complain about the noise, you know how it is.",
-      "tone": "confiding",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "dayu",
       "text": "你看，窗户纸一捅就破。这事儿不能惯着。",
       "en": "See? It only took a little push. We can't let this slide.",
@@ -231,8 +210,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "再憋着犯不着，沉住气，有话当面说，憋出病来还得自己花钱看病。",
-      "en": "No point bottling it up. Keep your cool and say it to his face — otherwise you'll just pay for the doctor later.",
+      "text": "再憋着犯不着，憋出病来还得自己花钱看病。",
+      "en": "No point bottling it up — you'll just pay for the doctor later.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -265,8 +244,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "等下，先让我给阿豪发条消息，透个底……",
-      "en": "Wait, let me send A-Hao a message first and give him a heads-up...",
+      "text": "等下，先让我给阿豪发条温馨提示……",
+      "en": "Wait, let me send A-Hao a little friendly reminder first...",
       "tone": "confiding",
       "pauseAfterMs": 600
     },
@@ -386,16 +365,16 @@
   },
   "createdAt": "2026-12-01T03:59:59.403Z",
   "grading": {
-    "knownCoverage": 0.9145496535796767,
-    "challengeShare": 0.10854503464203233,
+    "knownCoverage": 0.9130434782608695,
+    "challengeShare": 0.08695652173913043,
     "coverageByLevel": {
-      "1": 0.6605080831408776,
-      "2": 0.792147806004619,
-      "3": 0.8614318706697459,
-      "4": 0.8937644341801386,
-      "5": 0.9145496535796767,
-      "6": 0.930715935334873,
-      "7": 0.9722863741339491
+      "1": 0.6579710144927536,
+      "2": 0.7855072463768116,
+      "3": 0.8608695652173913,
+      "4": 0.8898550724637682,
+      "5": 0.9130434782608695,
+      "6": 0.9304347826086956,
+      "7": 0.9710144927536232
     },
     "aboveLevel": [
       "浴室",
@@ -404,25 +383,16 @@
       "聊",
       "顺路",
       "嘛",
-      "哎",
-      "拐弯",
-      "抹",
       "要不",
       "公道",
       "噪音",
       "捅",
       "惯",
       "憋",
-      "当面",
       "小区",
+      "温馨",
       "换成"
     ],
-    "gradedAt": "2026-12-10T15:17:15.310Z"
-  },
-  "focus": {
-    "words": [
-      "体积"
-    ],
-    "grammar": []
+    "gradedAt": "2026-12-01T04:16:47.564Z"
   }
 }

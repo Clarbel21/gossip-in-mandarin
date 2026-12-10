@@ -51,3 +51,17 @@ test('reviseEpisode weaves a word into a real episode and records it', async () 
   assert.ok(r.episode.focus.words.includes('糟糕'));
   assert.equal(r.episode.lines.length, episode.lines.length);
 });
+
+test('applyRevision drops filler changes that bring in no candidate word', () => {
+  const out = {
+    edits: [{ i: 0, text: '你听说了没？', en: 'Heard?' }],
+    inserts: [
+      { after: 0, speaker: 'b', text: '啥事啊？', en: 'What?' },
+      { after: 0, speaker: 'b', text: '他驾照被扣了？', en: 'Licence suspended?' },
+    ],
+  };
+  const r = applyRevision(lines, out, { mustKeep: [[], ['占便宜']], speakers: ['a', 'b'], words: ['驾照'] });
+  assert.equal(r.edited, 0);
+  assert.equal(r.inserted, 1);
+  assert.equal(r.lines[1].text, '他驾照被扣了？');
+});

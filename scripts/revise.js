@@ -16,9 +16,9 @@ const { episodesRoot, contentRoot, episodeFilename, listEpisodes, listSeriesEpis
 const LOG = path.join(__dirname, '..', 'data', 'revisions', 'weave.json');
 const SPOKEN = path.join(__dirname, '..', 'data', 'curriculum', 'spoken.json');
 const SERIES = ['flat-01', 'uni-01', 'office-01'];
-const CANDIDATES = 12;
+const CANDIDATES = 16;
 
-const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8').replace(/^﻿/, ''));
+const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
 const readLog = () => (fs.existsSync(LOG) ? readJson(LOG) : {});
 
 function writeLog(log) {
