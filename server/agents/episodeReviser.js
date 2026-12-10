@@ -32,7 +32,9 @@ function mustKeepByLine(episode, termsById) {
  * must-keep expression, change length limits or point at missing lines are refused.
  * Pure; unit-tested.
  */
-function applyRevision(lines, out, { mustKeep = [], speakers = [] } = {}) {
+function applyRevision(lines, out, { mustKeep = [], speakers = [], words = null } = {}) {
+  // Only changes that bring in a new candidate word are kept (no filler, no free rewrites).
+  const bringsWord = (text, before = '') => !words || words.some((w) => text.includes(w) && !before.includes(w));
   const next = lines.map((l) => ({ ...l }));
   const speakerSet = new Set(speakers);
   let edited = 0;
@@ -41,7 +43,7 @@ function applyRevision(lines, out, { mustKeep = [], speakers = [] } = {}) {
     const text = str(e && e.text);
     if (!Number.isInteger(i) || !next[i] || !text || text.length > 80) continue;
     if ((mustKeep[i] || []).some((t) => !usesTerm(text, t))) continue;
-    if (text === next[i].text) continue;
+    if (text === next[i].text || !bringsWord(text, next[i].text)) continue;
     next[i] = { ...next[i], text, en: str(e.en) || next[i].en };
     if ('pinyin' in next[i]) delete next[i].pinyin; // stale now; the app derives it
     edited++;
@@ -50,6 +52,7 @@ function applyRevision(lines, out, { mustKeep = [], speakers = [] } = {}) {
   const inserts = (Array.isArray(out && out.inserts) ? out.inserts : [])
     .filter((x) => x && Number.isInteger(Number(x.after)) && Number(x.after) >= -1 && Number(x.after) < lines.length)
     .filter((x) => speakerSet.has(str(x.speaker)) && str(x.text) && str(x.text).length <= 80 && str(x.en))
+    .filter((x) => bringsWord(str(x.text)))
     .slice(0, Math.max(0, Math.min(MAX_INSERTS, MAX_LINES - next.length)))
     .sort((a, b) => Number(b.after) - Number(a.after));
   for (const x of inserts) {
@@ -121,7 +124,11 @@ async function reviseEpisode({
       ),
       temperature: 0.5,
     });
-    const { lines, edited, inserted } = applyRevision(episode.lines, out, { mustKeep, speakers: castIds });
+    const { lines, edited, inserted } = applyRevision(episode.lines, out, {
+      mustKeep,
+      speakers: castIds,
+      words: candidates.map((w) => w.word).filter((w) => !textBefore.includes(w)),
+    });
     const text = lines.map((l) => l.text).join('\n');
     const used = candidates.map((w) => w.word).filter((w) => text.includes(w) && !textBefore.includes(w));
     if (!used.length) {
