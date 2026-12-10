@@ -52,8 +52,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我攻略都做好了，路线、时间全排好了，问题不大。问题是，钱谁来管？",
-      "en": "I already made the whole plan—routes, timing, all set, no big deal. The question is, who handles the money?",
+      "text": "我攻略都做好了，路线、时间全排好了，我看了三遍，没漏洞。问题是，钱谁来管？",
+      "en": "I already made the whole plan—routes, timing, all set. I checked it three times, no loopholes. The question is, who handles the money?",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -66,6 +66,12 @@
       "en": "You've got to handle it, you're reliable. If I managed the money we'd be broke on day one.",
       "tone": "confiding",
       "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "行。那我建议坐夜间火车，晚上上车早上到，还能省一晚住宿钱。",
+      "en": "Fine. Then I suggest taking the overnight train—get on at night, arrive in the morning, and save a night's lodging.",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -152,8 +158,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，说句不好听的，费用AA，先说好，别到时候为了钱起摩擦。",
-      "en": "Let's be reasonable. To put it bluntly—costs split evenly, agreed in advance, so we don't get into friction over money later.",
+      "text": "讲道理啊，说句不好听的，费用AA，先说好，把矛盾提前消除掉，别到时候为了钱吵架。",
+      "en": "Let's be reasonable. To put it bluntly—costs split evenly, agreed in advance, so we eliminate any conflict over money before it starts.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -191,8 +197,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "那得签个协议书，白纸黑字，省得有人反悔。",
-      "en": "Then we sign a written agreement, black on white, so nobody backs out.",
+      "text": "那得签个协议书。这趟旅行总得有人主办吧？白纸黑字，省得有人反悔。",
+      "en": "Then we sign a written agreement. Someone has to organize this trip, right? Black on white, so nobody backs out.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -331,7 +337,11 @@
       "摩擦",
       "协议书",
       "雄伟",
-      "礼貌"
+      "礼貌",
+      "夜间",
+      "消除",
+      "主办",
+      "漏洞"
     ],
     "grammar": [
       "g5-shuo-a-jiu-a",
@@ -339,16 +349,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9240506329113924,
-    "challengeShare": 0.08832807570977919,
+    "knownCoverage": 0.9259259259259259,
+    "challengeShare": 0.08522727272727272,
     "coverageByLevel": {
-      "1": 0.5854430379746836,
-      "2": 0.7436708860759493,
-      "3": 0.8354430379746836,
-      "4": 0.8829113924050633,
-      "5": 0.9240506329113924,
-      "6": 0.9462025316455697,
-      "7": 0.9778481012658228
+      "1": 0.5811965811965812,
+      "2": 0.7378917378917379,
+      "3": 0.8347578347578347,
+      "4": 0.8774928774928775,
+      "5": 0.9259259259259259,
+      "6": 0.9487179487179487,
+      "7": 0.98005698005698
     },
     "aboveLevel": [
       "预算",
@@ -356,6 +366,7 @@
       "攻",
       "略",
       "谱",
+      "住宿",
       "啦",
       "惹",
       "翘",
@@ -367,6 +378,6 @@
       "趟",
       "寝室"
     ],
-    "gradedAt": "2026-12-03T11:44:31.706Z"
+    "gradedAt": "2026-12-10T15:30:33.087Z"
   }
 }

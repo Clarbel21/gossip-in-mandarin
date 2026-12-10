@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "婷婷，澄清帖你改到第几版了？我建议这回直接发，省得阿凯天天躲着小雨走。",
-      "en": "Tingting, which draft of the clarification post are you on? I say we just post it this time, so Akai can stop hiding from Xiaoyu.",
+      "text": "婷婷，澄清帖你改到第几版了？我建议这回直接发博客，省得阿凯天天躲着小雨走。",
+      "en": "Tingting, which draft of the clarification post are you on? I say we just post it on the blog this time, so Akai can stop hiding from Xiaoyu.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -113,8 +113,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "等等，他还在打字。他说这学期一直在开夜车，准备转专业考试！白天上课晚上打工！",
-      "en": "Wait, he's still typing. He says he's been pulling all-nighters all semester, prepping for the major-transfer exam! Classes by day, work by night!",
+      "text": "等等，他还在打字。他说这学期一直在开夜车，准备转专业考试，考的还是物理！白天上课晚上打工！",
+      "en": "Wait, he's still typing. He says he's been pulling all-nighters all semester, prepping for the major-transfer exam—and it's physics! Classes by day, work by night!",
       "tone": "excited",
       "pauseAfterMs": 500,
       "targets": [
@@ -130,8 +130,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "他把复习资料截图发出来了，阿凯，那笔记比你的脸还厚。",
-      "en": "He just sent screenshots of his study materials—Akai, those notes are thicker than your face.",
+      "text": "他把复习资料截图发出来了，阿凯，那笔记比你的脸还厚，都能办展览了。",
+      "en": "He just sent screenshots of his study materials—Akai, those notes are thicker than your face, thick enough to put on display.",
       "tone": "twist",
       "pauseAfterMs": 500
     },
@@ -161,6 +161,13 @@
       "targets": [
         "expr:kan-zou-yan"
       ]
+    },
+    {
+      "speaker": "akai",
+      "text": "就说打球吧，去年校赛我们队拿了亚军，人家大刘每场都坐在场边喊加油。",
+      "en": "Take basketball, for instance—last year our team took second at the school tournament, and Da Liu was courtside cheering at every game.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -198,8 +205,8 @@
     },
     {
       "speaker": "akai",
-      "text": "对了，他打工那家奶茶店我常去，那位师傅的珍珠做得一绝，我上次摔了一跤都想来一杯压压惊。",
-      "en": "Oh right, I go to that bubble tea shop where he works all the time. The owner's tapioca is amazing—last time I took a tumble, even then I wanted one to calm my nerves.",
+      "text": "对了，他打工那家奶茶店我常去，那位师傅的珍珠做得一绝，葡萄的也好喝，我上次摔了一跤都想来一杯压压惊。",
+      "en": "Oh right, I go to that bubble tea shop where he works all the time. The owner's tapioca is amazing, even the grape flavor—last time I took a tumble, even then I wanted one to calm my nerves.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -356,7 +363,12 @@
       "无奈",
       "病毒",
       "师傅",
-      "胶带"
+      "胶带",
+      "展览",
+      "葡萄",
+      "物理",
+      "亚军",
+      "博客"
     ],
     "grammar": [
       "g5-you2",
@@ -364,16 +376,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.92578125,
-    "challengeShare": 0.07421875,
+    "knownCoverage": 0.927007299270073,
+    "challengeShare": 0.072992700729927,
     "coverageByLevel": {
-      "1": 0.6328125,
-      "2": 0.794921875,
-      "3": 0.85546875,
-      "4": 0.88671875,
-      "5": 0.92578125,
-      "6": 0.939453125,
-      "7": 0.982421875
+      "1": 0.6277372262773723,
+      "2": 0.7901459854014599,
+      "3": 0.8485401459854015,
+      "4": 0.8795620437956204,
+      "5": 0.927007299270073,
+      "6": 0.9416058394160584,
+      "7": 0.9817518248175182
     },
     "aboveLevel": [
       "澄清",
@@ -386,6 +398,7 @@
       "截",
       "纯粹",
       "懒",
+      "赛",
       "可不是",
       "嘛",
       "惦记",
@@ -403,6 +416,6 @@
       "注",
       "主"
     ],
-    "gradedAt": "2026-12-03T11:46:38.244Z"
+    "gradedAt": "2026-12-10T15:30:51.513Z"
   }
 }

@@ -38,8 +38,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "完了完了，我柜子里还藏着电锅呢，这要是被抓个正着就真完了！",
-      "en": "This is bad, my hot pot cooker is still hidden in the cabinet — if she catches us red-handed, we're done for!",
+      "text": "完了完了，我柜子里还藏着电锅和两盒火柴呢，这要是被抓个正着就真完了！",
+      "en": "This is bad, my hot pot cooker and a couple boxes of matches are still hidden in the cabinet — if she catches us red-handed, we're done for!",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -55,15 +55,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "就是随着期末越来越近，查得比以前严多了。现在跑也来不及了，赶紧把违规的收起来。",
-      "en": "It's just that with finals getting closer, she's checking way more strictly than before. There's no time to bail now — hide the banned stuff, quick.",
+      "text": "就是随着期末越来越近，查得依旧比以前严多了。现在跑也来不及了，赶紧把违规的收起来。",
+      "en": "It's just that with finals getting closer, she's still checking way more strictly than before. There's no time to bail now — hide the banned stuff, quick.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
-      "text": "等会儿……我柜子里好像也有个电锅，还有一堆漫画，本来想转让来着。",
-      "en": "Wait a sec... I think I've got a cooker in my cabinet too, plus a pile of manga. I was planning to sell them off.",
+      "text": "等会儿……我柜子里好像也有个电锅，还有一堆正版的漫画，本来想转让来着。",
+      "en": "Wait a sec... I think I've got a cooker in my cabinet too, plus a pile of legit (non-pirated) manga. I was planning to sell them off.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -96,8 +96,8 @@
     },
     {
       "speaker": "akai",
-      "text": "漫画全塞床底下……好，搞定，无所谓啦。",
-      "en": "Manga all stuffed under the bed... done. No biggie.",
+      "text": "漫画全塞床底下……好，搞定，无所谓啦，反正我游戏皮肤都存在云端，丢不了。",
+      "en": "Manga all stuffed under the bed... done. No biggie — my game skins are all saved in the cloud anyway, they're not going anywhere.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -182,6 +182,13 @@
       "targets": [
         "expr:zheng-yi-zhi-yan-bi-yi-zhi-yan"
       ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我说呢！看来放我们一马这种好事，也不一定是学霸的专利嘛！",
+      "en": "Now it makes sense! So getting let off the hook like that isn't some exclusive privilege for top students after all!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -328,7 +335,12 @@
       "随着",
       "转让",
       "养老",
-      "吉祥"
+      "吉祥",
+      "火柴",
+      "正版",
+      "皮肤",
+      "专利",
+      "依旧"
     ],
     "grammar": [
       "g5-conger",
@@ -336,16 +348,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9164556962025316,
-    "challengeShare": 0.09343434343434344,
+    "knownCoverage": 0.9168591224018475,
+    "challengeShare": 0.09907834101382489,
     "coverageByLevel": {
-      "1": 0.5265822784810127,
-      "2": 0.6784810126582278,
-      "3": 0.7493670886075949,
-      "4": 0.7924050632911392,
-      "5": 0.9164556962025316,
-      "6": 0.959493670886076,
-      "7": 0.9924050632911392
+      "1": 0.5242494226327945,
+      "2": 0.6697459584295612,
+      "3": 0.745958429561201,
+      "4": 0.7875288683602771,
+      "5": 0.9168591224018475,
+      "6": 0.9607390300230947,
+      "7": 0.9907621247113164
     },
     "aboveLevel": [
       "突击",
@@ -354,6 +366,7 @@
       "再说",
       "塞",
       "啦",
+      "端",
       "麻",
       "利",
       "搁",
@@ -366,15 +379,15 @@
       "气氛",
       "一眼",
       "瘫",
+      "嘛",
       "哎",
       "多亏",
       "露",
-      "嘛",
       "趟",
       "记性",
       "管用",
       "换成"
     ],
-    "gradedAt": "2026-12-03T06:44:34.636Z"
+    "gradedAt": "2026-12-10T15:30:20.627Z"
   }
 }

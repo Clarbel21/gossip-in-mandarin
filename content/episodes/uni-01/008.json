@@ -38,8 +38,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我手机还有电，这考试周停电也太要命了吧。",
-      "en": "Calm down first, my phone still has battery. A blackout during exam week is brutal.",
+      "text": "先别急，我手机还有电，起码能照明。这考试周停电也太要命了吧。",
+      "en": "Calm down first, my phone still has battery—at least we have some light. A blackout during exam week is brutal.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -66,8 +66,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "可这黑得不得了啊！咱302可是消息基地，现在彻底瘫痪了，频道全断了。",
-      "en": "But it's crazy dark in here! Room 302 is our news base, and now it's totally offline—every channel cut off.",
+      "text": "后勤那么多人力，怎么修个电闸还这么慢？真的假的啊。",
+      "en": "Facilities has all that manpower—how is fixing a breaker taking this long? Seriously?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "可这黑得不得了啊！咱302可是消息基地，现在彻底瘫痪了，消息一点都传递不出去。",
+      "en": "But it's crazy dark in here! Room 302 is our news base, and now it's totally down—not a single piece of news can get through.",
       "tone": "excited",
       "pauseAfterMs": 400
     },
@@ -213,6 +220,13 @@
     },
     {
       "speaker": "laowang",
+      "text": "反正就等电的到来呗，来之前你先把想说的话打个草稿，别到时候又卡壳。",
+      "en": "Well then, we just wait for the power to come back. Before it does, draft what you want to say so you don't freeze up again.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
       "text": "来了来了，我手机手电都准备好了，阿凯你掏啊。",
       "en": "Here we go, my phone's flashlight is ready—come on, Akai, out with it.",
       "tone": "excited",
@@ -349,7 +363,11 @@
       "基地",
       "频道",
       "硬件",
-      "远处"
+      "远处",
+      "人力",
+      "起码",
+      "传递",
+      "到来"
     ],
     "grammar": [
       "g5-bude-liao",
@@ -357,22 +375,24 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.921875,
-    "challengeShare": 0.078125,
+    "knownCoverage": 0.9164733178654292,
+    "challengeShare": 0.08352668213457076,
     "coverageByLevel": {
-      "1": 0.5989583333333334,
-      "2": 0.7447916666666666,
-      "3": 0.8203125,
-      "4": 0.8697916666666666,
-      "5": 0.921875,
-      "6": 0.9401041666666666,
-      "7": 0.9739583333333334
+      "1": 0.5962877030162413,
+      "2": 0.7424593967517401,
+      "3": 0.8167053364269141,
+      "4": 0.8631090487238979,
+      "5": 0.9164733178654292,
+      "6": 0.9327146171693735,
+      "7": 0.9721577726218097
     },
     "aboveLevel": [
       "停电",
       "炸",
+      "照明",
       "要命",
       "后勤",
+      "闸",
       "瘫痪",
       "啦",
       "表白",
@@ -383,9 +403,10 @@
       "有没有",
       "兜",
       "错过",
+      "壳",
       "掏",
       "哎"
     ],
-    "gradedAt": "2026-12-03T06:32:51.595Z"
+    "gradedAt": "2026-12-10T15:30:09.688Z"
   }
 }
