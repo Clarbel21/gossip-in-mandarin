@@ -7,3 +7,9 @@
 **Local:** `node scripts/revise.js flat-01 3` (needs `.env` LLM key). `node scripts/revise.js --next` shows what's next.
 
 **No contract change.**
+
+## First full run (2026-12-10)
+- 72 of 73 episodes revised on the GLM Coding Plan endpoint (office-01/001 was rejected by the gate and woven by hand). +291 words; HSK 5 words 57.2% → 84.2%.
+- Claude reviewed every changed line: about 1 in 8 was stiff or wrong (e.g. 试图/从而/仍旧/依旧 misused, filler inserts that broke the flow). Those were rewritten or reverted (#71), and ~37 more words were woven in by hand. Result: **85.3%**, so new episodes now switch to the HSK 6 phase.
+- uni-01/001 and uni-01/002 are slightly under the L5 gate (5–6% challenge); they were already borderline before.
+- Lesson for the next run: GLM's most common errors are written connectors used in speech and wrong collocations. Spot-check each run.

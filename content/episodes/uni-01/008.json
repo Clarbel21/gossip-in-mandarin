@@ -38,15 +38,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我手机还有电，起码能照明。这考试周停电也太要命了吧。",
-      "en": "Calm down first, my phone still has battery—at least we have some light. A blackout during exam week is brutal.",
+      "text": "先别急，我手机还有电，起码能照明。这考试周停电也太要命了吧，暖气也停了，冻死了。",
+      "en": "Don't panic, my phone still has battery, at least we've got light. A power cut in exam week is the worst. The heating's off too; I'm freezing.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
     {
       "speaker": "akai",
-      "text": "等会儿，谁把门关了？我刚从食堂回来，摸黑差点撞墙上。",
-      "en": "Wait, who closed the door? I just got back from the dining hall and nearly walked into the wall in the dark.",
+      "text": "等会儿，谁把门关了？我刚从食堂回来，摸黑差点撞玻璃门上。",
+      "en": "Wait, who closed the door? I just got back from the canteen and nearly walked into the glass door in the dark.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -80,8 +80,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，正好早点睡，我爬床上去了啊。",
-      "en": "Whatever, good chance to sleep early. I'm climbing into bed.",
+      "text": "无所谓啦，正好早点睡，我先滚回床上了啊。",
+      "en": "Whatever, perfect excuse for an early night. I'm rolling into bed.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -220,14 +220,14 @@
     },
     {
       "speaker": "laowang",
-      "text": "反正就等电的到来呗，来之前你先把想说的话打个草稿，别到时候又卡壳。",
-      "en": "Well then, we just wait for the power to come back. Before it does, draft what you want to say so you don't freeze up again.",
+      "text": "反正就等来电呗，来之前你先把想说的话打个草稿，别到时候又卡壳。",
+      "en": "Anyway, we just wait for the power to come back. Before it does, draft what you want to say so you don't freeze up again.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "来了来了，我手机手电都准备好了，阿凯你掏啊。",
+      "text": "来了来了，我手机手电都预备好了，阿凯你掏啊。",
       "en": "Here we go, my phone's flashlight is ready—come on, Akai, out with it.",
       "tone": "excited",
       "pauseAfterMs": 400
@@ -361,13 +361,11 @@
     "words": [
       "意识",
       "基地",
-      "频道",
       "硬件",
       "远处",
       "人力",
       "起码",
-      "传递",
-      "到来"
+      "传递"
     ],
     "grammar": [
       "g5-bude-liao",
@@ -375,16 +373,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9164733178654292,
-    "challengeShare": 0.08352668213457076,
+    "knownCoverage": 0.9155251141552512,
+    "challengeShare": 0.08447488584474885,
     "coverageByLevel": {
-      "1": 0.5962877030162413,
-      "2": 0.7424593967517401,
-      "3": 0.8167053364269141,
-      "4": 0.8631090487238979,
-      "5": 0.9164733178654292,
-      "6": 0.9327146171693735,
-      "7": 0.9721577726218097
+      "1": 0.591324200913242,
+      "2": 0.7328767123287672,
+      "3": 0.8082191780821918,
+      "4": 0.8561643835616438,
+      "5": 0.9155251141552512,
+      "6": 0.9315068493150684,
+      "7": 0.9726027397260274
     },
     "aboveLevel": [
       "停电",
@@ -403,10 +401,11 @@
       "有没有",
       "兜",
       "错过",
+      "来电",
       "壳",
       "掏",
       "哎"
     ],
-    "gradedAt": "2026-12-10T15:30:09.688Z"
+    "gradedAt": "2026-12-10T15:47:21.119Z"
   }
 }
