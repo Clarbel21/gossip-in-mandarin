@@ -38,8 +38,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "学生会那个谁，居然拿了一等奖！我去，他成绩不是一般吗？",
-      "en": "That guy from the student council got first prize! What?! Aren't his grades pretty average?",
+      "text": "学生会那个谁，居然拿了一等奖！我去，他成绩不是一般吗？纯属包装出来的吧！",
+      "en": "That guy from the student council got first prize! What?! Aren't his grades just average? Feels totally manufactured!",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
@@ -59,8 +59,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "说白了，课业不行，就靠各种加分把分堆上去了。",
-      "en": "Basically, his grades aren't great—he just piled up bonus points for everything else.",
+      "text": "说白了，课业不行，就靠竞赛加分这种包装把分堆上去了。",
+      "en": "Bottom line: his grades aren't great—he just dressed up his score with competition bonus points.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -109,8 +109,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "得了吧，他加分表里的三个活动，我查了，有两个根本没有他的名字。",
-      "en": "Oh come on. I checked the three activities on his bonus-points sheet, and his name isn't on two of them.",
+      "text": "得了吧，他加分表里的三个活动，我查了，有两个根本没有他的名字，竞赛名单里都找不到。",
+      "en": "Oh come on. I checked the three activities on his bonus-points sheet—his name isn't on two of them, not even in the competition rosters.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -133,8 +133,8 @@
     },
     {
       "speaker": "akai",
-      "text": "哟，这么一说，我心里也有点怀疑了。这俩要是私下套近乎呢？",
-      "en": "Ooh, now I'm getting suspicious too. What if the two of them got chummy behind the scenes?",
+      "text": "哟，这么一说，我心里也有点怀疑了。这俩该不会有什么私人交情吧？",
+      "en": "Ooh, now I'm getting suspicious too. What if those two have some personal connection?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -199,8 +199,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "陈老师管奖学金，谁加分加了什么，她那儿都有记录。",
-      "en": "Teacher Chen runs the scholarships. She has records of every bonus point.",
+      "text": "陈老师管奖学金，谁在哪个特定活动加了分，她那儿都有记录。",
+      "en": "Teacher Chen runs the scholarships. She has records of every bonus point from every specific activity.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -339,27 +339,26 @@
   },
   "createdAt": "2026-12-01T03:59:08.437Z",
   "grading": {
-    "knownCoverage": 0.918918918918919,
-    "challengeShare": 0.09433962264150944,
+    "knownCoverage": 0.9268929503916449,
+    "challengeShare": 0.09635416666666667,
     "coverageByLevel": {
-      "1": 0.6027027027027027,
-      "2": 0.7432432432432432,
-      "3": 0.8243243243243243,
-      "4": 0.8837837837837837,
-      "5": 0.918918918918919,
-      "6": 0.9459459459459459,
-      "7": 0.9702702702702702
+      "1": 0.608355091383812,
+      "2": 0.741514360313316,
+      "3": 0.8198433420365535,
+      "4": 0.8798955613577023,
+      "5": 0.9268929503916449,
+      "6": 0.9530026109660574,
+      "7": 0.9738903394255874
     },
     "aboveLevel": [
       "评",
       "业",
       "却是",
-      "说白了",
       "评委",
       "扣",
       "啦",
       "老乡",
-      "私下",
+      "交情",
       "嘛",
       "经",
       "闷",
@@ -368,6 +367,15 @@
       "添",
       "憋"
     ],
-    "gradedAt": "2026-12-01T04:17:07.239Z"
+    "gradedAt": "2026-12-10T15:29:07.889Z"
+  },
+  "focus": {
+    "words": [
+      "包装",
+      "特定",
+      "私人",
+      "竞赛"
+    ],
+    "grammar": []
   }
 }

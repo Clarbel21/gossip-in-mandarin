@@ -86,8 +86,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "对，穿着工服在收银。我慌忙躲到货架后面，手一抖碰倒了一堆奶粉，响声可大了。",
-      "en": "Yes, in a work uniform at the register. I rushed to hide behind the shelves, knocked over a stack of milk powder — made a huge noise.",
+      "text": "对，穿着工服在收银。我慌忙躲到货架后面，吓得恨不得马上逃走，结果手一抖碰倒了一堆奶粉，响声可大了。",
+      "en": "Yes, in a work uniform at the register. I rushed to hide behind the shelves — I nearly bolted right there — and my hand shook and knocked over a stack of milk powder. Made a huge noise.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "别打岔！墙上还贴着排班表，他半夜值班，白天上课，一口气干到十二点。",
-      "en": "Stop interrupting! There was a shift schedule on the wall. He works nights and goes to class by day, working straight through until midnight.",
+      "text": "别打岔！墙上还贴着排班表，白天上课晚上值班，两点一线中间都不停留，一口气干到十二点。",
+      "en": "Stop interrupting! There was a shift schedule on the wall — class by day, work by night, nonstop in between, straight through until midnight.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -127,8 +127,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "……现在让我去道歉，我反而不好意思开口了。",
-      "en": "...Now that I think about apologizing, I actually feel too awkward to bring it up.",
+      "text": "……现在让我去道歉，我反而不好意思开口了。要不我买盒饼干当赔罪礼？",
+      "en": "...Now that I think about apologizing, I actually feel too awkward to bring it up. Maybe I could buy him a box of biscuits as a peace offering?",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -147,8 +147,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理，我光顾着生气了，没换位思考。要是我天天打工，我可能连消息都懒得看。",
-      "en": "Honestly, I was too busy being angry to put myself in his shoes. If I worked every day, I might not even check my messages either.",
+      "text": "讲道理，阿凯这么一说倒是启发我了，我光顾着生气，没换位思考。要是我天天打工，我可能连消息都懒得看。",
+      "en": "Honestly, what Akai just said actually got me thinking — I was too busy being angry to put myself in his shoes. If I worked every day, I might not even check my messages either.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -385,7 +385,11 @@
       "随意",
       "奶粉",
       "响声",
-      "天下"
+      "天下",
+      "逃走",
+      "饼干",
+      "启发",
+      "停留"
     ],
     "grammar": [
       "g5-ping",
@@ -393,16 +397,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.92,
-    "challengeShare": 0.08383233532934131,
+    "knownCoverage": 0.916030534351145,
+    "challengeShare": 0.08761904761904762,
     "coverageByLevel": {
-      "1": 0.598,
-      "2": 0.754,
-      "3": 0.832,
-      "4": 0.858,
-      "5": 0.92,
-      "6": 0.956,
-      "7": 0.978
+      "1": 0.5877862595419847,
+      "2": 0.7404580152671756,
+      "3": 0.8148854961832062,
+      "4": 0.8396946564885496,
+      "5": 0.916030534351145,
+      "6": 0.9522900763358778,
+      "7": 0.9790076335877863
     },
     "aboveLevel": [
       "啦",
@@ -412,13 +416,17 @@
       "便利店",
       "穿着",
       "服",
+      "恨不得",
       "抖",
       "奶粉",
       "响声",
       "打岔",
+      "一线",
       "就是说",
       "赚",
       "道歉",
+      "要不",
+      "罪",
       "光顾",
       "懒得",
       "算了",
@@ -432,6 +440,6 @@
       "当面",
       "聊"
     ],
-    "gradedAt": "2026-12-03T06:31:39.947Z"
+    "gradedAt": "2026-12-10T15:29:52.035Z"
   }
 }

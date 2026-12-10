@@ -76,8 +76,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我听明白了，给你们捋一下。老师说点两遍名：第一遍阿凯没应，第二遍老王答'到'，俩人声音一模一样。",
-      "en": "Okay, I get it now, let me walk you through it. The teacher called roll twice: first time, Akai didn't answer. Second time, Lao Wang said 'here' — in the exact same voice.",
+      "text": "我听明白了，给你们捋一下。老师说点两遍名：第一遍阿凯没应，第二遍老王答'到'，俩人声音几乎没差别。",
+      "en": "Okay, I get it now, let me walk you through it. The teacher called roll twice: first time, Akai didn't answer. Second time, Lao Wang said 'here' — basically no difference between the two voices.",
       "tone": "deadpan",
       "pauseAfterMs": 600
     },
@@ -90,15 +90,15 @@
     },
     {
       "speaker": "akai",
-      "text": "挺好的，你们俩也算同台演出过。",
-      "en": "Not bad — you two got to perform on the same stage together.",
+      "text": "挺好的，你们俩这出戏还挺有戏剧性的，也算同台演出过。",
+      "en": "Not bad — your little drama was quite theatrical. You two got to perform on the same stage together.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
     {
       "speaker": "laowang",
-      "text": "凭什么连我也叫去办公室？讲道理，我就是替兄弟讲义气一下！",
-      "en": "Why am I being summoned to the office too? Seriously, I was just being loyal to a friend!",
+      "text": "凭什么连我也叫去办公室？讲道理，我就是替兄弟讲义气一下，挨这么个打击，冤不冤啊！",
+      "en": "Why am I being summoned to the office too? Seriously, I was just being loyal to a friend — taking a hit like this, isn't that unfair?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -188,8 +188,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "得了吧，上午十点的错儿，中午喝白酒？你当自己是奶牛啊，喝了能挤出奶来？",
-      "en": "Oh come on, you messed up at ten in the morning and you want baijiu at noon? What are you, a dairy cow?",
+      "text": "得了吧，上午十点的错儿，中午喝白酒？大白天的，喝酒有害健康，你当自己是奶牛啊，喝了能挤出奶来？",
+      "en": "Oh come on, you messed up at ten in the morning and you want baijiu at noon? Drinking in broad daylight is bad for your health — what are you, a dairy cow?",
       "tone": "teasing",
       "pauseAfterMs": 600,
       "targets": [
@@ -338,7 +338,11 @@
       "四周",
       "奶牛",
       "袖珍",
-      "出名"
+      "出名",
+      "打击",
+      "差别",
+      "戏剧",
+      "有害"
     ],
     "grammar": [
       "g5-zhe-ye-shi",
@@ -346,16 +350,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9088669950738916,
-    "challengeShare": 0.10565110565110565,
+    "knownCoverage": 0.9097222222222222,
+    "challengeShare": 0.10392609699769054,
     "coverageByLevel": {
-      "1": 0.6354679802955665,
-      "2": 0.7586206896551724,
-      "3": 0.8152709359605911,
-      "4": 0.8571428571428571,
-      "5": 0.9088669950738916,
-      "6": 0.9433497536945813,
-      "7": 0.9778325123152709
+      "1": 0.625,
+      "2": 0.7523148148148148,
+      "3": 0.8078703703703703,
+      "4": 0.8495370370370371,
+      "5": 0.9097222222222222,
+      "6": 0.9421296296296297,
+      "7": 0.9791666666666666
     },
     "aboveLevel": [
       "算是",
@@ -365,9 +369,9 @@
       "嘛",
       "掩护",
       "谁知道",
-      "一模一样",
       "小品",
       "同",
+      "挨",
       "冤",
       "聊",
       "啦",
@@ -380,6 +384,6 @@
       "担",
       "一时"
     ],
-    "gradedAt": "2026-12-03T06:12:37.340Z"
+    "gradedAt": "2026-12-10T15:29:17.096Z"
   }
 }

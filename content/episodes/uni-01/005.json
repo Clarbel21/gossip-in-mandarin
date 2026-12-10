@@ -48,15 +48,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "三块怎么了？我们可是消费者！这是趁开学集体涨价，性质很严重！",
-      "en": "What do you mean three yuan? We're consumers! They're raising prices en masse at the start of term — that's serious!",
+      "text": "三块怎么了？我们可是消费者！食堂仗着没对手，拥有涨价的资本，才敢趁开学集体涨价！",
+      "en": "What do you mean three yuan? We're consumers! The canteen has no competitors, so it has the capital to raise prices — that's why it dares to hike them all at once at the start of term!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我给你们算一下。一，别看才涨三块，一天三顿，一个月多两百多。",
-      "en": "Hold on, let me do the math. One: don't be fooled by just three yuan — three meals a day is over 200 extra a month.",
+      "text": "先别急，我给你们算一下。一，别看才涨三块，开销一下增大了，一天三顿，一个月多两百多。",
+      "en": "Hold on, let me do the math. One: don't be fooled by just three yuan — your spending jumps, and three meals a day means over 200 extra a month.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "问了。说是上级让各校食堂自己想办法，减轻人工成本，他们就砍了打饭窗口。",
-      "en": "I asked. They said higher-ups told each school to figure it out themselves and cut labor costs, so they removed serving windows.",
+      "text": "问了。老师还严厉地补了一句，说上级让各校食堂自己想办法，减轻人工成本，他们就砍了打饭窗口。",
+      "en": "I asked. The teacher even sternly added that higher-ups told each school to figure it out themselves and cut labor costs, so they removed the serving windows.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -226,8 +226,8 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死，我就说嘛，饿的时候人人都是我。",
-      "en": "Hilarious. Told you — when you're hungry, everyone becomes me.",
+      "text": "笑死，我就说嘛，人一饿，就自动拥有了我的灵魂。",
+      "en": "Hilarious. Told you — the moment you get hungry, you automatically acquire my soul.",
       "tone": "teasing",
       "pauseAfterMs": 600
     },
@@ -356,7 +356,11 @@
       "上级",
       "消费者",
       "模糊",
-      "投票"
+      "投票",
+      "增大",
+      "资本",
+      "拥有",
+      "严厉"
     ],
     "grammar": [
       "g5-de-liao",
@@ -364,20 +368,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9108433734939759,
-    "challengeShare": 0.0891566265060241,
+    "knownCoverage": 0.9080459770114943,
+    "challengeShare": 0.09195402298850575,
     "coverageByLevel": {
-      "1": 0.619277108433735,
-      "2": 0.7710843373493976,
-      "3": 0.8265060240963855,
-      "4": 0.8626506024096385,
-      "5": 0.9108433734939759,
-      "6": 0.9518072289156626,
-      "7": 0.9759036144578314
+      "1": 0.6045977011494252,
+      "2": 0.7540229885057471,
+      "3": 0.8160919540229885,
+      "4": 0.8482758620689655,
+      "5": 0.9080459770114943,
+      "6": 0.9471264367816092,
+      "7": 0.9747126436781609
     },
     "aboveLevel": [
       "至于",
       "趁",
+      "开销",
       "生活费",
       "消",
       "懒得",
@@ -393,8 +398,9 @@
       "省事",
       "队伍",
       "算了",
-      "嘛"
+      "嘛",
+      "灵魂"
     ],
-    "gradedAt": "2026-12-03T06:13:38.500Z"
+    "gradedAt": "2026-12-10T15:29:33.387Z"
   }
 }

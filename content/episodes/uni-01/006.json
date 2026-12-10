@@ -45,7 +45,7 @@
     },
     {
       "speaker": "laowang",
-      "text": "帮人带的？那你神神秘秘的干嘛，问你一句你跟做贼似的。",
+      "text": "帮人带的？那你神神秘秘的干嘛，问你一句你跟小偷儿似的。",
       "en": "Picking it up for someone? Then why so secretive? Ask you one thing and you act like a thief.",
       "tone": "teasing",
       "pauseAfterMs": 300,
@@ -97,15 +97,15 @@
     },
     {
       "speaker": "akai",
-      "text": "就……一份奶茶加甜品呗。我自己都饿得能吃下一头牛了，才不点这个。",
-      "en": "Just... milk tea and dessert. I'm so hungry I could eat a whole cow, I'd never order that for myself.",
+      "text": "就……一份奶茶加寿司呗。我自己都饿得能吃下一头牛了，才不点这个。",
+      "en": "Just... milk tea and sushi. I'm so hungry I could eat a whole cow, I'd never order that for myself.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
     {
       "speaker": "laowang",
-      "text": "家人们，露馅儿了吧！哪个饿疯的男生给自己点奶茶加甜品？",
-      "en": "Guys, busted! What starving guy orders milk tea and dessert for himself?",
+      "text": "家人们，露馅儿了吧！哪个饿疯的男生给自己点奶茶加寿司？",
+      "en": "Guys, busted! What starving guy orders milk tea and sushi for himself?",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -149,8 +149,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "行，那我给你算笔账。一份外卖二十，一个月六百。何苦呢？",
-      "en": "Fine, let me do the math. Twenty per order, six hundred a month. Why put yourself through that?",
+      "text": "行，那我给你算笔账。一份外卖二十，你要一路送下去，一个月就是六百。何苦呢？",
+      "en": "Fine, let me do the math. Twenty per order—if you keep this up the whole way, that's six hundred a month. Why put yourself through that?",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -197,8 +197,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "奇怪，他怎么反而松了口气？老王，这情报该不会是你自己加工过的吧。",
-      "en": "Weird, why did he look relieved? Lao Wang, did you embellish that intel a bit?",
+      "text": "奇怪，他怎么反而松了口气？老王，这情报怎么带有一股你自己加工过的味儿？",
+      "en": "Weird, why did he look relieved? Lao Wang, why does this intel smell like something you embellished yourself?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -340,7 +340,11 @@
     "words": [
       "人士",
       "比方",
-      "优质"
+      "优质",
+      "带有",
+      "寿司",
+      "一路",
+      "小偷儿"
     ],
     "grammar": [
       "g5-degree-adverbs",
@@ -348,22 +352,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9092872570194385,
-    "challengeShare": 0.09071274298056156,
+    "knownCoverage": 0.9098712446351931,
+    "challengeShare": 0.09012875536480687,
     "coverageByLevel": {
-      "1": 0.6112311015118791,
-      "2": 0.7667386609071274,
-      "3": 0.8315334773218143,
-      "4": 0.8833693304535637,
-      "5": 0.9092872570194385,
-      "6": 0.9287257019438445,
-      "7": 0.9719222462203023
+      "1": 0.6072961373390557,
+      "2": 0.759656652360515,
+      "3": 0.8240343347639485,
+      "4": 0.8776824034334764,
+      "5": 0.9098712446351931,
+      "6": 0.9313304721030042,
+      "7": 0.9721030042918455
     },
     "aboveLevel": [
       "啦",
       "而已",
       "嘛",
-      "贼",
       "打断",
       "说真的",
       "瞎",
@@ -379,11 +382,12 @@
       "情",
       "哦",
       "口气",
+      "股",
       "优质",
       "截",
       "注",
       "别说"
     ],
-    "gradedAt": "2026-12-03T06:30:32.231Z"
+    "gradedAt": "2026-12-10T15:29:41.283Z"
   }
 }
