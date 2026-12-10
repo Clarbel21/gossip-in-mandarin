@@ -55,8 +55,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急。讲道理，他负责的是数据分析那部分，确实是最费劲的。",
-      "en": "Hold on. To be fair, he's doing the data analysis part, and that really is the most work.",
+      "text": "先别急。讲道理，先别把他看成故意划水，他负责的数据分析确实是最费劲的。",
+      "en": "Hold on. To be fair, don't assume he's slacking off on purpose — data analysis really is the most work.",
       "tone": "thoughtful",
       "pauseAfterMs": 200
     },
@@ -82,8 +82,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我觉得吧，有两个办法。一，我们先帮他把那部分做了；二，直接跟老师摊牌。",
-      "en": "I think we have two options. One, we do his part for him. Two, we lay it all out for the teacher.",
+      "text": "我觉得吧，有两个办法。一，我们把任务分解一下，先帮他把那部分做了；二，直接跟老师摊牌。",
+      "en": "I think we have two options. One, we break the task down and do his part for him. Two, we lay it all out for the teacher.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -120,6 +120,13 @@
       "en": "LOL, Tingting, you came prepared.",
       "tone": "excited",
       "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说，人家婷婷早把记录都留好了，就是用来防这一手的。",
+      "en": "Let me tell you guys, Tingting saved all those records long ago — exactly for a situation like this.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -165,8 +172,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "……发的是哪一版？我们昨天刚改完的那版，我还没发到群里。",
-      "en": "...Which version? The one we finished fixing yesterday — I haven't even posted it in the group yet.",
+      "text": "……发的是哪一版？最新版在我共享的那个文件夹里，我们昨天刚改完，我还没发到群里。",
+      "en": "...Which version? The latest one is in the folder I shared — we just finished fixing it yesterday, and I hadn't posted it in the group yet.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -250,5 +257,40 @@
     "type": "fiction",
     "note": "本故事由人工编写（Claude，按 prompts/ 中的编剧规则），人物与情节均为虚构。",
     "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "focus": {
+    "words": [
+      "看成",
+      "共享",
+      "用来",
+      "分解"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9506578947368421,
+    "challengeShare": 0.05263157894736842,
+    "coverageByLevel": {
+      "1": 0.6513157894736842,
+      "2": 0.7894736842105263,
+      "3": 0.8717105263157895,
+      "4": 0.8980263157894737,
+      "5": 0.9506578947368421,
+      "6": 0.9671052631578947,
+      "7": 0.9868421052631579
+    },
+    "aboveLevel": [
+      "特",
+      "费劲",
+      "摊",
+      "聊",
+      "截",
+      "一手",
+      "嘛",
+      "要不",
+      "啦",
+      "版本"
+    ],
+    "gradedAt": "2026-12-10T15:28:47.605Z"
   }
 }

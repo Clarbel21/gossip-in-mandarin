@@ -123,8 +123,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这就叫没眼力见儿。人家是来看房的，她非要开火炒菜。",
-      "en": "That's what you call zero social awareness. We're showing the place, and she insists on cooking.",
+      "text": "这就叫没眼力见儿。人家是来看房的，她非要开咱家煤气炒菜。",
+      "en": "That's what you call zero social awareness. We're showing the place, and she insists on turning on our gas to cook.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -140,8 +140,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……她还说要给我们露一手，我客气了两句，她就真系上围裙了。",
-      "en": "Um… she said she wanted to show off her cooking. I politely said a word or two, and she actually put on an apron.",
+      "text": "那个……她还说要给我们露一手，我客气了两句，她就真系上围裙了，还挺自豪。",
+      "en": "Um… she said she wanted to show off her cooking. I politely said a word or two, and she actually put on an apron — looking quite proud of herself, too.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -181,8 +181,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "等一下，凭什么啊？没别的意思哈，但阿豪住不住，是我们俩的事吧？",
-      "en": "Hold on, since when? No offense meant, but whether A-Hao lives here is between the two of us, right?",
+      "text": "等一下，凭什么啊？没别的意思哈，阿豪住不住，哪轮得到别人来干预？",
+      "en": "Hold on, since when? No offense meant, but since when does anyone else get to meddle in whether A-Hao lives here?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -215,15 +215,15 @@
     },
     {
       "speaker": "aqing",
-      "text": "你们没发现吗，她刚才在我房门口站了好久，眼睛跟逛博览会似的，把我那儿扫了一遍。",
-      "en": "Did you two notice? She stood at my bedroom door forever, eyes sweeping my room like she was touring an expo.",
+      "text": "你们没发觉吗，她刚才在我房门口站了好久，目光把我那儿扫了一遍，跟逛博览会似的。",
+      "en": "Did you two notice? She stood at my bedroom door forever, her gaze sweeping my whole room like she was touring an expo.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaozhou",
-      "text": "走之前她还笑着说：\"下回来，可能就带着合同了。\"我到现在心里都不踏实。",
-      "en": "Before leaving she even smiled and said, \"Next time, I might come with the contract.\" I still feel uneasy.",
+      "text": "走之前她还笑着说：\"下回来，可能就带着合同了。\"我这才发觉有点不对劲，心里一直不踏实。",
+      "en": "Before leaving she even smiled and said, \"Next time, I might come with the contract.\" Only then did I realize something was off — I still feel uneasy.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -367,21 +367,26 @@
       "中毒",
       "直线",
       "数目",
-      "时事"
+      "时事",
+      "干预",
+      "发觉",
+      "煤气",
+      "自豪",
+      "目光"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8928571428571429,
-    "challengeShare": 0.10714285714285714,
+    "knownCoverage": 0.8927789934354485,
+    "challengeShare": 0.10722100656455143,
     "coverageByLevel": {
-      "1": 0.6138392857142857,
-      "2": 0.7232142857142857,
-      "3": 0.7901785714285714,
-      "4": 0.8370535714285714,
-      "5": 0.8928571428571429,
-      "6": 0.9330357142857143,
-      "7": 0.9732142857142857
+      "1": 0.6061269146608315,
+      "2": 0.7155361050328227,
+      "3": 0.7789934354485777,
+      "4": 0.824945295404814,
+      "5": 0.8927789934354485,
+      "6": 0.9321663019693655,
+      "7": 0.9715536105032823
     },
     "aboveLevel": [
       "磨",
@@ -414,6 +419,6 @@
       "算了",
       "换成"
     ],
-    "gradedAt": "2026-12-10T07:47:51.955Z"
+    "gradedAt": "2026-12-10T15:28:40.158Z"
   }
 }

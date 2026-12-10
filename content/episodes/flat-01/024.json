@@ -80,8 +80,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这有什么，脸盆、拖鞋全是他的，明眼人一看就知道。我看行，要么交钱要么别来，刘阿姨提得没毛病。",
-      "en": "What's surprising? Washbasin, slippers, all his—anyone could tell. Sounds fair to me: pay up or don't come. Liu Ayi's totally reasonable.",
+      "text": "这有什么，脸盆、拖鞋全是他的，明眼人一看就知道。我看行，这没什么争议的——要么交钱要么别来，刘阿姨提得没毛病。",
+      "en": "What's surprising? Washbasin, slippers, all his—anyone could tell. Sounds fair to me, there's no dispute here: pay up or don't come. Liu Ayi's totally reasonable.",
       "tone": "deadpan",
       "pauseAfterMs": 200,
       "targets": [
@@ -90,8 +90,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "其实嘛，我在群里早就发过温馨提示了哈，提醒大家注意影响。你们懂的。",
-      "en": "Actually, I did post a little friendly reminder in the group chat ages ago, about being mindful. You know how it is.",
+      "text": "其实嘛，我在群里早就发过温馨提示了哈，提醒大家注意影响，多少约束一下嘛。你们懂的。",
+      "en": "Actually, I did post a little friendly reminder in the group chat ages ago, about being mindful and keeping ourselves in check a bit. You know how it is.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -128,8 +128,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "有必要吗，解释个事还带人？搞得多正式似的。",
-      "en": "Is that necessary? Bringing someone along just to explain? Acting all formal about it.",
+      "text": "有必要吗，解释个事还带人？真讨厌，搞得多正式似的。",
+      "en": "Is that necessary? Bringing someone along just to explain? So annoying, acting all formal about it.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -210,8 +210,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "无语……那我的脸盆呢？他把我的东西都打包装走，这人真是自找麻烦。",
-      "en": "Unbelievable... And my washbasin? He's packing up MY stuff—this guy is just making trouble for himself.",
+      "text": "无语……那我的脸盆呢？连我的东西都要占领，这人真是自找麻烦。",
+      "en": "Unbelievable... And my washbasin? He's even occupying MY stuff—this guy is just making trouble for himself.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -367,21 +367,25 @@
       "电饭锅",
       "放弃",
       "铃声",
-      "脸盆"
+      "脸盆",
+      "争议",
+      "占领",
+      "约束",
+      "讨厌"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.931237721021611,
-    "challengeShare": 0.07436399217221135,
+    "knownCoverage": 0.9305019305019305,
+    "challengeShare": 0.075,
     "coverageByLevel": {
-      "1": 0.618860510805501,
-      "2": 0.7603143418467584,
-      "3": 0.831041257367387,
-      "4": 0.8762278978388998,
-      "5": 0.931237721021611,
-      "6": 0.9528487229862476,
-      "7": 0.9705304518664047
+      "1": 0.6177606177606177,
+      "2": 0.7567567567567568,
+      "3": 0.8262548262548263,
+      "4": 0.8706563706563707,
+      "5": 0.9305019305019305,
+      "6": 0.9536679536679536,
+      "7": 0.971042471042471
     },
     "aboveLevel": [
       "要不",
@@ -399,6 +403,6 @@
       "撤退",
       "门铃"
     ],
-    "gradedAt": "2026-12-10T07:43:57.726Z"
+    "gradedAt": "2026-12-10T15:28:31.985Z"
   }
 }

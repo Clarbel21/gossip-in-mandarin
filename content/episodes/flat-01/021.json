@@ -127,9 +127,16 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "aqing",
+      "text": "没别的意思哈，我就随口一提：人家台风也稳嘛，笑呵呵地陪看房，客户能不喜欢？",
+      "en": "No offense, just a passing thought: the guy's got real poise too — smiling through every viewing. Of course clients love him.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
-      "text": "行行行，你们替他说话。那咱聊点实际的：房子真卖了，咱们是续租还是搬走？我的搬家经费都得重新盘算了。",
-      "en": "Fine, fine, you defend him. Let's talk practical stuff: if the place sells, do we renew with the new owner or move out? I need to redo my moving-out budget.",
+      "text": "行行行，你们替他说话。那咱聊点实际的：房子真卖了，咱们是续租还是搬走？我的流动资金都得重新盘算了。",
+      "en": "Fine, fine, you defend him. Let's talk practical stuff: if the place sells, do we renew or move out? I'll have to redo my whole cash-flow plan.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -162,8 +169,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用说！他能蹭到这间屋子一半的好处，全靠脸皮厚……行，钱的事听明白了没？回头我找他要。",
-      "en": "Obviously! He gets to mooch half the perks of this apartment purely by being thick-skinned... fine, about the money, got it? I'll collect from him later.",
+      "text": "这还用说！他能蹭到这间屋子一半的好处，全靠脸皮厚……行，你们别指责我小气啊，钱的事听明白了没？回头我找他要。",
+      "en": "Obviously! He gets half the perks of this apartment purely by being thick-skinned... fine, don't call me stingy — about the money, got it? I'll collect from him later.",
       "tone": "excited",
       "pauseAfterMs": 500
     },
@@ -176,15 +183,15 @@
     },
     {
       "speaker": "aqing",
-      "text": "你说嘛，抱着你的猫站在书桌边上支支吾吾的，看着怪让人着急的。",
-      "en": "Just say it — you're clutching your cat by the desk, stammering, it's kind of stressing me out watching.",
+      "text": "你说嘛，抱着你的猫站在书桌边上，被我们仨这么注视着，谁都得支支吾吾的。",
+      "en": "Just say it — clutching your cat by the desk with all three of us staring at you, anyone would stammer.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
-      "text": "可能是我想多了……但我一直有个信念：群里的刘阿姨，说不定早就知道阿豪是中介了。",
-      "en": "Maybe I'm overthinking... but I've always had this conviction: Aunt Liu in the group chat probably knew A-hao was an agent all along.",
+      "text": "可能是我想多了……但你们想想，刘阿姨多渴望把房子快点卖出去啊，说不定她早就知道阿豪是中介了。",
+      "en": "Maybe I'm overthinking... but think about it — how badly Aunt Liu wants to sell this place fast. Maybe she knew A-hao was an agent all along.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -325,21 +332,26 @@
       "车主",
       "差距",
       "书桌",
-      "助手"
+      "助手",
+      "台风",
+      "流动",
+      "指责",
+      "渴望",
+      "注视"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9168207024029574,
-    "challengeShare": 0.09040590405904059,
+    "knownCoverage": 0.9120689655172414,
+    "challengeShare": 0.09466437177280551,
     "coverageByLevel": {
-      "1": 0.6321626617375231,
-      "2": 0.7523105360443623,
-      "3": 0.8280961182994455,
-      "4": 0.8798521256931608,
-      "5": 0.9168207024029574,
-      "6": 0.9353049907578558,
-      "7": 0.9685767097966729
+      "1": 0.6241379310344828,
+      "2": 0.7448275862068966,
+      "3": 0.8189655172413793,
+      "4": 0.8672413793103448,
+      "5": 0.9120689655172414,
+      "6": 0.9310344827586207,
+      "7": 0.9672413793103448
     },
     "aboveLevel": [
       "嘛",
@@ -357,13 +369,15 @@
       "卧",
       "叮嘱",
       "开口",
+      "呵",
       "聊",
       "续",
       "盘算",
       "拐弯",
       "抹",
+      "小气",
       "溜"
     ],
-    "gradedAt": "2026-12-08T06:11:11.097Z"
+    "gradedAt": "2026-12-10T15:28:00.770Z"
   }
 }

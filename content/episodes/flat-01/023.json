@@ -48,8 +48,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "两倍速怎么了？吃瓜要讲效率，慢悠悠听，瓜都凉了。",
-      "en": "What's wrong with double speed? Gossip is all about efficiency — listen too slow and the melon goes cold.",
+      "text": "两倍速怎么了？吃瓜要讲效率，这事儿没有例外，慢悠悠听，瓜都凉了。",
+      "en": "What's wrong with double speed? Gossip is about efficiency, no exceptions — listen too slow and the melon goes cold.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -79,6 +79,13 @@
     },
     {
       "speaker": "xiaozhou",
+      "text": "那个……随时带人看房，是不是也挺打扰咱们生活的？",
+      "en": "Um… having strangers come through anytime — wouldn't that really disrupt our lives?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
       "text": "不会吧？随时带人来看房？那我那猫……",
       "en": "No way? Viewings anytime? What about my cat…",
       "tone": "surprised",
@@ -96,8 +103,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "你们先别激动嘛。当前这个市场，房子哪那么好卖？说不定能拖个大半年。",
-      "en": "Don't get worked up yet. The market's tough right now — maybe it drags on for half a year or more.",
+      "text": "你们先别激动嘛。当前这个市场，卖房的周期本来就长，说不定能拖个大半年。",
+      "en": "Don't get worked up yet. The market's tough — selling takes forever anyway, maybe it drags on half a year or more.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -152,8 +159,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我就说嘛！天天来蹭饭蹭住，一分钱水电不交，现在连房子他都打上主意了！",
-      "en": "Called it! Free meals, free lodging, doesn't pay a cent of utilities — now he's got designs on the apartment too!",
+      "text": "我就说嘛！天天来蹭饭蹭住，全都免费，一分钱水电不交，现在连房子他都打上主意了！",
+      "en": "Called it! Free meals, free lodging — all of it free, doesn't pay a cent of utilities — and now he's got designs on the apartment too!",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -337,21 +344,25 @@
     "words": [
       "元旦",
       "面貌",
-      "当前"
+      "当前",
+      "例外",
+      "打扰",
+      "周期",
+      "全都"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8817966903073287,
-    "challengeShare": 0.12735849056603774,
+    "knownCoverage": 0.8811659192825112,
+    "challengeShare": 0.12751677852348994,
     "coverageByLevel": {
-      "1": 0.5791962174940898,
-      "2": 0.6973995271867612,
-      "3": 0.7848699763593381,
-      "4": 0.8439716312056738,
-      "5": 0.8817966903073287,
-      "6": 0.9243498817966903,
-      "7": 0.950354609929078
+      "1": 0.5695067264573991,
+      "2": 0.6928251121076233,
+      "3": 0.7780269058295964,
+      "4": 0.8363228699551569,
+      "5": 0.8811659192825112,
+      "6": 0.92152466367713,
+      "7": 0.9461883408071748
     },
     "aboveLevel": [
       "要不",
@@ -374,6 +385,6 @@
       "有事",
       "换成"
     ],
-    "gradedAt": "2026-12-09T03:52:20.384Z"
+    "gradedAt": "2026-12-10T15:28:21.977Z"
   }
 }
