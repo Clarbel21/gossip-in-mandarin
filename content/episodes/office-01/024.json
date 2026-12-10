@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-024",
+  "seriesId": "office-01",
+  "episode": 24,
+  "level": 5,
+  "title": "小美不是被裁的",
+  "teaser": "小美的东西搬空了，可周姐一句话，让整个茶水间都安静了——她可能根本不是被裁的。",
+  "teaserEn": "Xiaomei's desk is half-empty, but then Zhou Jie drops one line that silences the whole break room — she may not have been laid off at all.",
+  "previously": "裁员名单流出，周姐名字排第一，可丽丽说大家看到的不是真正的名单。小美走前留了一句'别信名单'。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "都进来了？门关一下。我跟你说个事儿，你别往外传啊。",
+      "en": "Everyone in? Close the door a bit. I gotta tell you something—don't go spreading it around.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我昨天路过小美的工位，看见垃圾桶里有一份打印的新项目计划书，标题上写着王总的名字。",
+      "en": "Yesterday I passed Xiaomei's desk and saw a printed project plan in her trash—with the boss's name on the cover.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "扔个打印件能说明什么？别脑补了。说不定就是正常交接，你的消息向来不太靠谱。",
+      "en": "What does a tossed printout prove? Stop imagining things. Could just be a normal handover. Your intel is usually unreliable anyway.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "交接？不是，你听我说完——她工位的东西全搬空了！哪有人交接连水杯都带走的？",
+      "en": "Handover? No, hear me out—her desk is completely cleared out! Who takes their water mug home for a handover?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，先别吵。听姐一句。",
+      "en": "You two, hold on. Listen to me for a second.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我昨天路过小会议室，听见王总和丽丽在聊新子公司。采购和运营那块的预算明显增多，人是要重新招的。",
+      "en": "Yesterday I walked past the small meeting room and heard the boss and Lili discussing a new subsidiary. Budget for procurement and operations is clearly going up—they're hiring fresh.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等等，新子公司？那小美最近天天加班开夜车，是在准备跳过去？",
+      "en": "Wait, new subsidiary? So Xiaomei working late every night lately—she was preparing to jump over there?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "先看看现状再下结论行吗？预算增多不等于招你们想的那种人。",
+      "en": "Can we look at the actual situation before jumping to conclusions? A bigger budget doesn't mean they'll hire the people you're imagining.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我这是顺藤摸瓜！你想，她走之前说'别信名单'，这不就是在给周姐透个底吗？",
+      "en": "I'm just following the clues! Think about it—she said 'don't trust the list' before leaving. Wasn't that her tipping Zhou Jie off?",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tou-ge-di",
+        "expr:shun-teng-mo-gua"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "话是这么说。不过小姑娘心眼儿多，那句话与其说是帮我，不如说是给自己台阶下。",
+      "en": "That's one way to put it. But that girl's shrewd—that line was less about helping me, more about giving herself an easy out.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hua-shi-zhe-me-shuo",
+        "expr:xin-yanr-duo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "给自己台阶下？她都把计划书扔了，还留着什么呀？",
+      "en": "An easy out? She already threw the plan away—what else is she holding onto?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "扔了才干净。她手里掌握的信息，比你看到的那几页纸多得多。",
+      "en": "Throwing it away is what makes it clean. The information she actually holds is far more than those few pages you saw.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以总结一下：不是走后门，就是提前占位子。你们俩猜了半天，不如当着面问她。",
+      "en": "So to sum up: either she pulled strings, or she grabbed the seat early. Instead of guessing all day, just ask her to her face.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-hou-men"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "当着面问？我脸皮薄，做不到，多尴尬啊。",
+      "en": "Ask her to her face? My skin's too thin for that. Way too awkward.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "问不问都一样。她这半年挑毛病挑得最狠，谁走谁留，她心里早有数了。",
+      "en": "Asking won't change anything. She's been nitpicking everyone for six months—who goes and who stays, she knew long ago.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tiao-mao-bing"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "说到有数……行吧，我透个底。小美两周前问过我，要不要一起去新公司面试。",
+      "en": "Speaking of knowing things... fine, I'll come clean. Two weeks ago Xiaomei asked me if I wanted to interview at the new company with her.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "什么？！你认真的吗？两周前？！你一直没回她？",
+      "en": "What?! Are you serious? Two weeks ago?! And you never replied?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "没回。猎头发来的，我看着像群发。",
+      "en": "Never did. A headhunter sent it; looked like a mass message to me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你打心眼里早就想跑了，还天天装模作样说对八卦不感兴趣？",
+      "en": "Deep down you've wanted to bolt for ages, and you still act all indifferent to gossip every day?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-xin-yan-li"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "我对八卦不感兴趣，对自己的出路感兴趣。这不一样。",
+      "en": "I'm not interested in gossip. I'm interested in my own options. Different thing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小朋友，这事儿变化这么快，你们要真想跟过去，也得沉住气，先摸清那边的底细。",
+      "en": "Kids, things are moving fast. If you really want to follow her over, stay calm and figure out what's really going on over there.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我沉得住……",
+      "en": "I can stay cal—",
+      "tone": "setup",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等下，丽丽发消息了。'下班前来HR一趟，就你一个。'……完了完了，我是不是上那份真的名单了？",
+      "en": "Wait—Lili just messaged me. 'Come to HR before you leave today. Just you.' ...It's over, it's over. Am I on the real list?",
+      "tone": "twist",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这就说不准了。小林，你去之前，先想想小美那句话——别信名单。姐这不是明知故问，你自己得拿主意，那你要怎么办？",
+      "en": "Hard to say. Xiaolin, before you go, remember what Xiaomei said—don't trust the list. I'm not asking just for the sake of it—you've got to decide for yourself. So what are you going to do?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:ming-zhi-gu-wen"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu ge dǐ",
+      "meaningEn": "to give someone the inside scoop; to reveal what's really going on",
+      "register": "spoken",
+      "example": "他跟我透了个底，说这次涨价是暂时性的。",
+      "exampleEn": "He gave me the inside scoop that this price increase is only temporary.",
+      "meaningZh": "把底细、真实情况透露给别人",
+      "usageNote": "Casual, friendly. Used when someone quietly shares info they're not supposed to fully share. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-hou-men",
+      "term": "走后门",
+      "pinyin": "zǒu hòumén",
+      "meaningEn": "to use personal connections to get something (instead of going through proper channels)",
+      "register": "spoken",
+      "example": "他那个offer是走后门拿到的吧，条件明明不够。",
+      "exampleEn": "He must've gotten that offer through connections—his qualifications clearly weren't enough.",
+      "meaningZh": "靠关系、托人情办事，不走正规渠道",
+      "usageNote": "Slightly negative but extremely common; used for jobs, school admissions, etc. Fine among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-mao-bing",
+      "term": "挑毛病",
+      "pinyin": "tiāo máobìng",
+      "meaningEn": "to nitpick; to find fault with everything",
+      "register": "spoken",
+      "example": "不管我怎么做，我妈总能挑出毛病来。",
+      "exampleEn": "No matter what I do, my mom can always find something wrong with it.",
+      "meaningZh": "故意找别人的缺点、错误",
+      "usageNote": "Everyday complaint word. Tone can be neutral or annoyed depending on context. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-xin-yan-li",
+      "term": "打心眼里",
+      "pinyin": "dǎ xīnyǎn lǐ",
+      "meaningEn": "from the bottom of one's heart; genuinely, deep down",
+      "register": "spoken",
+      "example": "我打心眼里佩服她，一个人把店撑起来了。",
+      "exampleEn": "I genuinely admire her—she kept the shop going all by herself.",
+      "meaningZh": "发自内心地，真心实意地",
+      "usageNote": "Warm, emphatic spoken phrase. Usually with 喜欢、佩服、不想 etc.",
+      "level": 5
+    },
+    {
+      "id": "expr:hua-shi-zhe-me-shuo",
+      "term": "话是这么说",
+      "pinyin": "huà shì zhème shuō",
+      "meaningEn": "that's true, but... / fair point, though...",
+      "register": "spoken",
+      "example": "话是这么说，可真要搬家，哪有那么容易。",
+      "exampleEn": "Fair point, but actually moving? It's not that easy.",
+      "meaningZh": "承认对方说得有道理，但接下来要提出保留意见",
+      "usageNote": "A softening connector before a 'but'. Polite, keeps the conversation friendly.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shun-teng-mo-gua",
+    "expr:xin-yanr-duo",
+    "expr:ming-zhi-gu-wen"
+  ],
+  "mission": {
+    "question": "你觉得小美是新公司真的缺人，还是她走了什么路子提前拿到了消息？换你，你会跟着她跳过去吗？",
+    "questionEn": "Do you think Xiaomei got the new-company offer on merit, or did she pull strings and get inside info early? If you were in their shoes, would you follow her?",
+    "mustUse": [
+      "expr:tou-ge-di",
+      "expr:zou-hou-men"
+    ],
+    "starter": "要我说，小美肯定是……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-10T07:46:11.413Z",
+  "focus": {
+    "words": [
+      "增多",
+      "采购",
+      "现状"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9155555555555556,
+    "challengeShare": 0.09111111111111111,
+    "coverageByLevel": {
+      "1": 0.62,
+      "2": 0.7822222222222223,
+      "3": 0.8377777777777777,
+      "4": 0.8911111111111111,
+      "5": 0.9155555555555556,
+      "6": 0.9444444444444444,
+      "7": 0.9844444444444445
+    },
+    "aboveLevel": [
+      "路过",
+      "桶",
+      "交接",
+      "向来",
+      "谱",
+      "聊",
+      "运营",
+      "预算",
+      "招",
+      "开夜车",
+      "与其",
+      "不如说",
+      "位子",
+      "当着",
+      "尴尬",
+      "狠",
+      "作",
+      "样",
+      "八卦",
+      "出路",
+      "清",
+      "前来",
+      "趟",
+      "不准"
+    ],
+    "gradedAt": "2026-12-10T07:46:11.422Z"
+  }
+}

@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-025",
+  "seriesId": "flat-01",
+  "episode": 25,
+  "level": 5,
+  "title": "门口站着第二个刘阿姨",
+  "teaser": "刘阿姨的条件刚听完，门一开——居然站着另一个\"刘阿姨\"？",
+  "teaserEn": "They barely finish Aunt Liu's voice message — and the person at the door looks exactly like her?",
+  "previously": "上集小周的猫被张叔抓个正着，阿豪的紧急联系人竟是林姐；刘阿姨突然发语音：房租不涨，但她有个条件。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "别磨蹭了，快播啊，第二条语音就四十秒，我等得花都谢了。",
+      "en": "Stop stalling, just play it — that second voice message is only forty seconds, I'm dying here.",
+      "tone": "hook",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……好，我按了啊。她说她妹妹想在这个小区买房，先来看看这套……房租照旧，不涨。",
+      "en": "Um… okay, playing it now. She says her younger sister wants to buy a place in this complex and wants a look at this one first… rent stays the same, no increase.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！房租不涨？天上掉馅饼呢？",
+      "en": "I told you! No rent increase? Since when does pie fall from the sky?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "说不定人家就是随便看看……可别到时候闹个误会。",
+      "en": "Maybe she really is just looking around… let's not end up in some misunderstanding.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "你想多了。买房，这数目可不小。这几天房价直线往上蹿，她家肯定急着出手别的房子。",
+      "en": "You're overthinking it. Buying a home — that's no small sum. Prices have been shooting straight up lately; her family's probably desperate to sell something.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-xiang-duo-le"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们小点声——她刚按门铃了。",
+      "en": "Keep it down — she just rang the doorbell.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "开门一看，好家伙，门口站的还是\"刘阿姨\"？连围巾都一模一样！我当场就无语了。",
+      "en": "We open the door and — no way — it's \"Aunt Liu\" again? Same scarf and everything! I was speechless.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wu-yu"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "是她妹妹啦，长得像而已……不过说真的，也太蹊跷了吧。",
+      "en": "It's her sister, they just look alike… but honestly, it is really fishy.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qi-qiao"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "蹊跷吧？双胞胎都没这么像的。",
+      "en": "Fishy, right? Even twins aren't this identical.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:qi-qiao"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她……她进来了进来了，正在摸咱们的桌子。",
+      "en": "She… she's coming in, she's touching our table.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "大大咧咧就进来了，还夸咱这桌子工艺好，问是什么商标，人家说看着结实就行。",
+      "en": "Just strolled right in, all casual. She praised the table's craftsmanship, asked what brand it was — then said sturdiness is all that matters.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-da-lie-lie"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这就叫没眼力见儿。人家是来看房的，她非要开火炒菜。",
+      "en": "That's what you call zero social awareness. We're showing the place, and she insists on cooking.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-yan-li-jianr"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说哈，那油烟再混上猫砂盆那股味儿，咱仨都得中毒。",
+      "en": "Just saying, casually — that cooking smoke plus the litter box smell? All three of us would be poisoned.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……她还说要给我们露一手，我客气了两句，她就真系上围裙了。",
+      "en": "Um… she said she wanted to show off her cooking. I politely said a word or two, and she actually put on an apron.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lu-yi-shou"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我没办法嘛，只能陪她聊时事、聊房价，你们懂的。",
+      "en": "What could I do? I just chatted with her about current events and housing prices. You know how it is.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她刚……她刚跟我说，她要是买下来，房租还能打折扣。",
+      "en": "She just… she just told me, if she buys the place, she'd knock the rent down.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-zhe-kou"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，这肯定有条件。听明白了没？",
+      "en": "I'm telling you, there's definitely a catch. You getting this?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "条件就是……阿豪得搬走。合同上还要加上这一条。",
+      "en": "The condition is… A-Hao has to move out. It'd be written into the contract as an extra clause.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "等一下，凭什么啊？没别的意思哈，但阿豪住不住，是我们俩的事吧？",
+      "en": "Hold on, since when? No offense meant, but whether A-Hao lives here is between the two of us, right?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "有必要吗？为了打个折扣把人赶走？这事儿不能惯着。",
+      "en": "Is that really necessary? Kicking someone out over a rent discount? We can't let this slide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-bi-yao-ma"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧……也不能这么说，人家好歹是想帮咱们省钱……",
+      "en": "I mean… you can't quite put it that way. She is at least trying to save us money…",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-neng-zhe-me-shuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "省钱？这折扣打下来跟白住差不多了，代价是把阿豪赶走，你干？",
+      "en": "Save money? That discount's practically free rent — in exchange for kicking out A-Hao. Would you do it?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们没发现吗，她刚才在我房门口站了好久，眼睛跟逛博览会似的，把我那儿扫了一遍。",
+      "en": "Did you two notice? She stood at my bedroom door forever, eyes sweeping my room like she was touring an expo.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "走之前她还笑着说：\"下回来，可能就带着合同了。\"我到现在心里都不踏实。",
+      "en": "Before leaving she even smiled and said, \"Next time, I might come with the contract.\" I still feel uneasy.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "她哪是三心二意的人啊，说干就干，效率高得吓人。",
+      "en": "This is no wishy-washy person — she says it, then does it. Frighteningly efficient.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:san-xin-er-yi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……她到底是买家，还是替谁来看房的？要不……算了。",
+      "en": "Um… so is she actually the buyer, or is she checking the place out for someone else? Or… never mind.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "别算了！你们说说，她背后那位到底是谁？换成你，这折扣你敢要吗？",
+      "en": "Don't just drop it! Tell me — who's really behind her? If it were you, would you dare take that discount?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:qi-qiao",
+      "term": "蹊跷",
+      "pinyin": "qī qiao",
+      "meaningEn": "fishy; odd; something doesn't add up",
+      "register": "spoken",
+      "example": "他平时十点就睡，昨晚三点还给我发消息，挺蹊跷的。",
+      "exampleEn": "He's always asleep by ten, but last night he messaged me at 3 a.m. — pretty fishy.",
+      "meaningZh": "奇怪、可疑，事情不对劲",
+      "usageNote": "Common in casual talk when something feels off. Mild, not rude; often said with suspicion.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-neng-zhe-me-shuo",
+      "term": "不能这么说",
+      "pinyin": "bù néng zhè me shuō",
+      "meaningEn": "you can't quite put it that way; that's not fair to say",
+      "register": "spoken",
+      "example": "你说他懒也不能这么说，他只是不喜欢加班。",
+      "exampleEn": "You can't really call him lazy — he just doesn't like overtime.",
+      "meaningZh": "委婉反驳对方，觉得说法不太对",
+      "usageNote": "Soft pushback in a discussion, gentler than \"you're wrong.\" Friendly, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-yan-li-jianr",
+      "term": "没眼力见儿",
+      "pinyin": "méi yǎn li jiànr",
+      "meaningEn": "clueless about social cues; can't read the room",
+      "register": "slang",
+      "example": "大家都在开会他大声接电话，真没眼力见儿。",
+      "exampleEn": "He answered his phone loudly during a meeting — zero awareness.",
+      "meaningZh": "不会看场合、不会察言观色",
+      "usageNote": "Colloquial northern-flavored complaint about someone oblivious to the situation. A bit critical but casual, usually behind someone's back.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-da-lie-lie",
+      "term": "大大咧咧",
+      "pinyin": "dà da liē liē",
+      "meaningEn": "careless and casual; unbothered, informal in manner",
+      "register": "spoken",
+      "example": "他大大咧咧的，出门老忘带钥匙。",
+      "exampleEn": "He's so careless — he always forgets his keys when going out.",
+      "meaningZh": "随随便便、不拘小节",
+      "usageNote": "Describes someone laid-back to the point of being careless. Neutral to slightly critical, friendly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-zhe-kou",
+      "term": "打折扣",
+      "pinyin": "dǎ zhé kòu",
+      "meaningEn": "to give a discount; also figuratively to fall short of expectations",
+      "register": "neutral",
+      "example": "他说的承诺，你听完打个折扣再信。",
+      "exampleEn": "Take his promises with a grain of salt.",
+      "meaningZh": "减价出售；也指效果不如说的那么好",
+      "usageNote": "Literally a price discount; figuratively means something isn't as good as claimed. Common in both senses.",
+      "level": 5
+    },
+    {
+      "id": "expr:san-xin-er-yi",
+      "term": "三心二意",
+      "pinyin": "sān xīn èr yì",
+      "meaningEn": "half-hearted; indecisive, can't commit",
+      "register": "spoken",
+      "example": "学外语得专心，三心二意学不会。",
+      "exampleEn": "You need focus to learn a language — being half-hearted won't get you there.",
+      "meaningZh": "犹豫不决、不专心、摇摆不定",
+      "usageNote": "Very common idiom for someone who can't make up their mind or isn't committed. Mild criticism.",
+      "level": 6
+    },
+    {
+      "id": "expr:lu-yi-shou",
+      "term": "露一手",
+      "pinyin": "lòu yī shǒu",
+      "meaningEn": "to show off a skill; to show what you can do",
+      "register": "spoken",
+      "example": "过年他非要露一手，做了八个菜。",
+      "exampleEn": "At New Year's he insisted on showing off — cooked eight dishes.",
+      "meaningZh": "展示一下自己的本事",
+      "usageNote": "Casual, often playful — showing off cooking, skills, etc. Positive or teasing tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ni-xiang-duo-le",
+    "expr:wu-yu",
+    "expr:you-bi-yao-ma"
+  ],
+  "mission": {
+    "question": "刘阿姨的妹妹说：她买下房子后可以给你们打房租折扣，但条件是阿豪必须搬走。你站大雨这边直接答应谈条件，还是站阿晴这边觉得这事蹊跷、背后另有安排？",
+    "questionEn": "Aunt Liu's sister says she'll knock rent down if A-Hao moves out. Would you take the deal like Dayu, or smell something fishy like A-Qing?",
+    "mustUse": [
+      "expr:qi-qiao"
+    ],
+    "starter": "要是我，我肯定觉得这事儿有点蹊跷……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-10T07:47:51.949Z",
+  "focus": {
+    "words": [
+      "加上",
+      "商标",
+      "工艺",
+      "博览会",
+      "中毒",
+      "直线",
+      "数目",
+      "时事"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8928571428571429,
+    "challengeShare": 0.10714285714285714,
+    "coverageByLevel": {
+      "1": 0.6138392857142857,
+      "2": 0.7232142857142857,
+      "3": 0.7901785714285714,
+      "4": 0.8370535714285714,
+      "5": 0.8928571428571429,
+      "6": 0.9330357142857143,
+      "7": 0.9732142857142857
+    },
+    "aboveLevel": [
+      "磨",
+      "蹭",
+      "播",
+      "小区",
+      "嘛",
+      "房价",
+      "出手",
+      "门铃",
+      "好家伙",
+      "一模一样",
+      "啦",
+      "而已",
+      "说真的",
+      "双胞胎",
+      "夸",
+      "炒",
+      "混",
+      "股",
+      "聊",
+      "折扣",
+      "惯",
+      "好歹",
+      "省钱",
+      "踏实",
+      "说干就干",
+      "吓人",
+      "要不",
+      "算了",
+      "换成"
+    ],
+    "gradedAt": "2026-12-10T07:47:51.955Z"
+  }
+}

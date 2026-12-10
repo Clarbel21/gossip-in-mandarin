@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-024",
+  "seriesId": "flat-01",
+  "episode": 24,
+  "level": 5,
+  "title": "四十秒语音揭开底",
+  "teaser": "刘阿姨的条件终于揭晓，阿豪的猫腻今晚见分晓。",
+  "teaserEn": "Liu Ayi's condition is finally revealed, and A'Hao's secret comes out tonight.",
+  "previously": "上集小周的猫被张叔抓个正着，阿豪的紧急联系人竟是林姐；刘阿姨突然发语音：房租不涨，但她有个条件。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "行了行了，手机铃声再响我可不管了啊，刘阿姨第二条语音昨晚就来了，今天必须听完。",
+      "en": "Enough, if your phone rings again I'm not dealing with it—Liu Ayi sent a second voice message last night, we HAVE to listen today.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……要不我按两倍速？四十秒呢，我时间充足得很，可干等着也难受啊。",
+      "en": "Um... should I play it at double speed? It's only forty seconds—I've got plenty of time, but just sitting there waiting is painful.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "不行！这种语音得原速听，语气才听得出来。放！",
+      "en": "No! This kind of message you listen at normal speed, so you can hear the tone. Play it!",
+      "tone": "annoyed",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "……她说房租不涨。没别的意思哈，就是有个条件。",
+      "en": "...She says rent won't go up. No offense meant, but there's one condition.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "快说快说——",
+      "en": "Come on, what is it—",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "要么阿豪正式搬进来，房租加一份；要么以后……别过夜。后面还补了一句：'我都知道了'。",
+      "en": "Either A'Hao officially moves in and we add a share of rent, or from now on... no more overnight stays. And she added one more line: 'I know everything.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "啊？她连阿豪住这儿都知道？那咱家那个电饭锅估计她也看见了……",
+      "en": "Huh? She even knows A'Hao stays here? Then she's probably seen our rice cooker too...",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这有什么，脸盆、拖鞋全是他的，明眼人一看就知道。我看行，要么交钱要么别来，刘阿姨提得没毛病。",
+      "en": "What's surprising? Washbasin, slippers, all his—anyone could tell. Sounds fair to me: pay up or don't come. Liu Ayi's totally reasonable.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:wo-kan-xing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "其实嘛，我在群里早就发过温馨提示了哈，提醒大家注意影响。你们懂的。",
+      "en": "Actually, I did post a little friendly reminder in the group chat ages ago, about being mindful. You know how it is.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "那条？谁看啊！发群里还不如贴我门上，效果一个层次——反正都没人看。",
+      "en": "That thing? Who reads it! Posting it in the group is exactly as useless as sticking it on my door—nobody reads either one.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，刘阿姨可能只是想寻求一个说法，不是针对谁……可能是我想多了。",
+      "en": "I think Liu Ayi just wants some kind of acknowledgment, she's not targeting anyone... maybe I'm overthinking.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "你想多了，人家就是在下最后通牒，语气多客气都一样。",
+      "en": "You ARE overthinking—she's giving an ultimatum, no matter how polite the tone sounds.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-xiang-duo-le"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "行，那说今晚的事。阿豪刚发消息说要来'解释'，还把林姐约上了。",
+      "en": "OK, moving on to tonight. A'Hao just messaged that he's coming to 'explain'—and he's bringing Lin Jie.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "有必要吗，解释个事还带人？搞得多正式似的。",
+      "en": "Is that necessary? Bringing someone along just to explain? Acting all formal about it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-bi-yao-ma"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这里面肯定有事！把人约齐了统一口径，这招我熟。",
+      "en": "Something's definitely up! Getting everyone together so stories match—I know this trick.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "你小心眼儿了啊，人家可能真就是想来把话说清楚嘛。",
+      "en": "You're being petty—they might genuinely just want to clear things up.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-xin-yanr"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我小心眼儿？行，那我今天一个字都不说，你自己接话。",
+      "en": "Me, petty? Fine, I won't say a word tonight, you can carry the conversation yourself.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-xin-yanr"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行……那个，要不……算了。",
+      "en": "Either way works... Um... never mind.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "说！你看你话都到嘴边了。",
+      "en": "Spit it out! It's on the tip of your tongue.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "昨晚我下楼倒垃圾，看见阿豪和林姐在楼道里抱着个纸箱……里头是猫砂，还有个脸盆。",
+      "en": "Last night when I took the trash down, I saw A'Hao and Lin Jie in the stairwell carrying a cardboard box... it had cat litter, and a washbasin in it.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "aqing",
+      "text": "等一下，那是我的脸盆！……后来呢？",
+      "en": "Wait, that's MY washbasin!... And then what?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hou-lai-ne"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "后来他们就往电梯走了，看着像是往外搬东西。我发誓我真没多看，可能是我想多了。",
+      "en": "Then they headed to the elevator, looked like they were moving stuff OUT. I swear I didn't stare, maybe I'm imagining it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？搬出去！他不是来解释的，他是来撤退的，咱们还纠结什么！",
+      "en": "Is there any question? He's moving OUT! He's not here to explain, he's here to retreat—why are we even stressing!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "无语……那我的脸盆呢？他把我的东西都打包装走，这人真是自找麻烦。",
+      "en": "Unbelievable... And my washbasin? He's packing up MY stuff—this guy is just making trouble for himself.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wu-yu",
+        "expr:zi-zhao-ma-fan"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "所以今晚咱们是继续谈还是放弃沟通啊？都行都行，你们定。",
+      "en": "So tonight do we keep talking or give up on communication? Either's fine, you two decide.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "叮咚——门铃？这都几点了？",
+      "en": "Ding-dong—the doorbell? What time is it?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "阿豪微信……'姐，我到了，下来接我一下。'收件人……是刘阿姨？",
+      "en": "A message from A'Hao... 'Jie, I'm here, come down and get me.' And it's addressed to... Liu Ayi?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "姐？！管刘阿姨叫姐？！",
+      "en": "'Jie'?! He's calling Liu Ayi 'jie'?!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我脑子里现在全是问号……这局真伤脑筋，谁都别猜了，开门看看不就完了。",
+      "en": "My head is full of question marks... this is such a headache. Stop guessing, just open the door and see.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shang-nao-jin"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "要开你自己开，听着，后面的事儿可能就大了——你猜刘阿姨会不会真下去接他？",
+      "en": "You open it yourself then. Listen, this could get way bigger—you think Liu Ayi will actually go down to meet him?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wo-kan-xing",
+      "term": "我看行",
+      "pinyin": "wǒ kàn xíng",
+      "meaningEn": "Sounds good to me / that works, I approve",
+      "register": "spoken",
+      "example": "周末去爬山？我看行，正好天气不错。",
+      "exampleEn": "Hiking this weekend? Sounds good to me, the weather's nice anyway.",
+      "meaningZh": "表示同意、觉得可行",
+      "usageNote": "Quick way to endorse someone's plan or idea. Casual and positive, no negativity.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-xiang-duo-le",
+      "term": "你想多了",
+      "pinyin": "nǐ xiǎng duō le",
+      "meaningEn": "You're overthinking it",
+      "register": "spoken",
+      "example": "她没回消息就是忙，你想多了。",
+      "exampleEn": "She didn't reply because she's busy—you're overthinking it.",
+      "meaningZh": "你把事情想得太复杂或想歪了",
+      "usageNote": "Gently (or bluntly) telling someone their interpretation is off. Can sound slightly dismissive depending on tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:xiao-xin-yanr",
+      "term": "小心眼儿",
+      "pinyin": "xiǎoxīnyǎnr",
+      "meaningEn": "petty; narrow-minded; holding grudges over small things",
+      "register": "spoken",
+      "example": "为一句玩笑气了三天，你也太小心眼儿了吧。",
+      "exampleEn": "You sulked for three days over a joke? You're way too petty.",
+      "meaningZh": "气量小，爱计较",
+      "usageNote": "Calling someone out for being petty. Teasing among friends, but can offend if said seriously.",
+      "level": 5
+    },
+    {
+      "id": "expr:wu-yu",
+      "term": "无语",
+      "pinyin": "wúyǔ",
+      "meaningEn": "speechless; I can't even",
+      "register": "slang",
+      "example": "他又迟到了还怪地铁，我真是无语。",
+      "exampleEn": "He was late again and blamed the subway—I'm speechless.",
+      "meaningZh": "无奈到说不出话",
+      "usageNote": "Very common reaction to something absurd or frustrating. Light complaint, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-bi-yao-ma",
+      "term": "有必要吗",
+      "pinyin": "yǒu bìyào ma",
+      "meaningEn": "Is that really necessary?",
+      "register": "spoken",
+      "example": "就借个笔而已，写借条？有必要吗。",
+      "exampleEn": "Just borrowing a pen and you want an IOU? Is that really necessary?",
+      "meaningZh": "质疑某事没必要做",
+      "usageNote": "Rhetorical pushback against something over the top. Mildly challenging tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:zi-zhao-ma-fan",
+      "term": "自找麻烦",
+      "pinyin": "zì zhǎo máfan",
+      "meaningEn": "to bring trouble on oneself",
+      "register": "spoken",
+      "example": "明知道他记仇还开玩笑，你是自找麻烦。",
+      "exampleEn": "You knew he holds grudges and you still joked about it—you're asking for trouble.",
+      "meaningZh": "自己给自己惹麻烦",
+      "usageNote": "Said when someone's own actions cause their problems. Slightly blaming but everyday.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:hou-lai-ne",
+    "expr:shang-nao-jin"
+  ],
+  "mission": {
+    "question": "你觉得阿豪和林姐到底什么关系？他是真要搬走，还是和刘阿姨早就在演戏？站大雨还是站阿晴？",
+    "questionEn": "What do you think is really going on between A'Hao and Lin Jie? Is he actually moving out, or is he in on it with Liu Ayi? Are you on Dayu's side or A'Qing's?",
+    "mustUse": [
+      "expr:xiao-xin-yanr",
+      "expr:ni-xiang-duo-le"
+    ],
+    "starter": "我觉得吧，阿豪和林姐……",
+    "partnerRole": "aqing"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-10T07:43:57.718Z",
+  "focus": {
+    "words": [
+      "充足",
+      "层次",
+      "寻求",
+      "电饭锅",
+      "放弃",
+      "铃声",
+      "脸盆"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.931237721021611,
+    "challengeShare": 0.07436399217221135,
+    "coverageByLevel": {
+      "1": 0.618860510805501,
+      "2": 0.7603143418467584,
+      "3": 0.831041257367387,
+      "4": 0.8762278978388998,
+      "5": 0.931237721021611,
+      "6": 0.9528487229862476,
+      "7": 0.9705304518664047
+    },
+    "aboveLevel": [
+      "要不",
+      "原",
+      "语气",
+      "要么",
+      "拖鞋",
+      "嘛",
+      "温馨",
+      "有事",
+      "口径",
+      "招",
+      "算了",
+      "发誓",
+      "撤退",
+      "门铃"
+    ],
+    "gradedAt": "2026-12-10T07:43:57.726Z"
+  }
+}

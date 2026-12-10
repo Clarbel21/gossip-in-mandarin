@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-023",
+  "seriesId": "office-01",
+  "episode": 23,
+  "level": 5,
+  "title": "小美留了一句话",
+  "teaser": "小美走之前给小林发了条消息：别信名单，也别信Kevin。这瓜越滚越大了。",
+  "teaserEn": "Before leaving, Xiaomei sent Xiaolin a message: don't trust the list, and don't trust Kevin. This is getting big.",
+  "previously": "裁员名单流出，周姐名字排第一，丽丽说大家看到的不是真正的名单。今天小美没来上班，工位上的东西少了一大半。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，你们俩过来，关门。我跟你说，小美走之前给我发了条消息。",
+      "en": "Hey hey, you two, come here, close the door. Xiaomei sent me a message before she left.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，说吧。内容是什么？",
+      "en": "Fine, go ahead. What did it say?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "八个字：别信名单，也别信Kevin。你们说这意味着啥？",
+      "en": "Eight characters: don't trust the list, don't trust Kevin. What do you think that means?",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "意味着你又开始瞎操心了。一条消息而已，能说明什么？",
+      "en": "It means you're worrying over nothing again. It's just one message, what can it prove?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xia-cao-xin"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完。小美一向最稳的，昨天还疯狂收拾东西，东西少了一大半，人直接就不来了！",
+      "en": "No, hear me out. Xiaomei was always the steady one, and yesterday she was frantically packing—over half her stuff gone, and she just didn't show up!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单。她是自己辞的，走得体面。公司还特意给她台阶下，对外就说是转行。",
+      "en": "It's not that simple. She resigned herself, left gracefully. The company even gave her a way to save face—officially she 'switched careers.'",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "转行？转去哪儿，卖煎饼吗？",
+      "en": "Switched to what, selling pancakes?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我查了！那家新公司网上发过招聘启事，做天然气的。我顺藤摸瓜一看，好家伙——",
+      "en": "I checked! The new company posted a job notice online—natural gas business. I followed the thread, and wow—",
+      "tone": "excited",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:shun-teng-mo-gua"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "好家伙什么？话说一半最烦人了。",
+      "en": "Wow what? Finishing half a sentence is the worst.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那公司老板是王总的老同学！你说巧不巧？说不定小美就是走了后门进去的。",
+      "en": "The boss of that company is an old classmate of the CEO! What a coincidence, right? Maybe Xiaomei got in through connections.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "我不关心。真的，我一点也不关心。她新公司福利怎么样？",
+      "en": "I don't care. Really, not at all. How's the benefits package at her new company?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你看，装模作样。刚才追问的是谁？",
+      "en": "Look at you, pretending not to care. Who was fishing for details just now?",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:zhuang-mo-zuo-yang"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，我就是替你操心。你继续，那Kevin呢？他在这里面扮演什么角色？",
+      "en": "Fine, I'm just worried for your sake. Go on—what's Kevin's role in all this?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不知道，但小美心眼儿多，私下里肯定早铺好路了。周姐，近来市场部的人事，是不是Kevin说了算的越来越多了？",
+      "en": "No idea, but Xiaomei is shrewd—she must have paved her way privately long ago. Zhou Jie, with marketing staffing lately, isn't it more and more Kevin who calls the shots?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-yanr-duo",
+        "expr:si-xia-li"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。这事儿你们俩别往深了猜。",
+      "en": "Listen to me. Don't dig too deep into this, you two.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "为什么啊？周姐你肯定知道点什么，快透个底！",
+      "en": "Why? Zhou Jie, you definitely know something—give us a hint!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "丽丽刚才私下里找了我，明知故问，问我'对小美的离开怎么看'。然后呢，点到为止，一句多余的都没有。",
+      "en": "Lili came to me privately just now, asking questions she already knew the answers to—'how do you feel about Xiaomei leaving.' Then she stopped right there, not one extra word.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ming-zhi-gu-wen",
+        "expr:si-xia-li",
+        "expr:dian-dao-wei-zhi"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。这是上头的指示吧。",
+      "en": "Think about it. Really think about it. That's probably instructions from the top.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "所以啊，别打退堂鼓，也别乱表态。这几天少说话，多干活，明白吗？",
+      "en": "So don't chicken out, but don't go making statements either. Talk less, work more these few days, understood?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-tui-tang-gu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "懂懂懂……诶，不对，群里弹消息了！Kevin发的！",
+      "en": "Got it got it… wait, a group message just popped up! It's Kevin!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "明天早上九点，全员开会，有重要的事情 to announce。",
+      "en": "Tomorrow nine a.m., all-hands meeting, 'something important to announce.'",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "后面还有一句，'让我们一起拥抱变化'！拥抱什么变化啊？！",
+      "en": "There's more: 'Let's embrace change together'! Embrace WHAT change?!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你看，会来事的人，话都是这么说的。说了，又跟没说一样。",
+      "en": "See, that's how savvy people talk. They say a lot and nothing at all at the same time.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hui-lai-shi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了。你们说，小美那句'别信名单'……到底什么意思啊？",
+      "en": "Oh no. So what did Xiaomei actually mean by 'don't trust the list'?",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xia-cao-xin",
+      "term": "瞎操心",
+      "pinyin": "xiā cāoxīn",
+      "meaningEn": "to worry for nothing; worry about things you can't control",
+      "register": "spoken",
+      "example": "孩子都上大学了，你还天天瞎操心。",
+      "exampleEn": "Your kid's already in college, and you still worry about nothing every day.",
+      "meaningZh": "没必要地担心，白担心",
+      "usageNote": "Mild, teasing between friends. Slightly dismissive but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:ming-zhi-gu-wen",
+      "term": "明知故问",
+      "pinyin": "míngzhīgùwèn",
+      "meaningEn": "to ask a question you already know the answer to",
+      "register": "neutral",
+      "example": "我迟到了五分钟，他明知故问：'路上堵车了吧？'",
+      "exampleEn": "I was five minutes late, and he asked, knowingly, 'Traffic bad on the way?'",
+      "meaningZh": "明明知道答案，还故意问",
+      "usageNote": "Common four-character phrase. Often used about someone fishing or testing you. Neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhuang-mo-zuo-yang",
+      "term": "装模作样",
+      "pinyin": "zhuāng mú zuò yàng",
+      "meaningEn": "to put on an act; pretend",
+      "register": "spoken",
+      "example": "他装模作样翻了两页书，其实一直在看手机。",
+      "exampleEn": "He pretended to read two pages, but he'd been on his phone the whole time.",
+      "meaningZh": "故意装出某种样子，做给人看",
+      "usageNote": "Everyday and slightly mocking, but not harsh. Usually aimed at someone being fake about not caring.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-yanr-duo",
+      "term": "心眼儿多",
+      "pinyin": "xīnyǎnr duō",
+      "meaningEn": "shrewd; always thinking several steps ahead",
+      "register": "spoken",
+      "example": "跟她谈判你得小心，她心眼儿多着呢。",
+      "exampleEn": "Be careful negotiating with her—she's always a few moves ahead.",
+      "meaningZh": "心思多、算计多，想得深",
+      "usageNote": "Colloquial, tone depends on context—can be a jab or grudging admiration. The 儿 is natural in northern Mandarin speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-tui-tang-gu",
+      "term": "打退堂鼓",
+      "pinyin": "dǎ tuìtánggǔ",
+      "meaningEn": "to back out; chicken out",
+      "register": "spoken",
+      "example": "刚开始学吉他，别打退堂鼓啊，坚持三个月就顺了。",
+      "exampleEn": "You just started learning guitar—don't back out now, it gets easier after three months.",
+      "meaningZh": "事情做到一半退缩了",
+      "usageNote": "Very common idiom, neutral. Used when someone loses nerve or quits midway.",
+      "level": 6
+    },
+    {
+      "id": "expr:shun-teng-mo-gua",
+      "term": "顺藤摸瓜",
+      "pinyin": "shùn téng mō guā",
+      "meaningEn": "to follow the clues to the source; follow the vine to find the melon",
+      "register": "spoken",
+      "example": "警方顺藤摸瓜，最后找到了那个假货仓库。",
+      "exampleEn": "The police followed the clues and finally found the counterfeit warehouse.",
+      "meaningZh": "顺着线索一步步查下去，找到根源",
+      "usageNote": "Common idiom, neutral and a bit playful. Used for investigations, digging up info.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:si-xia-li",
+    "expr:hui-lai-shi",
+    "expr:dian-dao-wei-zhi"
+  ],
+  "mission": {
+    "question": "小美那句'别信名单，也别信Kevin'，你觉得她是在提醒大家，还是在给自己留后路？你要是小林，会继续顺藤摸瓜查下去，还是听周姐的先装没事？",
+    "questionEn": "Do you think Xiaomei's parting message was a warning to everyone, or was she covering herself? If you were Xiaolin, would you keep digging, or play it cool like Zhou Jie says?",
+    "mustUse": [
+      "expr:shun-teng-mo-gua",
+      "expr:zhuang-mo-zuo-yang"
+    ],
+    "starter": "要我说，小美这个人……",
+    "partnerRole": "xiaolin"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-10T07:42:55.442Z",
+  "focus": {
+    "words": [
+      "意味着",
+      "扮演",
+      "天然气",
+      "指示",
+      "近来",
+      "疯狂",
+      "启事",
+      "一向",
+      "拥抱"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9368131868131868,
+    "challengeShare": 0.07142857142857142,
+    "coverageByLevel": {
+      "1": 0.6181318681318682,
+      "2": 0.771978021978022,
+      "3": 0.8434065934065934,
+      "4": 0.8763736263736264,
+      "5": 0.9368131868131868,
+      "6": 0.9478021978021978,
+      "7": 0.9835164835164835
+    },
+    "aboveLevel": [
+      "而已",
+      "辞",
+      "体面",
+      "特意",
+      "对外",
+      "煎",
+      "招聘",
+      "好家伙",
+      "追问",
+      "操心",
+      "不知",
+      "铺",
+      "人事",
+      "多余",
+      "上头",
+      "表态"
+    ],
+    "gradedAt": "2026-12-10T07:42:55.450Z"
+  }
+}

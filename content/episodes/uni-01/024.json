@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-024",
+  "seriesId": "uni-01",
+  "episode": 24,
+  "level": 5,
+  "title": "主席到底想干嘛",
+  "teaser": "七点就要和主席见面，302全员帮老王排练台词，结果到了食堂，桌上摆的玩意儿让所有人都傻了。",
+  "teaserEn": "With only an hour before the meeting, the whole dorm rehearses with Lao Wang — but what's on the table at the canteen stuns everyone.",
+  "previously": "上集大刘终于回消息了，说自己送外卖是为了攒补贴；老王鼓起勇气回复了主席，没想到今晚七点被约去食堂二楼见面。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "阿凯，六点了，快点！主席七点就到食堂了，你磨蹭什么呢。",
+      "en": "Akai, it's six! The president gets to the canteen at seven — why are you so slow?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "来了来了，急啥。不就聊个天儿吗，又不见局长。",
+      "en": "Coming, coming, chill. It's just a chat, not a meeting with a bureau chief.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。见面前咱得把台词排一遍，不然老王上去就是干瞪眼。",
+      "en": "Hold on. We have to rehearse first, or Lao Wang will just stare blankly.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "行，那我从头背：主席您好，我是王……我叫啥来着？我去，我紧张得名字都忘了。",
+      "en": "OK, from the top: Hello President, I'm Wang... what's my name again? God, I'm so nervous I forgot my own name.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死。你就说：主席，您请我吃啥？烤鸭还是火锅？他买单你就点最贵的。",
+      "en": "Hilarious. Just say: President, what are you treating me to? Roast duck or hotpot? If he's paying, order the priciest thing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mai-dan"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，讲道理啊，人家主席找他能有啥好事？我觉得吧，十有八九是奖学金那事儿。",
+      "en": "Akai, seriously — why would the president look for him if it's good news? My guess is it's about the scholarship.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "要是让我自己写申请，我看行。可要是当着他的面儿现场写……那肯定没戏。",
+      "en": "If I could write the application on my own, I'd manage. But writing it in front of him? No chance.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-xi",
+        "expr:wo-kan-xing"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "也可能主席想让你帮忙查评选记录呢，走个后门，小事儿。",
+      "en": "Or maybe he wants you to sneak him the evaluation records. A little backdoor thing, no big deal.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "不能这么说，阿凯。主席没准只是想核实情况，你别把人想得那么小心眼儿。",
+      "en": "You can't put it that way, Akai. He might just want to verify things — don't assume he's that petty.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-neng-zhe-me-shuo",
+        "expr:xiao-xin-yanr"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "你们俩别吵了。反正我早知道这趟不轻松，结果怎么样还真难以预料，我心里全没底。",
+      "en": "Stop arguing, you two. Anyway, I knew this wouldn't be easy — how it turns out is really hard to predict, and I've got zero confidence.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zao-zhi-dao"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "说真的，我一晚上都被紧张支配着，连晚饭都没胃口吃了。",
+      "en": "Honestly, nerves have taken over my whole evening — I can't even eat dinner.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "诶对了，大刘刚给我发消息了。他说学生会最近在查食堂二楼一家新开的日用品小店。",
+      "en": "Oh right, Da Liu just messaged me. He says the student council has been checking out a new daily-goods shop on the second floor.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "等等，老王见主席，跟查小店有关系？这消息不靠谱吧，大刘从哪儿听来的？",
+      "en": "Wait — Lao Wang's meeting is connected to a shop raid? That sounds unreliable. Where did Da Liu hear that?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-kao-pu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "他说小店注册成了一家贸易公司，天天往外卖补贴价的货，其它摊主举报的。就是说，也可能跟外卖补贴查到一块儿去了。",
+      "en": "He says the shop registered as a trading company and sells stuff at subsidized prices daily — other vendors reported it. So maybe it's tied to the delivery-subsidy investigation too.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "那我更慌了，这跟我有啥关系啊？主席是不是把我当成眼线了？",
+      "en": "Now I'm even more panicked. What does that have to do with me? Is the president treating me as his informant?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "一，先问清楚主席到底想了解什么；二，别主动承诺任何事；三，记住你只是普通学生。这三条记住了能保命。",
+      "en": "One, ask exactly what he wants to know. Two, don't promise anything. Three, remember you're just an ordinary student. Remember these three and they'll save you.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "有必要吗，搞得跟高考前冲刺似的，还要做笔记？",
+      "en": "Is that necessary? You make it sound like cramming for the college entrance exam, with notes and all.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:you-bi-yao-ma"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "你这种人就是没眼力见儿，人家婷婷都在救命了，你搁这儿看热闹。真无语。",
+      "en": "You're just so oblivious. Tingting is saving my life here and you're watching the show. Unbelievable.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:wu-yu"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "行了，都别吵。沉住气，进去就当聊家常，你越端着越显得心虚。",
+      "en": "Enough, both of you. Stay calm — treat it like small talk. The stiffer you are, the guiltier you look.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我到二楼了。他真在等，桌上……摆了两份烤鸭？还有一沓打印的表格。",
+      "en": "I'm on the second floor. He's really waiting — and there are... two roast ducks on the table? Plus a thick stack of printed forms.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "（电话里）烤鸭！我就说嘛！诶表格上写的啥，你念一下标题。",
+      "en": "(on the phone) Roast duck! Told you! What's on the forms — read me the title.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "标题是……'奖学金评选申诉表'。印刷得可正式了，跟官方文件一样。",
+      "en": "The title is... 'Scholarship Evaluation Appeal Form.' Printed really officially, like a government document.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "申诉表？他管你要这玩意儿干嘛？老王，你脑子别跟化石似的，快问啊！",
+      "en": "Appeal form? Why does he want that from you? Lao Wang, don't be a fossil — ask him!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "他开口了……他说：'名单我已经看过一遍了，有个名字，我想让你帮忙划掉。'",
+      "en": "He's talking... He says: 'I've already gone through the list once. There's a name I want you to help me cross off.'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "laowang",
+      "text": "重点是——他说不是他自己的名字。",
+      "en": "The key part — he says it's not his own name.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "akai",
+      "text": "不是他的？那是谁的？！",
+      "en": "Not his? Then whose?!",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "等等，这话信息量也太大了——老王，你现在到底答没答应他？先问清楚。",
+      "en": "Wait, that says way too much — Lao Wang, did you agree or not? Ask him clearly first.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:mei-xi",
+      "term": "没戏",
+      "pinyin": "méi xì",
+      "meaningEn": "no chance; hopeless",
+      "register": "spoken",
+      "example": "这场雨不停，明天的野餐没戏了。",
+      "exampleEn": "If the rain doesn't stop, tomorrow's picnic is off.",
+      "meaningZh": "没希望、不可能成功",
+      "usageNote": "口语里说某事没希望了，语气随意，不算不礼貌，朋友间很常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-kan-xing",
+      "term": "我看行",
+      "pinyin": "wǒ kàn xíng",
+      "meaningEn": "I think it works / I'm good with it",
+      "register": "spoken",
+      "example": "房租要是能再降两百，我看行。",
+      "exampleEn": "If the rent drops another two hundred, I'm in.",
+      "meaningZh": "我觉得可以、没问题",
+      "usageNote": "表示自己支持某个方案，语气轻松肯定，常接在条件后面。",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-dan",
+      "term": "买单",
+      "pinyin": "mǎi dān",
+      "meaningEn": "to pay the bill; to foot the bill",
+      "register": "spoken",
+      "example": "今天我买单，你们只管点菜。",
+      "exampleEn": "It's on me today — just order whatever you want.",
+      "meaningZh": "付账、结账，也可指承担后果",
+      "usageNote": "原指在餐馆付钱，也可以说'为错误买单'表示承担后果，日常很常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-neng-zhe-me-shuo",
+      "term": "不能这么说",
+      "pinyin": "bù néng zhè me shuō",
+      "meaningEn": "you can't put it that way; that's not right to say",
+      "register": "spoken",
+      "example": "不能这么说，他迟到也是因为堵车。",
+      "exampleEn": "You can't say that — he was late because of traffic.",
+      "meaningZh": "不同意对方的说法，认为说法不公平或不对",
+      "usageNote": "温和地反驳别人，不算冲突，表示'你的结论下得太快了'。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-kao-pu",
+      "term": "不靠谱",
+      "pinyin": "bù kào pǔ",
+      "meaningEn": "unreliable; not dependable",
+      "register": "slang",
+      "example": "他上次说借我车，结果一天都没回消息，太不靠谱了。",
+      "exampleEn": "He said he'd lend me his car, then went silent for a day — so unreliable.",
+      "meaningZh": "不可靠、不能信",
+      "usageNote": "说人或消息不可信，口语高频，稍微带点嫌弃但不算骂人。",
+      "level": 5
+    },
+    {
+      "id": "expr:you-bi-yao-ma",
+      "term": "有必要吗",
+      "pinyin": "yǒu bìyào ma",
+      "meaningEn": "is it necessary?; is that really needed?",
+      "register": "spoken",
+      "example": "不就是迟到了五分钟，有必要写检讨吗？",
+      "exampleEn": "You were only five minutes late — is a written apology really necessary?",
+      "meaningZh": "质问某事有没有必要做，常带嫌弃语气",
+      "usageNote": "反问句，表示觉得对方小题大做，语气可能有点冲，熟人间用。",
+      "level": 5
+    },
+    {
+      "id": "expr:wu-yu",
+      "term": "无语",
+      "pinyin": "wúyǔ",
+      "meaningEn": "speechless; so done with this",
+      "register": "slang",
+      "example": "他说了三遍还是记错我的名字，我真无语。",
+      "exampleEn": "He got my name wrong three times even after I told him — I'm speechless.",
+      "meaningZh": "无奈到说不出话",
+      "usageNote": "年轻人高频词，表达无奈或嫌弃，语气比'生气'轻。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:xiao-xin-yanr",
+    "expr:zao-zhi-dao"
+  ],
+  "mission": {
+    "question": "主席想划掉的那个名字，你觉得会是谁的？老王到底该不该帮这个忙？",
+    "questionEn": "Whose name do you think the president wants crossed off the list? Should Lao Wang actually help with this?",
+    "mustUse": [
+      "expr:bu-kao-pu",
+      "expr:you-bi-yao-ma"
+    ],
+    "starter": "我觉得那个名字八成是……要我说，老王没必要……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-10T07:44:58.637Z",
+  "focus": {
+    "words": [
+      "难以",
+      "支配",
+      "日用品",
+      "化石",
+      "印刷",
+      "补贴",
+      "贸易",
+      "局长"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8975332068311196,
+    "challengeShare": 0.11764705882352941,
+    "coverageByLevel": {
+      "1": 0.5768500948766604,
+      "2": 0.713472485768501,
+      "3": 0.7988614800759013,
+      "4": 0.855787476280835,
+      "5": 0.8975332068311196,
+      "6": 0.9297912713472486,
+      "7": 0.9639468690702088
+    },
+    "aboveLevel": [
+      "磨",
+      "蹭",
+      "聊",
+      "不见",
+      "瞪",
+      "从头",
+      "火锅",
+      "当着",
+      "评选",
+      "核实",
+      "趟",
+      "预料",
+      "说真的",
+      "胃口",
+      "摊",
+      "主",
+      "举报",
+      "就是说",
+      "当成",
+      "承诺",
+      "命",
+      "高考",
+      "冲刺",
+      "救命",
+      "搁",
+      "看热闹",
+      "家常",
+      "端",
+      "虚",
+      "嘛",
+      "玩意儿",
+      "开口"
+    ],
+    "gradedAt": "2026-12-10T07:44:58.647Z"
+  }
+}
