@@ -65,8 +65,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "还有呢！昨晚我在健身房那一带跑步，看见小美和丽丽一块儿。那边光线暗，我差点认成别人。",
-      "en": "There's more! Last night I was running around the gym area and saw Xiaomei and Lili together. The lighting there is dim, I almost mistook them for someone else.",
+      "text": "还有呢！昨晚我在健身房那一带跑步，就是那个休闲区，光线暗，我差点把小美认成别人——她和丽丽在一块儿。",
+      "en": "There's more! Last night I was running around the gym area—that leisure zone. The lighting there is dim, I almost mistook Xiaomei for someone else—she was with Lili.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -82,15 +82,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "对对对！就是那个闭幕晚会！有人戴假胡子、摇着扇子表演，特别搞笑，小美在旁边鼓掌鼓得最起劲。",
-      "en": "Yes yes, that closing gala! Someone wore a fake mustache and performed with a fan—hilarious. Xiaomei clapped hardest of anyone.",
+      "text": "对对对！就是那个闭幕晚会！有人戴假胡子、摇着扇子唱了首老歌曲，特别搞笑，小美鼓掌鼓得最起劲。",
+      "en": "Yes yes, that closing gala! Someone wore a fake mustache and sang an old song waving a fan—hilarious. Xiaomei clapped hardest of anyone.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "鼓掌能说明什么？实习生在外头等候、做记录，不都很正常吗？",
-      "en": "What does clapping prove? An intern waiting outside and taking notes—that's all perfectly normal.",
+      "text": "鼓掌能说明什么？实习生在外头等候、做记录，不都很正常吗？你总不能给人家记个不良记录吧？",
+      "en": "What does clapping prove? An intern waiting outside and taking notes—that's all perfectly normal. You can't go putting a black mark on her for that.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -165,8 +165,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "我没怀疑。行吧，有一点。不瞒你说，我昨晚算了下自己的存款，真裁到我，撑不了半年。",
-      "en": "I'm not suspicious. Fine, a little. Honestly, I calculated my savings last night—if I get cut, I can't last six months.",
+      "text": "我没怀疑。行吧，有一点。不瞒你说，我昨晚算了下自己的存款，真裁到我，仍旧撑不了半年。",
+      "en": "I'm not suspicious. Fine, a little. Honestly, I calculated my savings last night—if I get cut, I still couldn't last six months.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -380,7 +380,11 @@
       "存款",
       "等候",
       "一带",
-      "光线"
+      "光线",
+      "仍旧",
+      "休闲",
+      "歌曲",
+      "不良"
     ],
     "grammar": [
       "g5-zai-ye",
@@ -388,16 +392,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8967136150234741,
-    "challengeShare": 0.11267605633802817,
+    "knownCoverage": 0.9013452914798207,
+    "challengeShare": 0.10762331838565023,
     "coverageByLevel": {
-      "1": 0.5563380281690141,
-      "2": 0.7183098591549296,
-      "3": 0.7769953051643192,
-      "4": 0.8309859154929577,
-      "5": 0.8967136150234741,
-      "6": 0.9225352112676056,
-      "7": 0.9671361502347418
+      "1": 0.5538116591928252,
+      "2": 0.7085201793721974,
+      "3": 0.773542600896861,
+      "4": 0.8295964125560538,
+      "5": 0.9013452914798207,
+      "6": 0.9260089686098655,
+      "7": 0.968609865470852
     },
     "aboveLevel": [
       "打断",
@@ -429,6 +433,6 @@
       "印",
       "再说"
     ],
-    "gradedAt": "2026-12-03T11:48:30.218Z"
+    "gradedAt": "2026-12-10T15:36:08.626Z"
   }
 }

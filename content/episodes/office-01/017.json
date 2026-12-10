@@ -45,8 +45,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "王总！刚到！一身西装，皮鞋擦得锃亮，直奔Kevin办公室，招呼都没打！",
-      "en": "The boss! Just arrived! Full suit, shoes polished to a mirror shine, went straight to Kevin's office — didn't even say hi!",
+      "text": "王总！刚到！一身西装，皮鞋擦得锃亮，身后还率领着俩助理，直奔Kevin办公室，招呼都没打！",
+      "en": "The boss! Just arrived! Full suit, shoes polished to a mirror shine, with two assistants in tow behind him — went straight to Kevin's office, didn't even say hi!",
       "tone": "hook",
       "pauseAfterMs": 300
     },
@@ -87,8 +87,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句。他这是来摸底的。丽丽今天挨个部门询问，问的大都是业务和人数，一句多余的都没有。",
-      "en": "Listen to me. He's here to take the pulse of the team. Li-li's been going around asking every department today — mostly about the work and headcount, not one extra word.",
+      "text": "听姐一句。他这是来摸底的。丽丽今天挨个部门询问业务和人数，就差说一句'以便了解情况'了。",
+      "en": "Listen to me. He's here to take the pulse of the team. Li-li's been going around asking every department about the business and headcount — practically announcing 'so as to better understand the situation' as she goes.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "……你品，你细品。天上掉奶茶，能是好事吗。",
-      "en": "...Think about it. Think carefully. Bubble tea falling from the sky — how is that ever good news?",
+      "text": "……你品，你细品。天上掉奶茶，能是好事吗？上次公司免费发贺卡，转头就开始严查考勤了。",
+      "en": "...Think about it. Think carefully. Bubble tea falling from the sky — how is that ever good news? Last time the company handed out free greeting cards, the very next day they started cracking down on attendance.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -153,8 +153,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "说到底裁不裁跟我没关系，我一旦想走，早就走了。这种小道消息，听不得。",
-      "en": "Honestly, layoffs don't concern me — if I wanted to leave, I'd have left already. This kind of gossip, you shouldn't listen to it.",
+      "text": "说到底裁不裁跟我没关系——我在这项目里顶多算个打辅助的。我一旦想走，早就走了。小道消息，听不得。",
+      "en": "Honestly, layoffs don't concern me — on this project I'm just playing support anyway. If I wanted to leave, I'd have left already. This kind of gossip, you shouldn't listen to it.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -195,8 +195,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "哎要我说，说不定人家是主动请缨，想在十周年典礼上露一手呢？",
-      "en": "Hey, maybe she volunteered — wants to show off her skills at the anniversary ceremony?",
+      "text": "哎要我说，说不定人家是主动请缨，想在十周年典礼上露一手，形象一下就高大起来了呢？",
+      "en": "Hey, maybe she volunteered — wants to shine at the anniversary ceremony and instantly look like a hero?",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -356,7 +356,12 @@
       "一旦",
       "设想",
       "典礼",
-      "修养"
+      "修养",
+      "贺卡",
+      "辅助",
+      "率领",
+      "高大",
+      "以便"
     ],
     "grammar": [
       "g5-scope-adverbs",
@@ -364,16 +369,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9360730593607306,
-    "challengeShare": 0.07289293849658314,
+    "knownCoverage": 0.9365750528541226,
+    "challengeShare": 0.07172995780590717,
     "coverageByLevel": {
-      "1": 0.6118721461187214,
-      "2": 0.7648401826484018,
-      "3": 0.8242009132420092,
-      "4": 0.8767123287671232,
-      "5": 0.9360730593607306,
-      "6": 0.9497716894977168,
-      "7": 0.9817351598173516
+      "1": 0.5961945031712473,
+      "2": 0.7484143763213531,
+      "3": 0.8097251585623678,
+      "4": 0.86892177589852,
+      "5": 0.9365750528541226,
+      "6": 0.9492600422832981,
+      "7": 0.9788583509513742
     },
     "aboveLevel": [
       "直奔",
@@ -382,17 +387,17 @@
       "裁员",
       "格",
       "挨",
-      "多余",
       "照办",
       "新人",
       "嘛",
       "砍",
       "说到底",
       "裁",
+      "顶多",
       "牵",
       "哎",
       "偏偏"
     ],
-    "gradedAt": "2026-12-05T01:05:06.055Z"
+    "gradedAt": "2026-12-10T15:37:01.569Z"
   }
 }

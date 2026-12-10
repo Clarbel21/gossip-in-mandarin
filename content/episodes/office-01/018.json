@@ -52,8 +52,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "俩人坐角落，谁也听不见聊什么。丽丽走的时候，就从我工位跟前过，脸拉着老长。",
-      "en": "They sat in the corner so nobody could hear. When Lili left she walked right past my desk, and her face was like a storm cloud.",
+      "text": "俩人坐角落，谁也听不见聊什么。丽丽走的时候，只见她从我工位跟前过，脸拉着老长。",
+      "en": "They sat in the corner so nobody could hear. When Lili left — I saw it with my own eyes — she walked right past my desk with her face like a storm cloud.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -90,6 +90,13 @@
       "targets": [
         "expr:kan-zou-yan"
       ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "再说了，那份名单是打印的，不会是从哪个传真机里漏出来的吧？",
+      "en": "Besides, that list was printed out — it didn't come leaking out of some fax machine, did it?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -227,8 +234,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "所以咱们手里这份，八成没戏了。你品，你细品。",
-      "en": "So the copy we have is probably worthless. Think about it. Really think about it.",
+      "text": "所以咱们手里这份，八成没戏了。没消息来源瞎猜，这是真理。你品，你细品。",
+      "en": "So the copy we have is probably worthless. Guessing without a source never works — that's just truth. Think about it. Really think about it.",
       "tone": "twist",
       "pauseAfterMs": 500,
       "targets": [
@@ -343,7 +350,10 @@
       "记忆",
       "跟前",
       "包围",
-      "摔倒"
+      "摔倒",
+      "传真",
+      "真理",
+      "只见"
     ],
     "grammar": [
       "g5-object-types1",
@@ -351,16 +361,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9227053140096618,
-    "challengeShare": 0.0819277108433735,
+    "knownCoverage": 0.9211711711711712,
+    "challengeShare": 0.08314606741573034,
     "coverageByLevel": {
-      "1": 0.6111111111111112,
-      "2": 0.7898550724637681,
-      "3": 0.8599033816425121,
-      "4": 0.8864734299516909,
-      "5": 0.9227053140096618,
-      "6": 0.9468599033816425,
-      "7": 0.9782608695652174
+      "1": 0.6081081081081081,
+      "2": 0.7815315315315315,
+      "3": 0.8490990990990991,
+      "4": 0.8761261261261262,
+      "5": 0.9211711711711712,
+      "6": 0.9459459459459459,
+      "7": 0.9774774774774775
     },
     "aboveLevel": [
       "角落",
@@ -369,6 +379,7 @@
       "而已",
       "打岔",
       "照常",
+      "再说",
       "裁员",
       "体面",
       "作",
@@ -379,8 +390,9 @@
       "与其",
       "惦记",
       "文",
-      "抖"
+      "抖",
+      "瞎"
     ],
-    "gradedAt": "2026-12-06T00:14:59.110Z"
+    "gradedAt": "2026-12-10T15:37:15.295Z"
   }
 }

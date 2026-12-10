@@ -115,6 +115,13 @@
     },
     {
       "speaker": "ajie",
+      "text": "等等，她上个月刚换了个名牌包，实习生哪来的钱？你品，你细品。",
+      "en": "Hold on — she just got a designer bag last month. Where does an intern get that kind of money? Think about it. Think hard.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "行了行了，我得给你们泼冷水——公司年年这么办，流程都一样，看个供应商而已，你们俩脑补太厉害了。",
       "en": "Alright, I have to pour some cold water here — the company does this every year, same old routine. It's just checking out a vendor. You two are imagining way too much.",
       "tone": "annoyed",
@@ -156,8 +163,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "那种名单流传出去，可信度本来就得打折扣，我急什么。",
-      "en": "Once a list like that gets passed around, its credibility takes a discount anyway. Why would I panic?",
+      "text": "那种名单流传出去，可信度本来就得打折扣，真追究起来，谁都可能被视为泄密的人，我急什么。",
+      "en": "Once a list like that gets passed around, its credibility takes a discount anyway. And if they really investigate, anyone could be seen as the one who leaked it. Why would I panic?",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -180,8 +187,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "说归说，明天大家该干嘛干嘛，别站错队就行。",
-      "en": "Joking aside — tomorrow, everyone just do their job, and don't pick the wrong side.",
+      "text": "说归说，明天大家该干嘛干嘛，别被视为站错队就行。",
+      "en": "Joking aside — tomorrow, everyone just do their job, and make sure you're not seen as picking the wrong side.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -246,8 +253,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "别喊了，人走了……所以，老板明天是头一回听说？",
-      "en": "Stop shouting, she's gone... So, the boss hears about it for the first time tomorrow?",
+      "text": "别喊了，人走了……所以，王总明天返回公司，才头一回听说这名单？",
+      "en": "Stop shouting, she's gone... So the boss doesn't hear about this list until he comes back to the company tomorrow?",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -371,7 +378,10 @@
       "模范",
       "郊区",
       "承办",
-      "拜访"
+      "拜访",
+      "名牌",
+      "视为",
+      "返回"
     ],
     "grammar": [
       "g5-zhen-you-ni",
@@ -379,16 +389,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8984375,
-    "challengeShare": 0.1015625,
+    "knownCoverage": 0.9026128266033254,
+    "challengeShare": 0.09738717339667459,
     "coverageByLevel": {
-      "1": 0.6145833333333334,
-      "2": 0.7604166666666666,
-      "3": 0.8307291666666666,
-      "4": 0.8619791666666666,
-      "5": 0.8984375,
-      "6": 0.921875,
-      "7": 0.9557291666666666
+      "1": 0.6033254156769596,
+      "2": 0.7553444180522565,
+      "3": 0.8218527315914489,
+      "4": 0.8551068883610451,
+      "5": 0.9026128266033254,
+      "6": 0.9263657957244655,
+      "7": 0.9596199524940617
     },
     "aboveLevel": [
       "嘛",
@@ -406,9 +416,11 @@
       "裁员",
       "聊",
       "可信",
+      "追究",
+      "泄密",
       "不知",
       "哎呀"
     ],
-    "gradedAt": "2026-12-04T10:29:54.549Z"
+    "gradedAt": "2026-12-10T15:36:22.850Z"
   }
 }

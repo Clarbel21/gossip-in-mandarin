@@ -218,6 +218,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "ajie",
+      "text": "八成是外头请的管理顾问。这种顾问就爱神神秘秘的，打完电话谁也不告诉。",
+      "en": "Probably a management consultant they hired from outside. Those consultants love being all secretive — finish the call and tell nobody.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "占线？跟王总？跟猎头？该不会是在聊什么违法的事儿吧，哈哈。",
       "en": "Busy? With the boss? With a headhunter? Surely not plotting something illegal, ha.",
@@ -346,7 +353,8 @@
       "出差",
       "违法",
       "城里",
-      "占线"
+      "占线",
+      "顾问"
     ],
     "grammar": [
       "g5-huoshi",
@@ -354,16 +362,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9076923076923077,
-    "challengeShare": 0.1010989010989011,
+    "knownCoverage": 0.9081419624217119,
+    "challengeShare": 0.10020876826722339,
     "coverageByLevel": {
-      "1": 0.6175824175824176,
-      "2": 0.7626373626373626,
-      "3": 0.8263736263736263,
-      "4": 0.8593406593406593,
-      "5": 0.9076923076923077,
-      "6": 0.9252747252747253,
-      "7": 0.967032967032967
+      "1": 0.615866388308977,
+      "2": 0.7578288100208769,
+      "3": 0.8225469728601252,
+      "4": 0.8559498956158664,
+      "5": 0.9081419624217119,
+      "6": 0.9269311064718163,
+      "7": 0.9665970772442589
     },
     "aboveLevel": [
       "裁",
@@ -382,10 +390,11 @@
       "哦",
       "怪不得",
       "不知",
+      "外头",
       "谱",
       "探",
       "直奔"
     ],
-    "gradedAt": "2026-12-03T11:49:44.418Z"
+    "gradedAt": "2026-12-10T15:36:13.793Z"
   }
 }

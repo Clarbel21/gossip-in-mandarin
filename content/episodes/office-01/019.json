@@ -93,8 +93,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "得了吧，我还能知道细节？我就看见他们握了个手。",
-      "en": "Come on, how would I know the details? All I saw was them shaking hands.",
+      "text": "得了吧，我还能知道细节？先别激动，没准就是放卫星，我就看见他们握了个手。",
+      "en": "Come on, how would I know the details? Don't get excited — could just be big talk. All I saw was them shaking hands.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -131,6 +131,13 @@
     },
     {
       "speaker": "xiaolin",
+      "text": "等等……那丽丽半夜发那句话，会不会是她向上头听到什么风声了？",
+      "en": "Wait... then did Lili post that line at midnight because she heard something from up top?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
       "text": "那咱们仨谁在里面？我们这不都白看了？",
       "en": "Then which of us three is on it? Did we read all that for nothing?",
       "tone": "surprised",
@@ -138,8 +145,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "无所谓。反正我早就在看下家了，这波等于给我加速了。即使真被裁，我也当提前放长假。",
-      "en": "Doesn't matter. I've been eyeing other jobs anyway — this just speeds things up. Even if I do get cut, I'll treat it as an early long vacation.",
+      "text": "无所谓。反正我早就在看下家了。真被裁，按劳动法赔偿一分不能少，就当提前放长假。",
+      "en": "Doesn't matter. I've been eyeing other jobs anyway. If I really get cut, they owe me full severance under labor law — I'll just treat it as an early long vacation.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -152,8 +159,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "沉住气。说归说，名单一天不官宣，一天都有变数。",
-      "en": "Keep your cool. Talk is talk — until the list is officially announced, anything can still change.",
+      "text": "沉住气。说归说，名单一天不确立，一天都有变数。",
+      "en": "Keep your cool. Talk is talk — until the list is settled, anything can still change.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -337,7 +344,11 @@
       "优先",
       "加速",
       "会谈",
-      "共计"
+      "共计",
+      "确立",
+      "劳动",
+      "向上",
+      "卫星"
     ],
     "grammar": [
       "g5-you3",
@@ -345,16 +356,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9115646258503401,
-    "challengeShare": 0.09977324263038549,
+    "knownCoverage": 0.9209401709401709,
+    "challengeShare": 0.08974358974358974,
     "coverageByLevel": {
-      "1": 0.5782312925170068,
-      "2": 0.7301587301587301,
-      "3": 0.8072562358276644,
-      "4": 0.8390022675736961,
-      "5": 0.9115646258503401,
-      "6": 0.927437641723356,
-      "7": 0.9705215419501134
+      "1": 0.5833333333333334,
+      "2": 0.7329059829059829,
+      "3": 0.811965811965812,
+      "4": 0.844017094017094,
+      "5": 0.9209401709401709,
+      "6": 0.9358974358974359,
+      "7": 0.9764957264957265
     },
     "aboveLevel": [
       "删",
@@ -379,6 +390,6 @@
       "惊",
       "押"
     ],
-    "gradedAt": "2026-12-07T00:21:59.322Z"
+    "gradedAt": "2026-12-10T15:37:34.292Z"
   }
 }
