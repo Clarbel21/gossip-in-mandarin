@@ -75,8 +75,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我越解释越乱，越乱越解释，纯属白费力气，等于把全网都教会了。",
-      "en": "The more I explained the worse it got, the worse it got the more I explained—a total waste of effort, basically taught the whole internet the story.",
+      "text": "我越解释越乱，越乱越解释，纯属白费力气，这波无疑把全网都教会了。",
+      "en": "The more I explained the worse it got, the worse it got the more I explained—a total waste of effort, and it undoubtedly taught the whole internet the story.",
       "pauseAfterMs": 300,
       "targets": [
         "expr:bai-fei-li-qi"
@@ -84,8 +84,8 @@
     },
     {
       "speaker": "akai",
-      "text": "哟，都在呢？笑死，食堂现场视频传疯了，老王你表白那段我看了八遍。",
-      "en": "Hey, everyone's here? LOL, the cafeteria footage is going viral—I've watched your confession part eight times.",
+      "text": "哟，都在呢？笑死，食堂现场视频传疯了，老王你喊兔子那下能量拉满，我看了八遍。",
+      "en": "Hey, everyone's here? LOL, the cafeteria footage is going viral—Lao Wang, your bunny yell was full of energy. I've watched it eight times.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -101,8 +101,8 @@
     },
     {
       "speaker": "akai",
-      "text": "我这不是夸他嘛，说真的，他那个表情挺有意思的，特别真诚。",
-      "en": "I was complimenting him! Honestly, his expression was pretty entertaining—very sincere.",
+      "text": "我这不是夸他嘛，说真的，他那个表情挺有意思的，特别真诚，紧张成那样还能叫出兔子，真神奇。",
+      "en": "I was complimenting him! Honestly, his expression was entertaining—very sincere. Getting so nervous he blurted out 'bunny'? Truly magical.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -217,8 +217,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "这种时候一分钟跟一小时一样长。你俩能不能别老盯着手机，眼睛都直了。",
-      "en": "At a time like this one minute feels like an hour. Can you two stop staring at your phones? Your eyes have glazed over.",
+      "text": "这种时候一分钟跟一小时一样长。你俩能不能别老盯着手机，紧张等级都快满了。",
+      "en": "At a time like this one minute feels like an hour. Can you two stop staring at your phones? Your anxiety levels are nearly maxed out.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -249,6 +249,13 @@
       "en": "And then? It's frozen?! It won't load on anyone's phone?",
       "tone": "surprised",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "别喊了，快重启试试，不行就杀毒。反正今晚这手机不出下半句，谁也别想睡。",
+      "en": "Stop yelling—restart it quick, and if that fails, run a virus scan. Either that phone gives us the rest of the sentence tonight, or nobody's sleeping.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -372,7 +379,12 @@
       "双手",
       "回信",
       "靠近",
-      "地形"
+      "地形",
+      "神奇",
+      "等级",
+      "杀毒",
+      "无疑",
+      "能量"
     ],
     "grammar": [
       "g5-time-adverbs",
@@ -380,16 +392,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9181636726546906,
-    "challengeShare": 0.08582834331337326,
+    "knownCoverage": 0.9211009174311927,
+    "challengeShare": 0.08256880733944955,
     "coverageByLevel": {
-      "1": 0.5748502994011976,
-      "2": 0.7385229540918163,
-      "3": 0.8183632734530938,
-      "4": 0.8682634730538922,
-      "5": 0.9181636726546906,
-      "6": 0.936127744510978,
-      "7": 0.9800399201596807
+      "1": 0.5779816513761468,
+      "2": 0.7394495412844037,
+      "3": 0.8165137614678899,
+      "4": 0.8623853211009175,
+      "5": 0.9211009174311927,
+      "6": 0.9376146788990826,
+      "7": 0.9761467889908257
     },
     "aboveLevel": [
       "别看",
@@ -420,6 +432,6 @@
       "一行",
       "巧合"
     ],
-    "gradedAt": "2026-12-07T00:23:38.546Z"
+    "gradedAt": "2026-12-10T15:32:06.552Z"
   }
 }

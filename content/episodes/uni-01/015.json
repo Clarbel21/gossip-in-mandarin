@@ -52,8 +52,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我从头捋。那张照片本来是大刘给那顿饭留的纪念，挺正常的吧？",
-      "en": "Calm down, let me start from the top. The photo was originally just Daliu keeping a memento of that meal — pretty normal, right?",
+      "text": "先别急，我从头捋，按大纲一条一条来。那张照片本来是大刘给那顿饭留的纪念，挺正常的吧？",
+      "en": "Calm down, let me go through it in order, point by point. The photo was originally just Daliu keeping a memento of that meal — pretty normal, right?",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -97,8 +97,8 @@
     },
     {
       "speaker": "akai",
-      "text": "主席啊，无所谓啦，跟我有啥关系……",
-      "en": "The president? Whatever, no big deal... what's it got to do with me.",
+      "text": "主席啊，无所谓啦，我又不用服从他，跟我有啥关系……",
+      "en": "The president? Whatever, I don't answer to him — what's it got to do with me.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -149,8 +149,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "没有证据就别瞎扣帽子。人家那事儿都还没影呢，你别越说越离谱。",
-      "en": "Don't make accusations without proof. There's nothing solid yet — you're going too far.",
+      "text": "没有证据就别瞎扣帽子。人家那事儿还在早期，一点影都没有，你别越说越离谱。",
+      "en": "Don't make accusations without proof. Nothing's happened yet — it's still early days. You're going too far.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -369,7 +369,10 @@
       "西红柿",
       "当选",
       "二维码",
-      "创立"
+      "创立",
+      "大纲",
+      "早期",
+      "服从"
     ],
     "grammar": [
       "g5-wei-de-shi",
@@ -377,16 +380,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.892578125,
-    "challengeShare": 0.109375,
+    "knownCoverage": 0.8956356736242884,
+    "challengeShare": 0.1062618595825427,
     "coverageByLevel": {
-      "1": 0.595703125,
-      "2": 0.732421875,
-      "3": 0.818359375,
-      "4": 0.86328125,
-      "5": 0.892578125,
-      "6": 0.921875,
-      "7": 0.9609375
+      "1": 0.5939278937381404,
+      "2": 0.7324478178368121,
+      "3": 0.8178368121442126,
+      "4": 0.8614800759013282,
+      "5": 0.8956356736242884,
+      "6": 0.9240986717267552,
+      "7": 0.9620493358633776
     },
     "aboveLevel": [
       "炸",
@@ -421,6 +424,6 @@
       "哎",
       "不知"
     ],
-    "gradedAt": "2026-12-05T01:04:11.552Z"
+    "gradedAt": "2026-12-10T15:31:24.055Z"
   }
 }

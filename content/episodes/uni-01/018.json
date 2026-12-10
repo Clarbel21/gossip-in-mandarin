@@ -52,8 +52,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急。除非你想清楚要说什么，不然千万别硬着头皮上去。",
-      "en": "Don't panic. Unless you know exactly what you want to say, don't force yourself up there.",
+      "text": "先别急。你得先给自己一个信念——今天必须把话说清楚，不然千万别硬着头皮上去。",
+      "en": "Don't panic. First give yourself one conviction: today you must say what you came to say — otherwise don't force yourself up there.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -79,8 +79,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "那就在心里把话过一遍，尽可能说得自然点。",
-      "en": "Then run through your lines in your head, and try to say them as naturally as possible.",
+      "text": "那就在心里把话过一遍，把你最真诚的一面展现出来。",
+      "en": "Then run through your lines in your head, and show her your most sincere side.",
       "tone": "thoughtful",
       "pauseAfterMs": 200
     },
@@ -130,6 +130,13 @@
       "text": "我觉得吧，她现在正处在'他是真心还是演戏'的纠结里。",
       "en": "I think she's stuck wondering whether he's sincere or just putting on an act.",
       "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，表白跟买彩票似的，你不买，永远不中奖。",
+      "en": "Exactly — confessing is like buying a lottery ticket: if you never buy one, you'll never win.",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -215,6 +222,13 @@
       "text": "不过小雨说了，除非你当众说句真心话，不然帖子就删，彻底没戏。",
       "en": "But Xiaoyu said: unless you say something sincere in public, she deletes the post and it's totally over.",
       "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "怕什么，表白也是个技能，多练几次就熟了。",
+      "en": "What's there to be scared of? Confessing is a skill — the more you practice, the better you get.",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -355,7 +369,11 @@
       "报答",
       "中央",
       "兔子",
-      "清晨"
+      "清晨",
+      "展现",
+      "彩票",
+      "技能",
+      "信念"
     ],
     "grammar": [
       "g5-degree-comp2",
@@ -363,19 +381,20 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9116161616161617,
-    "challengeShare": 0.08838383838383838,
+    "knownCoverage": 0.9097222222222222,
+    "challengeShare": 0.09027777777777778,
     "coverageByLevel": {
-      "1": 0.5984848484848485,
-      "2": 0.7323232323232324,
-      "3": 0.7954545454545454,
-      "4": 0.8484848484848485,
-      "5": 0.9116161616161617,
-      "6": 0.9191919191919192,
-      "7": 0.9823232323232324
+      "1": 0.5949074074074074,
+      "2": 0.7314814814814815,
+      "3": 0.7916666666666666,
+      "4": 0.8449074074074074,
+      "5": 0.9097222222222222,
+      "6": 0.9189814814814815,
+      "7": 0.9837962962962963
     },
     "aboveLevel": [
       "嘿",
+      "一面",
       "坦白",
       "表白",
       "憋",
@@ -400,6 +419,6 @@
       "补救",
       "换成"
     ],
-    "gradedAt": "2026-12-06T00:17:22.330Z"
+    "gradedAt": "2026-12-10T15:31:52.586Z"
   }
 }

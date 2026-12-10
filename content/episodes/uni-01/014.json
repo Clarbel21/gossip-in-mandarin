@@ -38,8 +38,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我捋一下：第一，他背地里送外卖快两个月了；第二，家里出了事，怕申请助学金丢面子。",
-      "en": "Hold on, let me sort this out. One: he's been secretly delivering food for almost two months. Two: something happened at home, and he was too proud to apply for financial aid.",
+      "text": "先别急，我捋一下：第一，他背地里骑摩托送外卖快两个月了；第二，家里出了事，怕申请助学金丢面子。",
+      "en": "Hold on, let me sort this out. One: he's been secretly delivering food on his scooter for almost two months. Two: something happened at home, and he was too proud to apply for financial aid.",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
@@ -92,8 +92,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "阿凯，说正事。他不是不干作业，是白天上课晚上跑单，写软件的时间跟咱们相比少了一大截。",
-      "en": "Akai, focus. It's not that he skipped the project — classes by day, deliveries by night, so his coding time is way less than ours.",
+      "text": "阿凯，说正事。他不是不干作业，是白天上课晚上跑单，写软件他又刚入门，时间跟咱们相比少了一大截。",
+      "en": "Akai, focus. It's not that he skipped the project — classes by day, deliveries by night, and he's only just starting out with coding, so his time is way less than ours.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -140,8 +140,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "他话里有话，我就多问了一句，他就光笑不说了。",
-      "en": "There was something hidden in his words. I pushed one more question and he just grinned and went quiet.",
+      "text": "他话里有话，我再一追问，他就回避了，光笑不说话。",
+      "en": "There was something hidden in his words. The second I pressed him, he dodged — just grinned and went quiet.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -201,8 +201,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我想再问细节，他突然把话岔开，说要不先来杯奶茶。",
-      "en": "I tried asking for details and he suddenly changed the subject — said how about some bubble tea first.",
+      "text": "我想再问细节，他再次把话岔开，说要不先来杯奶茶。",
+      "en": "I tried asking for details again and he changed the subject once more — said how about some bubble tea first.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -351,7 +351,11 @@
       "背包",
       "内在",
       "公正",
-      "软件"
+      "软件",
+      "回避",
+      "入门",
+      "再次",
+      "摩托"
     ],
     "grammar": [
       "g5-compare5",
@@ -359,16 +363,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8784119106699751,
-    "challengeShare": 0.12158808933002481,
+    "knownCoverage": 0.8768472906403941,
+    "challengeShare": 0.12315270935960591,
     "coverageByLevel": {
-      "1": 0.5856079404466501,
-      "2": 0.7121588089330024,
-      "3": 0.7890818858560794,
-      "4": 0.8411910669975186,
-      "5": 0.8784119106699751,
-      "6": 0.9106699751861043,
-      "7": 0.9578163771712159
+      "1": 0.5738916256157636,
+      "2": 0.7044334975369458,
+      "3": 0.7783251231527094,
+      "4": 0.8300492610837439,
+      "5": 0.8768472906403941,
+      "6": 0.9088669950738916,
+      "7": 0.958128078817734
     },
     "aboveLevel": [
       "懒得",
@@ -390,6 +394,7 @@
       "表白",
       "帖子",
       "心意",
+      "追问",
       "公",
       "好家伙",
       "手脚",
@@ -400,6 +405,6 @@
       "算是",
       "私下"
     ],
-    "gradedAt": "2026-12-04T10:32:44.269Z"
+    "gradedAt": "2026-12-10T15:31:15.260Z"
   }
 }

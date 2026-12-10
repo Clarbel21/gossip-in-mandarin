@@ -137,8 +137,8 @@
     },
     {
       "speaker": "akai",
-      "text": "说到大刘，他家里出了事才送外卖的，咱们上学花的还是压岁钱呢，他真挺不易的。",
-      "en": "Speaking of Da Liu — he only delivers food because of trouble at home. We're still spending New Year's gift money; his life is genuinely hard.",
+      "text": "说到大刘，他家里出了事才送外卖的，咱们花的是除夕收的压岁钱，他真挺不易的。",
+      "en": "Speaking of Da Liu — he only delivers food because of trouble at home. We're spending gift money from New Year's Eve; his life is genuinely hard.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -189,8 +189,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "去去去，说正事呢。反正今晚谁都别先开口，懂吧？",
-      "en": "Cut it out, we're being serious. Anyway, nobody speaks first tonight, got it?",
+      "text": "去去去，说正事呢。反正今晚谁都别先开口，有话回头尽管跟我说，懂吧？",
+      "en": "Cut it out, we're being serious. Anyway, nobody speaks first tonight — if anything comes up, feel free to tell me later, got it?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -327,7 +327,9 @@
       "大于",
       "唯一",
       "特性",
-      "盒子"
+      "盒子",
+      "除夕",
+      "尽管"
     ],
     "grammar": [
       "g5-yiju",
@@ -335,16 +337,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9126984126984127,
-    "challengeShare": 0.09259259259259259,
+    "knownCoverage": 0.9145077720207254,
+    "challengeShare": 0.09067357512953368,
     "coverageByLevel": {
-      "1": 0.6190476190476191,
-      "2": 0.7619047619047619,
-      "3": 0.8306878306878307,
-      "4": 0.8650793650793651,
-      "5": 0.9126984126984127,
-      "6": 0.9417989417989417,
-      "7": 0.9656084656084656
+      "1": 0.616580310880829,
+      "2": 0.7590673575129534,
+      "3": 0.8264248704663213,
+      "4": 0.8601036269430051,
+      "5": 0.9145077720207254,
+      "6": 0.9430051813471503,
+      "7": 0.966321243523316
     },
     "aboveLevel": [
       "嘛",
@@ -365,6 +367,6 @@
       "开口",
       "堂"
     ],
-    "gradedAt": "2026-12-05T01:07:07.608Z"
+    "gradedAt": "2026-12-10T15:31:33.825Z"
   }
 }

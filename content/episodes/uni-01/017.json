@@ -110,8 +110,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我懂了，签约之后就有涨粉指标压着她，所以那篇帖子根本不是随手写的。",
-      "en": "I get it — once she signs, follower targets start weighing on her, so that post wasn't written casually at all.",
+      "text": "我懂了，签约之后公司就得考核她的涨粉数据，所以那篇帖子根本不是随手写的。",
+      "en": "I get it — once she signs, the company starts assessing her follower numbers, so that post wasn't written casually at all.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -127,8 +127,8 @@
     },
     {
       "speaker": "akai",
-      "text": "啧，不过话说回来，能把情节设计得这么完整，还知道怎么勾人评论，小雨是真会来事。",
-      "en": "Well, to be fair, someone who can plot a story this well and knows how to bait comments — Xiaoyu really knows how to work people.",
+      "text": "啧，不过话说回来，能把情节设计得这么完整，还知道怎么勾人评论，小雨是真会来事。这招到底使得使不得啊？",
+      "en": "Well, to be fair, someone who can plot a story this well and knows how to bait comments — Xiaoyu really knows how to work people. But is this trick actually okay or not?",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -161,8 +161,8 @@
     },
     {
       "speaker": "akai",
-      "text": "诶那啥……今天食堂晚上吃啥来着？我饿得能吃下一头牛。",
-      "en": "Uh, so anyway... what's for dinner at the cafeteria tonight? I could eat a whole cow.",
+      "text": "诶那啥……听说食堂这周更换了菜谱，晚上吃啥来着？我饿得能吃下一头牛。",
+      "en": "Uh, so anyway... I heard the cafeteria changed the menu this week — what's for dinner? I could eat a whole cow.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -348,7 +348,10 @@
       "指标",
       "相声",
       "深度",
-      "情节"
+      "情节",
+      "考核",
+      "使得",
+      "更换"
     ],
     "grammar": [
       "g5-dao-weizhi",
@@ -356,16 +359,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9035714285714286,
-    "challengeShare": 0.10873440285204991,
+    "knownCoverage": 0.9026086956521739,
+    "challengeShare": 0.109375,
     "coverageByLevel": {
-      "1": 0.5857142857142857,
-      "2": 0.7178571428571429,
-      "3": 0.7857142857142857,
-      "4": 0.8375,
-      "5": 0.9035714285714286,
-      "6": 0.9196428571428571,
-      "7": 0.9732142857142857
+      "1": 0.5756521739130435,
+      "2": 0.7147826086956521,
+      "3": 0.782608695652174,
+      "4": 0.8347826086956521,
+      "5": 0.9026086956521739,
+      "6": 0.92,
+      "7": 0.9739130434782609
     },
     "aboveLevel": [
       "趁",
@@ -380,6 +383,7 @@
       "钓鱼",
       "嘛",
       "勾",
+      "招",
       "运营",
       "思路",
       "再说",
@@ -387,6 +391,7 @@
       "哦",
       "包袱",
       "虚",
+      "谱",
       "一头",
       "主角",
       "看得见",
@@ -401,6 +406,6 @@
       "盯",
       "说实话"
     ],
-    "gradedAt": "2026-12-06T00:13:51.282Z"
+    "gradedAt": "2026-12-10T15:31:44.851Z"
   }
 }
