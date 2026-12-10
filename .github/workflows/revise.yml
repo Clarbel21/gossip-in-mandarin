@@ -1,0 +1,114 @@
+name: revise episodes
+
+# "Weave" pass: rewrites a few lines of existing episodes so they use HSK words no episode
+# covers yet (scripts/revise.js, prompts/reviser.md). Uses the same LLM key secret as
+# "generate episodes". Manual only: Actions → "revise episodes" → Run workflow.
+# Progress is logged in data/revisions/weave.json, so a later run continues where this stopped.
+on:
+  workflow_dispatch:
+    inputs:
+      series:
+        description: Which series
+        type: choice
+        options: [all, flat-01, uni-01, office-01]
+        default: all
+      count:
+        description: Episodes to revise this run
+        type: choice
+        options: ['3', '12', '24', '40', '80']
+        default: '12'
+      endpoint:
+        description: Zhipu endpoint (coding-plan = GLM Coding Plan quota, standard = normal API)
+        type: choice
+        options: [standard, coding-plan]
+        default: standard
+      model:
+        description: Model override (blank = the LLM_MODEL secret, or glm-5.3-flash)
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: generate # never at the same time as "generate episodes"
+  cancel-in-progress: false
+
+jobs:
+  revise:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Revise episodes
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY || secrets.API_KEY }}
+          LLM_PROVIDER: ${{ secrets.LLM_PROVIDER || 'zhipu' }}
+          LLM_MODEL: ${{ inputs.model || secrets.LLM_MODEL || 'glm-5.3-flash' }}
+          LLM_EXTRA_BODY: ${{ secrets.LLM_EXTRA_BODY || '{"thinking":{"type":"disabled"}}' }}
+          LLM_BASE_URL: ${{ inputs.endpoint == 'coding-plan' && 'https://open.bigmodel.cn/api/coding/paas/v4' || secrets.LLM_BASE_URL || '' }}
+          SERIES: ${{ inputs.series }}
+          COUNT: ${{ inputs.count }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          raw="$LLM_API_KEY"
+          key=$(printf '%s\n' "$raw" | tr -d '\r' | sed -n 's/^[[:space:]]*\(LLM_\)\{0,1\}API_KEY[[:space:]]*=[[:space:]]*//p' | head -n1)
+          [ -z "$key" ] && key=$(printf '%s\n' "$raw" | tr -d '\r' | grep -v '^[[:space:]]*$' | grep -v '=' | head -n1)
+          key=$(printf '%s' "$key" | tr -d '[:space:]"'"'")
+          echo "::add-mask::$key"
+          export LLM_API_KEY="$key"
+          if [ -z "$LLM_API_KEY" ]; then echo "::error::Add the API_KEY secret first."; exit 1; fi
+          only=""; [ "$SERIES" != all ] && only="$SERIES"
+          # Budget: at most 2 LLM calls per episode.
+          export LLM_DAILY_LIMIT=$(( COUNT * 2 ))
+          export LLM_USAGE_FILE="$RUNNER_TEMP/llm-usage.json"
+          git config user.name "episode-reviser"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          save() {
+            git add content/episodes data/revisions
+            git diff --cached --quiet && return 0
+            if ! npm test >/dev/null 2>&1; then
+              echo "::warning::npm test failed; dropping this batch (it will be retried next run)"
+              git diff --cached --stat; git reset -q --hard HEAD; return 0
+            fi
+            git commit -q -m "Weave HSK words into episodes (revise run ${{ github.run_id }})"
+            for i in 1 2 3 4 5; do
+              if git pull -q --rebase origin main && git push -q; then echo "saved"; return 0; fi
+              git rebase --abort 2>/dev/null || true; sleep 10
+            done
+            echo "::error::Could not push"; return 1
+          }
+          node scripts/coverage.js | tee -a "$GITHUB_STEP_SUMMARY"
+          done_n=0; ok=0
+          while [ "$done_n" -lt "$COUNT" ]; do
+            next=$(node scripts/revise.js --next $only)
+            [ -z "$next" ] && { echo "All episodes revised."; break; }
+            done_n=$((done_n+1))
+            if node scripts/revise.js $next 2>&1 | tee "$RUNNER_TEMP/out.txt"; test "${PIPESTATUS[0]}" = 0; then
+              ok=$((ok+1))
+              grep '^Revised' "$RUNNER_TEMP/out.txt" >> "$GITHUB_STEP_SUMMARY" || true
+            else
+              echo "- $next skipped: $(tail -n1 "$RUNNER_TEMP/out.txt")" >> "$GITHUB_STEP_SUMMARY"
+              if grep -qE 'HTTP 4(29|01|03)|daily AI limit|quota' "$RUNNER_TEMP/out.txt"; then
+                echo "::warning::LLM limit or auth error; stopping."; break
+              fi
+            fi
+            # Save every 6 episodes so a timeout loses little.
+            if [ $((done_n % 6)) = 0 ]; then save || true; fi
+          done
+          save
+          echo "revised=$ok" >> "$GITHUB_ENV"
+          node scripts/coverage.js | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Redeploy site
+        if: env.revised > 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
