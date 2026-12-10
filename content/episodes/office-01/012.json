@@ -45,8 +45,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "你先把心态稳住。慌有什么用？HR要真想动手，昨天就不只是折起来。",
-      "en": "Steady your nerves first. What's panicking gonna do? If HR really wanted to act, they'd have done more than fold it up yesterday.",
+      "text": "你先把心态稳住，血压都升高了。慌有什么用？HR要真想动手，昨天就不只是折起来。",
+      "en": "Steady your nerves first — your blood pressure's already climbing. What's panicking gonna do? If HR really wanted to act, they'd have done more than fold it up yesterday.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -97,15 +97,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "完了完了，比我想的还离谱！她压根没提名单，反而问我对公司对外沟通流程有什么意见！",
-      "en": "This is it — crazier than I thought! She never mentioned the list. Instead she asked my opinion on our external communication process!",
+      "text": "完了完了，比我想的还离谱！她压根没提名单，反而给我展示了一份对外沟通的新流程！",
+      "en": "This is it — crazier than I thought! She never mentioned the list. Instead she showed me some new external communication process!",
       "tone": "excited",
       "pauseAfterMs": 200
     },
     {
       "speaker": "xiaolin",
-      "text": "还暗示让我起草一份部门职责划分的新文档，说是要我“发挥影响力”？我听糊涂了。",
-      "en": "And she hinted I should draft a new doc on how department duties get divided up — saying I should \"exercise my influence\"? I'm lost.",
+      "text": "还暗示让我起草一份文档，说要“对部门职责加以划分”，让我“发挥影响力”？我听糊涂了。",
+      "en": "And she hinted I should draft a new doc — saying we need to \"divide up department duties,\" and that I should \"exercise my influence\"? I'm lost.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -135,6 +135,13 @@
       "targets": [
         "expr:shuo-de-qing-qiao"
       ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "再说了，文档一出去，写的人就是责任主体。小朋友，这就是坑。",
+      "en": "Besides, once the doc goes out, whoever wrote it becomes the responsible party. Kid, that's a trap.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -339,7 +346,11 @@
       "心态",
       "划分",
       "对外",
-      "影响力"
+      "影响力",
+      "升高",
+      "主体",
+      "展示",
+      "加以"
     ],
     "grammar": [
       "g6-conj-sentences",
@@ -347,20 +358,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9400921658986175,
-    "challengeShare": 0.09655172413793103,
+    "knownCoverage": 0.9362637362637363,
+    "challengeShare": 0.10307017543859649,
     "coverageByLevel": {
-      "1": 0.6059907834101382,
-      "2": 0.7419354838709677,
-      "3": 0.8248847926267281,
-      "4": 0.8594470046082949,
-      "5": 0.9101382488479263,
-      "6": 0.9400921658986175,
-      "7": 0.9815668202764977
+      "1": 0.5978021978021978,
+      "2": 0.7274725274725274,
+      "3": 0.8131868131868132,
+      "4": 0.8461538461538461,
+      "5": 0.9032967032967033,
+      "6": 0.9362637362637363,
+      "7": 0.9824175824175824
     },
     "aboveLevel": [
       "露面",
       "裁",
+      "血压",
       "反倒",
       "谱",
       "流程",
@@ -369,6 +381,7 @@
       "糊涂",
       "裁员",
       "口径",
+      "坑",
       "糊",
       "和气",
       "哎",
@@ -376,6 +389,6 @@
       "呵",
       "棋"
     ],
-    "gradedAt": "2026-12-03T06:36:08.793Z"
+    "gradedAt": "2026-12-10T15:35:45.447Z"
   }
 }

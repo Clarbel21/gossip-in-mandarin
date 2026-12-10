@@ -62,8 +62,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "新组？带人的？等等，那不就是他们新开创的一条业务线？你直接当负责人？",
-      "en": "A new team? Managing people? Wait—isn't that a whole new business line they're launching? You'd be the lead?",
+      "text": "新组？带人的？等等，那不就是他们业务线延伸出来的新摊子？你直接当负责人？",
+      "en": "A new team? Managing people? Wait—isn't that just an extension of their existing business line? You'd be the lead?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -117,8 +117,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "裁员真要落地，总得有人背黑锅。实习生最好开口子。",
-      "en": "If the layoffs actually happen, someone has to take the fall. The intern's the easiest opening.",
+      "text": "裁员这方案真要推行下来，总得有人背黑锅。实习生最好开口子。",
+      "en": "If the layoff plan actually goes through, someone has to take the fall. The intern's the easiest opening.",
       "tone": "deadpan",
       "pauseAfterMs": 500,
       "targets": [
@@ -141,6 +141,13 @@
       "en": "Listen to me. If the first name on that list is real, Xiaomei's at most a decoy—not enough to shake anything big.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以啊，公司现在这繁荣是表面繁荣，名单早就定好了。你品，你细品。",
+      "en": "So yeah, the company's doing great right now—on paper. That list was decided ages ago. Chew on that.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -191,8 +198,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "依照王总的性子，那天之前谁都不会知道结果。小林，你手上的联络名单先稳住，别乱发消息。",
-      "en": "Knowing Wang, nobody finds out before that day. Xiaolin, keep your contact list steady—don't go messaging around.",
+      "text": "依照王总的性子，名单将要公布之前谁都不会知道结果。小林，你手上的联络名单先稳住，别乱发消息。",
+      "en": "Knowing Wang, nobody finds out until the list is about to be announced. Xiaolin, keep your contact list steady—don't go messaging around.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -330,7 +337,11 @@
       "战友",
       "循环",
       "足以",
-      "开创"
+      "开创",
+      "将要",
+      "延伸",
+      "繁荣",
+      "推行"
     ],
     "grammar": [
       "g6-faner",
@@ -338,16 +349,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9375,
-    "challengeShare": 0.11607142857142858,
+    "knownCoverage": 0.940677966101695,
+    "challengeShare": 0.10805084745762712,
     "coverageByLevel": {
-      "1": 0.625,
-      "2": 0.7455357142857143,
-      "3": 0.8125,
-      "4": 0.859375,
-      "5": 0.8950892857142857,
-      "6": 0.9375,
-      "7": 0.9799107142857143
+      "1": 0.6080508474576272,
+      "2": 0.7330508474576272,
+      "3": 0.8029661016949152,
+      "4": 0.8538135593220338,
+      "5": 0.902542372881356,
+      "6": 0.940677966101695,
+      "7": 0.9809322033898306
     },
     "aboveLevel": [
       "一大早",
@@ -355,9 +366,9 @@
       "跳槽",
       "抠",
       "要命",
+      "摊",
       "邪",
       "裁员",
-      "落地",
       "开口",
       "照办",
       "不知",
@@ -369,6 +380,6 @@
       "捏",
       "扭头"
     ],
-    "gradedAt": "2026-12-03T06:35:10.227Z"
+    "gradedAt": "2026-12-10T15:35:33.903Z"
   }
 }

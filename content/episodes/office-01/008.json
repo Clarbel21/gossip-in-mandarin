@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "诶诶，我跟你说个事儿，你别往外传啊——年终奖名单已经在走流程了。",
-      "en": "Hey hey, don't spread this around, but the bonus list is already in the approval process.",
+      "text": "诶诶，我跟你说个事儿，你别往外传啊——年终奖名单已经在内部流通了。",
+      "en": "Hey hey, don't spread this around, but the bonus list is already circulating internally.",
       "tone": "hook",
       "pauseAfterMs": 600
     },
@@ -120,6 +120,13 @@
     },
     {
       "speaker": "zhoujie",
+      "text": "听姐一句，尽可能少打听。嘴严，比什么都值钱。",
+      "en": "Listen to me one more time: ask around as little as possible. Keeping your mouth shut is worth more than anything.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
       "text": "今年蛋糕就这么大，Kevin新官上任三把火还没烧完，一碗水端平？难。",
       "en": "The pie is only so big this year. Kevin hasn't even finished his first burst of new-boss energy. Treat everyone equally? Hard.",
       "tone": "thoughtful",
@@ -170,8 +177,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "而且他的外部渠道一大把，客户全是他带来的。",
-      "en": "Plus he's got a huge pile of outside channels. All the clients came with him.",
+      "text": "而且他势力不小，外部渠道一大把，客户全是他带来的。",
+      "en": "Plus he's got real influence — a huge pile of outside channels, and all the clients came with him.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -222,8 +229,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "别动。这事儿没那么简单。",
-      "en": "Don't touch it. This is not as simple as it looks.",
+      "text": "别动。别误解我的意思，我不是吓唬你——这事儿没那么简单。",
+      "en": "Don't touch it. Don't get me wrong, I'm not trying to scare you — this is not as simple as it looks.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -353,7 +360,11 @@
       "多媒体",
       "盗版",
       "渠道",
-      "颈椎"
+      "颈椎",
+      "流通",
+      "误解",
+      "势力",
+      "尽可能"
     ],
     "grammar": [
       "g6-yishi-yishi",
@@ -361,18 +372,18 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9643835616438357,
-    "challengeShare": 0.17438692098092642,
+    "knownCoverage": 0.9666666666666667,
+    "challengeShare": 0.17091836734693877,
     "coverageByLevel": {
-      "1": 0.5561643835616439,
-      "2": 0.7178082191780822,
-      "3": 0.7808219178082192,
-      "4": 0.8164383561643835,
-      "5": 0.8547945205479452,
-      "6": 0.9095890410958904,
-      "7": 0.9643835616438357
+      "1": 0.5564102564102564,
+      "2": 0.7153846153846154,
+      "3": 0.7769230769230769,
+      "4": 0.8153846153846154,
+      "5": 0.8615384615384616,
+      "6": 0.9128205128205128,
+      "7": 0.9666666666666667
     },
     "aboveLevel": [],
-    "gradedAt": "2026-12-01T15:17:44.033Z"
+    "gradedAt": "2026-12-10T15:34:52.602Z"
   }
 }

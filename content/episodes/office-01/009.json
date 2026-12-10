@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "诶诶诶，你们快来！财务那台打印机刚才吐出一份名单，有名字有数字！我紧紧盯着屏幕看了半天，就想查出到底是谁打的！",
-      "en": "Hey hey, come quick! The finance printer just spat out a list with names and numbers! I've been staring at the screen forever trying to figure out who printed it!",
+      "text": "诶诶诶，你们快来！财务那台打印机刚才吐出一份名单，有名字有数字，还按部门分类了！我想查出到底是谁打的！",
+      "en": "Hey hey, come quick! The finance printer just spat out a list — names, numbers, even sorted by department! I'm trying to figure out who printed it!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "你们俩，先别吵。丽丽昨天找我闲聊过，句句打太极，问什么都是那套'公司调整，不便多说'——保不齐名单是真的。",
-      "en": "You two, stop arguing. Lili chatted with me yesterday — every answer was tai chi, all that 'company restructuring, can't say more.' Odds are the list is real.",
+      "text": "你们俩，先别吵。丽丽昨天找我闲聊过，句句打太极，问什么都是那套'公司调整，不便多说'，如同上了把锁——保不齐名单是真的。",
+      "en": "You two, stop arguing. Lili chatted with me yesterday — every answer was tai chi, all that 'company restructuring, can't say more,' like a locked door. Odds are the list is real.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -80,8 +80,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "Kevin上午开会才离谱，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
-      "en": "Kevin's meeting this morning was the real joke — he grilled us about this and that, project data, attendance records, even pulled up Xiaomei's overtime log.",
+      "text": "Kevin上午开会才离谱，搞得跟治理公司似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
+      "en": "Kevin's meeting this morning was the real joke — like he's running some governance campaign. He grilled us about this and that, project data, attendance records, even pulled up Xiaomei's overtime log.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -124,8 +124,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "……结果我下午偷偷溜过去看了一眼。那份名单又躺在出纸口，我第一页扫过去，心里就咯噔一下——凶多吉少。",
-      "en": "…So I snuck over this afternoon for a look. The list was sitting in the output tray again. One glance at the first page and my heart sank — bad news ahead.",
+      "text": "呜，为什么啊！当代打工人的工资就这么不值钱吗？",
+      "en": "Why though! Is a modern worker's salary really worth that little?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "……结果我下午偷偷溜过去看了一眼。名单又躺在出纸口，第一页扫过去我心里就咯噔一下——凶多吉少。完了，是不是连打印机都配备监控了？",
+      "en": "…So I snuck over this afternoon for a look. The list was sitting in the output tray again. One glance at the first page and my heart sank — bad news ahead. Ugh, is even the printer under surveillance now?",
       "tone": "confiding",
       "pauseAfterMs": 600,
       "targets": [
@@ -263,7 +270,12 @@
       "损失",
       "紧紧",
       "查出",
-      "往后"
+      "往后",
+      "当代",
+      "分类",
+      "治理",
+      "配备",
+      "如同"
     ],
     "grammar": [
       "g6-degree-adverbs",
@@ -271,20 +283,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9304635761589404,
-    "challengeShare": 0.11589403973509933,
+    "knownCoverage": 0.9331306990881459,
+    "challengeShare": 0.11246200607902736,
     "coverageByLevel": {
-      "1": 0.5794701986754967,
-      "2": 0.7251655629139073,
-      "3": 0.7847682119205298,
-      "4": 0.8377483443708609,
-      "5": 0.8940397350993378,
-      "6": 0.9304635761589404,
-      "7": 0.9635761589403974
+      "1": 0.5531914893617021,
+      "2": 0.7021276595744681,
+      "3": 0.7720364741641338,
+      "4": 0.8237082066869301,
+      "5": 0.8966565349544073,
+      "6": 0.9331306990881459,
+      "7": 0.9635258358662614
     },
     "aboveLevel": [
       "财务",
-      "盯",
       "年终",
       "谱",
       "没落",
@@ -292,8 +303,9 @@
       "缓",
       "溜",
       "一眼",
+      "监控",
       "分寸"
     ],
-    "gradedAt": "2026-12-03T06:14:37.597Z"
+    "gradedAt": "2026-12-10T15:35:12.265Z"
   }
 }
