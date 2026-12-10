@@ -38,8 +38,8 @@
     },
     {
       "speaker": "akai",
-      "text": "你不敢看我敢，我念啊——『我们仨，都只是替人传话的。』",
-      "en": "If you don't dare, I do. I'll read it out — 'The three of us were just passing on a message.'",
+      "text": "你不敢看我敢，我来朗读啊——『我们仨，都只是替人传话的。』",
+      "en": "If you don't dare, I do. Let me read it aloud — 'The three of us were just passing on a message.'",
       "tone": "excited",
       "pauseAfterMs": 500
     },
@@ -160,8 +160,8 @@
     },
     {
       "speaker": "akai",
-      "text": "就是说，范围小到伸手就能抓到。",
-      "en": "So the circle is small enough to catch with one hand.",
+      "text": "就是说，发帖人就在我们之中，范围小到伸手就能抓到。",
+      "en": "So the poster is among us — the circle is small enough to catch with one hand.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -191,6 +191,13 @@
       ]
     },
     {
+      "speaker": "tingting",
+      "text": "先别急着定罪，说不定人家就是一时失误，不是故意的。",
+      "en": "Don't rush to condemn him — maybe it was just a one-time slip, not on purpose.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "akai",
       "text": "笑死，他天天不回作业消息，发帖倒是挺勤快。",
       "en": "Hilarious. He never replies to homework messages, but posting he does diligently.",
@@ -199,8 +206,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我现在就私聊他，看他怎么解释。",
-      "en": "I'm messaging him right now. Let's see how he explains.",
+      "text": "我现在就私聊他，看他怎么解释这个失误。",
+      "en": "I'm messaging him right now. Let's see how he explains this slip-up.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -336,21 +343,24 @@
     "words": [
       "时常",
       "频繁",
-      "思维"
+      "思维",
+      "失误",
+      "朗读",
+      "之中"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9086021505376344,
-    "challengeShare": 0.0913978494623656,
+    "knownCoverage": 0.907035175879397,
+    "challengeShare": 0.09296482412060302,
     "coverageByLevel": {
-      "1": 0.5510752688172043,
-      "2": 0.6989247311827957,
-      "3": 0.8064516129032258,
-      "4": 0.8575268817204301,
-      "5": 0.9086021505376344,
-      "6": 0.9247311827956989,
-      "7": 0.956989247311828
+      "1": 0.5477386934673367,
+      "2": 0.6934673366834171,
+      "3": 0.7939698492462312,
+      "4": 0.8492462311557789,
+      "5": 0.907035175879397,
+      "6": 0.9271356783919598,
+      "7": 0.957286432160804
     },
     "aboveLevel": [
       "帖子",
@@ -367,9 +377,11 @@
       "伸手",
       "匿名",
       "账号",
+      "罪",
+      "一时",
       "勤快",
       "聊"
     ],
-    "gradedAt": "2026-12-08T06:10:02.891Z"
+    "gradedAt": "2026-12-10T15:32:19.563Z"
   }
 }

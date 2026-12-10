@@ -96,8 +96,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "他说奖学金名单其实早就内定了，剩下的名额还有操作空间，让我帮忙稳住班里情绪。",
-      "en": "He said the scholarship list is already fixed internally, and the spots left over have room to be manipulated — he wants me to keep the class calm.",
+      "text": "他说这笔资助的名单其实早就内定了，剩下的名额还有操作空间，让我帮忙稳住班里情绪。",
+      "en": "He said the list for this financial aid is already fixed internally, and the spots left over have room to be manipulated — he wants me to keep the class calm.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -110,8 +110,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，这件事有三个不对。第一，为什么找你不找别人？第二，这不就是想让你闭嘴吗？第三……",
-      "en": "Let's be logical. Three things are off. One: why you and not anyone else? Two: this is just asking you to shut up. Three...",
+      "text": "讲道理啊，学校不是天天倡导公平公开吗？这件事有三个不对。第一，为什么找你不找别人？第二，这不就是想让你闭嘴吗？第三……",
+      "en": "Let's be logical — doesn't the school go on about fairness and transparency every day? Three things are off. One: why you and not anyone else? Two: this is just asking you to shut up. Three...",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -127,8 +127,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "你还有心思开玩笑？这种事就得较真儿！你要珍惜自己的投票权。",
-      "en": "You're still in the mood for jokes? This is exactly the kind of thing to take seriously! You should value your own right to vote.",
+      "text": "你还有心思开玩笑？评奖机制有问题就得较真儿！你要珍惜自己的投票权。",
+      "en": "You're still in the mood for jokes? If the evaluation system is broken, you take it seriously! You should value your own right to vote.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -137,8 +137,8 @@
     },
     {
       "speaker": "akai",
-      "text": "我连评都没评过，珍不珍惜有啥区别。",
-      "en": "I've never even been nominated — what difference does valuing it make?",
+      "text": "我连评都没评过，珍不珍惜有啥区别？说真的，我一听\"投票\"俩字就过敏。",
+      "en": "I've never even been nominated — what difference does valuing it make? Honestly, I'm allergic to the word 'vote'.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -348,21 +348,25 @@
       "调解",
       "珍惜",
       "剩下",
-      "香肠"
+      "香肠",
+      "资助",
+      "倡导",
+      "机制",
+      "过敏"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8804071246819338,
-    "challengeShare": 0.1297709923664122,
+    "knownCoverage": 0.8798076923076923,
+    "challengeShare": 0.12980769230769232,
     "coverageByLevel": {
-      "1": 0.6081424936386769,
-      "2": 0.7150127226463104,
-      "3": 0.7786259541984732,
-      "4": 0.8320610687022901,
-      "5": 0.8804071246819338,
-      "6": 0.926208651399491,
-      "7": 0.9720101781170484
+      "1": 0.6033653846153846,
+      "2": 0.7115384615384616,
+      "3": 0.7716346153846154,
+      "4": 0.8245192307692307,
+      "5": 0.8798076923076923,
+      "6": 0.9278846153846154,
+      "7": 0.9735576923076923
     },
     "aboveLevel": [
       "表白",
@@ -384,9 +388,10 @@
       "闭",
       "捡",
       "心思",
+      "评",
       "投票",
       "权",
-      "评",
+      "说真的",
       "瞒",
       "砸",
       "告状",
@@ -399,6 +404,6 @@
       "棋",
       "不见"
     ],
-    "gradedAt": "2026-12-09T03:51:20.395Z"
+    "gradedAt": "2026-12-10T15:32:45.139Z"
   }
 }

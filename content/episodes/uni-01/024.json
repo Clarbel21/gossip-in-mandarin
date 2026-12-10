@@ -59,8 +59,8 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死。你就说：主席，您请我吃啥？烤鸭还是火锅？他买单你就点最贵的。",
-      "en": "Hilarious. Just say: President, what are you treating me to? Roast duck or hotpot? If he's paying, order the priciest thing.",
+      "text": "笑死。你就说：主席，您今天真迷人！您请我吃啥？烤鸭还是火锅？他买单你就点最贵的。",
+      "en": "Hilarious. Just say: President, you look charming today! So what are you treating me to? Roast duck or hotpot? If he's paying, order the priciest thing.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -69,15 +69,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "阿凯，讲道理啊，人家主席找他能有啥好事？我觉得吧，十有八九是奖学金那事儿。",
-      "en": "Akai, seriously — why would the president look for him if it's good news? My guess is it's about the scholarship.",
+      "text": "阿凯，讲道理啊，人家主席找他能有啥好事？我觉得吧，十有八九是奖学金那事儿。听说这学期申请的人挺广泛的。",
+      "en": "Akai, seriously — why would the president look for him if it's good news? My guess is it's about the scholarship. Word is a pretty wide range of people applied this term.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
     {
       "speaker": "laowang",
-      "text": "要是让我自己写申请，我看行。可要是当着他的面儿现场写……那肯定没戏。",
-      "en": "If I could write the application on my own, I'd manage. But writing it in front of him? No chance.",
+      "text": "要是让我自己写申请，我看行。可要是当着他的面儿现场写……有人盯着，我最大的阻碍就是紧张，那肯定没戏。",
+      "en": "If I could write the application on my own, I'd manage. But writing it in front of him... with someone watching, my biggest obstacle is nerves. No chance.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -94,8 +94,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "不能这么说，阿凯。主席没准只是想核实情况，你别把人想得那么小心眼儿。",
-      "en": "You can't put it that way, Akai. He might just want to verify things — don't assume he's that petty.",
+      "text": "我警告你啊阿凯，不能这么说。主席没准只是想核实情况，你别把人想得那么小心眼儿。",
+      "en": "I'm warning you, Akai — you can't put it that way. He might just want to verify things; don't assume he's that petty.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -139,8 +139,8 @@
     },
     {
       "speaker": "akai",
-      "text": "他说小店注册成了一家贸易公司，天天往外卖补贴价的货，其它摊主举报的。就是说，也可能跟外卖补贴查到一块儿去了。",
-      "en": "He says the shop registered as a trading company and sells stuff at subsidized prices daily — other vendors reported it. So maybe it's tied to the delivery-subsidy investigation too.",
+      "text": "他说小店注册成了一家贸易公司，天天往外卖补贴价的货，其它摊主举报的。由此看来，也可能跟外卖补贴查到一块儿去了。",
+      "en": "He says the shop registered as a trading company and sells stuff at subsidized prices daily — other vendors reported it. From that, maybe it's tied to the delivery-subsidy investigation too.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -153,8 +153,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "一，先问清楚主席到底想了解什么；二，别主动承诺任何事；三，记住你只是普通学生。这三条记住了能保命。",
-      "en": "One, ask exactly what he wants to know. Two, don't promise anything. Three, remember you're just an ordinary student. Remember these three and they'll save you.",
+      "text": "一，先问清楚主席到底想了解什么；二，别主动承诺任何事；三，记住你只是普通学生。记住这三条，能增强你的底气。",
+      "en": "One, ask exactly what he wants to know. Two, don't promise anything. Three, remember you're just an ordinary student. Remember these three — they'll boost your confidence.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -357,21 +357,27 @@
       "印刷",
       "补贴",
       "贸易",
-      "局长"
+      "局长",
+      "由此",
+      "迷人",
+      "广泛",
+      "警告",
+      "阻碍",
+      "增强"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8975332068311196,
-    "challengeShare": 0.11764705882352941,
+    "knownCoverage": 0.9028776978417267,
+    "challengeShare": 0.11151079136690648,
     "coverageByLevel": {
-      "1": 0.5768500948766604,
-      "2": 0.713472485768501,
-      "3": 0.7988614800759013,
-      "4": 0.855787476280835,
-      "5": 0.8975332068311196,
-      "6": 0.9297912713472486,
-      "7": 0.9639468690702088
+      "1": 0.5737410071942446,
+      "2": 0.7140287769784173,
+      "3": 0.7967625899280576,
+      "4": 0.85431654676259,
+      "5": 0.9028776978417267,
+      "6": 0.9298561151079137,
+      "7": 0.9658273381294964
     },
     "aboveLevel": [
       "磨",
@@ -382,6 +388,7 @@
       "从头",
       "火锅",
       "当着",
+      "盯",
       "评选",
       "核实",
       "趟",
@@ -391,10 +398,9 @@
       "摊",
       "主",
       "举报",
-      "就是说",
+      "由此看来",
       "当成",
       "承诺",
-      "命",
       "高考",
       "冲刺",
       "救命",
@@ -407,6 +413,6 @@
       "玩意儿",
       "开口"
     ],
-    "gradedAt": "2026-12-10T07:44:58.647Z"
+    "gradedAt": "2026-12-10T15:33:03.339Z"
   }
 }

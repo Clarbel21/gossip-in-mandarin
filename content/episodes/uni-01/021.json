@@ -127,8 +127,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，一单二十，对大刘来说也是笔必需的生活费。他也算没办法。",
-      "en": "To be fair, twenty yuan a job — for Daliu that's essential living money. He didn't really have a choice.",
+      "text": "讲道理啊，一单二十，对大刘来说也是笔必需的生活费。他也算被逼的，顶多算间接帮了主席一把。",
+      "en": "To be fair, twenty yuan a job — for Daliu that's essential living money. He was cornered; at most he indirectly helped the president.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -173,8 +173,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "哎呀，谁能想到啊！咱就是说，被解除班长职务都没这么丢人。",
-      "en": "Ugh, who could've guessed! Honestly, getting removed as class monitor wouldn't even be this embarrassing.",
+      "text": "哎呀，谁能想到啊！咱就是说，这丢人的程度直接超越被解除班长职务。",
+      "en": "Ugh, who could've guessed! Honestly, this level of embarrassment surpasses even getting removed as class monitor.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -193,6 +193,13 @@
       "text": "慢着，她俩好着呢，万一……诶今天食堂有啥新菜？",
       "en": "Hold on, those two seem close, what if— hey, so what's new at the cafeteria today?",
       "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "阿凯，咱能不能在一个频道上聊？都这时候了你还想食堂呢！",
+      "en": "Kai, can we please be on the same channel? We're in the middle of this and you're thinking about the cafeteria!",
+      "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
@@ -221,8 +228,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "老王，回不回，你自己想清楚。但我提醒你一句：这回真得沉住气。",
-      "en": "Wang, whether you reply is your call. But one reminder: this time you really have to keep your cool.",
+      "text": "老王，回不回，你自己想清楚。但别忘了同学们对你的期望，这回真得沉住气。",
+      "en": "Wang, whether you reply is your call. But don't forget the classmates' expectations of you — this time you really have to keep your cool.",
       "tone": "thoughtful",
       "pauseAfterMs": 800,
       "targets": [
@@ -352,21 +359,25 @@
       "之外",
       "必需",
       "振动",
-      "神经"
+      "神经",
+      "超越",
+      "间接",
+      "期望",
+      "频道"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9365853658536586,
-    "challengeShare": 0.07073170731707316,
+    "knownCoverage": 0.9342403628117913,
+    "challengeShare": 0.07256235827664399,
     "coverageByLevel": {
-      "1": 0.6463414634146342,
-      "2": 0.7829268292682927,
-      "3": 0.8439024390243902,
-      "4": 0.9048780487804878,
-      "5": 0.9365853658536586,
-      "6": 0.9536585365853658,
-      "7": 0.9804878048780488
+      "1": 0.6417233560090703,
+      "2": 0.7709750566893424,
+      "3": 0.8367346938775511,
+      "4": 0.8956916099773242,
+      "5": 0.9342403628117913,
+      "6": 0.9546485260770975,
+      "7": 0.981859410430839
     },
     "aboveLevel": [
       "憋",
@@ -377,6 +388,8 @@
       "活儿",
       "表白",
       "生活费",
+      "逼",
+      "顶多",
       "聊",
       "雷达",
       "嘛",
@@ -386,6 +399,6 @@
       "蒙",
       "截"
     ],
-    "gradedAt": "2026-12-08T06:13:10.140Z"
+    "gradedAt": "2026-12-10T15:32:27.550Z"
   }
 }

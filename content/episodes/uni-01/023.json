@@ -112,15 +112,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "对啊！我就是这么想的。评分处有个主管管着，他说外人一露面就打草惊蛇，我一个普通学生反而方便。",
-      "en": "Exactly! That's what I thought. A supervisor handles the scoring, and he says an outsider showing up would tip people off — an ordinary student like me can move freely.",
+      "text": "对啊！我就是这么想的。评分处有个主管管着，旁边还跟着个助理。他说外人一露面就打草惊蛇，我一个普通学生反而方便。",
+      "en": "Exactly! That's what I thought. A supervisor handles the scoring, and he even has an assistant by his side. He says an outsider showing up would tip people off — an ordinary student like me can move freely.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
     {
       "speaker": "laowang",
-      "text": "我就琢磨啊，我要是帮了，他自己那点奖励会不会也打折扣？或者我这奖学金直接就没了？",
-      "en": "I keep turning it over — if I help, will his little reward get cut too? Or will my scholarship just vanish?",
+      "text": "我就琢磨啊，我要是帮了，他自己那点奖励会不会也打折扣？我的奖学金会不会相应地也没了？",
+      "en": "I keep turning it over — if I help, will his little reward get cut too? And will my scholarship correspondingly vanish?",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -147,8 +147,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，先别急着下结论。他要是真想查，为什么自己不出面？我看他也想捡便宜。",
-      "en": "Honestly, don't jump to conclusions. If he really wants to investigate, why won't he do it openly? I think he wants a piece of the pie too.",
+      "text": "讲道理啊，先别急着下结论。他要是真想查，为什么自己不出面？我看他是想稳住局面，顺便自己也捡个便宜。",
+      "en": "Honestly, don't jump to conclusions. If he really wants to investigate, why won't he do it openly? I think he wants to keep the situation under control — and grab a piece of the pie while he's at it.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -333,21 +333,24 @@
       "查询",
       "不耐烦",
       "来信",
-      "向导"
+      "向导",
+      "相应",
+      "助理",
+      "局面"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9176706827309237,
-    "challengeShare": 0.09036144578313253,
+    "knownCoverage": 0.9182879377431906,
+    "challengeShare": 0.08949416342412451,
     "coverageByLevel": {
-      "1": 0.606425702811245,
-      "2": 0.7449799196787149,
-      "3": 0.8112449799196787,
-      "4": 0.8734939759036144,
-      "5": 0.9176706827309237,
-      "6": 0.9417670682730924,
-      "7": 0.9738955823293173
+      "1": 0.6108949416342413,
+      "2": 0.7431906614785992,
+      "3": 0.8073929961089494,
+      "4": 0.8696498054474708,
+      "5": 0.9182879377431906,
+      "6": 0.9416342412451362,
+      "7": 0.9747081712062257
     },
     "aboveLevel": [
       "趟",
@@ -363,6 +366,7 @@
       "露面",
       "惊",
       "出面",
+      "顺便",
       "捡",
       "牵",
       "哎",
@@ -375,6 +379,6 @@
       "碰上",
       "私下"
     ],
-    "gradedAt": "2026-12-09T03:58:55.908Z"
+    "gradedAt": "2026-12-10T15:32:51.670Z"
   }
 }
