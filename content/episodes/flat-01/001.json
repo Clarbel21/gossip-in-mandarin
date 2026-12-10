@@ -52,8 +52,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我自己喝的我能不知道？一周少了三瓶，我数得清清楚楚。",
-      "en": "Wouldn't I know if I drank them? Three gone in one week — I counted, believe me.",
+      "text": "我自己喝的我能不知道？一周少了三瓶，我数得清清楚楚。说实话，我高度怀疑有人偷喝。",
+      "en": "Wouldn't I know if I drank them? Three gone in one week — I counted, believe me. Honestly, I highly suspect someone's been sneaking them.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -89,6 +89,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "dayu",
+      "text": "要我说，这周末咱把冰箱彻底清理一遍，各人的东西各人管好。",
+      "en": "Here's what I think: this weekend we clean out the whole fridge, and everyone takes care of their own stuff.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "aqing",
       "text": "说不定是外卖小哥呢？上次他送东西，在门口站了好久。",
       "en": "Maybe it was the delivery guy? Last time he stood at the door for ages.",
@@ -97,8 +104,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "你可真能脑补。外卖小哥能进咱厨房？",
-      "en": "Wow, what an imagination. The delivery guy gets into our kitchen now?",
+      "text": "你可真幽默。外卖小哥能进咱厨房？",
+      "en": "You're hilarious. The delivery guy gets into our kitchen now?",
       "tone": "deadpan",
       "pauseAfterMs": 500
     },
@@ -170,8 +177,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "对了，我刚在冰箱门上贴了张纸条，你们记得看哈。没别的意思。",
-      "en": "Oh, by the way, I just stuck a note on the fridge door. Make sure you read it. No offense meant.",
+      "text": "对了，我刚在冰箱门上贴了张纸条，你们记得看哈。没别的意思，咱别为这点小事闹矛盾嘛。",
+      "en": "Oh, by the way, I just stuck a note on the fridge door. Make sure you read it. No offense meant — let's not have a fight over something this small.",
       "tone": "confiding",
       "pauseAfterMs": 600
     },
@@ -248,5 +255,39 @@
     "type": "fiction",
     "note": "本故事由人工编写（Claude，按 prompts/ 中的编剧规则），人物与情节均为虚构。",
     "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "focus": {
+    "words": [
+      "幽默",
+      "清理",
+      "高度",
+      "矛盾"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9451219512195121,
+    "challengeShare": 0.057926829268292686,
+    "coverageByLevel": {
+      "1": 0.6798780487804879,
+      "2": 0.801829268292683,
+      "3": 0.8475609756097561,
+      "4": 0.899390243902439,
+      "5": 0.9451219512195121,
+      "6": 0.9695121951219512,
+      "7": 0.9847560975609756
+    },
+    "aboveLevel": [
+      "不知",
+      "清",
+      "说实话",
+      "嘛",
+      "要不",
+      "混",
+      "煮",
+      "温馨",
+      "当面"
+    ],
+    "gradedAt": "2026-12-10T15:16:51.333Z"
   }
 }

@@ -70,8 +70,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧，她可能就是不好意思当面说。",
-      "en": "I think maybe she just feels too embarrassed to say it to your face.",
+      "text": "我觉得吧，她不是胆小，就是不好意思当面说。",
+      "en": "I think she's not a coward or anything—she just feels too embarrassed to say it to your face.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -185,6 +185,13 @@
       "targets": [
         "expr:ba-cheng"
       ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "行，那你要能虚心听她把话说完，这周的碗我全包了。",
+      "en": "Okay, and if you can actually listen to her humbly till she's done, I'll do the dishes all week.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
@@ -357,16 +364,16 @@
   },
   "createdAt": "2026-12-01T03:44:50.747Z",
   "grading": {
-    "knownCoverage": 0.9230769230769231,
-    "challengeShare": 0.07692307692307693,
+    "knownCoverage": 0.9279538904899135,
+    "challengeShare": 0.08069164265129683,
     "coverageByLevel": {
-      "1": 0.6153846153846154,
-      "2": 0.7569230769230769,
-      "3": 0.8492307692307692,
-      "4": 0.8923076923076924,
-      "5": 0.9230769230769231,
-      "6": 0.9353846153846154,
-      "7": 0.9815384615384616
+      "1": 0.622478386167147,
+      "2": 0.7636887608069164,
+      "3": 0.8530259365994236,
+      "4": 0.8933717579250721,
+      "5": 0.9279538904899135,
+      "6": 0.9394812680115274,
+      "7": 0.9827089337175793
     },
     "aboveLevel": [
       "温馨",
@@ -385,6 +392,13 @@
       "哪知道",
       "憋"
     ],
-    "gradedAt": "2026-12-01T04:16:47.562Z"
+    "gradedAt": "2026-12-10T15:16:59.037Z"
+  },
+  "focus": {
+    "words": [
+      "胆小",
+      "虚心"
+    ],
+    "grammar": []
   }
 }
