@@ -69,8 +69,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "咦，张叔还挺客气的，还让我们进屋坐……",
-      "en": "Huh, Uncle Zhang's being really polite, even inviting us in to sit...",
+      "text": "咦，张叔还挺客气的，屋里收拾得也明亮，还让我们进屋坐……",
+      "en": "Huh, Uncle Zhang's being really polite — the place is bright and tidy too — even inviting us in to sit...",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -124,8 +124,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "张叔没正面回答，一问到房子就回避……我看着都替他难受。",
-      "en": "He didn't answer directly — dodges every time the house comes up... I felt awkward just watching.",
+      "text": "张叔没正面回答，一问到房子他就转换话题……我看着都替他难受。",
+      "en": "He never answered directly — every time the house came up, he'd switch topics... I felt awkward just watching.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -217,8 +217,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "不问？这话什么意思，不让人问还故意提一嘴？",
-      "en": "Don't ask? What's that supposed to mean — bring it up just to tell us not to?",
+      "text": "不问？这话什么意思，说得还挺坚定的，不让人问还故意提一嘴？",
+      "en": "Don't ask? What's that supposed to mean — say it so firmly, bring it up just to tell us not to?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -238,8 +238,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还能有什么，肯定猫看见他干了什么亏心事！明儿我直接去找他，听明白了没？",
-      "en": "What else could it be — the cat must've seen him doing something he shouldn't! Tomorrow I'm going straight to him. You got that?",
+      "text": "这还能有什么，肯定猫看见他干了什么亏心事！明儿我直接去找他，把这事儿落实清楚，听明白了没？",
+      "en": "What else could it be — the cat must've seen him doing something he shouldn't! Tomorrow I'm going straight to him and getting to the bottom of this. You got that?",
       "tone": "excited",
       "pauseAfterMs": 0
     },
@@ -351,7 +351,11 @@
       "一辈子",
       "摄影师",
       "珍贵",
-      "回避"
+      "回避",
+      "坚定",
+      "转换",
+      "落实",
+      "明亮"
     ],
     "grammar": [
       "g5-suizhe",
@@ -359,16 +363,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8997821350762527,
-    "challengeShare": 0.10021786492374728,
+    "knownCoverage": 0.9018789144050104,
+    "challengeShare": 0.09812108559498957,
     "coverageByLevel": {
-      "1": 0.5925925925925926,
-      "2": 0.7429193899782135,
-      "3": 0.8082788671023965,
-      "4": 0.8562091503267973,
-      "5": 0.8997821350762527,
-      "6": 0.9150326797385621,
-      "7": 0.9520697167755992
+      "1": 0.5845511482254697,
+      "2": 0.7369519832985386,
+      "3": 0.8037578288100209,
+      "4": 0.8496868475991649,
+      "5": 0.9018789144050104,
+      "6": 0.9164926931106472,
+      "7": 0.9519832985386222
     },
     "aboveLevel": [
       "磨",
@@ -392,6 +396,6 @@
       "心事",
       "审"
     ],
-    "gradedAt": "2026-12-04T10:27:43.318Z"
+    "gradedAt": "2026-12-10T15:26:29.902Z"
   }
 }

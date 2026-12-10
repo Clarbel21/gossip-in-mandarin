@@ -45,8 +45,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用怕？我跟你说，她就是在摸底。房租一个字不问，光问猫。",
-      "en": "What's to be scared of? I'm telling you, she's just probing. Doesn't ask a word about rent, only about the cat.",
+      "text": "这还用怕？我跟你说，她就是在摸底，跟胡同里打听事儿的大妈似的，房租一个字不问，光问猫。",
+      "en": "What's to be scared of? I'm telling you, she's just probing — like one of those alley grannies digging for gossip. Doesn't ask a word about rent, only about the cat.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "……等等，我翻到聊天记录了。林姐的头像，跟上回来'看房'那个租客，是同一张照片。",
-      "en": "...Wait, I found it in the chat history. Lin Jie's profile picture is the same photo as that 'prospective tenant' from last time.",
+      "text": "……等等，我翻到聊天记录了。大致一看，林姐的头像，跟上回来'看房'那个租客，是同一张照片。",
+      "en": "...Wait, I found it in the chat history. At a glance, Lin Jie's profile picture is the same photo as that 'prospective tenant' from last time.",
       "tone": "surprised",
       "pauseAfterMs": 600
     },
@@ -134,6 +134,13 @@
       "targets": [
         "expr:tiao-mao-bing"
       ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，中介那套话术都是通用的，对哪家租客都这么聊，可能是我想多了哈。",
+      "en": "I think agents all use the same standard script — they talk to every tenant this way. Maybe I'm overthinking though.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -148,8 +155,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "哎哎，不至于。猫的事合同里写了，依照合同来，谁也不能强迫咱搬。这是法制社会，听明白了没？",
-      "en": "Hey, it's not that bad. The cat's covered in the contract. We go by the contract, nobody can force us out. This is a society of laws, got it?",
+      "text": "哎哎，不至于。猫的事合同里写了，合同一天不终止，谁也不能强迫咱搬。这是法制社会，听明白了没？",
+      "en": "Hey, it's not that bad. The cat's covered in the contract. As long as the contract isn't terminated, nobody can force us out. This is a society of laws, got it?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -193,8 +200,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "你别说，张叔平时看猫的眼神那么凶，居然偷偷让女儿来报信……",
-      "en": "You don't say — Zhang always glares at the cat so fiercely, yet he secretly sent his daughter to warn us...",
+      "text": "你别说，张叔平时看猫的眼神那么凶，在楼里公认最难说话，居然偷偷让女儿来报信……",
+      "en": "You don't say — Zhang always glares at the cat so fiercely, everyone in the building knows he's the hardest to talk to, yet he secretly sent his daughter to warn us...",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -321,7 +328,12 @@
       "法制",
       "强迫",
       "年度",
-      "研究所"
+      "研究所",
+      "公认",
+      "大致",
+      "通用",
+      "胡同",
+      "终止"
     ],
     "grammar": [
       "g5-passive3",
@@ -329,16 +341,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8969555035128806,
-    "challengeShare": 0.11007025761124122,
+    "knownCoverage": 0.8989473684210526,
+    "challengeShare": 0.11157894736842106,
     "coverageByLevel": {
-      "1": 0.585480093676815,
-      "2": 0.7353629976580797,
-      "3": 0.8220140515222483,
-      "4": 0.8618266978922716,
-      "5": 0.8969555035128806,
-      "6": 0.936768149882904,
-      "7": 0.955503512880562
+      "1": 0.5915789473684211,
+      "2": 0.7347368421052631,
+      "3": 0.8147368421052632,
+      "4": 0.8568421052631578,
+      "5": 0.8989473684210526,
+      "6": 0.9368421052631579,
+      "7": 0.9536842105263158
     },
     "aboveLevel": [
       "震",
@@ -361,6 +373,6 @@
       "眼神",
       "凶"
     ],
-    "gradedAt": "2026-12-03T11:54:56.787Z"
+    "gradedAt": "2026-12-10T15:26:19.175Z"
   }
 }

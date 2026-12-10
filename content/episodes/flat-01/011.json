@@ -76,8 +76,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "硕士毕业，在外企做文案，自我介绍写得跟散文似的，特别靠谱嘛。",
-      "en": "Master's degree, copywriter at a foreign company. Her self-intro reads like prose — super legit.",
+      "text": "硕士毕业，在外企做文案，证书一摞一摞的，自我介绍写得跟散文似的，特别靠谱嘛。",
+      "en": "Master's degree, copywriter at a foreign company, certificates stacked up — her self-intro reads like prose, super legit.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -90,8 +90,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "别看学历，先看人品。人的直觉这东西，我可是选修过的。",
-      "en": "Forget credentials, look at character first. Reading people — I minored in that.",
+      "text": "别看学历，先看人品。别让那些证书干扰了你的判断，直觉这东西，我可是选修过的。",
+      "en": "Forget credentials, look at character first. Don't let all those certificates mess with your judgment — reading people, I minored in that.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "大雨，话不能说死嘛，现在都不好说。",
-      "en": "Dayu, don't talk in absolutes — it's hard to say at this point.",
+      "text": "大雨，话不能说死嘛，先别跟人起冲突，现在都不好说。",
+      "en": "Dayu, don't talk in absolutes — let's not pick a fight with her yet, it's hard to say at this point.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -213,8 +213,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "你……行，这事儿不能惯着，看她怎么接。",
-      "en": "You... fine. We can't let this slide — let's see how she responds.",
+      "text": "行，但规矩得说在前头，她进来就得遵守。这事儿不能惯着，看她怎么接。",
+      "en": "Fine, but the house rules come first — if she moves in, she follows them. We can't let this slide — let's see how she responds.",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
@@ -337,7 +337,11 @@
       "选修",
       "学位",
       "外界",
-      "保卫"
+      "保卫",
+      "干扰",
+      "冲突",
+      "证书",
+      "遵守"
     ],
     "grammar": [
       "g5-state-comp2",
@@ -345,16 +349,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8894348894348895,
-    "challengeShare": 0.12009803921568628,
+    "knownCoverage": 0.8899082568807339,
+    "challengeShare": 0.11899313501144165,
     "coverageByLevel": {
-      "1": 0.6314496314496314,
-      "2": 0.7518427518427518,
-      "3": 0.8132678132678133,
-      "4": 0.8452088452088452,
-      "5": 0.8894348894348895,
-      "6": 0.9238329238329238,
-      "7": 0.9631449631449631
+      "1": 0.6238532110091743,
+      "2": 0.7454128440366973,
+      "3": 0.805045871559633,
+      "4": 0.8371559633027523,
+      "5": 0.8899082568807339,
+      "6": 0.9220183486238532,
+      "7": 0.9610091743119266
     },
     "aboveLevel": [
       "睁",
@@ -378,8 +382,9 @@
       "藏",
       "要紧",
       "打仗",
+      "规矩",
       "惯"
     ],
-    "gradedAt": "2026-12-03T11:53:55.088Z"
+    "gradedAt": "2026-12-10T15:26:09.360Z"
   }
 }

@@ -55,8 +55,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "哎呀，人我已经'邀请'到客厅了哈。没别的意思，就是聊聊嘛。",
-      "en": "Oh, I've already 'invited' him to the living room. No offense meant, just a chat.",
+      "text": "哎呀，人我已经'邀请'到客厅了哈。没别的意思，就是表示一下关怀嘛。",
+      "en": "Oh, I've already 'invited' him to the living room. No offense meant—just showing a little care.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -140,13 +140,20 @@
     },
     {
       "speaker": "dayu",
-      "text": "中介最近老带人看房，他是不是想让张叔走后门，低价把这套房买了？",
-      "en": "The agent keeps showing the place—is he trying to use Uncle Zhang's connections to buy it cheap?",
+      "text": "中介最近老带人看房，他是不是想让张叔走后门，低于市场价把这套房买了？",
+      "en": "The agent keeps showing the place—is he trying to use Uncle Zhang's connections to buy it below market price?",
       "tone": "twist",
       "pauseAfterMs": 700,
       "targets": [
         "expr:zou-hou-men"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，中介卖一套房都有分成，张叔一点头，他赚得比谁都欢。",
+      "en": "Let me tell you, agents get a cut of every sale—if Uncle Zhang nods, he makes out like a bandit.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -167,8 +174,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "要真挂出去卖，咱们仨想续租都没戏了哈。我就随口一说。",
-      "en": "If it really goes on the market, the three of us can kiss our lease goodbye. Just saying.",
+      "text": "要真挂出去卖，咱们现有这租约想续都没戏了哈。我就随口一说。",
+      "en": "If it really goes on the market, with our current lease we can kiss renewal goodbye. Just saying.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -184,6 +191,13 @@
     },
     {
       "speaker": "xiaozhou",
+      "text": "再说这房子要卖的事，全世界就咱们几个知道……可能是我想多了。",
+      "en": "Besides, only the few of us in the whole world knew the place might sell... maybe I'm overthinking.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
       "text": "搜索一下就知道：噪音投诉、猫的照片，都是给刘阿姨那边的评估材料。",
       "en": "Do a quick search and you'll see: noise complaints, cat photos—all assessment material for our landlady.",
       "tone": "thoughtful",
@@ -191,8 +205,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "等等，我在群里发过阿豪的温馨提示……越想越毛，你们别看我。",
-      "en": "Wait, I posted those polite reminders about Ahao in the group... the more I think, the creeped out I get. Don't look at me.",
+      "text": "等等，我还在群里给他起了个'温馨提示小天使'的称号……越想越毛，你们别看我。",
+      "en": "Wait, I even gave him a nickname in the group—'Mr. Friendly Reminders'... the more I think, the creeped out I get. Don't look at me.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -361,7 +375,13 @@
       "震惊",
       "掌握",
       "报警",
-      "提起"
+      "提起",
+      "称号",
+      "现有",
+      "低于",
+      "分成",
+      "全世界",
+      "关怀"
     ],
     "grammar": [
       "g5-mei-a-mei-b",
@@ -369,36 +389,37 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8846153846153846,
-    "challengeShare": 0.11538461538461539,
+    "knownCoverage": 0.8933601609657947,
+    "challengeShare": 0.10663983903420524,
     "coverageByLevel": {
-      "1": 0.5610859728506787,
-      "2": 0.7262443438914027,
-      "3": 0.7850678733031674,
-      "4": 0.8280542986425339,
-      "5": 0.8846153846153846,
-      "6": 0.918552036199095,
-      "7": 0.9570135746606335
+      "1": 0.5694164989939637,
+      "2": 0.7303822937625755,
+      "3": 0.7887323943661971,
+      "4": 0.8289738430583501,
+      "5": 0.8933601609657947,
+      "6": 0.9235412474849095,
+      "7": 0.9577464788732394
     },
     "aboveLevel": [
       "要不",
       "理",
       "惊",
       "哎呀",
-      "聊",
       "嘛",
       "审",
+      "聊",
       "折腾",
       "瞎",
-      "低价",
+      "赚",
       "房价",
       "第一手",
-      "赚",
       "捡",
       "续",
       "有关",
+      "再说",
       "噪音",
       "温馨",
+      "天使",
       "别看",
       "当面",
       "算了",
@@ -407,6 +428,6 @@
       "白白",
       "威胁"
     ],
-    "gradedAt": "2026-12-04T10:31:00.106Z"
+    "gradedAt": "2026-12-10T15:26:43.818Z"
   }
 }

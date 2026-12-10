@@ -80,10 +80,17 @@
     },
     {
       "speaker": "dayu",
-      "text": "福田那边给了我个岗位，能往上走一走，我不能耽误自己。",
-      "en": "There's a position for me in Futian, a chance to move up. I can't hold myself back.",
+      "text": "福田那边给了我个岗位，能往上走一走，以后天天得打领带穿正装，我不能耽误自己。",
+      "en": "There's a position for me in Futian, a chance to move up — shirt and tie every day from now on. I can't hold myself back.",
       "tone": "confiding",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "那你的书柜怎么办嘛，那么大一堆书，搬过去多费劲哈。",
+      "en": "Then what about your bookcase? That huge pile of books will be such a hassle to move.",
+      "tone": "curious",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -111,8 +118,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "你这叫嘴硬，舍不得就直说，这还用绕？",
-      "en": "That's just being stubborn — if you'll miss us, say it. Why beat around the bush?",
+      "text": "你这叫嘴硬，舍不得就直说，这还用绕？再硬撑下去就是一场悲剧。",
+      "en": "That's just being stubborn — if you'll miss us, say it. Why beat around the bush? Keep this up and it'll turn into a tragedy.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -175,8 +182,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "哟，人都没影儿呢你就替她说话了。这事儿不能惯着，进来住的必须靠谱。",
-      "en": "Oh, she's not even here yet and you're already sticking up for her. We can't let this slide — whoever moves in has to be reliable.",
+      "text": "哟，人都没影儿呢你就替她说话了。这事儿不能惯着，进来住的必须靠谱。找人的事儿明天就正式启动。",
+      "en": "Oh, she's not even here yet and you're already sticking up for her. We can't let this slide — whoever moves in has to be reliable. The roommate search officially starts tomorrow.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -209,8 +216,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "这么一说……好像还真是哈。",
-      "en": "Now that you mention it... that might actually be true.",
+      "text": "这么一说……好像还真是哈，看来我得换个方式看待搬走这件事了。",
+      "en": "Now that you mention it... that might actually be true. Maybe I need to look at this whole moving thing differently.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -219,8 +226,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "行行行，我不吵了，我去给我那堆电池打包。",
-      "en": "Fine, fine, I'll stop arguing — I'll go pack up my pile of batteries.",
+      "text": "行行行，我不吵了，我去给我收集的那堆电池打包。",
+      "en": "Fine, fine, I'll stop arguing — I'll go pack up my collection of batteries.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -380,7 +387,13 @@
       "答复",
       "治安",
       "电池",
-      "买卖"
+      "买卖",
+      "领带",
+      "收集",
+      "书柜",
+      "悲剧",
+      "看待",
+      "启动"
     ],
     "grammar": [
       "g5-pivot3",
@@ -388,25 +401,27 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9093137254901961,
-    "challengeShare": 0.09068627450980392,
+    "knownCoverage": 0.9118279569892473,
+    "challengeShare": 0.08817204301075268,
     "coverageByLevel": {
-      "1": 0.6495098039215687,
-      "2": 0.7622549019607843,
-      "3": 0.8308823529411765,
-      "4": 0.8504901960784313,
-      "5": 0.9093137254901961,
-      "6": 0.9387254901960784,
-      "7": 0.9730392156862745
+      "1": 0.6279569892473118,
+      "2": 0.7483870967741936,
+      "3": 0.821505376344086,
+      "4": 0.8408602150537634,
+      "5": 0.9118279569892473,
+      "6": 0.9419354838709677,
+      "7": 0.9741935483870968
     },
     "aboveLevel": [
       "嘛",
       "田",
       "岗位",
       "耽误",
+      "费劲",
       "唉",
       "早晚",
       "免不了",
+      "撑",
       "风水",
       "要不",
       "算了",
@@ -421,6 +436,6 @@
       "陌生",
       "聊"
     ],
-    "gradedAt": "2026-12-03T11:52:50.486Z"
+    "gradedAt": "2026-12-10T15:25:59.394Z"
   }
 }

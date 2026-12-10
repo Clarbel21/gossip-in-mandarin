@@ -86,6 +86,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "什么同学聊天啊，那个集团就在我们家那片区域，我早想说了。",
+      "en": "Chatting with classmates? That company's in the very area where my family lives — I've been wanting to tell you.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "……行行行，我还嘴硬什么呀。不瞒你说，老家的一个集团想让我回去带团队。",
       "en": "…Fine, fine, no point keeping up the act. I'll be honest with you: a group company back home wants me to come back and lead a team.",
       "tone": "confiding",
@@ -104,8 +111,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "一个多月了。长话短说，待遇不差，还能陪爸妈，我那一身销售的本事在那边正好用得上。",
-      "en": "Over a month now. Long story short: the pay's decent, I'd be near my parents, and my sales skills would be put to good use there.",
+      "text": "一个多月了。长话短说，待遇不差，工作以销售为主，还能陪爸妈。",
+      "en": "Over a month now. Long story short: the pay's decent, the job is mainly sales, and I'd be near my parents.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -135,8 +142,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "你们俩一个直说一个绕弯，我是真有点哭笑不得。那个……我的意思是，都行都行。",
-      "en": "One of you is direct, one beats around the bush — I honestly don't know whether to laugh or cry. I mean… whatever works.",
+      "text": "你们俩一个直说一个绕弯，我是真有点哭笑不得。那个……我平时上班跟机器人似的，都行都行。",
+      "en": "One of you is direct, one beats around the bush — I honestly don't know whether to laugh or cry. I mean… at work I'm basically a robot, so whatever works.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -198,8 +205,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "那还纠结什么呀，合同都到家门口了嘛。",
-      "en": "Then what's there to hesitate about? The contract's already at your door.",
+      "text": "那还纠结什么呀，合同都到家门口了，再说爸妈年龄也大了嘛。",
+      "en": "Then what's there to hesitate about? The contract's already at your door — and your parents are getting older.",
       "tone": "curious",
       "pauseAfterMs": 500
     },
@@ -218,6 +225,13 @@
       "text": "等等，那我跟张叔道歉的事儿，是不是……算了，先说重要的。",
       "en": "Wait — then what about me apologizing to Uncle Zhang, does that even… never mind, more important things first.",
       "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "回去带团队，在我们同学群里说出去多光荣哈。我就随口一说嘛。",
+      "en": "Coming back to lead a team — imagine how glorious that'd sound in our class group chat. Just saying.",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -353,7 +367,12 @@
       "职能",
       "一身",
       "集团",
-      "物业"
+      "物业",
+      "区域",
+      "光荣",
+      "年龄",
+      "为主",
+      "机器人"
     ],
     "grammar": [
       "g5-manner-adverbs",
@@ -361,16 +380,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8988505747126436,
-    "challengeShare": 0.10550458715596331,
+    "knownCoverage": 0.8970588235294118,
+    "challengeShare": 0.1069182389937107,
     "coverageByLevel": {
-      "1": 0.6505747126436782,
-      "2": 0.7540229885057471,
-      "3": 0.8,
-      "4": 0.8436781609195402,
-      "5": 0.8988505747126436,
-      "6": 0.9448275862068966,
-      "7": 0.9862068965517241
+      "1": 0.6512605042016807,
+      "2": 0.7478991596638656,
+      "3": 0.792016806722689,
+      "4": 0.8340336134453782,
+      "5": 0.8970588235294118,
+      "6": 0.9474789915966386,
+      "7": 0.9873949579831933
     },
     "aboveLevel": [
       "办公",
@@ -386,6 +405,7 @@
       "哦",
       "团队",
       "哇",
+      "以",
       "嫌",
       "跟不上",
       "节奏",
@@ -400,10 +420,11 @@
       "哎",
       "扯",
       "说实话",
+      "再说",
       "道歉",
       "算了",
       "摊"
     ],
-    "gradedAt": "2026-12-03T11:41:40.472Z"
+    "gradedAt": "2026-12-10T15:25:48.847Z"
   }
 }
