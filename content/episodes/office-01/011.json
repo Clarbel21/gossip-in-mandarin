@@ -92,6 +92,13 @@
       ]
     },
     {
+      "speaker": "zhoujie",
+      "text": "Kevin一来就播种布局，就等秋天收果子呢。",
+      "en": "Kevin started planting seeds and setting things up the day he arrived—he's just waiting for harvest season.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "诶诶诶，先别分析阿杰了！我跟你们说个事儿，你们别往外传啊——小美今早被丽丽叫进HR小会议室了。绝了，那门口还贴着招聘海报呢。",
       "en": "Hey hey, hold the Ajie analysis! Listen, don't go spreading this—Xiaomei got called into the HR meeting room this morning. Unreal—there's still a hiring poster on that door.",
@@ -124,8 +131,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "裁员这方案真要推行下来，总得有人背黑锅。实习生最好开口子。",
-      "en": "If the layoff plan actually goes through, someone has to take the fall. The intern's the easiest opening.",
+      "text": "裁员这方案真要推行下来，总得有人背黑锅。实习生一个人单打，最好开口子。",
+      "en": "If the layoff plan actually goes through, someone has to take the fall. The intern's fighting alone—she's the easiest opening.",
       "tone": "deadpan",
       "pauseAfterMs": 500,
       "targets": [
@@ -157,6 +164,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "ajie",
+      "text": "职场又不是赛场，还能提前内定名次？你品，你细品。",
+      "en": "The office isn't a racecourse—you can't lock in the rankings in advance. Chew on that.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "那阿杰你到底回不回offer？你现在说句话行不行？回还是不回？",
       "en": "So Ajie, are you taking the offer or not? Just say it, one word. Yes or no?",
@@ -182,6 +196,13 @@
       "targets": [
         "expr:shu-nuo-si-ren-nuo-huo"
       ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "再说了，那条路弯弯曲曲的，走到头指不定通到哪儿呢。",
+      "en": "Besides, that road twists and turns—who knows where it actually leads.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -354,7 +375,11 @@
       "支援",
       "特快",
       "监测",
-      "海报"
+      "海报",
+      "播种",
+      "赛场",
+      "单打",
+      "弯曲"
     ],
     "grammar": [
       "g6-faner",
@@ -364,16 +389,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9357277882797732,
-    "challengeShare": 0.1323251417769376,
+    "knownCoverage": 0.9309153713298791,
+    "challengeShare": 0.13989637305699482,
     "coverageByLevel": {
-      "1": 0.5916824196597353,
-      "2": 0.7126654064272212,
-      "3": 0.776937618147448,
-      "4": 0.831758034026465,
-      "5": 0.8790170132325141,
-      "6": 0.9357277882797732,
-      "7": 0.9754253308128544
+      "1": 0.5803108808290155,
+      "2": 0.7029360967184801,
+      "3": 0.768566493955095,
+      "4": 0.8238341968911918,
+      "5": 0.8704663212435233,
+      "6": 0.9309153713298791,
+      "7": 0.9740932642487047
     },
     "aboveLevel": [
       "一大早",
@@ -382,6 +407,7 @@
       "抠",
       "要命",
       "摊",
+      "布局",
       "灵",
       "邪",
       "裁员",
@@ -391,12 +417,15 @@
       "顶多",
       "以",
       "大局",
+      "名次",
       "活儿",
       "肩膀",
+      "曲",
+      "不定",
       "捏",
       "判决",
       "扭头"
     ],
-    "gradedAt": "2026-12-11T15:28:29.244Z"
+    "gradedAt": "2026-12-11T16:08:48.431Z"
   }
 }

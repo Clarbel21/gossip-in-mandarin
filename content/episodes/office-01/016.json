@@ -121,9 +121,16 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "xiaolin",
+      "text": "哎，说不定她姑姑跟王总是老同学呢，这关系不就来了嘛！",
+      "en": "Hey, maybe her aunt is an old classmate of the boss's — there's your connection right there!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
-      "text": "行了行了，我得给你们泼冷水——公司年年这么办，流程都一样，看个供应商而已，你们俩脑补太厉害了。",
-      "en": "Alright, I have to pour some cold water here — the company does this every year, same old routine. It's just checking out a vendor. You two are imagining way too much.",
+      "text": "行了行了，我得给你们泼冷水——公司年年这么办，流程都一样，机械得很，看个供应商而已，你们俩脑补太厉害了。",
+      "en": "Alright, I have to pour some cold water here — the company does this every year, same old routine, totally mechanical. It's just checking out a vendor. You two are imagining way too much.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -139,6 +146,13 @@
       "targets": [
         "expr:ni-hai-bie-shuo"
       ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，说不定公司要改成垂直管理，各部门以后直接向王总汇报。",
+      "en": "Listen to me — maybe the company's switching to vertical management, every department reporting straight to the boss.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -400,7 +414,10 @@
       "写字楼",
       "打官司",
       "高档",
-      "厂长"
+      "厂长",
+      "垂直",
+      "姑姑",
+      "机械"
     ],
     "grammar": [
       "g5-zhen-you-ni",
@@ -408,16 +425,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8895833333333333,
-    "challengeShare": 0.1125,
+    "knownCoverage": 0.8875968992248062,
+    "challengeShare": 0.11434108527131782,
     "coverageByLevel": {
-      "1": 0.5916666666666667,
-      "2": 0.7479166666666667,
-      "3": 0.8145833333333333,
-      "4": 0.8479166666666667,
-      "5": 0.8895833333333333,
-      "6": 0.9291666666666667,
-      "7": 0.9645833333333333
+      "1": 0.5813953488372093,
+      "2": 0.7422480620155039,
+      "3": 0.812015503875969,
+      "4": 0.8488372093023255,
+      "5": 0.8875968992248062,
+      "6": 0.9321705426356589,
+      "7": 0.9670542635658915
     },
     "aboveLevel": [
       "嘛",
@@ -432,9 +449,12 @@
       "销",
       "超",
       "高档",
+      "姑姑",
       "流程",
+      "机械",
       "而已",
       "往年",
+      "垂直",
       "视察",
       "绝",
       "好歹",
@@ -452,6 +472,6 @@
       "不知",
       "哎呀"
     ],
-    "gradedAt": "2026-12-11T15:52:32.937Z"
+    "gradedAt": "2026-12-11T16:09:45.041Z"
   }
 }

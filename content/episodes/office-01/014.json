@@ -127,15 +127,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我跟你说，我怀疑她是王总派来的卧底！说不定是从哪个办事处挖过来加盟的，专门盯着市场部的！",
-      "en": "I'm telling you, I bet she's a mole sent by the boss! Maybe poached from some branch office to join his side, specifically to watch the marketing department!",
+      "text": "我跟你说，我怀疑她是王总派来的卧底！说不定是从哪个城镇的办事处挖过来加盟的，专门盯着市场部的！",
+      "en": "I'm telling you, I bet she's a mole sent by the boss! Maybe poached from some branch office in some small town to join his side, specifically to watch the marketing department!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "别逗了。实习生哪有这待遇？",
-      "en": "Come on. When does an intern ever get that kind of treatment?",
+      "text": "别逗了。实习生哪有这待遇？她一个专科出身，能破格进来就顶天了。",
+      "en": "Come on. When does an intern ever get that kind of treatment? She only has an associate degree—getting in at all was already a stretch.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -213,8 +213,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "道理我懂，可我这好奇心它不听话啊。",
-      "en": "I get the logic, but my curiosity just won't listen.",
+      "text": "道理我懂，可我这好奇心它不听话啊，我得想办法把它转化成摸线索的动力。",
+      "en": "I get the logic, but my curiosity just won't listen—I've got to find a way to turn it into motivation for digging up clues.",
       "tone": "teasing",
       "pauseAfterMs": 0
     },
@@ -407,7 +407,10 @@
       "流感",
       "池子",
       "今日",
-      "歌词"
+      "歌词",
+      "转化",
+      "城镇",
+      "专科"
     ],
     "grammar": [
       "g5-zai-ye",
@@ -415,16 +418,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8851851851851852,
-    "challengeShare": 0.12222222222222222,
+    "knownCoverage": 0.8835978835978836,
+    "challengeShare": 0.12345679012345678,
     "coverageByLevel": {
-      "1": 0.5481481481481482,
-      "2": 0.7,
-      "3": 0.7555555555555555,
-      "4": 0.812962962962963,
-      "5": 0.8851851851851852,
-      "6": 0.924074074074074,
-      "7": 0.9666666666666667
+      "1": 0.5432098765432098,
+      "2": 0.6948853615520282,
+      "3": 0.7530864197530864,
+      "4": 0.8112874779541446,
+      "5": 0.8835978835978836,
+      "6": 0.9241622574955908,
+      "7": 0.9682539682539683
     },
     "aboveLevel": [
       "打断",
@@ -444,11 +447,15 @@
       "外头",
       "嘛",
       "卧",
+      "城镇",
       "办事处",
       "挖",
       "加盟",
       "盯",
       "逗",
+      "专科",
+      "出身",
+      "格",
       "流感",
       "权",
       "限",
@@ -467,6 +474,6 @@
       "一眼",
       "再说"
     ],
-    "gradedAt": "2026-12-11T15:28:50.330Z"
+    "gradedAt": "2026-12-11T16:09:17.550Z"
   }
 }

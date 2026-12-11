@@ -154,9 +154,16 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "ajie",
+      "text": "穿正式点儿？连内衣都得配套吗？行吧，那我明天去买套新的。",
+      "en": "Dress up? Does even the underwear have to match? Fine, I'll go buy a new set tomorrow.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
-      "text": "这几天高温三十九度，坐高铁跑客户，多吃力啊。跟名单有什么关系？",
-      "en": "It's thirty-nine degrees these days — running around visiting clients by train is rough. What does that have to do with the list?",
+      "text": "这几天高温三十九度，坐高铁跑客户，要是没票还得改坐客车，多吃力啊。跟名单有什么关系？",
+      "en": "It's thirty-nine degrees these days — running around visiting clients by train is rough, and if there are no tickets you end up on a coach. What does that have to do with the list?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -261,7 +268,7 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶等等——小美刚在门口探头，说王总明天要亲自来公司，直奔 Kevin 的办公室！这事儿，还真不好说啊，你们说呢？",
+      "text": "诶等等——小美刚在门口探头，说王总明天将要亲自来公司，直奔 Kevin 的办公室！这事儿，还真不好说啊，你们说呢？",
       "en": "Wait — Xiaomei just peeked in from the door: the boss is coming to the office in person tomorrow, straight to Kevin's office! Honestly, hard to say how this'll play out. What do you two think?",
       "tone": "invite",
       "pauseAfterMs": 800,
@@ -386,7 +393,10 @@
       "本土",
       "巩固",
       "学员",
-      "宴会"
+      "宴会",
+      "将要",
+      "内衣",
+      "客车"
     ],
     "grammar": [
       "g5-huoshi",
@@ -394,16 +404,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8894472361809045,
-    "challengeShare": 0.11725293132328309,
+    "knownCoverage": 0.8896,
+    "challengeShare": 0.1168,
     "coverageByLevel": {
-      "1": 0.6013400335008375,
-      "2": 0.7353433835845896,
-      "3": 0.8056951423785594,
-      "4": 0.8425460636515912,
-      "5": 0.8894472361809045,
-      "6": 0.931323283082077,
-      "7": 0.9681742043551089
+      "1": 0.6,
+      "2": 0.7344,
+      "3": 0.8064,
+      "4": 0.8416,
+      "5": 0.8896,
+      "6": 0.9328,
+      "7": 0.968
     },
     "aboveLevel": [
       "裁",
@@ -425,6 +435,8 @@
       "顺便",
       "巩固",
       "宴会",
+      "内衣",
+      "客车",
       "本土",
       "家电",
       "新人",
@@ -443,6 +455,6 @@
       "探",
       "直奔"
     ],
-    "gradedAt": "2026-12-11T15:28:57.039Z"
+    "gradedAt": "2026-12-11T16:09:30.749Z"
   }
 }

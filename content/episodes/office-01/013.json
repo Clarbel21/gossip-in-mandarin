@@ -131,8 +131,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶诶，周姐，你是不是跟王总有旧交情？是不是当年一起去灾区救灾……",
-      "en": "Hey hey, Zhou-jie, do you have history with the boss? Like, did you two go do disaster relief in the stricken area together back in the day...",
+      "text": "诶诶，周姐，你是不是跟王总有旧交情？是不是当年一起去灾区救灾、资助贫困学生……",
+      "en": "Hey hey, Zhou-jie, do you have history with the boss? Like, did you two go do disaster relief and help out poor students back in the day...",
       "tone": "excited",
       "pauseAfterMs": 200
     },
@@ -213,6 +213,13 @@
     },
     {
       "speaker": "xiaolin",
+      "text": "我跟你说，这周我的瓜简直大丰收了！",
+      "en": "I'm telling you, my gossip harvest this week has been amazing!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
       "text": "这个瓜我先订下了啊，不许退票！阿杰，你猜里面聊什么呢？",
       "en": "I'm calling dibs on this piece of gossip—no refunds! A-jie, guess what they're talking about in there?",
       "pauseAfterMs": 300
@@ -230,6 +237,13 @@
       "en": "I even ran into Xiao-mei last night at the gym club, jogging with Li-li in a matching tank top... what exactly is their relationship?",
       "tone": "curious",
       "pauseAfterMs": 0
+    },
+    {
+      "speaker": "ajie",
+      "text": "别吧，说不定人家下个月要去参展，丽丽就是给她简单培训培训。你品，你细品。",
+      "en": "Come on, maybe she's going to help exhibit at a trade fair next month and Li-li is just giving her a bit of training. Think about it. Really think.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
     }
   ],
   "targets": [
@@ -354,7 +368,10 @@
       "指数",
       "背心",
       "退票",
-      "出台"
+      "出台",
+      "丰收",
+      "贫困",
+      "参展"
     ],
     "grammar": [
       "g5-direction-time",
@@ -362,16 +379,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9009661835748792,
-    "challengeShare": 0.10144927536231885,
+    "knownCoverage": 0.9042316258351893,
+    "challengeShare": 0.09799554565701558,
     "coverageByLevel": {
-      "1": 0.5772946859903382,
-      "2": 0.7028985507246377,
-      "3": 0.7777777777777778,
-      "4": 0.8236714975845411,
-      "5": 0.9009661835748792,
-      "6": 0.927536231884058,
-      "7": 0.9710144927536232
+      "1": 0.5723830734966593,
+      "2": 0.6904231625835189,
+      "3": 0.7661469933184856,
+      "4": 0.8240534521158129,
+      "5": 0.9042316258351893,
+      "6": 0.933184855233853,
+      "7": 0.9732739420935412
     },
     "aboveLevel": [
       "裁员",
@@ -390,6 +407,7 @@
       "划算",
       "指向",
       "交情",
+      "贫困",
       "功",
       "八卦",
       "照常",
@@ -398,8 +416,9 @@
       "退票",
       "聊",
       "穿着",
-      "背心"
+      "背心",
+      "参展"
     ],
-    "gradedAt": "2026-12-11T15:28:43.220Z"
+    "gradedAt": "2026-12-11T16:09:09.582Z"
   }
 }
