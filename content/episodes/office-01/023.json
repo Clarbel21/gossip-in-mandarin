@@ -69,8 +69,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "这事儿没那么简单。她是自己辞的，走得如此体面。公司还特意给她台阶下，对外就说是转行。",
-      "en": "It's not that simple. She resigned herself, left this gracefully. The company even gave her a way to save face—officially she 'switched careers.'",
+      "text": "这事儿没那么简单。她是自己辞的，走得如此体面。公司还特意给她台阶下，保住原有的体面，对外就说是转行。",
+      "en": "It's not that simple. She resigned herself, left this gracefully. The company even gave her a way to save face, keeping up the original graceful exit—officially she 'switched careers.'",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -149,8 +149,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "你们俩再问，也没什么成效。听姐的，这潭水，别搅。",
-      "en": "You two can keep asking, but it won't get you anywhere. Listen to me—don't stir this muddy water.",
+      "text": "你们俩再问，也没什么成效。听姐的，这池子水，别搅。",
+      "en": "You two can keep asking, but it won't get you anywhere. Listen to me—don't stir this pond water.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -206,10 +206,17 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "后面还有一句，'让我们积极响应公司号召，拥抱变化'！拥抱什么变化啊？！",
-      "en": "There's more: 'Let's actively respond to the company's call and embrace change'! Embrace WHAT change?!",
+      "text": "后面还有一句，'让我们积极响应公司号召，拥抱变化，共同开创未来'！拥抱什么变化啊？！",
+      "en": "There's more: 'Let's actively respond to the company's call, embrace change, and jointly create the future'! Embrace WHAT change?!",
       "tone": "excited",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，'关爱员工'，大公司都这套话。先关心你一下，然后裁你。",
+      "en": "Sure, 'caring for employees'—big companies all talk like that. Care about you a little first, then cut you.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -347,21 +354,25 @@
       "成效",
       "或是",
       "叹气",
-      "走私"
+      "走私",
+      "池子",
+      "原有",
+      "关爱",
+      "开创"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.926829268292683,
-    "challengeShare": 0.08048780487804878,
+    "knownCoverage": 0.9243119266055045,
+    "challengeShare": 0.0871559633027523,
     "coverageByLevel": {
-      "1": 0.6121951219512195,
-      "2": 0.7560975609756098,
-      "3": 0.8219512195121951,
-      "4": 0.8536585365853658,
-      "5": 0.926829268292683,
-      "6": 0.9439024390243902,
-      "7": 0.9829268292682927
+      "1": 0.6055045871559633,
+      "2": 0.75,
+      "3": 0.8188073394495413,
+      "4": 0.8509174311926605,
+      "5": 0.9243119266055045,
+      "6": 0.944954128440367,
+      "7": 0.9862385321100917
     },
     "aboveLevel": [
       "而已",
@@ -385,8 +396,11 @@
       "裁员",
       "重组",
       "响应",
+      "开创",
+      "关爱",
+      "裁",
       "叹气"
     ],
-    "gradedAt": "2026-12-11T13:46:27.925Z"
+    "gradedAt": "2026-12-11T14:04:45.700Z"
   }
 }

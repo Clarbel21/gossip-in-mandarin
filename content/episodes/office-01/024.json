@@ -45,6 +45,13 @@
     },
     {
       "speaker": "ajie",
+      "text": "……你搁这儿跟我讲侦探题材呢？",
+      "en": "...Are you pitching me a detective story here?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "扔个打印件能说明什么？别脑补了，你把公司八卦当娱乐了是吧？说不定就是正常交接，你的消息向来不太靠谱。",
       "en": "What does a tossed printout prove? Stop imagining things—you treat office gossip as entertainment, huh? Could just be a normal handover. Your intel is usually unreliable anyway.",
       "tone": "deadpan",
@@ -183,6 +190,13 @@
       ]
     },
     {
+      "speaker": "xiaolin",
+      "text": "啧，这激情，藏得可真够深的啊，平时半点都看不出来。",
+      "en": "Wow, hiding that passion deep, huh? You never show a hint of it normally.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
       "text": "我对八卦不感兴趣，对自己的出路感兴趣。这不一样。",
       "en": "I'm not interested in gossip. I'm interested in my own options. Different thing.",
@@ -314,25 +328,29 @@
       "资产",
       "环节",
       "返回",
-      "娱乐"
+      "娱乐",
+      "题材",
+      "激情"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9136546184738956,
-    "challengeShare": 0.09236947791164658,
+    "knownCoverage": 0.9085714285714286,
+    "challengeShare": 0.09714285714285714,
     "coverageByLevel": {
-      "1": 0.608433734939759,
-      "2": 0.7630522088353414,
-      "3": 0.821285140562249,
-      "4": 0.8755020080321285,
-      "5": 0.9136546184738956,
-      "6": 0.9417670682730924,
-      "7": 0.9839357429718876
+      "1": 0.6038095238095238,
+      "2": 0.76,
+      "3": 0.8171428571428572,
+      "4": 0.8685714285714285,
+      "5": 0.9085714285714286,
+      "6": 0.939047619047619,
+      "7": 0.9828571428571429
     },
     "aboveLevel": [
       "路过",
       "桶",
+      "搁",
+      "侦探",
       "八卦",
       "娱乐",
       "交接",
@@ -351,6 +369,8 @@
       "狠",
       "作",
       "样",
+      "激情",
+      "藏",
       "出路",
       "盯",
       "动静",
@@ -359,6 +379,6 @@
       "趟",
       "不准"
     ],
-    "gradedAt": "2026-12-11T13:46:27.929Z"
+    "gradedAt": "2026-12-11T14:04:54.943Z"
   }
 }
