@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "都别吵了，猫眼——紫色外套，头发梳得整整齐齐，手里还拎着两盒茶叶。",
-      "en": "Everyone quiet. Through the peephole: purple coat, hair neatly combed, holding two boxes of tea.",
+      "text": "都别吵了，猫眼——紫色外套，头发梳得整整齐齐，手里还拎着两盒本地茶叶。",
+      "en": "Everyone quiet. Through the peephole: purple coat, hair neatly combed, holding two boxes of local tea.",
       "tone": "hook",
       "pauseAfterMs": 600
     },
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "等等，开都开了。她一进门就弟弟妹妹叫得可亲了，这转变也太快了吧？",
-      "en": "Wait, door's open. The second she came in she was calling us little brother and little sister — that's quite a turnaround?",
+      "text": "等等，开都开了。她一身白领打扮，一进门就弟弟妹妹叫得可亲了，这转变也太快了吧？",
+      "en": "Wait, door's open. Dressed all white-collar like that, yet the second she came in she was calling us little brother and little sister — that's quite a turnaround?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -183,8 +183,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "答应也好，拒绝也好，都别走极端嘛，先别把话说死，人跟人总得互相尊重，得给台阶，不然以后抬头不见低头见的。",
-      "en": "Whether we agree or refuse, let's not go to extremes or slam the door — people need to respect each other, so give her a way out; we still have to see each other around.",
+      "text": "答应也好，拒绝也好，都别走极端嘛，先别把话说死，人跟人总得互相尊重，得给台阶，不然以后抬头不见低头见的。先让猫远离她这种人再说嘛。",
+      "en": "Whether we agree or refuse, let's not go to extremes or slam the door — people need to respect each other, so give her a way out; we still have to see each other around. For now, at least keep the cat away from someone like her.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -360,7 +360,10 @@
       "只不过",
       "主观",
       "用得着",
-      "极端"
+      "极端",
+      "本地",
+      "白领",
+      "远离"
     ],
     "grammar": [
       "g5-shenglue",
@@ -369,22 +372,24 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9085487077534792,
-    "challengeShare": 0.09741550695825049,
+    "knownCoverage": 0.9013539651837524,
+    "challengeShare": 0.10444874274661509,
     "coverageByLevel": {
-      "1": 0.5745526838966203,
-      "2": 0.7455268389662028,
-      "3": 0.8071570576540755,
-      "4": 0.8449304174950298,
-      "5": 0.9085487077534792,
-      "6": 0.9403578528827038,
-      "7": 0.9840954274353877
+      "1": 0.5667311411992263,
+      "2": 0.7369439071566731,
+      "3": 0.7988394584139265,
+      "4": 0.8355899419729207,
+      "5": 0.9013539651837524,
+      "6": 0.941972920696325,
+      "7": 0.9845261121856866
     },
     "aboveLevel": [
       "梳",
       "拎",
+      "本地",
       "亲戚",
       "要不",
+      "白领",
       "夸",
       "塞",
       "好客",
@@ -409,11 +414,13 @@
       "嘛",
       "不见",
       "低头",
+      "远离",
+      "再说",
       "光彩",
       "算了",
       "开口",
       "便"
     ],
-    "gradedAt": "2026-12-11T14:31:00.765Z"
+    "gradedAt": "2026-12-11T14:39:31.186Z"
   }
 }

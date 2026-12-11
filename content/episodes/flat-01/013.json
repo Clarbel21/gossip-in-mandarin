@@ -124,22 +124,22 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "张叔没正面回答，一问到房子他就不言语了，跟没听见似的，赶紧转换话题……我看着都替他难受。",
-      "en": "Uncle Zhang dodged it. The moment we mentioned the flat he just went quiet, acted like he didn't hear, and changed the subject... I felt bad for him.",
+      "text": "张叔没正面回答，一问到房子他就不言语了，跟没听见似的，赶紧转换话题……这事儿在他心里留下的阴影不轻啊，我看着都替他难受。",
+      "en": "Uncle Zhang dodged it. The moment we mentioned the flat he just went quiet, acted like he didn't hear, and changed the subject... This really left a shadow on him — I felt bad just watching.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
-      "text": "卖房这么大的事，居然一直瞒着咱们？中介老带人看房，看来真不是空穴来风！",
-      "en": "Something as big as selling the house — they kept it from us this whole time? The agent constantly showing people around — so that wasn't just rumor!",
+      "text": "卖房这么大的事，居然一直瞒着咱们？中介老带人看房，看来真不是空穴来风！这对咱们冲击可不小。",
+      "en": "Something as big as selling the house — they kept it from us this whole time? The agent constantly showing people around — so that wasn't just rumor! This hits us pretty hard.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaozhou",
-      "text": "张叔叹了口气，说房价涨成这样，咱们的工资都赶不上，刘阿姨也是没办法……",
-      "en": "Uncle Zhang sighed — housing prices had climbed so fast our salaries could never keep up; Auntie Liu didn't really have a choice...",
+      "text": "张叔叹了口气，说房价涨成这样，再加上别的因素，咱们的工资都赶不上，刘阿姨也是没办法……",
+      "en": "Uncle Zhang sighed — housing prices had climbed so fast, plus other factors, our salaries could never keep up; Auntie Liu didn't really have a choice...",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -365,7 +365,10 @@
       "工艺品",
       "觉悟",
       "赶不上",
-      "言语"
+      "言语",
+      "阴影",
+      "冲击",
+      "因素"
     ],
     "grammar": [
       "g5-suizhe",
@@ -373,16 +376,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9038461538461539,
-    "challengeShare": 0.09615384615384616,
+    "knownCoverage": 0.9005524861878453,
+    "challengeShare": 0.09944751381215469,
     "coverageByLevel": {
-      "1": 0.5788461538461539,
-      "2": 0.7365384615384616,
-      "3": 0.8076923076923077,
-      "4": 0.8538461538461538,
-      "5": 0.9038461538461539,
-      "6": 0.9230769230769231,
-      "7": 0.9557692307692308
+      "1": 0.576427255985267,
+      "2": 0.7366482504604052,
+      "3": 0.8047882136279927,
+      "4": 0.848987108655617,
+      "5": 0.9005524861878453,
+      "6": 0.9244935543278084,
+      "7": 0.9558011049723757
     },
     "aboveLevel": [
       "磨",
@@ -393,9 +396,12 @@
       "藏",
       "趴",
       "正面",
+      "阴影",
       "瞒",
+      "冲击",
       "口气",
       "房价",
+      "因素",
       "赶不上",
       "蒙",
       "乖",
@@ -409,6 +415,6 @@
       "心事",
       "审"
     ],
-    "gradedAt": "2026-12-11T14:26:51.927Z"
+    "gradedAt": "2026-12-11T14:38:53.517Z"
   }
 }

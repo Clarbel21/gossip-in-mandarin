@@ -133,8 +133,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "他刚才小声说了……不是为猫。那是为了什么啊？该不会是遇上什么麻烦了吧？",
-      "en": "He just said quietly... it is not about the cat. Then what is it? He is not in some kind of trouble, is he?",
+      "text": "他刚才小声说了……不是为猫。那是为了什么啊？他好不容易才搬来，该不会是遇上什么麻烦了吧？",
+      "en": "He just said quietly... it's not about the cat. Then what is it? He worked so hard to move in here—he's not in some kind of trouble, is he?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -174,6 +174,13 @@
     },
     {
       "speaker": "aqing",
+      "text": "你们懂的，中介报的价也就是中等水平哈，他还想往下压，我就随口一说嘛。",
+      "en": "You know, the agent's quote is only middling anyway, and he still wants to push it lower—just saying.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
       "text": "要真挂出去卖，咱们现有这租约想续都没戏了哈。我就随口一说。",
       "en": "If it really goes on the market, with our current lease we can kiss renewal goodbye. Just saying.",
       "tone": "thoughtful",
@@ -202,6 +209,13 @@
       "en": "Do a quick search and you'll see: noise complaints, cat photos—all assessment material for our landlady.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "把这些拼起来，刘阿姨那边就多了一份全新的'证据'……可能是我想多了。",
+      "en": "Put it all together, and our landlady has a whole new set of 'evidence'... maybe I'm overthinking.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -254,8 +268,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "这……这算威胁吧？咱们……咱们明天还去喝茶吗？",
-      "en": "This... this counts as a threat, right? Do we... do we still go for tea tomorrow?",
+      "text": "这……这算威胁吧？这不是侵犯隐私嘛……咱们……咱们明天还去喝茶吗？",
+      "en": "This... this counts as a threat, right? Isn't this an invasion of privacy...? Do we... do we still go for tea tomorrow?",
       "tone": "curious",
       "pauseAfterMs": 0
     }
@@ -384,7 +398,11 @@
       "关怀",
       "赶忙",
       "案例",
-      "拿走"
+      "拿走",
+      "全新",
+      "好不容易",
+      "中等",
+      "隐私"
     ],
     "grammar": [
       "g5-mei-a-mei-b",
@@ -394,16 +412,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8918406072106262,
-    "challengeShare": 0.10815939278937381,
+    "knownCoverage": 0.8900343642611683,
+    "challengeShare": 0.10996563573883161,
     "coverageByLevel": {
-      "1": 0.5768500948766604,
-      "2": 0.7305502846299811,
-      "3": 0.7893738140417458,
-      "4": 0.8273244781783681,
-      "5": 0.8918406072106262,
-      "6": 0.9259962049335864,
-      "7": 0.9601518026565465
+      "1": 0.5756013745704467,
+      "2": 0.7250859106529209,
+      "3": 0.7903780068728522,
+      "4": 0.8264604810996563,
+      "5": 0.8900343642611683,
+      "6": 0.9329896907216495,
+      "7": 0.9639175257731959
     },
     "aboveLevel": [
       "要不",
@@ -417,16 +435,19 @@
       "案例",
       "折腾",
       "瞎",
+      "好不容易",
       "遇上",
       "赚",
       "房价",
       "第一手",
       "捡",
       "拿走",
+      "中等",
       "续",
       "有关",
       "再说",
       "噪音",
+      "全新",
       "温馨",
       "天使",
       "别看",
@@ -435,8 +456,10 @@
       "僵",
       "惯",
       "白白",
-      "威胁"
+      "威胁",
+      "侵犯",
+      "隐私"
     ],
-    "gradedAt": "2026-12-11T14:31:00.760Z"
+    "gradedAt": "2026-12-11T14:39:07.632Z"
   }
 }

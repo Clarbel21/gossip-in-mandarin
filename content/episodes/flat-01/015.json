@@ -45,8 +45,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……我手都凉了。明天要是不去喝茶，猫的事是不是就真闹大了？",
-      "en": "Um... my hands are freezing. If we skip the tea tomorrow, does the cat thing actually blow up?",
+      "text": "那个……我手都凉了，听完那语音我不禁打了个哆嗦。明天要是不去喝茶，猫的事是不是就真闹大了？",
+      "en": "Um... my hands are freezing — that voice message made me shiver the moment I heard it. If we skip the tea tomorrow, does the cat thing actually blow up?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -76,8 +76,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那那个“东西”……该不会跟我们有关吧？",
-      "en": "So that “something”... it wouldn't have anything to do with us, would it?",
+      "text": "那那个“东西”……该不会跟咱们这几个外来租客有关吧？",
+      "en": "So that “something”... it wouldn't have anything to do with us outsider tenants, would it?",
       "tone": "curious",
       "pauseAfterMs": 200
     },
@@ -107,8 +107,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "不幸中的万幸，这事儿还没真落到咱们头上。",
-      "en": "The silver lining: this thing hasn't actually landed on our heads yet.",
+      "text": "不幸中的万幸，这事儿还没真落到咱们头上。真掉下来，咱俩就成受灾户了。",
+      "en": "The silver lining: this thing hasn't actually landed on our heads yet. If it did, we'd be the disaster victims here.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -131,6 +131,13 @@
       "targets": [
         "expr:bu-zhi-yu"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "不至于？他天天早上在楼下放戏曲，那个精神头儿，比你我都足。",
+      "en": "Not that serious? He blasts Chinese opera downstairs every morning — that man's got more energy than either of us.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
@@ -350,7 +357,11 @@
       "不顾",
       "组织",
       "当作",
-      "咨询"
+      "咨询",
+      "受灾",
+      "戏曲",
+      "外来",
+      "不禁"
     ],
     "grammar": [
       "g5-na-lai-shuo",
@@ -358,31 +369,36 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8944444444444445,
-    "challengeShare": 0.12222222222222222,
+    "knownCoverage": 0.8904109589041096,
+    "challengeShare": 0.125,
     "coverageByLevel": {
-      "1": 0.6203703703703703,
-      "2": 0.7222222222222222,
-      "3": 0.8,
-      "4": 0.8425925925925926,
-      "5": 0.8944444444444445,
-      "6": 0.924074074074074,
-      "7": 0.9648148148148148
+      "1": 0.6147260273972602,
+      "2": 0.7208904109589042,
+      "3": 0.7962328767123288,
+      "4": 0.8407534246575342,
+      "5": 0.8904109589041096,
+      "6": 0.9246575342465754,
+      "7": 0.964041095890411
     },
     "aboveLevel": [
       "嗓子",
       "本身",
       "吓唬",
       "惯",
+      "不禁",
+      "哆嗦",
       "嘛",
       "琢磨",
       "来往",
+      "外来",
       "有关",
       "另",
       "说白了",
       "当作",
       "捏",
       "筹码",
+      "戏曲",
+      "足",
       "当面",
       "哎",
       "撕",
@@ -399,6 +415,6 @@
       "落地",
       "门铃"
     ],
-    "gradedAt": "2026-12-11T14:26:51.937Z"
+    "gradedAt": "2026-12-11T14:39:19.709Z"
   }
 }

@@ -59,16 +59,23 @@
     },
     {
       "speaker": "aqing",
-      "text": "她一直在夸这房子户型一流、装修精美，还说他们全家正琢磨着在深圳买房呢。",
-      "en": "She keeps praising this apartment's top-notch layout and beautiful finishing, saying their whole family is thinking about buying a place in Shenzhen.",
+      "text": "她一直在夸这房子户型一流、装修精美，连小区的园林都夸了一遍，还说他们全家正琢磨着在深圳买房呢。",
+      "en": "She keeps praising this apartment's top-notch layout and beautiful finishing, even complimenting the community landscaping, saying their whole family is thinking about buying a place in Shenzhen.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
-      "text": "我说真的，她连客厅的宽度都拿手量了一遍，估摸着算多少平方米，跟验收似的。",
-      "en": "I'm telling you, she even measured the living room's width with her hands, estimating the square meters, like she was inspecting it.",
+      "text": "我说真的，她连客厅和写字台的宽度都拿手量了一遍，估摸着算多少平方米，跟验收似的。",
+      "en": "I'm telling you, she even measured the width of the living room and the writing desk with her hands, estimating the square meters, like she was inspecting it.",
       "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "对对，她连楼下有没有电动车充电位都问到了，我看是想拎包入住的那种。",
+      "en": "Right, she even asked if there's a spot downstairs to charge an e-bike—I think she's the move-right-in type.",
+      "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
@@ -382,7 +389,10 @@
       "盼望",
       "平方米",
       "精美",
-      "内外"
+      "内外",
+      "园林",
+      "电动",
+      "写字台"
     ],
     "grammar": [
       "g5-fuzhi",
@@ -390,16 +400,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.883399209486166,
-    "challengeShare": 0.1225296442687747,
+    "knownCoverage": 0.8798521256931608,
+    "challengeShare": 0.1256931608133087,
     "coverageByLevel": {
-      "1": 0.5869565217391305,
-      "2": 0.717391304347826,
-      "3": 0.7865612648221344,
-      "4": 0.8300395256916996,
-      "5": 0.883399209486166,
-      "6": 0.9031620553359684,
-      "7": 0.9545454545454546
+      "1": 0.5878003696857671,
+      "2": 0.7134935304990758,
+      "3": 0.7837338262476895,
+      "4": 0.8280961182994455,
+      "5": 0.8798521256931608,
+      "6": 0.9038817005545287,
+      "7": 0.9574861367837338
     },
     "aboveLevel": [
       "打喷嚏",
@@ -409,11 +419,16 @@
       "直奔",
       "夸",
       "精美",
+      "小区",
       "琢磨",
       "说真的",
+      "写字台",
       "拿手",
       "平方米",
       "验收",
+      "有没有",
+      "拎",
+      "入",
       "一个劲儿",
       "入学",
       "嘛",
@@ -434,6 +449,6 @@
       "撕",
       "质问"
     ],
-    "gradedAt": "2026-12-11T14:26:51.950Z"
+    "gradedAt": "2026-12-11T14:39:46.273Z"
   }
 }
