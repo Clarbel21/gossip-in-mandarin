@@ -60,8 +60,8 @@
     {
       "speaker": "ajie",
       "tone": "teasing",
-      "text": "可不是嘛，一句话夹三个英文：\"我们先align一下，把这个case push一下。\"这就是外企特有的说话方式。",
-      "en": "Right? Three English words in every sentence: \"Let's align first and push this case.\" That's just how people talk in foreign companies — it's their special way of speaking.",
+      "text": "可不是嘛，一句话夹三个英文：\"我们先align一下，把这个case push一下。\"搞得跟学者似的，这就是外企特有的说话方式。",
+      "en": "Right? Three English words in every sentence: \"Let's align first and push this case.\" He acts like some kind of scholar — that's just how people talk in foreign companies.",
       "pauseAfterMs": 300
     },
     {
@@ -98,8 +98,8 @@
     {
       "speaker": "ajie",
       "tone": "curious",
-      "text": "一个小时？聊什么能聊这么久？",
-      "en": "An hour? What could they talk about for that long?",
+      "text": "一个小时？聊什么能聊这么久？该不会是在给他做口试吧？",
+      "en": "An hour? What could they talk about for that long? Don't tell me she's giving him some kind of oral test?",
       "pauseAfterMs": 200
     },
     {
@@ -112,8 +112,8 @@
     {
       "speaker": "xiaolin",
       "tone": "confiding",
-      "text": "你琢磨琢磨，新领导第一天，不先认识大家，倒先找HR关起门来谈……说不定是要裁员。",
-      "en": "Think about it — new boss, first day, and instead of meeting everyone he shuts himself in with HR... Maybe there are going to be layoffs.",
+      "text": "为此我今天中午还特意去打听了一圈。你琢磨琢磨，新领导第一天，不先认识大家，倒先找HR关起门来谈……说不定是要裁员。",
+      "en": "In fact, I went around asking about it at lunch today. Think about it — new boss, first day, and instead of meeting everyone he shuts himself in with HR... Maybe there are going to be layoffs.",
       "pauseAfterMs": 500,
       "targets": [
         "expr:shuo-bu-ding"
@@ -270,16 +270,16 @@
     "disclaimer": "虚构故事仅供语言学习使用。"
   },
   "grading": {
-    "knownCoverage": 0.8994708994708994,
-    "challengeShare": 0.10052910052910052,
+    "knownCoverage": 0.8985148514851485,
+    "challengeShare": 0.10148514851485149,
     "coverageByLevel": {
-      "1": 0.6296296296296297,
-      "2": 0.7513227513227513,
-      "3": 0.8253968253968254,
-      "4": 0.8465608465608465,
-      "5": 0.8994708994708994,
-      "6": 0.9497354497354498,
-      "7": 0.9867724867724867
+      "1": 0.6287128712871287,
+      "2": 0.7475247524752475,
+      "3": 0.8193069306930693,
+      "4": 0.844059405940594,
+      "5": 0.8985148514851485,
+      "6": 0.9529702970297029,
+      "7": 0.9876237623762376
     },
     "aboveLevel": [
       "总监",
@@ -294,9 +294,12 @@
       "足",
       "往来",
       "聊",
+      "口试",
       "保健",
       "养生",
       "有事",
+      "为此",
+      "特意",
       "琢磨",
       "裁员",
       "赶上",
@@ -307,7 +310,7 @@
       "拜托",
       "崇拜"
     ],
-    "gradedAt": "2026-12-11T14:46:56.030Z"
+    "gradedAt": "2026-12-11T15:26:36.713Z"
   },
   "focus": {
     "words": [
@@ -317,7 +320,10 @@
       "赶上",
       "研发",
       "保健",
-      "崇拜"
+      "崇拜",
+      "学者",
+      "口试",
+      "为此"
     ],
     "grammar": []
   }

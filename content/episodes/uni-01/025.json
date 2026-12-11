@@ -82,6 +82,13 @@
       ]
     },
     {
+      "speaker": "tingting",
+      "text": "你多问一句他都掐着说，跟过安检似的，一句一句盘。",
+      "en": "Every question you ask, he screens it like security check — going over it bit by bit.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "然后他说想让我配合统一口径，把这事儿压下去，绝大多数同学根本不会注意。",
       "en": "Then he said he wants me to go along with a unified story and bury it — the vast majority of students would never even notice.",
@@ -130,6 +137,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "akai",
+      "text": "行啊婷婷，人间清醒。",
+      "en": "Nice one, Tingting — clearest head in the room.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "这事儿怎么听怎么悬乎，我怕班长这位置最后变成我背黑锅。",
       "en": "The whole thing feels off to me — I'm afraid the class president role ends up being me taking the blame.",
@@ -172,8 +186,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "那你也得先问问他本人愿不愿意啊，别一上来就攻击人家，他自己都没吭声。",
-      "en": "Then you should at least ask Da Liu himself first — don't come in swinging at him. He hasn't said a word.",
+      "text": "那你也得敢于问问他本人愿不愿意啊，别一上来就攻击人家，他自己都没吭声。",
+      "en": "Then you should have the guts to ask Da Liu himself first — don't come in swinging at him. He hasn't said a word.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -238,6 +252,13 @@
       "targets": [
         "expr:bu-kao-pu"
       ]
+    },
+    {
+      "speaker": "akai",
+      "text": "还真拿自己当首脑了，一个宿舍的事儿整得跟开峰会似的。",
+      "en": "He really thinks he's some head of state — a dorm matter handled like a summit.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -385,7 +406,11 @@
       "防守",
       "攻击",
       "残酷",
-      "富有"
+      "富有",
+      "人间",
+      "首脑",
+      "安检",
+      "敢于"
     ],
     "grammar": [
       "g6-chu",
@@ -393,20 +418,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9304347826086956,
-    "challengeShare": 0.14211438474870017,
+    "knownCoverage": 0.9319286871961102,
+    "challengeShare": 0.1421647819063005,
     "coverageByLevel": {
-      "1": 0.5739130434782609,
-      "2": 0.7217391304347827,
-      "3": 0.8104347826086956,
-      "4": 0.8434782608695652,
-      "5": 0.871304347826087,
-      "6": 0.9304347826086956,
-      "7": 0.9721739130434782
+      "1": 0.5705024311183144,
+      "2": 0.7196110210696921,
+      "3": 0.8038897893030794,
+      "4": 0.8411669367909238,
+      "5": 0.8703403565640194,
+      "6": 0.9319286871961102,
+      "7": 0.9724473257698542
     },
     "aboveLevel": [
       "瓜子",
       "正经",
+      "掐",
       "大局",
       "实话",
       "追问",
@@ -422,6 +448,6 @@
       "呵",
       "捅"
     ],
-    "gradedAt": "2026-12-11T15:12:54.821Z"
+    "gradedAt": "2026-12-11T15:26:23.838Z"
   }
 }

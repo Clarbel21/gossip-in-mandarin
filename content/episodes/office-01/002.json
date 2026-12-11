@@ -52,8 +52,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "哈哈哈，一听就是AI输出的！全会议室都在憋笑，我差点憋不住。",
-      "en": "Hahaha, that's straight-up AI output! The whole room was trying not to laugh. I almost lost it.",
+      "text": "哈哈哈，一听就是AI输出的！现在这些AI厂商就爱整这种空话。全会议室都在憋笑，我差点憋不住。",
+      "en": "Hahaha, that's straight-up AI output! These AI companies just love churning out this kind of empty talk. The whole room was trying not to laugh. I almost lost it.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -79,8 +79,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "这到底是夸还是损？你品，你细品。",
-      "en": "Was that a compliment or a dig? Think about it. Really think about it.",
+      "text": "这到底是夸还是损？那周报的定位就是“废话文学”啊。你品，你细品。",
+      "en": "Was that a compliment or a dig? That report is pure “fluff literature” by design. Think about it. Really think about it.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -147,8 +147,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "我写周报从来只有三句话：\"做了。在做。还没做。\"",
-      "en": "My weekly reports are always three lines: 'Done. Doing. Not done.'",
+      "text": "我写周报从来只有三句话：“做了。在做。还没做。”这才叫精品呢。",
+      "en": "My weekly reports are always three lines: 'Done. Doing. Not done.' Now that's a premium product.",
       "tone": "deadpan",
       "pauseAfterMs": 500
     },
@@ -301,40 +301,47 @@
       "考题",
       "波动",
       "片刻",
-      "能否"
+      "能否",
+      "厂商",
+      "定位",
+      "精品"
     ],
     "grammar": [
       "g6-wei-er"
     ]
   },
   "grading": {
-    "knownCoverage": 0.936231884057971,
-    "challengeShare": 0.06376811594202898,
+    "knownCoverage": 0.9295392953929539,
+    "challengeShare": 0.07046070460704607,
     "coverageByLevel": {
-      "1": 0.5942028985507246,
-      "2": 0.7565217391304347,
-      "3": 0.863768115942029,
-      "4": 0.881159420289855,
-      "5": 0.936231884057971,
-      "6": 0.9565217391304348,
-      "7": 0.9768115942028985
+      "1": 0.5853658536585366,
+      "2": 0.7452574525745257,
+      "3": 0.8617886178861789,
+      "4": 0.8780487804878049,
+      "5": 0.9295392953929539,
+      "6": 0.9566395663956639,
+      "7": 0.978319783197832
     },
     "aboveLevel": [
       "以",
+      "厂商",
       "憋",
       "能否",
       "夸",
       "损",
+      "定位",
+      "废话",
       "片刻",
       "用心",
       "嘛",
       "口气",
+      "精品",
       "说真的",
       "情绪",
       "波动",
       "当众",
       "考题"
     ],
-    "gradedAt": "2026-12-11T14:47:05.593Z"
+    "gradedAt": "2026-12-11T15:26:47.264Z"
   }
 }

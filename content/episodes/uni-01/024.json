@@ -87,15 +87,15 @@
     },
     {
       "speaker": "akai",
-      "text": "也可能主席想让你帮忙查评选记录呢，走个后门，小事儿。",
-      "en": "Or maybe he wants you to sneak him the evaluation records. A little backdoor thing, no big deal.",
+      "text": "也可能主席想让你帮忙查评选记录呢，走个后门，你就当奉献一下，小事儿。",
+      "en": "Or maybe he wants you to sneak him the evaluation records. Just think of it as a little act of service — a backdoor thing, no big deal.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
-      "text": "我警告你啊阿凯，不能这么说。主席没准只是想核实情况，你别把人想得那么小心眼儿。",
-      "en": "I'm warning you, Akai — you can't put it that way. He might just want to verify things; don't assume he's that petty.",
+      "text": "我警告你啊阿凯，不能这么说。主席没准只是想核实情况，真要查也得按法规来，你别把人想得那么小心眼儿。",
+      "en": "I'm warning you, Akai — you can't put it that way. He might just want to verify things, and even an investigation has to follow the regulations. Don't assume he's that petty.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -139,8 +139,8 @@
     },
     {
       "speaker": "akai",
-      "text": "他说小店注册成了一家贸易公司，在平台上天天往外卖补贴价的货，其它摊主举报的。由此看来，也可能跟外卖补贴查到一块儿去了。",
-      "en": "He says the shop registered as a trading company and sells stuff at subsidized prices on the platform every day — other vendors reported it. From that, maybe it's tied to the delivery-subsidy investigation too.",
+      "text": "他说小店注册成了一家贸易公司，在平台上天天往外卖补贴价的货，其它摊主都举报到工商那儿了。由此看来，也可能跟外卖补贴查到一块儿去了。",
+      "en": "He says the shop registered as a trading company and sells stuff at subsidized prices on the platform every day — other vendors reported it to the commerce bureau. From that, maybe it's tied to the delivery-subsidy investigation too.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -377,21 +377,24 @@
       "光辉",
       "争夺",
       "馒头",
-      "平台"
+      "平台",
+      "法规",
+      "奉献",
+      "工商"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.893687707641196,
-    "challengeShare": 0.11960132890365449,
+    "knownCoverage": 0.8951612903225806,
+    "challengeShare": 0.11774193548387096,
     "coverageByLevel": {
-      "1": 0.5681063122923588,
-      "2": 0.7093023255813954,
-      "3": 0.7940199335548173,
-      "4": 0.8471760797342193,
-      "5": 0.893687707641196,
-      "6": 0.9318936877076412,
-      "7": 0.96843853820598
+      "1": 0.567741935483871,
+      "2": 0.7112903225806452,
+      "3": 0.7967741935483871,
+      "4": 0.8483870967741935,
+      "5": 0.8951612903225806,
+      "6": 0.9354838709677419,
+      "7": 0.9693548387096774
     },
     "aboveLevel": [
       "磨",
@@ -408,6 +411,7 @@
       "当着",
       "盯",
       "评选",
+      "奉献",
       "核实",
       "趟",
       "预料",
@@ -419,7 +423,7 @@
       "平台",
       "摊",
       "主",
-      "举报",
+      "工商",
       "由此看来",
       "当成",
       "反抗",
@@ -437,6 +441,6 @@
       "玩意儿",
       "开口"
     ],
-    "gradedAt": "2026-12-11T15:12:54.813Z"
+    "gradedAt": "2026-12-11T15:26:10.187Z"
   }
 }
