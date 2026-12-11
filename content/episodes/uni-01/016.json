@@ -117,6 +117,13 @@
     },
     {
       "speaker": "tingting",
+      "text": "先别急，人家说不定是真心想协助咱们把这事儿弄清楚，别一上来就给人定罪。",
+      "en": "Hold on — maybe she genuinely wants to help us get to the bottom of this. Don't convict her before she even speaks.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
       "text": "讲道理啊，人家特意约你们当面聊，说不定就是想开门见山把话说清楚。",
       "en": "Let's be reasonable — she specifically asked to meet in person. Maybe she just wants to lay it all out directly.",
       "tone": "confiding",
@@ -209,6 +216,13 @@
       "pauseAfterMs": 600
     },
     {
+      "speaker": "laowang",
+      "text": "我去，这阵仗，都什么时期了还搞得这么神秘？",
+      "en": "Whoa, look at this setup — what era are we in, that she has to be this mysterious?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "akai",
       "text": "这打扮，不知道的还以为哪个歌星要出场呢，还抱着个盒子当道具。",
       "en": "Dressed like that, you'd think some pop star was about to take the stage — with a box as a prop, no less.",
@@ -217,8 +231,8 @@
     },
     {
       "speaker": "akai",
-      "text": "她拿个盒子干嘛啊？这里头有什么名堂？",
-      "en": "Why's she carrying a box? What's she up to?",
+      "text": "她拿个盒子干嘛啊？这里头有什么名堂？该不会是帮宿管阿姨捎的洗衣粉吧？",
+      "en": "Why's she carrying a box? What's she up to? Don't tell me she's delivering laundry detergent for the dorm auntie.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -347,7 +361,10 @@
       "歌星",
       "近视",
       "望见",
-      "选举"
+      "选举",
+      "协助",
+      "时期",
+      "洗衣粉"
     ],
     "grammar": [
       "g5-yiju",
@@ -355,16 +372,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.897025171624714,
-    "challengeShare": 0.10755148741418764,
+    "knownCoverage": 0.8891170431211499,
+    "challengeShare": 0.11498973305954825,
     "coverageByLevel": {
-      "1": 0.6086956521739131,
-      "2": 0.7459954233409611,
-      "3": 0.8077803203661327,
-      "4": 0.8421052631578947,
-      "5": 0.897025171624714,
-      "6": 0.9405034324942791,
-      "7": 0.9702517162471396
+      "1": 0.5954825462012321,
+      "2": 0.7330595482546202,
+      "3": 0.7946611909650924,
+      "4": 0.837782340862423,
+      "5": 0.8891170431211499,
+      "6": 0.9363449691991786,
+      "7": 0.9671457905544147
     },
     "aboveLevel": [
       "嘛",
@@ -382,6 +399,9 @@
       "近视",
       "清",
       "哪知道",
+      "真心",
+      "协助",
+      "罪",
       "特意",
       "当面",
       "圈子",
@@ -390,12 +410,15 @@
       "思路",
       "啦",
       "开口",
+      "时期",
       "不知",
       "歌星",
       "出场",
       "道具",
-      "堂"
+      "堂",
+      "捎",
+      "洗衣粉"
     ],
-    "gradedAt": "2026-12-11T14:26:52.082Z"
+    "gradedAt": "2026-12-11T14:44:38.336Z"
   }
 }

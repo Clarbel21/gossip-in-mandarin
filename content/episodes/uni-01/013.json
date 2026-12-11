@@ -69,8 +69,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "对对，你们放大看，招牌上写着'兼职代煎配送'，他这几天怕是跑了好几趟了吧。",
-      "en": "Right, zoom in — the shop sign says 'part-time decocting and delivery.' He's probably made quite a few runs these days.",
+      "text": "对对，你们放大看，招牌上写着'兼职代煎药品配送'，他这几天怕是跑了好几趟了吧。",
+      "en": "Right, zoom in — the shop sign says 'part-time herbal decocting and medicine delivery.' He's probably made quite a few runs these days.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -119,8 +119,8 @@
     },
     {
       "speaker": "akai",
-      "text": "诶说到这个，今天食堂是不是有新窗口？我饿得能吃下一头牛……",
-      "en": "Oh speaking of that, didn't the cafeteria open a new stall today? I'm hungry enough to eat a whole cow...",
+      "text": "诶说到这个，今天食堂是不是有新窗口？听说有番茄牛腩饭，我饿得能吃下一头牛……",
+      "en": "Oh speaking of that, didn't the cafeteria open a new stall today? I heard they've got tomato beef brisket rice — I'm hungry enough to eat a whole cow...",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -164,8 +164,8 @@
     },
     {
       "speaker": "akai",
-      "text": "要是真的，他要靠自己赚生活费，又拉不下脸说，可不就有苦说不出嘛。",
-      "en": "If it's true, he'd rather earn his living expenses himself than lower himself to say it — that's exactly suffering in silence.",
+      "text": "要是真的，他要靠自己赚生活费，不想在物质上麻烦别人，又拉不下脸说，可不就有苦说不出嘛。",
+      "en": "If it's true, he'd rather earn his living expenses himself than trouble anyone financially, and he can't bring himself to say it — that's exactly suffering in silence.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -199,6 +199,12 @@
       "en": "Wait! A new group message — it's Dalin! He's NEVER texted in this group!",
       "tone": "surprised",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，历史性一刻啊家人们，大刘的群聊首秀诞生了！",
+      "en": "Whoa, a historic moment, guys — Dalin's first-ever message in this group chat has just been born!",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -342,7 +348,11 @@
       "举动",
       "提倡",
       "损害",
-      "补习"
+      "补习",
+      "物质",
+      "诞生",
+      "药品",
+      "番茄"
     ],
     "grammar": [
       "g5-zai-kanlai",
@@ -352,16 +362,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8893360160965795,
-    "challengeShare": 0.11670020120724346,
+    "knownCoverage": 0.8842504743833017,
+    "challengeShare": 0.12144212523719165,
     "coverageByLevel": {
-      "1": 0.6036217303822937,
-      "2": 0.7424547283702213,
-      "3": 0.8128772635814889,
-      "4": 0.8531187122736419,
-      "5": 0.8893360160965795,
-      "6": 0.9295774647887324,
-      "7": 0.9798792756539235
+      "1": 0.5939278937381404,
+      "2": 0.7324478178368121,
+      "3": 0.8064516129032258,
+      "4": 0.8481973434535104,
+      "5": 0.8842504743833017,
+      "6": 0.9297912713472486,
+      "7": 0.9772296015180265
     },
     "aboveLevel": [
       "路过",
@@ -379,6 +389,7 @@
       "招牌",
       "兼职",
       "煎",
+      "药品",
       "配送",
       "趟",
       "公示",
@@ -388,6 +399,7 @@
       "再说",
       "自立",
       "窗口",
+      "番茄",
       "一头",
       "别说",
       "路人",
@@ -400,11 +412,13 @@
       "澄清",
       "踩",
       "窝",
+      "聊",
+      "诞生",
       "当面",
       "嘿",
       "瞎",
       "议"
     ],
-    "gradedAt": "2026-12-11T14:31:00.849Z"
+    "gradedAt": "2026-12-11T14:43:48.645Z"
   }
 }

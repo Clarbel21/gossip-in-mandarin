@@ -214,8 +214,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "那还商量啥，直接举报！奖学金的公平是大事，这事不能拖。",
-      "en": "Then what's there to discuss? Report it directly! Scholarship fairness is a big deal, we can't sit on this.",
+      "text": "那还商量啥，直接举报，把材料提交上去！奖学金的公平是大事，这事不能拖。",
+      "en": "Then what's there to discuss? Report it and submit the materials directly! Scholarship fairness is a big deal, we can't sit on this.",
       "tone": "excited",
       "pauseAfterMs": 400
     },
@@ -231,8 +231,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "行行行，摸底可以。但你看上次大会，连个透明流程都没有，咱拿啥跟人家对抗？谈什么公平，我不敢赌。",
-      "en": "Fine, fine, feeling him out is okay. But look at last assembly — there wasn't even a transparent process. How are we supposed to go up against them? What fairness are we talking about? I don't dare gamble.",
+      "text": "行行行，摸底可以。但你看上次大会，连个透明流程都没有，健全都谈不上，咱拿啥跟人家对抗？谈什么公平，我不敢赌。",
+      "en": "Fine, fine, feeling him out is okay. But look at last assembly — there wasn't even a transparent process, let alone a sound one. How are we supposed to go up against them? What fairness are we talking about? I don't dare gamble.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -269,8 +269,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "今晚见了面就知道了。哎，你们说，小雨手里到底还有什么我们不知道的？",
-      "en": "We'll find out when we meet tonight. So — what else do you think Xiaoyu has that we don't know about?",
+      "text": "今晚见了面就知道了，别的过后再说。哎，你们说，小雨手里到底还有什么我们不知道的？",
+      "en": "We'll find out when we meet tonight — the rest can wait. So — what else do you think Xiaoyu has that we don't know about?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -384,7 +384,10 @@
       "看得起",
       "特定",
       "通话",
-      "薯条"
+      "薯条",
+      "健全",
+      "过后",
+      "提交"
     ],
     "grammar": [
       "g5-wei-de-shi",
@@ -394,16 +397,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8875,
-    "challengeShare": 0.11428571428571428,
+    "knownCoverage": 0.8824561403508772,
+    "challengeShare": 0.11929824561403508,
     "coverageByLevel": {
-      "1": 0.5964285714285714,
-      "2": 0.7285714285714285,
-      "3": 0.8089285714285714,
-      "4": 0.8553571428571428,
-      "5": 0.8875,
-      "6": 0.9232142857142858,
-      "7": 0.9607142857142857
+      "1": 0.5894736842105263,
+      "2": 0.7192982456140351,
+      "3": 0.8017543859649123,
+      "4": 0.8491228070175438,
+      "5": 0.8824561403508772,
+      "6": 0.9228070175438596,
+      "7": 0.9614035087719298
     },
     "aboveLevel": [
       "炸",
@@ -432,18 +435,22 @@
       "说实话",
       "特意",
       "举报",
+      "提交",
       "拖",
       "私下",
       "好心",
       "坏事",
       "流程",
+      "谈不上",
       "对抗",
       "赌",
       "震",
       "通话",
+      "过后",
+      "再说",
       "哎",
       "不知"
     ],
-    "gradedAt": "2026-12-11T14:31:00.853Z"
+    "gradedAt": "2026-12-11T14:44:22.508Z"
   }
 }

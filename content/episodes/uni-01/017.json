@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "akai",
-      "text": "来了来了，那是不是小雨？她在食堂门口朝咱们招手呢，手里还抱着个箱子。",
-      "en": "There she is — is that Xiaoyu waving at us by the cafeteria entrance? She's holding a box.",
+      "text": "来了来了，那是不是小雨？她在食堂门口朝咱们招手呢，手里还抱着个箱子。都错过饭点高峰了，她还跑这儿来。",
+      "en": "There she is — is that Xiaoyu waving at us by the cafeteria entrance? She's holding a box. The lunch rush is long over, and she's still coming here.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -192,8 +192,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "你先想清楚。一旦答应了，你的私生活就全在镜头里了，什么时候吃饭、跟谁说话，全网都看得见。",
-      "en": "Think it through first. Once you say yes, your private life is all on camera — when you eat, who you talk to, everyone online can see it.",
+      "text": "你先想清楚。一旦答应了，你的私生活就全在镜头里了，什么时候吃饭、跟谁说话，全网都看得见，连拍摄时间都得跟公司协调。",
+      "en": "Think it through first. Once you say yes, your private life is all on camera — when you eat, who you talk to, everyone online can see it. Even your shooting schedule has to be coordinated with the company.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -370,7 +370,9 @@
       "活力",
       "前方",
       "操纵",
-      "自言自语"
+      "自言自语",
+      "协调",
+      "高峰"
     ],
     "grammar": [
       "g5-dao-weizhi",
@@ -379,18 +381,20 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8950617283950617,
-    "challengeShare": 0.11556240369799692,
+    "knownCoverage": 0.8935532233883059,
+    "challengeShare": 0.11676646706586827,
     "coverageByLevel": {
-      "1": 0.5725308641975309,
-      "2": 0.7083333333333334,
-      "3": 0.7762345679012346,
-      "4": 0.8287037037037037,
-      "5": 0.8950617283950617,
-      "6": 0.9212962962962963,
-      "7": 0.9753086419753086
+      "1": 0.5742128935532234,
+      "2": 0.7091454272863568,
+      "3": 0.7766116941529235,
+      "4": 0.8275862068965517,
+      "5": 0.8935532233883059,
+      "6": 0.9235382308845578,
+      "7": 0.9760119940029985
     },
     "aboveLevel": [
+      "错过",
+      "高峰",
       "前方",
       "趁",
       "表白",
@@ -422,6 +426,7 @@
       "主角",
       "就是说",
       "看得见",
+      "协调",
       "点心",
       "爱面子",
       "出风头",
@@ -435,6 +440,6 @@
       "自言自语",
       "琢磨"
     ],
-    "gradedAt": "2026-12-11T14:31:00.858Z"
+    "gradedAt": "2026-12-11T14:44:46.153Z"
   }
 }

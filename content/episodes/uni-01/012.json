@@ -55,8 +55,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "家人们，出大事了！旅行群里……大刘说话了！他说旅行算我一个！",
-      "en": "Guys, something huge! In the trip group chat... Da Liu just spoke! He said 'count me in on the trip'!",
+      "text": "家人们，出大事了！旅行群里……大刘说话了！他说旅行算我一个，还问一路上怎么安排呢！",
+      "en": "Guys, something huge! In the trip group chat... Da Liu just spoke! He said 'count me in on the trip,' and even asked how we'll arrange things along the way!",
       "tone": "excited",
       "pauseAfterMs": 800
     },
@@ -154,8 +154,8 @@
     },
     {
       "speaker": "akai",
-      "text": "我们真看走眼了，我一直以为他纯粹是懒。",
-      "en": "We really misjudged him—I always thought he was just plain lazy.",
+      "text": "我们真看走眼了，我一直以为他纯粹是懒，没想到这么有潜力。",
+      "en": "We really misjudged him—I always thought he was just plain lazy. Turns out he's got real potential.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -188,8 +188,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "行了，我给他个台阶：作业补交的事我来想办法，跟老师说清楚就行，即使扣点分，也比一直躲着强。",
-      "en": "Okay, I'll give him a way out: I'll sort out the late submission and explain it to the teacher. Even if he loses a few points, that beats hiding forever.",
+      "text": "行了，我给他个台阶：作业补交的事他只管交给我来想办法，跟老师说清楚就行，即使扣点分，也比一直躲着强。",
+      "en": "Okay, I'll give him a way out: he can just leave the late submission to me—I'll explain it to the teacher. Even if he loses a few points, that beats hiding forever.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -372,7 +372,10 @@
       "过时",
       "国产",
       "关联",
-      "傍晚"
+      "傍晚",
+      "只管",
+      "一路上",
+      "潜力"
     ],
     "grammar": [
       "g5-you2",
@@ -380,21 +383,22 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9212328767123288,
-    "challengeShare": 0.07876712328767123,
+    "knownCoverage": 0.9179229480737019,
+    "challengeShare": 0.08207705192629816,
     "coverageByLevel": {
-      "1": 0.6267123287671232,
-      "2": 0.7842465753424658,
-      "3": 0.8424657534246576,
-      "4": 0.8732876712328768,
-      "5": 0.9212328767123288,
-      "6": 0.9452054794520548,
-      "7": 0.9828767123287672
+      "1": 0.6231155778894473,
+      "2": 0.7805695142378559,
+      "3": 0.8391959798994975,
+      "4": 0.8710217755443886,
+      "5": 0.9179229480737019,
+      "6": 0.9463986599664992,
+      "7": 0.983249581239531
     },
     "aboveLevel": [
       "澄清",
       "拖",
       "过时",
+      "一路上",
       "账号",
       "盗",
       "国产",
@@ -406,6 +410,7 @@
       "截",
       "纯粹",
       "懒",
+      "潜力",
       "赛",
       "可不是",
       "嘛",
@@ -413,6 +418,7 @@
       "火锅",
       "啦",
       "就是说",
+      "只管",
       "扣",
       "丢人",
       "绝",
@@ -426,6 +432,6 @@
       "注",
       "主"
     ],
-    "gradedAt": "2026-12-11T13:57:39.663Z"
+    "gradedAt": "2026-12-11T14:43:38.249Z"
   }
 }
