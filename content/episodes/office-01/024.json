@@ -80,8 +80,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "我昨天路过小会议室，听见王总和丽丽在聊新子公司，说是要把一部分资产划过去，搞住宅项目。药品采购和运营那块的预算明显高于去年，人是要重新招的。",
-      "en": "Yesterday I walked past the small meeting room and heard the boss and Lili discussing a new subsidiary—supposedly moving part of the assets over for a residential real estate project. Budget for drug procurement and operations is clearly above last year's, and they're hiring fresh.",
+      "text": "我昨天路过小会议室，听见王总和丽丽在聊新子公司，说是要把一部分资产划过去。采购和运营那块的预算明显高于去年，人是要重新招的。",
+      "en": "Yesterday I walked past the small meeting room and heard the boss and Lili discussing a new subsidiary—supposedly moving part of the assets over. Budget for procurement and operations is clearly above last year's, and they're hiring fresh.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -90,13 +90,6 @@
       "text": "等等，新子公司？那小美最近天天加班开夜车，是在准备跳过去？",
       "en": "Wait, new subsidiary? So Xiaomei working late every night lately—she was preparing to jump over there?",
       "tone": "surprised",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "ajie",
-      "text": "运营招人还说得过去，总不能让你去新公司当厨师吧。",
-      "en": "Hiring for operations makes sense—they're not gonna have you work as a chef at the new company, are they?",
-      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -345,24 +338,21 @@
       "娱乐",
       "题材",
       "激情",
-      "常年",
-      "住宅",
-      "药品",
-      "厨师"
+      "常年"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8987566607460036,
-    "challengeShare": 0.10657193605683836,
+    "knownCoverage": 0.9038817005545287,
+    "challengeShare": 0.10166358595194085,
     "coverageByLevel": {
-      "1": 0.5896980461811723,
-      "2": 0.7460035523978685,
-      "3": 0.8028419182948491,
-      "4": 0.8561278863232682,
-      "5": 0.8987566607460036,
-      "6": 0.9413854351687388,
-      "7": 0.9840142095914742
+      "1": 0.5970425138632163,
+      "2": 0.7504621072088724,
+      "3": 0.8077634011090573,
+      "4": 0.8613678373382625,
+      "5": 0.9038817005545287,
+      "6": 0.9408502772643254,
+      "7": 0.9833641404805915
     },
     "aboveLevel": [
       "路过",
@@ -379,12 +369,9 @@
       "不怎么",
       "开夜车",
       "聊",
-      "住宅",
-      "药品",
       "运营",
       "预算",
       "招",
-      "厨师",
       "与其",
       "不如说",
       "位子",
@@ -403,6 +390,6 @@
       "趟",
       "不准"
     ],
-    "gradedAt": "2026-12-11T15:30:20.738Z"
+    "gradedAt": "2026-12-11T15:52:32.956Z"
   }
 }

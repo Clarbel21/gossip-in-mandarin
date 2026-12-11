@@ -79,7 +79,7 @@
     },
     {
       "speaker": "akai",
-      "text": "诶等下，我想起来了，那天一大早我在操场奔跑，远远就望见大刘跟学生会主席说话。",
+      "text": "诶等下，我想起来了，那天一大早我在操场跑步，远远就望见大刘跟学生会主席说话。",
       "en": "Oh wait, now I remember — early that morning I was running on the track and spotted Da Liu from way off, talking with the student council president.",
       "tone": "twist",
       "pauseAfterMs": 600
@@ -157,16 +157,9 @@
       "pauseAfterMs": 400
     },
     {
-      "speaker": "tingting",
-      "text": "是啊，他爸住院那阵儿我去过一次，病房里常常就他一个人守着，看着都难受。",
-      "en": "Yeah, I visited once when his dad was in the hospital — often he was the only one in the ward keeping watch. It was hard to see.",
-      "tone": "confiding",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "laowang",
-      "text": "那今晚碰见小雨，大刘那事怎么办？他到现在仍旧一个字没提，总不能当场逼问吧。",
-      "en": "So tonight when we meet Xiaoyu, what about Da Liu's thing? He still hasn't said a word about it — we can't grill him in front of her.",
+      "text": "那今晚碰见小雨，大刘那事怎么办？总不能当场逼问吧。",
+      "en": "So tonight when we meet Xiaoyu, what about Da Liu's thing? We can't grill him in front of her.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -371,10 +364,7 @@
       "选举",
       "协助",
       "洗衣粉",
-      "仍旧",
-      "暴雨",
-      "奔跑",
-      "病房"
+      "暴雨"
     ],
     "grammar": [
       "g5-yiju",
@@ -382,16 +372,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8909774436090225,
-    "challengeShare": 0.11278195488721804,
+    "knownCoverage": 0.8893360160965795,
+    "challengeShare": 0.11468812877263582,
     "coverageByLevel": {
-      "1": 0.6015037593984962,
-      "2": 0.7387218045112782,
-      "3": 0.8007518796992481,
-      "4": 0.8439849624060151,
-      "5": 0.8909774436090225,
-      "6": 0.9379699248120301,
-      "7": 0.9680451127819549
+      "1": 0.5935613682092555,
+      "2": 0.7323943661971831,
+      "3": 0.7987927565392354,
+      "4": 0.8410462776659959,
+      "5": 0.8893360160965795,
+      "6": 0.9356136820925554,
+      "7": 0.9678068410462777
     },
     "aboveLevel": [
       "嘛",
@@ -400,7 +390,6 @@
       "渠道",
       "就是说",
       "一大早",
-      "奔跑",
       "远远",
       "望见",
       "选举",
@@ -417,7 +406,6 @@
       "当面",
       "圈子",
       "探",
-      "病房",
       "逼",
       "思路",
       "啦",
@@ -432,6 +420,6 @@
       "捎",
       "洗衣粉"
     ],
-    "gradedAt": "2026-12-11T15:24:28.659Z"
+    "gradedAt": "2026-12-11T15:52:32.988Z"
   }
 }

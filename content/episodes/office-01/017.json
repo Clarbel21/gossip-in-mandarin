@@ -128,8 +128,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "……你品，你细品。船长突然请客，天上掉奶茶，能是好事吗？上次公司免费发贺卡，转头就开始严查考勤了。",
-      "en": "...Think about it. Think carefully. The captain of the ship suddenly treating everyone — free bubble tea falling from the sky, how is that ever good news? Last time the company handed out free greeting cards, the very next day they started cracking down on attendance.",
+      "text": "……你品，你细品。天上掉奶茶，能是好事吗？上次公司免费发贺卡，转头就开始严查考勤了。",
+      "en": "...Think about it. Think carefully. Bubble tea falling from the sky — how is that ever good news? Last time the company handed out free greeting cards, the very next day they started cracking down on attendance.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -185,8 +185,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "对了，还有个事儿，你们发现没？下午小美连耳环都摘了，被单独叫进王总办公室，一待二十分钟。",
-      "en": "Oh right, one more thing — did you notice? Xiao-mei had even taken off her earrings, and she was called into the boss's office alone this afternoon, twenty minutes.",
+      "text": "对了，还有个事儿，你们发现没？下午小美被单独叫进王总办公室，一待二十分钟。",
+      "en": "Oh right, one more thing — did you notice? Xiao-mei was called into the boss's office alone this afternoon, twenty minutes.",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -379,9 +379,7 @@
       "茄子",
       "常规",
       "国王",
-      "耳环",
-      "重建",
-      "船长"
+      "重建"
     ],
     "grammar": [
       "g5-scope-adverbs",
@@ -390,16 +388,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9163636363636364,
-    "challengeShare": 0.09074410163339383,
+    "knownCoverage": 0.9188191881918819,
+    "challengeShare": 0.08839779005524862,
     "coverageByLevel": {
-      "1": 0.5818181818181818,
-      "2": 0.7345454545454545,
-      "3": 0.8036363636363636,
-      "4": 0.8527272727272728,
-      "5": 0.9163636363636364,
-      "6": 0.9472727272727273,
-      "7": 0.98
+      "1": 0.5867158671586716,
+      "2": 0.7398523985239852,
+      "3": 0.8062730627306273,
+      "4": 0.8560885608856088,
+      "5": 0.9188191881918819,
+      "6": 0.9464944649446494,
+      "7": 0.9797047970479705
     },
     "aboveLevel": [
       "直奔",
@@ -417,7 +415,6 @@
       "多余",
       "重建",
       "照办",
-      "船长",
       "常规",
       "新人",
       "嘛",
@@ -428,11 +425,10 @@
       "离职",
       "合影",
       "茄子",
-      "耳环",
       "牵",
       "哎",
       "偏偏"
     ],
-    "gradedAt": "2026-12-11T15:29:27.568Z"
+    "gradedAt": "2026-12-11T15:52:32.943Z"
   }
 }

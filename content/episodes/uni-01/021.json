@@ -69,8 +69,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，都沉住气。你现在连问三个问号，适当缓缓行不行？误会也化解不了，他立马又装死了。",
-      "en": "Slow down, everyone keep calm. Fire off three question marks like that — ease up a bit, will you? You won't resolve anything, and he'll just go silent again instantly.",
+      "text": "先别急，都沉住气。你现在连问三个问号，误会也化解不了，他立马又装死了。",
+      "en": "Slow down, everyone keep calm. Fire off three question marks like that and you won't resolve anything — he'll just go silent again instantly.",
       "tone": "setup",
       "pauseAfterMs": 500,
       "targets": [
@@ -235,13 +235,6 @@
     },
     {
       "speaker": "akai",
-      "text": "他想跟你单独谈？还想试图装个正经？拉倒吧，这坑明摆着的。",
-      "en": "He wants to talk to you alone? Now he's trying to play it all official? Come on, that trap is obvious.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "akai",
       "text": "他跟大刘也透底，跟你还透底，这人嘴上没个把门的啊？",
       "en": "He spilled to Daliu and now to you too? Does this guy have no filter at all?",
       "tone": "surprised",
@@ -395,28 +388,24 @@
       "开关",
       "心灵",
       "主办",
-      "试图",
-      "取款机",
-      "适当"
+      "取款机"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9058614564831261,
-    "challengeShare": 0.10301953818827708,
+    "knownCoverage": 0.9107806691449815,
+    "challengeShare": 0.09479553903345725,
     "coverageByLevel": {
-      "1": 0.6181172291296625,
-      "2": 0.738898756660746,
-      "3": 0.8028419182948491,
-      "4": 0.866785079928952,
-      "5": 0.9058614564831261,
-      "6": 0.9467140319715808,
-      "7": 0.9804618117229129
+      "1": 0.6245353159851301,
+      "2": 0.7434944237918215,
+      "3": 0.8085501858736059,
+      "4": 0.8717472118959108,
+      "5": 0.9107806691449815,
+      "6": 0.9516728624535316,
+      "7": 0.9814126394052045
     },
     "aboveLevel": [
       "憋",
-      "适当",
-      "缓缓",
       "化解",
       "哦",
       "评选",
@@ -448,10 +437,8 @@
       "丢人",
       "撤销",
       "蒙",
-      "截",
-      "正经",
-      "坑"
+      "截"
     ],
-    "gradedAt": "2026-12-11T15:25:25.155Z"
+    "gradedAt": "2026-12-11T15:52:33.002Z"
   }
 }

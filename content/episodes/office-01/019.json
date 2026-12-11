@@ -86,8 +86,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "不像裁员。Kevin出来的时候说了句 value alignment，说白了就是价值观认同，我猜是合并会谈。先把病情摸清楚，才好谈嘛。",
-      "en": "Doesn't look like layoffs. Kevin said \"value alignment\" on the way out — basically, shared values. My guess is merger talks. You diagnose the condition first, then you talk.",
+      "text": "不像裁员。Kevin出来的时候说了句 value alignment，说白了就是价值观认同，我猜是合并会谈。",
+      "en": "Doesn't look like layoffs. Kevin said \"value alignment\" on the way out — basically, shared values. My guess is merger talks.",
       "tone": "twist",
       "pauseAfterMs": 500
     },
@@ -145,8 +145,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小朋友，这个时节，什么风声都别急着当真。",
-      "en": "Kids, at a time like this, don't rush to take every rumor at face value.",
+      "text": "小朋友，这节骨眼上，什么风声都别急着当真。",
+      "en": "Kiddo, at a moment like this, do not take any rumour too seriously.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -211,8 +211,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "就是。这个时节谁也别去打草惊蛇，尤其马上要签字画押了，都老实几天。",
-      "en": "Exactly. At a time like this, nobody stirs the hornet's nest — especially with signatures about to happen, behave for a few days.",
+      "text": "就是。这节骨眼上谁也别去打草惊蛇，尤其马上要签字画押了，都老实几天。",
+      "en": "Exactly. At a moment like this, nobody stirs the hornet's nest — especially with signatures about to happen, behave for a few days.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -365,9 +365,7 @@
       "允许",
       "依旧",
       "抱歉",
-      "通行",
-      "病情",
-      "时节"
+      "通行"
     ],
     "grammar": [
       "g5-you3",
@@ -375,16 +373,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9056603773584906,
-    "challengeShare": 0.10754716981132076,
+    "knownCoverage": 0.9085714285714286,
+    "challengeShare": 0.10476190476190476,
     "coverageByLevel": {
-      "1": 0.5641509433962264,
-      "2": 0.7075471698113207,
-      "3": 0.7924528301886793,
-      "4": 0.8301886792452831,
-      "5": 0.9056603773584906,
-      "6": 0.9358490566037736,
-      "7": 0.9773584905660377
+      "1": 0.5657142857142857,
+      "2": 0.7142857142857143,
+      "3": 0.7961904761904762,
+      "4": 0.8323809523809523,
+      "5": 0.9085714285714286,
+      "6": 0.9314285714285714,
+      "7": 0.9733333333333334
     },
     "aboveLevel": [
       "删",
@@ -399,15 +397,12 @@
       "说白了",
       "价值观",
       "认同",
-      "病情",
-      "嘛",
       "捡",
       "揉",
       "团队",
       "原",
       "要紧",
       "反过来",
-      "时节",
       "当真",
       "裁",
       "长假",
@@ -420,6 +415,6 @@
       "押",
       "抱歉"
     ],
-    "gradedAt": "2026-12-11T15:29:45.216Z"
+    "gradedAt": "2026-12-11T15:52:32.952Z"
   }
 }
