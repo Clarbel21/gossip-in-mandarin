@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "我跟你们说个事儿，表白墙又爆了！有人发帖说，302某人的室友，跟隔壁班小雨在图书馆阅览室看旅行攻略！",
-      "en": "Guys, big news — the confession wall just blew up! Someone posted that 302's somebody's roommate was in the library reading room looking at travel plans with Xiaoyu!",
+      "text": "我跟你们说个事儿，这表白墙这周八卦产量也太高了，又爆了！有人发帖说，302某人的室友，跟隔壁班小雨在图书馆阅览室看旅行攻略！",
+      "en": "Guys, big news — the gossip output on the confession wall is insane this week, it just blew up again! Someone posted that 302's somebody's roommate was in the library reading room looking at travel plans with Xiaoyu!",
       "tone": "hook",
       "pauseAfterMs": 400
     },
     {
       "speaker": "akai",
-      "text": "咳咳……咳！无所谓啦，笑死，看个攻略怎么了，我签证明天就开始办，到时候好好享受生活。",
-      "en": "Cough—cough! Whatever, hilarious. What's wrong with looking at travel plans? I'll apply for a visa tomorrow and just enjoy life.",
+      "text": "咳咳……咳！无所谓啦，笑死，看个攻略怎么了，我签证明天就开始办，到时候球也不打了、球员也不当了，好好享受生活。",
+      "en": "Cough—cough! Whatever, hilarious. What's wrong with looking at travel plans? I'll apply for a visa tomorrow — no more ball, no more being a player, just enjoying life.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我看你俩这架势，都快当上全系发言人了吧？哈哈，急了急了！",
-      "en": "The way you two are going, you're about to become the department spokesperson, huh? Haha, he's panicking, he's panicking!",
+      "text": "我看你俩这架势，都快成立个八卦联盟、当上全系发言人了吧？哈哈，急了急了！",
+      "en": "The way you two are going, you're about to form a gossip alliance and become the department spokespersons, huh? Haha, he's panicking, he's panicking!",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -84,15 +84,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "二，攻略谁都能看。三，这个时间点也太敏感、太巧了吧。你们不觉得有人故意带节奏吗？",
-      "en": "Two, anyone can look at travel plans. Three, the timing is way too sensitive, too perfect. Don't you think someone's stirring this up on purpose?",
+      "text": "二，攻略谁都能看。三，这个时间点也太敏感、太巧了吧。现在信息流通这么快，你们不觉得有人故意带节奏吗？",
+      "en": "Two, anyone can look at travel plans. Three, the timing is way too sensitive, too perfect. Information spreads so fast these days — don't you think someone's stirring this up on purpose?",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "我脑补一下：毕业旅行，海边，婚礼请柬——",
-      "en": "Let me picture it: graduation trip, the beach, wedding invitations—",
+      "text": "我脑补一下：毕业旅行，海边，礼堂，婚礼请柬——",
+      "en": "Let me picture it: graduation trip, the beach, the wedding hall, wedding invitations—",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -338,7 +338,12 @@
       "群众",
       "阅览室",
       "敏感",
-      "发言人"
+      "发言人",
+      "流通",
+      "球员",
+      "礼堂",
+      "产量",
+      "联盟"
     ],
     "grammar": [
       "g5-gou-de",
@@ -346,31 +351,36 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8834745762711864,
-    "challengeShare": 0.12076271186440678,
+    "knownCoverage": 0.8782435129740519,
+    "challengeShare": 0.12574850299401197,
     "coverageByLevel": {
-      "1": 0.5741525423728814,
-      "2": 0.7203389830508474,
-      "3": 0.7838983050847458,
-      "4": 0.8135593220338984,
-      "5": 0.8834745762711864,
-      "6": 0.9088983050847458,
-      "7": 0.9703389830508474
+      "1": 0.5748502994011976,
+      "2": 0.720558882235529,
+      "3": 0.782435129740519,
+      "4": 0.810379241516966,
+      "5": 0.8782435129740519,
+      "6": 0.9101796407185628,
+      "7": 0.9720558882235529
     },
     "aboveLevel": [
       "表白",
+      "八卦",
+      "产量",
       "爆",
       "攻",
       "略",
       "啦",
+      "球员",
       "盯",
       "架势",
+      "联盟",
       "发言人",
       "帖子",
       "糊",
       "清",
       "亲眼",
       "节奏",
+      "礼堂",
       "请柬",
       "谱",
       "过头",
@@ -388,6 +398,6 @@
       "嘛",
       "截"
     ],
-    "gradedAt": "2026-12-11T13:57:21.385Z"
+    "gradedAt": "2026-12-11T14:43:24.532Z"
   }
 }

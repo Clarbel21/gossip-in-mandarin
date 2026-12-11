@@ -116,6 +116,13 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "tingting",
+      "text": "阿凯你就别说了，对你来说，上课是选修，翘课才是必修课吧？",
+      "en": "Akai, don't even start — for you, attending class is optional and skipping is the required course, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "我去，我们可能真的错怪他了。人家靠自己打工赚学费，我们还在背后念叨他不回消息不交作业。",
       "en": "Whoa, we might've really wronged him. He's out there earning his own tuition, and we were going on about how he ignores messages and doesn't hand in work.",
@@ -232,22 +239,22 @@
     },
     {
       "speaker": "laowang",
-      "text": "哎对了，学校好像有个专门帮困难学生的基金，他会不会偷偷申请了？",
-      "en": "Oh right, doesn't the school have a fund specifically for students in need? Could he have secretly applied for it?",
+      "text": "哎对了，学校好像有个专门帮困难学生的基金，补助都是从那边发放的，他会不会偷偷申请了？",
+      "en": "Oh right, doesn't the school have a fund specifically for students in need? The subsidies are all handed out from there — could he have secretly applied for it?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
-      "text": "……我先不说话，我盯着那条消息看了半天，总觉得哪儿不对。",
-      "en": "...I'll stay quiet for now. I stared at that message forever — something feels off.",
+      "text": "……我先不说话，那条消息我反复查看了半天，总觉得哪儿不对。",
+      "en": "...I'll stay quiet for now. I went over that message again and again — something feels off.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
     {
       "speaker": "akai",
-      "text": "等等，我发现一个问题：婷婷今天才看到他值班，可这学期好多人都在传大刘打工的事……到底是谁露馅儿说出去的？",
-      "en": "Hold on, here's the thing: Tingting only spotted him today, but half the campus has been talking about Dalin's job all semester... who leaked it?",
+      "text": "等等，我发现一个问题：婷婷今天才看到他值班，可这学期众多同学都在传大刘打工的事……到底是谁露馅儿说出去的？",
+      "en": "Hold on, here's the thing: Tingting only spotted him today, but tons of students have been talking about Dalin's job all semester... who leaked it?",
       "tone": "twist",
       "pauseAfterMs": 700,
       "targets": [
@@ -407,7 +414,11 @@
       "补助",
       "月球",
       "基金",
-      "次数"
+      "次数",
+      "众多",
+      "查看",
+      "发放",
+      "必修"
     ],
     "grammar": [
       "g5-ping",
@@ -415,16 +426,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9150326797385621,
-    "challengeShare": 0.0929853181076672,
+    "knownCoverage": 0.910377358490566,
+    "challengeShare": 0.09733124018838304,
     "coverageByLevel": {
-      "1": 0.5849673202614379,
-      "2": 0.7401960784313726,
-      "3": 0.8104575163398693,
-      "4": 0.8415032679738562,
-      "5": 0.9150326797385621,
-      "6": 0.954248366013072,
-      "7": 0.9820261437908496
+      "1": 0.5880503144654088,
+      "2": 0.7374213836477987,
+      "3": 0.8066037735849056,
+      "4": 0.8364779874213837,
+      "5": 0.910377358490566,
+      "6": 0.9544025157232704,
+      "7": 0.9827044025157232
     },
     "aboveLevel": [
       "次数",
@@ -444,6 +455,9 @@
       "一线",
       "就是说",
       "难怪",
+      "别说",
+      "翘",
+      "必修",
       "赚",
       "道歉",
       "要不",
@@ -458,13 +472,14 @@
       "补助",
       "评",
       "哎",
-      "盯",
+      "发放",
+      "查看",
       "评选",
       "学会",
       "悬",
       "当面",
       "聊"
     ],
-    "gradedAt": "2026-12-11T14:26:52.064Z"
+    "gradedAt": "2026-12-11T14:42:40.048Z"
   }
 }

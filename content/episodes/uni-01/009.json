@@ -55,8 +55,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急。陈老师是刚博士毕业留校的，人其实挺温和的。",
-      "en": "Calm down. Teacher Chen just finished her PhD and stayed on to teach — she's actually pretty mild.",
+      "text": "先别急。陈老师是刚博士毕业留校的，听说编制都还没下来呢，人其实挺温和的。",
+      "en": "Calm down. Teacher Chen just finished her PhD and stayed on to teach — I hear her permanent staff position isn't even approved yet. She's actually pretty mild.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -83,6 +83,13 @@
       "targets": [
         "expr:shuo-ju-bu-hao-ting-de"
       ]
+    },
+    {
+      "speaker": "akai",
+      "text": "急啥，大不了今晚我去网吧待到熄灯，眼不见为净。",
+      "en": "Why panic? Worst case I'll just chill at the internet café tonight till lights-out — out of sight, out of mind.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -165,6 +172,13 @@
     },
     {
       "speaker": "akai",
+      "text": "你声音都抖成这样了，吓得快丧失说话能力了吧？",
+      "en": "Your voice is shaking — scared yourself speechless, huh?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
       "text": "那我给你解说一下：她先看鞋架，再看桌面，最后直奔柜子……",
       "en": "Then let me give you the play-by-play: first she checks the shoe rack, then the desk, and goes straight for the cabinet...",
       "tone": "teasing",
@@ -230,8 +244,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我倒觉得，她早就知道这锅在谁的柜子里。",
-      "en": "I actually think she already knew whose cabinet that cooker was in.",
+      "text": "我倒觉得，她早就知道这锅在谁的柜子里，这才是最意想不到的地方。",
+      "en": "I actually think she already knew whose cabinet that cooker was in — and that's the most unexpected part.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -356,7 +370,11 @@
       "专利",
       "聊天儿",
       "解说",
-      "教育部"
+      "教育部",
+      "网吧",
+      "意想不到",
+      "丧失",
+      "编制"
     ],
     "grammar": [
       "g5-conger",
@@ -365,23 +383,28 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.908315565031983,
-    "challengeShare": 0.10638297872340426,
+    "knownCoverage": 0.8949416342412452,
+    "challengeShare": 0.11844660194174757,
     "coverageByLevel": {
-      "1": 0.5245202558635395,
-      "2": 0.6716417910447762,
-      "3": 0.746268656716418,
-      "4": 0.7889125799573561,
-      "5": 0.908315565031983,
-      "6": 0.9552238805970149,
-      "7": 0.9872068230277186
+      "1": 0.5175097276264592,
+      "2": 0.6712062256809338,
+      "3": 0.7431906614785992,
+      "4": 0.7821011673151751,
+      "5": 0.8949416342412452,
+      "6": 0.9494163424124513,
+      "7": 0.9824902723735408
     },
     "aboveLevel": [
       "突击",
       "架势",
       "教育部",
       "藏",
+      "编制",
       "通报",
+      "大不了",
+      "网吧",
+      "不见",
+      "净",
       "再说",
       "塞",
       "啦",
@@ -397,6 +420,8 @@
       "当成",
       "养老院",
       "气氛",
+      "抖",
+      "丧失",
       "解说",
       "直奔",
       "一眼",
@@ -405,11 +430,12 @@
       "哎",
       "多亏",
       "露",
+      "意想不到",
       "趟",
       "记性",
       "管用",
       "换成"
     ],
-    "gradedAt": "2026-12-11T14:31:00.839Z"
+    "gradedAt": "2026-12-11T14:43:00.801Z"
   }
 }

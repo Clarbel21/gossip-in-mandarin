@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "家人们，出大事了，咱们楼停电了，群里已经炸了。",
-      "en": "Guys, huge news—our building just lost power and the group chat is blowing up.",
+      "text": "家人们，出大事了，咱们楼停电了，群里时时有人冒泡，已经炸了。",
+      "en": "Guys, huge news—our building just lost power and the group chat keeps buzzing nonstop, it's blowing up.",
       "tone": "hook",
       "pauseAfterMs": 300
     },
@@ -45,8 +45,8 @@
     },
     {
       "speaker": "akai",
-      "text": "等会儿，谁把门关了？我刚从食堂回来，摸黑差点撞玻璃门上，这大黑天的，出行基本靠摸。",
-      "en": "Wait, who closed the door? I just got back from the canteen and nearly walked into the glass door in the dark. It's so pitch-black you basically get around by feel.",
+      "text": "等会儿，谁把门关了？我刚从食堂回来，摸黑差点撞玻璃门上，这楼道黑得跟景点里的山洞似的，出行基本靠摸。",
+      "en": "Wait, who closed the door? I just got back from the canteen and nearly walked into the glass door in the dark. The hallway's like a cave at some tourist attraction—you basically get around by feel.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -203,8 +203,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我觉得吧，你要真喜欢人家，明天电来了就直接去说，别等错过了再后悔。",
-      "en": "The way I see it, if you really like her, go tell her the moment the power's back tomorrow. Don't wait until you miss your chance and regret it.",
+      "text": "我觉得吧，现在表白墙都成主流了，你要真喜欢人家，明天电来了就直接去说，别等错过了再后悔。",
+      "en": "The way I see it, confession walls are the mainstream now. If you really like her, go tell her the moment the power's back tomorrow. Don't wait until you miss your chance and regret it.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -371,7 +371,10 @@
       "花生",
       "和谐",
       "出行",
-      "清洁工"
+      "清洁工",
+      "景点",
+      "主流",
+      "时时"
     ],
     "grammar": [
       "g5-bude-liao",
@@ -379,25 +382,29 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9041916167664671,
-    "challengeShare": 0.09580838323353294,
+    "knownCoverage": 0.8957528957528957,
+    "challengeShare": 0.10424710424710425,
     "coverageByLevel": {
-      "1": 0.5728542914171657,
-      "2": 0.716566866267465,
-      "3": 0.7944111776447106,
-      "4": 0.844311377245509,
-      "5": 0.9041916167664671,
-      "6": 0.9341317365269461,
-      "7": 0.9760479041916168
+      "1": 0.5617760617760618,
+      "2": 0.7084942084942085,
+      "3": 0.7837837837837838,
+      "4": 0.833976833976834,
+      "5": 0.8957528957528957,
+      "6": 0.9343629343629344,
+      "7": 0.9768339768339769
     },
     "aboveLevel": [
       "停电",
+      "时时",
+      "泡",
       "炸",
       "照明",
       "后勤",
       "日夜",
       "要命",
       "清洁工",
+      "楼道",
+      "景点",
       "出行",
       "凶手",
       "闸",
@@ -414,12 +421,13 @@
       "帖子",
       "有没有",
       "兜",
+      "主流",
       "错过",
       "来电",
       "壳",
       "掏",
       "哎"
     ],
-    "gradedAt": "2026-12-11T13:56:56.310Z"
+    "gradedAt": "2026-12-11T14:42:48.578Z"
   }
 }

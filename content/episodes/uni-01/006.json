@@ -44,6 +44,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "akai",
+      "text": "笑死，天天帮人跑腿，我快成外卖小哥的同行了。",
+      "en": "LOL, running errands for people every day—I'm basically a colleague of the delivery guys now.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "帮人带的？那你神神秘秘的干嘛，问你一句你跟小偷儿似的。",
       "en": "Picking it up for someone? Then why so secretive? Ask you one thing and you act like a thief.",
@@ -104,8 +111,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "家人们，露馅儿了吧！哪个饿疯的男生给自己点奶茶加寿司？",
-      "en": "Guys, busted! What starving guy orders milk tea and sushi for himself?",
+      "text": "家人们，露馅儿了吧！哪个饿疯的男性给自己点奶茶加寿司？",
+      "en": "Guys, busted! What starving male would order milk tea and sushi for himself?",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -142,8 +149,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，你别把事儿说得这么夸张。表白墙那个'302戴眼镜的男生'，说不定大家把两件事混一起了。",
-      "en": "Be reasonable, you're exaggerating. That wall post about 'the guy with glasses in 302'—maybe people mixed up two different things.",
+      "text": "讲道理啊，你别把事儿说得这么夸张。表白墙那个'302戴眼镜的男生'都上排行榜了，说不定大家把两件事混一起了。",
+      "en": "Be reasonable, you're exaggerating. That wall post about 'the guy with glasses in 302' is already topping the charts—maybe people just mixed up two different things.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -156,8 +163,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "行，那我给你算笔账。一份外卖二十，你要一路送下去，一个月就是六百。拿金钱买感动，何苦呢？",
-      "en": "Fine, let me do the math. Twenty per order—if you keep this up, that's six hundred a month. Spending money to buy someone's affection—why put yourself through that?",
+      "text": "行，那我给你算笔账。一份外卖二十，你要一路送下去，一个月就是六百。拿金钱买感动，连个小费都没有，何苦呢？",
+      "en": "Fine, let me do the math. Twenty per order—if you keep this up, that's six hundred a month. Spending money to buy someone's affection without even a tip—why put yourself through that?",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -239,8 +246,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "来来来，麦克风给你，你对着麦跟大家说说，这个小雨到底是谁？",
-      "en": "Here, take the mic—tell everyone face to face: who exactly is this Xiaoyu?",
+      "text": "来来来，麦克风给你，你上台跟大家说说，这个小雨到底是谁？",
+      "en": "Here, take the mic—get up here and tell everyone face to face: who exactly is this Xiaoyu?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -364,7 +371,12 @@
       "异常",
       "金钱",
       "空闲",
-      "强壮"
+      "强壮",
+      "男性",
+      "排行榜",
+      "上台",
+      "同行",
+      "小费"
     ],
     "grammar": [
       "g5-degree-adverbs",
@@ -372,21 +384,22 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9047619047619048,
-    "challengeShare": 0.09523809523809523,
+    "knownCoverage": 0.9034608378870674,
+    "challengeShare": 0.0965391621129326,
     "coverageByLevel": {
-      "1": 0.6076190476190476,
-      "2": 0.7657142857142857,
-      "3": 0.8266666666666667,
-      "4": 0.878095238095238,
-      "5": 0.9047619047619048,
-      "6": 0.9371428571428572,
-      "7": 0.9733333333333334
+      "1": 0.6083788706739527,
+      "2": 0.7650273224043715,
+      "3": 0.8269581056466302,
+      "4": 0.8761384335154827,
+      "5": 0.9034608378870674,
+      "6": 0.941712204007286,
+      "7": 0.97632058287796
     },
     "aboveLevel": [
       "啦",
       "空闲",
       "而已",
+      "同行",
       "嘛",
       "打断",
       "说真的",
@@ -396,6 +409,7 @@
       "强壮",
       "夸张",
       "表白",
+      "排行榜",
       "混",
       "聊",
       "八卦",
@@ -403,6 +417,7 @@
       "情报",
       "账",
       "金钱",
+      "小费",
       "虚",
       "情",
       "哦",
@@ -413,8 +428,9 @@
       "截",
       "注",
       "别说",
-      "麦克风"
+      "麦克风",
+      "上台"
     ],
-    "gradedAt": "2026-12-11T13:56:32.319Z"
+    "gradedAt": "2026-12-11T14:42:30.115Z"
   }
 }
