@@ -3,7 +3,8 @@
 // Revise one existing episode so it uses HSK words no episode covers yet (the "weave" pass).
 // Usage: node scripts/revise.js <seriesId> <episodeNumber>
 //        node scripts/revise.js --next [seriesId]   prints the next episode not yet revised
-// Revised episodes are logged in data/revisions/weave.json so a run can resume.
+// Revised episodes are logged in data/revisions/<pass>.json so a run can resume. WEAVE_PASS
+// names the pass (default "weave", the HSK 5 pass); a new pass name revisits every episode.
 const fs = require('node:fs');
 const path = require('node:path');
 const config = require('../server/config');
@@ -13,7 +14,8 @@ const { loadGrader } = require('../server/grading');
 const { loadPrompt } = require('../server/prompts');
 const { episodesRoot, contentRoot, episodeFilename, listEpisodes, listSeriesEpisodes } = require('../server/episodeLibrary');
 
-const LOG = path.join(__dirname, '..', 'data', 'revisions', 'weave.json');
+const PASS = (process.env.WEAVE_PASS || 'weave').replace(/[^a-z0-9-]/gi, '') || 'weave';
+const LOG = path.join(__dirname, '..', 'data', 'revisions', `${PASS}.json`);
 const SPOKEN = path.join(__dirname, '..', 'data', 'curriculum', 'spoken.json');
 const SERIES = ['flat-01', 'uni-01', 'office-01'];
 const CANDIDATES = 16;
@@ -66,7 +68,20 @@ async function revise(seriesId, n) {
     levelGuide: loadPrompt(`scriptwriter/level-${level}`),
     grade: loadGrader(),
   });
+  const original = fs.readFileSync(file, 'utf8');
   fs.writeFileSync(file, `${JSON.stringify(result.episode, null, 2)}\n`);
+  // Never trade an already-covered HSK word for a new one: an edit can rewrite the only
+  // line that used it. Covered words lost anywhere → undo and reject this revision.
+  const after = buildCoverage({ episodes: await listEpisodes(), vocab: loadVocab(), grammar: loadGrammar() });
+  const lost = [5, 6].flatMap((lvl) => {
+    const still = new Set(after.words[lvl].uncovered.map((w) => w.word));
+    const was = new Set(coverage.words[lvl].uncovered.map((w) => w.word));
+    return [...still].filter((w) => !was.has(w));
+  });
+  if (lost.length) {
+    fs.writeFileSync(file, original);
+    throw new Error(`revision rejected: drops covered words ${lost.join(' ')}`);
+  }
   const log = readLog();
   log[episode.id] = { at: new Date().toISOString().slice(0, 10), words: result.used };
   writeLog(log);
