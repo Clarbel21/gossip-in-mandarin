@@ -86,8 +86,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "行行行。至于中介小哥嘛，最近老带人来看房，还夸咱家采光好——什么意思，你们懂的哈。",
-      "en": "Fine, fine. As for the agent, he keeps bringing people to view the place and even compliments our lighting—draw your own conclusions.",
+      "text": "行行行。至于中介小哥嘛，最近老带人来看房，人家生意兴旺得很，还夸咱家采光好——什么意思，你们懂的哈。",
+      "en": "Fine, fine. As for the agent, he keeps bringing people to view the place—his business is booming—and he even compliments our lighting. Draw your own conclusions.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -124,8 +124,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用鉴定？合着咱仨在她眼里就是绊脚石呗！行，这回咱仨头一回同仇敌忾。",
-      "en": "Why appraise anything? So we three are just obstacles in her way! Fine—for once, the three of us fight on the same side.",
+      "text": "这还用鉴定？我又不是行走的辞典！合着咱仨在她眼里就是绊脚石呗！行，这回咱仨头一回同仇敌忾。",
+      "en": "Why appraise anything? I'm not a walking dictionary! So we three are just obstacles in her way! Fine—for once, the three of us fight on the same side.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -206,8 +206,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "哎，群里又弹出来一条语音！第四条……这回的语气，完全是讨好人的模样。",
-      "en": "Hey, another voice message just popped up! The fourth one... and this time her tone is completely sweet-talking.",
+      "text": "哎，群里又弹出来一条语音！第四条……我把音量调大点听听——这回的语气，完全是讨好人的模样。",
+      "en": "Hey, another voice message just popped up! The fourth one... let me turn the volume up—and this time her tone is completely sweet-talking.",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
@@ -352,7 +352,10 @@
       "搞好",
       "防范",
       "通红",
-      "一齐"
+      "一齐",
+      "辞典",
+      "兴旺",
+      "音量"
     ],
     "grammar": [
       "g6-bu-bu",
@@ -360,16 +363,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.928082191780822,
-    "challengeShare": 0.13356164383561644,
+    "knownCoverage": 0.9288079470198676,
+    "challengeShare": 0.13410596026490065,
     "coverageByLevel": {
-      "1": 0.5958904109589042,
-      "2": 0.7243150684931506,
-      "3": 0.7962328767123288,
-      "4": 0.8287671232876712,
-      "5": 0.8852739726027398,
-      "6": 0.928082191780822,
-      "7": 0.9657534246575342
+      "1": 0.5927152317880795,
+      "2": 0.7201986754966887,
+      "3": 0.7947019867549668,
+      "4": 0.8278145695364238,
+      "5": 0.8841059602649006,
+      "6": 0.9288079470198676,
+      "7": 0.9668874172185431
     },
     "aboveLevel": [
       "抖",
@@ -381,6 +384,7 @@
       "好心",
       "叫好",
       "语气",
+      "行走",
       "扛",
       "要不",
       "耗",
@@ -391,6 +395,6 @@
       "算盘",
       "缓缓"
     ],
-    "gradedAt": "2026-12-11T14:26:51.897Z"
+    "gradedAt": "2026-12-11T14:37:24.304Z"
   }
 }

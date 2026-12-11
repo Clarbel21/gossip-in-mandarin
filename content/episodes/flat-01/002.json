@@ -60,6 +60,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "后面还有呢，写得跟法语似的，绕来绕去全得猜。",
+      "en": "There's more—she writes like it's French, all roundabout, you have to guess what she means.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "\"请诸位共同维护公共空间……\"这不明摆着话里有话吗？句句都在说我！",
       "en": "\"Would everyone please help keep the shared space tidy...\" That obviously means something else, right? Every line is about me!",
       "tone": "annoyed",
@@ -115,8 +122,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "小周！你这话什么意思？说来说去不就是在说我吗？",
-      "en": "Xiaozhou! What's that supposed to mean? So you're saying it's actually me?",
+      "text": "小周！你这话什么意思？说来说去不就是在说我吗？我这心里深深一疼。",
+      "en": "Xiaozhou! What's that supposed to mean? So you're saying it's actually me? That one stings, deep down.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -177,10 +184,24 @@
       ]
     },
     {
+      "speaker": "dayu",
+      "text": "行吧，厨房是该做个大美容了，这点我认。",
+      "en": "Fine, the kitchen could use a full makeover—I'll admit that much.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaozhou",
       "text": "再说了，冰箱里那瓶果酱都过期仨月了，她也不是光说你一个人啊。",
       "en": "Besides, that jar of jam in the fridge expired three months ago—she's not just talking about you.",
       "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "外卖盒子和过期果酱摆一块儿，这搭配……行，也不光我一个。",
+      "en": "Takeout boxes next to expired jam—what a combo... fine, I'm not the only one at fault.",
+      "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
@@ -378,34 +399,38 @@
   },
   "createdAt": "2026-12-01T03:44:50.747Z",
   "grading": {
-    "knownCoverage": 0.907035175879397,
-    "challengeShare": 0.10050251256281408,
+    "knownCoverage": 0.9040178571428571,
+    "challengeShare": 0.10267857142857142,
     "coverageByLevel": {
-      "1": 0.6231155778894473,
-      "2": 0.7587939698492462,
-      "3": 0.8391959798994975,
-      "4": 0.8768844221105527,
-      "5": 0.907035175879397,
-      "6": 0.9346733668341709,
-      "7": 0.9773869346733668
+      "1": 0.6138392857142857,
+      "2": 0.75,
+      "3": 0.8258928571428571,
+      "4": 0.8638392857142857,
+      "5": 0.9040178571428571,
+      "6": 0.9397321428571429,
+      "7": 0.9799107142857143
     },
     "aboveLevel": [
       "炸弹",
       "温馨",
       "懒得",
       "物品",
+      "法语",
       "诸位",
       "当面",
       "皇帝",
       "仇",
+      "深深",
       "要不",
       "算了",
       "本质",
       "不肯",
       "开口",
+      "美容",
       "再说",
       "果酱",
       "过期",
+      "搭配",
       "谦虚",
       "辩解",
       "聊",
@@ -415,7 +440,7 @@
       "哪知道",
       "憋"
     ],
-    "gradedAt": "2026-12-11T14:31:00.747Z"
+    "gradedAt": "2026-12-11T14:36:56.010Z"
   },
   "focus": {
     "words": [
@@ -426,7 +451,11 @@
       "炸弹",
       "皇帝",
       "果酱",
-      "谦虚"
+      "谦虚",
+      "美容",
+      "搭配",
+      "法语",
+      "深深"
     ],
     "grammar": [
       "g6-suanle"

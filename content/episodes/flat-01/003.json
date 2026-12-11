@@ -89,6 +89,12 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "dayu",
+      "text": "等阿晴回来，这客厅马上就得成战场，你们俩都给我沉住气。",
+      "en": "When A-Qing gets back, this living room's about to become a battlefield — you two keep your cool.",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "aqing",
       "text": "回来啦？怎么都坐这儿呢。",
       "en": "Hey, I'm back. Why's everyone sitting out here?",
@@ -114,8 +120,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "顺路？他家在城东，咱家在城西，这路是绕着地球走的吧？",
-      "en": "On the way? His place is east, ours is west. What kind of route is that, around the globe?",
+      "text": "顺路？他家在城东，咱家在城西，这路是绕着地球走的吧？我看他洗澡洗得还挺骄傲的，都洗出优越感了。",
+      "en": "On the way? His place is east, ours is west. What kind of route is that, around the globe? And he sounds pretty proud of it too — like showering here is a privilege.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -379,16 +385,16 @@
   },
   "createdAt": "2026-12-01T03:59:59.403Z",
   "grading": {
-    "knownCoverage": 0.9081885856079405,
-    "challengeShare": 0.0967741935483871,
+    "knownCoverage": 0.9059633027522935,
+    "challengeShare": 0.10550458715596331,
     "coverageByLevel": {
-      "1": 0.652605459057072,
-      "2": 0.7766749379652605,
-      "3": 0.8486352357320099,
-      "4": 0.8759305210918115,
-      "5": 0.9081885856079405,
-      "6": 0.9305210918114144,
-      "7": 0.9751861042183623
+      "1": 0.6490825688073395,
+      "2": 0.7775229357798165,
+      "3": 0.8440366972477065,
+      "4": 0.8738532110091743,
+      "5": 0.9059633027522935,
+      "6": 0.9311926605504587,
+      "7": 0.9770642201834863
     },
     "aboveLevel": [
       "浴室",
@@ -396,10 +402,14 @@
       "锦旗",
       "算了",
       "要不",
+      "战场",
       "啦",
       "聊",
       "顺路",
       "嘛",
+      "骄傲",
+      "优越",
+      "感",
       "公道",
       "噪音",
       "捅",
@@ -411,7 +421,7 @@
       "好歹",
       "换成"
     ],
-    "gradedAt": "2026-12-11T13:09:18.598Z"
+    "gradedAt": "2026-12-11T14:37:03.348Z"
   },
   "focus": {
     "words": [
@@ -420,7 +430,9 @@
       "违反",
       "摄像机",
       "起到",
-      "传言"
+      "传言",
+      "战场",
+      "骄傲"
     ],
     "grammar": []
   }
