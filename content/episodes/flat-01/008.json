@@ -223,8 +223,14 @@
     },
     {
       "speaker": "dayu",
-      "text": "话说一半最烦人！你俩要是互相说风凉话，我面都白煮了，到底谁喝的？",
-      "en": "Half-sentences drive me crazy! If you two are just going to snipe at each other, my noodles were wasted. Whose were they?",
+      "text": "有屁快放！你又不是飞行员，话说错了还能把飞机说下来不成？",
+      "en": "Spit it out! You're not a pilot—one wrong word won't crash the plane!",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "话说一半最烦人！你俩要是互相说风凉话，跟做化学实验似的，一碰就炸，我面都白煮了，到底谁喝的？",
+      "en": "Half-sentences drive me crazy! You two sniping at each other is like a chemistry experiment—one spark and it blows up. My noodles were wasted. Whose were they?",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -233,8 +239,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "唉，其实那些酸奶……一直是阿豪喝的。你们俩吵了好几个月，怪可惜的哈。",
-      "en": "Sigh... those yogurts were Ahao's all along. You two argued about them for months. Kind of a shame, isn't it.",
+      "text": "唉，其实那些酸奶……一直是阿豪喝的。你们俩吵了好几个月，说遗憾也挺遗憾的哈。",
+      "en": "Sigh... those yogurts were Ahao's all along. You two argued about them for months. Honestly, it's kind of a regret, isn't it.",
       "tone": "twist",
       "pauseAfterMs": 700
     },
@@ -356,7 +362,10 @@
       "名义",
       "求职",
       "王子",
-      "探讨"
+      "探讨",
+      "化学",
+      "飞行员",
+      "遗憾"
     ],
     "grammar": [
       "g6-dong-a-xi-a",
@@ -365,16 +374,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9353796445880452,
-    "challengeShare": 0.12924071082390953,
+    "knownCoverage": 0.9370199692780338,
+    "challengeShare": 0.13210445468509985,
     "coverageByLevel": {
-      "1": 0.5831987075928917,
-      "2": 0.7269789983844911,
-      "3": 0.8126009693053312,
-      "4": 0.8481421647819063,
-      "5": 0.8852988691437803,
-      "6": 0.9353796445880452,
-      "7": 0.9709208400646203
+      "1": 0.5852534562211982,
+      "2": 0.7265745007680492,
+      "3": 0.8125960061443932,
+      "4": 0.8463901689708141,
+      "5": 0.8817204301075269,
+      "6": 0.9370199692780338,
+      "7": 0.9708141321044547
     },
     "aboveLevel": [
       "担当",
@@ -397,6 +406,6 @@
       "塌",
       "唉"
     ],
-    "gradedAt": "2026-12-11T14:31:00.751Z"
+    "gradedAt": "2026-12-11T14:37:56.893Z"
   }
 }

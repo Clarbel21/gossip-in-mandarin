@@ -93,6 +93,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "再说老家那条高铁去年就开通了，两个小时直达，我随时能回来，怕什么？",
+      "en": "Besides, that high-speed rail line back home opened last year — two hours direct, I can come back anytime. What's to be scared of?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "……行行行，我还嘴硬什么呀。不瞒你说，老家的一个集团想让我回去带团队，职位比现在高不少。",
       "en": "...Fine, fine, why keep denying it. To be honest, a company back home wants me to go back and lead a team, a much higher position than now.",
       "tone": "confiding",
@@ -164,6 +171,13 @@
         "expr:you-yi-shuo-yi",
         "expr:shuo-feng-liang-hua"
       ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我觉得吧，这事儿到底靠不靠谱，还是得实践了才知道，光在这儿想没用。",
+      "en": "Um… I think, whether it actually works out or not, you'll only know once you put it into practice — just thinking about it here is useless.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
@@ -243,8 +257,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "听明白了没？我现在还没签，一切没准儿。你们先说说，换你们怎么选？",
-      "en": "Got it? I haven't signed yet — anything could happen. So tell me first: if it were you, what would you pick?",
+      "text": "听明白了没？我现在还没签，一切没准儿。我听听嘛，也该听取一下你们的意见了——换你们怎么选？",
+      "en": "Got it? I haven't signed yet — anything could happen. Come on, it's about time I listened to your opinions — if it were you, what would you pick?",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -376,7 +390,10 @@
       "特地",
       "通讯",
       "协商",
-      "不仅仅"
+      "不仅仅",
+      "开通",
+      "实践",
+      "听取"
     ],
     "grammar": [
       "g5-manner-adverbs",
@@ -384,16 +401,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8935361216730038,
-    "challengeShare": 0.11005692599620494,
+    "knownCoverage": 0.889273356401384,
+    "challengeShare": 0.11398963730569948,
     "coverageByLevel": {
-      "1": 0.6406844106463878,
-      "2": 0.7376425855513308,
-      "3": 0.7870722433460076,
-      "4": 0.8288973384030418,
-      "5": 0.8935361216730038,
-      "6": 0.9524714828897338,
-      "7": 0.9885931558935361
+      "1": 0.6349480968858131,
+      "2": 0.7387543252595156,
+      "3": 0.7889273356401384,
+      "4": 0.8304498269896193,
+      "5": 0.889273356401384,
+      "6": 0.9515570934256056,
+      "7": 0.9878892733564014
     },
     "aboveLevel": [
       "办公",
@@ -408,6 +425,9 @@
       "大惊小怪",
       "哦",
       "通讯",
+      "再说",
+      "开通",
+      "直达",
       "团队",
       "哇",
       "协商",
@@ -418,6 +438,8 @@
       "节奏",
       "哭笑不得",
       "打岔",
+      "谱",
+      "实践",
       "算是",
       "温馨",
       "铺",
@@ -431,8 +453,9 @@
       "特地",
       "道歉",
       "算了",
-      "摊"
+      "摊",
+      "听取"
     ],
-    "gradedAt": "2026-12-11T14:26:51.914Z"
+    "gradedAt": "2026-12-11T14:38:07.296Z"
   }
 }

@@ -97,8 +97,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "通了。刘阿姨说她根本不认识什么林姐，也从没让谁来看房。",
-      "en": "She picked up. Liu Ayi says she doesn't know any Lin Jie at all, and never sent anyone to view the place.",
+      "text": "通了。不料刘阿姨说她根本不认识什么林姐，也从没让谁来看房。",
+      "en": "She picked up. To my surprise, Liu Ayi says she doesn't know any Lin Jie at all, and never sent anyone to view the place.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -118,6 +118,13 @@
       "targets": [
         "expr:shui-xin-a"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "你看她发消息那调调，一口一个'贵住户'，跟念文件似的，不知道的还以为来了位处长。",
+      "en": "Look at how she texts — 'dear resident' this, 'dear resident' that, like she's reading an official memo. You'd think a department head moved in.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
@@ -210,8 +217,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "话是这么说，可咱得理智点，他到底想干嘛？明天回林姐，还是直接上楼找张叔？你们说说看。",
-      "en": "That may be so, but let's be rational — what does he actually want? Reply to Lin Jie tomorrow, or go upstairs and talk to Zhang face to face? What do you all think?",
+      "text": "张叔？他平时见着猫就皱眉，这回指定有别的目的，咱们先别急着谢人家。",
+      "en": "Uncle Zhang? He frowns every time he sees the cat — he's definitely got some other agenda. Let's not rush to thank him.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "话是这么说，可咱得理智点，也得灵活点，他到底想干嘛？明天回林姐，还是直接上楼找张叔？你们说说看。",
+      "en": "That may be so, but let's be rational — and flexible too. What does he actually want? Reply to Lin Jie tomorrow, or go upstairs and talk to Zhang face to face? What do you all think?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -336,7 +350,11 @@
       "终止",
       "不怎么",
       "理智",
-      "老鼠"
+      "老鼠",
+      "处长",
+      "指定",
+      "不料",
+      "灵活"
     ],
     "grammar": [
       "g5-passive3",
@@ -345,16 +363,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8977955911823647,
-    "challengeShare": 0.11222444889779559,
+    "knownCoverage": 0.8892921960072595,
+    "challengeShare": 0.11978221415607986,
     "coverageByLevel": {
-      "1": 0.5811623246492986,
-      "2": 0.7294589178356713,
-      "3": 0.8156312625250501,
-      "4": 0.8577154308617234,
-      "5": 0.8977955911823647,
-      "6": 0.9418837675350702,
-      "7": 0.9579158316633266
+      "1": 0.5716878402903811,
+      "2": 0.7223230490018149,
+      "3": 0.8112522686025408,
+      "4": 0.852994555353902,
+      "5": 0.8892921960072595,
+      "6": 0.9364791288566243,
+      "7": 0.956442831215971
     },
     "aboveLevel": [
       "震",
@@ -363,9 +381,13 @@
       "要不",
       "算了",
       "拖",
+      "不料",
       "从没",
       "自称",
       "混",
+      "住户",
+      "不知",
+      "处长",
       "聊",
       "跟上",
       "同",
@@ -380,8 +402,11 @@
       "踏实",
       "眼神",
       "凶",
-      "理智"
+      "皱",
+      "指定",
+      "理智",
+      "灵活"
     ],
-    "gradedAt": "2026-12-11T14:31:00.756Z"
+    "gradedAt": "2026-12-11T14:38:38.109Z"
   }
 }

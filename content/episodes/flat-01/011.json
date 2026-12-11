@@ -62,8 +62,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "那个……我昨晚其实已经偷偷摸过底了哈。翻了林姐的朋友圈，恰好翻到她转过找室友的帖子。",
-      "en": "Well... I actually already quietly did some digging on her last night. Went through Lin Jie's Moments — and as it happens, she'd reposted a roommate listing.",
+      "text": "那个……我昨晚其实已经偷偷摸过底了哈。翻了林姐的朋友圈，恰好翻到她转过找室友的帖子，我还把那网页翻来覆去看了半天。",
+      "en": "Well... I actually already quietly did some digging on her last night. Went through Lin Jie's Moments — and as it happens, she'd reposted a roommate listing. I went over that webpage again and again.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -220,8 +220,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "行，但规矩得说在前头，她进来就得遵守。这事儿不能惯着，看她怎么接。",
-      "en": "Fine, but the house rules come first — if she moves in, she follows them. We can't let this slide — let's see how she responds.",
+      "text": "行，但规矩得说在前头，她进来就得遵守，不守我还得纠正她。这事儿不能惯着，看她怎么接。",
+      "en": "Fine, but the house rules come first — if she moves in, she follows them, and if she doesn't, I'll be the one to correct her. We can't let this slide — let's see how she responds.",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
@@ -248,8 +248,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "要是你们，是先回她，还是先去找刘阿姨问清楚？这时候怎么回才恰当啊？",
-      "en": "If it were you — reply to her first, or go straight to Auntie Liu to get the full story? What's the right way to answer her at a moment like this?",
+      "text": "要是你们，是先回她，还是先去找刘阿姨问清楚？这时候怎么应对才恰当啊？",
+      "en": "If it were you — reply to her first, or go straight to Auntie Liu to get the full story? How do you handle this the right way at a moment like this?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -355,7 +355,10 @@
       "薯片",
       "多方面",
       "恰好",
-      "过渡"
+      "过渡",
+      "网页",
+      "应对",
+      "纠正"
     ],
     "grammar": [
       "g5-state-comp2",
@@ -363,16 +366,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8819875776397516,
-    "challengeShare": 0.12603305785123967,
+    "knownCoverage": 0.8777555110220441,
+    "challengeShare": 0.13,
     "coverageByLevel": {
-      "1": 0.6086956521739131,
-      "2": 0.7329192546583851,
-      "3": 0.7950310559006211,
-      "4": 0.8302277432712215,
-      "5": 0.8819875776397516,
-      "6": 0.9254658385093167,
-      "7": 0.9627329192546584
+      "1": 0.6072144288577155,
+      "2": 0.7294589178356713,
+      "3": 0.7915831663326653,
+      "4": 0.8276553106212425,
+      "5": 0.8777555110220441,
+      "6": 0.9258517034068137,
+      "7": 0.9639278557114228
     },
     "aboveLevel": [
       "睁",
@@ -380,6 +383,8 @@
       "宠物",
       "恰好",
       "帖子",
+      "网页",
+      "翻来覆去",
       "外企",
       "文",
       "自我",
@@ -404,9 +409,11 @@
       "打仗",
       "互动",
       "规矩",
+      "纠正",
       "惯",
+      "应对",
       "恰当"
     ],
-    "gradedAt": "2026-12-11T14:26:51.918Z"
+    "gradedAt": "2026-12-11T14:38:28.143Z"
   }
 }
