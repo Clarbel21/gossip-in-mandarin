@@ -79,8 +79,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "不像裁员。Kevin出来的时候说了句 value alignment，我猜是合并会谈。",
-      "en": "Doesn't look like layoffs. Kevin said \"value alignment\" on the way out — my guess is merger talks.",
+      "text": "不像裁员。Kevin出来的时候说了句 value alignment，说白了就是价值观认同，我猜是合并会谈。",
+      "en": "Doesn't look like layoffs. Kevin said \"value alignment\" on the way out — basically, shared values. My guess is merger talks.",
       "tone": "twist",
       "pauseAfterMs": 500
     },
@@ -346,7 +346,8 @@
       "共计",
       "劳动",
       "向上",
-      "卫星"
+      "卫星",
+      "认同"
     ],
     "grammar": [
       "g5-you3",
@@ -354,16 +355,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9191489361702128,
-    "challengeShare": 0.09148936170212765,
+    "knownCoverage": 0.9135021097046413,
+    "challengeShare": 0.0970464135021097,
     "coverageByLevel": {
-      "1": 0.5808510638297872,
-      "2": 0.7297872340425532,
-      "3": 0.8106382978723404,
-      "4": 0.8446808510638298,
-      "5": 0.9191489361702128,
-      "6": 0.9340425531914893,
-      "7": 0.9744680851063829
+      "1": 0.5759493670886076,
+      "2": 0.7236286919831224,
+      "3": 0.8059071729957806,
+      "4": 0.8396624472573839,
+      "5": 0.9135021097046413,
+      "6": 0.930379746835443,
+      "7": 0.9746835443037974
     },
     "aboveLevel": [
       "删",
@@ -372,6 +373,9 @@
       "落地",
       "路过",
       "裁员",
+      "说白了",
+      "价值观",
+      "认同",
       "捡",
       "揉",
       "团队",
@@ -388,6 +392,6 @@
       "惊",
       "押"
     ],
-    "gradedAt": "2026-12-10T15:47:21.063Z"
+    "gradedAt": "2026-12-11T13:21:55.694Z"
   }
 }

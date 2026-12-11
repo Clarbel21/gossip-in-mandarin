@@ -148,8 +148,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句。这事儿没那么简单。一个实习生能碰到名单，说明她来头不小。",
-      "en": "Listen to me. This isn't that simple. An intern with access to the list means she's not just any intern.",
+      "text": "听姐一句。这事儿没那么简单。一个实习生能碰到名单，说明她来头不小，这背后啊，说不定就是一场斗争。",
+      "en": "Listen to me. This isn't that simple. An intern with access to the list means she's not just any intern — behind it all, this might be a real power struggle.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -183,8 +183,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "别吧。你别这么消极，去了也是白碰钉子，人家凭什么跟你交代？",
-      "en": "Don't. Don't be so pessimistic — you'd just hit a wall. Why would she explain anything to you?",
+      "text": "别吧。你别这么消极，去了也是白碰钉子，人家凭什么跟你交代？你还想纠正她不成？",
+      "en": "Don't. Don't be so pessimistic — you'd just hit a wall. Why would she explain anything to you? You think you can talk her out of it?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -193,8 +193,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "先别打草惊蛇。这么讲吧，名单一天不落定，谁都不敢动。得等王总跟他老板把条件谈成交，才有定论。",
-      "en": "Don't startle the snake yet. Let me put it this way: until the list is finalized, nobody dares move. We have to wait for the boss and his boss to close the deal on the terms.",
+      "text": "先别打草惊蛇。这么讲吧，名单一天不落定，谁都不敢动。得等王总大力去谈，跟他老板把条件谈成交，才有定论。",
+      "en": "Don't startle the snake yet. Let me put it this way: until the list is finalized, nobody dares move. We have to wait for the boss to push hard and close the deal on the terms with his boss.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -334,21 +334,24 @@
       "仔细",
       "十足",
       "有利于",
-      "消极"
+      "消极",
+      "斗争",
+      "纠正",
+      "大力"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9149484536082474,
-    "challengeShare": 0.0979381443298969,
+    "knownCoverage": 0.908641975308642,
+    "challengeShare": 0.1037037037037037,
     "coverageByLevel": {
-      "1": 0.595360824742268,
-      "2": 0.7551546391752577,
-      "3": 0.8144329896907216,
-      "4": 0.8634020618556701,
-      "5": 0.9149484536082474,
-      "6": 0.9329896907216495,
-      "7": 0.9845360824742269
+      "1": 0.5876543209876544,
+      "2": 0.745679012345679,
+      "3": 0.8098765432098766,
+      "4": 0.8592592592592593,
+      "5": 0.908641975308642,
+      "6": 0.9358024691358025,
+      "7": 0.9851851851851852
     },
     "aboveLevel": [
       "琢磨",
@@ -364,15 +367,19 @@
       "屏幕",
       "一行",
       "删",
+      "斗争",
       "当着",
       "说白了",
       "闭",
       "真心",
       "要不",
+      "纠正",
+      "不成",
       "惊",
+      "大力",
       "定论",
       "反倒"
     ],
-    "gradedAt": "2026-12-10T15:47:21.067Z"
+    "gradedAt": "2026-12-11T13:22:04.520Z"
   }
 }

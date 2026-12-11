@@ -73,6 +73,13 @@
     },
     {
       "speaker": "zhoujie",
+      "text": "公司群里刚发的通知：'近日将进行组织调整'。这不，人就来啦。",
+      "en": "The notice just went out in the company group chat: 'organizational adjustments will be made in the coming days.' And here he is.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
       "text": "你们俩，躲这儿猜什么呢？",
       "en": "You two, hiding here guessing about what?",
       "tone": "teasing",
@@ -152,6 +159,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "zhoujie",
+      "text": "至于我为什么不在名单上？很难说。你们别瞎猜。",
+      "en": "As for why my name isn't on the list? Hard to say. Stop guessing.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
       "text": "说到底裁不裁跟我没关系——我在这项目里顶多算个打辅助的。我一旦想走，早就走了。小道消息，听不得。",
       "en": "Honestly, layoffs don't concern me — on this project I'm just playing support anyway. If I wanted to leave, I'd have left already. This kind of gossip, you shouldn't listen to it.",
@@ -222,8 +236,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "丽丽刚给我发了条短信。就一句：你们设想一下，为什么偏偏是今天，让小美单独进去？",
-      "en": "Li-li just texted me. One line: imagine this — why, of all days, did they let Xiao-mei in alone today?",
+      "text": "丽丽刚给我发了条短信。就一句：你们设想一下，为什么偏偏是今天，公司聘请了律师，还让小美单独进去？",
+      "en": "Li-li just texted me. One line: imagine this — why, of all days, did the company hire a lawyer, and let Xiao-mei in alone?",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -359,7 +373,10 @@
       "修养",
       "贺卡",
       "辅助",
-      "高大"
+      "高大",
+      "聘请",
+      "很难说",
+      "近日"
     ],
     "grammar": [
       "g5-scope-adverbs",
@@ -367,22 +384,24 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9347368421052632,
-    "challengeShare": 0.07352941176470588,
+    "knownCoverage": 0.9274509803921569,
+    "challengeShare": 0.08023483365949119,
     "coverageByLevel": {
-      "1": 0.6042105263157894,
-      "2": 0.7557894736842106,
-      "3": 0.8147368421052632,
-      "4": 0.871578947368421,
-      "5": 0.9347368421052632,
-      "6": 0.9473684210526315,
-      "7": 0.9789473684210527
+      "1": 0.592156862745098,
+      "2": 0.7490196078431373,
+      "3": 0.807843137254902,
+      "4": 0.8627450980392157,
+      "5": 0.9274509803921569,
+      "6": 0.9490196078431372,
+      "7": 0.9803921568627451
     },
     "aboveLevel": [
       "直奔",
       "打招呼",
       "聊",
       "裁员",
+      "近日",
+      "啦",
       "格",
       "挨",
       "多余",
@@ -390,13 +409,17 @@
       "新人",
       "嘛",
       "砍",
+      "至于",
+      "很难说",
+      "瞎",
       "说到底",
       "裁",
       "顶多",
       "牵",
       "哎",
-      "偏偏"
+      "偏偏",
+      "聘请"
     ],
-    "gradedAt": "2026-12-10T15:47:21.053Z"
+    "gradedAt": "2026-12-11T13:21:40.203Z"
   }
 }
