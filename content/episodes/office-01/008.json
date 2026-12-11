@@ -132,9 +132,16 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "再说好奇就是我的信仰，你让我戒掉比登天还难。",
-      "en": "Besides, curiosity is basically my religion. Asking me to quit is harder than climbing to heaven.",
+      "text": "再说好奇就是我的信仰，这也是我的人生策略，你让我戒掉比登天还难。",
+      "en": "Besides, curiosity is basically my religion — it's my life strategy. Asking me to quit is harder than climbing to heaven.",
       "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "你这不叫策略，你这叫上赶着挨打。",
+      "en": "That's not a strategy — that's volunteering to get burned.",
+      "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
@@ -203,8 +210,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "咱那个多媒体项目，号称高科技，素材早被那些盗版账号给搬烂了，一汇报倒成他牵头的正规项目了，还说要给我们广阔的发展空间。",
-      "en": "That multimedia project of ours — supposed to be all high-tech — the material got strip-mined by pirate accounts ages ago, yet in his report it's suddenly his official flagship project, and he says he's leaving us vast room to grow.",
+      "text": "咱那个多媒体项目，号称高科技，素材早被那些盗版账号给搬烂了，一汇报倒成他牵头的正规项目了，还说要给我们广阔的发展空间，说什么融合共赢。",
+      "en": "That multimedia project of ours — supposed to be all high-tech — the material got strip-mined by pirate accounts ages ago, yet in his report it's suddenly his official flagship project, and he says he's leaving us vast room to grow, talking about synergy and win-win.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -400,7 +407,10 @@
       "变更",
       "创建",
       "广阔",
-      "花费"
+      "花费",
+      "挨打",
+      "融合",
+      "策略"
     ],
     "grammar": [
       "g6-yishi-yishi",
@@ -409,18 +419,18 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9713701431492843,
-    "challengeShare": 0.17922606924643583,
+    "knownCoverage": 0.9727095516569201,
+    "challengeShare": 0.1786407766990291,
     "coverageByLevel": {
-      "1": 0.5460122699386503,
-      "2": 0.7014314928425358,
-      "3": 0.7648261758691206,
-      "4": 0.8057259713701431,
-      "5": 0.8466257668711656,
-      "6": 0.9141104294478528,
-      "7": 0.9713701431492843
+      "1": 0.5516569200779727,
+      "2": 0.6998050682261209,
+      "3": 0.7660818713450293,
+      "4": 0.8070175438596491,
+      "5": 0.8460038986354775,
+      "6": 0.9181286549707602,
+      "7": 0.9727095516569201
     },
     "aboveLevel": [],
-    "gradedAt": "2026-12-11T14:48:15.597Z"
+    "gradedAt": "2026-12-11T15:27:48.151Z"
   }
 }

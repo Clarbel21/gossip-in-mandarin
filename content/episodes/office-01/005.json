@@ -82,8 +82,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "就是。哪有那么巧。这条消息专门往收购传闻上引，手段不低。",
-      "en": "Exactly. What a coincidence that would be. That message was clearly crafted to feed the acquisition rumors — pretty clever tactic.",
+      "text": "就是。哪有那么巧。这条消息专门往收购传闻上引，手段不低。这动静要是传出去，传媒都得跟着写两篇。",
+      "en": "Exactly. What a coincidence that would be. That message was clearly crafted to feed the acquisition rumors — pretty clever tactic. If this gets out, the media will be all over it.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -167,6 +167,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "ajie",
+      "text": "他那张嘴，出厂的时候八成没装说明书，说出来的话自己都对不上。",
+      "en": "That mouth of his — they probably forgot to install the user manual at the factory. He can't even keep his own statements straight.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "zhoujie",
       "text": "大家不买账啊。他越描越黑，本来没人多想，现在全在猜。",
       "en": "Nobody's buying it. The more he explains, the worse it gets — people weren't overthinking before, now everyone's guessing.",
@@ -185,8 +192,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "这事儿没那么简单。谁来接这个位子，不是谁业绩提升快就轮到谁的。",
-      "en": "There's more to this than meets the eye. Who takes over isn't just whoever improved their numbers fastest.",
+      "text": "这事儿没那么简单，很难说。谁来接这个位子，不是谁业绩提升快就轮到谁的。",
+      "en": "There's more to this than meets the eye — hard to say. Who takes over isn't just whoever improved their numbers fastest.",
       "tone": "twist",
       "pauseAfterMs": 500
     },
@@ -269,8 +276,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "要是截图里那句话是真的，你觉得周六团建你还敢去吗？留言跟我说说！",
-      "en": "If what's in that screenshot is true, would you still dare to show up to Saturday's team building? Leave a comment and tell me!",
+      "text": "要是截图里那句话是真的，你觉得周六团建你还敢去吗？留言跟我说说，这评论区都快成八卦热线了！",
+      "en": "If what's in that screenshot is true, would you still dare to show up to Saturday's team building? Leave a comment and tell me — this comment section is basically a gossip hotline now!",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -396,7 +403,11 @@
       "总经理",
       "地板",
       "持有",
-      "提升"
+      "提升",
+      "很难说",
+      "说明书",
+      "传媒",
+      "热线"
     ],
     "grammar": [
       "g6-prefix",
@@ -404,16 +415,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9208791208791208,
-    "challengeShare": 0.12967032967032968,
+    "knownCoverage": 0.9216867469879518,
+    "challengeShare": 0.13453815261044177,
     "coverageByLevel": {
-      "1": 0.5802197802197803,
-      "2": 0.6923076923076923,
-      "3": 0.7868131868131868,
-      "4": 0.8175824175824176,
-      "5": 0.8747252747252747,
-      "6": 0.9208791208791208,
-      "7": 0.9758241758241758
+      "1": 0.5763052208835341,
+      "2": 0.6947791164658634,
+      "3": 0.7871485943775101,
+      "4": 0.8152610441767069,
+      "5": 0.8694779116465864,
+      "6": 0.9216867469879518,
+      "7": 0.9779116465863453
     },
     "aboveLevel": [
       "撤",
@@ -421,9 +432,11 @@
       "憋",
       "口水",
       "传闻",
+      "动静",
       "行政",
       "裁员",
       "私下",
+      "出厂",
       "位子",
       "业绩",
       "裁",
@@ -434,8 +447,9 @@
       "告",
       "标点",
       "下手",
-      "截"
+      "截",
+      "八卦"
     ],
-    "gradedAt": "2026-12-11T15:12:54.619Z"
+    "gradedAt": "2026-12-11T15:27:18.966Z"
   }
 }

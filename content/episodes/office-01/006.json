@@ -160,8 +160,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "那倒是，可公司对我们也不算差吧，长远看……",
-      "en": "True, but the company hasn't treated us badly, has it? Long-term...",
+      "text": "那倒是，可公司对我们也不算差吧，我还抱着'再熬一熬就好了'的信念呢，长远看……",
+      "en": "True, but the company hasn't treated us badly, has it? I'm still holding on to the belief that if we tough it out a bit longer... long-term...",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -212,8 +212,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "别吧，我还在幻想年底拿了年终奖去考驾照呢。",
-      "en": "No way, I'm still dreaming of getting a year-end bonus and using it to get my driver's licence.",
+      "text": "别吧，我还在幻想年底拿了年终奖去报考驾照呢。",
+      "en": "No way, I'm still dreaming of getting a year-end bonus and signing up for my driver's licence test.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -246,9 +246,16 @@
       "pauseAfterMs": 800
     },
     {
+      "speaker": "xiaolin",
+      "text": "高三成？！我工资交完房租，剩下的也就够换个热水器，你居然还在这儿犹豫？",
+      "en": "Thirty percent?! My pay, after rent, is just about enough to replace a water heater — and you're still hesitating?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "zhoujie",
-      "text": "……啧，这下有意思了，跟看人下象棋似的。",
-      "en": "...Tsk. Now this is getting interesting — like watching someone play chess.",
+      "text": "……啧，这下有意思了，缘分这东西有时候就是这么奇妙，跟看人下象棋似的。",
+      "en": "...Tsk. Now this is getting interesting — fate works in funny ways sometimes, like watching someone play chess.",
       "tone": "deadpan",
       "pauseAfterMs": 900
     },
@@ -383,7 +390,11 @@
       "占有",
       "细菌",
       "新兴",
-      "约定"
+      "约定",
+      "信念",
+      "热水器",
+      "奇妙",
+      "报考"
     ],
     "grammar": [
       "g6-na-dao-shi",
@@ -393,16 +404,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9377880184331797,
-    "challengeShare": 0.0967741935483871,
+    "knownCoverage": 0.9371069182389937,
+    "challengeShare": 0.10062893081761007,
     "coverageByLevel": {
-      "1": 0.6036866359447005,
-      "2": 0.7350230414746544,
-      "3": 0.7949308755760369,
-      "4": 0.847926267281106,
-      "5": 0.9032258064516129,
-      "6": 0.9377880184331797,
-      "7": 0.9815668202764977
+      "1": 0.5974842767295597,
+      "2": 0.7295597484276729,
+      "3": 0.790356394129979,
+      "4": 0.8406708595387841,
+      "5": 0.89937106918239,
+      "6": 0.9371069182389937,
+      "7": 0.9832285115303984
     },
     "aboveLevel": [
       "拎",
@@ -417,12 +428,14 @@
       "传闻",
       "丢人",
       "不算",
+      "熬",
       "率",
       "哎",
       "拦",
       "年终",
-      "哦"
+      "哦",
+      "缘分"
     ],
-    "gradedAt": "2026-12-11T15:12:54.627Z"
+    "gradedAt": "2026-12-11T15:27:28.231Z"
   }
 }

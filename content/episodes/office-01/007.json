@@ -92,6 +92,20 @@
       ]
     },
     {
+      "speaker": "ajie",
+      "text": "行吧，你那脑补剧编得比说母语还顺溜，不写剧本可惜了。",
+      "en": "Fine. You improvise drama more fluently than your native language. What a waste you're not a screenwriter.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，社死现场，我先撤离一下……不行，你们扶着我。",
+      "en": "Oh no, oh no, this is a social-death scene — I need to evacuate first... no wait, somebody hold me up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "不是，你听我说完——那我那截图留着还有啥用处？他是不是新官上任，要拿市场部开刀？",
       "en": "No wait, hear me out — then what use is my screenshot even? Is he, as the new boss, planning to make an example of the marketing department?",
@@ -180,8 +194,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "用不着你操心裁员的事，八成是转正的流程，别自己吓自己。",
-      "en": "You don't need to worry about layoffs — it's probably just her conversion-to-fulltime paperwork. Don't scare yourself.",
+      "text": "用不着你操心裁员的事，八成是转正的流程，说不定还要调档案呢，别自己吓自己。",
+      "en": "You don't need to worry about layoffs — it's probably just her conversion-to-fulltime paperwork, maybe pulling her file and all. Don't scare yourself.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -358,7 +372,10 @@
       "用处",
       "开设",
       "活跃",
-      "壮观"
+      "壮观",
+      "档案",
+      "撤离",
+      "母语"
     ],
     "grammar": [
       "g6-yaoburan",
@@ -366,18 +383,18 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9654320987654321,
-    "challengeShare": 0.12285012285012285,
+    "knownCoverage": 0.9663677130044843,
+    "challengeShare": 0.12723214285714285,
     "coverageByLevel": {
-      "1": 0.5481481481481482,
-      "2": 0.6617283950617284,
-      "3": 0.7654320987654321,
-      "4": 0.837037037037037,
-      "5": 0.8839506172839506,
-      "6": 0.9135802469135802,
-      "7": 0.9654320987654321
+      "1": 0.5426008968609866,
+      "2": 0.6502242152466368,
+      "3": 0.7533632286995515,
+      "4": 0.8228699551569507,
+      "5": 0.8789237668161435,
+      "6": 0.9170403587443946,
+      "7": 0.9663677130044843
     },
     "aboveLevel": [],
-    "gradedAt": "2026-12-11T14:48:01.601Z"
+    "gradedAt": "2026-12-11T15:27:39.415Z"
   }
 }
