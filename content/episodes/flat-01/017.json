@@ -114,8 +114,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "还说定金可以先汇款过来，一分都不让我为难哈。",
-      "en": "She even said her dad could wire the deposit first, so I wouldn't be put out at all.",
+      "text": "还说定金可以先汇款过来，都不用我去收取，一分都不让我为难哈。",
+      "en": "She even said her dad could wire the deposit first—I wouldn't even have to collect it myself. How considerate.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -259,8 +259,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "买房子、喂猫、套话全是一家人？阿晴，这事儿你想不想查到底？",
-      "en": "Buying the apartment, feeding cats, pumping for info—all one family? Aqing, do you want to get to the bottom of this?",
+      "text": "买房子、喂猫、套话全是一家人？刘阿姨这是遭到算计了啊。阿晴，这事儿你想不想查到底？",
+      "en": "Buying the apartment, feeding cats, pumping for info—all one family? Liu Ayi's been schemed against. Aqing, do you want to get to the bottom of this?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -349,7 +349,9 @@
       "海外",
       "要不然",
       "汇款",
-      "爆炸"
+      "爆炸",
+      "遭到",
+      "收取"
     ],
     "grammar": [
       "g5-ke-emph",
@@ -359,16 +361,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9073724007561437,
-    "challengeShare": 0.10566037735849057,
+    "knownCoverage": 0.9037037037037037,
+    "challengeShare": 0.10905730129390019,
     "coverageByLevel": {
-      "1": 0.6049149338374291,
-      "2": 0.720226843100189,
-      "3": 0.7693761814744802,
-      "4": 0.8109640831758034,
-      "5": 0.9073724007561437,
-      "6": 0.9338374291115312,
-      "7": 0.9754253308128544
+      "1": 0.6055555555555555,
+      "2": 0.7203703703703703,
+      "3": 0.7685185185185185,
+      "4": 0.8092592592592592,
+      "5": 0.9037037037037037,
+      "6": 0.9333333333333333,
+      "7": 0.975925925925926
     },
     "aboveLevel": [
       "摩托车",
@@ -380,6 +382,7 @@
       "地段",
       "嘛",
       "定金",
+      "收取",
       "折扣",
       "低价",
       "捡",
@@ -402,8 +405,10 @@
       "打招呼",
       "伸手",
       "海外",
-      "一家人"
+      "一家人",
+      "遭到",
+      "算计"
     ],
-    "gradedAt": "2026-12-11T16:32:41.231Z"
+    "gradedAt": "2026-12-11T16:39:26.673Z"
   }
 }
