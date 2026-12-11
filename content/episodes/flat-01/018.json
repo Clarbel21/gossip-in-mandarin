@@ -59,8 +59,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "她一直在夸这房子户型一流，还说他们全家正琢磨着在深圳买楼房呢。",
-      "en": "She keeps praising this apartment's top-notch layout, saying their whole family is thinking about buying a building unit in Shenzhen.",
+      "text": "她一直在夸这房子户型一流，还说他们全家正琢磨着在深圳买房呢。",
+      "en": "She keeps praising this apartment's top-notch layout, saying their whole family is thinking about buying a place in Shenzhen.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -117,8 +117,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我还盼望他主动交一回水电费呢？做梦去吧！",
-      "en": "You think I'm hoping he'll volunteer to pay utilities one day? Dream on!",
+      "text": "盼望他主动交一回水电费？做梦去吧！",
+      "en": "Hoping he will pay the utilities on his own for once? Dream on!",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -380,8 +380,7 @@
       "冲动",
       "入学",
       "盼望",
-      "平方米",
-      "楼房"
+      "平方米"
     ],
     "grammar": [
       "g5-fuzhi",
@@ -389,16 +388,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8866799204771372,
-    "challengeShare": 0.11928429423459244,
+    "knownCoverage": 0.886,
+    "challengeShare": 0.12,
     "coverageByLevel": {
-      "1": 0.5924453280318092,
-      "2": 0.7236580516898609,
-      "3": 0.7912524850894632,
-      "4": 0.8330019880715706,
-      "5": 0.8866799204771372,
-      "6": 0.904572564612326,
-      "7": 0.9562624254473161
+      "1": 0.59,
+      "2": 0.722,
+      "3": 0.79,
+      "4": 0.832,
+      "5": 0.886,
+      "6": 0.902,
+      "7": 0.954
     },
     "aboveLevel": [
       "打喷嚏",
@@ -408,7 +407,6 @@
       "直奔",
       "夸",
       "琢磨",
-      "楼房",
       "说真的",
       "拿手",
       "平方米",
@@ -432,6 +430,6 @@
       "撕",
       "质问"
     ],
-    "gradedAt": "2026-12-11T13:12:02.027Z"
+    "gradedAt": "2026-12-11T13:46:27.825Z"
   }
 }

@@ -38,8 +38,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我说怎么手机一直震……她一个人一晚上发了五条，这次数也太多了吧，我不敢点开。",
-      "en": "So that's why my phone kept buzzing... She sent five messages tonight alone — that's way too many. I didn't dare open them.",
+      "text": "我说怎么手机一直震……她一个人一晚上发了五条，我不敢点开。",
+      "en": "So that's why my phone kept buzzing... She sent five messages tonight alone, I didn't dare open them.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "哎哎，不至于。猫的事合同里写了，合同一天不终止，谁也不能强迫咱搬。中介想让咱撤离？没门。这是法制社会，听明白了没？",
-      "en": "Hey, it's not that bad. The cat's covered in the contract. As long as the contract isn't terminated, nobody can force us out. They want us to evacuate? No way. This is a society of laws, got it?",
+      "text": "哎哎，不至于。猫的事合同里写了，合同一天不终止，谁也不能强迫咱搬。这是法制社会，听明白了没？",
+      "en": "Hey, it's not that bad. The cat's covered in the contract. As long as the contract isn't terminated, nobody can force us out. This is a society of laws, got it?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -179,8 +179,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "道理是这个道理哈。可这心里……你们懂的，我深深觉得是被人盯着。",
-      "en": "That's true, but emotionally... you know how it is, I deeply feel like someone's watching us.",
+      "text": "道理是这个道理哈。可这心里……你们懂的，总觉得被人盯着。",
+      "en": "That's true, but emotionally... you know how it is, feels like someone's watching us.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -334,10 +334,7 @@
       "通用",
       "胡同",
       "终止",
-      "次数",
       "不怎么",
-      "撤离",
-      "深深",
       "理智"
     ],
     "grammar": [
@@ -346,20 +343,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8975903614457831,
-    "challengeShare": 0.11244979919678715,
+    "knownCoverage": 0.9004149377593361,
+    "challengeShare": 0.10995850622406639,
     "coverageByLevel": {
-      "1": 0.5923694779116466,
-      "2": 0.7389558232931727,
-      "3": 0.8152610441767069,
-      "4": 0.857429718875502,
-      "5": 0.8975903614457831,
-      "6": 0.9417670682730924,
-      "7": 0.9578313253012049
+      "1": 0.5892116182572614,
+      "2": 0.7365145228215768,
+      "3": 0.8174273858921162,
+      "4": 0.8589211618257261,
+      "5": 0.9004149377593361,
+      "6": 0.9398340248962656,
+      "7": 0.9564315352697096
     },
     "aboveLevel": [
       "震",
-      "次数",
       "嘛",
       "要不",
       "算了",
@@ -374,15 +370,13 @@
       "当成",
       "哎",
       "不至于",
-      "撤离",
       "最佳",
       "命",
-      "深深",
       "盯",
       "眼神",
       "凶",
       "理智"
     ],
-    "gradedAt": "2026-12-11T13:10:52.514Z"
+    "gradedAt": "2026-12-11T13:46:27.797Z"
   }
 }

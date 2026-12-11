@@ -87,8 +87,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "不会吧……是不是有人给他透风了？公司将要有什么大动作，他到底想查出什么？这是要让谁背锅啊？",
-      "en": "No way… did someone leak info to him? Is the company about to make some big move — what's he actually trying to find out? Who's he trying to pin this on?",
+      "text": "不会吧……是不是有人给他透风了？他到底想查出什么？这是要让谁背锅啊？",
+      "en": "No way… did someone leak info to him? What's he actually trying to find out? Who's he trying to pin this on?",
       "tone": "curious",
       "pauseAfterMs": 400,
       "targets": [
@@ -107,8 +107,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "道理我都懂，可我工资刚涨啊！真被裁了，损失太大了，听说他们那边管这叫'优化人员配置'，往后一年都缓不过来。",
-      "en": "I get the logic, but I just got a raise! If I get laid off — they call it 'optimizing staffing' — the loss is huge, I won't recover for a whole year.",
+      "text": "道理我都懂，可我工资刚涨啊！真被裁了，损失太大了，往后一年都缓不过来。还\"优化人员配置\"，说得真好听。",
+      "en": "I get it, but I just got a raise! If I am laid off, it is a huge loss. I would not recover for a year. And they call it \"optimising staffing\". Sounds lovely.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -266,7 +266,6 @@
       "分类",
       "治理",
       "如同",
-      "将要",
       "监督",
       "配置"
     ],
@@ -276,16 +275,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9345238095238095,
-    "challengeShare": 0.1130952380952381,
+    "knownCoverage": 0.9329268292682927,
+    "challengeShare": 0.11585365853658537,
     "coverageByLevel": {
-      "1": 0.5625,
-      "2": 0.7023809523809523,
-      "3": 0.7767857142857143,
-      "4": 0.8303571428571429,
-      "5": 0.8958333333333334,
-      "6": 0.9345238095238095,
-      "7": 0.9642857142857143
+      "1": 0.5609756097560976,
+      "2": 0.7012195121951219,
+      "3": 0.774390243902439,
+      "4": 0.8292682926829268,
+      "5": 0.8932926829268293,
+      "6": 0.9329268292682927,
+      "7": 0.9634146341463414
     },
     "aboveLevel": [
       "财务",
@@ -293,12 +292,12 @@
       "谱",
       "没落",
       "裁",
-      "优化",
       "缓",
+      "优化",
       "溜",
       "一眼",
       "分寸"
     ],
-    "gradedAt": "2026-12-11T13:20:06.925Z"
+    "gradedAt": "2026-12-11T13:46:27.877Z"
   }
 }

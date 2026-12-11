@@ -38,8 +38,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "手里还拎着人家的工牌袋。而且那是昨天傍晚，可他今天请的是看牙的假啊！",
-      "en": "And he was carrying their employee badge bag — yesterday evening, no less! But his leave today was for a dentist appointment!",
+      "text": "手里还拎着人家的工牌袋。可他今天请的是看牙的假啊！",
+      "en": "And he was carrying their employee badge bag. But his leave today was for a dentist appointment!",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
@@ -66,13 +66,6 @@
       "en": "This photo's as blurry as if it were pixelated—you can't even see the face. How can you say it's him?",
       "tone": "teasing",
       "pauseAfterMs": 400
-    },
-    {
-      "speaker": "xiaolin",
-      "text": "诶诶，那我也算全天候监测阿杰了吧，比打卡机还敬业。",
-      "en": "Hey, that makes me A-Jie's round-the-clock monitor — more dedicated than the attendance system.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -372,9 +365,7 @@
       "调动",
       "诊断",
       "灰色",
-      "监测",
-      "象棋",
-      "傍晚"
+      "象棋"
     ],
     "grammar": [
       "g6-na-dao-shi",
@@ -382,22 +373,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9290953545232273,
-    "challengeShare": 0.10268948655256724,
+    "knownCoverage": 0.9378238341968912,
+    "challengeShare": 0.09067357512953368,
     "coverageByLevel": {
-      "1": 0.60880195599022,
-      "2": 0.7432762836185819,
-      "3": 0.8019559902200489,
-      "4": 0.843520782396088,
-      "5": 0.8973105134474327,
-      "6": 0.9290953545232273,
-      "7": 0.9706601466992665
+      "1": 0.6139896373056994,
+      "2": 0.7461139896373057,
+      "3": 0.8082901554404145,
+      "4": 0.8523316062176166,
+      "5": 0.9093264248704663,
+      "6": 0.9378238341968912,
+      "7": 0.9792746113989638
     },
     "aboveLevel": [
       "拎",
       "咽",
       "糊",
-      "敬业",
       "发型",
       "消",
       "直达",
@@ -411,6 +401,6 @@
       "年终",
       "哦"
     ],
-    "gradedAt": "2026-12-11T13:19:37.182Z"
+    "gradedAt": "2026-12-11T13:46:27.863Z"
   }
 }
