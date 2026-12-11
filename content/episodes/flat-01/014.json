@@ -88,6 +88,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "aqing",
+      "text": "你们这阵仗，跟查违建要拆除似的哈，人家都吓傻了嘛。",
+      "en": "With this whole setup of yours, it's like you're inspecting an illegal building to demolish—he's scared stiff.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "他震惊个什么劲儿啊，脸都白了。说！聊没聊？",
       "en": "Why's he so shocked? His face went white. Talk! Did you or didn't you?",
@@ -205,8 +212,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "搜索一下就知道：噪音投诉、猫的照片，都是给刘阿姨那边的评估材料。",
-      "en": "Do a quick search and you'll see: noise complaints, cat photos—all assessment material for our landlady.",
+      "text": "搜索一下做个小调研就知道：噪音投诉、猫的照片，都是给刘阿姨那边的评估材料。",
+      "en": "Do a quick little research online and you'll see: noise complaints, cat photos—all assessment material for our landlady.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -402,7 +409,9 @@
       "全新",
       "中等",
       "隐私",
-      "当天"
+      "当天",
+      "拆除",
+      "调研"
     ],
     "grammar": [
       "g5-mei-a-mei-b",
@@ -412,16 +421,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.889273356401384,
-    "challengeShare": 0.11072664359861592,
+    "knownCoverage": 0.8866666666666667,
+    "challengeShare": 0.11333333333333333,
     "coverageByLevel": {
-      "1": 0.5761245674740484,
-      "2": 0.7249134948096886,
-      "3": 0.7889273356401384,
-      "4": 0.8252595155709342,
-      "5": 0.889273356401384,
-      "6": 0.9325259515570934,
-      "7": 0.9636678200692042
+      "1": 0.57,
+      "2": 0.715,
+      "3": 0.7783333333333333,
+      "4": 0.8183333333333334,
+      "5": 0.8866666666666667,
+      "6": 0.9316666666666666,
+      "7": 0.9616666666666667
     },
     "aboveLevel": [
       "要不",
@@ -446,6 +455,7 @@
       "续",
       "有关",
       "再说",
+      "调研",
       "噪音",
       "全新",
       "温馨",
@@ -460,6 +470,6 @@
       "侵犯",
       "隐私"
     ],
-    "gradedAt": "2026-12-11T15:52:32.875Z"
+    "gradedAt": "2026-12-11T15:59:27.766Z"
   }
 }

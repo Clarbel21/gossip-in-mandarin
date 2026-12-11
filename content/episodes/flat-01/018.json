@@ -59,8 +59,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "她一直在夸这房子户型一流、装修精美，连小区的园林都夸了一遍，还说他们全家正琢磨着在深圳买房呢。",
-      "en": "She keeps praising this apartment's top-notch layout and beautiful finishing, even complimenting the community landscaping, saying their whole family is thinking about buying a place in Shenzhen.",
+      "text": "她一直在夸这房子户型一流、装修精美，连小区的园林都夸了一遍，还说他们全家正琢磨着从内地来深圳买房呢。",
+      "en": "She keeps praising this apartment's top-notch layout and beautiful finishing, even complimenting the community landscaping, saying their whole family back in the mainland is thinking about buying a place in Shenzhen.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -113,6 +113,13 @@
       "pauseAfterMs": 600
     },
     {
+      "speaker": "xiaozhou",
+      "text": "可能是我想多了……他不是说自己在做动画、时间自由吗？难怪一周能来五天。",
+      "en": "Maybe I'm overthinking it... Didn't he say he does animation work with a flexible schedule? No wonder he can come five days a week.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "我就说嘛！这人脸皮厚得能挡子弹，白吃白住还替全家看房，当房子是赠送的？",
       "en": "I knew it! The guy's so thick-skinned bullets would bounce off—freeloading while apartment-hunting for his whole family, like the place was a free gift!",
@@ -152,8 +159,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "你先坐下！真闹翻了咱们仨住哪儿？他们再装傻，咱们点到为止就行。",
-      "en": "Sit down first! If we blow up, where do the three of us live? If they keep playing dumb, we just drop hints and stop there.",
+      "text": "你先坐下！咱们手里的证据薄弱，真闹翻了咱们仨住哪儿？他们再装傻，咱们点到为止就行。",
+      "en": "Sit down first! The evidence we've got is thin—if we blow up, where do the three of us live? If they keep playing dumb, we just drop hints and stop there.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -203,8 +210,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "阿豪还补了一句，说他姐可不是说大话，让我们早做打算……",
-      "en": "And A-Hao added that his sister isn't just talking big, and told us to plan ahead...",
+      "text": "阿豪还补了一句，说他姐可不是说大话，背后还有她爸给她站台，让我们早做打算……",
+      "en": "And A-Hao added that his sister isn't just talking big—she's got her dad backing her up—and told us to plan ahead...",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -392,7 +399,11 @@
       "内外",
       "园林",
       "电动",
-      "写字台"
+      "写字台",
+      "薄弱",
+      "站台",
+      "动画",
+      "内地"
     ],
     "grammar": [
       "g5-fuzhi",
@@ -400,16 +411,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8798521256931608,
-    "challengeShare": 0.1256931608133087,
+    "knownCoverage": 0.8808290155440415,
+    "challengeShare": 0.12435233160621761,
     "coverageByLevel": {
-      "1": 0.5878003696857671,
-      "2": 0.7134935304990758,
-      "3": 0.7837338262476895,
-      "4": 0.8280961182994455,
-      "5": 0.8798521256931608,
-      "6": 0.9038817005545287,
-      "7": 0.9574861367837338
+      "1": 0.5924006908462867,
+      "2": 0.7184801381692574,
+      "3": 0.7875647668393783,
+      "4": 0.8307426597582038,
+      "5": 0.8808290155440415,
+      "6": 0.9084628670120898,
+      "7": 0.9602763385146805
     },
     "aboveLevel": [
       "打喷嚏",
@@ -421,6 +432,7 @@
       "精美",
       "小区",
       "琢磨",
+      "内地",
       "说真的",
       "写字台",
       "拿手",
@@ -434,6 +446,7 @@
       "嘛",
       "内外",
       "踩",
+      "动画",
       "盼望",
       "心安理得",
       "当面",
@@ -445,10 +458,11 @@
       "好家伙",
       "铺",
       "可不是",
+      "站台",
       "别提了",
       "撕",
       "质问"
     ],
-    "gradedAt": "2026-12-11T14:39:46.273Z"
+    "gradedAt": "2026-12-11T16:00:41.384Z"
   }
 }

@@ -61,6 +61,13 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "aqing",
+      "text": "要不……我先把猫送去楼下的宠物救助站待一天嘛，正好问问人家收不收。",
+      "en": "Maybe... I could drop the cat off at the pet rescue place downstairs for a day, and ask if they'd take it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaozhou",
       "text": "还有那个……能先给我指一下方位吗？张叔家在左边还是右边？我怕敲错门。",
       "en": "Also, um... could someone point me the right way? Uncle Zhang's place, left or right? I'm afraid of knocking on the wrong door.",
@@ -176,6 +183,13 @@
       "targets": [
         "expr:bie-dou-le"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我说啊，儿女的心思，当爹的哪儿猜得透。",
+      "en": "I'm telling you — how's a father supposed to guess what his kid is really thinking?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -376,7 +390,9 @@
       "冲击",
       "方位",
       "无关",
-      "父女"
+      "父女",
+      "儿女",
+      "救助"
     ],
     "grammar": [
       "g5-suizhe",
@@ -384,16 +400,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9001751313485113,
-    "challengeShare": 0.09982486865148861,
+    "knownCoverage": 0.8962108731466227,
+    "challengeShare": 0.10378912685337727,
     "coverageByLevel": {
-      "1": 0.5866900175131349,
-      "2": 0.7355516637478109,
-      "3": 0.8056042031523643,
-      "4": 0.851138353765324,
-      "5": 0.9001751313485113,
-      "6": 0.9246935201401051,
-      "7": 0.9562171628721541
+      "1": 0.5799011532125206,
+      "2": 0.7314662273476112,
+      "3": 0.7990115321252059,
+      "4": 0.8451400329489291,
+      "5": 0.8962108731466227,
+      "6": 0.9242174629324547,
+      "7": 0.9588138385502472
     },
     "aboveLevel": [
       "磨",
@@ -402,6 +418,9 @@
       "试探",
       "惯",
       "藏",
+      "宠物",
+      "救助",
+      "嘛",
       "方位",
       "趴",
       "正面",
@@ -413,8 +432,9 @@
       "蒙",
       "乖",
       "好家伙",
+      "心思",
+      "爹",
       "父女",
-      "嘛",
       "觉悟",
       "道歉",
       "限度",
@@ -424,6 +444,6 @@
       "心事",
       "审"
     ],
-    "gradedAt": "2026-12-11T15:52:32.869Z"
+    "gradedAt": "2026-12-11T15:59:18.184Z"
   }
 }

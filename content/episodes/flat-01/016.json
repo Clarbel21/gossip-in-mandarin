@@ -48,8 +48,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "就是林姐，打扮得跟走亲戚似的。开不开？",
-      "en": "It's Lin Jie, dressed up like she's visiting relatives. Do we open or not?",
+      "text": "就是林姐，打扮得跟走亲戚似的。这时节还拎着两盒茶叶来。开不开？",
+      "en": "It's Lin Jie, dressed up like she's visiting relatives. Bringing two boxes of tea at this time of year. Do we open or not?",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -85,6 +85,13 @@
       ]
     },
     {
+      "speaker": "dayu",
+      "text": "我跟你说，养猫的群体里，这种带着目的来套近乎的，我见多了。",
+      "en": "I'm telling you, among cat people, I've seen plenty of this kind — coming with an agenda, trying to buddy up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "aqing",
       "text": "我就随口一说哈，她越是热情，我心越慌，这种人一般心眼儿多。",
       "en": "Just saying, but the warmer she is, the more my heart sinks — people like that usually have a lot of tricks up their sleeve.",
@@ -103,8 +110,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "好客？她目的清楚得很，就是冲猫来的。她拉着阿晴聊了二十分钟钢琴，又聊她爸当年在刘阿姨小区修建的事，愣是没提猫一个字。",
-      "en": "Hospitable? She knows exactly what she wants: the cat. She chatted with A-Qing about piano for twenty minutes, then about her dad building things in Auntie Liu's compound, and never once mentioned the cat.",
+      "text": "好客？她目的清楚得很，就是冲猫来的。她拉着阿晴聊了二十分钟古典钢琴，又聊她爸当年在刘阿姨小区修建的事，愣是没提猫一个字。",
+      "en": "Hospitable? She knows exactly what she wants: the cat. She chatted with A-Qing about classical piano for twenty minutes, then about her dad building things in Auntie Liu's compound, and never once mentioned the cat.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -380,7 +387,10 @@
       "远离",
       "游玩",
       "大使",
-      "蓝领"
+      "蓝领",
+      "群体",
+      "时节",
+      "古典"
     ],
     "grammar": [
       "g5-shenglue",
@@ -389,16 +399,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8877005347593583,
-    "challengeShare": 0.11764705882352941,
+    "knownCoverage": 0.8888888888888888,
+    "challengeShare": 0.11952861952861953,
     "coverageByLevel": {
-      "1": 0.5543672014260249,
-      "2": 0.7254901960784313,
-      "3": 0.786096256684492,
-      "4": 0.8235294117647058,
-      "5": 0.8877005347593583,
-      "6": 0.9322638146167558,
-      "7": 0.9786096256684492
+      "1": 0.5538720538720538,
+      "2": 0.7289562289562289,
+      "3": 0.7878787878787878,
+      "4": 0.8249158249158249,
+      "5": 0.8888888888888888,
+      "6": 0.9326599326599326,
+      "7": 0.9781144781144782
     },
     "aboveLevel": [
       "梳",
@@ -416,6 +426,7 @@
       "塞",
       "好客",
       "聊",
+      "古典",
       "小区",
       "愣",
       "眯",
@@ -444,6 +455,6 @@
       "口气",
       "大使"
     ],
-    "gradedAt": "2026-12-11T15:52:32.882Z"
+    "gradedAt": "2026-12-11T16:00:04.681Z"
   }
 }
