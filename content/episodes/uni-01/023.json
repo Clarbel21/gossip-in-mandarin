@@ -152,8 +152,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "有你这么安慰人的吗？对了，他桌上还摆着一摞学生会来信，看来真在查。",
-      "en": "Is that your idea of comforting? Oh, and there was a whole stack of student union letters on his desk — looks like he's really investigating.",
+      "text": "有你这么安慰人的吗？对了，他桌上还摆着一摞学生会来信，听说连学生会信箱都塞满了投诉。",
+      "en": "Is that your idea of comforting? Oh, and there was a whole stack of student union letters on his desk — word is even the student union mailbox is stuffed with complaints.",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
@@ -173,8 +173,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "而且听说这奖学金是个试点，规矩还没定死，藏点猫腻太容易了。",
-      "en": "Plus I heard this scholarship is a pilot program — the rules aren't locked down yet, so it's easy to hide something fishy.",
+      "text": "而且听说这奖学金是个试点，早期规矩还没定死，藏点猫腻太容易了。",
+      "en": "Plus I heard this scholarship is a pilot program — the rules weren't locked down early on, so it's easy to hide something fishy.",
       "pauseAfterMs": 300
     },
     {
@@ -386,21 +386,23 @@
       "本期",
       "野生",
       "伤亡",
-      "民主"
+      "民主",
+      "早期",
+      "信箱"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.897125567322239,
-    "challengeShare": 0.10892586989409984,
+    "knownCoverage": 0.8967065868263473,
+    "challengeShare": 0.1092814371257485,
     "coverageByLevel": {
-      "1": 0.5885022692889561,
-      "2": 0.7291981845688351,
-      "3": 0.789712556732224,
-      "4": 0.8502269288956127,
-      "5": 0.897125567322239,
-      "6": 0.9364599092284418,
-      "7": 0.9742813918305597
+      "1": 0.5853293413173652,
+      "2": 0.7260479041916168,
+      "3": 0.7874251497005988,
+      "4": 0.8473053892215568,
+      "5": 0.8967065868263473,
+      "6": 0.937125748502994,
+      "7": 0.9745508982035929
     },
     "aboveLevel": [
       "趟",
@@ -425,6 +427,7 @@
       "公示",
       "露面",
       "惊",
+      "塞",
       "出面",
       "顺便",
       "捡",
@@ -450,6 +453,6 @@
       "碰上",
       "私下"
     ],
-    "gradedAt": "2026-12-11T15:25:58.876Z"
+    "gradedAt": "2026-12-11T16:06:12.647Z"
   }
 }

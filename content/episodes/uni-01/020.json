@@ -45,6 +45,12 @@
     },
     {
       "speaker": "laowang",
+      "text": "诶诶诶，你当自己是主持人念新闻呢？念得这么正式，我心态都要崩了！",
+      "en": "Hey hey hey, what are you, a news anchor? Reading it so formally — I'm about to lose it!",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
       "text": "后来呢？下半句呢？你倒是念完啊！",
       "en": "And then? What's the rest? Finish the sentence already!",
       "tone": "curious",
@@ -65,8 +71,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "完了完了，替人传话，说的不就是我昨天在食堂说的那些话吗？全校都看到了！",
-      "en": "It's over! Passing on a message — that's got to be about what I said in the cafeteria yesterday. The whole school saw it!",
+      "text": "完了完了，替人传话，说的不就是我昨天在食堂说的那些话吗？全校都看到了！这帖子一挂出来，评论区一片混乱，简直是场灾害！",
+      "en": "It's over! Passing on a message — that's got to be about what I said in the cafeteria yesterday. The whole school saw it! Once this post went up, the comment section was pure chaos — it's practically a disaster!",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -355,25 +361,30 @@
       "之中",
       "炒作",
       "稿子",
-      "徒弟"
+      "徒弟",
+      "灾害",
+      "混乱",
+      "主持人"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9028436018957346,
-    "challengeShare": 0.0971563981042654,
+    "knownCoverage": 0.8949671772428884,
+    "challengeShare": 0.1050328227571116,
     "coverageByLevel": {
-      "1": 0.5521327014218009,
-      "2": 0.6966824644549763,
-      "3": 0.7938388625592417,
-      "4": 0.8483412322274881,
-      "5": 0.9028436018957346,
-      "6": 0.9312796208530806,
-      "7": 0.9597156398104265
+      "1": 0.5361050328227571,
+      "2": 0.6849015317286652,
+      "3": 0.787746170678337,
+      "4": 0.838074398249453,
+      "5": 0.8949671772428884,
+      "6": 0.925601750547046,
+      "7": 0.9540481400437637
     },
     "aboveLevel": [
+      "主持人",
       "帖子",
       "吊",
+      "混乱",
       "从头",
       "表白",
       "也就是说",
@@ -394,6 +405,6 @@
       "勤快",
       "聊"
     ],
-    "gradedAt": "2026-12-11T15:12:54.790Z"
+    "gradedAt": "2026-12-11T16:05:46.200Z"
   }
 }

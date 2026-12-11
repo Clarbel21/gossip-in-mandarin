@@ -102,10 +102,22 @@
       "pauseAfterMs": 600
     },
     {
+      "speaker": "akai",
+      "text": "我去，那可是给家里遭受变故的同学的捐助啊，这也能动手脚？",
+      "en": "Whoa — that's aid for students whose families have been through hard times, and they can mess with that?",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "等一下，名单早就内定了？这跟强盗有什么区别？",
       "en": "Wait — the list was fixed in advance? How is that any different from robbery?",
       "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "对啊，捐助是给困难同学的，不是给某些人操作的，你说气不气人。",
+      "en": "Right — the donation money is meant for students in need, not for certain people to play with. Isn't that infuriating?",
       "pauseAfterMs": 300
     },
     {
@@ -361,21 +373,23 @@
       "机制",
       "过敏",
       "高层",
-      "强盗"
+      "强盗",
+      "捐助",
+      "遭受"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8812785388127854,
-    "challengeShare": 0.1278538812785388,
+    "knownCoverage": 0.8828451882845189,
+    "challengeShare": 0.12552301255230125,
     "coverageByLevel": {
-      "1": 0.6050228310502284,
-      "2": 0.7123287671232876,
-      "3": 0.773972602739726,
-      "4": 0.8264840182648402,
-      "5": 0.8812785388127854,
-      "6": 0.9315068493150684,
-      "7": 0.9748858447488584
+      "1": 0.606694560669456,
+      "2": 0.7175732217573222,
+      "3": 0.7782426778242678,
+      "4": 0.8305439330543933,
+      "5": 0.8828451882845189,
+      "6": 0.9351464435146444,
+      "7": 0.9769874476987448
     },
     "aboveLevel": [
       "表白",
@@ -392,6 +406,9 @@
       "光顾",
       "名额",
       "情绪",
+      "遭受",
+      "变故",
+      "捐助",
       "强盗",
       "剧情",
       "谱",
@@ -415,6 +432,6 @@
       "棋",
       "不见"
     ],
-    "gradedAt": "2026-12-11T13:59:27.411Z"
+    "gradedAt": "2026-12-11T16:06:06.044Z"
   }
 }

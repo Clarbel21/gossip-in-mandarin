@@ -84,8 +84,8 @@
     },
     {
       "speaker": "akai",
-      "text": "哟，都在呢？笑死，食堂现场视频传疯了，老王你喊兔子那下能量拉满，跟陆军冲锋似的，我看了八遍。",
-      "en": "Hey, everyone's here? LOL, the cafeteria footage is going viral—Lao Wang, your bunny yell was full of energy, like an army charge. I've watched it eight times.",
+      "text": "哟，都在呢？笑死，食堂现场视频传疯了，老王你喊兔子那下能量拉满，跟陆军冲锋似的，喊完都能直接升空军了，我看了八遍。",
+      "en": "Hey, everyone's here? LOL, the cafeteria footage is going viral—Lao Wang, your bunny yell was full of energy, like an army charge. After that you could've been promoted straight to the air force. I've watched it eight times.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -125,8 +125,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，你这是给他挖坑。全校都看着呢，第二天凑上去，人家想装看不见都不行，还得被全校围观。",
-      "en": "Come on, you are setting him up. The whole school is watching. If he goes up to her the next day, she cannot even pretend not to see him, and everyone will gawk.",
+      "text": "讲道理啊，你这是给他挖坑。全校都看着呢，第二天凑上去，人家想装看不见都不行，还得遭到全校围观。",
+      "en": "Come on, you are setting him up. The whole school is watching. If he goes up to her the next day, she cannot even pretend not to see him, and he'll suffer the whole school gawking at him.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -245,8 +245,8 @@
     },
     {
       "speaker": "akai",
-      "text": "然后呢？卡住了？！谁的手机都刷不出来？",
-      "en": "And then? It's frozen?! It won't load on anyone's phone?",
+      "text": "然后呢？卡住了？！是不是网络连接出问题了？谁的手机都刷不出来？",
+      "en": "And then? It's frozen?! Is there a problem with the network connection? It won't load on anyone's phone?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -393,7 +393,10 @@
       "成分",
       "智慧",
       "烟花",
-      "陆军"
+      "陆军",
+      "连接",
+      "空军",
+      "遭到"
     ],
     "grammar": [
       "g5-time-adverbs",
@@ -403,16 +406,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8982229402261712,
-    "challengeShare": 0.1050080775444265,
+    "knownCoverage": 0.8973143759873617,
+    "challengeShare": 0.10584518167456557,
     "coverageByLevel": {
-      "1": 0.568659127625202,
-      "2": 0.7205169628432956,
-      "3": 0.7980613893376414,
-      "4": 0.8432956381260097,
-      "5": 0.8982229402261712,
-      "6": 0.9305331179321487,
-      "7": 0.9709208400646203
+      "1": 0.5655608214849921,
+      "2": 0.7203791469194313,
+      "3": 0.7962085308056872,
+      "4": 0.8420221169036335,
+      "5": 0.8973143759873617,
+      "6": 0.9320695102685624,
+      "7": 0.9715639810426541
     },
     "aboveLevel": [
       "别看",
@@ -424,6 +427,7 @@
       "成分",
       "不知",
       "陆军",
+      "空军",
       "逗",
       "伤员",
       "说真的",
@@ -436,6 +440,7 @@
       "坑",
       "凑",
       "不见",
+      "遭到",
       "再说",
       "砸",
       "补考",
@@ -456,6 +461,6 @@
       "一行",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T15:52:32.998Z"
+    "gradedAt": "2026-12-11T16:05:36.413Z"
   }
 }

@@ -59,15 +59,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "完了完了，我腿都软了，紧张得不得了。",
-      "en": "I'm done for, my legs are shaking — I'm incredibly nervous.",
+      "text": "完了完了，我腿都软了，脑子还在旋转，紧张得不得了。",
+      "en": "I'm done for — my legs are shaking, my head is still spinning, I'm incredibly nervous.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
       "speaker": "akai",
-      "text": "笑死，你连说话的声调都变了，跟刚跑完五公里似的。",
-      "en": "LMAO, even your tone of voice has changed — you sound like you just ran five kilometers.",
+      "text": "笑死，你连说话的声调都变了，跟要上台演奏似的。",
+      "en": "LMAO, even your tone of voice has changed — you sound like you're about to go on stage and perform.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -247,8 +247,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "剩下怎么做，就看老王自己的意愿了。",
-      "en": "As for what to do next, it's up to Laowang's own wishes.",
+      "text": "剩下怎么做，就看老王自己的意愿了，总不能到时候空留遗憾吧？",
+      "en": "As for what to do next, it's up to Laowang's own wishes — you don't want to end up with regrets, right?",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -256,6 +256,13 @@
       "speaker": "tingting",
       "text": "怕什么，表白也是个技能，多练几次就熟了。",
       "en": "What's there to be scared of? Confessing is a skill — the more you practice, the better you get.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "就他这状态，还想率领咱们全班一起练表白呢？笑死。",
+      "en": "With the state he's in, and he wanted to lead the whole class in practicing confessions? LMAO.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -423,7 +430,11 @@
       "没收",
       "宏大",
       "大奖赛",
-      "声调"
+      "声调",
+      "率领",
+      "演奏",
+      "旋转",
+      "遗憾"
     ],
     "grammar": [
       "g5-degree-comp2",
@@ -431,16 +442,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8874538745387454,
-    "challengeShare": 0.11948529411764706,
+    "knownCoverage": 0.8840070298769771,
+    "challengeShare": 0.12259194395796848,
     "coverageByLevel": {
-      "1": 0.5830258302583026,
-      "2": 0.7177121771217713,
-      "3": 0.7767527675276753,
-      "4": 0.8284132841328413,
-      "5": 0.8874538745387454,
-      "6": 0.9114391143911439,
-      "7": 0.9797047970479705
+      "1": 0.5817223198594025,
+      "2": 0.7117750439367311,
+      "3": 0.7750439367311072,
+      "4": 0.8242530755711776,
+      "5": 0.8840070298769771,
+      "6": 0.9138840070298769,
+      "7": 0.9806678383128296
     },
     "aboveLevel": [
       "待会儿",
@@ -452,7 +463,10 @@
       "笑声",
       "菜市场",
       "融入",
+      "旋转",
       "声调",
+      "上台",
+      "演奏",
       "要不",
       "搭档",
       "把关",
@@ -476,6 +490,7 @@
       "帖子",
       "删",
       "意愿",
+      "遗憾",
       "上场",
       "没收",
       "溜",
@@ -484,6 +499,6 @@
       "补救",
       "换成"
     ],
-    "gradedAt": "2026-12-11T15:24:51.697Z"
+    "gradedAt": "2026-12-11T16:05:29.131Z"
   }
 }
