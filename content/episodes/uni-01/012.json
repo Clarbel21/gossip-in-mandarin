@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "婷婷，澄清帖你改到第几版了？我建议这回直接发博客，省得阿凯天天躲着小雨走。",
-      "en": "Tingting, which draft of the clarification post are you on? I say we just post it on the blog this time, so Akai can stop hiding from Xiaoyu.",
+      "text": "婷婷，澄清帖你改到第几版了？我建议这回直接发博客，再拖都过时了，省得阿凯天天躲着小雨走。",
+      "en": "Tingting, which draft of the clarification post are you on? I say we just post it on the blog this time—any later and it'll be old news, so Akai can stop hiding from Xiaoyu.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "akai",
-      "text": "哪个大刘？不会吧，他一学期没回过消息，账号被盗了吧？",
-      "en": "Which Da Liu? No way—he hasn't replied once all semester. His account must be stolen.",
+      "text": "哪个大刘？不会吧，他一学期没回过消息，账号被盗了吧？还是换了国产新手机忘了登录？",
+      "en": "Which Da Liu? No way—he hasn't replied once all semester. His account must be stolen. Or did he switch to a new domestic phone and forget to log in?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "所以这评选是由学生会那边说了算……难怪，我上次也白忙一场，什么都没打听到。",
-      "en": "So the decision rests with the student council side... No wonder—I wasted my effort last time too, found out nothing.",
+      "text": "所以这评选是由学生会那边说了算，跟咱们一点关联都没有……难怪，我上次也白忙一场，什么都没打听到。",
+      "en": "So the decision rests with the student council side and has nothing to do with us... No wonder—I wasted my effort last time too, found out nothing.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -205,8 +205,8 @@
     },
     {
       "speaker": "akai",
-      "text": "对了，他打工那家奶茶店我常去，那位师傅的珍珠做得一绝，葡萄的也好喝，我上次摔了一跤都想来一杯压压惊。",
-      "en": "Oh right, I go to that bubble tea shop where he works all the time. The owner's tapioca is amazing, even the grape flavor—last time I took a tumble, even then I wanted one to calm my nerves.",
+      "text": "对了，他打工那家奶茶店我常去，那位师傅的珍珠做得一绝，葡萄的也好喝，我上次傍晚摔了一跤都想来一杯压压惊。",
+      "en": "Oh right, I go to that bubble tea shop where he works all the time. The owner's tapioca is amazing, even the grape flavor—last time I took a tumble that evening, even then I wanted one to calm my nerves.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -368,7 +368,11 @@
       "葡萄",
       "物理",
       "亚军",
-      "博客"
+      "博客",
+      "过时",
+      "国产",
+      "关联",
+      "傍晚"
     ],
     "grammar": [
       "g5-you2",
@@ -376,23 +380,27 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9270462633451957,
-    "challengeShare": 0.07295373665480427,
+    "knownCoverage": 0.9212328767123288,
+    "challengeShare": 0.07876712328767123,
     "coverageByLevel": {
-      "1": 0.6263345195729537,
-      "2": 0.7864768683274022,
-      "3": 0.8469750889679716,
-      "4": 0.8772241992882562,
-      "5": 0.9270462633451957,
-      "6": 0.9430604982206405,
-      "7": 0.9822064056939501
+      "1": 0.6267123287671232,
+      "2": 0.7842465753424658,
+      "3": 0.8424657534246576,
+      "4": 0.8732876712328768,
+      "5": 0.9212328767123288,
+      "6": 0.9452054794520548,
+      "7": 0.9828767123287672
     },
     "aboveLevel": [
       "澄清",
+      "拖",
+      "过时",
       "账号",
       "盗",
+      "国产",
       "开口",
       "评选",
+      "关联",
       "难怪",
       "借口",
       "截",
@@ -408,6 +416,7 @@
       "扣",
       "丢人",
       "绝",
+      "傍晚",
       "惊",
       "家伙",
       "比喻",
@@ -417,6 +426,6 @@
       "注",
       "主"
     ],
-    "gradedAt": "2026-12-10T15:47:21.133Z"
+    "gradedAt": "2026-12-11T13:57:39.663Z"
   }
 }

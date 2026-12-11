@@ -38,8 +38,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我捋一下：第一，他背地里骑摩托送外卖快两个月了；第二，家里出了事，怕申请助学金丢面子。",
-      "en": "Hold on, let me sort this out. One: he's been secretly delivering food on his scooter for almost two months. Two: something happened at home, and he was too proud to apply for financial aid.",
+      "text": "先别急，我捋一下：第一，他背地里骑摩托送外卖快两个月了；第二，老家闹了水灾，怕申请助学金丢面子。",
+      "en": "Hold on, let me sort this out. One: he's been secretly delivering food on his scooter for almost two months. Two: his hometown got hit by flooding, and he was too proud to apply for financial aid.",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
@@ -65,8 +65,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "要说家里有难处，谁都能理解，可至于瞒得这么死吗？",
-      "en": "Sure, family troubles are understandable, but did he really have to hide it this hard?",
+      "text": "要说家里有难处，谁都能理解，可至于瞒得这么死吗？说实话我还挺担忧的。",
+      "en": "Sure, family troubles are understandable, but did he really have to hide it this hard? Honestly, I'm a bit worried.",
       "tone": "curious",
       "pauseAfterMs": 300,
       "targets": [
@@ -181,8 +181,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "不好说。没证据之前，谁也别往外传。",
-      "en": "Hard to say. Until there's proof, nobody spreads this around.",
+      "text": "不好说。没证据之前，谁也别往外传，免得惹出纠纷。",
+      "en": "Hard to say. Until there's proof, nobody spreads this around — no need to stir up a dispute.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -355,7 +355,10 @@
       "回避",
       "入门",
       "再次",
-      "摩托"
+      "摩托",
+      "水灾",
+      "纠纷",
+      "担忧"
     ],
     "grammar": [
       "g5-compare5",
@@ -363,16 +366,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8792270531400966,
-    "challengeShare": 0.12077294685990338,
+    "knownCoverage": 0.8702830188679245,
+    "challengeShare": 0.12971698113207547,
     "coverageByLevel": {
-      "1": 0.572463768115942,
-      "2": 0.7053140096618358,
-      "3": 0.7777777777777778,
-      "4": 0.8285024154589372,
-      "5": 0.8792270531400966,
-      "6": 0.9106280193236715,
-      "7": 0.9589371980676329
+      "1": 0.5613207547169812,
+      "2": 0.6933962264150944,
+      "3": 0.7641509433962265,
+      "4": 0.8183962264150944,
+      "5": 0.8702830188679245,
+      "6": 0.910377358490566,
+      "7": 0.9599056603773585
     },
     "aboveLevel": [
       "懒得",
@@ -383,6 +386,8 @@
       "难处",
       "至于",
       "瞒",
+      "说实话",
+      "担忧",
       "啦",
       "自尊心",
       "嘛",
@@ -398,6 +403,9 @@
       "公",
       "好家伙",
       "手脚",
+      "免得",
+      "惹",
+      "纠纷",
       "顾虑",
       "岔",
       "要不",
@@ -405,6 +413,6 @@
       "算是",
       "私下"
     ],
-    "gradedAt": "2026-12-10T15:47:21.142Z"
+    "gradedAt": "2026-12-11T13:57:59.056Z"
   }
 }
