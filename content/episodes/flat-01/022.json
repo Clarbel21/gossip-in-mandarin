@@ -66,8 +66,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "真的假的？'调整一下'——我猜涨幅怎么也得百分之十上下，这个'一下'肯定不小。",
-      "en": "Seriously? 'Adjusted a bit'—I'd guess the increase is around ten percent, that 'a bit' isn't going to be small.",
+      "text": "真的假的？'调整一下'——我猜涨幅怎么也得百分之十上下，说不定还意想不到地高，这个'一下'肯定不小。",
+      "en": "Seriously? 'Adjusted a bit'—I'd guess the increase is around ten percent, maybe even unexpectedly high. That 'a bit' isn't going to be small.",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -83,8 +83,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "早知道当初就该签两年合同，我提过吧？我说过吧？",
-      "en": "If I'd known, we should've signed a two-year contract. Didn't I bring it up? I did, right?",
+      "text": "早知道当初就该签个为期两年的合同，我提过吧？我说过吧？",
+      "en": "If I'd known, we should've signed a two-year contract back then. Didn't I bring it up? I did, right?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -93,8 +93,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我就随口一说哈，刘阿姨最近跟中介小哥走得挺近的嘛，上周我还看见他们在楼下聊。",
-      "en": "Just saying casually, but Aunt Liu's been pretty close with the agent lately—I saw them chatting downstairs last week.",
+      "text": "我就随口一说哈，刘阿姨最近跟中介小哥走得挺近的嘛，该不会还给人送礼了吧？上周我还看见他们在楼下聊。",
+      "en": "Just saying casually, but Aunt Liu's been pretty close with the agent lately—could she even have given him gifts? I saw them chatting downstairs last week.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -193,8 +193,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "对了对了，还有个事……张叔那边，猫的事万一这时候暴露，我们正好在换租的节骨眼上……",
-      "en": "Oh right, one more thing… Uncle Zhang—if the cat thing comes out right now, we're at such a delicate moment with the lease…",
+      "text": "对了对了，还有个事……咱们收养的那只猫，张叔那边万一这时候暴露，我们正好在换租的节骨眼上……",
+      "en": "Oh right, one more thing… the cat we took in—if Uncle Zhang finds out right now, we're at such a delicate moment with the lease…",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -348,21 +348,25 @@
       "幅度",
       "胜负",
       "上下",
-      "英雄"
+      "英雄",
+      "为期",
+      "送礼",
+      "意想不到",
+      "收养"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9129554655870445,
-    "challengeShare": 0.09292929292929293,
+    "knownCoverage": 0.9105058365758755,
+    "challengeShare": 0.09514563106796116,
     "coverageByLevel": {
-      "1": 0.5789473684210527,
-      "2": 0.7307692307692307,
-      "3": 0.8117408906882592,
-      "4": 0.8603238866396761,
-      "5": 0.9129554655870445,
-      "6": 0.9271255060728745,
-      "7": 0.9655870445344129
+      "1": 0.5797665369649806,
+      "2": 0.7315175097276264,
+      "3": 0.8093385214007782,
+      "4": 0.857976653696498,
+      "5": 0.9105058365758755,
+      "6": 0.9299610894941635,
+      "7": 0.9669260700389105
     },
     "aboveLevel": [
       "竖",
@@ -370,9 +374,11 @@
       "租金",
       "行情",
       "之",
+      "意想不到",
       "坑",
       "惯",
       "嘛",
+      "送礼",
       "聊",
       "栋",
       "追问",
@@ -384,6 +390,7 @@
       "哎",
       "谱",
       "忽悠",
+      "收养",
       "暴露",
       "吃亏",
       "歪",
@@ -391,6 +398,6 @@
       "算了",
       "捏"
     ],
-    "gradedAt": "2026-12-11T13:46:27.842Z"
+    "gradedAt": "2026-12-11T13:54:44.625Z"
   }
 }

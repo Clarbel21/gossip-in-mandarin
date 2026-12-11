@@ -59,8 +59,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "没什么？那紧急联系人怎么不写你爸妈，写一个外人？这还用问？",
-      "en": "Nothing? Then why isn't the emergency contact your parents instead of some outsider? Do you even need to ask?",
+      "text": "没什么？万一你有个长短呢？那紧急联系人怎么不写你爸妈，写一个外人？这还用问？",
+      "en": "Nothing? What if something happened to you? Then why isn't the emergency contact your parents instead of some outsider? Do you even need to ask?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -166,8 +166,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧，阿豪特别会察言观色，哄你开心这事儿从头到尾都是林姐主导的，俩人配合得挺顺的。",
-      "en": "I think Aha's really good at reading people, and Sister Lin's been directing the whole 'make Aqing happy' thing from the start—they work together smoothly.",
+      "text": "我觉得吧，阿豪特别会察言观色，林姐又那么强势，哄你开心这事儿从头到尾都是林姐主导的，俩人配合得挺顺的。",
+      "en": "I think Aha's really good at reading people, and Sister Lin is so domineering—she's been directing the whole 'make Aqing happy' thing from the start, and they work together smoothly.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -363,7 +363,9 @@
       "接触",
       "出汗",
       "主导",
-      "手续费"
+      "手续费",
+      "长短",
+      "强势"
     ],
     "grammar": [
       "g5-complex1",
@@ -371,20 +373,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8810572687224669,
-    "challengeShare": 0.11894273127753303,
+    "knownCoverage": 0.8774193548387097,
+    "challengeShare": 0.12258064516129032,
     "coverageByLevel": {
-      "1": 0.6189427312775331,
-      "2": 0.73568281938326,
-      "3": 0.7951541850220264,
-      "4": 0.8303964757709251,
-      "5": 0.8810572687224669,
-      "6": 0.9229074889867841,
-      "7": 0.9559471365638766
+      "1": 0.6150537634408603,
+      "2": 0.7333333333333333,
+      "3": 0.7913978494623656,
+      "4": 0.8279569892473119,
+      "5": 0.8774193548387097,
+      "6": 0.9225806451612903,
+      "7": 0.9548387096774194
     },
     "aboveLevel": [
       "嚷",
       "顺手",
+      "长短",
       "嘛",
       "不知",
       "惊",
@@ -400,6 +403,7 @@
       "犯",
       "就算",
       "地步",
+      "强势",
       "哄",
       "从头",
       "顺",
@@ -412,6 +416,6 @@
       "拎",
       "当面"
     ],
-    "gradedAt": "2026-12-11T13:46:27.830Z"
+    "gradedAt": "2026-12-11T13:54:07.909Z"
   }
 }
