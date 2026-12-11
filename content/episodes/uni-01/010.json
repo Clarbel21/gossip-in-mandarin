@@ -37,6 +37,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "laowang",
+      "text": "我跟你们说，海边小吃可多了，保管你们食欲大开！",
+      "en": "And let me tell you, there's tons of great food by the sea—it'll absolutely whet your appetite!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "先别急。预算、天数、路线，一二三，都得先算清楚。",
       "en": "Hold on. Budget, days, route—one, two, three, we need to figure it all out first.",
@@ -75,8 +82,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边码头吹吹风也不错。",
-      "en": "Whatever, anywhere's fine, except climbing mountains. Catching the breeze at a seaside pier would be nice.",
+      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边码头吹吹风也不错，顺便尝尝街头小吃。",
+      "en": "Whatever, anywhere's fine, except climbing mountains. Catching the breeze at a seaside pier would be nice—and we could try the street food.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -89,8 +96,8 @@
     },
     {
       "speaker": "akai",
-      "text": "爬山多累啊。虽然我在篮球队练出了一身肌肉，但那种雄伟的山，看看照片就行了。",
-      "en": "Climbing is exhausting. Sure I built up muscle on the basketball team, but majestic mountains are best admired in photos.",
+      "text": "爬山多累啊。虽然我在篮球队练出了一身肌肉，但那种雄伟的山，哪怕再知名，看看照片就行了。",
+      "en": "Climbing is exhausting. Sure I built up muscle on the basketball team, but majestic mountains, no matter how famous, are best admired in photos.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -180,8 +187,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "你悠着点，人家女孩子心里有数，你别帮倒忙。",
-      "en": "Take it easy. She knows what she's doing—don't make things worse.",
+      "text": "你悠着点，人家女孩子心里有数，你别帮倒忙。我这也算两手准备。",
+      "en": "Take it easy. She knows what she's doing—don't make things worse. Plus, I'm covering both bases.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -339,7 +346,11 @@
       "礼貌",
       "夜间",
       "消除",
-      "漏洞"
+      "漏洞",
+      "两手",
+      "知名",
+      "食欲",
+      "街头"
     ],
     "grammar": [
       "g5-shuo-a-jiu-a",
@@ -347,18 +358,20 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9289772727272727,
-    "challengeShare": 0.0821529745042493,
+    "knownCoverage": 0.9184210526315789,
+    "challengeShare": 0.09186351706036745,
     "coverageByLevel": {
-      "1": 0.5823863636363636,
-      "2": 0.7414772727272727,
-      "3": 0.8352272727272727,
-      "4": 0.8778409090909091,
-      "5": 0.9289772727272727,
-      "6": 0.9488636363636364,
-      "7": 0.9801136363636364
+      "1": 0.5763157894736842,
+      "2": 0.7289473684210527,
+      "3": 0.8157894736842105,
+      "4": 0.8631578947368421,
+      "5": 0.9184210526315789,
+      "6": 0.9473684210526315,
+      "7": 0.9815789473684211
     },
     "aboveLevel": [
+      "保管",
+      "食欲",
       "预算",
       "扫兴",
       "攻",
@@ -366,7 +379,10 @@
       "谱",
       "住宿",
       "啦",
+      "顺便",
+      "街头",
       "惹",
+      "知名",
       "翘",
       "瞎",
       "有没有",
@@ -374,8 +390,9 @@
       "嘛",
       "出场",
       "趟",
+      "两手",
       "寝室"
     ],
-    "gradedAt": "2026-12-10T15:47:21.129Z"
+    "gradedAt": "2026-12-11T13:15:24.489Z"
   }
 }

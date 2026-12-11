@@ -38,6 +38,13 @@
     },
     {
       "speaker": "laowang",
+      "text": "不会吧？这架势，跟教育部来检查似的！",
+      "en": "No way? With that kind of setup, it's like the Ministry of Education coming to inspect us!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
       "text": "完了完了，我柜子里还藏着电锅和两盒火柴呢，这要是被抓个正着就真完了！",
       "en": "This is bad, my hot pot cooker and a couple boxes of matches are still hidden in the cabinet — if she catches us red-handed, we're done for!",
       "tone": "surprised",
@@ -144,8 +151,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "她还半开玩笑说，别把宿舍当成养老院啊——气氛一下紧张到极点。",
-      "en": "Then she half-joked, 'Don't treat the dorm like a retirement home' — and the tension shot through the roof.",
+      "text": "她还边查边跟宿管阿姨聊天儿，半开玩笑说，别把宿舍当成养老院啊——气氛一下紧张到极点。",
+      "en": "She even chatted with the dorm auntie while inspecting, then half-joked, 'Don't treat the dorm like a retirement home' — and the tension shot through the roof.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -155,6 +162,13 @@
       "en": "Did you see that? She's walking toward the cabinet, one step at a time...",
       "tone": "hook",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "那我给你解说一下：她先看鞋架，再看桌面，最后直奔柜子……",
+      "en": "Then let me give you the play-by-play: first she checks the shoe rack, then the desk, and goes straight for the cabinet...",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -339,7 +353,10 @@
       "火柴",
       "正版",
       "皮肤",
-      "专利"
+      "专利",
+      "聊天儿",
+      "解说",
+      "教育部"
     ],
     "grammar": [
       "g5-conger",
@@ -347,19 +364,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9166666666666666,
-    "challengeShare": 0.09930715935334873,
+    "knownCoverage": 0.908315565031983,
+    "challengeShare": 0.10638297872340426,
     "coverageByLevel": {
-      "1": 0.5254629629629629,
-      "2": 0.6712962962962963,
-      "3": 0.7476851851851852,
-      "4": 0.7893518518518519,
-      "5": 0.9166666666666666,
-      "6": 0.9606481481481481,
-      "7": 0.9907407407407407
+      "1": 0.5245202558635395,
+      "2": 0.6716417910447762,
+      "3": 0.746268656716418,
+      "4": 0.7889125799573561,
+      "5": 0.908315565031983,
+      "6": 0.9552238805970149,
+      "7": 0.9872068230277186
     },
     "aboveLevel": [
       "突击",
+      "架势",
+      "教育部",
       "藏",
       "通报",
       "再说",
@@ -373,9 +392,12 @@
       "虚",
       "哎呀",
       "挨",
+      "聊天儿",
       "当成",
       "养老院",
       "气氛",
+      "解说",
+      "直奔",
       "一眼",
       "瘫",
       "嘛",
@@ -387,6 +409,6 @@
       "管用",
       "换成"
     ],
-    "gradedAt": "2026-12-10T15:47:21.123Z"
+    "gradedAt": "2026-12-11T13:15:11.016Z"
   }
 }

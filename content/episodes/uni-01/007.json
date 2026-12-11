@@ -225,8 +225,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我猜啊，他是不是跟老师签了什么勤工俭学的协议，怕说出去影响评分？",
-      "en": "My guess is, did he sign some work-study agreement with the teacher and was scared to mention it in case it affected his grade?",
+      "text": "我猜啊，他是不是跟老师签了什么勤工俭学的协议，或者申请了补助，怕说出去影响评分？",
+      "en": "My guess is, did he sign some work-study agreement with the teacher, or apply for a subsidy, and was scared mentioning it would affect his grade?",
       "tone": "curious",
       "pauseAfterMs": 500
     },
@@ -252,6 +252,12 @@
       "text": "反正这事不查清楚我睡不着。要是被学生会主席知道了，奖学金评选会不会有变数？",
       "en": "Either way I won't sleep till we figure this out. If the student council president gets wind of it, could it affect the scholarship?",
       "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，你们得先学会沉住气，别还没弄清楚就传得满校园都是，真到了那一步，人家的补助、奖学金才真悬了。",
+      "en": "I think you two need to learn to keep calm first — don't spread it all over campus before we know the facts. If it really gets out, his subsidy and scholarship could actually be in danger.",
       "pauseAfterMs": 300
     },
     {
@@ -389,7 +395,9 @@
       "逃走",
       "饼干",
       "启发",
-      "停留"
+      "停留",
+      "学会",
+      "补助"
     ],
     "grammar": [
       "g5-ping",
@@ -397,16 +405,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9152542372881356,
-    "challengeShare": 0.08834586466165413,
+    "knownCoverage": 0.9141856392294221,
+    "challengeShare": 0.0944055944055944,
     "coverageByLevel": {
-      "1": 0.5856873822975518,
-      "2": 0.7382297551789078,
-      "3": 0.8116760828625236,
-      "4": 0.8380414312617702,
-      "5": 0.9152542372881356,
-      "6": 0.9510357815442562,
-      "7": 0.9792843691148776
+      "1": 0.5814360770577933,
+      "2": 0.7390542907180385,
+      "3": 0.8108581436077058,
+      "4": 0.8423817863397548,
+      "5": 0.9141856392294221,
+      "6": 0.9544658493870403,
+      "7": 0.9807355516637478
     },
     "aboveLevel": [
       "啦",
@@ -435,12 +443,15 @@
       "泡",
       "别扭",
       "勤工俭学",
+      "补助",
       "评",
       "盯",
       "评选",
+      "学会",
+      "悬",
       "当面",
       "聊"
     ],
-    "gradedAt": "2026-12-10T15:47:21.115Z"
+    "gradedAt": "2026-12-11T13:14:50.470Z"
   }
 }

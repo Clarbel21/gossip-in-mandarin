@@ -38,8 +38,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我手机还有电，起码能照明。这考试周停电也太要命了吧，暖气也停了，冻死了。",
-      "en": "Don't panic, my phone still has battery, at least we've got light. A power cut in exam week is the worst. The heating's off too; I'm freezing.",
+      "text": "先别急，我手机还有电，起码能照明。后勤估计得日夜抢修呢。这考试周停电也太要命了吧，暖气也停了，冻死了。",
+      "en": "Don't panic, my phone still has battery, at least we've got light. Facilities will probably be working round the clock on it. A power cut in exam week is the worst. The heating's off too; I'm freezing.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -59,22 +59,22 @@
     },
     {
       "speaker": "tingting",
-      "text": "老王你打住，讲道理肯定是硬件问题，后勤的人正在远处检修呢，跟哪个没关系。",
-      "en": "Stop right there, Wang. Honestly, it's obviously a hardware issue—facilities are fixing it somewhere far off. It's not some culprit.",
+      "text": "老王你打住，讲道理肯定是硬件问题，你别把这当作抓凶手，后勤的人正在远处检修呢，跟哪个没关系。",
+      "en": "Stop right there, Wang. Honestly, it's obviously a hardware issue—don't treat this like catching some culprit; facilities are fixing it somewhere far off. It's nobody's fault.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "后勤那么多人力，怎么修个电闸还这么慢？真的假的啊。",
-      "en": "Facilities has all that manpower—how is fixing a breaker taking this long? Seriously?",
+      "text": "后勤那么多人力，怎么修个电闸还这么慢？真的假的啊。回头我跟他们协商一番，催催。",
+      "en": "Facilities has all that manpower—how is fixing a breaker taking this long? Seriously? Later I'll have a word with them and hurry them along.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "可这黑得不得了啊！咱302可是消息基地，现在彻底瘫痪了，消息一点都传递不出去。",
-      "en": "But it's crazy dark in here! Room 302 is our news base, and now it's totally down—not a single piece of news can get through.",
+      "text": "可这黑得不得了啊！咱302可是当代消息基地，现在彻底瘫痪了，消息一点都传递不出去。",
+      "en": "But it's crazy dark in here! Room 302 is the news hub of our era, and now it's totally down—not a single piece of news can get through.",
       "tone": "excited",
       "pauseAfterMs": 400
     },
@@ -365,7 +365,12 @@
       "远处",
       "人力",
       "起码",
-      "传递"
+      "传递",
+      "当代",
+      "一番",
+      "协商",
+      "当作",
+      "日夜"
     ],
     "grammar": [
       "g5-bude-liao",
@@ -373,24 +378,30 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9155251141552512,
-    "challengeShare": 0.08447488584474885,
+    "knownCoverage": 0.9023861171366594,
+    "challengeShare": 0.09761388286334056,
     "coverageByLevel": {
-      "1": 0.591324200913242,
-      "2": 0.7328767123287672,
-      "3": 0.8082191780821918,
-      "4": 0.8561643835616438,
-      "5": 0.9155251141552512,
-      "6": 0.9315068493150684,
-      "7": 0.9726027397260274
+      "1": 0.5770065075921909,
+      "2": 0.7136659436008677,
+      "3": 0.7917570498915402,
+      "4": 0.8373101952277657,
+      "5": 0.9023861171366594,
+      "6": 0.928416485900217,
+      "7": 0.9739696312364425
     },
     "aboveLevel": [
       "停电",
       "炸",
       "照明",
-      "要命",
       "后勤",
+      "日夜",
+      "要命",
+      "当作",
+      "凶手",
       "闸",
+      "协商",
+      "一番",
+      "催",
       "瘫痪",
       "啦",
       "表白",
@@ -406,6 +417,6 @@
       "掏",
       "哎"
     ],
-    "gradedAt": "2026-12-10T15:47:21.119Z"
+    "gradedAt": "2026-12-11T13:14:59.220Z"
   }
 }

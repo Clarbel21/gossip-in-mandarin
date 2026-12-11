@@ -142,8 +142,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "聊八卦归聊八卦，我这可有可靠人士给的情报，比你那个墙可靠多了。",
-      "en": "Gossip is gossip, but I've got intel from a reliable source—way more solid than some wall post.",
+      "text": "聊八卦归聊八卦，我这可是通过可靠途径拿到的情报，比你那个墙可靠多了。",
+      "en": "Gossip is gossip, but I got this through a reliable channel—way more solid than some wall post.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -197,8 +197,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "奇怪，他怎么反而松了口气？老王，这情报怎么带有一股你自己加工过的味儿？",
-      "en": "Weird, why did he look relieved? Lao Wang, why does this intel smell like something you embellished yourself?",
+      "text": "奇怪，这反应有点异常啊，他怎么反而松了口气？老王，这情报怎么带有一股你自己加工过的味儿？",
+      "en": "Weird, that reaction is a bit unusual—why did he look relieved? Lao Wang, why does this intel smell like something you embellished yourself?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -229,6 +229,13 @@
       "en": "The cafeteria... what's for lunch today, seriously, I'm starving...",
       "tone": "deadpan",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "来来来，麦克风给你，你对着麦跟大家说说，这个小雨到底是谁？",
+      "en": "Here, take the mic—tell everyone face to face: who exactly is this Xiaoyu?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -344,7 +351,10 @@
       "带有",
       "寿司",
       "一路",
-      "小偷儿"
+      "小偷儿",
+      "途径",
+      "麦克风",
+      "异常"
     ],
     "grammar": [
       "g5-degree-adverbs",
@@ -352,16 +362,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.910828025477707,
-    "challengeShare": 0.08917197452229299,
+    "knownCoverage": 0.907258064516129,
+    "challengeShare": 0.09274193548387097,
     "coverageByLevel": {
-      "1": 0.6072186836518046,
-      "2": 0.7600849256900213,
-      "3": 0.8237791932059448,
-      "4": 0.8768577494692145,
-      "5": 0.910828025477707,
-      "6": 0.9320594479830149,
-      "7": 0.9723991507430998
+      "1": 0.6088709677419355,
+      "2": 0.7641129032258065,
+      "3": 0.8286290322580645,
+      "4": 0.8790322580645161,
+      "5": 0.907258064516129,
+      "6": 0.9334677419354839,
+      "7": 0.9717741935483871
     },
     "aboveLevel": [
       "啦",
@@ -376,18 +386,21 @@
       "混",
       "聊",
       "八卦",
+      "途径",
       "情报",
       "账",
       "虚",
       "情",
       "哦",
+      "异常",
       "口气",
       "股",
       "优质",
       "截",
       "注",
-      "别说"
+      "别说",
+      "麦克风"
     ],
-    "gradedAt": "2026-12-10T15:47:21.109Z"
+    "gradedAt": "2026-12-11T13:14:40.960Z"
   }
 }
