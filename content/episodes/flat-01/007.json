@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "我跟你们说，中介小哥这礼拜又来了，第三拨！楼下客厅都被他们占据了，我心里没底啊。",
-      "en": "Guys, that agent came again this week — third group already! They've taken over our living room down there. I honestly don't feel sure about this.",
+      "text": "我跟你们说，中介小哥这礼拜又来了，第三拨！我心里没底啊。",
+      "en": "Guys, that agent came again this week — third group already! I honestly don't feel sure about this.",
       "tone": "hook",
       "pauseAfterMs": 400,
       "targets": [
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "也可能是中介故意放风试探咱们反应，房子好不好卖，最大的因素就是看咱们会不会提前搬。",
-      "en": "Or the agent could be floating rumors on purpose — the biggest factor in how easily the place sells is whether we'd move out early.",
+      "text": "也可能是中介故意放风试探咱们反应，看咱们会不会提前搬。",
+      "en": "Or the agent could be floating rumors on purpose, testing whether we'd move out early.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -201,13 +201,6 @@
       "en": "I—I do have a flashlight, you know... wait, doorbell? The fourth group already? Didn't she say all viewings had to be booked in advance?",
       "tone": "surprised",
       "pauseAfterMs": 500
-    },
-    {
-      "speaker": "dayu",
-      "text": "这还用问？看来今天咱家要迎来第四拨看房的了，都打起精神。",
-      "en": "Is that even a question? Looks like our place is about to welcome the fourth viewing group today — everyone stay sharp.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
@@ -337,9 +330,6 @@
       "押金",
       "漫长",
       "升学",
-      "因素",
-      "迎来",
-      "占据",
       "预约"
     ],
     "grammar": [
@@ -348,16 +338,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.920863309352518,
-    "challengeShare": 0.12387791741472172,
+    "knownCoverage": 0.918918918918919,
+    "challengeShare": 0.1233140655105973,
     "coverageByLevel": {
-      "1": 0.6151079136690647,
-      "2": 0.7320143884892086,
-      "3": 0.8039568345323741,
-      "4": 0.8435251798561151,
-      "5": 0.8884892086330936,
-      "6": 0.920863309352518,
-      "7": 0.9658273381294964
+      "1": 0.61003861003861,
+      "2": 0.7316602316602316,
+      "3": 0.803088803088803,
+      "4": 0.8436293436293436,
+      "5": 0.88996138996139,
+      "6": 0.918918918918919,
+      "7": 0.9652509652509652
     },
     "aboveLevel": [
       "拨",
@@ -381,6 +371,6 @@
       "筒",
       "门铃"
     ],
-    "gradedAt": "2026-12-11T13:51:40.347Z"
+    "gradedAt": "2026-12-11T14:26:51.909Z"
   }
 }

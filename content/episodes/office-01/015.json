@@ -117,8 +117,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "什么？！不是裁人？那是选人？这项目是面向大客户的？选去干嘛？",
-      "en": "What?! Not layoffs? Picking people? The project is geared toward the big client? Picking them for what?",
+      "text": "什么？！不是裁人？那是选人？选去干嘛？",
+      "en": "What?! Not layoffs? Picking people? Picking them for what?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -226,8 +226,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "哎哟你们别把丽丽想成特务了……不过我跟你说，上周她跟 Kevin 在会议室差点爆发，吵了一架，会不会跟这事有关？",
-      "en": "Guys, stop treating Lily like a spy... but I'm telling you, last week she and Kevin almost exploded at each other in the meeting room — could that be related to this?",
+      "text": "哎哟你们别把丽丽想成特务了……不过我跟你说，上周她跟 Kevin 在会议室差点爆发争吵，会不会跟这事有关？",
+      "en": "Oh come on, do not turn Lili into a spy... But I will tell you, last week she and Kevin nearly had a blow-up in the meeting room. Could that be related?",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -366,7 +366,6 @@
       "边缘",
       "审查",
       "家电",
-      "面向",
       "峰会",
       "爆发"
     ],
@@ -376,16 +375,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9001782531194296,
-    "challengeShare": 0.10695187165775401,
+    "knownCoverage": 0.8983666061705989,
+    "challengeShare": 0.1088929219600726,
     "coverageByLevel": {
-      "1": 0.6096256684491979,
-      "2": 0.7397504456327986,
-      "3": 0.8110516934046346,
-      "4": 0.8484848484848485,
-      "5": 0.9001782531194296,
-      "6": 0.9322638146167558,
-      "7": 0.9679144385026738
+      "1": 0.6098003629764065,
+      "2": 0.7422867513611615,
+      "3": 0.8112522686025408,
+      "4": 0.8475499092558983,
+      "5": 0.8983666061705989,
+      "6": 0.9292196007259528,
+      "7": 0.9673321234119783
     },
     "aboveLevel": [
       "裁",
@@ -399,7 +398,6 @@
       "兜",
       "哎呀",
       "裁员",
-      "面向",
       "嘛",
       "要么",
       "审查",
@@ -414,11 +412,12 @@
       "哎",
       "特",
       "爆发",
+      "争吵",
       "有关",
       "谱",
       "探",
       "直奔"
     ],
-    "gradedAt": "2026-12-11T14:03:22.199Z"
+    "gradedAt": "2026-12-11T14:26:52.010Z"
   }
 }

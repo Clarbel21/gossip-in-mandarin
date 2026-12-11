@@ -198,17 +198,10 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶等等，我手机震了一下……完了，你们自己看，小美刚换了头像，和Kevin的一模一样！连个人简介都没改，这象征意义还不够明显吗？",
-      "en": "Wait, my phone just buzzed... oh no. Look for yourselves — Xiao Mei just changed her avatar. It's identical to Kevin's! She didn't even touch her profile — if that's not symbolic, what is?",
+      "text": "诶等等，我手机震了一下……完了，你们自己看，小美刚换了头像，和Kevin的一模一样！这象征意义还不够明显吗？",
+      "en": "Wait, my phone just buzzed... oh no. Look for yourselves — Xiao Mei just changed her avatar. It's identical to Kevin's! If that's not symbolic, what is?",
       "tone": "twist",
       "pauseAfterMs": 800
-    },
-    {
-      "speaker": "ajie",
-      "text": "头像而已，办公室民意都还没投票呢，你倒先把罪名定了。",
-      "en": "It's just an avatar. The office hasn't even voted yet, and you've already delivered the verdict.",
-      "tone": "deadpan",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -317,16 +310,16 @@
   },
   "createdAt": "2026-12-01T04:02:17.611Z",
   "grading": {
-    "knownCoverage": 0.9408396946564885,
-    "challengeShare": 0.10857142857142857,
+    "knownCoverage": 0.94,
+    "challengeShare": 0.10379241516966067,
     "coverageByLevel": {
-      "1": 0.6106870229007634,
-      "2": 0.7404580152671756,
-      "3": 0.8301526717557252,
-      "4": 0.8606870229007634,
-      "5": 0.9007633587786259,
-      "6": 0.9408396946564885,
-      "7": 0.9790076335877863
+      "1": 0.622,
+      "2": 0.746,
+      "3": 0.834,
+      "4": 0.864,
+      "5": 0.906,
+      "6": 0.94,
+      "7": 0.978
     },
     "aboveLevel": [
       "而已",
@@ -346,7 +339,7 @@
       "震",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T14:00:46.376Z"
+    "gradedAt": "2026-12-11T14:26:51.974Z"
   },
   "focus": {
     "words": [
@@ -357,10 +350,8 @@
       "象征",
       "贡献",
       "首席",
-      "简介",
       "端午节",
-      "聘请",
-      "民意"
+      "聘请"
     ],
     "grammar": []
   }

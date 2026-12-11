@@ -45,15 +45,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "不是电费。她说下个月房租涨一成，就是十个百分点，群里还发了个附件，截图上涨多少写得清清楚楚。",
-      "en": "Not the bill. She says rent goes up ten percent next month—ten percentage points—and she attached a screenshot, the numbers all spelled out.",
+      "text": "不是电费。她说下个月房租涨一成，群里还发了个附件，截图上涨多少写得清清楚楚。",
+      "en": "Not the bill. She says rent goes up ten percent next month, and she attached a screenshot—the numbers are all spelled out.",
       "tone": "setup",
       "pauseAfterMs": 500
     },
     {
       "speaker": "dayu",
-      "text": "涨一成？！往年一分没涨过，现在新政策说出台就出台？这对咱来说简直是灾难，早超出咱的承受范围了，这不是狮子大开口吗？",
-      "en": "Ten percent?! It never went up a cent before, and now this new policy just drops out of nowhere? That is a disaster for us, way past what we can afford. Talk about asking for the moon!",
+      "text": "涨一成？！往年一分没涨过，现在说涨就涨？这对咱来说简直是灾难，早超出咱的承受范围了，这不是狮子大开口吗？",
+      "en": "Ten percent?! It never went up a cent before, and now it just jumps? That is a disaster for us, way past what we can afford. Talk about asking for the moon!",
       "tone": "surprised",
       "pauseAfterMs": 600,
       "targets": [
@@ -352,8 +352,6 @@
       "搞好",
       "防范",
       "通红",
-      "百分点",
-      "出台",
       "一齐"
     ],
     "grammar": [
@@ -362,16 +360,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9288135593220339,
-    "challengeShare": 0.13898305084745763,
+    "knownCoverage": 0.928082191780822,
+    "challengeShare": 0.13356164383561644,
     "coverageByLevel": {
-      "1": 0.5949152542372881,
-      "2": 0.7220338983050848,
-      "3": 0.7949152542372881,
-      "4": 0.8271186440677966,
-      "5": 0.8796610169491526,
-      "6": 0.9288135593220339,
-      "7": 0.9661016949152542
+      "1": 0.5958904109589042,
+      "2": 0.7243150684931506,
+      "3": 0.7962328767123288,
+      "4": 0.8287671232876712,
+      "5": 0.8852739726027398,
+      "6": 0.928082191780822,
+      "7": 0.9657534246575342
     },
     "aboveLevel": [
       "抖",
@@ -393,6 +391,6 @@
       "算盘",
       "缓缓"
     ],
-    "gradedAt": "2026-12-11T13:51:11.016Z"
+    "gradedAt": "2026-12-11T14:26:51.897Z"
   }
 }
