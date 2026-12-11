@@ -38,8 +38,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我跟你们说，海边的小吃可多了，简直就是吃货的天堂，保管你们食欲大开！",
-      "en": "I am telling you, there are tons of snacks by the sea, a real foodie paradise. Your appetite will be through the roof!",
+      "text": "我跟你们说，沿海这边的小吃可多了，简直就是吃货的天堂，保管你们食欲大开！",
+      "en": "I am telling you, there are tons of snacks along the coast, a real foodie paradise. Your appetite will be through the roof!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -73,6 +73,13 @@
       "en": "You've got to handle it, you're reliable. If I managed the money we'd be broke on day one—dropping faster than a stock.",
       "tone": "confiding",
       "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，别提让我管钱了，我金融课都逃了一学期，全是找婷婷抄的笔记。",
+      "en": "Seriously, don't even mention me handling money—I skipped finance class all semester and copied Tingting's notes the whole time.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -362,7 +369,9 @@
       "乡村",
       "天堂",
       "凉鞋",
-      "股票"
+      "股票",
+      "金融",
+      "沿海"
     ],
     "grammar": [
       "g5-shuo-a-jiu-a",
@@ -371,18 +380,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9120370370370371,
-    "challengeShare": 0.10392609699769054,
+    "knownCoverage": 0.9098901098901099,
+    "challengeShare": 0.10526315789473684,
     "coverageByLevel": {
-      "1": 0.5717592592592593,
-      "2": 0.7199074074074074,
-      "3": 0.8055555555555556,
-      "4": 0.8564814814814815,
-      "5": 0.9120370370370371,
-      "6": 0.9513888888888888,
-      "7": 0.9837962962962963
+      "1": 0.5714285714285714,
+      "2": 0.7208791208791209,
+      "3": 0.8043956043956044,
+      "4": 0.8549450549450549,
+      "5": 0.9098901098901099,
+      "6": 0.9538461538461539,
+      "7": 0.9846153846153847
     },
     "aboveLevel": [
+      "沿海",
       "天堂",
       "保管",
       "食欲",
@@ -394,6 +404,8 @@
       "谱",
       "跌",
       "股票",
+      "就是说",
+      "金融",
       "住宿",
       "啦",
       "沿着",
@@ -413,6 +425,6 @@
       "寝室",
       "祝愿"
     ],
-    "gradedAt": "2026-12-11T15:12:54.735Z"
+    "gradedAt": "2026-12-11T15:23:24.177Z"
   }
 }

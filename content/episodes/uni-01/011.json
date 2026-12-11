@@ -167,8 +167,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "那晚……我借你手机查火车票来着。那个帖子，其实是我手滑发出去的，本来想帮你们撮合一下。",
-      "en": "That night... I borrowed your phone to look up train tickets. That post — I actually posted it by accident; I was trying to set you two up.",
+      "text": "那晚……我借你手机查个卧铺来着。那个帖子，其实是我手滑发出去的，本来想帮你们撮合一下。",
+      "en": "That night... I borrowed your phone to look up a sleeper ticket. That post — I actually posted it by accident; I was trying to set you two up.",
       "tone": "confiding",
       "pauseAfterMs": 700,
       "targets": [
@@ -201,8 +201,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "要不……我给个台阶：我删帖，再发个澄清，就说发错了？旧帖嘛，回收也来不及了，全截图了。",
-      "en": "How about... I give you an out: I delete the post and publish a clarification saying it was a mistake? The old post can't be fully recalled — everyone's screenshotted it.",
+      "text": "要不……我给个台阶：你只管放心，我删帖，再发个澄清，就说发错了？旧帖嘛，回收也来不及了，全截图了。",
+      "en": "How about... I give you an out: don't worry, I'll delete the post and publish a clarification saying it was a mistake? The old post can't be fully recalled — everyone's screenshotted it.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -342,7 +342,9 @@
       "流通",
       "礼堂",
       "产量",
-      "联盟"
+      "联盟",
+      "卧铺",
+      "只管"
     ],
     "grammar": [
       "g5-gou-de",
@@ -350,16 +352,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8778004073319755,
-    "challengeShare": 0.12627291242362526,
+    "knownCoverage": 0.8744939271255061,
+    "challengeShare": 0.12955465587044535,
     "coverageByLevel": {
-      "1": 0.570264765784114,
-      "2": 0.7169042769857433,
-      "3": 0.780040733197556,
-      "4": 0.8085539714867617,
-      "5": 0.8778004073319755,
-      "6": 0.9083503054989817,
-      "7": 0.9714867617107943
+      "1": 0.5688259109311741,
+      "2": 0.7165991902834008,
+      "3": 0.7773279352226721,
+      "4": 0.805668016194332,
+      "5": 0.8744939271255061,
+      "6": 0.9089068825910931,
+      "7": 0.97165991902834
     },
     "aboveLevel": [
       "表白",
@@ -387,15 +389,17 @@
       "绝",
       "撇",
       "删",
+      "卧铺",
       "尽",
       "皆",
       "气氛",
       "惨",
       "要不",
+      "只管",
       "澄清",
       "嘛",
       "截"
     ],
-    "gradedAt": "2026-12-11T15:12:54.743Z"
+    "gradedAt": "2026-12-11T15:23:37.895Z"
   }
 }
