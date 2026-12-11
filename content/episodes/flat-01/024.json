@@ -87,6 +87,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "我跟你说，咱们这点事儿想瞒她，就跟往海底藏针似的——她捞得一清二楚。",
+      "en": "Let me tell you, trying to hide this stuff from her is like hiding a needle at the bottom of the sea—she fishes it all out, crystal clear.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "这有什么，脸盆、拖鞋全是他的，明眼人一看就知道。我看行，这个定价没毛病——要么交钱要么别来，没什么争议的。",
       "en": "What's surprising? Washbasin, slippers, all his—anyone could tell. Sounds fair to me, that pricing is totally reasonable: pay up or don't come. No dispute here.",
       "tone": "deadpan",
@@ -104,8 +111,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "那条？谁看啊！发群里还不如贴我门上，便于大家参观呢，效果一个层次——反正都没人看。",
-      "en": "That thing? Who reads it! Posting it in the group is as useless as sticking it on my door—easier for everyone to admire it, same level of useless. Nobody reads either one.",
+      "text": "那条？识字儿的谁看啊！发群里还不如贴我门上，便于大家参观呢，效果一个层次——反正都没人看。",
+      "en": "That thing? Anyone who can read isn't reading it! Posting it in the group is as useless as sticking it on my door—easier for everyone to admire it, same level of useless. Nobody reads either one.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -145,8 +152,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这里面肯定有事！把人约齐了统一口径，跟部队似的，这招我熟。",
-      "en": "Something's definitely up! Getting everyone together so stories match, like an army unit—I know this trick.",
+      "text": "这里面肯定有事！把人约齐了统一口径，跟部队似的，绕得比老胡同儿还深，这招我熟。",
+      "en": "Something's definitely up! Getting everyone together so stories match, like an army unit—more twists than an old alleyway. I know this trick.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -395,23 +402,26 @@
       "定价",
       "孤独",
       "部队",
-      "查看"
+      "查看",
+      "胡同儿",
+      "识字",
+      "海底"
     ],
     "grammar": [
       "g6-yaome"
     ]
   },
   "grading": {
-    "knownCoverage": 0.9192439862542955,
-    "challengeShare": 0.08561643835616438,
+    "knownCoverage": 0.9093851132686084,
+    "challengeShare": 0.09516129032258064,
     "coverageByLevel": {
-      "1": 0.6048109965635738,
-      "2": 0.7439862542955327,
-      "3": 0.8161512027491409,
-      "4": 0.8591065292096219,
-      "5": 0.9192439862542955,
-      "6": 0.9570446735395189,
-      "7": 0.9725085910652921
+      "1": 0.598705501618123,
+      "2": 0.7362459546925566,
+      "3": 0.8058252427184466,
+      "4": 0.8495145631067961,
+      "5": 0.9093851132686084,
+      "6": 0.9514563106796117,
+      "7": 0.9692556634304207
     },
     "aboveLevel": [
       "要不",
@@ -420,9 +430,15 @@
       "要么",
       "查看",
       "拖鞋",
+      "瞒",
+      "海底",
+      "藏",
+      "捞",
+      "清",
       "定价",
       "嘛",
       "温馨",
+      "识字",
       "孤独",
       "一同",
       "出动",
@@ -438,6 +454,6 @@
       "层面",
       "门铃"
     ],
-    "gradedAt": "2026-12-11T15:52:32.899Z"
+    "gradedAt": "2026-12-11T16:01:39.359Z"
   }
 }

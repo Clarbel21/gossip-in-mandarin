@@ -59,8 +59,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "没什么？那紧急联系人怎么不写你爸妈，写一个外人？说不定在他心里早把林姐看作自己人了，这还用问？",
-      "en": "Nothing? Then why isn't the emergency contact your parents instead of some outsider? Maybe in his mind Sister Lin's already one of you—do you even need to ask?",
+      "text": "没什么？紧急联系人不就是防着疾病、意外的吗？那怎么不写你爸妈，写一个外人？说不定在他心里早把林姐看作自己人了，这还用问？",
+      "en": "Nothing? An emergency contact is for when someone gets sick or has an accident—so why isn't it your parents instead of some outsider? Maybe in his mind Sister Lin's already one of you—do you even need to ask?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -366,7 +366,8 @@
       "手续费",
       "强势",
       "看作",
-      "双打"
+      "双打",
+      "疾病"
     ],
     "grammar": [
       "g5-complex1",
@@ -375,20 +376,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8747346072186837,
-    "challengeShare": 0.12526539278131635,
+    "knownCoverage": 0.8747390396659708,
+    "challengeShare": 0.12526096033402923,
     "coverageByLevel": {
-      "1": 0.6114649681528662,
-      "2": 0.732484076433121,
-      "3": 0.7919320594479831,
-      "4": 0.8259023354564756,
-      "5": 0.8747346072186837,
-      "6": 0.921443736730361,
-      "7": 0.9532908704883227
+      "1": 0.6096033402922756,
+      "2": 0.7286012526096033,
+      "3": 0.7933194154488518,
+      "4": 0.826722338204593,
+      "5": 0.8747390396659708,
+      "6": 0.9227557411273486,
+      "7": 0.954070981210856
     },
     "aboveLevel": [
       "嚷",
       "顺手",
+      "疾病",
       "看作",
       "嘛",
       "不知",
@@ -419,6 +421,6 @@
       "拎",
       "当面"
     ],
-    "gradedAt": "2026-12-11T15:12:54.593Z"
+    "gradedAt": "2026-12-11T16:00:50.083Z"
   }
 }
