@@ -87,6 +87,12 @@
     },
     {
       "speaker": "aqing",
+      "text": "福田那么远哈，天天通勤，你坐大巴可别晕车嘛。",
+      "en": "Futian's so far though — commuting every day, just don't get carsick on the bus.",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
       "text": "那你的棕色书柜怎么办嘛，那么大一堆书，托运过去多费劲哈。",
       "en": "Then what about your brown bookcase? Shipping that huge pile of books over will be such a hassle.",
       "tone": "curious",
@@ -188,6 +194,12 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "aqing",
+      "text": "哟，说得跟发公文似的，就差一句“此致敬礼”了哈。",
+      "en": "Ooh, you sound like you're issuing an official document — all that's missing is a \"sincerely yours.\"",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaozhou",
       "text": "都行都行，我觉得吧，咱走一步看一步，先把大雨送走……",
       "en": "Either's fine, either's fine. I think let's take it one step at a time — first, send Dayu off...",
@@ -233,8 +245,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……你新小区治安怎么样？我担心猫……不是，我是说大家。",
-      "en": "Um... how's security in your new neighborhood? I'm worried about the cat... I mean, about everyone.",
+      "text": "那个……你新小区治安怎么样？我担心猫有个长短……不是，我是说大家。",
+      "en": "Um... how's security in your new neighborhood? I'm worried something might happen to the cat... I mean, to everyone.",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -400,7 +412,10 @@
       "升级",
       "设计师",
       "棕色",
-      "托运"
+      "托运",
+      "此致",
+      "晕车",
+      "长短"
     ],
     "grammar": [
       "g5-pivot3",
@@ -408,16 +423,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8945233265720081,
-    "challengeShare": 0.10547667342799188,
+    "knownCoverage": 0.8825757575757576,
+    "challengeShare": 0.11742424242424243,
     "coverageByLevel": {
-      "1": 0.6247464503042597,
-      "2": 0.7403651115618661,
-      "3": 0.8093306288032455,
-      "4": 0.8275862068965517,
-      "5": 0.8945233265720081,
-      "6": 0.9432048681541582,
-      "7": 0.973630831643002
+      "1": 0.6098484848484849,
+      "2": 0.7272727272727273,
+      "3": 0.7935606060606061,
+      "4": 0.8143939393939394,
+      "5": 0.8825757575757576,
+      "6": 0.9393939393939394,
+      "7": 0.9715909090909091
     },
     "aboveLevel": [
       "设计师",
@@ -429,6 +444,7 @@
       "圣诞节",
       "入",
       "耽误",
+      "晕车",
       "棕色",
       "托运",
       "费劲",
@@ -447,11 +463,16 @@
       "姨",
       "惯",
       "谱",
+      "公",
+      "文",
+      "此致",
+      "敬礼",
       "小区",
+      "长短",
       "绿化",
       "陌生",
       "聊"
     ],
-    "gradedAt": "2026-12-11T15:52:32.846Z"
+    "gradedAt": "2026-12-11T15:58:23.830Z"
   }
 }

@@ -79,8 +79,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "等一下，你们注意一个细节没？上周那拨人是提前预约来的，量了房间尺寸，还把墙壁和厨房都拍了。",
-      "en": "Wait — did you two catch the detail? Last week's group booked an appointment in advance, measured the rooms, and even photographed the walls and the kitchen.",
+      "text": "等一下，你们注意一个细节没？上周那拨人是提前预约来的，量了房间尺寸，还把墙壁和厨房都拍了。万一是拆迁呢？",
+      "en": "Wait — did you two catch the detail? Last week's group booked an appointment in advance, measured the rooms, and even photographed the walls and the kitchen. What if it's demolition and relocation?",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -192,8 +192,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "小周，下次看房你眼睛放亮点，顺便把猫看好，别露馅儿，我在外头给你们打掩护。",
-      "en": "Xiao Zhou, next viewing, keep your eyes open — and watch the cat, don't let it give us away. I'll cover for you outside.",
+      "text": "小周，下次看房你眼睛放亮点，顺便把那只顽皮的猫看好，别露馅儿，我在外头给你们打掩护。",
+      "en": "Xiao Zhou, next viewing, keep your eyes open — and watch that naughty cat, don't let it give us away. I'll cover for you outside.",
       "tone": "setup",
       "pauseAfterMs": 400,
       "targets": [
@@ -337,7 +337,9 @@
       "漫长",
       "升学",
       "预约",
-      "娃娃"
+      "娃娃",
+      "拆迁",
+      "顽皮"
     ],
     "grammar": [
       "g6-ba4",
@@ -345,16 +347,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9208103130755064,
-    "challengeShare": 0.12683823529411764,
+    "knownCoverage": 0.9221014492753623,
+    "challengeShare": 0.12839059674502712,
     "coverageByLevel": {
-      "1": 0.6040515653775322,
-      "2": 0.7274401473296501,
-      "3": 0.7974217311233885,
-      "4": 0.8397790055248618,
-      "5": 0.8858195211786372,
-      "6": 0.9208103130755064,
-      "7": 0.9650092081031307
+      "1": 0.6032608695652174,
+      "2": 0.7282608695652174,
+      "3": 0.7971014492753623,
+      "4": 0.8387681159420289,
+      "5": 0.8840579710144928,
+      "6": 0.9221014492753623,
+      "7": 0.9655797101449275
     },
     "aboveLevel": [
       "拨",
@@ -378,6 +380,6 @@
       "筒",
       "门铃"
     ],
-    "gradedAt": "2026-12-11T15:52:32.833Z"
+    "gradedAt": "2026-12-11T15:57:07.980Z"
   }
 }

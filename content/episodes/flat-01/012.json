@@ -128,10 +128,17 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "……等等，我翻到聊天记录了。大致一看，林姐的头像，跟上回来'看房'那个租客，是同一张照片。",
-      "en": "...Wait, I found it in the chat history. At a glance, Lin Jie's profile picture is the same photo as that 'prospective tenant' from last time.",
+      "text": "……等等，我在网页版上翻到聊天记录了。大致一看，林姐的头像，跟上回来'看房'那个租客，是同一张照片。",
+      "en": "...Wait, I found it in the chat history on the web version. At a glance, Lin Jie's profile picture is the same photo as that 'prospective tenant' from last time.",
       "tone": "surprised",
       "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就说那头像眼熟嘛——一只蝴蝶停在花上，设计感还挺强的哈，怪不得我们俩都对它有印象。",
+      "en": "No wonder it looked familiar — a butterfly resting on a flower, pretty well designed actually. That's why both of us remembered it.",
+      "tone": "curious",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
@@ -200,8 +207,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "她写……'你们别查了，我不是租客——我是张叔的女儿，我爸让我来给你们透个底的。'",
-      "en": "It says... 'Stop investigating. I'm not a tenant — I'm Uncle Zhang's daughter. Dad sent me to tip you off.'",
+      "text": "她写……'你们别查了，我不是租客——我是张叔的女儿，他的直系亲属，我爸让我来给你们透个底的。'",
+      "en": "It says... 'Stop investigating. I'm not a tenant — I'm Uncle Zhang's daughter, his direct relative. Dad sent me to tip you off.'",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -354,7 +361,10 @@
       "处长",
       "指定",
       "不料",
-      "不通"
+      "不通",
+      "蝴蝶",
+      "亲属",
+      "网页"
     ],
     "grammar": [
       "g5-passive3",
@@ -363,16 +373,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8892921960072595,
-    "challengeShare": 0.11978221415607986,
+    "knownCoverage": 0.8883248730964467,
+    "challengeShare": 0.12013536379018612,
     "coverageByLevel": {
-      "1": 0.5716878402903811,
-      "2": 0.7223230490018149,
-      "3": 0.8112522686025408,
-      "4": 0.852994555353902,
-      "5": 0.8892921960072595,
-      "6": 0.9364791288566243,
-      "7": 0.956442831215971
+      "1": 0.5634517766497462,
+      "2": 0.7174280879864636,
+      "3": 0.8087986463620981,
+      "4": 0.8494077834179357,
+      "5": 0.8883248730964467,
+      "6": 0.937394247038917,
+      "7": 0.9593908629441624
     },
     "aboveLevel": [
       "震",
@@ -389,9 +399,12 @@
       "住户",
       "不知",
       "处长",
+      "网页",
       "聊",
       "跟上",
       "同",
+      "感",
+      "怪不得",
       "不怎么",
       "当成",
       "哎",
@@ -401,12 +414,13 @@
       "盯",
       "觉",
       "踏实",
+      "亲属",
       "眼神",
       "凶",
       "皱",
       "指定",
       "理智"
     ],
-    "gradedAt": "2026-12-11T15:52:32.863Z"
+    "gradedAt": "2026-12-11T15:59:05.729Z"
   }
 }
