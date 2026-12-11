@@ -117,8 +117,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我说呢！他天天送外卖，饭都快吃不起了，除此之外还得接这种活儿？",
-      "en": "No wonder! He delivers food every day, can barely afford meals — and on top of that he takes jobs like this?",
+      "text": "我说呢！他天天送外卖，饭都快吃不起了，除此之外还得接这种活儿？二十块钱，他号还能升值不成？",
+      "en": "No wonder! He delivers food every day, can barely afford meals — and on top of that he takes jobs like this? Twenty yuan — as if his account's ever going to appreciate!",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -180,8 +180,8 @@
     },
     {
       "speaker": "akai",
-      "text": "要我说，主席那点心思比高等数学还难猜，班长你猜不出来太正常了。",
-      "en": "Honestly, the president's little schemes are harder to figure out than advanced calculus — no way you'd have guessed, monitor.",
+      "text": "要我说，主席那点心思比高等数学还难猜，班长你又不会心灵感应，猜不出来太正常了。",
+      "en": "Honestly, the president's little schemes are harder to figure out than advanced calculus — you're no mind reader, monitor, no way you'd have guessed.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -385,21 +385,23 @@
       "高等",
       "抵抗",
       "水泥",
-      "开关"
+      "开关",
+      "升值",
+      "心灵"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9177820267686424,
-    "challengeShare": 0.08795411089866156,
+    "knownCoverage": 0.9128014842300557,
+    "challengeShare": 0.09276437847866419,
     "coverageByLevel": {
-      "1": 0.6328871892925431,
-      "2": 0.7552581261950286,
-      "3": 0.8183556405353728,
-      "4": 0.8795411089866156,
-      "5": 0.9177820267686424,
-      "6": 0.9521988527724665,
-      "7": 0.9808795411089866
+      "1": 0.6326530612244898,
+      "2": 0.7532467532467533,
+      "3": 0.8144712430426716,
+      "4": 0.87569573283859,
+      "5": 0.9128014842300557,
+      "6": 0.9517625231910947,
+      "7": 0.9814471243042672
     },
     "aboveLevel": [
       "憋",
@@ -412,6 +414,8 @@
       "稿件",
       "除此之外",
       "活儿",
+      "升值",
+      "不成",
       "表白",
       "生活费",
       "逼",
@@ -424,6 +428,8 @@
       "嘛",
       "心思",
       "高等",
+      "心灵",
+      "感",
       "哎呀",
       "毫无",
       "抵抗",
@@ -433,6 +439,6 @@
       "蒙",
       "截"
     ],
-    "gradedAt": "2026-12-11T13:59:18.814Z"
+    "gradedAt": "2026-12-11T14:45:28.100Z"
   }
 }

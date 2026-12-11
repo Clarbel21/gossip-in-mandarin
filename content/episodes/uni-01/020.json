@@ -133,8 +133,8 @@
     },
     {
       "speaker": "akai",
-      "text": "先别感动，写得这么含糊，我猜就是有人想炒作，自己不敢承认，还在那儿说大话。",
-      "en": "Don't be touched yet. Writing so vaguely — I bet someone's just trying to hype it up, too scared to own up, just talking big.",
+      "text": "先别感动，写得这么含糊，跟提前打好稿子似的，我猜就是有人想炒作，自己不敢承认，还在那儿说大话。",
+      "en": "Don't be touched yet. It's written so vaguely, like it was drafted in advance — I bet someone's just trying to hype it up, too scared to own up, just talking big.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -178,6 +178,12 @@
       "en": "Wait, isn't that Daliu's alt account for taking delivery orders?",
       "tone": "surprised",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "那可不，大刘跑腿这套路还是跟我学的呢，他得管我叫一声师傅，我就是他半个徒弟。",
+      "en": "Of course — he learned the errand-running tricks from me. He should call me boss; I'm basically his half-master, half-apprentice.",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -347,21 +353,23 @@
       "失误",
       "朗读",
       "之中",
-      "炒作"
+      "炒作",
+      "稿子",
+      "徒弟"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.905,
-    "challengeShare": 0.095,
+    "knownCoverage": 0.9071925754060325,
+    "challengeShare": 0.09280742459396751,
     "coverageByLevel": {
-      "1": 0.545,
-      "2": 0.6925,
-      "3": 0.7925,
-      "4": 0.8475,
-      "5": 0.905,
-      "6": 0.9275,
-      "7": 0.9575
+      "1": 0.5522041763341067,
+      "2": 0.6960556844547564,
+      "3": 0.7958236658932715,
+      "4": 0.8491879350348028,
+      "5": 0.9071925754060325,
+      "6": 0.9327146171693735,
+      "7": 0.9605568445475638
     },
     "aboveLevel": [
       "帖子",
@@ -372,6 +380,7 @@
       "啦",
       "算是",
       "含糊",
+      "稿子",
       "炒作",
       "当面",
       "回应",
@@ -379,11 +388,12 @@
       "伸手",
       "匿名",
       "账号",
+      "徒弟",
       "罪",
       "一时",
       "勤快",
       "聊"
     ],
-    "gradedAt": "2026-12-11T13:59:05.513Z"
+    "gradedAt": "2026-12-11T14:45:20.202Z"
   }
 }

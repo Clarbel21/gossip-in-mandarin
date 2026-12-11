@@ -115,8 +115,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，你明天脸皮厚一点，再当面表白一次，这事就翻篇了。",
-      "en": "Whatever. Just be thick-skinned tomorrow, confess to her face again, and this whole thing blows over.",
+      "text": "无所谓啦，你明天适当脸皮厚一点，再当面表白一次，这事就翻篇了。",
+      "en": "Whatever. Just be appropriately thick-skinned tomorrow, confess to her face again, and this whole thing blows over.",
       "tone": "setup",
       "pauseAfterMs": 400,
       "targets": [
@@ -162,8 +162,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "一，这事躲是躲不掉的；二，得有人主动给台阶；三，先发个消息，把气氛缓下来。",
-      "en": "One, you can't dodge this. Two, someone has to offer an out first. Three, send a message to defuse the mood.",
+      "text": "一，这事躲是躲不掉的；二，得有人主动给台阶；三，得用点智慧，先发个消息，把气氛缓下来。",
+      "en": "One, you can't dodge this. Two, someone has to offer an out first. Three, use a bit of wisdom—send a message to defuse the mood.",
       "tone": "setup",
       "pauseAfterMs": 400,
       "targets": [
@@ -390,7 +390,9 @@
       "原谅",
       "伤员",
       "蓝天",
-      "成分"
+      "成分",
+      "适当",
+      "智慧"
     ],
     "grammar": [
       "g5-time-adverbs",
@@ -400,16 +402,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9031719532554258,
-    "challengeShare": 0.1001669449081803,
+    "knownCoverage": 0.9006622516556292,
+    "challengeShare": 0.10264900662251655,
     "coverageByLevel": {
-      "1": 0.5759599332220368,
-      "2": 0.7278797996661102,
-      "3": 0.8046744574290484,
-      "4": 0.8464106844741235,
-      "5": 0.9031719532554258,
-      "6": 0.9298831385642737,
-      "7": 0.9716193656093489
+      "1": 0.5745033112582781,
+      "2": 0.7268211920529801,
+      "3": 0.8029801324503312,
+      "4": 0.8443708609271523,
+      "5": 0.9006622516556292,
+      "6": 0.9304635761589404,
+      "7": 0.9718543046357616
     },
     "aboveLevel": [
       "别看",
@@ -427,6 +429,7 @@
       "拐",
       "损",
       "啦",
+      "适当",
       "当面",
       "挖",
       "坑",
@@ -436,6 +439,7 @@
       "砸",
       "补考",
       "尴尬",
+      "智慧",
       "气氛",
       "缓",
       "聊",
@@ -450,6 +454,6 @@
       "一行",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T14:31:00.862Z"
+    "gradedAt": "2026-12-11T14:45:11.336Z"
   }
 }

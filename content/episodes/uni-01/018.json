@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "家人们，她怎么把咱们约到食堂中央来了？这儿可是全校人最多的地方。",
-      "en": "Guys, why did she pick the dead center of the cafeteria? This is the most crowded spot on campus.",
+      "text": "家人们，她怎么把咱们约到食堂中央来了？这儿可是全校人最多的地方，待会儿那个景象想想都吓人。",
+      "en": "Guys, why did she pick the dead center of the cafeteria? This is the most crowded spot on campus — just imagining that scene is terrifying.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
-      "text": "嘿，人家挑这儿，就是想让全校看看你今天怎么交代。",
-      "en": "Ha, she picked this spot so the whole school can watch you explain yourself.",
+      "text": "嘿，人家挑这儿，就是想让全校看看你今天怎么交代，多宏大的阵仗啊。",
+      "en": "Ha, she picked this spot so the whole school can watch you explain yourself — what a grand setup.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -59,8 +59,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "完了完了，我腿都软了，紧张得不得了。",
-      "en": "I'm done for, my legs are shaking — I'm incredibly nervous.",
+      "text": "完了完了，我腿都软了，紧张得不得了，脑子都不通了。",
+      "en": "I'm done for, my legs are shaking — I'm so nervous my brain has stopped working.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -179,8 +179,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我去，你们听见没？她刚才亲口说的，当初开账号就是想涨粉……",
-      "en": "Whoa, did you guys hear that? She just said it herself — she opened the account at first just to get followers…",
+      "text": "我去，你们听见没？她刚才亲口说的，开账号早期就是想涨粉……",
+      "en": "Whoa, did you guys hear that? She just said it herself — in the early days she only opened the account to get followers…",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -256,6 +256,13 @@
       "speaker": "akai",
       "text": "就他这心理性能，一上场就死机。",
       "en": "With his mental specs, he'll crash the second he's on stage.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "别练了，先把他的手机没收了才安全，省得他上场前还在刷帖子。",
+      "en": "Forget practicing — first confiscate his phone, so he doesn't keep refreshing the post right before going up.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -404,7 +411,12 @@
       "掌声",
       "性能",
       "融入",
-      "意愿"
+      "意愿",
+      "景象",
+      "早期",
+      "没收",
+      "宏大",
+      "不通"
     ],
     "grammar": [
       "g5-degree-comp2",
@@ -412,24 +424,28 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8909465020576132,
-    "challengeShare": 0.1168032786885246,
+    "knownCoverage": 0.8838095238095238,
+    "challengeShare": 0.12333965844402277,
     "coverageByLevel": {
-      "1": 0.5925925925925926,
-      "2": 0.720164609053498,
-      "3": 0.779835390946502,
-      "4": 0.8292181069958847,
-      "5": 0.8909465020576132,
-      "6": 0.9094650205761317,
-      "7": 0.9794238683127572
+      "1": 0.5866666666666667,
+      "2": 0.7161904761904762,
+      "3": 0.7714285714285715,
+      "4": 0.820952380952381,
+      "5": 0.8838095238095238,
+      "6": 0.9085714285714286,
+      "7": 0.979047619047619
     },
     "aboveLevel": [
+      "待会儿",
+      "吓人",
       "嘿",
+      "宏大",
       "别说",
       "掌声",
       "笑声",
       "菜市场",
       "融入",
+      "不通",
       "要不",
       "搭档",
       "把关",
@@ -454,12 +470,13 @@
       "删",
       "意愿",
       "上场",
+      "没收",
       "溜",
       "再说",
       "玩意儿",
       "补救",
       "换成"
     ],
-    "gradedAt": "2026-12-11T14:26:52.086Z"
+    "gradedAt": "2026-12-11T14:45:02.938Z"
   }
 }

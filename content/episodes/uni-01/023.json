@@ -91,6 +91,12 @@
     },
     {
       "speaker": "akai",
+      "text": "夸书法？这开场白跟偶像剧歌词似的，笑死。",
+      "en": "Praising your handwriting? That opener sounds straight out of a pop song's lyrics. LOL.",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
       "text": "然后呢然后呢？夸完字呢？",
       "en": "And then? And then?? After the compliment?",
       "tone": "excited",
@@ -109,6 +115,12 @@
       "en": "Check the scoring records? Can't he do that himself?",
       "tone": "curious",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "我也纳闷呢。他说申请早就截止了，可公示那天分数就是对不上。",
+      "en": "I wondered that too. He said the application deadline was long past, but the scores didn't match up on announcement day.",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -151,6 +163,12 @@
       "en": "Honestly, don't jump to conclusions. If he really wants to investigate, why won't he do it openly? I think he wants to keep the situation under control — and grab a piece of the pie while he's at it.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "而且听说这奖学金是个试点，规矩还没定死，藏点猫腻太容易了。",
+      "en": "Plus I heard this scholarship is a pilot program — the rules aren't locked down yet, so it's easy to hide something fishy.",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -347,21 +365,24 @@
       "豆制品",
       "毛笔",
       "全力",
-      "品牌"
+      "品牌",
+      "试点",
+      "歌词",
+      "截止"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9147424511545293,
-    "challengeShare": 0.09236234458259325,
+    "knownCoverage": 0.9021207177814029,
+    "challengeShare": 0.10440456769983687,
     "coverageByLevel": {
-      "1": 0.6092362344582594,
-      "2": 0.7442273534635879,
-      "3": 0.8046181172291297,
-      "4": 0.8650088809946714,
-      "5": 0.9147424511545293,
-      "6": 0.9413854351687388,
-      "7": 0.9769094138543517
+      "1": 0.5954323001631321,
+      "2": 0.7275693311582382,
+      "3": 0.7895595432300163,
+      "4": 0.8515497553017944,
+      "5": 0.9021207177814029,
+      "6": 0.9347471451876019,
+      "7": 0.9755301794453507
     },
     "aboveLevel": [
       "趟",
@@ -374,13 +395,22 @@
       "夸",
       "表白",
       "一眼",
+      "开场白",
+      "剧",
+      "歌词",
       "不起眼",
       "评",
+      "闷",
+      "截止",
+      "公示",
       "露面",
       "惊",
       "出面",
       "顺便",
       "捡",
+      "试点",
+      "规矩",
+      "藏",
       "再说",
       "品牌",
       "功劳",
@@ -396,6 +426,6 @@
       "碰上",
       "私下"
     ],
-    "gradedAt": "2026-12-11T14:26:52.094Z"
+    "gradedAt": "2026-12-11T14:46:03.547Z"
   }
 }
