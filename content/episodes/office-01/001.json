@@ -152,8 +152,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "正如周姐说的，历史总是惊人的相似啊。",
-      "en": "Just as Zhou-jie says — history has a funny way of repeating itself.",
+      "text": "正如周姐说的，历史仍旧是惊人的相似啊。",
+      "en": "Just as Zhou-jie says — history still has a funny way of repeating itself.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -187,6 +187,13 @@
       "text": "来得及。就怕你太明显，人家一眼就看穿了。",
       "en": "Not too late. Just don't make it so obvious he sees right through you.",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "也是。说不定人家Kevin就看重我这种有潜力的员工呢，对吧？",
+      "en": "True. Maybe Kevin's exactly the type who values employees with potential, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -270,16 +277,16 @@
     "disclaimer": "虚构故事仅供语言学习使用。"
   },
   "grading": {
-    "knownCoverage": 0.8975609756097561,
-    "challengeShare": 0.1024390243902439,
+    "knownCoverage": 0.8967136150234741,
+    "challengeShare": 0.10328638497652583,
     "coverageByLevel": {
-      "1": 0.6219512195121951,
-      "2": 0.7414634146341463,
-      "3": 0.8195121951219512,
-      "4": 0.8439024390243902,
-      "5": 0.8975609756097561,
-      "6": 0.9536585365853658,
-      "7": 0.9878048780487805
+      "1": 0.6244131455399061,
+      "2": 0.7394366197183099,
+      "3": 0.8169014084507042,
+      "4": 0.8427230046948356,
+      "5": 0.8967136150234741,
+      "6": 0.9530516431924883,
+      "7": 0.9882629107981221
     },
     "aboveLevel": [
       "总监",
@@ -308,10 +315,12 @@
       "说实话",
       "惊人",
       "一眼",
+      "看重",
+      "潜力",
       "拜托",
       "崇拜"
     ],
-    "gradedAt": "2026-12-11T16:06:52.572Z"
+    "gradedAt": "2026-12-11T16:45:33.092Z"
   },
   "focus": {
     "words": [
@@ -325,7 +334,9 @@
       "学者",
       "口试",
       "为此",
-      "考场"
+      "考场",
+      "仍旧",
+      "潜力"
     ],
     "grammar": []
   }

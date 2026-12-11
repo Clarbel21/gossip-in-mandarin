@@ -90,8 +90,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "啊？不会吧……这传闻一天一个样，进化得比病毒还快，那岂不是有人添油加醋了？",
-      "en": "Huh? No way... this rumor changes by the day, evolving faster than a virus — so someone embellished the story?",
+      "text": "啊？不会吧……早期还只是顺路，这传闻一天一个样，进化得比病毒还快，那岂不是有人添油加醋了？",
+      "en": "Huh? No way... early on it was just 'same way home.' This rumor changes by the day, evolving faster than a virus — so someone embellished the story?",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -132,6 +132,13 @@
       "targets": [
         "expr:fang-feng"
       ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "放风也得有个船长吧。谣言这艘船，总得有人掌舵。你品，你细品。",
+      "en": "Someone floating rumors has to be the captain. This gossip boat — somebody's steering it. Think about it. Really think about it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -323,16 +330,16 @@
   },
   "createdAt": "2026-12-01T04:02:17.611Z",
   "grading": {
-    "knownCoverage": 0.9333333333333333,
-    "challengeShare": 0.11275415896487985,
+    "knownCoverage": 0.9273049645390071,
+    "challengeShare": 0.11858407079646018,
     "coverageByLevel": {
-      "1": 0.6074074074074074,
-      "2": 0.7277777777777777,
-      "3": 0.8185185185185185,
-      "4": 0.85,
-      "5": 0.8962962962962963,
-      "6": 0.9333333333333333,
-      "7": 0.975925925925926
+      "1": 0.5957446808510638,
+      "2": 0.7180851063829787,
+      "3": 0.8085106382978723,
+      "4": 0.8404255319148937,
+      "5": 0.8900709219858156,
+      "6": 0.9273049645390071,
+      "7": 0.973404255319149
     },
     "aboveLevel": [
       "而已",
@@ -341,6 +348,8 @@
       "传闻",
       "纯粹",
       "宣告",
+      "谣言",
+      "艘",
       "哎",
       "别说",
       "情报",
@@ -354,7 +363,7 @@
       "震",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T16:32:41.257Z"
+    "gradedAt": "2026-12-11T16:45:47.640Z"
   },
   "focus": {
     "words": [
@@ -369,7 +378,9 @@
       "聘请",
       "发射",
       "氧气",
-      "死亡"
+      "死亡",
+      "早期",
+      "船长"
     ],
     "grammar": []
   }
