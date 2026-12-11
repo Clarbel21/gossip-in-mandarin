@@ -1,12 +1,12 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
-import { EpisodeV2, Expression } from '../types'
-import { buildLesson, lessonXp, saidTerm, sameText } from '../lesson/build.mjs'
+import { useEffect, useRef, useState } from 'react'
+import { CastMember } from '../types'
+import { lessonXp, saidTerm, sameText } from '../lesson/build.mjs'
 import type { Exercise } from '../lesson/build.mjs'
 import { playComplete, playCorrect, playWrong, setSoundOn, soundOn } from '../lesson/sfx'
 import { assignVoices, zhVoices } from '../tts/voices'
 import { getRecognition, isChromeNotEdge, RecognitionLike } from '../tts/recognition'
 import { CharacterAvatar } from '../components/CharacterAvatar'
-import { CloseIcon, FlameIcon, MicIcon, SoundIcon, SpeakerIcon } from '../components/Icons'
+import { CloseIcon, FlameIcon, MicIcon, SoundIcon, SpeakerIcon, TrophyIcon } from '../components/Icons'
 
 // Duolingo-style lesson after each episode: bite-size exercises built from the
 // episode's own lines (web/src/lesson/build.mjs), instant right/wrong feedback,
@@ -15,12 +15,13 @@ import { CloseIcon, FlameIcon, MicIcon, SoundIcon, SpeakerIcon } from '../compon
 export interface LessonResult { xp: number; total: number; firstTry: number; seconds: number; spoken: string[]; practised: { id: string; ok: boolean }[] }
 
 interface Props {
-  episode: EpisodeV2
-  pool: Expression[]
+  items: Exercise[]          // from buildLesson (after an episode) or buildReview (due expressions)
+  cast: CastMember[]         // for voices and speaker avatars
+  mode?: 'lesson' | 'review'
   streak: number
   onClose(): void
   onFinish(r: LessonResult): void
-  onMission(): void
+  onMission?(): void         // lesson only: go on to the speaking mission
   onHome(): void
 }
 
@@ -36,8 +37,8 @@ const TITLE: Record<Exercise['kind'], string> = {
 
 type Status = 'answering' | 'right' | 'wrong'
 
-export function Lesson({ episode, pool, streak, onClose, onFinish, onMission, onHome }: Props) {
-  const lesson = useMemo(() => buildLesson(episode, pool), [episode, pool])
+export function Lesson({ items, cast, mode = 'lesson', streak, onClose, onFinish, onMission, onHome }: Props) {
+  const lesson = items
   const [queue, setQueue] = useState<Exercise[]>(lesson)
   const [idx, setIdx] = useState(0)
   const [status, setStatus] = useState<Status>('answering')
@@ -62,11 +63,11 @@ export function Lesson({ episode, pool, streak, onClose, onFinish, onMission, on
   const progress = doneKeys.current.size / total
 
   useEffect(() => {
-    const load = () => { if (zhVoices().length) voices.current = assignVoices(episode.cast) }
+    const load = () => { if (zhVoices().length) voices.current = assignVoices(cast) }
     load()
     window.speechSynthesis?.addEventListener?.('voiceschanged', load)
     return () => { window.speechSynthesis?.removeEventListener?.('voiceschanged', load); window.speechSynthesis?.cancel() }
-  }, [episode])
+  }, [cast])
 
   function say(text?: string, speaker?: string, rate = 1) {
     if (!text || !('speechSynthesis' in window)) return
@@ -84,7 +85,7 @@ export function Lesson({ episode, pool, streak, onClose, onFinish, onMission, on
     if (ex?.kind === 'listen') { const t = setTimeout(() => say(ex.speakText, ex.speaker), 250); return () => clearTimeout(t) }
   }, [ex?.key, idx])
 
-  if (result) return <Finish episode={episode} r={result} streak={streak} onMission={onMission} onHome={onHome} />
+  if (result) return <Finish cast={cast} mode={mode} r={result} streak={streak} onMission={onMission} onHome={onHome} />
   if (!ex) return null
 
   const canCheck = status === 'answering' && (
@@ -175,7 +176,7 @@ export function Lesson({ episode, pool, streak, onClose, onFinish, onMission, on
     try { rec.start() } catch { setMicHint('麦克风启动失败，检查权限后再试。') }
   }
 
-  const speakerName = (id?: string) => episode.cast.find((c) => c.id === id)?.name
+  const speakerName = (id?: string) => cast.find((c) => c.id === id)?.name
 
   return (
     <div className={`screen lesson${status !== 'answering' ? ' answered' : ''}`}>
@@ -307,15 +308,15 @@ function highlight(text: string, term: string) {
   return <>{text.slice(0, at)}<mark className="term-mark">{term}</mark>{text.slice(at + term.length)}</>
 }
 
-function Finish({ episode, r, streak, onMission, onHome }: { episode: EpisodeV2; r: LessonResult; streak: number; onMission(): void; onHome(): void }) {
+function Finish({ cast, mode, r, streak, onMission, onHome }: { cast: CastMember[]; mode: 'lesson' | 'review'; r: LessonResult; streak: number; onMission?(): void; onHome(): void }) {
   const acc = Math.round((r.firstTry / Math.max(r.total, 1)) * 100)
   const mins = Math.floor(r.seconds / 60)
   const secs = String(r.seconds % 60).padStart(2, '0')
   return (
     <div className="screen center lesson-finish">
       <div className="confetti" aria-hidden="true">{Array.from({ length: 18 }, (_, i) => <i key={i} style={{ ['--i' as string]: i }} />)}</div>
-      <CharacterAvatar id={episode.cast[0]?.id ?? ''} name={episode.cast[0]?.name} mood="smug" size={120} />
-      <h1 className="finish-title zh">本课完成！</h1>
+      {cast[0] ? <CharacterAvatar id={cast[0].id} name={cast[0].name} mood="smug" size={120} /> : <TrophyIcon size={110} />}
+      <h1 className="finish-title zh">{mode === 'review' ? '复盘完成！' : '本课完成！'}</h1>
       <p className="screen-sub">{acc === 100 ? '全对，一题没错！' : '错的题已经帮你再练了一遍。'}</p>
       <div className="stat-row">
         <div className="stat yellow"><b>总经验</b><span>+{r.xp} XP</span></div>
@@ -324,8 +325,10 @@ function Finish({ episode, r, streak, onMission, onHome }: { episode: EpisodeV2;
       </div>
       {streak > 0 && <p className="streak-line"><FlameIcon size={18} />连续学习 {streak} 天</p>}
       <div className="lesson-spacer" />
-      <button className="btn green block" onClick={onMission}><MicIcon size={20} />去开口任务</button>
-      <button className="link-btn" onClick={onHome}>回首页</button>
+      {onMission
+        ? <><button className="btn green block" onClick={onMission}><MicIcon size={20} />去开口任务</button>
+          <button className="link-btn" onClick={onHome}>回首页</button></>
+        : <button className="btn green block" onClick={onHome}>继续</button>}
     </div>
   )
 }

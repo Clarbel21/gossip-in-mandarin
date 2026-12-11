@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { EpisodeV2 } from './types'
 import { EPISODES, SERIES, EXPRESSION_INDEX } from './content'
-import { addExpressions, addXp, completeEpisode, gradeExpression, loadState, markUsedInSpeech, saveState } from './state/learner'
+import { addExpressions, addXp, completeEpisode, dueToday, gradeExpression, loadState, markUsedInSpeech, saveState } from './state/learner'
+import { buildLesson } from './lesson/build.mjs'
+import type { Exercise } from './lesson/build.mjs'
 import { Feed } from './screens/Feed'
 import { Player } from './screens/Player'
 import { Expressions } from './screens/Expressions'
@@ -46,12 +48,15 @@ export default function App() {
   const progressSync = useLearnerSync(learner, setLearner)
   const [openEp, setOpenEp] = useState<EpisodeV2 | null>(null)
   const [missionDone, setMissionDone] = useState(false)
+  const [lessonItems, setLessonItems] = useState<Exercise[]>([])
+  const [reviewSession, setReviewSession] = useState(0)
 
   useEffect(() => { saveState(learner) }, [learner])
 
   // In-app navigation goes through browser history, so Android's back button and
   // the iOS edge swipe move back one screen instead of closing the app.
   const setTab = (next: Tab) => {
+    if (next === 'review') setReviewSession((n) => n + 1) // fresh quiz each visit
     tabRef.current = next
     setTabState(next)
     const inApp = (window.history.state as { gim?: number } | null)?.gim
@@ -85,10 +90,16 @@ export default function App() {
     .map((t) => ({ id: t.id, term: t.term, pinyin: t.pinyin, meaningEn: t.meaningEn, meaningZh: t.meaningZh ?? '', example: t.example, usageNote: t.usageNote })),
   [learner.expressions])
 
+  const pool = useMemo(() => Object.values(EXPRESSION_INDEX), [])
+  // A review quiz hides the tab bar like a lesson; the empty state keeps it.
+  const [reviewActive, setReviewActive] = useState(false)
+  useEffect(() => { if (tab === 'review') setReviewActive(dueToday(learner).length > 0) }, [tab, reviewSession])
+
   const open = (ep: EpisodeV2) => { setOpenEp(ep); setMissionDone(false); setTab('player') }
 
   const finishedListening = (ep: EpisodeV2, targetIds: string[]) => {
     setLearner((s) => addExpressions(completeEpisode(s, ep.id), targetIds))
+    setLessonItems(buildLesson(ep, pool))
     setTab('lesson')
   }
 
@@ -103,7 +114,15 @@ export default function App() {
     })
   }
 
-  const pool = useMemo(() => Object.values(EXPRESSION_INDEX), [])
+  // Review done: XP, and each expression graded by the quiz (wrong → 忘了, comes back sooner).
+  const finishedReview = (r: LessonResult) => {
+    setLearner((s0) => {
+      let s = addXp(s0, r.xp)
+      for (const p of r.practised) s = gradeExpression(s, p.id, p.ok ? 2 : 0)
+      return s
+    })
+  }
+
 
   const speak = (text: string) => {
     if (!('speechSynthesis' in window)) return
@@ -130,8 +149,8 @@ export default function App() {
         {tab === 'lesson' && openEp && (
           <Lesson
             key={openEp.id}
-            episode={openEp}
-            pool={pool}
+            items={lessonItems}
+            cast={openEp.cast}
             streak={learner.streak.current}
             onClose={() => setTab('feed')}
             onFinish={finishedLesson}
@@ -149,7 +168,7 @@ export default function App() {
         )}
         {tab === 'expr' && <Expressions bank={bank} learner={learner} speak={speak} openEp={openEp} onMission={() => setTab('mission')} missionDone={missionDone} />}
         {tab === 'review' && (
-          <Review bank={bank} learner={learner} onGrade={(g, id) => setLearner((s) => gradeExpression(s, id, g))} />
+          <Review key={reviewSession} index={EXPRESSION_INDEX} learner={learner} onFinish={finishedReview} onHome={() => setTab('feed')} />
         )}
         {tab === 'profile' && (
           <>
@@ -165,7 +184,7 @@ export default function App() {
         {tab === 'progress' && <Progress learner={learner} onBack={() => setTab('profile')} />}
       </main>
 
-      {tab !== 'lesson' && <nav className="tabbar" aria-label="主导航">
+      {!(tab === 'lesson' || (tab === 'review' && reviewActive)) && <nav className="tabbar" aria-label="主导航">
         {([
           ['feed', '追剧', TabFeed],
           ['expr', '表达本', TabBook],

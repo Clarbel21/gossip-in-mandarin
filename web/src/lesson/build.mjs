@@ -174,3 +174,26 @@ export function saidTerm(transcript, term) {
 export function lessonXp(total, firstTryCorrect) {
   return 10 + firstTryCorrect + (firstTryCorrect === total ? 5 : 0)
 }
+
+/**
+ * Review session for due expressions: one exercise each (meaning, Chinese, or
+ * fill the blank in its example), graded automatically. At most `max` items.
+ */
+export function buildReview(due, pool = [], seed, max = 15) {
+  const rand = rng(seed ?? Date.now())
+  const all = [...due, ...pool]
+  const allTerms = all.map((t) => t.term)
+  const allMeanings = all.map((t) => t.meaningEn)
+  return shuffle(due, rand).slice(0, max).map((t, i) => {
+    const kind = ['cloze', 'meaning', 'term'][i % 3]
+    if (kind === 'cloze' && t.example && t.example.includes(t.term)) {
+      const at = t.example.indexOf(t.term)
+      return {
+        kind: 'cloze', exprId: t.id, before: t.example.slice(0, at), after: t.example.slice(at + t.term.length),
+        en: t.exampleEn, speakText: t.example, key: `review#${t.id}`, ...choice(t.term, allTerms, rand),
+      }
+    }
+    if (kind === 'term') return { kind: 'term', exprId: t.id, prompt: t.meaningEn, speakText: t.term, key: `review#${t.id}`, ...choice(t.term, allTerms, rand) }
+    return { kind: 'meaning', exprId: t.id, prompt: t.term, pinyin: t.pinyin, speakText: t.term, key: `review#${t.id}`, ...choice(t.meaningEn, allMeanings, rand) }
+  })
+}
