@@ -80,8 +80,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "福田那边给了我个岗位，能往上走一走，以后天天得打领带穿正装，我不能耽误自己。",
-      "en": "There's a position for me in Futian, a chance to move up — shirt and tie every day from now on. I can't hold myself back.",
+      "text": "福田那边给了我个岗位，能往上走一走，圣诞节前后就得入职，天天打领带穿正装，我不能耽误自己。",
+      "en": "There's a position for me in Futian, a chance to move up — I start right around Christmas, shirt and tie every day. I can't hold myself back.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -111,8 +111,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "其实……哪怕以后房租再艰难，我还是想留下来，没别的意思哈。",
-      "en": "Actually... even if rent gets really tough later, I still want to stay. No other meaning, just saying.",
+      "text": "其实……哪怕以后房租再艰难，我还是想留下来，留下来是我这两年最大的心愿，没别的意思哈。",
+      "en": "Actually... even if rent gets really tough later, I still want to stay — staying is my biggest wish these past two years. No other meaning, just saying.",
       "tone": "confiding",
       "pauseAfterMs": 600
     },
@@ -240,8 +240,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "放心，那边小区治安好得很，就是物业费贵，每个月支出又多了一大块。",
-      "en": "Don't worry, security there is great. The management fee is steep though; my monthly spending just went up a lot.",
+      "text": "放心，那边小区治安好得很，绿化也不错，就是物业费贵，每个月支出又多了一大块。",
+      "en": "Don't worry, security there is great, and the greenery's nice too. The management fee is steep though; my monthly spending just went up a lot.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -393,7 +393,10 @@
       "书柜",
       "悲剧",
       "看待",
-      "启动"
+      "启动",
+      "圣诞节",
+      "绿化",
+      "心愿"
     ],
     "grammar": [
       "g5-pivot3",
@@ -401,26 +404,29 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9120171673819742,
-    "challengeShare": 0.08798283261802575,
+    "knownCoverage": 0.9049586776859504,
+    "challengeShare": 0.09504132231404959,
     "coverageByLevel": {
-      "1": 0.628755364806867,
-      "2": 0.7489270386266095,
-      "3": 0.8218884120171673,
-      "4": 0.8412017167381974,
-      "5": 0.9120171673819742,
-      "6": 0.9420600858369099,
-      "7": 0.9742489270386266
+      "1": 0.628099173553719,
+      "2": 0.7458677685950413,
+      "3": 0.8181818181818182,
+      "4": 0.8367768595041323,
+      "5": 0.9049586776859504,
+      "6": 0.9421487603305785,
+      "7": 0.9731404958677686
     },
     "aboveLevel": [
       "嘛",
       "田",
       "岗位",
+      "圣诞节",
+      "入",
       "耽误",
       "费劲",
       "唉",
       "早晚",
       "免不了",
+      "心愿",
       "撑",
       "风水",
       "要不",
@@ -433,9 +439,10 @@
       "惯",
       "谱",
       "小区",
+      "绿化",
       "陌生",
       "聊"
     ],
-    "gradedAt": "2026-12-10T15:47:20.934Z"
+    "gradedAt": "2026-12-11T13:10:25.983Z"
   }
 }

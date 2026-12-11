@@ -82,6 +82,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "dayu",
+      "text": "散文？我看写得跟薯片包装袋似的，全是好听的。",
+      "en": "Prose? Looks more like a chip bag to me — nothing but flashy packaging.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaozhou",
       "text": "学位比我们仨加起来都高，这可是外界来的精英啊。",
       "en": "Her degree beats all three of us combined. An elite from the outside world, huh.",
@@ -90,8 +97,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "别看学历，先看人品。别让那些证书干扰了你的判断，直觉这东西，我可是选修过的。",
-      "en": "Forget credentials, look at character first. Don't let all those certificates mess with your judgment — reading people, I minored in that.",
+      "text": "别看学历，先看素质，看人品。别让那些证书干扰了你的判断，直觉这东西，我可是选修过的。",
+      "en": "Forget credentials — look at basic character first, at who they really are. Don't let all those certificates mess with your judgment — reading people, I minored in that.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -206,8 +213,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我在群里给她回了句'欢迎聊聊哈'，客客气气的，先看看她态度嘛。",
-      "en": "I replied to her in the group with 'happy to chat' — all polite, just to see her attitude first.",
+      "text": "我在群里给她回了句'欢迎聊聊哈'，客客气气的，先跟她互动一下嘛，看看她态度。",
+      "en": "I replied to her in the group with 'happy to chat' — all polite, just to interact with her a bit and see her attitude first.",
       "tone": "confiding",
       "pauseAfterMs": 200
     },
@@ -241,8 +248,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "要是你们，是先回她，还是先去找刘阿姨问清楚？",
-      "en": "If it were you — reply to her first, or go straight to Auntie Liu to get the full story?",
+      "text": "要是你们，是先回她，还是先去找刘阿姨问清楚？这时候怎么回才恰当啊？",
+      "en": "If it were you — reply to her first, or go straight to Auntie Liu to get the full story? What's the right way to answer her at a moment like this?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -341,7 +348,11 @@
       "干扰",
       "冲突",
       "证书",
-      "遵守"
+      "遵守",
+      "素质",
+      "互动",
+      "恰当",
+      "薯片"
     ],
     "grammar": [
       "g5-state-comp2",
@@ -349,16 +360,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8899082568807339,
-    "challengeShare": 0.11899313501144165,
+    "knownCoverage": 0.8876889848812095,
+    "challengeShare": 0.1206896551724138,
     "coverageByLevel": {
-      "1": 0.6238532110091743,
-      "2": 0.7454128440366973,
-      "3": 0.805045871559633,
-      "4": 0.8371559633027523,
-      "5": 0.8899082568807339,
-      "6": 0.9220183486238532,
-      "7": 0.9610091743119266
+      "1": 0.6177105831533477,
+      "2": 0.7429805615550756,
+      "3": 0.7991360691144709,
+      "4": 0.8336933045356372,
+      "5": 0.8876889848812095,
+      "6": 0.9265658747300216,
+      "7": 0.9632829373650108
     },
     "aboveLevel": [
       "睁",
@@ -369,9 +380,11 @@
       "自我",
       "谱",
       "嘛",
+      "薯片",
       "精英",
       "别看",
       "学历",
+      "素质",
       "人品",
       "直觉",
       "招",
@@ -382,9 +395,11 @@
       "藏",
       "要紧",
       "打仗",
+      "互动",
       "规矩",
-      "惯"
+      "惯",
+      "恰当"
     ],
-    "gradedAt": "2026-12-10T15:26:09.360Z"
+    "gradedAt": "2026-12-11T13:10:39.423Z"
   }
 }

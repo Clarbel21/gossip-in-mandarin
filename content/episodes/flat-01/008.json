@@ -52,8 +52,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我还以为谁写小作文呢！就一句话？我一口酸奶差点喷出来，然后呢？",
-      "en": "I thought someone wrote an essay—it's one line? I nearly sprayed my yogurt out. And then what?",
+      "text": "我还以为谁写小作文呢！就一句话？我一口酸奶差点喷出来，这反响也太大了。然后呢？",
+      "en": "I thought someone wrote an essay—it's one line? I nearly sprayed my yogurt out. That's a huge reaction for one sentence. And then what?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
@@ -66,8 +66,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我就说嘛！怪不得那背影越看越眼熟。他看什么房？他自己没地方住？",
-      "en": "I knew it! No wonder the figure looked familiar. Why was he viewing our place? Doesn't he have somewhere to live?",
+      "text": "我就说嘛！怪不得那背影越看越眼熟，刚好那天我也下楼取快递碰见了。他看什么房？他自己没地方住？",
+      "en": "I knew it! No wonder the figure looked familiar—I happened to bump into him that day going down for a package. Why was he viewing our place? Doesn't he have somewhere to live?",
       "tone": "curious",
       "pauseAfterMs": 200
     },
@@ -80,8 +80,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "等等，还差点忘了，他上礼拜问我房东脾气好不好，原来是在套话！",
-      "en": "Hold on, almost forgot—he asked me last week if the landlady had a temper. So he was fishing for info!",
+      "text": "等等，还差点忘了，他上礼拜问我房东脾气好不好，刚好那天刘阿姨也在，原来是在套话！",
+      "en": "Hold on, almost forgot—he asked me last week if the landlady had a temper, and Auntie Liu happened to be there that day. So he was fishing for info!",
       "tone": "twist",
       "pauseAfterMs": 300
     },
@@ -97,8 +97,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "惊喜？这叫算计！十有八九他还想当二房东，把咱们仨赶走转租赚差价。前提是刘阿姨真肯卖给他。",
-      "en": "Surprise? This is scheming! Nine times out of ten he wants to be a sub-landlord—kick us out and re-let for profit. Assuming Auntie Liu would actually sell to him.",
+      "text": "惊喜？这叫算计！十有八九他是借买房的名义想当二房东，把咱们仨赶走转租赚差价。前提是刘阿姨真肯卖给他。",
+      "en": "Surprise? This is scheming! Nine times out of ten he's using buying the flat as a pretext to be a sub-landlord—kick us out and re-let for profit. Assuming Auntie Liu would actually sell to him.",
       "tone": "annoyed",
       "pauseAfterMs": 200,
       "targets": [
@@ -138,8 +138,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "省心？你这就叫客气过头了。敢情你以前把他当偶像供着呢？要我说他活该，那些酸奶都记你账上。",
-      "en": "Saves you worry? You're being polite to a fault. Don't tell me you used to worship the guy like an idol? Serves him right—those yogurts were on your tab.",
+      "text": "省心？你这就叫客气过头了。敢情你以前把他当偶像供着呢？我这暴脾气都替你愤怒，他活该，那些酸奶都记你账上。",
+      "en": "Saves you worry? You're being polite to a fault. Don't tell me you used to worship the guy like an idol? Even I'm furious on your behalf—serves him right, and those yogurts were on your tab.",
       "tone": "teasing",
       "pauseAfterMs": 500,
       "targets": [
@@ -350,7 +350,11 @@
       "中断",
       "详细",
       "前提",
-      "偶像"
+      "偶像",
+      "反响",
+      "刚好",
+      "名义",
+      "愤怒"
     ],
     "grammar": [
       "g6-dong-a-xi-a",
@@ -358,16 +362,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9375,
-    "challengeShare": 0.11964285714285715,
+    "knownCoverage": 0.937394247038917,
+    "challengeShare": 0.12521150592216582,
     "coverageByLevel": {
-      "1": 0.5928571428571429,
-      "2": 0.7357142857142858,
-      "3": 0.825,
-      "4": 0.8553571428571428,
-      "5": 0.8964285714285715,
-      "6": 0.9375,
-      "7": 0.975
+      "1": 0.5905245346869712,
+      "2": 0.7309644670050761,
+      "3": 0.8155668358714044,
+      "4": 0.8494077834179357,
+      "5": 0.8900169204737732,
+      "6": 0.937394247038917,
+      "7": 0.9729272419627749
     },
     "aboveLevel": [
       "担当",
@@ -389,6 +393,6 @@
       "塌",
       "唉"
     ],
-    "gradedAt": "2026-12-10T15:47:20.924Z"
+    "gradedAt": "2026-12-11T13:10:08.805Z"
   }
 }

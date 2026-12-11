@@ -76,8 +76,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "哦——这么一说，你最近老躲阳台接电话，都是在跟同学聊天哈？",
-      "en": "Oh—so that explains it. You've been hiding on the balcony taking calls lately, all just chatting with classmates?",
+      "text": "哦——这么一说，你最近老躲阳台接电话，都是跟通讯录里那几位同学聊哈？",
+      "en": "Oh—so that explains it. You've been hiding on the balcony taking calls lately, all just chatting with those classmates in your contacts?",
       "tone": "teasing",
       "pauseAfterMs": 500,
       "targets": [
@@ -111,8 +111,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "一个多月了。长话短说，待遇不差，工作以销售为主，还能陪爸妈。",
-      "en": "Over a month now. Long story short: the pay's decent, the job is mainly sales, and I'd be near my parents.",
+      "text": "一个多月了。早期就是随便聊聊，长话短说，待遇不差，工作以销售为主，还能陪爸妈。",
+      "en": "Over a month now. Early on it was just casual chats — long story short: the pay's decent, the job is mainly sales, and I'd be near my parents.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -198,15 +198,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "说实话我也在纠结。合同都寄过来了，就差签名……",
-      "en": "Honestly, I'm still torn. They've already sent the contract — all that's missing is my signature…",
+      "text": "说实话我也在纠结。回去能陪爸妈，可这边的朋友、房子，说牺牲就牺牲了……合同都寄过来了，就差签名……",
+      "en": "Honestly, I'm still torn. Back home I'd be near my parents, but the friends and the life here — I'd give them all up just like that… They've already sent the contract, all that's missing is my signature…",
       "tone": "confiding",
       "pauseAfterMs": 600
     },
     {
       "speaker": "aqing",
-      "text": "那还纠结什么呀，合同都到家门口了，再说爸妈年龄也大了嘛。",
-      "en": "Then what's there to hesitate about? The contract's already at your door — and your parents are getting older.",
+      "text": "那还纠结什么呀，合同都到家门口了，我特地劝你一句，爸妈年龄也大了嘛。",
+      "en": "Then what's there to hesitate about? The contract's already at your door — I'm only saying this because your parents are getting older.",
       "tone": "curious",
       "pauseAfterMs": 500
     },
@@ -371,7 +371,11 @@
       "光荣",
       "年龄",
       "为主",
-      "机器人"
+      "机器人",
+      "早期",
+      "牺牲",
+      "特地",
+      "通讯"
     ],
     "grammar": [
       "g5-manner-adverbs",
@@ -379,16 +383,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8977035490605428,
-    "challengeShare": 0.10625,
+    "knownCoverage": 0.8937007874015748,
+    "challengeShare": 0.1100196463654224,
     "coverageByLevel": {
-      "1": 0.6534446764091858,
-      "2": 0.7494780793319415,
-      "3": 0.7933194154488518,
-      "4": 0.8350730688935282,
-      "5": 0.8977035490605428,
-      "6": 0.9478079331941545,
-      "7": 0.9874739039665971
+      "1": 0.6456692913385826,
+      "2": 0.7421259842519685,
+      "3": 0.7874015748031497,
+      "4": 0.8267716535433071,
+      "5": 0.8937007874015748,
+      "6": 0.9507874015748031,
+      "7": 0.9881889763779528
     },
     "aboveLevel": [
       "办公",
@@ -402,6 +406,7 @@
       "聊",
       "大惊小怪",
       "哦",
+      "通讯",
       "团队",
       "哇",
       "以",
@@ -419,11 +424,12 @@
       "哎",
       "扯",
       "说实话",
-      "再说",
+      "牺牲",
+      "特地",
       "道歉",
       "算了",
       "摊"
     ],
-    "gradedAt": "2026-12-10T15:47:20.929Z"
+    "gradedAt": "2026-12-11T13:10:18.413Z"
   }
 }
