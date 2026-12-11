@@ -83,8 +83,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我查了！那家新公司网上发过招聘启事，做天然气的。我顺藤摸瓜一看，好家伙——",
-      "en": "I checked! The new company posted a job notice online—natural gas business. I followed the thread, and wow—",
+      "text": "我查了！那家新公司网上发过招聘启事，做天然气的——不会是搞走私的吧？我顺藤摸瓜一看，好家伙——",
+      "en": "I checked! The new company posted a job notice online—natural gas business. Wait, they're not smuggling it, are they? I followed the thread, and wow—",
       "tone": "excited",
       "pauseAfterMs": 700,
       "targets": [
@@ -199,8 +199,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "通知就一句话：明天早上九点，全员开会。或是裁员，或是重组，你自己品。",
-      "en": "The notice is just one line: tomorrow nine a.m., all-hands meeting. Either layoffs or restructuring—think about it.",
+      "text": "通知就一句话：明天早上九点，大礼堂，全员开会。或是裁员，或是重组，你自己品。",
+      "en": "The notice is just one line: tomorrow nine a.m., the big auditorium, all-hands meeting. Either layoffs or restructuring—think about it.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -210,6 +210,13 @@
       "en": "There's more: 'Let's actively respond to the company's call and embrace change'! Embrace WHAT change?!",
       "tone": "excited",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "行了行了，别叹气了。会还没开呢，怕什么。",
+      "en": "Okay, okay, stop sighing. The meeting hasn't even happened yet—what are you scared of?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -338,21 +345,24 @@
       "号召",
       "如此",
       "成效",
-      "或是"
+      "或是",
+      "叹气",
+      "走私",
+      "礼堂"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9280205655526992,
-    "challengeShare": 0.07969151670951156,
+    "knownCoverage": 0.9247572815533981,
+    "challengeShare": 0.0825242718446602,
     "coverageByLevel": {
-      "1": 0.6015424164524421,
-      "2": 0.7506426735218509,
-      "3": 0.8200514138817481,
-      "4": 0.8534704370179949,
-      "5": 0.9280205655526992,
-      "6": 0.9408740359897172,
-      "7": 0.9820051413881749
+      "1": 0.6116504854368932,
+      "2": 0.7548543689320388,
+      "3": 0.8203883495145631,
+      "4": 0.8519417475728155,
+      "5": 0.9247572815533981,
+      "6": 0.9441747572815534,
+      "7": 0.9830097087378641
     },
     "aboveLevel": [
       "而已",
@@ -362,6 +372,7 @@
       "对外",
       "煎",
       "招聘",
+      "走私",
       "好家伙",
       "追问",
       "操心",
@@ -372,10 +383,12 @@
       "多余",
       "上头",
       "表态",
+      "礼堂",
       "裁员",
       "重组",
-      "响应"
+      "响应",
+      "叹气"
     ],
-    "gradedAt": "2026-12-10T15:47:21.077Z"
+    "gradedAt": "2026-12-11T13:22:42.713Z"
   }
 }

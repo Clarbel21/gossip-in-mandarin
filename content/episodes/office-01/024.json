@@ -45,8 +45,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "扔个打印件能说明什么？别脑补了。说不定就是正常交接，你的消息向来不太靠谱。",
-      "en": "What does a tossed printout prove? Stop imagining things. Could just be a normal handover. Your intel is usually unreliable anyway.",
+      "text": "扔个打印件能说明什么？别脑补了，你把公司八卦当娱乐了是吧？说不定就是正常交接，你的消息向来不太靠谱。",
+      "en": "What does a tossed printout prove? Stop imagining things—you treat office gossip as entertainment, huh? Could just be a normal handover. Your intel is usually unreliable anyway.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -123,8 +123,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "所以总结一下：不是走后门，就是提前占位子。你们俩猜了半天，不如当着面问她。",
-      "en": "So to sum up: either she pulled strings, or she grabbed the seat early. Instead of guessing all day, just ask her to her face.",
+      "text": "所以总结一下：不是走后门，就是提前占位子。王总开会不还说这是'首次人员优化'吗？你们俩猜了半天，不如当着面问她。",
+      "en": "So to sum up: either she pulled strings, or she grabbed the seat early. Didn't the boss even call it the 'first round of optimization' at the meeting? Instead of guessing all day, just ask her to her face.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -191,8 +191,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小朋友，这事儿变化这么快，你们要真想跟过去，也得沉住气，紧紧盯着那边的动静，先摸清底细。",
-      "en": "Kids, things are moving fast. If you really want to follow her over, stay calm, keep a close eye on what's happening over there, and figure out what's really going on.",
+      "text": "小朋友，这事儿变化这么快，你们要真想跟过去，也得沉住气，紧紧盯着那边的动静，先摸清底细。万一在那边待不住，再想返回来可就难了。",
+      "en": "Kids, things are moving fast. If you really want to follow her over, stay calm, keep a close eye on what's happening over there, and figure out what's really going on. If it doesn't work out over there, coming back won't be easy.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -312,25 +312,30 @@
       "高于",
       "紧紧",
       "资产",
-      "环节"
+      "环节",
+      "返回",
+      "首次",
+      "娱乐"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9136842105263158,
-    "challengeShare": 0.09263157894736843,
+    "knownCoverage": 0.9114173228346457,
+    "challengeShare": 0.09448818897637795,
     "coverageByLevel": {
-      "1": 0.608421052631579,
-      "2": 0.7663157894736842,
-      "3": 0.8252631578947368,
-      "4": 0.88,
-      "5": 0.9136842105263158,
-      "6": 0.9410526315789474,
-      "7": 0.9831578947368421
+      "1": 0.610236220472441,
+      "2": 0.7618110236220472,
+      "3": 0.8208661417322834,
+      "4": 0.8740157480314961,
+      "5": 0.9114173228346457,
+      "6": 0.9409448818897638,
+      "7": 0.984251968503937
     },
     "aboveLevel": [
       "路过",
       "桶",
+      "八卦",
+      "娱乐",
       "交接",
       "向来",
       "谱",
@@ -342,12 +347,13 @@
       "与其",
       "不如说",
       "位子",
+      "首次",
+      "优化",
       "当着",
       "尴尬",
       "狠",
       "作",
       "样",
-      "八卦",
       "出路",
       "盯",
       "动静",
@@ -356,6 +362,6 @@
       "趟",
       "不准"
     ],
-    "gradedAt": "2026-12-10T15:47:21.082Z"
+    "gradedAt": "2026-12-11T13:22:52.345Z"
   }
 }
