@@ -97,6 +97,13 @@
     },
     {
       "speaker": "akai",
+      "text": "诶那啥……他不还是我们社团的会长吗？进社团那会儿对我还挺客气的。",
+      "en": "Oh wait... isn't he also the president of our club? He was actually pretty friendly to me when I joined.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
       "text": "主席啊，无所谓啦，我又不用服从他，他也不见得看得起我，跟我有啥关系……",
       "en": "The president? Whatever, I don't answer to him — it's not like he thinks much of me anyway. What's it got to do with me.",
       "tone": "deadpan",
@@ -132,8 +139,15 @@
     },
     {
       "speaker": "akai",
-      "text": "诶……你们说今天食堂中午是不是有薯条来着？",
-      "en": "Hey... so does the cafeteria have french fries today or what?",
+      "text": "诶……你们说昨晚斗地主那把梅花帅不帅？我赢了五包辣条呢。",
+      "en": "Hey... so how about my hand of clubs in Dou Dizhu last night? I won five packs of spicy strips.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "诶……你们说今天食堂中午是不是有薯条来着？要不周末去那个水库转转，也算个小名胜。",
+      "en": "Hey... so does the cafeteria have french fries today or what? Or should we go check out that reservoir this weekend — I hear it's kind of a local scenic spot.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -402,7 +416,10 @@
       "过后",
       "提交",
       "借鉴",
-      "听取"
+      "听取",
+      "会长",
+      "梅花",
+      "名胜"
     ],
     "grammar": [
       "g5-wei-de-shi",
@@ -412,16 +429,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8803278688524591,
-    "challengeShare": 0.12131147540983607,
+    "knownCoverage": 0.8721804511278195,
+    "challengeShare": 0.1293233082706767,
     "coverageByLevel": {
-      "1": 0.5836065573770491,
-      "2": 0.719672131147541,
-      "3": 0.8016393442622951,
-      "4": 0.8475409836065574,
-      "5": 0.8803278688524591,
-      "6": 0.9229508196721311,
-      "7": 0.9622950819672131
+      "1": 0.5789473684210527,
+      "2": 0.7112781954887218,
+      "3": 0.7924812030075188,
+      "4": 0.8390977443609022,
+      "5": 0.8721804511278195,
+      "6": 0.9157894736842105,
+      "7": 0.9593984962406015
     },
     "aboveLevel": [
       "炸",
@@ -434,6 +451,8 @@
       "码",
       "瞅",
       "评选",
+      "社团",
+      "会长",
       "啦",
       "不见得",
       "看得起",
@@ -442,7 +461,12 @@
       "腔",
       "样",
       "料",
+      "斗",
+      "主",
+      "梅花",
       "薯条",
+      "要不",
+      "名胜",
       "惊",
       "牵",
       "瞎",
@@ -471,6 +495,6 @@
       "哎",
       "不知"
     ],
-    "gradedAt": "2026-12-11T15:52:32.983Z"
+    "gradedAt": "2026-12-11T16:04:53.059Z"
   }
 }

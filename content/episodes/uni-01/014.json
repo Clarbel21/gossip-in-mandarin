@@ -112,9 +112,16 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "akai",
+      "text": "摔好几回，修车不要钱啊？我说他最近怎么老吃泡面。",
+      "en": "Falling that many times — repairs aren't free, you know. No wonder he's been living on instant noodles lately.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
-      "text": "我打算找他好好聊聊，作业重新分工，把他落下的匀出来，这样周末就能补上。",
-      "en": "I'm gonna have a proper talk with him and re-split the work — shift over what he's missed so he can catch up over the weekend.",
+      "text": "我打算找他好好聊聊，作业重新分工，把他落下的匀出来，时间排灵活一点，这样周末就能补上。",
+      "en": "I'm gonna have a proper talk with him and re-split the work — shift over what he's missed, arrange the schedule flexibly, so he can catch up over the weekend.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -205,6 +212,13 @@
       "targets": [
         "expr:xin-zhi-du-ming"
       ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "也是，家里刚遭了灾，这种事搁谁心里都得留点阴影。",
+      "en": "True — his family just went through a disaster. Something like that would leave a shadow on anyone.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -366,7 +380,10 @@
       "水灾",
       "纠纷",
       "担忧",
-      "雨衣"
+      "雨衣",
+      "灵活",
+      "阴影",
+      "修车"
     ],
     "grammar": [
       "g5-compare5",
@@ -374,16 +391,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8761061946902655,
-    "challengeShare": 0.12389380530973451,
+    "knownCoverage": 0.8739837398373984,
+    "challengeShare": 0.12601626016260162,
     "coverageByLevel": {
-      "1": 0.5685840707964602,
-      "2": 0.7035398230088495,
-      "3": 0.7699115044247787,
-      "4": 0.8230088495575221,
-      "5": 0.8761061946902655,
-      "6": 0.915929203539823,
-      "7": 0.9623893805309734
+      "1": 0.5670731707317073,
+      "2": 0.709349593495935,
+      "3": 0.7723577235772358,
+      "4": 0.8211382113821138,
+      "5": 0.8739837398373984,
+      "6": 0.9186991869918699,
+      "7": 0.9634146341463414
     },
     "aboveLevel": [
       "懒得",
@@ -402,9 +419,12 @@
       "截",
       "怪不得",
       "雨衣",
+      "修车",
+      "泡",
       "聊",
       "分工",
       "落下",
+      "灵活",
       "表白",
       "帖子",
       "心意",
@@ -416,12 +436,14 @@
       "惹",
       "纠纷",
       "顾虑",
+      "搁",
+      "阴影",
       "岔",
       "要不",
       "掏",
       "算是",
       "私下"
     ],
-    "gradedAt": "2026-12-11T15:24:00.617Z"
+    "gradedAt": "2026-12-11T16:04:33.925Z"
   }
 }

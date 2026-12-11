@@ -175,8 +175,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "别转移话题！小雨刚说，她打心眼里觉得我适合当视频主角，让我出镜拍一个'班长的一天'。",
-      "en": "Stop changing the subject! Xiaoyu just said she genuinely thinks I'd make a good video lead — she wants me on camera for 'A Day in the Life of the Class Monitor.'",
+      "text": "别转移话题！小雨刚说，她打心眼里觉得我适合当视频主角，让我上台出镜拍一个'班长的一天'。",
+      "en": "Stop changing the subject! Xiaoyu just said she genuinely thinks I'd make a good video lead — she wants me to go on camera for 'A Day in the Life of the Class Monitor.'",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -198,6 +198,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "tingting",
+      "text": "而且你要想清楚，万一网上有人黑你，名誉受损可就麻烦了。",
+      "en": "And think it through — if someone smears you online, damage to your reputation would be a real headache.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "我知道啊，可反正也没啥见不得人的，我居然……有点心动，根本没想打退堂鼓。",
       "en": "I know, but I've got nothing to hide anyway. And honestly... I'm a little tempted. Backing out never even crossed my mind.",
@@ -209,8 +216,8 @@
     },
     {
       "speaker": "akai",
-      "text": "我说嘛，你就是爱面子又爱出风头，这种机会你能放过？",
-      "en": "See? You love the spotlight too much to pass up an opportunity like this.",
+      "text": "我说嘛，你就是爱面子又爱出风头，这种上台的机会你能放过？",
+      "en": "See? You love the spotlight too much to pass up a chance to be on camera like this.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -374,7 +381,9 @@
       "协调",
       "高峰",
       "健全",
-      "一番"
+      "一番",
+      "名誉",
+      "上台"
     ],
     "grammar": [
       "g5-dao-weizhi",
@@ -383,16 +392,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8913690476190477,
-    "challengeShare": 0.1188707280832095,
+    "knownCoverage": 0.888728323699422,
+    "challengeShare": 0.12121212121212122,
     "coverageByLevel": {
-      "1": 0.5699404761904762,
-      "2": 0.7038690476190477,
-      "3": 0.7708333333333334,
-      "4": 0.8229166666666666,
-      "5": 0.8913690476190477,
-      "6": 0.9226190476190477,
-      "7": 0.9761904761904762
+      "1": 0.565028901734104,
+      "2": 0.7008670520231214,
+      "3": 0.7687861271676301,
+      "4": 0.8208092485549133,
+      "5": 0.888728323699422,
+      "6": 0.9234104046242775,
+      "7": 0.976878612716763
     },
     "aboveLevel": [
       "错过",
@@ -427,10 +436,13 @@
       "谱",
       "一头",
       "主角",
+      "上台",
       "就是说",
       "看得见",
       "协调",
       "条款",
+      "名誉",
+      "损",
       "点心",
       "爱面子",
       "出风头",
@@ -444,6 +456,6 @@
       "自言自语",
       "琢磨"
     ],
-    "gradedAt": "2026-12-11T15:52:32.993Z"
+    "gradedAt": "2026-12-11T16:05:12.959Z"
   }
 }

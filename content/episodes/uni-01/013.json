@@ -48,8 +48,15 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死，这不就是打份工嘛，现在大学生打工挺主流的，赚点零花钱，有什么好看的。",
-      "en": "LOL, isn't this just a part-time job? Working part-time is totally mainstream for students now — making some pocket money, what's there to look at?",
+      "text": "不过这图糊得连车牌都看不清，老王你可别认错人了。",
+      "en": "But this photo is so blurry you can't even make out a license plate — Laowang, don't tell me you got the wrong guy.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，这不就是打份工嘛，现在大学生打工挺主流的，赚点零花钱，有什么好看的，又没人规定打工不能戴耳环。",
+      "en": "LOL, isn't this just a part-time job? Working part-time is totally mainstream for students now — making some pocket money. It's not like there's a rule against wearing earrings on the job.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -72,6 +79,13 @@
       "text": "对对，你们放大看，招牌上写着'兼职代煎配送'，他这几天怕是跑了好几趟了吧。",
       "en": "Right, zoom in — the shop sign says 'part-time decocting and delivery.' He's probably made quite a few runs these days.",
       "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "话说回来，大刘中药课成绩全班第一，肚子里有点墨水，去药店兼职说不定还真挺合适。",
+      "en": "That said, Dalin tops the whole class in herbal medicine — he's actually got some knowledge in his head, so a part-time job at a pharmacy might suit him just fine.",
+      "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
@@ -352,7 +366,10 @@
       "物质",
       "诞生",
       "番茄",
-      "主流"
+      "主流",
+      "耳环",
+      "墨水",
+      "车牌"
     ],
     "grammar": [
       "g5-zai-kanlai",
@@ -362,16 +379,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8853383458646616,
-    "challengeShare": 0.12030075187969924,
+    "knownCoverage": 0.882960413080895,
+    "challengeShare": 0.12886597938144329,
     "coverageByLevel": {
-      "1": 0.5939849624060151,
-      "2": 0.7349624060150376,
-      "3": 0.8082706766917294,
-      "4": 0.849624060150376,
-      "5": 0.8853383458646616,
-      "6": 0.9304511278195489,
-      "7": 0.9774436090225563
+      "1": 0.5869191049913941,
+      "2": 0.7314974182444062,
+      "3": 0.8037865748709122,
+      "4": 0.846815834767642,
+      "5": 0.882960413080895,
+      "6": 0.9311531841652324,
+      "7": 0.9793459552495697
     },
     "aboveLevel": [
       "路过",
@@ -379,10 +396,15 @@
       "服",
       "餐",
       "亲眼",
+      "糊",
+      "车牌",
+      "清",
+      "认错",
       "嘛",
       "主流",
       "赚",
       "零花钱",
+      "耳环",
       "补习",
       "而已",
       "啦",
@@ -392,6 +414,7 @@
       "煎",
       "配送",
       "趟",
+      "墨水",
       "公示",
       "出事",
       "要不",
@@ -419,6 +442,6 @@
       "瞎",
       "议"
     ],
-    "gradedAt": "2026-12-11T15:52:32.979Z"
+    "gradedAt": "2026-12-11T16:04:23.802Z"
   }
 }
