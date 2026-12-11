@@ -91,6 +91,13 @@
     },
     {
       "speaker": "akai",
+      "text": "夸字？笑死，他咋不夸夸我？我化学学得也挺好——好歹记得一个氢二氧一。",
+      "en": "Praising calligraphy? LOL, why doesn't he praise me? My chemistry is great too — at least I remember H2O.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
       "text": "然后呢然后呢？夸完字呢？",
       "en": "And then? And then?? After the compliment?",
       "tone": "excited",
@@ -98,8 +105,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "然后他直说了：奖学金名单有猫腻，想找个不起眼的人帮忙查询当初的评分记录。",
-      "en": "Then he got straight to it: there's something fishy about the scholarship list, and he wants someone inconspicuous to help check the original scoring records.",
+      "text": "然后他直说了：奖学金名单有猫腻，学校必将介入调查，他想找个不起眼的人帮忙查询当初的评分记录。",
+      "en": "Then he got straight to it: there's something fishy about the scholarship list, the school will inevitably look into it, and he wants someone inconspicuous to help check the original scoring records.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -112,8 +119,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "对啊！我就是这么想的。评分处有个主管管着，旁边还跟着个助理。他说外人一露面就打草惊蛇，我一个普通学生反而方便。",
-      "en": "Exactly! That's what I thought. A supervisor handles the scoring, and he even has an assistant by his side. He says an outsider showing up would tip people off — an ordinary student like me can move freely.",
+      "text": "对啊！我就是这么想的。评分处有个主管管着，旁边还跟着个助理。他说那流程机械得很，外人一露面就打草惊蛇，我一个普通学生反而方便。",
+      "en": "Exactly! That's what I thought. A supervisor handles the scoring, with an assistant by his side. He says the process is super rigid and mechanical — an outsider showing up would tip people off, while an ordinary student like me can move freely.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -147,10 +154,17 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，先别急着下结论。他要是真想查，为什么自己不出面？我看他是想稳住局面，顺便自己也捡个便宜。",
-      "en": "Honestly, don't jump to conclusions. If he really wants to investigate, why won't he do it openly? I think he wants to keep the situation under control — and grab a piece of the pie while he's at it.",
+      "text": "讲道理啊，先别急着下结论。他要是真想查，为什么自己不出面？我看他是想稳住局面，顺便自己也捡个便宜。真闹大了，也不怕污染自己的名声？",
+      "en": "Honestly, don't jump to conclusions. If he really wants to investigate, why won't he do it openly? I think he wants to keep the situation under control — and grab a piece of the pie while he's at it. If things blow up, isn't he afraid of staining his own reputation?",
       "tone": "thoughtful",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "再说了，主席也得经营自己的品牌。查出来是功劳，查不出来，他撇得比谁都快。",
+      "en": "Besides, the chairman has his own image to manage. If it pans out, it's his credit; if not, he'll distance himself faster than anyone.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -339,21 +353,26 @@
       "局面",
       "豆制品",
       "毛笔",
-      "全力"
+      "全力",
+      "污染",
+      "化学",
+      "必将",
+      "品牌",
+      "机械"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9185185185185185,
-    "challengeShare": 0.08888888888888889,
+    "knownCoverage": 0.9013157894736842,
+    "challengeShare": 0.10526315789473684,
     "coverageByLevel": {
-      "1": 0.6129629629629629,
-      "2": 0.7444444444444445,
-      "3": 0.8055555555555556,
-      "4": 0.8666666666666667,
-      "5": 0.9185185185185185,
-      "6": 0.9425925925925925,
-      "7": 0.975925925925926
+      "1": 0.6019736842105263,
+      "2": 0.7351973684210527,
+      "3": 0.7944078947368421,
+      "4": 0.8519736842105263,
+      "5": 0.9013157894736842,
+      "6": 0.9292763157894737,
+      "7": 0.975328947368421
     },
     "aboveLevel": [
       "趟",
@@ -366,13 +385,24 @@
       "夸",
       "表白",
       "一眼",
+      "好歹",
+      "氧",
+      "必将",
+      "介入",
       "不起眼",
       "评",
+      "流程",
+      "机械",
       "露面",
       "惊",
       "出面",
       "顺便",
       "捡",
+      "名声",
+      "再说",
+      "品牌",
+      "功劳",
+      "撇",
       "牵",
       "哎",
       "头疼",
@@ -384,6 +414,6 @@
       "碰上",
       "私下"
     ],
-    "gradedAt": "2026-12-11T13:46:27.979Z"
+    "gradedAt": "2026-12-11T13:59:50.243Z"
   }
 }
