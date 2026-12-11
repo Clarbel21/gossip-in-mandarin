@@ -212,13 +212,6 @@
       "pauseAfterMs": 500
     },
     {
-      "speaker": "dayu",
-      "text": "嘿，好话她还真储存着呢，早不讨好晚不讨好，偏挑这时候讨好。",
-      "en": "Huh, so she was saving up those sweet words all along—not early, not late, sucking up right when it counts.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "xiaozhou",
       "text": "她说……不想涨也行，但你们得帮我一个忙。",
       "en": "She says... she could skip the raise—but we'd have to do her a favor.",
@@ -234,8 +227,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "先别回哈，让我缓缓。这态度变换得也太快了，跟变脸似的。",
-      "en": "Hold off on replying, let me process. That's a fast change of attitude—like flipping a switch.",
+      "text": "先别回哈，让我缓缓。这软得也太快了，跟变脸似的。",
+      "en": "Hold off on replying, let me process. That's a fast turn—like flipping a switch.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -365,8 +358,6 @@
       "观光",
       "直升机",
       "之下",
-      "变换",
-      "储存",
       "法庭"
     ],
     "grammar": [
@@ -375,16 +366,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9224806201550387,
-    "challengeShare": 0.14573643410852713,
+    "knownCoverage": 0.9264,
+    "challengeShare": 0.1392,
     "coverageByLevel": {
-      "1": 0.5844961240310077,
-      "2": 0.7116279069767442,
-      "3": 0.7844961240310078,
-      "4": 0.8201550387596899,
-      "5": 0.8713178294573644,
-      "6": 0.9224806201550387,
-      "7": 0.9674418604651163
+      "1": 0.5856,
+      "2": 0.7136,
+      "3": 0.7888,
+      "4": 0.824,
+      "5": 0.8784,
+      "6": 0.9264,
+      "7": 0.9664
     },
     "aboveLevel": [
       "抖",
@@ -405,11 +396,9 @@
       "腾",
       "哎",
       "讨",
-      "嘿",
-      "讨好",
       "算盘",
       "缓缓"
     ],
-    "gradedAt": "2026-12-11T16:37:15.333Z"
+    "gradedAt": "2026-12-11T16:52:33.130Z"
   }
 }

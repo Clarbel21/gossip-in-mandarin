@@ -107,8 +107,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我一问，他就打太极，来句'此处不便透露'，又什么'为了大局'，什么'家和万事兴'，一句实话没有。",
-      "en": "Every time I asked, he dodged — 'this information cannot be disclosed', 'for the greater good', 'harmony above all' — not one word of truth.",
+      "text": "我一问，他就打太极，什么'为了大局'，什么'家和万事兴'，一句实话没有。",
+      "en": "Every time I asked, he dodged — 'for the greater good', 'harmony above all' — not one word of truth.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -131,8 +131,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "他解释说这是给家里亲属出了应急情况的同学的照顾名额，手续正当，除公示那一环以外全按流程走的。",
-      "en": "He explained it's a 'consideration' slot for students whose relatives hit an emergency, all the paperwork legitimate — except for the public announcement step, everything followed procedure.",
+      "text": "他解释说这是给家里应急的同学的照顾名额，手续正当，除公示那一环以外全按流程走的。",
+      "en": "He explained it's a 'consideration' slot for students facing family emergencies, all the paperwork legitimate — except for the public announcement step, everything followed procedure.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -224,13 +224,6 @@
       "text": "所以他天天不回消息、偷偷送外卖，是被顶了名额，还是自己让出去的？",
       "en": "So him never replying, secretly delivering food — was his slot taken, or did he give it up himself?",
       "tone": "thoughtful",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "akai",
-      "text": "就是说，名额到底是被人夺取的，还是他自己让出去的？",
-      "en": "So basically — was the slot seized from him, or did he give it up himself?",
-      "tone": "curious",
       "pauseAfterMs": 300
     },
     {
@@ -433,11 +426,8 @@
       "安检",
       "军事",
       "将军",
-      "亲属",
-      "此处",
       "援助",
-      "顽强",
-      "夺取"
+      "顽强"
     ],
     "grammar": [
       "g6-chu",
@@ -445,16 +435,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9354375896700143,
-    "challengeShare": 0.1473533619456366,
+    "knownCoverage": 0.9331352154531947,
+    "challengeShare": 0.14222222222222222,
     "coverageByLevel": {
-      "1": 0.5738880918220947,
-      "2": 0.7187948350071736,
-      "3": 0.8020086083213773,
-      "4": 0.8378766140602583,
-      "5": 0.866571018651363,
-      "6": 0.9354375896700143,
-      "7": 0.975609756097561
+      "1": 0.5794947994056464,
+      "2": 0.7236255572065379,
+      "3": 0.8053491827637445,
+      "4": 0.8424962852897474,
+      "5": 0.8722139673105498,
+      "6": 0.9331352154531947,
+      "7": 0.974739970282318
     },
     "aboveLevel": [
       "瓜子",
@@ -477,6 +467,6 @@
       "呵",
       "捅"
     ],
-    "gradedAt": "2026-12-11T16:45:26.605Z"
+    "gradedAt": "2026-12-11T16:52:33.433Z"
   }
 }

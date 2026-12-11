@@ -100,8 +100,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "楼下张叔怕电器着火闹火灾，天天刷消防视频，还专门买了台录音机，录咱们的动静当证据呢，人家说不定还当成乐曲欣赏了，搞得咱跟被告似的。",
-      "en": "Uncle Zhang is worried the appliances could start a fire, so he's been watching firefighting videos all day—and he even bought a tape recorder to record our noise as evidence—probably enjoying it like a musical composition at this point—like we're the defendants.",
+      "text": "楼下张叔怕电器着火闹火灾，专门买了台录音机，天天录咱们的动静当证据呢，人家说不定还当成乐曲欣赏了，搞得咱跟被告似的。",
+      "en": "Uncle Zhang is worried the appliances could start a fire, so he bought a tape recorder to record our noise every day as evidence—probably enjoying it like a musical composition at this point—like we're the defendants.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -128,8 +128,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "要不……我写个面向咱三家的小程序？按人头、按小时、按功率算，说不准能算得特别公平。",
-      "en": "How about... I write a little program designed just for our three households? By headcount, by hours, by wattage—maybe it could be really fair.",
+      "text": "要不……我写个小程序？按人头、按小时、按功率算，说不准能算得特别公平。",
+      "en": "How about... I write a little program? By headcount, by hours, by wattage—maybe it could be really fair.",
       "tone": "curious",
       "pauseAfterMs": 400,
       "targets": [
@@ -176,8 +176,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "你这哪是算账，是把一笔糊涂账算成了更大的糊涂账！算账这事儿哪是写程序，是门学科，还是专科里最难的那种，你这半吊子水平算不明白。",
-      "en": "That's not settling accounts—that's turning one muddled account into an even bigger muddled account! Settling accounts is practically an academic discipline—the hardest major there is—your half-baked skills won't get you there.",
+      "text": "你这哪是算账，是把一笔糊涂账算成了更大的糊涂账！算账这事儿哪是写程序，是门学科，你这半吊子水平算不明白。",
+      "en": "That's not settling accounts—that's turning one muddled account into an even bigger muddled account! Settling accounts is practically an academic discipline; your half-baked skills won't get you there.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -403,10 +403,7 @@
       "被告",
       "自来水",
       "乐曲",
-      "笑容",
-      "消防",
-      "专科",
-      "面向"
+      "笑容"
     ],
     "grammar": [
       "g5-dao",
@@ -414,16 +411,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8766025641025641,
-    "challengeShare": 0.125,
+    "knownCoverage": 0.8764415156507414,
+    "challengeShare": 0.12520593080724876,
     "coverageByLevel": {
-      "1": 0.5625,
-      "2": 0.7003205128205128,
-      "3": 0.7756410256410257,
-      "4": 0.8253205128205128,
-      "5": 0.8766025641025641,
-      "6": 0.9326923076923077,
-      "7": 0.9823717948717948
+      "1": 0.5617792421746294,
+      "2": 0.7018121911037891,
+      "3": 0.7775947281713345,
+      "4": 0.8270181219110379,
+      "5": 0.8764415156507414,
+      "6": 0.9308072487644151,
+      "7": 0.9818780889621087
     },
     "aboveLevel": [
       "发电",
@@ -447,7 +444,6 @@
       "宇航员",
       "哎",
       "要不",
-      "面向",
       "功率",
       "采纳",
       "高手",
@@ -465,7 +461,6 @@
       "算账",
       "糊涂",
       "账",
-      "专科",
       "吊",
       "自来水",
       "掏钱",
@@ -480,6 +475,6 @@
       "一度",
       "换成"
     ],
-    "gradedAt": "2026-12-11T16:37:01.953Z"
+    "gradedAt": "2026-12-11T16:52:33.120Z"
   }
 }

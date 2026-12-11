@@ -141,8 +141,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "得了吧，人家上周得了流感还来加班，加班加得跟民工似的，哪个卧底能这么拼？",
-      "en": "Give me a break—she came in to work overtime last week even with the flu, grinding away like a migrant worker. What mole works that hard?",
+      "text": "得了吧，人家上周得了流感还来加班，哪个卧底能这么拼？",
+      "en": "Give me a break—she came in to work overtime last week even with the flu. What mole works that hard?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -196,15 +196,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "所以再省也省不出多少钱，点外卖这块占我开销的比重太大了。再点下去就是我钱包慢性自杀，到时候估计得天天吃盒饭，日子过得一点都不自在，再也不敢点外卖了。",
-      "en": "So no matter how much I save, it won't amount to much—delivery takes up way too big a share of my spending. Keep ordering and it's slow suicide for my wallet: boxed lunches every day, totally not at ease, and never dare order delivery again.",
+      "text": "所以再省也省不出多少钱，点外卖这块占我开销的比重太大了。到时候估计得天天吃盒饭，日子过得一点都不自在，再也不敢点外卖了。",
+      "en": "So no matter how much I save, it won't amount to much—delivery takes up way too big a share of my spending. I'd be eating boxed lunches every day, totally not at ease, and never dare order delivery again.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
-      "text": "所以啊，办公室又不是赛场，犯不着把心思全花在猜小美身上。把自己那份活儿做好，才是正经。",
-      "en": "Exactly—the office isn't a racetrack, so there's no point putting all your energy into guessing about Xiaomei. Doing your own job well is what counts.",
+      "text": "所以啊，犯不着把心思全花在猜小美身上。把自己那份活儿做好，才是正经。",
+      "en": "Exactly—so there's no point putting all your energy into guessing about Xiaomei. Doing your own job well is what counts.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -408,10 +408,7 @@
       "池子",
       "今日",
       "歌词",
-      "转化",
-      "自杀",
-      "民工",
-      "赛场"
+      "转化"
     ],
     "grammar": [
       "g5-zai-ye",
@@ -419,16 +416,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8861646234676007,
-    "challengeShare": 0.12084063047285463,
+    "knownCoverage": 0.8876811594202898,
+    "challengeShare": 0.11956521739130435,
     "coverageByLevel": {
-      "1": 0.5359019264448336,
-      "2": 0.6935201401050788,
-      "3": 0.7530647985989493,
-      "4": 0.8126094570928196,
-      "5": 0.8861646234676007,
-      "6": 0.9264448336252189,
-      "7": 0.968476357267951
+      "1": 0.5416666666666666,
+      "2": 0.697463768115942,
+      "3": 0.7554347826086957,
+      "4": 0.8134057971014492,
+      "5": 0.8876811594202898,
+      "6": 0.9257246376811594,
+      "7": 0.967391304347826
     },
     "aboveLevel": [
       "打断",
@@ -454,7 +451,6 @@
       "盯",
       "逗",
       "流感",
-      "民工",
       "权",
       "限",
       "取款",
@@ -462,9 +458,7 @@
       "裁",
       "撑",
       "开销",
-      "慢性",
       "自在",
-      "赛场",
       "心思",
       "活儿",
       "正经",
@@ -474,6 +468,6 @@
       "一眼",
       "再说"
     ],
-    "gradedAt": "2026-12-11T16:48:11.144Z"
+    "gradedAt": "2026-12-11T16:52:33.305Z"
   }
 }

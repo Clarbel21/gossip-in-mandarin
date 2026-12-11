@@ -45,8 +45,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用怕？我跟你说，她就是在摸底，跟胡同里打听事儿的大妈似的，房租一个字不问，光问猫，还顺带问了问咱太阳能热水器是什么牌子。",
-      "en": "What's to be scared of? I'm telling you, she's just probing — like one of those alley grannies digging for gossip. Doesn't ask a word about rent, only about the cat, and even asked what brand our solar water heater is.",
+      "text": "这还用怕？我跟你说，她就是在摸底，跟胡同里打听事儿的大妈似的，房租一个字不问，光问猫。",
+      "en": "What's to be scared of? I'm telling you, she's just probing — like one of those alley grannies digging for gossip. Doesn't ask a word about rent, only about the cat.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -123,13 +123,6 @@
       "speaker": "dayu",
       "text": "你看她发消息那调调，一口一个'贵住户'，跟念文件似的，不知道的还以为来了位处长。下一条估计就让咱去物业领取登记表了。",
       "en": "Look at how she texts — 'dear resident' this, 'dear resident' that, like she's reading an official memo. You'd think a department head moved in. Her next message will probably tell us to go pick up a registration form at the property office.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "aqing",
-      "text": "我就随口一说哈——这么问下去，下一步是不是连咱们国籍都要查了嘛。",
-      "en": "Just saying — at this rate, next she'll be checking our nationality, right?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -370,9 +363,7 @@
       "不料",
       "不通",
       "蝴蝶",
-      "国籍",
       "领取",
-      "太阳能",
       "名胜"
     ],
     "grammar": [
@@ -382,22 +373,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8875,
-    "challengeShare": 0.1203125,
+    "knownCoverage": 0.8877887788778878,
+    "challengeShare": 0.12046204620462046,
     "coverageByLevel": {
-      "1": 0.5578125,
-      "2": 0.71875,
-      "3": 0.8078125,
-      "4": 0.846875,
-      "5": 0.8875,
-      "6": 0.940625,
-      "7": 0.9625
+      "1": 0.5594059405940595,
+      "2": 0.7211221122112211,
+      "3": 0.806930693069307,
+      "4": 0.8481848184818482,
+      "5": 0.8877887788778878,
+      "6": 0.9372937293729373,
+      "7": 0.9603960396039604
     },
     "aboveLevel": [
       "震",
-      "顺",
-      "太阳能",
-      "热水器",
       "嘛",
       "不通",
       "老鼠",
@@ -435,6 +423,6 @@
       "指定",
       "理智"
     ],
-    "gradedAt": "2026-12-11T16:38:50.490Z"
+    "gradedAt": "2026-12-11T16:52:33.175Z"
   }
 }

@@ -131,17 +131,10 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶诶，周姐，你是不是跟王总有旧交情？是不是当年一起去灾区救灾、资助贫困学生……听说他还是军人出身呢？",
-      "en": "Hey hey, Zhou-jie, do you have history with the boss? Like, did you two go do disaster relief and help out poor students back in the day... I heard he was in the military, you know?",
+      "text": "诶诶，周姐，你是不是跟王总有旧交情？是不是当年一起去灾区救灾、资助贫困学生……",
+      "en": "Hey hey, Zhou-jie, do you have history with the boss? Like, did you two go do disaster relief and help out poor students back in the day...",
       "tone": "excited",
       "pauseAfterMs": 200
-    },
-    {
-      "speaker": "xiaolin",
-      "text": "我跟你说，我听说王总当年在沙漠待过，还练过射击，说不定他们俩是战友呢！",
-      "en": "I'm telling you, I heard Boss Wang spent time in the desert back in the day and even trained in shooting—maybe they were army buddies!",
-      "tone": "excited",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -247,8 +240,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我昨晚在健身俱乐部还碰见小美穿着新背心跟丽丽一块儿跑步呢……她们俩到底什么关系啊？不过小美平时是挺好学的，见谁都问东问西。",
-      "en": "I even ran into Xiao-mei last night at the gym club, jogging with Li-li in a matching tank top... what exactly is their relationship? Though Xiao-mei is pretty eager to learn—she asks everyone about everything.",
+      "text": "我昨晚在健身俱乐部还碰见小美穿着新背心跟丽丽一块儿跑步呢……她们俩到底什么关系啊？",
+      "en": "I even ran into Xiao-mei last night at the gym club, jogging with Li-li in a matching tank top... what exactly is their relationship?",
       "tone": "curious",
       "pauseAfterMs": 0
     },
@@ -386,11 +379,7 @@
       "丰收",
       "贫困",
       "参展",
-      "沙漠",
-      "军人",
-      "射击",
-      "车牌",
-      "好学"
+      "车牌"
     ],
     "grammar": [
       "g5-direction-time",
@@ -398,16 +387,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9094488188976378,
-    "challengeShare": 0.09251968503937008,
+    "knownCoverage": 0.905982905982906,
+    "challengeShare": 0.09615384615384616,
     "coverageByLevel": {
-      "1": 0.5767716535433071,
-      "2": 0.6968503937007874,
-      "3": 0.7677165354330708,
-      "4": 0.8287401574803149,
-      "5": 0.9094488188976378,
-      "6": 0.9389763779527559,
-      "7": 0.9763779527559056
+      "1": 0.5726495726495726,
+      "2": 0.6901709401709402,
+      "3": 0.7670940170940171,
+      "4": 0.8290598290598291,
+      "5": 0.905982905982906,
+      "6": 0.9358974358974359,
+      "7": 0.9743589743589743
     },
     "aboveLevel": [
       "裁员",
@@ -427,8 +416,6 @@
       "指向",
       "交情",
       "贫困",
-      "出身",
-      "战友",
       "功",
       "八卦",
       "照常",
@@ -441,6 +428,6 @@
       "背心",
       "参展"
     ],
-    "gradedAt": "2026-12-11T16:47:58.539Z"
+    "gradedAt": "2026-12-11T16:52:33.298Z"
   }
 }

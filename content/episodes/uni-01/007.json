@@ -86,8 +86,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "对，穿着工服在收银。我慌忙躲到货架后面，吓得恨不得马上逃走，结果手一抖碰倒了一堆奶粉，两侧好几个货架都听得见，响声可大了。",
-      "en": "Yes, in a work uniform at the register. I rushed to hide behind the shelves — I nearly bolted right there — and my hand shook and knocked over a stack of milk powder. You could hear it from several shelves away. Made a huge noise.",
+      "text": "对，穿着工服在收银。我慌忙躲到货架后面，吓得恨不得马上逃走，结果手一抖碰倒了一堆奶粉，响声可大了。",
+      "en": "Yes, in a work uniform at the register. I rushed to hide behind the shelves — I nearly bolted right there — and my hand shook and knocked over a stack of milk powder. Made a huge noise.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -124,8 +124,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我去，我们可能真的错怪他了。人家又不是什么富人，靠自己打工赚学费，我们还在背后念叨他不回消息不交作业。",
-      "en": "Whoa, we might've really wronged him. It's not like he's some rich kid — he's out there earning his own tuition, and we were going on about how he ignores messages and doesn't hand in work.",
+      "text": "我去，我们可能真的错怪他了。人家靠自己打工赚学费，我们还在背后念叨他不回消息不交作业。",
+      "en": "Whoa, we might've really wronged him. He's out there earning his own tuition, and we were going on about how he ignores messages and doesn't hand in work.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -418,10 +418,8 @@
       "发放",
       "必修",
       "收藏",
-      "富人",
       "商城",
-      "旅店",
-      "两侧"
+      "旅店"
     ],
     "grammar": [
       "g5-ping",
@@ -429,16 +427,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9049773755656109,
-    "challengeShare": 0.10240963855421686,
+    "knownCoverage": 0.9058641975308642,
+    "challengeShare": 0.1016949152542373,
     "coverageByLevel": {
-      "1": 0.5912518853695324,
-      "2": 0.7405731523378583,
-      "3": 0.8069381598793364,
-      "4": 0.8355957767722474,
-      "5": 0.9049773755656109,
-      "6": 0.9532428355957768,
-      "7": 0.9834087481146304
+      "1": 0.5910493827160493,
+      "2": 0.7407407407407407,
+      "3": 0.8070987654320988,
+      "4": 0.8348765432098766,
+      "5": 0.9058641975308642,
+      "6": 0.9521604938271605,
+      "7": 0.9830246913580247
     },
     "aboveLevel": [
       "次数",
@@ -454,7 +452,6 @@
       "恨不得",
       "抖",
       "奶粉",
-      "两侧",
       "响声",
       "打岔",
       "一线",
@@ -464,7 +461,6 @@
       "别说",
       "翘",
       "必修",
-      "富人",
       "赚",
       "道歉",
       "要不",
@@ -489,6 +485,6 @@
       "顺手",
       "收藏"
     ],
-    "gradedAt": "2026-12-11T16:42:19.636Z"
+    "gradedAt": "2026-12-11T16:52:33.382Z"
   }
 }
