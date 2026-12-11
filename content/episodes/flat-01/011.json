@@ -76,7 +76,7 @@
     },
     {
       "speaker": "aqing",
-      "text": "硕士毕业，在外企做文案，证书一摞一摞的，自我介绍写得跟散文似的，都能直接出版了嘛。她还晒过通勤打卡，天天乘坐地铁，看着挺正常人一个哈。",
+      "text": "硕士毕业，在外企做文案，证书一摞一摞的，自我介绍写得跟散文似的，都能直接出版了嘛。她还晒过通勤打卡，天天挤地铁，看着挺正常人一个哈。",
       "en": "Master's degree, copywriter at a foreign company, certificates stacked up — her self-intro reads like prose, ready to be published. She even posts her commute check-ins — rides the subway every day, seems pretty normal.",
       "tone": "setup",
       "pauseAfterMs": 300
@@ -152,8 +152,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "往好了说，她就是个中介。往坏了说，这房子八成要卖。咱们得多方面打听打听，要不直接拨打刘阿姨电话？",
-      "en": "Best case, she's just an agent. Worst case, this place is probably being sold. We should dig around from a few angles — how about just calling Auntie Liu directly?",
+      "text": "往好了说，她就是个中介。往坏了说，这房子八成要卖。咱们得多方面打听打听。",
+      "en": "Best case, she's just an agent. Worst case, this place is probably being sold. We should dig around from a few different angles.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -369,8 +369,6 @@
       "游戏机",
       "地下室",
       "边境",
-      "乘坐",
-      "拨打",
       "派出"
     ],
     "grammar": [
@@ -379,16 +377,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8814159292035398,
-    "challengeShare": 0.1254416961130742,
+    "knownCoverage": 0.8841354723707665,
+    "challengeShare": 0.12277580071174377,
     "coverageByLevel": {
-      "1": 0.5964601769911504,
-      "2": 0.7256637168141593,
-      "3": 0.7911504424778761,
-      "4": 0.8265486725663717,
-      "5": 0.8814159292035398,
-      "6": 0.9309734513274336,
-      "7": 0.9646017699115044
+      "1": 0.5989304812834224,
+      "2": 0.7272727272727273,
+      "3": 0.7932263814616756,
+      "4": 0.8288770053475936,
+      "5": 0.8841354723707665,
+      "6": 0.9322638146167558,
+      "7": 0.964349376114082
     },
     "aboveLevel": [
       "睁",
@@ -414,7 +412,6 @@
       "太极",
       "多方面",
       "要不",
-      "拨打",
       "过渡",
       "游戏机",
       "搁",
@@ -429,6 +426,6 @@
       "应对",
       "恰当"
     ],
-    "gradedAt": "2026-12-11T16:38:35.508Z"
+    "gradedAt": "2026-12-11T16:52:33.168Z"
   }
 }

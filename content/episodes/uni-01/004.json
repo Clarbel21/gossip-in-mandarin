@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "我跟你们说个事儿，我们俩这回算是出名了，在隔壁班都传开了，再传下去都能上报刊了。",
-      "en": "Guys, I have to tell you something — we're famous now. Even the next class over is talking about it. Keep spreading and we'll make the press.",
+      "text": "我跟你们说个事儿，我们俩这回算是出名了，在隔壁班都传开了。",
+      "en": "Guys, I have to tell you something — we're famous now. Even the next class over is talking about it.",
       "tone": "hook",
       "pauseAfterMs": 400
     },
@@ -45,8 +45,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "阿凯翘课，我帮他答到，结果老师点了两遍名，跟军队点名似的，当场把这事挑明了。阿凯被抓包，我也跑不掉。",
-      "en": "Akai skipped class, I answered roll for him, but the teacher called roll twice — like an army roll call — and called it out on the spot. Akai got caught, and I'm not getting out of it either.",
+      "text": "阿凯翘课，我帮他答到，结果老师点了两遍名，当场把这事挑明了。阿凯被抓包，我也跑不掉。",
+      "en": "Akai skipped class, I answered roll for him, but the teacher called roll twice and called it out on the spot. Akai got caught — and I'm not getting out of it either.",
       "tone": "annoyed",
       "pauseAfterMs": 600,
       "targets": [
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死，闲着也是闲着，正好校联赛快开始了，我就照样去球场打了个球，空中接力都来了俩，总比躲宿舍打牌强吧，怎么了嘛。",
-      "en": "Lol, I had nothing going on anyway, and with the school league coming up, like usual I just went to shoot hoops — even pulled off a couple of alley-oops. Better than hiding in the dorm playing cards. What's the big deal?",
+      "text": "笑死，闲着也是闲着，正好校联赛快开始了，我就照样去球场打了个球，总比躲宿舍打牌强吧，怎么了嘛。",
+      "en": "Lol, I had nothing going on anyway, and with the school league coming up, like usual I just went to shoot hoops — better than hiding in the dorm playing cards. What's the big deal?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -76,8 +76,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "一个人都没有？我跟你们说，教室后头的监控录像把咱俩拍得清清楚楚，那台仪器高清得跟现场直播似的！",
-      "en": "Nobody there? Guys, the surveillance camera at the back of the classroom recorded the two of us crystal clear — that thing's so sharp it's like a live broadcast!",
+      "text": "一个人都没有？我跟你们说，教室后头的监控录像把咱俩拍得清清楚楚！",
+      "en": "Nobody there? Guys, the surveillance camera at the back of the classroom recorded the two of us crystal clear!",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -238,13 +238,6 @@
     },
     {
       "speaker": "tingting",
-      "text": "行了行了，别争谁冤了。回头老师那儿真出了什么长短，担事的还得是你俩。",
-      "en": "Okay, okay, stop arguing over who's the wronged one. If anything goes wrong with the teacher, you two are still the ones who'll have to answer for it.",
-      "tone": "thoughtful",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "tingting",
       "text": "风光一时，代价这不就来了嘛。",
       "en": "You enjoyed your moment of glory — and now the price has come due.",
       "tone": "teasing",
@@ -378,12 +371,7 @@
       "录像",
       "联赛",
       "师父",
-      "祖母",
-      "空中",
-      "长短",
-      "报刊",
-      "军队",
-      "仪器"
+      "祖母"
     ],
     "grammar": [
       "g5-zhe-ye-shi",
@@ -391,27 +379,24 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8915857605177994,
-    "challengeShare": 0.12439418416801293,
+    "knownCoverage": 0.8955752212389381,
+    "challengeShare": 0.12190812720848057,
     "coverageByLevel": {
-      "1": 0.6116504854368932,
-      "2": 0.7249190938511327,
-      "3": 0.7928802588996764,
-      "4": 0.8365695792880259,
-      "5": 0.8915857605177994,
-      "6": 0.941747572815534,
-      "7": 0.9805825242718447
+      "1": 0.6159292035398231,
+      "2": 0.736283185840708,
+      "3": 0.8,
+      "4": 0.8389380530973451,
+      "5": 0.8955752212389381,
+      "6": 0.9415929203539823,
+      "7": 0.9787610619469026
     },
     "aboveLevel": [
       "算是",
       "出名",
-      "报刊",
       "惹",
       "翘",
-      "军队",
       "联赛",
       "照样",
-      "接力",
       "打牌",
       "嘛",
       "掩护",
@@ -419,7 +404,6 @@
       "监控",
       "录像",
       "清",
-      "仪器",
       "小品",
       "场景",
       "忘不了",
@@ -444,9 +428,8 @@
       "钙",
       "师父",
       "担",
-      "长短",
       "一时"
     ],
-    "gradedAt": "2026-12-11T16:41:41.065Z"
+    "gradedAt": "2026-12-11T16:52:33.369Z"
   }
 }

@@ -120,8 +120,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "顺路？他家在城东，咱家在城西，这路是绕着地球走的吧？快车都没法开。我看他洗澡洗得还挺骄傲的，都洗出优越感了。",
-      "en": "On the way? His place is east, ours is west. What kind of route is that, around the globe? Even an express bus couldn't handle it. And he sounds pretty proud of it too — like showering here is a privilege.",
+      "text": "顺路？他家在城东，咱家在城西，这路是绕着地球走的吧？我看他洗澡洗得还挺骄傲的，都洗出优越感了。",
+      "en": "On the way? His place is east, ours is west. What kind of route is that, around the globe? And he sounds pretty proud of it too — like showering here is a privilege.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -203,8 +203,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "说到底，大家不舒服的不是钱，是没人提前打个招呼，这因素最大。",
-      "en": "At the end of the day, what bothers everyone isn't the money — it's that nobody gave a heads-up. That's the biggest factor.",
+      "text": "说到底，大家不舒服的不是钱，是没人提前打个招呼。",
+      "en": "At the end of the day, what bothers everyone isn't the money — it's that nobody gave a heads-up.",
       "tone": "thoughtful",
       "pauseAfterMs": 600,
       "targets": [
@@ -237,8 +237,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "再憋着犯不着，憋出病来还得自己花钱看病，康复又得花一笔。",
-      "en": "No point bottling it up — you'll pay for the doctor later, and recovering from it costs another bill.",
+      "text": "再憋着犯不着，憋出病来还得自己花钱看病。",
+      "en": "No point bottling it up — you'll just pay for the doctor later.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -392,16 +392,16 @@
   },
   "createdAt": "2026-12-01T03:59:59.403Z",
   "grading": {
-    "knownCoverage": 0.9008097165991903,
-    "challengeShare": 0.10931174089068826,
+    "knownCoverage": 0.9039665970772442,
+    "challengeShare": 0.10647181628392484,
     "coverageByLevel": {
-      "1": 0.645748987854251,
-      "2": 0.771255060728745,
-      "3": 0.8360323886639676,
-      "4": 0.8663967611336032,
-      "5": 0.9008097165991903,
-      "6": 0.9331983805668016,
-      "7": 0.9777327935222672
+      "1": 0.6492693110647182,
+      "2": 0.7724425887265136,
+      "3": 0.8392484342379958,
+      "4": 0.8684759916492694,
+      "5": 0.9039665970772442,
+      "6": 0.9311064718162839,
+      "7": 0.9770354906054279
     },
     "aboveLevel": [
       "浴室",
@@ -416,25 +416,22 @@
       "聊",
       "顺路",
       "嘛",
-      "快车",
       "骄傲",
       "优越",
       "感",
       "不算",
       "公道",
-      "因素",
       "噪音",
       "捅",
       "惯",
       "憋",
-      "康复",
       "小区",
       "传言",
       "温馨",
       "好歹",
       "换成"
     ],
-    "gradedAt": "2026-12-11T16:36:50.127Z"
+    "gradedAt": "2026-12-11T16:52:33.111Z"
   },
   "focus": {
     "words": [
@@ -448,10 +445,7 @@
       "骄傲",
       "节能",
       "地带",
-      "康复",
-      "快车",
-      "墨水",
-      "因素"
+      "墨水"
     ],
     "grammar": []
   }
