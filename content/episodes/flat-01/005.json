@@ -85,9 +85,15 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "dayu",
+      "text": "你看他一天到晚带人来看房，跟组团观光似的，还挑咱家采光好的屋子给人家看，能没鬼吗？",
+      "en": "He's in and out all day bringing people to view the place, like running group tours—and he always shows them the room with the best lighting. You telling me nothing's up?",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "aqing",
-      "text": "行行行。至于中介小哥嘛，最近老带人来看房，人家生意兴旺得很，还夸咱家采光好——什么意思，你们懂的哈。",
-      "en": "Fine, fine. As for the agent, he keeps bringing people to view the place—his business is booming—and he even compliments our lighting. Draw your own conclusions.",
+      "text": "行行行。至于中介小哥嘛，最近老带人来看房，一拨接一拨的，跟组团观光似的，人家生意兴旺得很，还夸咱家采光好——什么意思，你们懂的哈。",
+      "en": "Fine, fine. As for the agent, he keeps bringing people in wave after wave—it's like group sightseeing—his business is booming—and he even compliments our lighting. Draw your own conclusions.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -233,6 +239,12 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "xiaozhou",
+      "text": "那个……可能是我想多了，但我上回跟房东闹掰那事儿，到现在还有点阴影，这回咱说话能不能稳着点儿？",
+      "en": "Um... maybe I'm overthinking, but that falling-out I had with my old landlord still leaves a bit of a shadow—can we play this one a little more carefully?",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "说吧，要是你，这忙你帮不帮？还是跟她讨价还价，死扛到底？",
       "en": "So—tell me, if it were you, would you do the favor? Or bargain her down and hold out to the end?",
@@ -354,7 +366,9 @@
       "通红",
       "一齐",
       "兴旺",
-      "音量"
+      "音量",
+      "观光",
+      "阴影"
     ],
     "grammar": [
       "g6-bu-bu",
@@ -362,24 +376,26 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9296482412060302,
-    "challengeShare": 0.13400335008375208,
+    "knownCoverage": 0.9254843517138599,
+    "challengeShare": 0.13710879284649777,
     "coverageByLevel": {
-      "1": 0.592964824120603,
-      "2": 0.7202680067001676,
-      "3": 0.7956448911222781,
-      "4": 0.8291457286432161,
-      "5": 0.8844221105527639,
-      "6": 0.9296482412060302,
-      "7": 0.966499162479062
+      "1": 0.5901639344262295,
+      "2": 0.7153502235469449,
+      "3": 0.7913561847988078,
+      "4": 0.8301043219076006,
+      "5": 0.8807749627421758,
+      "6": 0.9254843517138599,
+      "7": 0.9657228017883756
     },
     "aboveLevel": [
       "抖",
       "催",
       "截",
       "正经",
-      "夸",
+      "一天到晚",
       "采",
+      "拨",
+      "夸",
       "好心",
       "叫好",
       "语气",
@@ -391,8 +407,9 @@
       "哎",
       "讨",
       "算盘",
-      "缓缓"
+      "缓缓",
+      "掰"
     ],
-    "gradedAt": "2026-12-11T15:12:54.500Z"
+    "gradedAt": "2026-12-11T15:16:56.861Z"
   }
 }

@@ -38,22 +38,22 @@
     },
     {
       "speaker": "aqing",
-      "text": "他就为了半夜猫叫啊？老一辈迷信，说半夜猫叫不吉利，张叔该不会真信这个吧哈。",
-      "en": "He came over just because a cat yowled at midnight? Older folks have this superstition that a cat crying at night is bad luck. Uncle Zhang doesn't actually believe that, does he?",
+      "text": "他就为了半夜猫叫啊？老一辈迷信，说半夜猫叫不吉利，这说法流传得还挺广泛嘛，张叔该不会真信这个吧哈。",
+      "en": "He came over just because a cat yowled at midnight? Older folks have this superstition that a cat crying at night is bad luck—and it's spread pretty widely, too. Uncle Zhang doesn't actually believe that, does he?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
-      "text": "他一开口就要个说法，我台灯都没来得及关，火气一下子就上来了。",
-      "en": "He demanded answers right off the bat—I hadn't even turned off my desk lamp, and my temper flared instantly.",
+      "text": "他一开口就要个说法，我台灯都没来得及关，火气一下子就上来了，烧得简直无边无际。",
+      "en": "He demanded answers right off the bat—I hadn't even turned off my desk lamp, and my temper flared instantly, burning without end.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
     {
       "speaker": "dayu",
-      "text": "他指着门口一袋猫粮，说连楼道管道里都传出过猫叫，证据确凿，跟犯罪现场似的。",
-      "en": "He pointed at a bag of cat food by the door, saying even the hallway pipes had given off cat sounds—the evidence was conclusive, like a crime scene.",
+      "text": "他指着门口一袋猫粮，一口一个\"猫叫声为何半夜响起\"，说连楼道管道里都传出过猫叫，证据确凿，跟犯罪现场似的。",
+      "en": "He pointed at a bag of cat food by the door, going on about \"why does the cat yowl at midnight,\" saying even the hallway pipes had given off cat sounds—the evidence was conclusive, like a crime scene.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -132,8 +132,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "你支支吾吾的，把张叔都整尴尬了，人家下不来台，摔门就走。",
-      "en": "You kept stammering and made Uncle Zhang so awkward he lost face and slammed the door on his way out.",
+      "text": "你支支吾吾的，把张叔都整尴尬了，人家下不来台，跑得比快车还快，摔门就走。",
+      "en": "You kept stammering and made Uncle Zhang so awkward he lost face—dashed off faster than an express train and slammed the door on his way out.",
       "tone": "annoyed",
       "pauseAfterMs": 500,
       "targets": [
@@ -196,8 +196,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "沉什么气？再瞒下去，张叔都要发微博曝光咱们了。",
-      "en": "Keep calm? Hide it any longer and Uncle Zhang will post on Weibo and expose us.",
+      "text": "沉什么气？再瞒下去，张叔都要发微博曝光咱们，让公众来评理了。",
+      "en": "Keep calm? Hide it any longer and Uncle Zhang will post on Weibo and expose us—let the whole public weigh in.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -386,7 +386,12 @@
       "管道",
       "仪式",
       "消灭",
-      "欺负"
+      "欺负",
+      "广泛",
+      "无边",
+      "快车",
+      "公众",
+      "为何"
     ],
     "grammar": [
       "g6-suffix",
@@ -394,19 +399,20 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9193548387096774,
-    "challengeShare": 0.143317230273752,
+    "knownCoverage": 0.9206106870229007,
+    "challengeShare": 0.14939024390243902,
     "coverageByLevel": {
-      "1": 0.5403225806451613,
-      "2": 0.7032258064516129,
-      "3": 0.7790322580645161,
-      "4": 0.8112903225806452,
-      "5": 0.864516129032258,
-      "6": 0.9193548387096774,
-      "7": 0.964516129032258
+      "1": 0.5297709923664122,
+      "2": 0.6946564885496184,
+      "3": 0.76793893129771,
+      "4": 0.8030534351145038,
+      "5": 0.8580152671755725,
+      "6": 0.9206106870229007,
+      "7": 0.9648854961832061
     },
     "aboveLevel": [
       "开口",
+      "响起",
       "确凿",
       "小区",
       "甩",
@@ -430,6 +436,6 @@
       "爪子",
       "缝"
     ],
-    "gradedAt": "2026-12-11T14:26:51.904Z"
+    "gradedAt": "2026-12-11T15:17:08.483Z"
   }
 }

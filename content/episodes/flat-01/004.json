@@ -38,8 +38,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "一千二啊！我看完差点没吓出心脏病来。",
-      "en": "Twelve hundred! I nearly had a heart attack when I saw it.",
+      "text": "一千二啊！掰着指头一算，我看完差点没吓出心脏病来。",
+      "en": "Twelve hundred! Counting it out on my fingers, I nearly had a heart attack when I saw it.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -100,15 +100,15 @@
     },
     {
       "speaker": "aqing",
-      "text": "楼下张叔怕电器着火闹火灾，专门买了台录音机，天天录咱们的动静当证据呢。",
-      "en": "Uncle Zhang is worried the appliances could start a fire, so he bought a tape recorder specifically to record our noise every day as evidence.",
+      "text": "楼下张叔怕电器着火闹火灾，专门买了台录音机，天天录咱们的动静当证据呢，搞得咱跟被告似的。",
+      "en": "Uncle Zhang is worried the appliances could start a fire, so he bought a tape recorder specifically to record our noise every day as evidence—like we're the defendants.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
     {
       "speaker": "aqing",
-      "text": "不过嘛，倒是有人天天开空调开得屋里跟南极似的，还盖着羽绒服睡，居然一点都不心疼电。",
-      "en": "Though, funny enough, someone keeps the AC blasting so cold the room's like the South Pole, and sleeps in a down jacket—doesn't feel bad about the electricity at all.",
+      "text": "不过嘛，倒是有人天天开空调开得屋里跟南极似的，还盖着羽绒服睡，裹得跟宇航员似的，居然一点都不心疼电。",
+      "en": "Though, funny enough, someone keeps the AC blasting so cold the room's like the South Pole, sleeps in a down jacket, wrapped up like an astronaut—doesn't feel bad about the electricity at all.",
       "tone": "teasing",
       "pauseAfterMs": 600
     },
@@ -218,6 +218,13 @@
       "en": "Since we're being this frank, let me be clear too. I paid for all the living room decorations myself—so why should I have to cover utilities in full?",
       "tone": "annoyed",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "配什么颜色、摆什么元素，都是我一点一点挑的嘛，没别的意思哈。",
+      "en": "What colors to use, what design elements to include—I picked them out bit by bit myself, no other meaning, okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
@@ -390,7 +397,11 @@
       "好容易",
       "南极",
       "采纳",
-      "恩人"
+      "恩人",
+      "宇航员",
+      "指头",
+      "元素",
+      "被告"
     ],
     "grammar": [
       "g5-dao",
@@ -398,20 +409,22 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8835125448028673,
-    "challengeShare": 0.11827956989247312,
+    "knownCoverage": 0.8787878787878788,
+    "challengeShare": 0.12289562289562289,
     "coverageByLevel": {
-      "1": 0.5752688172043011,
-      "2": 0.7168458781362007,
-      "3": 0.7939068100358423,
-      "4": 0.8351254480286738,
-      "5": 0.8835125448028673,
-      "6": 0.9283154121863799,
-      "7": 0.9802867383512545
+      "1": 0.5673400673400674,
+      "2": 0.7104377104377104,
+      "3": 0.7845117845117845,
+      "4": 0.82996632996633,
+      "5": 0.8787878787878788,
+      "6": 0.9292929292929293,
+      "7": 0.9814814814814815
     },
     "aboveLevel": [
       "发电",
       "截",
+      "掰",
+      "指头",
       "心脏病",
       "薪水",
       "家用",
@@ -424,6 +437,9 @@
       "电器",
       "录音机",
       "动静",
+      "被告",
+      "裹",
+      "宇航员",
       "哎",
       "要不",
       "功率",
@@ -445,6 +461,7 @@
       "账",
       "吊",
       "掏钱",
+      "元素",
       "清",
       "恩人",
       "啦",
@@ -453,6 +470,6 @@
       "一度",
       "换成"
     ],
-    "gradedAt": "2026-12-11T14:26:51.890Z"
+    "gradedAt": "2026-12-11T15:16:46.586Z"
   }
 }
