@@ -48,8 +48,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我差点跟过去了，走到一半自己打住了。但我发誓那沓纸挺厚的，不像通知。",
-      "en": "I almost did, but stopped myself halfway. But I swear that stack was thick—not like a notice.",
+      "text": "我差点跟过去了，走到一半自己打住了。但我发誓那沓纸挺厚的，封面上还印着“今日起”什么的，不像普通通知。",
+      "en": "I almost did, but stopped myself halfway. But I swear that stack was thick, and the cover had something like 'effective today' printed on it—not like an ordinary notice.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -65,8 +65,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "还有呢！昨晚我在健身房那一带跑步，就是那个休闲区，光线暗，我差点把小美认成别人——她和丽丽在一块儿。",
-      "en": "There's more! Last night I was running around the gym area—that leisure zone. The lighting there is dim, I almost mistook Xiaomei for someone else—she was with Lili.",
+      "text": "还有呢！昨晚我在健身房那一带跑步，就是那个休闲区，挨着池子那块儿，光线暗，我差点把小美认成别人——她和丽丽在一块儿。",
+      "en": "There's more! Last night I was running around the gym area—that leisure zone, right by the pool. The lighting there is dim, I almost mistook Xiaomei for someone else—she was with Lili.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -89,8 +89,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "对对对！就是那个闭幕晚会！有人戴假胡子、摇着扇子唱了一首九十年代的流行歌曲，特别搞笑，小美鼓掌鼓得最起劲。",
-      "en": "Yes yes yes! That closing party! Someone wore a fake beard, waved a fan and sang a nineties pop song. It was hilarious, and Xiaomei clapped the hardest.",
+      "text": "对对对！就是那个闭幕晚会！有人戴假胡子、摇着扇子唱了一首九十年代的流行歌曲，歌词都记不全了还硬唱，特别搞笑，小美鼓掌鼓得最起劲。",
+      "en": "Yes yes yes! That closing party! Someone wore a fake beard, waved a fan and sang a nineties pop song, barely remembering the lyrics—hilarious. And Xiaomei clapped the hardest.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -404,7 +404,10 @@
       "取款",
       "比重",
       "电力",
-      "流感"
+      "流感",
+      "池子",
+      "今日",
+      "歌词"
     ],
     "grammar": [
       "g5-zai-ye",
@@ -412,26 +415,30 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8895348837209303,
-    "challengeShare": 0.1182170542635659,
+    "knownCoverage": 0.8851851851851852,
+    "challengeShare": 0.12222222222222222,
     "coverageByLevel": {
-      "1": 0.5465116279069767,
-      "2": 0.7015503875968992,
-      "3": 0.7596899224806202,
-      "4": 0.8197674418604651,
-      "5": 0.8895348837209303,
-      "6": 0.9244186046511628,
-      "7": 0.9670542635658915
+      "1": 0.5481481481481482,
+      "2": 0.7,
+      "3": 0.7555555555555555,
+      "4": 0.812962962962963,
+      "5": 0.8851851851851852,
+      "6": 0.924074074074074,
+      "7": 0.9666666666666667
     },
     "aboveLevel": [
       "打断",
       "裁员",
       "捏",
       "发誓",
+      "封面",
+      "印",
       "推理",
       "谱",
+      "挨着",
       "难怪",
       "电力",
+      "歌词",
       "搞笑",
       "起劲",
       "外头",
@@ -458,10 +465,8 @@
       "听话",
       "泡",
       "一眼",
-      "封面",
-      "印",
       "再说"
     ],
-    "gradedAt": "2026-12-11T15:12:54.661Z"
+    "gradedAt": "2026-12-11T15:28:50.330Z"
   }
 }

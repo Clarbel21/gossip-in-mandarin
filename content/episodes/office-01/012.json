@@ -111,6 +111,12 @@
     },
     {
       "speaker": "ajie",
+      "text": "别吧，我听着这哪是新流程，分明是想让你们部门自己分裂，然后有人好看戏。",
+      "en": "Uh, no — the way I hear it, that's not a new process. It's clearly about getting your department to split itself apart so someone can sit back and watch.",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "闹了半天，是让你们部门自己写裁员口径。到时候真裁了人，锅就是你们的。",
       "en": "So after all that, they want your department to write the layoff wording yourselves. When the cuts actually land, the blame lands on you.",
       "tone": "twist",
@@ -364,7 +370,8 @@
       "区分",
       "增值",
       "恰恰",
-      "构建"
+      "构建",
+      "分裂"
     ],
     "grammar": [
       "g6-conj-sentences",
@@ -372,16 +379,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9377510040160643,
-    "challengeShare": 0.11222444889779559,
+    "knownCoverage": 0.9365384615384615,
+    "challengeShare": 0.11324376199616124,
     "coverageByLevel": {
-      "1": 0.5763052208835341,
-      "2": 0.7108433734939759,
-      "3": 0.8012048192771084,
-      "4": 0.8353413654618473,
-      "5": 0.893574297188755,
-      "6": 0.9377510040160643,
-      "7": 0.9819277108433735
+      "1": 0.5769230769230769,
+      "2": 0.7134615384615385,
+      "3": 0.801923076923077,
+      "4": 0.8346153846153846,
+      "5": 0.8923076923076924,
+      "6": 0.9365384615384615,
+      "7": 0.9826923076923076
     },
     "aboveLevel": [
       "露面",
@@ -393,6 +400,7 @@
       "起草",
       "文",
       "糊涂",
+      "分明",
       "裁员",
       "口径",
       "坑",
@@ -403,6 +411,6 @@
       "呵",
       "棋"
     ],
-    "gradedAt": "2026-12-11T15:12:54.647Z"
+    "gradedAt": "2026-12-11T15:28:35.456Z"
   }
 }

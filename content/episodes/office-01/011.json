@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "阿杰，那封offer邮件你到底回了没有？回没回？你要是还没回，我劝你现在就回，晚了人家真不要你了。",
-      "en": "Ajie, did you ever reply to that offer email? If you haven't, I'd reply now—they really will pass on you.",
+      "text": "阿杰，那封offer邮件你到底回了没有？回没回？你又不用发特快专递，现在就回呗，晚了人家真不要你了。",
+      "en": "Ajie, did you ever reply to that offer email? It's not an express courier—just send it now, or they really will pass on you.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -93,10 +93,17 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶诶诶，先别分析阿杰了！我跟你们说个事儿，你们别往外传啊——小美今早被丽丽叫进HR小会议室了。",
-      "en": "Hey hey, hold the Ajie analysis! Listen, don't go spreading this—Xiaomei got called into the HR meeting room this morning.",
+      "text": "诶诶诶，先别分析阿杰了！我跟你们说个事儿，你们别往外传啊——小美今早被丽丽叫进HR小会议室了。绝了，那门口还贴着招聘海报呢。",
+      "en": "Hey hey, hold the Ajie analysis! Listen, don't go spreading this—Xiaomei got called into the HR meeting room this morning. Unreal—there's still a hiring poster on that door.",
       "tone": "hook",
       "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "嘘，小点声。你这张嘴啊，比气象局监测还灵。",
+      "en": "Shh, keep it down. That mouth of yours is sharper than the weather bureau's monitoring.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
@@ -344,7 +351,10 @@
       "杰出",
       "仿佛",
       "赚钱",
-      "支援"
+      "支援",
+      "特快",
+      "监测",
+      "海报"
     ],
     "grammar": [
       "g6-faner",
@@ -354,16 +364,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9404761904761905,
-    "challengeShare": 0.11904761904761904,
+    "knownCoverage": 0.9357277882797732,
+    "challengeShare": 0.1323251417769376,
     "coverageByLevel": {
-      "1": 0.6051587301587301,
-      "2": 0.7242063492063492,
-      "3": 0.7916666666666666,
-      "4": 0.8452380952380952,
-      "5": 0.8908730158730159,
-      "6": 0.9404761904761905,
-      "7": 0.9801587301587301
+      "1": 0.5916824196597353,
+      "2": 0.7126654064272212,
+      "3": 0.776937618147448,
+      "4": 0.831758034026465,
+      "5": 0.8790170132325141,
+      "6": 0.9357277882797732,
+      "7": 0.9754253308128544
     },
     "aboveLevel": [
       "一大早",
@@ -372,6 +382,7 @@
       "抠",
       "要命",
       "摊",
+      "灵",
       "邪",
       "裁员",
       "开口",
@@ -386,6 +397,6 @@
       "判决",
       "扭头"
     ],
-    "gradedAt": "2026-12-11T14:48:47.564Z"
+    "gradedAt": "2026-12-11T15:28:29.244Z"
   }
 }

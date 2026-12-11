@@ -45,10 +45,17 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我跟你说，王总明天亲自来公司，直奔Kevin的办公室。王总诶，他多久没露面了？",
-      "en": "I'm telling you, the boss himself is coming to the office tomorrow, straight to Kevin's room. The boss! When was the last time he even showed up?",
+      "text": "我跟你说，王总明天亲自抵达公司，直奔Kevin的办公室。王总诶，他多久没露面了？",
+      "en": "I'm telling you, the boss himself arrives at the office tomorrow, heading straight to Kevin's room. The boss! When was the last time he even showed up?",
       "tone": "excited",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "不然呢？他又不是坐直升机来的。",
+      "en": "What else? It's not like he's arriving by helicopter.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
@@ -139,6 +146,13 @@
       "targets": [
         "expr:ni-hai-bie-shuo"
       ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "就是就是，搞得跟厂长下来视察似的，绝了。",
+      "en": "Right, right — like a factory director coming down to inspect the place. Incredible.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -392,7 +406,10 @@
       "上班族",
       "写字楼",
       "打官司",
-      "高档"
+      "高档",
+      "厂长",
+      "直升机",
+      "抵达"
     ],
     "grammar": [
       "g5-zhen-you-ni",
@@ -400,21 +417,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8912579957356077,
-    "challengeShare": 0.10874200426439233,
+    "knownCoverage": 0.8877551020408163,
+    "challengeShare": 0.11428571428571428,
     "coverageByLevel": {
-      "1": 0.6012793176972282,
-      "2": 0.7590618336886994,
-      "3": 0.8208955223880597,
-      "4": 0.8528784648187633,
-      "5": 0.8912579957356077,
-      "6": 0.929637526652452,
-      "7": 0.9637526652452025
+      "1": 0.5918367346938775,
+      "2": 0.746938775510204,
+      "3": 0.8122448979591836,
+      "4": 0.8469387755102041,
+      "5": 0.8877551020408163,
+      "6": 0.9306122448979591,
+      "7": 0.9653061224489796
     },
     "aboveLevel": [
       "嘛",
+      "抵达",
       "直奔",
       "露面",
+      "直升机",
       "写字楼",
       "种种",
       "迹象",
@@ -427,6 +446,8 @@
       "流程",
       "而已",
       "往年",
+      "视察",
+      "绝",
       "好歹",
       "裁员",
       "政策",
@@ -442,6 +463,6 @@
       "不知",
       "哎呀"
     ],
-    "gradedAt": "2026-12-11T15:12:54.666Z"
+    "gradedAt": "2026-12-11T15:29:11.568Z"
   }
 }
