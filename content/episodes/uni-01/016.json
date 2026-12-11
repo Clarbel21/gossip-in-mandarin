@@ -45,8 +45,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "可不就是嘛！她是怎么提前知道的？这事说不准已经传出去了。",
-      "en": "Exactly! How did she know beforehand? For all we know it's already spread.",
+      "text": "可不就是嘛！她是怎么提前知道的？这事说不准已经传出去了。这种偷偷传照片的招儿，也太过时了。",
+      "en": "Exactly! How did she know beforehand? For all we know it's already spread. Sneaking photos around like that — so outdated.",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -83,6 +83,13 @@
       "en": "Oh wait, now I remember — early that morning I was running on the track and saw Da Liu talking with the student council president.",
       "tone": "twist",
       "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说，阿凯跑个步，装备比谁都齐全，眼睛倒挺马虎。他们俩到底聊啥了？",
+      "en": "I'm telling you, Akai has the most complete gear for a jog, but his eyes are hopeless. What were the two of them actually talking about?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -168,6 +175,13 @@
       ]
     },
     {
+      "speaker": "tingting",
+      "text": "行，那原有的计划就这么定了，谁也别临时改主意。",
+      "en": "Alright, the original plan stands then — nobody changes their mind at the last minute.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "那她要是装模作样绕半天，就是不说正事，怎么办？",
       "en": "But what if she just puts on an act, beats around the bush forever, and never gets to the point?",
@@ -200,6 +214,13 @@
       "en": "7:30, outside the campus shop. She's here, with a coat over her shoulders, holding an old box.",
       "tone": "twist",
       "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "这打扮，不知道的还以为哪个歌星要出场呢，还抱着个盒子当道具。",
+      "en": "Dressed like that, you'd think some pop star was about to take the stage — with a box as a prop, no less.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -329,7 +350,11 @@
       "特性",
       "盒子",
       "除夕",
-      "尽管"
+      "尽管",
+      "原有",
+      "歌星",
+      "过时",
+      "装备"
     ],
     "grammar": [
       "g5-yiju",
@@ -337,24 +362,27 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9153846153846154,
-    "challengeShare": 0.08974358974358974,
+    "knownCoverage": 0.9041394335511983,
+    "challengeShare": 0.10021786492374728,
     "coverageByLevel": {
-      "1": 0.6128205128205129,
-      "2": 0.7564102564102564,
-      "3": 0.823076923076923,
-      "4": 0.8589743589743589,
-      "5": 0.9153846153846154,
-      "6": 0.9435897435897436,
-      "7": 0.9666666666666667
+      "1": 0.5947712418300654,
+      "2": 0.738562091503268,
+      "3": 0.8061002178649237,
+      "4": 0.8453159041394336,
+      "5": 0.9041394335511983,
+      "6": 0.9411764705882353,
+      "7": 0.9673202614379085
     },
     "aboveLevel": [
       "嘛",
       "传出",
+      "招",
+      "过时",
       "聊",
       "渠道",
       "就是说",
       "一大早",
+      "装备",
       "马虎",
       "哪知道",
       "特意",
@@ -365,8 +393,12 @@
       "思路",
       "啦",
       "开口",
+      "不知",
+      "歌星",
+      "出场",
+      "道具",
       "堂"
     ],
-    "gradedAt": "2026-12-10T15:47:21.153Z"
+    "gradedAt": "2026-12-11T13:16:36.449Z"
   }
 }

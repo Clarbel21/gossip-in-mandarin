@@ -38,8 +38,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "沉住气，别一见面就问东问西的，显得咱们一根筋、什么都没搞清楚就冲上来。",
-      "en": "Keep calm, don't bombard her with questions the second we meet. We'd look like guys with tunnel vision who charge in without knowing anything.",
+      "text": "沉住气，咱们仨先结成联盟，别一见面就问东问西的，显得咱们一根筋、什么都没搞清楚就冲上来。",
+      "en": "Keep calm — the three of us form an alliance first. Don't bombard her with questions the second we meet. We'd look like guys with tunnel vision who charge in without knowing anything.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -69,8 +69,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "她说是土豆烧肉，还配了一份蔬菜，是她做给咱们302的。就这样？",
-      "en": "She says it's braised pork with potatoes, plus a side of vegetables. She made it for our room 302. That's it?",
+      "text": "她说是土豆烧肉，还配了一份蔬菜，说是特意没放酱油，是她做给咱们302的。就这样？",
+      "en": "She says it's braised pork with potatoes, plus a side of vegetables — she made sure not to use soy sauce. She made it for our room 302. That's it?",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -110,8 +110,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我懂了，签约之后公司就得考核她的涨粉数据，所以那篇帖子根本不是随手写的。",
-      "en": "I get it — once she signs, the company starts assessing her follower numbers, so that post wasn't written casually at all.",
+      "text": "我懂了，签约之后公司就得考核她的涨粉数据，凡是刷到那篇帖子的都是潜在粉丝，所以帖子根本不是随手写的。",
+      "en": "I get it — once she signs, the company assesses her follower numbers, and everyone who scrolls past that post is a potential follower. So it wasn't written casually at all.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -195,8 +195,8 @@
     },
     {
       "speaker": "akai",
-      "text": "我说嘛，你就是爱面子又爱出风头，这种机会你能放过？",
-      "en": "See? You love the spotlight too much to pass up an opportunity like this.",
+      "text": "我说嘛，你就是爱面子又爱出风头，还想着出了镜人气能升值呢，这种机会你能放过？",
+      "en": "See? You love the spotlight, and you're thinking your popularity will only go up in value once you're on camera. You'd never pass up an opportunity like this.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -350,7 +350,11 @@
       "情节",
       "考核",
       "使得",
-      "更换"
+      "更换",
+      "凡是",
+      "升值",
+      "酱油",
+      "联盟"
     ],
     "grammar": [
       "g5-dao-weizhi",
@@ -358,27 +362,32 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9032815198618307,
-    "challengeShare": 0.10862068965517241,
+    "knownCoverage": 0.8901639344262295,
+    "challengeShare": 0.12111292962356793,
     "coverageByLevel": {
-      "1": 0.5751295336787565,
-      "2": 0.7150259067357513,
-      "3": 0.7823834196891192,
-      "4": 0.8341968911917098,
-      "5": 0.9032815198618307,
-      "6": 0.9205526770293609,
-      "7": 0.9740932642487047
+      "1": 0.5721311475409836,
+      "2": 0.7081967213114754,
+      "3": 0.7721311475409836,
+      "4": 0.8245901639344262,
+      "5": 0.8901639344262295,
+      "6": 0.9147540983606557,
+      "7": 0.9721311475409836
     },
     "aboveLevel": [
+      "联盟",
       "趁",
       "表白",
       "帖子",
       "灿烂",
+      "特意",
+      "酱油",
       "瞎",
       "凑",
       "粉丝",
       "奖品",
       "粉",
+      "凡是",
+      "潜在",
       "钓鱼",
       "嘛",
       "勾",
@@ -397,6 +406,8 @@
       "点心",
       "爱面子",
       "出风头",
+      "人气",
+      "升值",
       "放过",
       "临",
       "一行",
@@ -405,6 +416,6 @@
       "盯",
       "说实话"
     ],
-    "gradedAt": "2026-12-10T15:47:21.158Z"
+    "gradedAt": "2026-12-11T13:16:47.332Z"
   }
 }

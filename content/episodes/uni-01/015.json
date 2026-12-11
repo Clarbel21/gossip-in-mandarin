@@ -59,8 +59,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "他碗里还搁着一片西红柿呢，吃着挺简朴的，谁能想到啊。",
-      "en": "There was even a slice of tomato in his bowl — looked so modest. Who would've guessed?",
+      "text": "他碗里还搁着一片西红柿呢，吃着挺简朴的，那饭看着就不怎么样，谁能想到啊。",
+      "en": "There was even a slice of tomato in his bowl — looked so modest, and the food honestly wasn't anything great. Who would've guessed?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -97,8 +97,8 @@
     },
     {
       "speaker": "akai",
-      "text": "主席啊，无所谓啦，我又不用服从他，跟我有啥关系……",
-      "en": "The president? Whatever, I don't answer to him — what's it got to do with me.",
+      "text": "主席啊，无所谓啦，我又不用服从他，他也不见得看得起我，跟我有啥关系……",
+      "en": "The president? Whatever, I don't answer to him — it's not like he thinks much of me anyway. What's it got to do with me.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -224,8 +224,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "行行行，摸底可以。但你看上次大会，连个透明流程都没有，谈什么公平，我不敢赌。",
-      "en": "Fine, fine, feeling him out is okay. But look at last assembly — there wasn't even a transparent process, what fairness are we talking about? I don't dare gamble.",
+      "text": "行行行，摸底可以。但你看上次大会，连个透明流程都没有，咱拿啥跟人家对抗？谈什么公平，我不敢赌。",
+      "en": "Fine, fine, feeling him out is okay. But look at last assembly — there wasn't even a transparent process. How are we supposed to go up against them? What fairness are we talking about? I don't dare gamble.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -371,7 +371,10 @@
       "二维码",
       "创立",
       "大纲",
-      "服从"
+      "服从",
+      "不怎么样",
+      "对抗",
+      "看得起"
     ],
     "grammar": [
       "g5-wei-de-shi",
@@ -379,16 +382,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8950381679389313,
-    "challengeShare": 0.10687022900763359,
+    "knownCoverage": 0.88909426987061,
+    "challengeShare": 0.11275415896487985,
     "coverageByLevel": {
-      "1": 0.5935114503816794,
-      "2": 0.732824427480916,
-      "3": 0.8187022900763359,
-      "4": 0.8625954198473282,
-      "5": 0.8950381679389313,
-      "6": 0.9236641221374046,
-      "7": 0.9618320610687023
+      "1": 0.5933456561922366,
+      "2": 0.7301293900184843,
+      "3": 0.8133086876155268,
+      "4": 0.8576709796672828,
+      "5": 0.88909426987061,
+      "6": 0.922365988909427,
+      "7": 0.9611829944547134
     },
     "aboveLevel": [
       "炸",
@@ -396,11 +399,14 @@
       "疙瘩",
       "从头",
       "搁",
+      "不怎么样",
       "也就是说",
       "码",
       "瞅",
       "评选",
       "啦",
+      "不见得",
+      "看得起",
       "样",
       "料",
       "惊",
@@ -418,11 +424,12 @@
       "好心",
       "坏事",
       "流程",
+      "对抗",
       "赌",
       "震",
       "哎",
       "不知"
     ],
-    "gradedAt": "2026-12-10T15:47:21.147Z"
+    "gradedAt": "2026-12-11T13:16:22.544Z"
   }
 }
