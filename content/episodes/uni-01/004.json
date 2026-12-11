@@ -55,8 +55,8 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死，闲着也是闲着，我就照样去球场打了个球，总比躲宿舍打牌强吧，怎么了嘛。",
-      "en": "Lol, I had nothing going on anyway, so like usual I just went to shoot hoops — better than hiding in the dorm playing cards. What's the big deal?",
+      "text": "笑死，闲着也是闲着，正好校联赛快开始了，我就照样去球场打了个球，总比躲宿舍打牌强吧，怎么了嘛。",
+      "en": "Lol, I had nothing going on anyway, and with the school league coming up, like usual I just went to shoot hoops — better than hiding in the dorm playing cards. What's the big deal?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -218,8 +218,8 @@
     },
     {
       "speaker": "akai",
-      "text": "……老王，到时候你多帮我说话啊。",
-      "en": "...Lao Wang, please speak up for me in there.",
+      "text": "……老王，到时候你多帮我说话啊，我叫你声师父都行。",
+      "en": "...Lao Wang, please speak up for me in there — I'll even call you 'master' if you do.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -362,7 +362,9 @@
       "平凡",
       "照样",
       "场景",
-      "录像"
+      "录像",
+      "联赛",
+      "师父"
     ],
     "grammar": [
       "g5-zhe-ye-shi",
@@ -370,22 +372,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8975332068311196,
-    "challengeShare": 0.12121212121212122,
+    "knownCoverage": 0.8944444444444445,
+    "challengeShare": 0.12384473197781885,
     "coverageByLevel": {
-      "1": 0.6091081593927894,
-      "2": 0.7343453510436433,
-      "3": 0.7969639468690702,
-      "4": 0.8387096774193549,
-      "5": 0.8975332068311196,
-      "6": 0.9411764705882353,
-      "7": 0.9791271347248577
+      "1": 0.6074074074074074,
+      "2": 0.7314814814814815,
+      "3": 0.7944444444444444,
+      "4": 0.8351851851851851,
+      "5": 0.8944444444444445,
+      "6": 0.9407407407407408,
+      "7": 0.9777777777777777
     },
     "aboveLevel": [
       "算是",
       "出名",
       "惹",
       "翘",
+      "联赛",
       "照样",
       "打牌",
       "嘛",
@@ -414,9 +417,10 @@
       "正经",
       "惊",
       "奶牛",
+      "师父",
       "担",
       "一时"
     ],
-    "gradedAt": "2026-12-11T13:56:04.498Z"
+    "gradedAt": "2026-12-11T15:22:19.585Z"
   }
 }

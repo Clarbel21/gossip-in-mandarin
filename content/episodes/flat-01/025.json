@@ -106,8 +106,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "看房的人遍地都是，大街上中介比买房的还多，可我真没见过长得这么像的姐妹。",
-      "en": "There are viewers everywhere — the streets are crawling with agents — but I have never seen sisters who look this alike.",
+      "text": "看房的人遍地都是，楼道里布满了中介的名片，大街上中介比买房的还多，可我真没见过长得这么像的姐妹。",
+      "en": "There are viewers everywhere — the hallways are covered in agent business cards, the streets crawling with agents — but I have never seen sisters who look this alike.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -130,8 +130,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "这就叫没眼力见儿。人家是来看房的，她非要开咱家煤气炒菜。",
-      "en": "That's what you call zero social awareness. We're showing the place, and she insists on turning on our gas to cook.",
+      "text": "她还翻人家抽屉，看见个首饰盒就问是不是珠宝，你说气人不气人。",
+      "en": "She even went through our drawers — saw a jewelry box and asked if it was real jewels. Can you believe it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这就叫没眼力见儿。人家是来看房的，她非要开咱家煤气炒菜，把厨房都占据了。",
+      "en": "That's what you call zero social awareness. We're showing the place, and she insists on turning on our gas to cook, taking over the whole kitchen.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -140,8 +147,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我就随口一说哈，那油烟再混上猫砂盆那股味儿，咱仨都得中毒。",
-      "en": "Just saying, casually — that cooking smoke plus the litter box smell? All three of us would be poisoned.",
+      "text": "我就随口一说哈，那油烟再混上猫砂盆那股味儿，咱仨都得中毒，到时候谁给谁急救啊？",
+      "en": "Just saying, casually — that cooking smoke plus the litter box smell? All three of us would be poisoned. Who's giving first aid to whom then?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -390,21 +397,25 @@
       "愉快",
       "遍地",
       "一贯",
-      "大街"
+      "大街",
+      "布满",
+      "占据",
+      "急救",
+      "珠宝"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8846918489065606,
-    "challengeShare": 0.11530815109343936,
+    "knownCoverage": 0.8841911764705882,
+    "challengeShare": 0.11580882352941177,
     "coverageByLevel": {
-      "1": 0.6023856858846919,
-      "2": 0.7157057654075547,
-      "3": 0.7733598409542743,
-      "4": 0.8190854870775348,
-      "5": 0.8846918489065606,
-      "6": 0.9304174950298211,
-      "7": 0.9681908548707754
+      "1": 0.5992647058823529,
+      "2": 0.7132352941176471,
+      "3": 0.7702205882352942,
+      "4": 0.8198529411764706,
+      "5": 0.8841911764705882,
+      "6": 0.9319852941176471,
+      "7": 0.9705882352941176
     },
     "aboveLevel": [
       "磨",
@@ -424,9 +435,14 @@
       "遍地",
       "大街",
       "夸",
+      "抽屉",
+      "首饰",
+      "珠宝",
       "炒",
+      "占据",
       "混",
       "股",
+      "急救",
       "聊",
       "愉快",
       "折扣",
@@ -441,6 +457,6 @@
       "算了",
       "换成"
     ],
-    "gradedAt": "2026-12-11T15:12:54.612Z"
+    "gradedAt": "2026-12-11T15:21:48.840Z"
   }
 }

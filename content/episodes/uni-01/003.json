@@ -45,8 +45,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我跟你们说，学生会今年大力推的就是他，宣传照天天挂！",
-      "en": "I'm telling you, the student council has been pushing him hard all year—his promo photos are up every day!",
+      "text": "我跟你们说，学生会今年大力推的就是他，个人简介天天挂在宣传栏！",
+      "en": "I'm telling you, the student council has been pushing him hard all year—his profile is up on the bulletin board every day!",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -241,8 +241,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我收拾一下书包，下午直接去办公室找她。",
-      "en": "Let me pack my bag—I'll head straight to her office this afternoon.",
+      "text": "我收拾一下书包，下午直接去办公室找她，顺便问问奖学金怎么领取。",
+      "en": "Let me pack my bag—I'll head straight to her office this afternoon and ask how to collect the scholarship while I'm at it.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -360,18 +360,20 @@
   },
   "createdAt": "2026-12-01T03:59:08.437Z",
   "grading": {
-    "knownCoverage": 0.9220489977728286,
-    "challengeShare": 0.09777777777777778,
+    "knownCoverage": 0.9148471615720524,
+    "challengeShare": 0.10457516339869281,
     "coverageByLevel": {
-      "1": 0.6102449888641426,
-      "2": 0.7371937639198218,
-      "3": 0.8240534521158129,
-      "4": 0.8775055679287305,
-      "5": 0.9220489977728286,
-      "6": 0.9576837416481069,
-      "7": 0.9755011135857461
+      "1": 0.6069868995633187,
+      "2": 0.7314410480349345,
+      "3": 0.8165938864628821,
+      "4": 0.87117903930131,
+      "5": 0.9148471615720524,
+      "6": 0.9541484716157205,
+      "7": 0.9759825327510917
     },
     "aboveLevel": [
+      "简介",
+      "栏",
       "评",
       "业",
       "却是",
@@ -391,9 +393,11 @@
       "不值",
       "哎",
       "添",
+      "顺便",
+      "领取",
       "憋"
     ],
-    "gradedAt": "2026-12-11T14:41:59.820Z"
+    "gradedAt": "2026-12-11T15:22:13.867Z"
   },
   "focus": {
     "words": [
@@ -405,7 +409,9 @@
       "大力",
       "去掉",
       "座谈会",
-      "绘画"
+      "绘画",
+      "简介",
+      "领取"
     ],
     "grammar": []
   }

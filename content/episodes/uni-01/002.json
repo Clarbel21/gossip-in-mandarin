@@ -72,13 +72,20 @@
     },
     {
       "speaker": "laowang",
-      "text": "反正我觉得八成是我。这学期我一直在打造自己的形象，头发都梳得特别精神。",
-      "en": "Anyway, I'd say it's most likely me. I've been working on my image this semester—I've been styling my hair really nicely.",
+      "text": "反正我觉得八成是我。这学期我一直在打造自己的形象，跟艺人似的，头发都梳得特别精神。",
+      "en": "Anyway, I'd say it's most likely me. I've been working on my image this semester, like a celebrity—even styling my hair really nicely.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
         "expr:ba-cheng"
       ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，你这形象打造得有缺陷——头发是精神了，可你见谁了？",
+      "en": "I think there's a flaw in this image-building of yours—the hair looks sharp, sure, but who have you actually met?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -107,8 +114,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "说不定他真有事。他这学期好像在准备西班牙语的考试。",
-      "en": "Maybe he really is busy. It seems like he's preparing for a Spanish exam this semester.",
+      "text": "说不定他真有事。他这学期好像在准备西班牙语的考试，想把基础打得更扎实。",
+      "en": "Maybe he really is busy. It seems like he's preparing for a Spanish exam this semester, trying to build a more solid foundation.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -152,6 +159,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "laowang",
+      "text": "到时候咱们在群里搞个投票，问大家要不要催大刘，这就叫尊重民意！",
+      "en": "And then we'll run a poll in the group chat asking everyone whether we should push Da Liu—respecting public opinion, that's what it's called!",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "可以。那现在，回到正题：表白墙那个人到底喜欢谁？",
       "en": "Fine. Now, back to the main question: who is that confession wall post actually about?",
@@ -164,6 +178,13 @@
       "en": "Um... so, what's for dinner at the cafeteria today?",
       "tone": "deadpan",
       "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥……今天食堂吃啥？诶对了，明天下午打羽毛球去呗，我球拍都买好了！",
+      "en": "Um... what's for dinner at the cafeteria today? Oh right, wanna play badminton tomorrow afternoon? I already bought a racket!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -329,16 +350,16 @@
   },
   "createdAt": "2026-12-01T03:38:04.528Z",
   "grading": {
-    "knownCoverage": 0.9224598930481284,
-    "challengeShare": 0.0855614973262032,
+    "knownCoverage": 0.90744920993228,
+    "challengeShare": 0.09932279909706546,
     "coverageByLevel": {
-      "1": 0.6203208556149733,
-      "2": 0.7700534759358288,
-      "3": 0.8262032085561497,
-      "4": 0.8877005347593583,
-      "5": 0.9224598930481284,
-      "6": 0.9518716577540107,
-      "7": 0.9812834224598931
+      "1": 0.6117381489841986,
+      "2": 0.7539503386004515,
+      "3": 0.8126410835214447,
+      "4": 0.8690744920993227,
+      "5": 0.90744920993228,
+      "6": 0.9480812641083521,
+      "7": 0.9751693002257337
     },
     "aboveLevel": [
       "表白",
@@ -348,21 +369,27 @@
       "路过",
       "清",
       "打造",
+      "艺人",
       "梳",
+      "缺陷",
       "冤枉",
       "有事",
       "西班牙语",
+      "扎实",
       "贴切",
       "勉强",
       "催",
       "必将",
+      "投票",
+      "民意",
+      "球拍",
       "协会",
       "惦记",
       "全程",
       "机关",
       "啦"
     ],
-    "gradedAt": "2026-12-11T14:41:52.030Z"
+    "gradedAt": "2026-12-11T15:22:05.574Z"
   },
   "focus": {
     "words": [
@@ -375,7 +402,12 @@
       "西班牙语",
       "打造",
       "必将",
-      "机关"
+      "机关",
+      "艺人",
+      "球拍",
+      "缺陷",
+      "民意",
+      "扎实"
     ],
     "grammar": []
   }
