@@ -111,6 +111,13 @@
     },
     {
       "speaker": "xiaolin",
+      "text": "那怎么办，要不咱们去游行？拉个横幅，'还我下班自由'！",
+      "en": "So what do we do, go march in protest? Banner and all — 'give us back our freedom to leave on time'!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
       "text": "别逗了，你哪来的自由，你天天打卡都迟到。",
       "en": "Come on, what freedom? You're late clocking in every single day.",
       "tone": "teasing",
@@ -121,8 +128,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "等等，我收到消息——王总中午请全组喝奶茶？！还说不裁员了？十周年典礼照办？",
-      "en": "Wait, I just got news — the boss is treating the whole team to bubble tea at lunch?! And no layoffs? The tenth-anniversary ceremony is still on?",
+      "text": "等等，我收到消息——王总中午请全组喝奶茶？！群里都混乱了！还说不裁员了？十周年典礼照办？",
+      "en": "Wait, I just got news — the boss is treating the whole team to bubble tea at lunch?! The group chat's in total chaos! And no layoffs? The tenth-anniversary ceremony is still on?",
       "tone": "twist",
       "pauseAfterMs": 500
     },
@@ -142,8 +149,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "急什么。这事儿没那么简单。往好了说，王总只是来看看情况，不至于真动谁。",
-      "en": "What's the rush? This isn't that simple. Optimistically, the boss just came to see how things stand — he wouldn't actually touch anyone.",
+      "text": "急什么。这事儿没那么简单。往好了说，王总只是按常规来看看情况，不至于真动谁。",
+      "en": "What's the rush? This isn't that simple. Optimistically, the boss just came for a routine look at how things stand — he wouldn't actually touch anyone.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -376,7 +383,10 @@
       "高大",
       "近日",
       "畅通",
-      "茄子"
+      "茄子",
+      "常规",
+      "混乱",
+      "游行"
     ],
     "grammar": [
       "g5-scope-adverbs",
@@ -385,16 +395,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9257142857142857,
-    "challengeShare": 0.0817490494296578,
+    "knownCoverage": 0.9194139194139194,
+    "challengeShare": 0.08775137111517367,
     "coverageByLevel": {
-      "1": 0.5904761904761905,
-      "2": 0.7428571428571429,
-      "3": 0.8095238095238095,
-      "4": 0.8609523809523809,
-      "5": 0.9257142857142857,
-      "6": 0.9466666666666667,
-      "7": 0.979047619047619
+      "1": 0.5842490842490843,
+      "2": 0.7380952380952381,
+      "3": 0.8058608058608059,
+      "4": 0.8553113553113553,
+      "5": 0.9194139194139194,
+      "6": 0.9468864468864469,
+      "7": 0.9798534798534798
     },
     "aboveLevel": [
       "直奔",
@@ -408,7 +418,12 @@
       "格",
       "挨",
       "多余",
+      "要不",
+      "游行",
+      "横",
+      "混乱",
       "照办",
+      "常规",
       "新人",
       "嘛",
       "砍",
@@ -422,6 +437,6 @@
       "哎",
       "偏偏"
     ],
-    "gradedAt": "2026-12-11T14:31:00.824Z"
+    "gradedAt": "2026-12-11T14:49:47.608Z"
   }
 }

@@ -85,6 +85,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "zhoujie",
+      "text": "要是真谈合并，前面那两家公司的操作，多少可以借鉴一下。你们俩先别声张。",
+      "en": "If it really is a merger, we can learn something from how those last two companies handled it. You two keep it quiet for now.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "合并？！跟谁合并啊？我们被收购了？完了完了，那名单算怎么回事？",
       "en": "A merger?! Merging with who? We got acquired? This is bad — then what's with the list?",
@@ -145,8 +152,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "无所谓。反正我早就在看下家了。真被裁，按劳动法赔偿一分不能少，就当提前放长假。",
-      "en": "Doesn't matter. I've been eyeing other jobs anyway. If I really get cut, they owe me full severance under labor law — I'll just treat it as an early long vacation.",
+      "text": "无所谓。反正我早就在看下家了，这边工资依旧不涨。真被裁，按劳动法赔偿一分不能少，就当提前放长假。",
+      "en": "Doesn't matter. I've been eyeing other jobs anyway — and the pay here still hasn't gone up. If I really get cut, they owe me full severance under labor law — I'll just treat it as an early long vacation.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -211,8 +218,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "丽丽……丽丽给我发私信了，就四个字：\"别签任何东西。\"",
-      "en": "Lili... Lili just DM'd me. Four words: \"Don't sign anything.\"",
+      "text": "丽丽……丽丽给我发私信了，就五个字：“抱歉。别签任何东西。”",
+      "en": "Lili... Lili just DM'd me. Five words: \"Sorry. Don't sign anything.\"",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -348,7 +355,10 @@
       "向上",
       "卫星",
       "认同",
-      "允许"
+      "允许",
+      "依旧",
+      "借鉴",
+      "抱歉"
     ],
     "grammar": [
       "g5-you3",
@@ -356,16 +366,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9118852459016393,
-    "challengeShare": 0.10245901639344263,
+    "knownCoverage": 0.9127906976744186,
+    "challengeShare": 0.10077519379844961,
     "coverageByLevel": {
-      "1": 0.5737704918032787,
-      "2": 0.7213114754098361,
-      "3": 0.805327868852459,
-      "4": 0.8401639344262295,
-      "5": 0.9118852459016393,
-      "6": 0.9323770491803278,
-      "7": 0.9754098360655737
+      "1": 0.5678294573643411,
+      "2": 0.7112403100775194,
+      "3": 0.8003875968992248,
+      "4": 0.8372093023255814,
+      "5": 0.9127906976744186,
+      "6": 0.936046511627907,
+      "7": 0.9767441860465116
     },
     "aboveLevel": [
       "删",
@@ -379,6 +389,7 @@
       "说白了",
       "价值观",
       "认同",
+      "借鉴",
       "捡",
       "揉",
       "团队",
@@ -393,8 +404,9 @@
       "料",
       "开口",
       "惊",
-      "押"
+      "押",
+      "抱歉"
     ],
-    "gradedAt": "2026-12-11T14:26:52.031Z"
+    "gradedAt": "2026-12-11T14:50:00.665Z"
   }
 }

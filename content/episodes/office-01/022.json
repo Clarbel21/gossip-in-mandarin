@@ -45,8 +45,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我路过她工位，就剩一个杯子和几把指甲剪子那种小东西了，绝了。",
-      "en": "I walked past her desk — only a cup and tiny things like nail clippers left. Unbelievable.",
+      "text": "我路过她工位，就剩一个杯子和几把指甲剪子那种小东西了，连把正经剪刀都没留，绝了。",
+      "en": "I walked past her desk — only a cup and tiny things like nail clippers left, not even a proper pair of scissors. Unbelievable.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -118,8 +118,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "公司在推一个方案，官方说法叫什么'深化人员优化'，反正自愿离职可以拿补偿。另外听说总部想把业务转向欧洲市场。",
-      "en": "The company is pushing a plan — officially it's called 'deepening personnel optimization' or something; anyway, leave voluntarily and you get compensation. Also, word is headquarters wants to pivot the business toward the European market.",
+      "text": "公司在推一个方案，官方说法叫什么'深化人员优化'，说是预算专门用于这波调整，反正自愿离职可以拿补偿。另外听说总部想把业务转向欧洲市场。",
+      "en": "The company is pushing a plan — officially it's called 'deepening personnel optimization,' supposedly with a budget earmarked for this round of adjustments; anyway, leave voluntarily and you get compensation. Also, word is headquarters wants to pivot the business toward the European market.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -142,8 +142,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "小美这眼光可以啊，抢在名单出来前自己走，还可能捞个欧洲项目的推荐名额。这不是被裁，这是捡便宜。",
-      "en": "Well, sharp move by Xiaomei. Quitting before the list drops, possibly grabbing a referral spot on the Europe project. That's not being cut, that's scoring a deal.",
+      "text": "小美这眼光可以啊，抢在名单出来前自己走，还可能捞个欧洲项目的推荐名额，补偿都能多谈几个百分点。这不是被裁，这是捡便宜。",
+      "en": "Well, sharp move by Xiaomei. Quitting before the list drops, possibly grabbing a referral spot on the Europe project — she could even negotiate a few extra percentage points of compensation. That's not being cut, that's scoring a deal.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -166,8 +166,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句。人往高处走，她要真想走，谁拦也没用。这事儿没那么简单，但也不用骂她。",
-      "en": "Listen to me. People climb upward — if she really wanted to go, nobody could stop her. It's more complicated than it looks, but no need to bash her.",
+      "text": "听姐一句。人往高处走，她要真想走，谁拦也没用，公司只得放人。这事儿没那么简单，但也不用骂她。",
+      "en": "Listen to me. People climb upward — if she really wanted to go, nobody could stop her, and the company would have no choice but to let her. It's more complicated than it looks, but no need to bash her.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -377,25 +377,30 @@
       "特大",
       "深化",
       "权力",
-      "遭遇"
+      "遭遇",
+      "用于",
+      "剪刀",
+      "百分点",
+      "只得"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9090909090909091,
-    "challengeShare": 0.09948542024013722,
+    "knownCoverage": 0.9049180327868852,
+    "challengeShare": 0.10327868852459017,
     "coverageByLevel": {
-      "1": 0.6106346483704974,
-      "2": 0.7272727272727273,
-      "3": 0.7941680960548885,
-      "4": 0.8336192109777015,
-      "5": 0.9090909090909091,
-      "6": 0.9313893653516295,
-      "7": 0.9811320754716981
+      "1": 0.6032786885245902,
+      "2": 0.7180327868852459,
+      "3": 0.7901639344262295,
+      "4": 0.8278688524590164,
+      "5": 0.9049180327868852,
+      "6": 0.9295081967213115,
+      "7": 0.980327868852459
     },
     "aboveLevel": [
       "特大",
       "路过",
+      "正经",
       "绝",
       "谁知道",
       "遭遇",
@@ -410,6 +415,7 @@
       "聊",
       "深化",
       "优化",
+      "预算",
       "离职",
       "总部",
       "一眼",
@@ -417,8 +423,10 @@
       "偏",
       "推荐",
       "名额",
+      "百分点",
       "捡",
       "拦",
+      "只得",
       "总监",
       "体面",
       "要不",
@@ -430,6 +438,6 @@
       "诚意",
       "八卦"
     ],
-    "gradedAt": "2026-12-11T14:26:52.042Z"
+    "gradedAt": "2026-12-11T14:50:27.798Z"
   }
 }
