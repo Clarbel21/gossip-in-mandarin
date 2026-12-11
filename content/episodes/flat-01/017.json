@@ -52,8 +52,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用问？躲一次躲得了一辈子吗？开门！",
-      "en": "Is that even a question? You can hide once, not forever. Open the door!",
+      "text": "这还用问？躲一次躲得了一辈子吗？总得面对面把话说清楚。开门！",
+      "en": "Is that even a question? You can hide once, not forever. Sooner or later you've got to sit down face to face and talk it out. Open the door!",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -231,8 +231,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "等一下——我把画面放大，角落里从楼道走出来个人……你们看出是谁了吗？",
-      "en": "Wait—I zoomed in on the corner, someone's walking out of the stairwell... can you see who it is?",
+      "text": "等一下——我用指头把画面放大查看一下，角落里从楼道走出来个人……你们看出是谁了吗？",
+      "en": "Wait—let me zoom in with my finger and take a closer look. Someone's walking out of the stairwell in the corner... can you see who it is?",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -338,7 +338,10 @@
       "达成",
       "产业",
       "摩托车",
-      "缘故"
+      "缘故",
+      "查看",
+      "指头",
+      "面对面"
     ],
     "grammar": [
       "g5-ke-emph",
@@ -346,22 +349,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9111111111111111,
-    "challengeShare": 0.1028225806451613,
+    "knownCoverage": 0.9072978303747534,
+    "challengeShare": 0.1062992125984252,
     "coverageByLevel": {
-      "1": 0.6121212121212121,
-      "2": 0.7252525252525253,
-      "3": 0.7737373737373737,
-      "4": 0.8161616161616162,
-      "5": 0.9111111111111111,
-      "6": 0.9313131313131313,
-      "7": 0.9737373737373738
+      "1": 0.6074950690335306,
+      "2": 0.7218934911242604,
+      "3": 0.7731755424063116,
+      "4": 0.814595660749507,
+      "5": 0.9072978303747534,
+      "6": 0.9329388560157791,
+      "7": 0.9743589743589743
     },
     "aboveLevel": [
       "摩托车",
       "绑",
       "要不",
       "作",
+      "面对面",
       "夸",
       "采",
       "地段",
@@ -380,12 +384,14 @@
       "正经",
       "掰",
       "扯",
+      "指头",
+      "查看",
       "角落",
       "楼道",
       "打招呼",
       "伸手",
       "一家人"
     ],
-    "gradedAt": "2026-12-11T13:46:27.819Z"
+    "gradedAt": "2026-12-11T13:53:36.727Z"
   }
 }

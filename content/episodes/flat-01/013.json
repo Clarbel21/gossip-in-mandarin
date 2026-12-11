@@ -117,15 +117,15 @@
     },
     {
       "speaker": "aqing",
-      "text": "那林姐说要透底……透的是什么底呀？房子，是不是要卖了？",
-      "en": "Then what was Lin Jie supposed to fill us in on...? The house — is it going to be sold?",
+      "text": "那林姐说要透底……透的是什么底呀？房子，是不是要卖了？这还真很难说。",
+      "en": "Then what was Lin Jie supposed to fill us in on...? The flat — is it going to be sold? Honestly, hard to say.",
       "tone": "curious",
       "pauseAfterMs": 500
     },
     {
       "speaker": "xiaozhou",
-      "text": "张叔没正面回答，一问到房子他就跟没听见似的，赶紧转换话题……我看着都替他难受。",
-      "en": "Uncle Zhang dodged it. Whenever we mentioned the flat he acted like he did not hear and changed the subject... I felt bad for him.",
+      "text": "张叔没正面回答，一问到房子他就不言语了，跟没听见似的，赶紧转换话题……我看着都替他难受。",
+      "en": "Uncle Zhang dodged it. The moment we mentioned the flat he just went quiet, acted like he didn't hear, and changed the subject... I felt bad for him.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -364,7 +364,9 @@
       "明亮",
       "工艺品",
       "觉悟",
-      "赶不上"
+      "赶不上",
+      "言语",
+      "很难说"
     ],
     "grammar": [
       "g5-suizhe",
@@ -372,16 +374,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9032882011605415,
-    "challengeShare": 0.09671179883945841,
+    "knownCoverage": 0.9026717557251909,
+    "challengeShare": 0.09732824427480916,
     "coverageByLevel": {
-      "1": 0.5783365570599613,
-      "2": 0.7369439071566731,
-      "3": 0.8085106382978723,
-      "4": 0.8549323017408124,
-      "5": 0.9032882011605415,
-      "6": 0.9226305609284333,
-      "7": 0.9555125725338491
+      "1": 0.5801526717557252,
+      "2": 0.7366412213740458,
+      "3": 0.8072519083969466,
+      "4": 0.8530534351145038,
+      "5": 0.9026717557251909,
+      "6": 0.9236641221374046,
+      "7": 0.9561068702290076
     },
     "aboveLevel": [
       "磨",
@@ -391,6 +393,7 @@
       "惯",
       "藏",
       "趴",
+      "很难说",
       "正面",
       "瞒",
       "口气",
@@ -408,6 +411,6 @@
       "心事",
       "审"
     ],
-    "gradedAt": "2026-12-11T13:46:27.803Z"
+    "gradedAt": "2026-12-11T13:52:51.487Z"
   }
 }

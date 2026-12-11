@@ -114,8 +114,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这么讲吧，那根本不是猫的事，是拿这个来拿捏我们。",
-      "en": "Put it this way: it was never about the cat. It's leverage to squeeze us with.",
+      "text": "这么讲吧，那根本不是猫的事，是拿这个当作拿捏我们的筹码。",
+      "en": "Put it this way: it was never about the cat. They're treating it as leverage to squeeze us with.",
       "tone": "twist",
       "pauseAfterMs": 500,
       "targets": [
@@ -131,6 +131,13 @@
       "targets": [
         "expr:bu-zhi-yu"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "远离这种人才是正经事儿！你说他一个退休护士长，天天琢磨这些干什么？",
+      "en": "The right move is to stay away from this kind of person! Tell me — why would a retired head nurse spend all day plotting stuff like this?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
@@ -165,8 +172,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……要不还是私下里先跟林姐聊？拐弯抹角探探口风，说不定能套出点什么，反正……",
-      "en": "Um... maybe chat with Lin Jie privately first? Feel her out indirectly, see if we can fish something out. Or, whatever—",
+      "text": "那个……要不还是私下里先咨询咨询林姐？拐弯抹角探探口风，说不定能套出点什么，反正……",
+      "en": "Um... maybe consult Lin Jie privately first? Feel her out indirectly, see if we can fish something out. Or, whatever—",
       "tone": "curious",
       "pauseAfterMs": 200,
       "targets": [
@@ -348,7 +355,10 @@
       "门诊",
       "不幸",
       "不顾",
-      "组织"
+      "组织",
+      "远离",
+      "当作",
+      "咨询"
     ],
     "grammar": [
       "g5-na-lai-shuo",
@@ -356,16 +366,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8996282527881041,
-    "challengeShare": 0.1171003717472119,
+    "knownCoverage": 0.8912655971479501,
+    "challengeShare": 0.12477718360071301,
     "coverageByLevel": {
-      "1": 0.6245353159851301,
-      "2": 0.7267657992565055,
-      "3": 0.8048327137546468,
-      "4": 0.8475836431226765,
-      "5": 0.8996282527881041,
-      "6": 0.9256505576208178,
-      "7": 0.9646840148698885
+      "1": 0.6185383244206774,
+      "2": 0.7183600713012478,
+      "3": 0.7985739750445633,
+      "4": 0.8413547237076648,
+      "5": 0.8912655971479501,
+      "6": 0.9215686274509803,
+      "7": 0.964349376114082
     },
     "aboveLevel": [
       "嗓子",
@@ -378,13 +388,17 @@
       "有关",
       "另",
       "说白了",
+      "当作",
       "捏",
+      "筹码",
+      "远离",
+      "正经",
       "当面",
       "哎",
       "撕",
       "岁数",
       "要不",
-      "聊",
+      "咨询",
       "探",
       "拎",
       "拖",
@@ -395,6 +409,6 @@
       "落地",
       "门铃"
     ],
-    "gradedAt": "2026-12-10T15:26:59.545Z"
+    "gradedAt": "2026-12-11T13:53:18.406Z"
   }
 }
