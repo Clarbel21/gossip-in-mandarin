@@ -172,8 +172,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "那你也得先问问他本人愿不愿意啊，人家自己都没吭声。",
-      "en": "Then you should at least ask Da Liu himself first — he hasn't said a word.",
+      "text": "那你也得先问问他本人愿不愿意啊，别一上来就攻击人家，他自己都没吭声。",
+      "en": "Then you should at least ask Da Liu himself first — don't come in swinging at him. He hasn't said a word.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -193,8 +193,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "不会吧……就是大刘？我们仨当场都愣住了，谁都没说话。",
-      "en": "No way... that's Da Liu? The three of us just froze right there, nobody said a word.",
+      "text": "不会吧……就是大刘？现实有时候就是这么残酷。我们仨当场都愣住了，谁都没说话。",
+      "en": "No way... that's Da Liu? Reality can be cruel sometimes. The three of us just froze right there, nobody said a word.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -207,8 +207,8 @@
     },
     {
       "speaker": "akai",
-      "text": "反正我跟大刘从大一关系就要好，他要是自己让的，我第一个不干。",
-      "en": "Anyway, Da Liu and I have been close since freshman year — if he gave it up himself, I'd be the first to say no way.",
+      "text": "反正我跟大刘从大一关系就要好，他要是自己奉献出去的，我第一个不干。",
+      "en": "Anyway, Da Liu and I have been close since freshman year — if he gave it up himself out of some noble sacrifice, I'd be the first to say no way.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -241,10 +241,17 @@
     },
     {
       "speaker": "laowang",
-      "text": "他说他家在省会，爸妈做点小生意，前两年炒股亏了不少，就一直靠这点补贴撑着，我以前真不知道。",
-      "en": "He said his family's in the provincial capital, his parents run a small business and lost a lot in stocks these past two years — he's just been getting by on that subsidy. I really didn't know.",
+      "text": "他说他家在省会，爸妈做点小生意，前两年炒股遭受了不小的损失，就一直靠这点补贴撑着，我以前真不知道。",
+      "en": "He said his family's in the provincial capital, his parents run a small business and suffered heavy losses in stocks these past two years — he's just been getting by on that subsidy. I really didn't know.",
       "tone": "confiding",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "所以说啊，别看他天天乐呵呵的，家里其实并不富有，这事藏得够深的。",
+      "en": "So there you go — he always seems so cheerful, but his family is far from well-off. He hid it pretty deep.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -375,7 +382,12 @@
       "要好",
       "慢车",
       "领袖",
-      "防守"
+      "防守",
+      "攻击",
+      "遭受",
+      "奉献",
+      "残酷",
+      "富有"
     ],
     "grammar": [
       "g6-chu",
@@ -383,16 +395,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9316081330868762,
-    "challengeShare": 0.13812154696132597,
+    "knownCoverage": 0.9309153713298791,
+    "challengeShare": 0.14457831325301204,
     "coverageByLevel": {
-      "1": 0.5822550831792976,
-      "2": 0.7301293900184843,
-      "3": 0.8114602587800369,
-      "4": 0.8465804066543438,
-      "5": 0.8761552680221811,
-      "6": 0.9316081330868762,
-      "7": 0.9704251386321626
+      "1": 0.5768566493955095,
+      "2": 0.7202072538860104,
+      "3": 0.8082901554404145,
+      "4": 0.8411053540587219,
+      "5": 0.8687392055267703,
+      "6": 0.9309153713298791,
+      "7": 0.9723661485319517
     },
     "aboveLevel": [
       "瓜子",
@@ -408,8 +420,10 @@
       "愣",
       "震",
       "不知",
+      "别看",
+      "呵",
       "捅"
     ],
-    "gradedAt": "2026-12-11T14:26:52.098Z"
+    "gradedAt": "2026-12-11T14:46:45.035Z"
   }
 }

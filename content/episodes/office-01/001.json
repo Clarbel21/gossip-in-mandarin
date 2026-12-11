@@ -46,8 +46,8 @@
     {
       "speaker": "xiaolin",
       "tone": "excited",
-      "text": "他叫Kevin，听说刚从美国回来，以前在大公司当过VP，来头不小。",
-      "en": "His name's Kevin. Apparently he just came back from the US and used to be a VP at a big company. He's kind of a big deal.",
+      "text": "他叫Kevin，听说刚从美国回来，以前在大公司管过研发，还当过VP，来头不小。",
+      "en": "His name's Kevin. Apparently he just came back from the US, ran R&D at a big company, was even a VP. He's kind of a big deal.",
       "pauseAfterMs": 200
     },
     {
@@ -101,6 +101,13 @@
       "text": "一个小时？聊什么能聊这么久？",
       "en": "An hour? What could they talk about for that long?",
       "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "聊什么？总不能是聊保健养生吧。谈一个小时，肯定有事。",
+      "en": "Talk about what? Surely not health tips and wellness. An hour of talking — something's up.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -182,6 +189,13 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "xiaolin",
+      "text": "拜托，我哪是崇拜他啊，我是求生欲懂不懂？",
+      "en": "Come on, it's not like I worship the guy — it's pure survival instinct, okay?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "zhoujie",
       "tone": "invite",
       "text": "我觉得啊，现在最重要的是别自己先乱了。该干嘛干嘛，累了就歇会儿。你们说呢？",
@@ -256,21 +270,22 @@
     "disclaimer": "虚构故事仅供语言学习使用。"
   },
   "grading": {
-    "knownCoverage": 0.9154518950437318,
-    "challengeShare": 0.08454810495626822,
+    "knownCoverage": 0.8994708994708994,
+    "challengeShare": 0.10052910052910052,
     "coverageByLevel": {
-      "1": 0.6443148688046647,
-      "2": 0.7638483965014577,
-      "3": 0.8367346938775511,
-      "4": 0.8600583090379009,
-      "5": 0.9154518950437318,
-      "6": 0.9533527696793003,
-      "7": 0.9883381924198251
+      "1": 0.6296296296296297,
+      "2": 0.7513227513227513,
+      "3": 0.8253968253968254,
+      "4": 0.8465608465608465,
+      "5": 0.8994708994708994,
+      "6": 0.9497354497354498,
+      "7": 0.9867724867724867
     },
     "aboveLevel": [
       "总监",
       "发布会",
       "贼",
+      "研发",
       "不知",
       "可不是",
       "嘛",
@@ -279,22 +294,30 @@
       "足",
       "往来",
       "聊",
+      "保健",
+      "养生",
+      "有事",
       "琢磨",
       "裁员",
       "赶上",
       "撇",
       "说实话",
       "惊人",
-      "一眼"
+      "一眼",
+      "拜托",
+      "崇拜"
     ],
-    "gradedAt": "2026-12-11T14:00:23.065Z"
+    "gradedAt": "2026-12-11T14:46:56.030Z"
   },
   "focus": {
     "words": [
       "正如",
       "往来",
       "特有",
-      "赶上"
+      "赶上",
+      "研发",
+      "保健",
+      "崇拜"
     ],
     "grammar": []
   }

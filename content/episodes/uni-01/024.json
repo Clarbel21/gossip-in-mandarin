@@ -59,6 +59,13 @@
     },
     {
       "speaker": "akai",
+      "text": "实在不行你就说日语呗，主席一听，诶，这孩子有才华！",
+      "en": "Worst case, just speak Japanese to him — the president will go, 'Whoa, this kid's got talent!'",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
       "text": "笑死。你就说：主席，您今天真迷人！您请我吃啥？烤鸭还是火锅？他买单你就点最贵的。",
       "en": "Hilarious. Just say: President, you look charming today! So what are you treating me to? Roast duck or hotpot? If he's paying, order the priciest thing.",
       "tone": "teasing",
@@ -105,8 +112,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "你们俩别吵了。反正我早知道这趟不轻松，结果怎么样还真难以预料，我心里全没底。",
-      "en": "Stop arguing, you two. Anyway, I knew this wouldn't be easy — how it turns out is really hard to predict, and I've got zero confidence.",
+      "text": "你们俩别吵了。反正我早知道这趟不轻松，结果怎么样还真难以预料，我心里全没底，感觉自己都偏离轨道了。",
+      "en": "Stop arguing, you two. Anyway, I knew this wouldn't be easy — how it turns out is really hard to predict, and I've got zero confidence. I feel like I've completely gone off track.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -139,8 +146,8 @@
     },
     {
       "speaker": "akai",
-      "text": "他说小店注册成了一家贸易公司，天天往外卖补贴价的货，其它摊主举报的。由此看来，也可能跟外卖补贴查到一块儿去了。",
-      "en": "He says the shop registered as a trading company and sells stuff at subsidized prices daily — other vendors reported it. From that, maybe it's tied to the delivery-subsidy investigation too.",
+      "text": "他说小店注册成了一家贸易公司，在平台上天天往外卖补贴价的货，其它摊主举报的。由此看来，也可能跟外卖补贴查到一块儿去了。",
+      "en": "He says the shop registered as a trading company and sells stuff at subsidized prices on the platform every day — other vendors reported it. From that, maybe it's tied to the delivery-subsidy investigation too.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -191,6 +198,13 @@
       "en": "I'm on the second floor. He's really waiting — and there are... two roast ducks on the table? Plus a thick stack of printed forms.",
       "tone": "surprised",
       "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "烤鸭你先帮我收藏一下，等你谈完出来咱俩一人一份。",
+      "en": "Hang on to one of those roast ducks for me — when you're done we'll each take one.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -369,21 +383,25 @@
       "反抗",
       "光辉",
       "争夺",
-      "馒头"
+      "馒头",
+      "平台",
+      "日语",
+      "轨道",
+      "收藏"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.891566265060241,
-    "challengeShare": 0.12220309810671257,
+    "knownCoverage": 0.8864,
+    "challengeShare": 0.1264,
     "coverageByLevel": {
-      "1": 0.5662650602409639,
-      "2": 0.7056798623063684,
-      "3": 0.7917383820998278,
-      "4": 0.8450946643717728,
-      "5": 0.891566265060241,
-      "6": 0.9294320137693631,
-      "7": 0.9672977624784854
+      "1": 0.5648,
+      "2": 0.7072,
+      "3": 0.7888,
+      "4": 0.8416,
+      "5": 0.8864,
+      "6": 0.9296,
+      "7": 0.9664
     },
     "aboveLevel": [
       "磨",
@@ -395,6 +413,8 @@
       "从头",
       "久仰",
       "光辉",
+      "日语",
+      "才华",
       "火锅",
       "争夺",
       "当着",
@@ -403,11 +423,14 @@
       "核实",
       "趟",
       "预料",
+      "偏",
+      "轨道",
       "说真的",
       "只顾",
       "胃口",
       "啃",
       "馒头",
+      "平台",
       "摊",
       "主",
       "举报",
@@ -424,10 +447,11 @@
       "家常",
       "端",
       "虚",
+      "收藏",
       "嘛",
       "玩意儿",
       "开口"
     ],
-    "gradedAt": "2026-12-11T14:00:06.086Z"
+    "gradedAt": "2026-12-11T14:46:34.002Z"
   }
 }

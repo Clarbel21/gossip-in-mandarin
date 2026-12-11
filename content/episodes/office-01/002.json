@@ -72,8 +72,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "关键是，Kevin念完还问：\"这是谁写的？写得很有structure。\"",
-      "en": "And the best part — after reading it, Kevin asked: 'Who wrote this? It has great structure.'",
+      "text": "关键是，Kevin念完还问：\"这周报写得很有structure，能否告诉我是谁写的？\"",
+      "en": "And the best part — after reading it, Kevin asked: 'This report has great structure. Could you tell me who wrote it?'",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -90,6 +90,13 @@
       "en": "I'm telling you, nobody raised their hand. The room was so quiet you could hear the air-con.",
       "tone": "confiding",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "安静了片刻之后，Kevin就笑了笑，说了句\"没关系\"。",
+      "en": "After a moment of silence, Kevin just smiled and said 'No worries.'",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -147,8 +154,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "不过说真的，开会听Kevin念这种周报，很考验意志。",
-      "en": "But honestly, sitting through Kevin reading that kind of report really tests your willpower.",
+      "text": "不过说真的，开会听Kevin念这种周报，我情绪波动很大，很考验意志。",
+      "en": "But honestly, sitting through Kevin reading that kind of report really messes with my emotions. It really tests your willpower.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -291,36 +298,43 @@
       "输出",
       "糟糕",
       "长度",
-      "考题"
+      "考题",
+      "波动",
+      "片刻",
+      "能否"
     ],
     "grammar": [
       "g6-wei-er"
     ]
   },
   "grading": {
-    "knownCoverage": 0.9442724458204335,
-    "challengeShare": 0.05572755417956656,
+    "knownCoverage": 0.936231884057971,
+    "challengeShare": 0.06376811594202898,
     "coverageByLevel": {
-      "1": 0.5944272445820433,
-      "2": 0.7585139318885449,
-      "3": 0.8699690402476781,
-      "4": 0.8854489164086687,
-      "5": 0.9442724458204335,
-      "6": 0.9535603715170279,
-      "7": 0.9752321981424149
+      "1": 0.5942028985507246,
+      "2": 0.7565217391304347,
+      "3": 0.863768115942029,
+      "4": 0.881159420289855,
+      "5": 0.936231884057971,
+      "6": 0.9565217391304348,
+      "7": 0.9768115942028985
     },
     "aboveLevel": [
       "以",
       "憋",
+      "能否",
       "夸",
       "损",
+      "片刻",
       "用心",
       "嘛",
       "口气",
       "说真的",
+      "情绪",
+      "波动",
       "当众",
       "考题"
     ],
-    "gradedAt": "2026-12-11T14:31:00.796Z"
+    "gradedAt": "2026-12-11T14:47:05.593Z"
   }
 }

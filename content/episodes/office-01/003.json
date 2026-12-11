@@ -99,6 +99,13 @@
       ]
     },
     {
+      "speaker": "ajie",
+      "text": "你品，这传闻的起飞过程，跟发射火箭似的，一天上一个高度。",
+      "en": "Think about it — this rumor took off like a rocket launch, gaining altitude by the day.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "zhoujie",
       "text": "听姐一句，这传闻多半是捕风捉影。三天前还叫顺路，传到今天就成形影不离了，纯粹是以讹传讹。",
       "en": "Trust me, this rumor is mostly chasing shadows. Three days ago it was 'same way home'; today it's 'inseparable.' Pure hearsay feeding on itself.",
@@ -174,8 +181,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我知道我知道，可我这嘴实在憋不住嘛。周姐，你就说吧，是不是有猫腻？",
-      "en": "I know, I know, but I just can't keep my mouth shut. Zhou-jie, come on, is there something fishy or not?",
+      "text": "我知道我知道，可八卦就是我每天的氧气，我这嘴实在憋不住嘛。周姐，你就说吧，是不是有猫腻？",
+      "en": "I know, I know, but gossip is my daily oxygen — I just can't keep my mouth shut. Zhou-jie, come on, is there something fishy or not?",
       "tone": "curious",
       "pauseAfterMs": 500,
       "targets": [
@@ -310,16 +317,16 @@
   },
   "createdAt": "2026-12-01T04:02:17.611Z",
   "grading": {
-    "knownCoverage": 0.94,
-    "challengeShare": 0.10379241516966067,
+    "knownCoverage": 0.9388145315487572,
+    "challengeShare": 0.10687022900763359,
     "coverageByLevel": {
-      "1": 0.622,
-      "2": 0.746,
-      "3": 0.834,
-      "4": 0.864,
-      "5": 0.906,
-      "6": 0.94,
-      "7": 0.978
+      "1": 0.6137667304015296,
+      "2": 0.7361376673040153,
+      "3": 0.8260038240917782,
+      "4": 0.8565965583173997,
+      "5": 0.9024856596558317,
+      "6": 0.9388145315487572,
+      "7": 0.9789674952198852
     },
     "aboveLevel": [
       "而已",
@@ -336,10 +343,11 @@
       "裁员",
       "安抚",
       "真心",
+      "八卦",
       "震",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T14:26:51.974Z"
+    "gradedAt": "2026-12-11T14:47:19.020Z"
   },
   "focus": {
     "words": [
@@ -351,7 +359,9 @@
       "贡献",
       "首席",
       "端午节",
-      "聘请"
+      "聘请",
+      "发射",
+      "氧气"
     ],
     "grammar": []
   }
