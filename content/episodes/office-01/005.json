@@ -110,8 +110,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "不过真要被收购，第一个跌到地板价的就是咱们的期权。你品。",
-      "en": "Though if we do get acquired, the first thing to hit rock-bottom price is our stock options. Think about it.",
+      "text": "不过真要被收购，第一个跌到地板价的就是咱们持有的期权。你品。",
+      "en": "Though if we do get acquired, the first thing to hit rock-bottom price is the stock options we hold. Think about it.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -185,8 +185,15 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "这事儿没那么简单。",
-      "en": "There's more to this than meets the eye.",
+      "text": "就你肚子里那点墨水，还研究起公司大事来了？",
+      "en": "With the little knowledge you've got, you're now studying major corporate affairs?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单。谁来接这个位子，不是谁业绩提升快就轮到谁的。",
+      "en": "There's more to this than meets the eye. Who takes over isn't just whoever improved their numbers fastest.",
       "tone": "twist",
       "pauseAfterMs": 500
     },
@@ -394,7 +401,10 @@
       "原告",
       "继承",
       "总经理",
-      "地板"
+      "地板",
+      "墨水",
+      "持有",
+      "提升"
     ],
     "grammar": [
       "g6-prefix",
@@ -402,16 +412,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9221967963386728,
-    "challengeShare": 0.12585812356979406,
+    "knownCoverage": 0.9232409381663113,
+    "challengeShare": 0.1279317697228145,
     "coverageByLevel": {
-      "1": 0.5766590389016019,
-      "2": 0.6910755148741419,
-      "3": 0.7894736842105263,
-      "4": 0.8192219679633868,
-      "5": 0.8787185354691075,
-      "6": 0.9221967963386728,
-      "7": 0.9748283752860412
+      "1": 0.582089552238806,
+      "2": 0.6929637526652452,
+      "3": 0.7846481876332623,
+      "4": 0.8187633262260128,
+      "5": 0.8763326226012793,
+      "6": 0.9232409381663113,
+      "7": 0.976545842217484
     },
     "aboveLevel": [
       "撤",
@@ -423,6 +433,7 @@
       "裁员",
       "私下",
       "位子",
+      "业绩",
       "裁",
       "罐",
       "瞎",
@@ -433,6 +444,6 @@
       "下手",
       "截"
     ],
-    "gradedAt": "2026-12-11T14:26:51.982Z"
+    "gradedAt": "2026-12-11T14:47:40.504Z"
   }
 }

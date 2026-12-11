@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "诶诶，我跟你说个事儿，你别往外传啊——年终奖名单已经在走流程了。",
-      "en": "Hey hey, don't spread this around, but the bonus list is already in the approval process.",
+      "text": "诶诶，我跟你说个事儿，你别往外传啊——年终奖名单已经在走流程了，听说中间还变更过一版。",
+      "en": "Hey hey, don't spread this around, but the bonus list is already in the approval process — and word is it got revised once midway.",
       "tone": "hook",
       "pauseAfterMs": 600
     },
@@ -196,16 +196,23 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "而且他势力不小，外部渠道一大把，大批客户全是他带来的。",
-      "en": "Plus he's got real influence — a huge pile of outside channels, and large batches of clients all came with him.",
+      "text": "而且他势力不小，外部渠道一大把，大批客户全是他带来的，那支队伍还是他来了以后自己创建的。",
+      "en": "Plus he's got real influence — a huge pile of outside channels, large batches of clients all came with him, and that team of his was one he built himself after arriving.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "咱那个多媒体项目，号称高科技，素材早被那些盗版账号给搬烂了，一汇报倒成他牵头的正规项目了。",
-      "en": "That multimedia project of ours — supposed to be all high-tech — the material got strip-mined by pirate accounts ages ago, yet in his report it's suddenly his official flagship project.",
+      "text": "咱那个多媒体项目，号称高科技，素材早被那些盗版账号给搬烂了，一汇报倒成他牵头的正规项目了，还说要给我们广阔的发展空间。",
+      "en": "That multimedia project of ours — supposed to be all high-tech — the material got strip-mined by pirate accounts ages ago, yet in his report it's suddenly his official flagship project, and he says he's leaving us vast room to grow.",
       "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "上周大会他原话：'加班不要计较个人花费。'行吧。",
+      "en": "His exact words at the big meeting last week: 'Don't count personal expenses when working overtime.' Fine.",
+      "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
@@ -389,7 +396,11 @@
       "艰苦",
       "大批",
       "信仰",
-      "犯规"
+      "犯规",
+      "变更",
+      "创建",
+      "广阔",
+      "花费"
     ],
     "grammar": [
       "g6-yishi-yishi",
@@ -398,18 +409,18 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9688888888888889,
-    "challengeShare": 0.17920353982300885,
+    "knownCoverage": 0.9713701431492843,
+    "challengeShare": 0.17922606924643583,
     "coverageByLevel": {
-      "1": 0.5488888888888889,
-      "2": 0.7066666666666667,
-      "3": 0.7688888888888888,
-      "4": 0.8066666666666666,
-      "5": 0.8488888888888889,
-      "6": 0.9088888888888889,
-      "7": 0.9688888888888889
+      "1": 0.5460122699386503,
+      "2": 0.7014314928425358,
+      "3": 0.7648261758691206,
+      "4": 0.8057259713701431,
+      "5": 0.8466257668711656,
+      "6": 0.9141104294478528,
+      "7": 0.9713701431492843
     },
     "aboveLevel": [],
-    "gradedAt": "2026-12-11T14:31:00.808Z"
+    "gradedAt": "2026-12-11T14:48:15.597Z"
   }
 }

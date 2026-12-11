@@ -41,8 +41,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "你昨晚几点睡的？睡眠不足，最容易脑补了。",
-      "en": "What time did you go to bed last night? Not enough sleep makes you imagine things.",
+      "text": "你昨晚几点睡的？睡眠不足，最容易脑补了。你这脑补是自学成才吧？",
+      "en": "What time did you go to bed last night? Not enough sleep makes you imagine things. Did you teach yourself that, or what?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -117,8 +117,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "这是打预防针吧？先给甜头再让人选人，合着上次那名单是配合走形式的？",
-      "en": "This is a heads-up shot, right? Sweeten the deal first, then let her pick — so that list was just for show?",
+      "text": "这是打预防针吧？先给甜头再让人选人，合着上次那名单是配合走形式的？这就是说我们白紧张一场？",
+      "en": "This is a heads-up shot, right? Sweeten the deal first, then let her pick — so that list was just for show? Meaning we stressed for nothing?",
       "tone": "curious",
       "pauseAfterMs": 400,
       "targets": [
@@ -144,8 +144,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "因为明天挂牌，今天不说，明天说，你又要闹。不然呢？",
-      "en": "Because it opens tomorrow. If he waits till tomorrow, you'd make a scene anyway. What else?",
+      "text": "因为明天挂牌，今天不说，明天说，你又要闹。不然呢？最终反正都是要宣布的。",
+      "en": "Because it opens tomorrow. If he waits till tomorrow, you'd make a scene anyway. What else? It was going to be announced in the end either way.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -243,8 +243,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "阿杰，出去时停一下。你那颗牙还要不要接着看？专家号姐明天帮你挂，牙科那边我有自己的路子。",
-      "en": "Ajie, pause a second on your way out. Do you still want that tooth looked at? I'll book the specialist slot for you tomorrow — I have my own connections at the dental clinic.",
+      "text": "阿杰，出去时停一下。你那颗牙还要不要接着看？专家号姐明天帮你挂，牙科那边我有自己的路子，省得你一直疼痛。",
+      "en": "Ajie, pause a second on your way out. Do you still want that tooth looked at? I'll book the specialist slot for you tomorrow — I have my own connections at the dental clinic, so you won't keep hurting.",
       "tone": "thoughtful",
       "pauseAfterMs": 800
     },
@@ -399,7 +399,11 @@
       "创办",
       "急切",
       "孤儿",
-      "革新"
+      "革新",
+      "疼痛",
+      "这就是说",
+      "最终",
+      "自学"
     ],
     "grammar": [
       "g6-zao-bu-wan-bu",
@@ -411,20 +415,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9333333333333333,
-    "challengeShare": 0.13671875,
+    "knownCoverage": 0.9328358208955224,
+    "challengeShare": 0.1412639405204461,
     "coverageByLevel": {
-      "1": 0.5901960784313726,
-      "2": 0.7058823529411765,
-      "3": 0.7980392156862746,
-      "4": 0.8392156862745098,
-      "5": 0.8921568627450981,
-      "6": 0.9333333333333333,
-      "7": 0.9764705882352941
+      "1": 0.5839552238805971,
+      "2": 0.7014925373134329,
+      "3": 0.7966417910447762,
+      "4": 0.835820895522388,
+      "5": 0.8861940298507462,
+      "6": 0.9328358208955224,
+      "7": 0.9757462686567164
     },
     "aboveLevel": [
       "裁员",
       "抖",
+      "成才",
       "眼神",
       "消",
       "财务",
@@ -445,6 +450,6 @@
       "路子",
       "挂号"
     ],
-    "gradedAt": "2026-12-11T14:31:00.816Z"
+    "gradedAt": "2026-12-11T14:48:36.411Z"
   }
 }

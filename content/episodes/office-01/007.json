@@ -47,6 +47,13 @@
       ]
     },
     {
+      "speaker": "xiaolin",
+      "text": "你想想，这瓜一出，公司群里得多活跃啊，保证人人都在线吃瓜。",
+      "en": "Just think — once this drops, the company group chat is gonna be so lively. Everyone will be online munching on this melon.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
       "text": "不然呢？挽个胳膊就私定终身了？",
       "en": "Or what? An arm lock means they're engaged now?",
@@ -76,8 +83,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "……我尴尬到脚趾抠地了，整个人都呆了。跟你们说真的，我脑补了一整部连续剧。",
-      "en": "...I'm cringing so hard. I'm totally stunned. Honestly, I'd imagined a whole TV series.",
+      "text": "……我尴尬到脚趾抠地了，整个人都呆了。跟你们说真的，我脑补了一整部连续剧，那剧情规模，壮观得很。",
+      "en": "...I'm cringing so hard. I'm totally stunned. Honestly, I'd imagined a whole TV series — and the scale of the plot? Absolutely spectacular.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -215,8 +222,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "……我承认，这瓜我吃定了。你们猜是啥表？",
-      "en": "...Fine, I admit it, I'm all in on this gossip. You guess what the form is.",
+      "text": "……我承认，这瓜我吃定了。你们猜是啥表？该不会是让她调去哪个新开设的部门吧？",
+      "en": "...Fine, I admit it, I'm all in on this gossip. You guess what the form is. Could it be transferring her to some newly opened department?",
       "tone": "invite",
       "pauseAfterMs": 300
     }
@@ -348,7 +355,10 @@
       "大厅",
       "热门",
       "加速",
-      "用处"
+      "用处",
+      "开设",
+      "活跃",
+      "壮观"
     ],
     "grammar": [
       "g6-yaoburan",
@@ -356,18 +366,18 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9614325068870524,
-    "challengeShare": 0.1232876712328767,
+    "knownCoverage": 0.9654320987654321,
+    "challengeShare": 0.12285012285012285,
     "coverageByLevel": {
-      "1": 0.5454545454545454,
-      "2": 0.6556473829201102,
-      "3": 0.7603305785123967,
-      "4": 0.8319559228650137,
-      "5": 0.8842975206611571,
-      "6": 0.9090909090909091,
-      "7": 0.9614325068870524
+      "1": 0.5481481481481482,
+      "2": 0.6617283950617284,
+      "3": 0.7654320987654321,
+      "4": 0.837037037037037,
+      "5": 0.8839506172839506,
+      "6": 0.9135802469135802,
+      "7": 0.9654320987654321
     },
     "aboveLevel": [],
-    "gradedAt": "2026-12-11T13:46:27.867Z"
+    "gradedAt": "2026-12-11T14:48:01.601Z"
   }
 }

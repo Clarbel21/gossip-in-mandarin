@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "你们猜我昨天听说什么了？有人在竞争对手公司的地下车库看见阿杰了。",
-      "en": "Guess what I heard yesterday? Someone saw A-Jie in the underground car park of a competitor's building.",
+      "text": "你们猜我昨天听说什么了？有人在竞争对手公司那栋建筑的地下车库看见阿杰了。",
+      "en": "Guess what I heard yesterday? Someone saw A-Jie in the underground car park of that building — the competitor's offices.",
       "tone": "hook",
       "pauseAfterMs": 400
     },
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "行吧，我交底。是去那儿聊了聊，毕竟人家招聘的一直约我，也不好总推。",
-      "en": "Fine, I'll come clean. I did go talk with them — after all, their recruiter kept asking, hard to keep declining.",
+      "text": "行吧，我交底。上周就跟人家约定好了，是去那儿聊了聊，毕竟人家招聘的一直约我，也不好总推。",
+      "en": "Fine, I'll come clean. We'd set up the meeting last week — I did go talk with them. Their recruiter kept asking, hard to keep declining.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -162,6 +162,13 @@
       "speaker": "xiaolin",
       "text": "那倒是，可公司对我们也不算差吧，长远看……",
       "en": "True, but the company hasn't treated us badly, has it? Long-term...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "人家那边是新兴行业，风口上，给钱自然痛快。你们俩呢？",
+      "en": "That company's in a rising new industry, riding the trend — of course the money's tempting. What about you two?",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -374,7 +381,10 @@
       "灰色",
       "象棋",
       "占有",
-      "细菌"
+      "细菌",
+      "建筑",
+      "新兴",
+      "约定"
     ],
     "grammar": [
       "g6-na-dao-shi",
@@ -384,18 +394,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9344660194174758,
-    "challengeShare": 0.0970873786407767,
+    "knownCoverage": 0.9359267734553776,
+    "challengeShare": 0.09839816933638444,
     "coverageByLevel": {
-      "1": 0.6043689320388349,
-      "2": 0.7402912621359223,
-      "3": 0.8009708737864077,
-      "4": 0.8446601941747572,
-      "5": 0.9029126213592233,
-      "6": 0.9344660194174758,
-      "7": 0.9805825242718447
+      "1": 0.6018306636155606,
+      "2": 0.7322654462242563,
+      "3": 0.7917620137299771,
+      "4": 0.8443935926773455,
+      "5": 0.9016018306636155,
+      "6": 0.9359267734553776,
+      "7": 0.9816933638443935
     },
     "aboveLevel": [
+      "栋",
       "拎",
       "咽",
       "糊",
@@ -414,6 +425,6 @@
       "年终",
       "哦"
     ],
-    "gradedAt": "2026-12-11T14:31:00.804Z"
+    "gradedAt": "2026-12-11T14:47:51.336Z"
   }
 }

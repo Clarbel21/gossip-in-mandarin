@@ -80,15 +80,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "Kevin上午开会才离谱，打着'监督项目'的旗号，搞得跟上面派来治理整顿似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
-      "en": "Kevin's meeting this morning was the real joke. Under the banner of 'supervising the projects,' like he'd been sent from above to clean house, he grilled us on everything: project data, attendance records, he even dug up Xiaomei's overtime records.",
+      "text": "Kevin上午开会才离谱，打着“此次项目监督”的旗号，搞得跟上面派来治理整顿似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
+      "en": "Kevin's meeting this morning was the real joke. Under the banner of “this round of project supervision,” like he'd been sent from above to clean house, he grilled us on everything: project data, attendance records, he even dug up Xiaomei's overtime records.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
-      "text": "不会吧……是不是有人给他透风了？他到底想查出什么？这是要让谁背锅啊？还是在选拔谁留谁走？",
-      "en": "No way… did someone leak info to him? What's he actually trying to find out? Who's he trying to pin this on? Or is he picking who stays and who goes?",
+      "text": "不会吧……是不是有人给他透风了？他到底想查出什么？这是要让谁背锅啊？还是想测测咱们对谁忠心，选拔谁留谁走？",
+      "en": "No way… did someone leak info to him? What's he actually trying to find out? Who's he trying to pin this on? Is he testing where our loyalty lies, picking who stays and who goes?",
       "tone": "curious",
       "pauseAfterMs": 400,
       "targets": [
@@ -110,6 +110,13 @@
       "text": "道理我都懂，可我工资刚涨啊！真被裁了，损失太大了，往后一年都缓不过来。还\"优化人员配置\"，说得真好听。",
       "en": "I get it, but I just got a raise! If I am laid off, it is a huge loss. I would not recover for a year. And they call it \"optimising staffing\". Sounds lovely.",
       "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "而且你们发现没？他嘴上从来不提“裁员”两个字，只说“应对危机”，绝了吧？",
+      "en": "And have you two noticed? He never says the word “layoffs” — only “responding to the crisis.” Unreal, right?",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -269,7 +276,10 @@
       "监督",
       "配置",
       "风暴",
-      "选拔"
+      "选拔",
+      "危机",
+      "此次",
+      "忠心"
     ],
     "grammar": [
       "g6-degree-adverbs",
@@ -278,16 +288,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9340974212034384,
-    "challengeShare": 0.12320916905444126,
+    "knownCoverage": 0.9363395225464191,
+    "challengeShare": 0.13262599469496023,
     "coverageByLevel": {
-      "1": 0.5616045845272206,
-      "2": 0.7048710601719198,
-      "3": 0.7736389684813754,
-      "4": 0.8252148997134671,
-      "5": 0.8853868194842407,
-      "6": 0.9340974212034384,
-      "7": 0.9656160458452722
+      "1": 0.5543766578249337,
+      "2": 0.7029177718832891,
+      "3": 0.7692307692307693,
+      "4": 0.8222811671087533,
+      "5": 0.8779840848806366,
+      "6": 0.9363395225464191,
+      "7": 0.9681697612732095
     },
     "aboveLevel": [
       "财务",
@@ -302,6 +312,6 @@
       "一眼",
       "分寸"
     ],
-    "gradedAt": "2026-12-11T14:31:00.812Z"
+    "gradedAt": "2026-12-11T14:48:25.031Z"
   }
 }
