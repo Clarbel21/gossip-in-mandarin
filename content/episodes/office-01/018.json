@@ -127,6 +127,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "zhoujie",
+      "text": "年龄不是障碍，怕的是自己先服老。",
+      "en": "Age isn't the obstacle — the real danger is giving in to it yourself before anyone else does.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
       "text": "……那你打算怎么办？",
       "en": "...So what are you going to do?",
@@ -145,8 +152,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "新部门的强度我打听过。说不心动是假的，说心动也不全对。",
-      "en": "I asked around about how intense the new department is. Saying I'm not tempted would be a lie — but saying I'm tempted isn't quite right either.",
+      "text": "新部门的强度我打听过，还跟老同事打听了一番。说不心动是假的，说心动也不全对。",
+      "en": "I asked around about how intense the new department is — did a whole round of asking with old colleagues. Saying I'm not tempted would be a lie, but saying I'm tempted isn't quite right either.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -159,8 +166,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我看悬。多半是想让你自己主动辞职，公司一分钱赔偿都省了。",
-      "en": "I'd say it's shaky. They probably just want you to quit on your own so they don't pay a cent of severance.",
+      "text": "我看悬。多半是公司倾向于让你自己主动辞职，这样一分钱赔偿都省了。",
+      "en": "I'd say it's shaky. The company is probably leaning toward getting you to quit on your own, so they don't pay a cent of severance.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -189,8 +196,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "呵。小林，与其天天惦记别人的事，不如想想你自己的简历。",
-      "en": "Heh. Xiao Lin, instead of obsessing over everyone else's business, maybe worry about your own résumé.",
+      "text": "呵。小林，你们这一代人啊，与其天天惦记别人的事，不如想想你自己的简历。",
+      "en": "Heh. Xiao Lin, you young folks — instead of obsessing over everyone else's business, maybe worry about your own résumé.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -353,7 +360,11 @@
       "摔倒",
       "传真",
       "真理",
-      "只见"
+      "只见",
+      "一代",
+      "倾向",
+      "障碍",
+      "一番"
     ],
     "grammar": [
       "g5-object-types1",
@@ -361,16 +372,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9220489977728286,
-    "challengeShare": 0.08222222222222222,
+    "knownCoverage": 0.9135021097046413,
+    "challengeShare": 0.09052631578947369,
     "coverageByLevel": {
-      "1": 0.6102449888641426,
-      "2": 0.779510022271715,
-      "3": 0.8507795100222717,
-      "4": 0.8752783964365256,
-      "5": 0.9220489977728286,
-      "6": 0.9465478841870824,
-      "7": 0.977728285077951
+      "1": 0.6033755274261603,
+      "2": 0.7742616033755274,
+      "3": 0.8438818565400844,
+      "4": 0.8670886075949367,
+      "5": 0.9135021097046413,
+      "6": 0.9493670886075949,
+      "7": 0.9789029535864979
     },
     "aboveLevel": [
       "角落",
@@ -383,16 +394,22 @@
       "裁员",
       "体面",
       "作",
+      "障碍",
+      "服",
       "不算",
+      "一番",
       "多半",
+      "倾向",
+      "于",
       "团队",
       "呵",
+      "一代",
       "与其",
       "惦记",
       "文",
       "抖",
       "瞎"
     ],
-    "gradedAt": "2026-12-10T15:47:21.058Z"
+    "gradedAt": "2026-12-11T14:03:53.730Z"
   }
 }

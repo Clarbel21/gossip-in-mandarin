@@ -151,15 +151,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "……我上周也被请了。他带我去校门口一家新餐馆，问长问短的，我还以为人家给班长面子呢。",
-      "en": "...He got me too last week. Took me to a new restaurant by the school gate, asked about everything. I thought he was just showing the class monitor respect.",
+      "text": "……我上周也被请了。他带我去校门口一家新餐馆，问长问短的，我这脑子跟水泥糊的一样，一点没多想，还以为人家给班长面子呢。",
+      "en": "...He got me too last week. Took me to a new restaurant by the school gate, asked about everything — my brain was like cement, I didn't think twice. I figured he was just showing the class monitor respect.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
     {
       "speaker": "tingting",
-      "text": "你想多了吧老王，人家跟你套近乎你都看不出来，你这雷达是坏的。",
-      "en": "You're overthinking it? Wang, he was schmoozing you and you didn't even notice. Your radar is broken.",
+      "text": "你想多了吧老王，人家跟你套近乎你都看不出来，你这雷达是坏的，跟没接上开关似的。",
+      "en": "You're overthinking it? Wang, he was schmoozing you and you didn't even notice. Your radar is broken — like it's not even switched on.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -179,9 +179,16 @@
       ]
     },
     {
+      "speaker": "akai",
+      "text": "要我说，主席那点心思比高等数学还难猜，班长你猜不出来太正常了。",
+      "en": "Honestly, the president's little schemes are harder to figure out than advanced calculus — no way you'd have guessed, monitor.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
-      "text": "哎呀，谁能想到啊！咱就是说，这丢人的程度直接超越被解除班长职务、被撤销学籍。",
-      "en": "Ugh, who could've guessed! Honestly, this level of embarrassment surpasses even being removed as class monitor — or getting expelled.",
+      "text": "哎呀，谁能想到啊！人家一请吃饭我就去了，毫无抵抗。咱就是说，这丢人的程度直接超越被解除班长职务、被撤销学籍。",
+      "en": "Ugh, who could've guessed! The guy offered dinner and I went with zero resistance. Honestly, this level of embarrassment surpasses even being removed as class monitor — or getting expelled.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -374,21 +381,25 @@
       "撤销",
       "一次性",
       "化解",
-      "稿件"
+      "稿件",
+      "高等",
+      "抵抗",
+      "水泥",
+      "开关"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9240506329113924,
-    "challengeShare": 0.08227848101265822,
+    "knownCoverage": 0.9177820267686424,
+    "challengeShare": 0.08795411089866156,
     "coverageByLevel": {
-      "1": 0.630801687763713,
-      "2": 0.759493670886076,
-      "3": 0.8270042194092827,
-      "4": 0.8881856540084389,
-      "5": 0.9240506329113924,
-      "6": 0.9535864978902954,
-      "7": 0.9789029535864979
+      "1": 0.6328871892925431,
+      "2": 0.7552581261950286,
+      "3": 0.8183556405353728,
+      "4": 0.8795411089866156,
+      "5": 0.9177820267686424,
+      "6": 0.9521988527724665,
+      "7": 0.9808795411089866
     },
     "aboveLevel": [
       "憋",
@@ -406,15 +417,22 @@
       "逼",
       "顶多",
       "聊",
+      "水泥",
+      "糊",
       "雷达",
+      "开关",
       "嘛",
+      "心思",
+      "高等",
       "哎呀",
+      "毫无",
+      "抵抗",
       "就是说",
       "丢人",
       "撤销",
       "蒙",
       "截"
     ],
-    "gradedAt": "2026-12-11T13:17:28.928Z"
+    "gradedAt": "2026-12-11T13:59:18.814Z"
   }
 }

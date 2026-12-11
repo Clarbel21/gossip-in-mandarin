@@ -44,6 +44,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "laowang",
+      "text": "我跟你们说，学生会今年大力推的就是他，宣传照天天挂！",
+      "en": "I'm telling you, the student council has been pushing him hard all year—his promo photos are up every day!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "先别急。把手机给我，我看看评分标准。",
       "en": "Calm down. Hand me the phone, let me check the scoring rules.",
@@ -118,6 +125,13 @@
       ]
     },
     {
+      "speaker": "tingting",
+      "text": "其中一个说是拍了竞赛短片，我在网上搜了半天，连个影子都没有。",
+      "en": "One of them says he made a competition short film—I searched online forever and couldn't find a trace of it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "akai",
       "text": "笑死，那你去找老师问清楚呗。",
       "en": "LOL, then go ask the teacher.",
@@ -130,6 +144,13 @@
       "en": "Wait, let me clue you in on something. I heard he's from the same hometown as the student council president.",
       "tone": "confiding",
       "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laowang",
+      "text": "还有啊，我听说他那参赛短片是找人合成的，音画都对不上！",
+      "en": "And get this—I heard his competition video was edited together by someone else; the audio doesn't even match!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -339,16 +360,16 @@
   },
   "createdAt": "2026-12-01T03:59:08.437Z",
   "grading": {
-    "knownCoverage": 0.9259259259259259,
-    "challengeShare": 0.09762532981530343,
+    "knownCoverage": 0.9264367816091954,
+    "challengeShare": 0.09403669724770643,
     "coverageByLevel": {
-      "1": 0.6084656084656085,
-      "2": 0.7433862433862434,
-      "3": 0.8227513227513228,
-      "4": 0.8835978835978836,
-      "5": 0.9259259259259259,
-      "6": 0.9523809523809523,
-      "7": 0.9735449735449735
+      "1": 0.6137931034482759,
+      "2": 0.7425287356321839,
+      "3": 0.8275862068965517,
+      "4": 0.8827586206896552,
+      "5": 0.9264367816091954,
+      "6": 0.9563218390804598,
+      "7": 0.9747126436781609
     },
     "aboveLevel": [
       "评",
@@ -357,7 +378,9 @@
       "评委",
       "扣",
       "啦",
+      "短片",
       "老乡",
+      "参赛",
       "交情",
       "嘛",
       "经",
@@ -367,13 +390,16 @@
       "添",
       "憋"
     ],
-    "gradedAt": "2026-12-10T15:47:21.095Z"
+    "gradedAt": "2026-12-11T13:55:55.466Z"
   },
   "focus": {
     "words": [
       "包装",
       "私人",
-      "竞赛"
+      "竞赛",
+      "合成",
+      "短片",
+      "大力"
     ],
     "grammar": []
   }

@@ -38,8 +38,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "沉住气，咱们仨先结成联盟，别一见面就问东问西的，显得咱们一根筋、什么都没搞清楚就冲上来。",
-      "en": "Keep calm — the three of us form an alliance first. Don't bombard her with questions the second we meet. We'd look like guys with tunnel vision who charge in without knowing anything.",
+      "text": "家人们，前方高能啊，她怎么笑着走过来，手里还抱个箱子？",
+      "en": "Guys, something big is coming up ahead — why is she walking over smiling, holding a box?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "沉住气，别一见面就问东问西的，显得咱们一根筋、什么都没搞清楚就冲上来。",
+      "en": "Keep calm, don't bombard her with questions the second we meet. We'd look like guys with tunnel vision who charge in without knowing anything.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -110,8 +117,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我懂了，签约之后公司就得考核她的涨粉数据，凡是刷到那篇帖子的都是潜在粉丝，所以帖子根本不是随手写的。",
-      "en": "I get it — once she signs, the company assesses her follower numbers, and everyone who scrolls past that post is a potential follower. So it wasn't written casually at all.",
+      "text": "我懂了，签约之后公司就得考核她的涨粉数据，凡是刷到那篇帖子的都是潜在粉丝，所以帖子根本不是随手写的，是被她一步一步操纵出来的。",
+      "en": "I get it — once she signs, the company assesses her follower numbers, and everyone who scrolls past that post is a potential follower. So that post wasn't written casually at all — she manipulated it step by step.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -177,6 +184,13 @@
       ]
     },
     {
+      "speaker": "akai",
+      "text": "就是说，老王你天天在班里那么有活力，随便拍拍肯定好看，怕啥。",
+      "en": "Exactly, Laowang — you're full of energy in class every day, it'll look great no matter what. What's to worry about?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "你先想清楚。一旦答应了，你的私生活就全在镜头里了，什么时候吃饭、跟谁说话，全网都看得见。",
       "en": "Think it through first. Once you say yes, your private life is all on camera — when you eat, who you talk to, everyone online can see it.",
@@ -195,8 +209,8 @@
     },
     {
       "speaker": "akai",
-      "text": "我说嘛，你就是爱面子又爱出风头，还想着出了镜人气能升值呢，这种机会你能放过？",
-      "en": "See? You love the spotlight, and you're thinking your popularity will only go up in value once you're on camera. You'd never pass up an opportunity like this.",
+      "text": "我说嘛，你就是爱面子又爱出风头，这种机会你能放过？",
+      "en": "See? You love the spotlight too much to pass up an opportunity like this.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -223,8 +237,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "她是真喜欢我还是纯为了涨粉，说实话我也说不准。要是你站在我这个位置，你开不开这个口？",
-      "en": "Does she actually like me or is it all for followers? Honestly, I can't say for sure. If you were in my shoes, would you open your mouth?",
+      "text": "她是真喜欢我还是纯为了涨粉，说实话我也说不准，我刚才还自言自语琢磨了半天。要是你站在我这个位置，你开不开这个口？",
+      "en": "Does she actually like me or is it all for followers? Honestly, I can't say for sure — I was just talking it over with myself. If you were in my shoes, would you open your mouth?",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -352,9 +366,11 @@
       "使得",
       "更换",
       "凡是",
-      "升值",
       "酱油",
-      "联盟"
+      "活力",
+      "前方",
+      "操纵",
+      "自言自语"
     ],
     "grammar": [
       "g5-dao-weizhi",
@@ -362,19 +378,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8901639344262295,
-    "challengeShare": 0.12111292962356793,
+    "knownCoverage": 0.8945736434108527,
+    "challengeShare": 0.11609907120743033,
     "coverageByLevel": {
-      "1": 0.5721311475409836,
-      "2": 0.7081967213114754,
-      "3": 0.7721311475409836,
-      "4": 0.8245901639344262,
-      "5": 0.8901639344262295,
-      "6": 0.9147540983606557,
-      "7": 0.9721311475409836
+      "1": 0.5720930232558139,
+      "2": 0.7085271317829457,
+      "3": 0.7767441860465116,
+      "4": 0.8294573643410853,
+      "5": 0.8945736434108527,
+      "6": 0.9209302325581395,
+      "7": 0.9751937984496124
     },
     "aboveLevel": [
-      "联盟",
+      "前方",
       "趁",
       "表白",
       "帖子",
@@ -388,6 +404,7 @@
       "粉",
       "凡是",
       "潜在",
+      "操纵",
       "钓鱼",
       "嘛",
       "勾",
@@ -402,20 +419,21 @@
       "谱",
       "一头",
       "主角",
+      "就是说",
       "看得见",
       "点心",
       "爱面子",
       "出风头",
-      "人气",
-      "升值",
       "放过",
       "临",
       "一行",
       "删",
       "就算",
       "盯",
-      "说实话"
+      "说实话",
+      "自言自语",
+      "琢磨"
     ],
-    "gradedAt": "2026-12-11T13:16:47.332Z"
+    "gradedAt": "2026-12-11T13:58:31.812Z"
   }
 }

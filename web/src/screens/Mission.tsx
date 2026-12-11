@@ -62,7 +62,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
     window.speechSynthesis.cancel()
     const u = new SpeechSynthesisUtterance(lastTurn.reply)
     u.lang = 'zh-CN'
-    if (partnerVoice) { u.voice = partnerVoice.voice; u.lang = partnerVoice.lang }
+    if (partnerVoice) { u.voice = partnerVoice.voice; u.lang = partnerVoice.lang; u.pitch = partnerVoice.pitch ?? 1 }
     window.speechSynthesis.speak(u)
     return () => { window.speechSynthesis?.cancel() }
   }, [lastTurn, partnerVoice])
@@ -92,7 +92,7 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
     window.speechSynthesis.cancel()
     const u = new SpeechSynthesisUtterance(text)
     u.lang = 'zh-CN'
-    if (partnerVoice) { u.voice = partnerVoice.voice; u.lang = partnerVoice.lang }
+    if (partnerVoice) { u.voice = partnerVoice.voice; u.lang = partnerVoice.lang; u.pitch = partnerVoice.pitch ?? 1 }
     window.speechSynthesis.speak(u)
   }
 

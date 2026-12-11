@@ -122,8 +122,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "哎，你还别说，丽丽昨天'随口'提了一句，说小美可能转正，她那种人，什么都知道，什么都不说，突然开口才奇怪呢。",
-      "en": "Hmm, now that you mention it — Lili casually dropped yesterday that Xiao Mei might get a full-time offer. A person who knows everything and says nothing suddenly speaking up? That's the weird part.",
+      "text": "哎，你还别说，丽丽昨天'随口'提了一句，说小美可能转正，她那种办公室首席情报员，什么都知道，什么都不说，突然开口才奇怪呢。",
+      "en": "Hmm, now that you mention it — Lili, our office's chief intelligence officer, casually dropped yesterday that Xiao Mei might get a full-time offer. A person who knows everything and says nothing suddenly speaking up? That's the weird part.",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -138,10 +138,24 @@
       ]
     },
     {
+      "speaker": "ajie",
+      "text": "要么就是老板要聘请什么'首席战略顾问'，先放个烟幕弹，不然呢？",
+      "en": "Or the boss is hiring some 'chief strategy advisor' and needs a smokescreen first. What else?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "天哪，这消息一放出来，不亚于一场地震啊。完了完了，你是说裁员之前先安抚人心？那我们不就是下一个？",
       "en": "Oh no — once this gets out it'll hit like an earthquake. You mean soothing morale before layoffs? We're next!",
       "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小朋友，别自己吓自己。每年端午节前公司里风声都特别多，过完节就没了。",
+      "en": "Kiddo, don't scare yourself. Every year before Dragon Boat Festival, office whispers spike — and after the holiday they're gone.",
+      "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
@@ -184,10 +198,17 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶等等，我手机震了一下……完了，你们自己看，小美刚换了头像，和Kevin的一模一样！这象征意义还不够明显吗？",
-      "en": "Wait, my phone just buzzed... oh no. Look for yourselves — Xiao Mei just changed her avatar. It's identical to Kevin's! If that's not symbolic, what is?",
+      "text": "诶等等，我手机震了一下……完了，你们自己看，小美刚换了头像，和Kevin的一模一样！连个人简介都没改，这象征意义还不够明显吗？",
+      "en": "Wait, my phone just buzzed... oh no. Look for yourselves — Xiao Mei just changed her avatar. It's identical to Kevin's! She didn't even touch her profile — if that's not symbolic, what is?",
       "tone": "twist",
       "pauseAfterMs": 800
+    },
+    {
+      "speaker": "ajie",
+      "text": "头像而已，办公室民意都还没投票呢，你倒先把罪名定了。",
+      "en": "It's just an avatar. The office hasn't even voted yet, and you've already delivered the verdict.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -296,16 +317,16 @@
   },
   "createdAt": "2026-12-01T04:02:17.611Z",
   "grading": {
-    "knownCoverage": 0.9388646288209607,
-    "challengeShare": 0.09586056644880174,
+    "knownCoverage": 0.9408396946564885,
+    "challengeShare": 0.10857142857142857,
     "coverageByLevel": {
-      "1": 0.6419213973799127,
-      "2": 0.7620087336244541,
-      "3": 0.8471615720524017,
-      "4": 0.8777292576419214,
-      "5": 0.9148471615720524,
-      "6": 0.9388646288209607,
-      "7": 0.9759825327510917
+      "1": 0.6106870229007634,
+      "2": 0.7404580152671756,
+      "3": 0.8301526717557252,
+      "4": 0.8606870229007634,
+      "5": 0.9007633587786259,
+      "6": 0.9408396946564885,
+      "7": 0.9790076335877863
     },
     "aboveLevel": [
       "而已",
@@ -315,7 +336,9 @@
       "纯粹",
       "哎",
       "别说",
+      "情报",
       "开口",
+      "幕",
       "不亚于",
       "裁员",
       "安抚",
@@ -323,7 +346,7 @@
       "震",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T13:18:54.443Z"
+    "gradedAt": "2026-12-11T14:00:46.376Z"
   },
   "focus": {
     "words": [
@@ -332,7 +355,12 @@
       "大脑",
       "进化",
       "象征",
-      "贡献"
+      "贡献",
+      "首席",
+      "简介",
+      "端午节",
+      "聘请",
+      "民意"
     ],
     "grammar": []
   }

@@ -38,8 +38,8 @@
     },
     {
       "speaker": "akai",
-      "text": "啊？那个啊，无所谓啦，小事儿，帮人带的而已。",
-      "en": "Huh? Oh that. No big deal, just picking it up for someone.",
+      "text": "啊？那个啊，无所谓啦，小事儿，我空闲时间多，帮人带的而已。",
+      "en": "Huh? Oh that. No big deal, I've got plenty of free time—just picking it up for someone.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -134,6 +134,13 @@
       ]
     },
     {
+      "speaker": "laowang",
+      "text": "再说了，天天爬楼送外卖，人都给你练强壮了，健身卡都省了，兄弟。",
+      "en": "Besides, climbing stairs every day to deliver food—you'll get so strong you can skip the gym membership, bro.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "讲道理啊，你别把事儿说得这么夸张。表白墙那个'302戴眼镜的男生'，说不定大家把两件事混一起了。",
       "en": "Be reasonable, you're exaggerating. That wall post about 'the guy with glasses in 302'—maybe people mixed up two different things.",
@@ -149,8 +156,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "行，那我给你算笔账。一份外卖二十，你要一路送下去，一个月就是六百。何苦呢？",
-      "en": "Fine, let me do the math. Twenty per order—if you keep this up the whole way, that's six hundred a month. Why put yourself through that?",
+      "text": "行，那我给你算笔账。一份外卖二十，你要一路送下去，一个月就是六百。拿金钱买感动，何苦呢？",
+      "en": "Fine, let me do the math. Twenty per order—if you keep this up, that's six hundred a month. Spending money to buy someone's affection—why put yourself through that?",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -354,7 +361,10 @@
       "小偷儿",
       "途径",
       "麦克风",
-      "异常"
+      "异常",
+      "金钱",
+      "空闲",
+      "强壮"
     ],
     "grammar": [
       "g5-degree-adverbs",
@@ -362,25 +372,28 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.907258064516129,
-    "challengeShare": 0.09274193548387097,
+    "knownCoverage": 0.9047619047619048,
+    "challengeShare": 0.09523809523809523,
     "coverageByLevel": {
-      "1": 0.6088709677419355,
-      "2": 0.7641129032258065,
-      "3": 0.8286290322580645,
-      "4": 0.8790322580645161,
-      "5": 0.907258064516129,
-      "6": 0.9334677419354839,
-      "7": 0.9717741935483871
+      "1": 0.6076190476190476,
+      "2": 0.7657142857142857,
+      "3": 0.8266666666666667,
+      "4": 0.878095238095238,
+      "5": 0.9047619047619048,
+      "6": 0.9371428571428572,
+      "7": 0.9733333333333334
     },
     "aboveLevel": [
       "啦",
+      "空闲",
       "而已",
       "嘛",
       "打断",
       "说真的",
       "瞎",
       "一头",
+      "再说",
+      "强壮",
       "夸张",
       "表白",
       "混",
@@ -389,6 +402,7 @@
       "途径",
       "情报",
       "账",
+      "金钱",
       "虚",
       "情",
       "哦",
@@ -401,6 +415,6 @@
       "别说",
       "麦克风"
     ],
-    "gradedAt": "2026-12-11T13:14:40.960Z"
+    "gradedAt": "2026-12-11T13:56:32.319Z"
   }
 }

@@ -102,9 +102,16 @@
       "pauseAfterMs": 600
     },
     {
+      "speaker": "tingting",
+      "text": "等一下，名单早就内定了？这跟强盗有什么区别？",
+      "en": "Wait — the list was fixed in advance? How is that any different from robbery?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "akai",
-      "text": "我去，这比剧情还离谱。",
-      "en": "Whoa, that's wilder than a TV drama.",
+      "text": "我去，这比剧情还离谱，学生会高层都在搞这个？",
+      "en": "Whoa, that's wilder than a TV drama — even the top people in the student union are in on this?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -352,21 +359,23 @@
       "资助",
       "倡导",
       "机制",
-      "过敏"
+      "过敏",
+      "高层",
+      "强盗"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8798076923076923,
-    "challengeShare": 0.12980769230769232,
+    "knownCoverage": 0.8812785388127854,
+    "challengeShare": 0.1278538812785388,
     "coverageByLevel": {
-      "1": 0.6033653846153846,
-      "2": 0.7115384615384616,
-      "3": 0.7716346153846154,
-      "4": 0.8245192307692307,
-      "5": 0.8798076923076923,
-      "6": 0.9278846153846154,
-      "7": 0.9735576923076923
+      "1": 0.6050228310502284,
+      "2": 0.7123287671232876,
+      "3": 0.773972602739726,
+      "4": 0.8264840182648402,
+      "5": 0.8812785388127854,
+      "6": 0.9315068493150684,
+      "7": 0.9748858447488584
     },
     "aboveLevel": [
       "表白",
@@ -383,8 +392,10 @@
       "光顾",
       "名额",
       "情绪",
+      "强盗",
       "剧情",
       "谱",
+      "高层",
       "闭",
       "捡",
       "心思",
@@ -404,6 +415,6 @@
       "棋",
       "不见"
     ],
-    "gradedAt": "2026-12-10T15:32:45.139Z"
+    "gradedAt": "2026-12-11T13:59:27.411Z"
   }
 }

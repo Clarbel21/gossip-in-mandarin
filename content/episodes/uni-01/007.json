@@ -38,8 +38,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我讲道理啊，就事论事：他一个月不回消息，作业也没交，我发消息发到绝望了。",
-      "en": "Hold on. Let me be fair and stick to the facts: he hasn't replied for a month, hasn't submitted his part. I texted him until I basically gave up hope.",
+      "text": "先别急，我讲道理啊，就事论事：他一个月不回消息，作业也没交，我发消息发到绝望了，次数多得我自己都不好意思说。",
+      "en": "Hold on. Let me be fair and stick to the facts: he hasn't replied for a month, hasn't submitted his part. I texted until I basically gave up hope — so many times I'm embarrassed to even say.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -79,8 +79,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "不会吧！大刘？",
-      "en": "No way! Dalin?",
+      "text": "不会吧！大刘？我还以为他躲月球上去了，一点儿动静都没有。",
+      "en": "No way! Dalin? I thought he'd gone into hiding on the moon — not a peep out of him.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -231,6 +231,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "laowang",
+      "text": "哎对了，学校好像有个专门帮困难学生的基金，他会不会偷偷申请了？",
+      "en": "Oh right, doesn't the school have a fund specifically for students in need? Could he have secretly applied for it?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "……我先不说话，我盯着那条消息看了半天，总觉得哪儿不对。",
       "en": "...I'll stay quiet for now. I stared at that message forever — something feels off.",
@@ -266,6 +273,13 @@
       "en": "Okay okay, speculate all you want — tomorrow I'm going to Dalin and asking him face to face.",
       "tone": "deadpan",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "那要帮他，咱仨得先私下结成联盟，商量好了再行动，别又把事儿搞砸了。",
+      "en": "If we're gonna help him, the three of us should form a secret alliance first, plan it out before we act — don't mess it up again.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -397,7 +411,11 @@
       "启发",
       "停留",
       "学会",
-      "补助"
+      "补助",
+      "月球",
+      "基金",
+      "联盟",
+      "次数"
     ],
     "grammar": [
       "g5-ping",
@@ -405,23 +423,25 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9141856392294221,
-    "challengeShare": 0.0944055944055944,
+    "knownCoverage": 0.9105180533751962,
+    "challengeShare": 0.09717868338557993,
     "coverageByLevel": {
-      "1": 0.5814360770577933,
-      "2": 0.7390542907180385,
-      "3": 0.8108581436077058,
-      "4": 0.8423817863397548,
-      "5": 0.9141856392294221,
-      "6": 0.9544658493870403,
-      "7": 0.9807355516637478
+      "1": 0.5792778649921507,
+      "2": 0.7378335949764521,
+      "3": 0.8069073783359497,
+      "4": 0.8383045525902669,
+      "5": 0.9105180533751962,
+      "6": 0.9497645211930926,
+      "7": 0.9795918367346939
     },
     "aboveLevel": [
+      "次数",
       "啦",
       "出事",
       "之类",
       "路过",
       "便利店",
+      "动静",
       "穿着",
       "服",
       "恨不得",
@@ -445,13 +465,17 @@
       "勤工俭学",
       "补助",
       "评",
+      "哎",
       "盯",
       "评选",
       "学会",
       "悬",
       "当面",
+      "私下",
+      "联盟",
+      "砸",
       "聊"
     ],
-    "gradedAt": "2026-12-11T13:14:50.470Z"
+    "gradedAt": "2026-12-11T13:56:43.444Z"
   }
 }

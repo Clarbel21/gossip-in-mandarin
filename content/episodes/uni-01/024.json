@@ -52,8 +52,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "行，那我从头背：主席您好，我是王……我叫啥来着？我去，我紧张得名字都忘了。",
-      "en": "OK, from the top: Hello President, I'm Wang... what's my name again? God, I'm so nervous I forgot my own name.",
+      "text": "行，那我从头背：主席您好，久仰您光辉的形象……我叫啥来着？我去，我紧张得名字都忘了。",
+      "en": "OK, from the top: Hello President, I've long admired your glorious image... what's my name again? God, I'm so nervous I forgot my own name.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -69,8 +69,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "阿凯，讲道理啊，人家主席找他能有啥好事？我觉得吧，十有八九是奖学金那事儿。听说这学期申请的人特别多。",
-      "en": "Akai, be reasonable, what good could it be if the president is looking for him? I'd bet it's the scholarship thing. I heard lots of people applied this term.",
+      "text": "阿凯，讲道理啊，人家主席找他能有啥好事？我觉得吧，十有八九是奖学金那事儿。听说这学期争夺奖学金的人特别多。",
+      "en": "Akai, be reasonable, what good could it be if the president is looking for him? I'd bet it's the scholarship thing. I heard tons of people are competing for it this term.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -89,13 +89,6 @@
       "speaker": "akai",
       "text": "也可能主席想让你帮忙查评选记录呢，走个后门，小事儿。",
       "en": "Or maybe he wants you to sneak him the evaluation records. A little backdoor thing, no big deal.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "akai",
-      "text": "那啥，万一主席也是替处长跑腿的呢？你这后门直通处长办公室，小事儿。",
-      "en": "Well, what if the president is just running errands for a department head? Your backdoor leads straight to the director's office. No big deal.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -122,8 +115,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "说真的，我一晚上都被紧张支配着，只顾着紧张了，连晚饭都没胃口吃。",
-      "en": "Honestly, nerves have taken over my whole evening — I've been so wrapped up in them I can't even eat dinner.",
+      "text": "说真的，我一晚上都被紧张支配着，只顾着紧张了，连晚饭都没胃口吃，就啃了半个馒头。",
+      "en": "Honestly, nerves have taken over my whole evening — I've been so wrapped up in them I couldn't face dinner, just choked down half a steamed bun.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -153,8 +146,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "那我更慌了，这跟我有啥关系啊？主席是不是把我当成眼线了？",
-      "en": "Now I'm even more panicked. What does that have to do with me? Is the president treating me as his informant?",
+      "text": "那我更慌了，这跟我有啥关系啊？主席是不是把我当成眼线了？我可不敢反抗啊。",
+      "en": "Now I'm even more panicked. What does that have to do with me? Is the president treating me as his informant? I wouldn't dare resist.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -194,8 +187,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我到二楼了。前方就是他，真在等，桌上……摆了两份烤鸭？还有一沓打印的表格。",
-      "en": "I'm on the second floor. He's right ahead, really waiting — and there are... two roast ducks on the table? Plus a thick stack of printed forms.",
+      "text": "我到二楼了。他真在等，桌上……摆了两份烤鸭？还有一沓打印的表格。",
+      "en": "I'm on the second floor. He's really waiting — and there are... two roast ducks on the table? Plus a thick stack of printed forms.",
       "tone": "surprised",
       "pauseAfterMs": 600
     },
@@ -370,25 +363,27 @@
       "警告",
       "阻碍",
       "增强",
-      "前方",
       "会见",
       "只顾",
-      "处长",
-      "抗议"
+      "抗议",
+      "反抗",
+      "光辉",
+      "争夺",
+      "馒头"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8950930626057529,
-    "challengeShare": 0.11844331641285956,
+    "knownCoverage": 0.891566265060241,
+    "challengeShare": 0.12220309810671257,
     "coverageByLevel": {
-      "1": 0.5668358714043993,
-      "2": 0.7072758037225042,
-      "3": 0.7918781725888325,
-      "4": 0.8510998307952623,
-      "5": 0.8950930626057529,
-      "6": 0.9306260575296108,
-      "7": 0.9644670050761421
+      "1": 0.5662650602409639,
+      "2": 0.7056798623063684,
+      "3": 0.7917383820998278,
+      "4": 0.8450946643717728,
+      "5": 0.891566265060241,
+      "6": 0.9294320137693631,
+      "7": 0.9672977624784854
     },
     "aboveLevel": [
       "磨",
@@ -398,22 +393,27 @@
       "会见",
       "瞪",
       "从头",
+      "久仰",
+      "光辉",
       "火锅",
+      "争夺",
       "当着",
       "盯",
       "评选",
-      "处长",
       "核实",
       "趟",
       "预料",
       "说真的",
       "只顾",
       "胃口",
+      "啃",
+      "馒头",
       "摊",
       "主",
       "举报",
       "由此看来",
       "当成",
+      "反抗",
       "承诺",
       "高考",
       "冲刺",
@@ -424,11 +424,10 @@
       "家常",
       "端",
       "虚",
-      "前方",
       "嘛",
       "玩意儿",
       "开口"
     ],
-    "gradedAt": "2026-12-11T13:18:17.868Z"
+    "gradedAt": "2026-12-11T14:00:06.086Z"
   }
 }

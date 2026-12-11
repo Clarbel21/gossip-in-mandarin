@@ -41,8 +41,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "你昨晚几点睡的？睡眠不足，最容易脑补了。",
-      "en": "What time did you go to bed last night? Not enough sleep makes you imagine things.",
+      "text": "你昨晚几点睡的？睡眠不足，最容易脑补了，都开始发病了。",
+      "en": "What time did you go to bed last night? Not enough sleep makes you imagine things — you're basically having an episode.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -93,8 +93,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "“new事业部明日挂牌，负责人Zhou姐，a fresh starting point”——学到了吗？",
-      "en": "\"New division opens tomorrow, head is Zhou Jie, a fresh starting point\" — did you learn something?",
+      "text": "“new事业部明日挂牌，全面革新，负责人Zhou姐，a fresh starting point”——学到了吗？",
+      "en": "\"New division opens tomorrow, full innovation, head is Zhou Jie, a fresh starting point\" — did you learn something?",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -137,8 +137,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "你少来！把offer的事抖出来算犯规啊？那你说，早不宣布晚不宣布，偏偏挑团建这种场合？",
-      "en": "Oh come off it! Dragging the offer out counts as fouling, you know? Then tell me — why announce now of all times, at a team dinner of all places?",
+      "text": "你少来！那你说，早不宣布晚不宣布，偏偏挑团建这种场合？",
+      "en": "Oh come off it! Then tell me — why announce now of all times, at a team dinner of all places?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -216,8 +216,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "那我们部门怎么办？那阿杰怎么办？",
-      "en": "Then what about our department? What about Ajie?",
+      "text": "那我们部门怎么办？成孤儿了？那阿杰怎么办？",
+      "en": "Then what about our department? We just get orphaned? What about Ajie?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -233,8 +233,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "她跟你打太极呢，你别追问了。事后你自己再品。",
-      "en": "She's dodging you. Stop pressing. Figure it out yourself later.",
+      "text": "她跟你打太极呢，你别追问了。周姐说话自有一套原理，事后你自己再品。",
+      "en": "She's dodging you — stop pressing. Zhou Jie has her own logic to how she talks. Figure it out yourself later.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -394,11 +394,14 @@
       "睡眠",
       "大熊猫",
       "餐饮",
-      "犯规",
       "笑脸",
       "厕所",
       "创办",
-      "急切"
+      "急切",
+      "原理",
+      "孤儿",
+      "发病",
+      "革新"
     ],
     "grammar": [
       "g6-zao-bu-wan-bu",
@@ -406,16 +409,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.931237721021611,
-    "challengeShare": 0.13307240704500978,
+    "knownCoverage": 0.9341085271317829,
+    "challengeShare": 0.13320463320463322,
     "coverageByLevel": {
-      "1": 0.5913555992141454,
-      "2": 0.7053045186640472,
-      "3": 0.7996070726915521,
-      "4": 0.8408644400785854,
-      "5": 0.8958742632612967,
-      "6": 0.931237721021611,
-      "7": 0.9764243614931237
+      "1": 0.5891472868217055,
+      "2": 0.7015503875968992,
+      "3": 0.7965116279069767,
+      "4": 0.8391472868217055,
+      "5": 0.8953488372093024,
+      "6": 0.9341085271317829,
+      "7": 0.9767441860465116
     },
     "aboveLevel": [
       "裁员",
@@ -440,6 +443,6 @@
       "路子",
       "挂号"
     ],
-    "gradedAt": "2026-12-11T13:20:17.635Z"
+    "gradedAt": "2026-12-11T14:02:26.584Z"
   }
 }

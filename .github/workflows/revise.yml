@@ -25,7 +25,7 @@ on:
       pass:
         description: Pass name (progress log data/revisions/<pass>.json; a new name revisits every episode)
         type: choice
-        options: [weave, hsk6]
+        options: [weave, hsk6, hsk6b]
         default: weave
       model:
         description: Model override (blank = the LLM_MODEL secret, or glm-5.3-flash)

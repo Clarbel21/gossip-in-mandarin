@@ -38,8 +38,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "半夜十一点发完就删？谁信啊。说不定就是手滑。",
-      "en": "Posting at 11pm then deleting? Who'd believe that. Maybe her finger just slipped.",
+      "text": "半夜十一点发完就删？谁信啊。说不定就是手滑。再说公司群里那句话，谁允许她提前透风了？",
+      "en": "Posting at 11pm then deleting? Who'd believe that. Maybe her finger just slipped. Besides, that kind of message in the company group — who allowed her to leak it early?",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -79,8 +79,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "不像裁员。Kevin出来的时候说了句 value alignment，我猜是合并会谈。",
-      "en": "Doesn't look like layoffs. Kevin said \"value alignment\" on the way out — my guess is merger talks.",
+      "text": "不像裁员。Kevin出来的时候说了句 value alignment，说白了就是价值观认同，我猜是合并会谈。",
+      "en": "Doesn't look like layoffs. Kevin said \"value alignment\" on the way out — basically, shared values. My guess is merger talks.",
       "tone": "twist",
       "pauseAfterMs": 500
     },
@@ -208,6 +208,13 @@
       "en": "Fine fine, then this info dies with me... huh? My phone's buzzing.",
       "tone": "excited",
       "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，别自己吓自己，别在心里留下阴影。",
+      "en": "Listen to me — don't scare yourselves, and don't let this leave a shadow in your mind.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -346,7 +353,10 @@
       "共计",
       "劳动",
       "向上",
-      "卫星"
+      "卫星",
+      "认同",
+      "阴影",
+      "允许"
     ],
     "grammar": [
       "g5-you3",
@@ -354,24 +364,29 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9191489361702128,
-    "challengeShare": 0.09148936170212765,
+    "knownCoverage": 0.9121756487025948,
+    "challengeShare": 0.10179640718562874,
     "coverageByLevel": {
-      "1": 0.5808510638297872,
-      "2": 0.7297872340425532,
-      "3": 0.8106382978723404,
-      "4": 0.8446808510638298,
-      "5": 0.9191489361702128,
-      "6": 0.9340425531914893,
-      "7": 0.9744680851063829
+      "1": 0.5708582834331337,
+      "2": 0.7245508982035929,
+      "3": 0.8063872255489022,
+      "4": 0.8403193612774451,
+      "5": 0.9121756487025948,
+      "6": 0.9341317365269461,
+      "7": 0.9760479041916168
     },
     "aboveLevel": [
       "删",
+      "再说",
+      "允许",
       "烧烤",
       "安抚",
       "落地",
       "路过",
       "裁员",
+      "说白了",
+      "价值观",
+      "认同",
       "捡",
       "揉",
       "团队",
@@ -386,8 +401,9 @@
       "料",
       "开口",
       "惊",
-      "押"
+      "押",
+      "阴影"
     ],
-    "gradedAt": "2026-12-10T15:47:21.063Z"
+    "gradedAt": "2026-12-11T14:04:01.723Z"
   }
 }

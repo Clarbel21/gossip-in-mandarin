@@ -48,8 +48,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "三块怎么了？我们可是消费者！食堂仗着没对手，也没同行跟它抢，才有资本趁开学集体涨价！",
-      "en": "So what if it's three yuan? We're consumers! The canteen has no competition and no rivals in the same trade, so it can afford to raise prices across the board at the start of term!",
+      "text": "三块怎么了？我们可是消费者！食堂仗着没对手，才有资本趁开学集体涨价！这就是压迫！",
+      "en": "So what if it's three yuan? We're consumers! The canteen has no competition, so it can afford to raise prices across the board at the start of term! This is oppression!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -65,8 +65,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "二，生活费本来就不宽裕，对学生来说真吃不消。说到底，这就是变相收钱，太没道德了。",
-      "en": "Two: our budgets are already tight. For students it's really hard to bear. At the end of the day, it's sneaky extra charges — just plain unethical.",
+      "text": "二，生活费本来就不宽裕，对学生来说真吃不消。说到底，这就是食堂策划好的变相收钱，太不道德了。",
+      "en": "Two: our living allowance is tight already, students really cannot handle it. In the end this is a scheme the canteen planned out — charging us more in disguise. So unethical.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "问了。老师还严厉地补了一句，说上级让各校食堂自己应对、自己想办法，减轻人工成本，他们就砍了打饭窗口。",
-      "en": "I asked. The teacher even sternly added that higher-ups told each school to deal with it and figure it out themselves, cut labor costs, so they removed the serving windows.",
+      "text": "问了。老师还严厉地补了一句，说上级让各校食堂自己想办法，借鉴别家、减轻人工成本，他们就砍了打饭窗口。",
+      "en": "I asked. The teacher even sternly added that higher-ups told each school to figure it out themselves, drawing on other schools to cut labor costs, so they removed the serving windows.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -127,15 +127,22 @@
     },
     {
       "speaker": "laowang",
-      "text": "可我算来算去，怎么都省不出三块的成本啊，账目特模糊。",
-      "en": "But no matter how I calculate, I can't find three yuan of saved cost — the numbers are super vague.",
+      "text": "我去，合着咱们天天都在遭到食堂的暗算啊？",
+      "en": "Whoa, so we've been getting schemed against by the canteen every single day?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "可我算来算去，怎么都省不出三块的成本啊，该不会食堂后面有股东分钱吧？账目特模糊。",
+      "en": "But no matter how I calculate, I can't find three yuan of saved cost — could there be shareholders taking a cut behind the scenes? The numbers are super vague.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
-      "text": "关键是没人给我们看账本啊。要不这样，咱们班投票，集体点外卖一周试试？",
-      "en": "The key is nobody shows us the books. How about this: our class votes, and we order delivery together for a week as a test?",
+      "text": "关键是没人给我们看账本啊。学校要是能强化一下监督就好了。要不这样，咱们班投票，集体点外卖一周试试？",
+      "en": "The key is nobody shows us the books — if only the school would tighten up oversight. How about this: our class votes, and we order delivery together for a week as a test?",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
@@ -182,8 +189,8 @@
     },
     {
       "speaker": "akai",
-      "text": "你还别说，外卖是真省事，我上周连着点了五天，没排过一次队，大热天也不用站户外。",
-      "en": "I have to admit though, delivery really is convenient — I ordered five days straight last week, never queued once, and didn't have to stand outside in the heat.",
+      "text": "你还别说，外卖是真省事，我上周连着点了五天，没排过一次队，大热天也不用在户外排着。",
+      "en": "Honestly, takeaway is so easy. I ordered five days in a row last week and never queued once, no standing outside in the heat.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -362,9 +369,13 @@
       "拥有",
       "严厉",
       "道德",
-      "同行",
       "户外",
-      "应对"
+      "策划",
+      "强化",
+      "股东",
+      "压迫",
+      "遭到",
+      "借鉴"
     ],
     "grammar": [
       "g5-de-liao",
@@ -372,31 +383,36 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9046563192904656,
-    "challengeShare": 0.09534368070953436,
+    "knownCoverage": 0.9020408163265307,
+    "challengeShare": 0.10204081632653061,
     "coverageByLevel": {
-      "1": 0.6097560975609756,
-      "2": 0.7583148558758315,
-      "3": 0.8159645232815964,
-      "4": 0.8470066518847007,
-      "5": 0.9046563192904656,
-      "6": 0.9490022172949002,
-      "7": 0.975609756097561
+      "1": 0.610204081632653,
+      "2": 0.753061224489796,
+      "3": 0.8142857142857143,
+      "4": 0.8510204081632653,
+      "5": 0.9020408163265307,
+      "6": 0.9530612244897959,
+      "7": 0.9775510204081632
     },
     "aboveLevel": [
       "至于",
-      "同行",
       "趁",
+      "压迫",
       "开销",
       "生活费",
       "消",
+      "策划",
       "懒得",
       "扯",
-      "应对",
+      "借鉴",
       "砍",
       "窗口",
+      "遭到",
+      "股东",
       "账",
       "特",
+      "强化",
+      "监督",
       "要不",
       "投票",
       "服",
@@ -408,6 +424,6 @@
       "嘛",
       "灵魂"
     ],
-    "gradedAt": "2026-12-11T13:14:27.742Z"
+    "gradedAt": "2026-12-11T13:56:17.121Z"
   }
 }

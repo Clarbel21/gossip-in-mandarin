@@ -38,8 +38,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "一千二？你们可小点声，别把我这有心脏病的老心脏给吓出毛病来。",
-      "en": "Twelve hundred? You'd better keep it down—don't scare my poor heart into giving me actual heart disease.",
+      "text": "一千二啊！我看完差点没吓出心脏病来。",
+      "en": "Twelve hundred! I nearly had a heart attack when I saw it.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -76,8 +76,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "还有呢！那哥们儿穿个西装在家拍形象照，还想当影星赚钱呢，补光灯一开就是俩小时，还反过来问咱屋里怎么这么暗？",
-      "en": "And that's not all! That guy puts on a suit and shoots profile photos at home—dreaming of becoming a film star and making money—ring light on for two hours, and then he turns around and asks why our place is so dim?",
+      "text": "还有呢！那哥们儿穿个西装在家拍形象照，真把自己当影星了，补光灯一开就是俩小时，还反过来问咱屋里怎么这么暗？",
+      "en": "And that is not all! That guy puts on a suit and shoots headshots at home like he is a film star. The ring light stays on for two hours, and then he asks why our rooms are so dark?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -107,8 +107,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "不过嘛，倒是有人天天开空调还盖着羽绒服睡，居然一点都不心疼电。",
-      "en": "Though, funny enough, someone sleeps in a down jacket with the AC blasting and doesn't feel bad about the electricity at all.",
+      "text": "不过嘛，倒是有人天天开空调开得屋里跟南极似的，还盖着羽绒服睡，居然一点都不心疼电。",
+      "en": "Though, funny enough, someone keeps the AC blasting so cold the room's like the South Pole, and sleeps in a down jacket—doesn't feel bad about the electricity at all.",
       "tone": "teasing",
       "pauseAfterMs": 600
     },
@@ -135,6 +135,13 @@
       "targets": [
         "expr:shuo-bu-zhun"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "行，你这方案我第一个采纳，算！",
+      "en": "Deal—yours is the first plan I'll adopt. Do it!",
+      "tone": "excited",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
@@ -189,8 +196,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我说句不好听的啊……阿豪不是租客，说不准人家觉得自己是家属，不归这个账管。",
-      "en": "To put it bluntly... A-hao isn't a tenant. Maybe in his mind he's family, and this account doesn't apply to him.",
+      "text": "我说句不好听的啊……阿豪不是租客，说不准人家觉得自己是亲属，不归这个账管。",
+      "en": "To put it bluntly... A-hao isn't a tenant. Maybe in his mind he's kin, and this account doesn't apply to him.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -200,8 +207,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "家属？家属用水用电都不花钱啊？",
-      "en": "Family? Since when does family get free water and electricity?",
+      "text": "亲属？亲属用水用电都不花钱啊？",
+      "en": "Kin? Since when does kin get free water and electricity?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -214,8 +221,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "哎？你怎么突然门儿这么清了？刚才不是还随口一说嘛？",
-      "en": "Hey? How come you're suddenly so crystal clear about your accounts? Weren't you 'just saying' a minute ago?",
+      "text": "哎？你怎么突然门儿这么清了？怎么，装修了客厅就想当我们恩人啦？刚才不是还随口一说嘛？",
+      "en": "Hey? How come you're suddenly so crystal clear about your accounts? What, fix up the living room and now you're our benefactor? Weren't you 'just saying' a minute ago?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -380,8 +387,11 @@
       "心脏病",
       "影星",
       "薪水",
-      "赚钱",
-      "好容易"
+      "好容易",
+      "南极",
+      "采纳",
+      "亲属",
+      "恩人"
     ],
     "grammar": [
       "g5-dao",
@@ -389,28 +399,26 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8794063079777366,
-    "challengeShare": 0.12244897959183673,
+    "knownCoverage": 0.8781362007168458,
+    "challengeShare": 0.12365591397849462,
     "coverageByLevel": {
-      "1": 0.5788497217068646,
-      "2": 0.7142857142857143,
-      "3": 0.7940630797773655,
-      "4": 0.8311688311688312,
-      "5": 0.8794063079777366,
-      "6": 0.9239332096474954,
-      "7": 0.9795918367346939
+      "1": 0.5752688172043011,
+      "2": 0.7168458781362007,
+      "3": 0.7885304659498208,
+      "4": 0.8297491039426523,
+      "5": 0.8781362007168458,
+      "6": 0.9283154121863799,
+      "7": 0.9802867383512545
     },
     "aboveLevel": [
       "发电",
       "截",
-      "心脏",
-      "出毛病",
+      "心脏病",
       "薪水",
       "家用",
       "差异",
       "水壶",
       "影星",
-      "赚钱",
       "反过来",
       "哎呀",
       "嘛",
@@ -420,6 +428,7 @@
       "哎",
       "要不",
       "功率",
+      "采纳",
       "高手",
       "露",
       "一手",
@@ -436,13 +445,16 @@
       "糊涂",
       "账",
       "吊",
+      "亲属",
       "掏钱",
       "清",
+      "恩人",
+      "啦",
       "算了",
       "说到底",
       "一度",
       "换成"
     ],
-    "gradedAt": "2026-12-11T13:09:28.514Z"
+    "gradedAt": "2026-12-11T13:50:59.223Z"
   }
 }

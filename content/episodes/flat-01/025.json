@@ -106,8 +106,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我干销售这么多年，看房的买家遍地都是，可没见过长得这么像的姐妹。",
-      "en": "I've been in sales forever — buyers are everywhere, but I've never seen sisters who look this much alike.",
+      "text": "看房的人遍地都是，可我真没见过长得这么像的姐妹。",
+      "en": "There are viewers everywhere, but I have never seen sisters who look this alike.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -127,13 +127,6 @@
       "targets": [
         "expr:da-da-lie-lie"
       ]
-    },
-    {
-      "speaker": "xiaozhou",
-      "text": "那个……她还真追问了半天这桌子的品牌，我都答不上来。",
-      "en": "Um… she really did keep asking about the table's brand, and I couldn't even answer.",
-      "tone": "curious",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
@@ -396,22 +389,21 @@
       "目光",
       "愉快",
       "遍地",
-      "品牌",
       "一贯"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.887378640776699,
-    "challengeShare": 0.11262135922330097,
+    "knownCoverage": 0.8866396761133604,
+    "challengeShare": 0.11336032388663968,
     "coverageByLevel": {
-      "1": 0.6038834951456311,
-      "2": 0.7165048543689321,
-      "3": 0.7747572815533981,
-      "4": 0.8213592233009709,
-      "5": 0.887378640776699,
-      "6": 0.9320388349514563,
-      "7": 0.970873786407767
+      "1": 0.6012145748987854,
+      "2": 0.7165991902834008,
+      "3": 0.7753036437246964,
+      "4": 0.819838056680162,
+      "5": 0.8866396761133604,
+      "6": 0.9311740890688259,
+      "7": 0.9696356275303644
     },
     "aboveLevel": [
       "磨",
@@ -430,8 +422,6 @@
       "双胞胎",
       "遍地",
       "夸",
-      "追问",
-      "品牌",
       "炒",
       "混",
       "股",
@@ -449,6 +439,6 @@
       "算了",
       "换成"
     ],
-    "gradedAt": "2026-12-11T13:13:33.315Z"
+    "gradedAt": "2026-12-11T13:46:27.851Z"
   }
 }

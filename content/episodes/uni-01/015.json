@@ -80,8 +80,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "这么讲吧，他不是老板的客人，更像在给谁办事。",
-      "en": "Put it this way — he wasn't the boss's guest; he was more like doing a job for someone.",
+      "text": "这么讲吧，他不是老板的客人，更像在替一个特定的人办事。",
+      "en": "Put it this way — he wasn't the boss's guest; he was more like doing a job for some particular person.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -122,6 +122,13 @@
       "en": "She looked like Xiaoyu to me. And here's more: the president took Xiaoyu out for a meal last week too.",
       "tone": "twist",
       "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "诶……你们说今天食堂中午是不是有薯条来着？",
+      "en": "Hey... so does the cafeteria have french fries today or what?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -241,8 +248,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我的手机——阿凯你的！你手机震了，快看，是不是消息？",
-      "en": "My phone— Akai, yours! Your phone's buzzing, quick, is it a message?",
+      "text": "我的手机——阿凯你的！你手机震了，是消息还是通话？快看快看！",
+      "en": "My phone— Akai, yours! Your phone's buzzing — a message or a call? Quick, look!",
       "tone": "surprised",
       "pauseAfterMs": 600
     },
@@ -255,8 +262,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "不会吧，我们仨前天刚看完照片，她怎么会先知道？！",
-      "en": "No way — we only just saw the photo, how does she already know?!",
+      "text": "不会吧，我们仨前天刚看完照片，她消息接收得比咱们还快？！",
+      "en": "No way — we only just saw the photo, and she got the news faster than any of us?!",
       "tone": "surprised",
       "pauseAfterMs": 600
     },
@@ -374,7 +381,11 @@
       "服从",
       "不怎么样",
       "对抗",
-      "看得起"
+      "看得起",
+      "特定",
+      "通话",
+      "接收",
+      "薯条"
     ],
     "grammar": [
       "g5-wei-de-shi",
@@ -382,16 +393,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.88909426987061,
-    "challengeShare": 0.11275415896487985,
+    "knownCoverage": 0.8863232682060391,
+    "challengeShare": 0.11545293072824156,
     "coverageByLevel": {
-      "1": 0.5933456561922366,
-      "2": 0.7301293900184843,
-      "3": 0.8133086876155268,
-      "4": 0.8576709796672828,
-      "5": 0.88909426987061,
-      "6": 0.922365988909427,
-      "7": 0.9611829944547134
+      "1": 0.5914742451154529,
+      "2": 0.7264653641207816,
+      "3": 0.8081705150976909,
+      "4": 0.8543516873889876,
+      "5": 0.8863232682060391,
+      "6": 0.9236234458259325,
+      "7": 0.9609236234458259
     },
     "aboveLevel": [
       "炸",
@@ -409,6 +420,7 @@
       "看得起",
       "样",
       "料",
+      "薯条",
       "惊",
       "牵",
       "瞎",
@@ -427,9 +439,11 @@
       "对抗",
       "赌",
       "震",
+      "通话",
+      "接收",
       "哎",
       "不知"
     ],
-    "gradedAt": "2026-12-11T13:16:22.544Z"
+    "gradedAt": "2026-12-11T13:58:13.760Z"
   }
 }

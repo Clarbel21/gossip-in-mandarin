@@ -77,8 +77,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "不会吧……所以我们仨天天在随时有人要来看房的家里面睡？一个钟头都消停不了？",
-      "en": "No way... so the three of us have been sleeping in a place where people could show up to view it any day? We can't get a single hour of peace?",
+      "text": "不会吧……所以我们仨天天在随时有人要来看房的家里面睡？一个钟头都消停不了？看个房都不用征求我们许可了？",
+      "en": "No way... so the three of us have been sleeping in a place where people could show up to view it any day? Not a single hour of peace? Now they don't even need our permission to bring people around?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -91,8 +91,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "你们也别太凶嘛。人家瞒着我们，也可能是用心良苦，怕我们知道了心里有压力……这也是给我们面子嘛。",
-      "en": "Don't be too harsh, guys. Maybe he kept it from us with good intentions, worried it'd stress us out... it was sort of to save our face.",
+      "text": "你们也别太凶嘛。人家瞒着我们，也可能是用心良苦，适当瞒一瞒，怕我们知道了心里有压力……这也是给我们面子嘛。",
+      "en": "Don't be too harsh, guys. Maybe he kept it from us with good intentions — hiding it just a bit, worried it'd stress us out... it was sort of to save our face.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "你看，小周都懂他。林姐那种大客户，他跟个助手似的天天陪人家看房，他敢说个不字吗？",
-      "en": "See, even Xiao-zhou gets him. A big client like Sister Lin — he trails along like her assistant to every viewing. Dare he say no?",
+      "text": "你看，小周都懂他。林姐那种大客户，他把自己定位成人家助手似的，天天陪看房，他敢说个不字吗？",
+      "en": "See, even Xiao-zhou gets him. A big client like Sister Lin — he's positioned himself as her assistant, trailing along to every viewing. Dare he say no?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -135,8 +135,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "行行行，你们替他说话。那咱聊点实际的：房子真卖了，咱们是续租还是搬走？我的流动资金都得重新盘算了，回头也得适当地讨价还价。",
-      "en": "Fine, fine, you defend him. Let's talk practical stuff: if the place sells, do we renew or move out? I'll have to redo my whole cash-flow plan, and we should haggle a bit when the time comes.",
+      "text": "活跃？人家那是活跃给客户看的！对咱们可从来没这么客气过。",
+      "en": "Lively? He's lively for the clients' benefit! He's never been half that nice to us.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "行行行，你们替他说话。那咱聊点实际的：房子真卖了，咱们是续租还是搬走？我的流动资金都得重新盘算了，回头还得跟人家讨价还价。",
+      "en": "Fine, fine, take his side. Let us talk about something real: if the flat is sold, do we renew or move out? I will have to rethink my spare cash, and we will have to haggle with them.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -325,9 +332,7 @@
   "createdAt": "2026-12-08T06:11:11.086Z",
   "focus": {
     "words": [
-      "经费",
       "模式",
-      "信念",
       "忍受",
       "车主",
       "差距",
@@ -341,21 +346,24 @@
       "上当",
       "晓得",
       "钟头",
+      "许可",
+      "定位",
+      "活跃",
       "适当"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9050736497545008,
-    "challengeShare": 0.10130718954248366,
+    "knownCoverage": 0.9004665629860031,
+    "challengeShare": 0.10559006211180125,
     "coverageByLevel": {
-      "1": 0.6219312602291326,
-      "2": 0.7414075286415712,
-      "3": 0.8150572831423896,
-      "4": 0.8608837970540099,
-      "5": 0.9050736497545008,
-      "6": 0.9296235679214403,
-      "7": 0.967266775777414
+      "1": 0.6127527216174183,
+      "2": 0.7309486780715396,
+      "3": 0.8040435458786936,
+      "4": 0.8522550544323484,
+      "5": 0.9004665629860031,
+      "6": 0.9284603421461898,
+      "7": 0.9673405909797823
     },
     "aboveLevel": [
       "嘛",
@@ -374,20 +382,22 @@
       "瞒",
       "用心",
       "良",
+      "适当",
       "卧",
       "叮嘱",
       "开口",
+      "定位",
       "呵",
+      "活跃",
       "聊",
       "续",
       "盘算",
-      "适当",
       "讨价还价",
       "拐弯",
       "抹",
       "小气",
       "溜"
     ],
-    "gradedAt": "2026-12-11T13:12:32.143Z"
+    "gradedAt": "2026-12-11T13:54:35.530Z"
   }
 }

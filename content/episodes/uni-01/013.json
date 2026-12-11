@@ -54,6 +54,13 @@
       "pauseAfterMs": 200
     },
     {
+      "speaker": "akai",
+      "text": "那啥，说不定人家是去给小孩补习了，赚点外快而已，无所谓啦。",
+      "en": "I mean, maybe he's just tutoring some kid for extra cash. Whatever.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "我觉得吧，他这举动挺反常的。一个连小组消息都不回的人，哪来的时间天天跑单？",
       "en": "The way I see it, this is pretty odd. Someone who never replies to group messages suddenly has time to do deliveries every day?",
@@ -195,8 +202,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "他写：'照片是你们拍的吧。周六中午，食堂二楼，我请你们吃饭，有件事想跟你们说。'",
-      "en": "He wrote: 'You guys took that photo, right? Saturday noon, second floor of the cafeteria, my treat. There's something I want to tell you.'",
+      "text": "他写：'照片是你们拍的吧。周六中午，地点都指定好了，食堂二楼，我请你们吃饭，有件事想跟你们说。'",
+      "en": "He wrote: 'You guys took that photo, right? Saturday noon — he's even specified the place, second floor of the cafeteria. My treat. There's something I want to tell you.'",
       "tone": "twist",
       "pauseAfterMs": 700
     },
@@ -334,7 +341,9 @@
       "北极",
       "举动",
       "提倡",
-      "损害"
+      "损害",
+      "补习",
+      "指定"
     ],
     "grammar": [
       "g5-zai-kanlai",
@@ -342,16 +351,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8977035490605428,
-    "challengeShare": 0.10855949895615867,
+    "knownCoverage": 0.8884462151394422,
+    "challengeShare": 0.11752988047808766,
     "coverageByLevel": {
-      "1": 0.6075156576200418,
-      "2": 0.7515657620041754,
-      "3": 0.824634655532359,
-      "4": 0.860125260960334,
-      "5": 0.8977035490605428,
-      "6": 0.9331941544885177,
-      "7": 0.9832985386221295
+      "1": 0.6055776892430279,
+      "2": 0.7430278884462151,
+      "3": 0.8127490039840638,
+      "4": 0.852589641434263,
+      "5": 0.8884462151394422,
+      "6": 0.9302788844621513,
+      "7": 0.9800796812749004
     },
     "aboveLevel": [
       "路过",
@@ -362,6 +371,9 @@
       "嘛",
       "赚",
       "零花钱",
+      "补习",
+      "而已",
+      "啦",
       "反常",
       "招牌",
       "兼职",
@@ -387,11 +399,12 @@
       "澄清",
       "踩",
       "窝",
+      "指定",
       "当面",
       "嘿",
       "瞎",
       "议"
     ],
-    "gradedAt": "2026-12-10T15:47:21.138Z"
+    "gradedAt": "2026-12-11T13:57:49.782Z"
   }
 }
