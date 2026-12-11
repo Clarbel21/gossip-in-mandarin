@@ -38,8 +38,8 @@
     },
     {
       "speaker": "akai",
-      "text": "至于吗，就聊个天，搞得跟见省长似的。瓜子吃不吃？",
-      "en": "Seriously? It's just a chat, you act like you're meeting the governor. Want sunflower seeds?",
+      "text": "至于吗，就聊个天，搞得跟见省长似的。瓜子吃不吃？我妈特意买的，精品。",
+      "en": "Seriously? It's just a chat, you act like you're meeting the governor. Want sunflower seeds? My mom bought them specially — premium stuff.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，反正天塌下来有你班长顶着，我先嗑会儿瓜子。",
-      "en": "Whatever, if the sky falls the class president will hold it up. I'll crack seeds for now.",
+      "text": "无所谓啦，反正真出了事儿，班长负责防守，我负责进攻，我先嗑会儿瓜子。",
+      "en": "Whatever — if something actually happens, the class president plays defense and I play offense. I'll crack seeds for now.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -124,8 +124,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，除公示以外都'按流程'，那这流程还剩多少？形式走给谁看呢。",
-      "en": "Honestly — everything 'followed procedure' except the announcement? How much procedure is even left? Who's the formality for, then?",
+      "text": "讲道理啊，除公示以外都'按流程'，那这流程还剩多少？形式走给谁看呢。再说这要是科研专项的名额，更得公示。",
+      "en": "Honestly — everything 'followed procedure' except the announcement? How much procedure is even left? Who's the formality for, then? And if it's a research-specific slot, it needs public announcement all the more.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -231,8 +231,8 @@
     },
     {
       "speaker": "akai",
-      "text": "这主席也太不靠谱了，把人名字塞进去还让别人闭嘴，笑死。",
-      "en": "This president is so unreliable — slipping a name onto the list and telling everyone to shut up. Hilarious.",
+      "text": "咱这位'领袖'也太不靠谱了，把人名字塞进去还让别人闭嘴，笑死。",
+      "en": "Our great 'leader' is so unreliable — slipping a name onto the list and telling everyone to shut up. Hilarious.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -373,7 +373,11 @@
       "城区",
       "考古",
       "要好",
-      "慢车"
+      "慢车",
+      "领袖",
+      "科研",
+      "精品",
+      "防守"
     ],
     "grammar": [
       "g6-chu",
@@ -381,20 +385,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9309701492537313,
-    "challengeShare": 0.13382899628252787,
+    "knownCoverage": 0.9301075268817204,
+    "challengeShare": 0.14642857142857144,
     "coverageByLevel": {
-      "1": 0.585820895522388,
-      "2": 0.7313432835820896,
-      "3": 0.8115671641791045,
-      "4": 0.8507462686567164,
-      "5": 0.8805970149253731,
-      "6": 0.9309701492537313,
-      "7": 0.9720149253731343
+      "1": 0.5752688172043011,
+      "2": 0.7222222222222222,
+      "3": 0.8028673835125448,
+      "4": 0.8387096774193549,
+      "5": 0.8673835125448028,
+      "6": 0.9301075268817204,
+      "7": 0.9695340501792115
     },
     "aboveLevel": [
       "瓜子",
-      "塌",
       "正经",
       "大局",
       "实话",
@@ -409,6 +412,6 @@
       "不知",
       "捅"
     ],
-    "gradedAt": "2026-12-11T13:46:27.988Z"
+    "gradedAt": "2026-12-11T14:00:17.296Z"
   }
 }
