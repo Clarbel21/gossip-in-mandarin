@@ -93,8 +93,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "……行行行，我还嘴硬什么呀。不瞒你说，老家的一个集团想让我回去带团队。",
-      "en": "…Fine, fine, no point keeping up the act. I'll be honest with you: a group company back home wants me to come back and lead a team.",
+      "text": "……行行行，我还嘴硬什么呀。不瞒你说，老家的一个集团想让我回去带团队，职位比现在提升不少。",
+      "en": "…Fine, fine, no point keeping up the act. I'll be honest with you: a group company back home wants me to come back and lead a team — a real step up from my current position.",
       "tone": "confiding",
       "pauseAfterMs": 600,
       "targets": [
@@ -111,8 +111,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "一个多月了。刚开始就是随便聊聊，长话短说，待遇不差，工作以销售为主，还能陪爸妈。",
-      "en": "Over a month. At first we were just chatting. Long story short: decent pay, mostly sales work, and I can be with my parents.",
+      "text": "一个多月了。刚开始就是随便聊聊，最近在跟他们协商待遇。长话短说，待遇不差，工作以销售为主，还能陪爸妈。",
+      "en": "Over a month. At first we were just chatting; lately we've been negotiating the pay and benefits. Long story short: decent pay, mostly sales work, and I can be with my parents.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "没别的意思哈，我就是觉得……你走了，这屋子会安静很多。",
-      "en": "No offense, but… if you left, this apartment would be a lot quieter.",
+      "text": "没别的意思哈，我就是觉得……你走了，这屋子缺的不仅仅是一个吵闹的人。",
+      "en": "No offense, but… if you left, this apartment wouldn't just be losing its loudest resident.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -374,7 +374,10 @@
       "机器人",
       "牺牲",
       "特地",
-      "通讯"
+      "通讯",
+      "提升",
+      "协商",
+      "不仅仅"
     ],
     "grammar": [
       "g5-manner-adverbs",
@@ -382,16 +385,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8939096267190569,
-    "challengeShare": 0.10980392156862745,
+    "knownCoverage": 0.8916349809885932,
+    "challengeShare": 0.11195445920303605,
     "coverageByLevel": {
-      "1": 0.6444007858546169,
-      "2": 0.7426326129666012,
-      "3": 0.7897838899803536,
-      "4": 0.8290766208251473,
-      "5": 0.8939096267190569,
-      "6": 0.9508840864440079,
-      "7": 0.9882121807465619
+      "1": 0.6387832699619772,
+      "2": 0.7357414448669202,
+      "3": 0.785171102661597,
+      "4": 0.8269961977186312,
+      "5": 0.8916349809885932,
+      "6": 0.9524714828897338,
+      "7": 0.9885931558935361
     },
     "aboveLevel": [
       "办公",
@@ -407,8 +410,11 @@
       "哦",
       "通讯",
       "团队",
+      "提升",
       "哇",
+      "协商",
       "以",
+      "不仅仅",
       "嫌",
       "跟不上",
       "节奏",
@@ -429,6 +435,6 @@
       "算了",
       "摊"
     ],
-    "gradedAt": "2026-12-11T13:46:27.790Z"
+    "gradedAt": "2026-12-11T13:52:01.532Z"
   }
 }

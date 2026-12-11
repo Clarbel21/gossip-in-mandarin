@@ -59,8 +59,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "你们都在啊。上周中介带来看房的那个人，你们猜是谁？就是阿豪本人。",
-      "en": "You're both here. The person the agent brought to view the flat last week—guess who? Ahao himself.",
+      "text": "你们都在啊。上周中介带来看房的那个人，穿得规规矩矩，跟去求职面试似的，你们猜是谁？就是阿豪本人。",
+      "en": "You're both here. The person the agent brought to view the flat last week—dressed all proper, like he was at a job interview. Guess who? Ahao himself.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -189,8 +189,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "真是哭笑不得。他答应过的，全变成了空头支票，一句没兑现。",
-      "en": "I don't know whether to laugh or cry. Every promise he made turned out to be an empty check—not a single one kept.",
+      "text": "真是哭笑不得。我以前还真把他当王子呢，结果他答应过的，全变成了空头支票，一句没兑现。",
+      "en": "I don't know whether to laugh or cry. I actually thought he was my prince—turns out every promise he made was an empty check, not a single one kept.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -240,8 +240,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "……行，这顿面算我白煮。那你们说，咱们仨接下来到底搬还是不搬？",
-      "en": "...Fine, those noodles I cooked for nothing. So tell me—do we three move out next, or stay?",
+      "text": "……行，这顿面算我白煮。那你们说，咱们仨接下来到底搬还是不搬？这事儿得好好探讨探讨。",
+      "en": "...Fine, those noodles I cooked for nothing. So tell me—do we three move out next, or stay? This deserves a proper discussion.",
       "tone": "invite",
       "pauseAfterMs": 300
     }
@@ -353,7 +353,10 @@
       "偶像",
       "反响",
       "刚好",
-      "名义"
+      "名义",
+      "求职",
+      "王子",
+      "探讨"
     ],
     "grammar": [
       "g6-dong-a-xi-a",
@@ -361,20 +364,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9388794567062818,
-    "challengeShare": 0.12224108658743633,
+    "knownCoverage": 0.935064935064935,
+    "challengeShare": 0.12987012987012986,
     "coverageByLevel": {
-      "1": 0.5908319185059423,
-      "2": 0.733446519524618,
-      "3": 0.8200339558573854,
-      "4": 0.8539898132427843,
-      "5": 0.8930390492359932,
-      "6": 0.9388794567062818,
-      "7": 0.9745331069609507
+      "1": 0.5811688311688312,
+      "2": 0.7256493506493507,
+      "3": 0.8116883116883117,
+      "4": 0.8474025974025974,
+      "5": 0.8847402597402597,
+      "6": 0.935064935064935,
+      "7": 0.9707792207792207
     },
     "aboveLevel": [
       "担当",
       "哎",
+      "规矩",
       "怪不得",
       "斩",
       "算计",
@@ -392,6 +396,6 @@
       "塌",
       "唉"
     ],
-    "gradedAt": "2026-12-11T13:46:27.783Z"
+    "gradedAt": "2026-12-11T13:51:53.735Z"
   }
 }

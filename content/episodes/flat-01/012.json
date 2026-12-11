@@ -65,8 +65,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "怕猫毛的人半夜问猫？这日子过得跟研究所做课题似的。",
-      "en": "Someone worried about cat fur asking about it at midnight? She's living like she's running a research project.",
+      "text": "怕猫毛的人半夜问猫？这日子过得跟研究所做课题似的，连猫抓不抓老鼠都得研究一遍。",
+      "en": "Someone worried about cat fur asking about it at midnight? She's living like she's running a research project — even studying whether the cat catches mice.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -127,6 +127,13 @@
       "pauseAfterMs": 600
     },
     {
+      "speaker": "aqing",
+      "text": "而且她那个头像我也看了，怀旧元素堆得太多，一看就是网上下的图，不像真租客。",
+      "en": "And I've looked at her profile picture too — way too many nostalgic elements piled on, it's obviously a stock photo from the internet. Doesn't look like a real tenant.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "我就说嘛！八成是中介放进来的人，想把咱们挑毛病，好赶人收房。",
       "en": "I knew it! Probably someone the agent sent in, hunting for faults so they can kick us out and take the place back.",
@@ -137,8 +144,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧，中介那套话术都是通用的，我跟她又不怎么熟，她上来就问猫，可能是我想多了哈。",
-      "en": "I think agents all use the same standard script — I barely even know her, and she jumps straight to asking about the cat. Maybe I'm overthinking though.",
+      "text": "我觉得吧，中介那套话术都是通用的，说得跟母语一样溜，我跟她又不怎么熟，她上来就问猫，可能是我想多了哈。",
+      "en": "I think agents all use the same standard script — they rattle it off like it's their native language. I barely even know her, and she jumps straight to asking about the cat. Maybe I'm overthinking though.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -179,8 +186,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "道理是这个道理哈。可这心里……你们懂的，总觉得被人盯着。",
-      "en": "That's true, but emotionally... you know how it is, feels like someone's watching us.",
+      "text": "道理是这个道理哈。可这心里……你们懂的，总觉得被人盯着，睡个觉更是不踏实。",
+      "en": "That's true, but emotionally... you know how it is, feels like someone's watching us — I can't even sleep soundly anymore.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -335,7 +342,11 @@
       "胡同",
       "终止",
       "不怎么",
-      "理智"
+      "理智",
+      "元素",
+      "更是",
+      "老鼠",
+      "母语"
     ],
     "grammar": [
       "g5-passive3",
@@ -343,20 +354,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9004149377593361,
-    "challengeShare": 0.10995850622406639,
+    "knownCoverage": 0.8930581613508443,
+    "challengeShare": 0.11632270168855535,
     "coverageByLevel": {
-      "1": 0.5892116182572614,
-      "2": 0.7365145228215768,
-      "3": 0.8174273858921162,
-      "4": 0.8589211618257261,
-      "5": 0.9004149377593361,
-      "6": 0.9398340248962656,
-      "7": 0.9564315352697096
+      "1": 0.5797373358348968,
+      "2": 0.7317073170731707,
+      "3": 0.8142589118198874,
+      "4": 0.8536585365853658,
+      "5": 0.8930581613508443,
+      "6": 0.9399624765478424,
+      "7": 0.9587242026266416
     },
     "aboveLevel": [
       "震",
       "嘛",
+      "老鼠",
       "要不",
       "算了",
       "拖",
@@ -366,6 +378,10 @@
       "聊",
       "跟上",
       "同",
+      "怀旧",
+      "元素",
+      "母语",
+      "溜",
       "不怎么",
       "当成",
       "哎",
@@ -373,10 +389,13 @@
       "最佳",
       "命",
       "盯",
+      "觉",
+      "更是",
+      "踏实",
       "眼神",
       "凶",
       "理智"
     ],
-    "gradedAt": "2026-12-11T13:46:27.797Z"
+    "gradedAt": "2026-12-11T13:52:37.697Z"
   }
 }

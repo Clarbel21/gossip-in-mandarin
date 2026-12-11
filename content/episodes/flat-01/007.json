@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "我跟你们说，中介小哥这礼拜又来了，第三拨！我心里没底啊。",
-      "en": "Guys, that agent came again this week — third group already! I honestly don't feel sure about this.",
+      "text": "我跟你们说，中介小哥这礼拜又来了，第三拨！楼下客厅都被他们占据了，我心里没底啊。",
+      "en": "Guys, that agent came again this week — third group already! They've taken over our living room down there. I honestly don't feel sure about this.",
       "tone": "hook",
       "pauseAfterMs": 400,
       "targets": [
@@ -79,8 +79,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "等一下，你们注意一个细节没？上周那拨人量了房间尺寸，还把墙壁和厨房都拍了。",
-      "en": "Wait — did you two catch the detail? Last week's group measured the rooms and even photographed the walls and the kitchen.",
+      "text": "等一下，你们注意一个细节没？上周那拨人是提前预约来的，量了房间尺寸，还把墙壁和厨房都拍了。",
+      "en": "Wait — did you two catch the detail? Last week's group booked an appointment in advance, measured the rooms, and even photographed the walls and the kitchen.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "也可能是中介故意放风试探咱们反应，看咱们会不会提前搬。",
-      "en": "Or the agent could be floating rumors on purpose, testing whether we'd move out early.",
+      "text": "也可能是中介故意放风试探咱们反应，房子好不好卖，最大的因素就是看咱们会不会提前搬。",
+      "en": "Or the agent could be floating rumors on purpose — the biggest factor in how easily the place sells is whether we'd move out early.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -197,10 +197,17 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我、我这不是有手电筒嘛……等等，门铃响了？这么快就第四拨了？",
-      "en": "I—I do have a flashlight, you know... wait, doorbell? The fourth group already?",
+      "text": "我、我这不是有手电筒嘛……等等，门铃响了？这么快就第四拨了？她不是说看房都得提前预约吗？",
+      "en": "I—I do have a flashlight, you know... wait, doorbell? The fourth group already? Didn't she say all viewings had to be booked in advance?",
       "tone": "surprised",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？看来今天咱家要迎来第四拨看房的了，都打起精神。",
+      "en": "Is that even a question? Looks like our place is about to welcome the fourth viewing group today — everyone stay sharp.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
@@ -329,7 +336,11 @@
       "墙壁",
       "押金",
       "漫长",
-      "升学"
+      "升学",
+      "因素",
+      "迎来",
+      "占据",
+      "预约"
     ],
     "grammar": [
       "g6-ba4",
@@ -337,16 +348,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9183266932270916,
-    "challengeShare": 0.12127236580516898,
+    "knownCoverage": 0.920863309352518,
+    "challengeShare": 0.12387791741472172,
     "coverageByLevel": {
-      "1": 0.6095617529880478,
-      "2": 0.7330677290836654,
-      "3": 0.8027888446215139,
-      "4": 0.8446215139442231,
-      "5": 0.8924302788844621,
-      "6": 0.9183266932270916,
-      "7": 0.9661354581673307
+      "1": 0.6151079136690647,
+      "2": 0.7320143884892086,
+      "3": 0.8039568345323741,
+      "4": 0.8435251798561151,
+      "5": 0.8884892086330936,
+      "6": 0.920863309352518,
+      "7": 0.9658273381294964
     },
     "aboveLevel": [
       "拨",
@@ -370,6 +381,6 @@
       "筒",
       "门铃"
     ],
-    "gradedAt": "2026-12-11T13:09:57.085Z"
+    "gradedAt": "2026-12-11T13:51:40.347Z"
   }
 }
