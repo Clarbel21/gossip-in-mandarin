@@ -45,8 +45,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急。预算、天数、路线，一二三，都得先算清楚。",
-      "en": "Hold on. Budget, days, route—one, two, three, we need to figure it all out first.",
+      "text": "先别急。预算、天数、路线，一二三，都得先算清楚，预算得小于咱们能承受的数。",
+      "en": "Hold on. Budget, days, route—one, two, three, we need to figure it all out first. The budget has to be less than what we can actually afford.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -89,8 +89,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边沿着码头走走，吹吹风、听听海浪，或者找个乡村住两天也不错，顺便尝尝街头小吃。",
-      "en": "Whatever, anywhere's fine, except climbing mountains. A walk along the pier, catching the breeze and listening to the waves, or even two days in the countryside would be nice—and we could try the street food.",
+      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边沿着码头走走，吹吹风、听听海浪，或者找个乡村住两天也不错，顺便尝尝街头小吃，说不定还能碰上刚摘的新鲜农产品。",
+      "en": "Whatever, anywhere's fine, except climbing mountains. A walk along the pier, catching the breeze and listening to the waves, or even two days in the countryside would be nice—we could try the street food, and maybe even run into freshly picked farm produce.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -103,9 +103,16 @@
     },
     {
       "speaker": "akai",
-      "text": "爬山多累啊。虽然我在篮球队练出了一身肌肉，但那种雄伟的山，看看照片就行了。",
-      "en": "Climbing is exhausting. Sure I built up muscle on the basketball team, but majestic mountains are best admired in photos.",
+      "text": "爬山多累啊。虽然我在篮球队练出了一身肌肉，但那种雄伟的山，看看照片就行了，更别提爬到山顶看无边的大海了。",
+      "en": "Climbing is exhausting. Sure I built up muscle on the basketball team, but majestic mountains are best admired in photos—let alone climbing to the top to look at the boundless sea.",
       "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "尤其是那种一路全是山坡的，我爬到一半就得叫救护车。",
+      "en": "Especially ones that are all hillsides the whole way up—halfway there I'd be calling an ambulance.",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -211,8 +218,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "那我先透个底：出发前记得带凉鞋和防晒霜，海边的日头可毒了。",
-      "en": "Let me give you a heads-up now: pack sandals and sunscreen before we leave—the sun by the sea is brutal.",
+      "text": "那我先透个底：出发前记得带凉鞋和防晒霜，晕车药之类的药品也备点，海边的日头可毒了。",
+      "en": "Let me give you a heads-up now: pack sandals and sunscreen before we leave, and bring stuff like motion sickness pills too—the sun by the sea is brutal.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -370,7 +377,12 @@
       "天堂",
       "凉鞋",
       "股票",
-      "金融"
+      "金融",
+      "农产品",
+      "山坡",
+      "药品",
+      "无边",
+      "小于"
     ],
     "grammar": [
       "g5-shuo-a-jiu-a",
@@ -379,22 +391,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9118942731277533,
-    "challengeShare": 0.10329670329670329,
+    "knownCoverage": 0.8994082840236687,
+    "challengeShare": 0.1141732283464567,
     "coverageByLevel": {
-      "1": 0.5704845814977973,
-      "2": 0.7224669603524229,
-      "3": 0.8061674008810573,
-      "4": 0.8568281938325991,
-      "5": 0.9118942731277533,
-      "6": 0.9537444933920705,
-      "7": 0.9845814977973568
+      "1": 0.5542406311637081,
+      "2": 0.7140039447731755,
+      "3": 0.7909270216962525,
+      "4": 0.8422090729783037,
+      "5": 0.8994082840236687,
+      "6": 0.9487179487179487,
+      "7": 0.9842209072978304
     },
     "aboveLevel": [
       "天堂",
       "保管",
       "食欲",
       "预算",
+      "小于",
       "扫兴",
       "攻",
       "略",
@@ -410,7 +423,12 @@
       "海浪",
       "顺便",
       "街头",
+      "碰上",
       "惹",
+      "山顶",
+      "无边",
+      "山坡",
+      "救护车",
       "翘",
       "瞎",
       "有没有",
@@ -420,9 +438,12 @@
       "趟",
       "凉鞋",
       "霜",
+      "晕车",
+      "之类",
+      "药品",
       "寝室",
       "祝愿"
     ],
-    "gradedAt": "2026-12-11T16:32:41.380Z"
+    "gradedAt": "2026-12-11T16:42:49.546Z"
   }
 }

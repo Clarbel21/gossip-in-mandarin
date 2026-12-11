@@ -130,6 +130,13 @@
       ]
     },
     {
+      "speaker": "tingting",
+      "text": "看到了吗，嘴硬防御形态，已启动。",
+      "en": "See that? Stubbornness defense mode: activated.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "这不就是献殷勤吗，越解释越像，欲盖弥彰啊我跟你讲。",
       "en": "This is textbook buttering someone up—the more you explain, the worse it looks. You're only making it more obvious.",
@@ -187,8 +194,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "行行行，饿得想咬人是吧？那看来得先派个人去救援一下你的肚子。",
-      "en": "Fine, fine, hungry enough to bite someone? Sounds like we need to send someone on a rescue mission for your stomach first.",
+      "text": "行行行，饿得想咬人是吧？我看你是重度饥饿患者，那看来得先派个人去救援一下你的肚子。",
+      "en": "Fine, fine, hungry enough to bite someone? Sounds like a severe case of hunger—we'd better send someone on a rescue mission for your stomach first.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -222,6 +229,13 @@
       "en": "Shen? Not— oh. Oh, I see. Then it's fine, no big deal.",
       "tone": "surprised",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "哟，一听到人家姓沈，你先替她着急上了，这份忠心可真够感人的啊。",
+      "en": "Oh? The second you hear her surname is Shen, you jump to her defense—such touching loyalty.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -390,7 +404,10 @@
       "同行",
       "推出",
       "辞典",
-      "救援"
+      "救援",
+      "形态",
+      "患者",
+      "忠心"
     ],
     "grammar": [
       "g5-degree-adverbs",
@@ -398,16 +415,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9064625850340136,
-    "challengeShare": 0.0935374149659864,
+    "knownCoverage": 0.9008,
+    "challengeShare": 0.0992,
     "coverageByLevel": {
-      "1": 0.6105442176870748,
-      "2": 0.7619047619047619,
-      "3": 0.8231292517006803,
-      "4": 0.8741496598639455,
-      "5": 0.9064625850340136,
-      "6": 0.9421768707482994,
-      "7": 0.9744897959183674
+      "1": 0.6032,
+      "2": 0.7536,
+      "3": 0.8128,
+      "4": 0.8656,
+      "5": 0.9008,
+      "6": 0.9392,
+      "7": 0.9728
     },
     "aboveLevel": [
       "啦",
@@ -419,6 +436,7 @@
       "说真的",
       "瞎",
       "一头",
+      "防御",
       "再说",
       "强壮",
       "夸张",
@@ -432,10 +450,14 @@
       "账",
       "金钱",
       "推出",
+      "饥饿",
+      "患者",
       "救援",
       "虚",
       "情",
       "哦",
+      "忠心",
+      "感人",
       "异常",
       "口气",
       "股",
@@ -445,6 +467,6 @@
       "别说",
       "麦克风"
     ],
-    "gradedAt": "2026-12-11T16:02:48.330Z"
+    "gradedAt": "2026-12-11T16:42:07.236Z"
   }
 }

@@ -45,8 +45,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "完了完了，我柜子里还藏着电锅和两盒火柴呢，这要是被抓个正着就真完了！",
-      "en": "This is bad, my hot pot cooker and a couple boxes of matches are still hidden in the cabinet — if she catches us red-handed, we're done for!",
+      "text": "完了完了，我柜子里还藏着电锅、内衣和两盒火柴呢，这要是被抓个正着就真完了！",
+      "en": "This is bad, my hot pot cooker, my underwear, and a couple boxes of matches are still hidden in the cabinet — if she catches us red-handed, we're done for!",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急。陈老师是刚博士毕业留校的，听说编制都还没下来呢，人其实挺温和的。",
-      "en": "Calm down. Teacher Chen just finished her PhD and stayed on to teach — I hear her permanent staff position isn't even approved yet. She's actually pretty mild.",
+      "text": "先别急。陈老师是刚博士毕业留校的，听说编制都还没下来呢，人其实挺温和的，轻易不发怒。",
+      "en": "Calm down. Teacher Chen just finished her PhD and stayed on to teach — I hear her permanent staff position isn't even approved yet. She's actually pretty mild and rarely gets angry.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -374,7 +374,9 @@
       "网吧",
       "意想不到",
       "丧失",
-      "编制"
+      "编制",
+      "发怒",
+      "内衣"
     ],
     "grammar": [
       "g5-conger",
@@ -383,23 +385,25 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8949416342412452,
-    "challengeShare": 0.11844660194174757,
+    "knownCoverage": 0.8918918918918919,
+    "challengeShare": 0.12138728323699421,
     "coverageByLevel": {
-      "1": 0.5175097276264592,
-      "2": 0.6712062256809338,
-      "3": 0.7431906614785992,
-      "4": 0.7821011673151751,
-      "5": 0.8949416342412452,
-      "6": 0.9494163424124513,
-      "7": 0.9824902723735408
+      "1": 0.5154440154440154,
+      "2": 0.667953667953668,
+      "3": 0.7393822393822393,
+      "4": 0.7799227799227799,
+      "5": 0.8918918918918919,
+      "6": 0.9498069498069498,
+      "7": 0.9826254826254827
     },
     "aboveLevel": [
       "突击",
       "架势",
       "教育部",
       "藏",
+      "内衣",
       "编制",
+      "发怒",
       "通报",
       "大不了",
       "网吧",
@@ -436,6 +440,6 @@
       "管用",
       "换成"
     ],
-    "gradedAt": "2026-12-11T14:43:00.801Z"
+    "gradedAt": "2026-12-11T16:42:39.490Z"
   }
 }

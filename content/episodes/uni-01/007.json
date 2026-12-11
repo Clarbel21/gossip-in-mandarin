@@ -72,8 +72,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "今天下午我去打印店，路过便利店，你们猜我看见谁在值班？",
-      "en": "This afternoon I went to the print shop and passed the convenience store — guess who I saw working a shift?",
+      "text": "今天下午我去商城那边的打印店，路过便利店，你们猜我看见谁在值班？",
+      "en": "This afternoon I went to the print shop over by the mall and passed the convenience store — guess who I saw working a shift?",
       "tone": "twist",
       "pauseAfterMs": 700
     },
@@ -86,8 +86,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "对，穿着工服在收银。我慌忙躲到货架后面，吓得恨不得马上逃走，结果手一抖碰倒了一堆奶粉，响声可大了。",
-      "en": "Yes, in a work uniform at the register. I rushed to hide behind the shelves — I nearly bolted right there — and my hand shook and knocked over a stack of milk powder. Made a huge noise.",
+      "text": "对，穿着工服在收银。我慌忙躲到货架后面，吓得恨不得马上逃走，结果手一抖碰倒了一堆奶粉，两侧好几个货架都听得见，响声可大了。",
+      "en": "Yes, in a work uniform at the register. I rushed to hide behind the shelves — I nearly bolted right there — and my hand shook and knocked over a stack of milk powder. You could hear it from several shelves away. Made a huge noise.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -110,8 +110,8 @@
     },
     {
       "speaker": "akai",
-      "text": "就是说，他白天得上课，晚上打工……那还有时间睡觉吗？卧室估计就是随便一躺。难怪他最近瘦了一圈。",
-      "en": "So class by day, work by night... does he even sleep? His bedroom's probably just somewhere to crash. No wonder he's lost weight lately.",
+      "text": "就是说，他白天得上课，晚上打工……那还有时间睡觉吗？卧室估计就是个旅店，回去倒头就睡。难怪他最近瘦了一圈。",
+      "en": "So class by day, work by night... does he even sleep? His bedroom's basically just an inn — he goes back and crashes. No wonder he's lost weight lately.",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -124,8 +124,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我去，我们可能真的错怪他了。人家靠自己打工赚学费，我们还在背后念叨他不回消息不交作业。",
-      "en": "Whoa, we might've really wronged him. He's out there earning his own tuition, and we were going on about how he ignores messages and doesn't hand in work.",
+      "text": "我去，我们可能真的错怪他了。人家又不是什么富人，靠自己打工赚学费，我们还在背后念叨他不回消息不交作业。",
+      "en": "Whoa, we might've really wronged him. It's not like he's some rich kid — he's out there earning his own tuition, and we were going on about how he ignores messages and doesn't hand in work.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -417,7 +417,11 @@
       "次数",
       "发放",
       "必修",
-      "收藏"
+      "收藏",
+      "富人",
+      "商城",
+      "旅店",
+      "两侧"
     ],
     "grammar": [
       "g5-ping",
@@ -425,22 +429,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9079563182527302,
-    "challengeShare": 0.09968847352024922,
+    "knownCoverage": 0.9049773755656109,
+    "challengeShare": 0.10240963855421686,
     "coverageByLevel": {
-      "1": 0.5897035881435257,
-      "2": 0.7394695787831513,
-      "3": 0.8065522620904836,
-      "4": 0.8361934477379095,
-      "5": 0.9079563182527302,
-      "6": 0.9516380655226209,
-      "7": 0.982839313572543
+      "1": 0.5912518853695324,
+      "2": 0.7405731523378583,
+      "3": 0.8069381598793364,
+      "4": 0.8355957767722474,
+      "5": 0.9049773755656109,
+      "6": 0.9532428355957768,
+      "7": 0.9834087481146304
     },
     "aboveLevel": [
       "次数",
       "啦",
       "出事",
       "之类",
+      "商城",
       "路过",
       "便利店",
       "动静",
@@ -449,14 +454,17 @@
       "恨不得",
       "抖",
       "奶粉",
+      "两侧",
       "响声",
       "打岔",
       "一线",
       "就是说",
+      "旅店",
       "难怪",
       "别说",
       "翘",
       "必修",
+      "富人",
       "赚",
       "道歉",
       "要不",
@@ -481,6 +489,6 @@
       "顺手",
       "收藏"
     ],
-    "gradedAt": "2026-12-11T16:32:41.370Z"
+    "gradedAt": "2026-12-11T16:42:19.636Z"
   }
 }

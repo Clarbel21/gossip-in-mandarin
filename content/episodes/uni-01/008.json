@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "家人们，出大事了，咱们楼停电了，群里已经炸了。",
-      "en": "Guys, huge news—our building just lost power and the group chat is blowing up.",
+      "text": "家人们，出大事了，咱们这栋住宅楼停电了，群里已经炸了。",
+      "en": "Guys, huge news—our whole residential building just lost power and the group chat is blowing up.",
       "tone": "hook",
       "pauseAfterMs": 300
     },
@@ -73,8 +73,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "可这黑得不得了啊！咱302可是当代消息基地，现在彻底瘫痪了，消息一点都传递不出去。",
-      "en": "But it's crazy dark in here! Room 302 is the news hub of our era, and now it's totally down—not a single piece of news can get through.",
+      "text": "可这黑得不得了啊！平时那么宽阔的楼道现在都白搭，咱302可是当代消息基地，现在彻底瘫痪了，消息一点都传递不出去。",
+      "en": "But it's crazy dark in here! Even that wide hallway is useless right now. Room 302 is the news hub of our era, and now it's totally down—not a single piece of news can get through.",
       "tone": "excited",
       "pauseAfterMs": 400
     },
@@ -108,8 +108,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "就是302戴眼镜那个男生的那条，又火了。",
-      "en": "The one about the guy with glasses in 302. It's blowing up again.",
+      "text": "就是302戴眼镜那个男生的那条，说他在食堂捡到一只耳环想找失主，又火了。",
+      "en": "The one about the guy with glasses in 302—the one where he found an earring at the dining hall and wanted to find its owner. It's blowing up again.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -382,7 +382,10 @@
       "景点",
       "适当",
       "笔试",
-      "先锋"
+      "先锋",
+      "宽阔",
+      "住宅",
+      "耳环"
     ],
     "grammar": [
       "g5-bude-liao",
@@ -390,18 +393,20 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9009345794392524,
-    "challengeShare": 0.09906542056074766,
+    "knownCoverage": 0.8892857142857142,
+    "challengeShare": 0.11071428571428571,
     "coverageByLevel": {
-      "1": 0.5738317757009346,
-      "2": 0.7121495327102804,
-      "3": 0.7869158878504673,
-      "4": 0.8373831775700935,
-      "5": 0.9009345794392524,
-      "6": 0.9383177570093458,
-      "7": 0.9775700934579439
+      "1": 0.5696428571428571,
+      "2": 0.7071428571428572,
+      "3": 0.7785714285714286,
+      "4": 0.8285714285714286,
+      "5": 0.8892857142857142,
+      "6": 0.9357142857142857,
+      "7": 0.9767857142857143
     },
     "aboveLevel": [
+      "栋",
+      "住宅",
       "停电",
       "炸",
       "照明",
@@ -416,12 +421,17 @@
       "凶手",
       "闸",
       "勤快",
+      "宽阔",
+      "搭",
       "瘫痪",
       "先锋",
       "啦",
       "表白",
       "刷新",
       "和谐",
+      "捡",
+      "耳环",
+      "主",
       "窗口",
       "花生",
       "不见",
@@ -436,6 +446,6 @@
       "掏",
       "哎"
     ],
-    "gradedAt": "2026-12-11T16:32:41.375Z"
+    "gradedAt": "2026-12-11T16:42:31.928Z"
   }
 }
