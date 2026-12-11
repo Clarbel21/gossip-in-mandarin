@@ -73,6 +73,13 @@
     },
     {
       "speaker": "ajie",
+      "text": "人家要真试图劝退你，会先约HR谈吧。",
+      "en": "If they were actually trying to ease you out, they'd set up a meeting with HR first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "不一定。劝退一般不会只聊两句。",
       "en": "Not necessarily. An exit push usually takes more than two sentences.",
       "tone": "deadpan",
@@ -90,8 +97,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "行，我去了。五分钟就回来，要是我没回来……你们记得帮我收拾工位，抽屉里那支钢笔留给阿杰。",
-      "en": "Back in five. If I don't come back... remember to clear my desk. The fountain pen in my drawer goes to A-Jie.",
+      "text": "行，我去了。五分钟就回来，要是我没回来……你们记得帮我收拾工位，抽屉里那支钢笔留给阿杰，铅笔你们俩分了。",
+      "en": "Okay, I'm going. Back in five. If I don't come back... remember to clear my desk. The fountain pen in my drawer goes to A-Jie, and you two can split the pencils.",
       "tone": "teasing",
       "pauseAfterMs": 800
     },
@@ -111,8 +118,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "闹了半天，是让你们部门自己写裁员口径。到时候真裁了人，锅就是你们的。",
-      "en": "So after all that, they want your department to write the layoff wording yourselves. When the cuts actually land, the blame lands on you.",
+      "text": "闹了半天，是让你们部门自己写裁员口径。这流程一听就有缺陷。到时候真裁了人，锅就是你们的。",
+      "en": "So after all that, they want your department to write the layoff wording yourselves. The whole setup sounds flawed from the start. When the cuts actually land, the blame lands on you.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -151,9 +158,16 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "ajie",
+      "text": "你品，你细品。周姐这经验，职场生存大师啊。",
+      "en": "Chew on that, really chew on it. Zhou-jie's experience — she's a workplace survival master.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
-      "text": "我就说嘛！肯定是Kevin和小美在后面操作，想把烂账推到老员工头上，给周姐泼脏水！",
-      "en": "I knew it! It's gotta be Kevin and Xiaomei behind this, dumping the mess on the veterans — splashing mud on Zhou-jie!",
+      "text": "我就说嘛！肯定是Kevin和小美四处打听、在后面操作，想把烂账推到老员工头上，给周姐泼脏水！",
+      "en": "I knew it! It's gotta be Kevin and Xiaomei poking around everywhere and orchestrating this, dumping the mess on the veterans — splashing mud on Zhou-jie!",
       "tone": "annoyed",
       "pauseAfterMs": 200,
       "targets": [
@@ -350,7 +364,12 @@
       "升高",
       "主体",
       "展示",
-      "加以"
+      "加以",
+      "试图",
+      "大师",
+      "铅笔",
+      "缺陷",
+      "四处"
     ],
     "grammar": [
       "g6-conj-sentences",
@@ -358,16 +377,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.935064935064935,
-    "challengeShare": 0.10367170626349892,
+    "knownCoverage": 0.936,
+    "challengeShare": 0.10778443113772455,
     "coverageByLevel": {
-      "1": 0.5952380952380952,
-      "2": 0.7251082251082251,
-      "3": 0.8116883116883117,
-      "4": 0.8441558441558441,
-      "5": 0.9025974025974026,
-      "6": 0.935064935064935,
-      "7": 0.9826839826839827
+      "1": 0.584,
+      "2": 0.708,
+      "3": 0.8,
+      "4": 0.836,
+      "5": 0.898,
+      "6": 0.936,
+      "7": 0.982
     },
     "aboveLevel": [
       "露面",
@@ -390,6 +409,6 @@
       "呵",
       "棋"
     ],
-    "gradedAt": "2026-12-10T15:47:21.030Z"
+    "gradedAt": "2026-12-11T13:20:51.483Z"
   }
 }

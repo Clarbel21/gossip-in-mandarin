@@ -45,15 +45,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "出来的时候脸拉得老长，一句话没有！你说她是不是要被裁了？完了完了，名单上她排第一个啊。",
-      "en": "When she came out, her face was all sour — not a word! Is she getting laid off? Oh no, she's first on the list!",
+      "text": "出来的时候脸拉得老长，一句话没有！你说她是不是要被裁了？完了完了，名单上她排第一个啊，这是要清洗老员工？",
+      "en": "When she came out, her face was all sour — not a word! Is she getting laid off? Oh no, she's first on the list — are they purging the old-timers?",
       "tone": "excited",
       "pauseAfterMs": 600
     },
     {
       "speaker": "zhoujie",
-      "text": "你们俩，在这儿研究我呢？",
-      "en": "You two — studying me, are you?",
+      "text": "你们俩，在这儿研究我呢？还怕我被边缘化了？",
+      "en": "You two — studying me, are you? Afraid I'm being pushed to the margins?",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -354,7 +354,9 @@
       "违法",
       "城里",
       "占线",
-      "顾问"
+      "顾问",
+      "清洗",
+      "边缘"
     ],
     "grammar": [
       "g5-huoshi",
@@ -362,19 +364,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9092783505154639,
-    "challengeShare": 0.09896907216494845,
+    "knownCoverage": 0.9076305220883534,
+    "challengeShare": 0.10040160642570281,
     "coverageByLevel": {
-      "1": 0.6103092783505155,
-      "2": 0.7505154639175258,
-      "3": 0.8164948453608247,
-      "4": 0.8536082474226804,
-      "5": 0.9092783505154639,
-      "6": 0.9278350515463918,
-      "7": 0.9670103092783505
+      "1": 0.608433734939759,
+      "2": 0.7469879518072289,
+      "3": 0.8172690763052208,
+      "4": 0.8534136546184738,
+      "5": 0.9076305220883534,
+      "6": 0.929718875502008,
+      "7": 0.9678714859437751
     },
     "aboveLevel": [
       "裁",
+      "清洗",
+      "边缘",
       "老实说",
       "聊",
       "冷水",
@@ -395,6 +399,6 @@
       "探",
       "直奔"
     ],
-    "gradedAt": "2026-12-10T15:47:21.044Z"
+    "gradedAt": "2026-12-11T13:21:16.589Z"
   }
 }

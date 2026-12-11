@@ -62,8 +62,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "新组？带人的？等等，那不就是他们业务线延伸出来的新摊子？你直接当负责人？",
-      "en": "A new team? Managing people? Wait—isn't that just an extension of their existing business line? You'd be the lead?",
+      "text": "新组？带人的？等等，那不就是他们业务线延伸出来、新开设的摊子？你直接当负责人？",
+      "en": "A new team? Managing people? Wait—isn't that just a newly opened extension of their existing business line? You'd be the lead?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -83,8 +83,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "人家来之前，路早就铺好了。我这才给你打预防针：这事儿没那么简单，你自己做决策的时候，多想一步。",
-      "en": "They paved the road before Kevin even arrived. Consider that your heads-up: it's not that simple. Think one step further when you decide.",
+      "text": "人家来之前，路早就铺好了。我这才给你打预防针：这事儿没那么简单，你自己做决策的时候，多想一步，别忽略了里面的弯弯绕。",
+      "en": "They paved the road before Kevin even arrived. Consider that your heads-up: it's not that simple. When you decide, think one step further—don't overlook the hidden tangles.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -339,7 +339,9 @@
       "足以",
       "延伸",
       "繁荣",
-      "推行"
+      "推行",
+      "开设",
+      "忽略"
     ],
     "grammar": [
       "g6-faner",
@@ -347,16 +349,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.940552016985138,
-    "challengeShare": 0.10828025477707007,
+    "knownCoverage": 0.9416666666666667,
+    "challengeShare": 0.11041666666666666,
     "coverageByLevel": {
-      "1": 0.613588110403397,
-      "2": 0.7367303609341825,
-      "3": 0.8046709129511678,
-      "4": 0.8556263269639066,
-      "5": 0.9023354564755839,
-      "6": 0.940552016985138,
-      "7": 0.9808917197452229
+      "1": 0.6083333333333333,
+      "2": 0.7291666666666666,
+      "3": 0.7979166666666667,
+      "4": 0.8520833333333333,
+      "5": 0.9,
+      "6": 0.9416666666666667,
+      "7": 0.98125
     },
     "aboveLevel": [
       "一大早",
@@ -378,6 +380,6 @@
       "捏",
       "扭头"
     ],
-    "gradedAt": "2026-12-10T15:47:21.026Z"
+    "gradedAt": "2026-12-11T13:20:35.210Z"
   }
 }

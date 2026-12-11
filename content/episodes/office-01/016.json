@@ -52,8 +52,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "老板来自己公司，很正常，不然呢？",
-      "en": "The boss coming to his own company is pretty normal. What else would it be?",
+      "text": "老板来自己公司，很正常，这么大个写字楼，他来看看怎么了？不然呢？",
+      "en": "The boss coming to his own company is pretty normal. It's a big office building — can't he drop by? What else would it be?",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -73,8 +73,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "长话短说吧——那份名单本身有问题，你们俩也别绕弯子打听了，没用。",
-      "en": "Long story short — there's something wrong with that list itself. And you two, stop beating around the bush trying to dig it up. Pointless.",
+      "text": "长话短说吧——种种迹象都说明那份名单本身有问题，你们俩也别绕弯子打听了，没用。",
+      "en": "Long story short — every sign points to something wrong with that list itself. And you two, stop beating around the bush trying to dig it up. Pointless.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -105,8 +105,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "可不是嘛！她还念叨今年团建的花销已经超了，你说这事巧不巧？",
-      "en": "Right?! And she was muttering that the team-building spending is already over this year. Coincidence, huh?",
+      "text": "可不是嘛！她恰好还念叨今年团建的花销已经超了，你说这事巧不巧？",
+      "en": "Right?! And as it happens, she was muttering that the team-building spending is already over this year. Coincidence, huh?",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -132,8 +132,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "你还别说，往年都是Kevin去，这次老板亲自去。这事儿没那么简单。",
-      "en": "You know what, though — in past years it was always Kevin who went. This time the boss himself. This isn't that simple.",
+      "text": "你还别说，往年都是Kevin去，这次老板亲自去，原因肯定是多方面的。这事儿没那么简单。",
+      "en": "You know what, though — in past years it was always Kevin who went. This time the boss himself, and there are probably many reasons. This isn't that simple.",
       "tone": "thoughtful",
       "pauseAfterMs": 600,
       "targets": [
@@ -149,8 +149,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "我在这八年，好歹算个模范员工，真裁员也轮不到我，你们慌什么？",
-      "en": "I've been here eight years; I'm at least a model employee. If there really are layoffs, I wouldn't be first. Why are you two so nervous?",
+      "text": "我在这八年，好歹算个模范员工，公司的裁员政策再怎么变也轮不到我，你们慌什么？",
+      "en": "I've been here eight years; I'm at least a model employee. No matter how they change the layoff policy, I wouldn't be first. Why are you two so nervous?",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -187,8 +187,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "说归说，明天大家该干嘛干嘛，别站错队就行。",
-      "en": "Joking aside — tomorrow, everyone just do their job, and don't pick the wrong side.",
+      "text": "说归说，咱俩就是普通上班族，明天该干嘛干嘛，别站错队就行。",
+      "en": "Joking aside — we're just ordinary office workers. Tomorrow, everyone just do their job, and don't pick the wrong side.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -380,7 +380,13 @@
       "承办",
       "拜访",
       "名牌",
-      "视为"
+      "视为",
+      "种种",
+      "恰好",
+      "政策",
+      "上班族",
+      "写字楼",
+      "多方面"
     ],
     "grammar": [
       "g5-zhen-you-ni",
@@ -388,38 +394,45 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9019138755980861,
-    "challengeShare": 0.09808612440191387,
+    "knownCoverage": 0.8926174496644296,
+    "challengeShare": 0.10738255033557047,
     "coverageByLevel": {
-      "1": 0.6100478468899522,
-      "2": 0.7607655502392344,
-      "3": 0.8253588516746412,
-      "4": 0.8588516746411483,
-      "5": 0.9019138755980861,
-      "6": 0.9258373205741627,
-      "7": 0.9593301435406698
+      "1": 0.5995525727069351,
+      "2": 0.7539149888143176,
+      "3": 0.8165548098434005,
+      "4": 0.8501118568232662,
+      "5": 0.8926174496644296,
+      "6": 0.9284116331096197,
+      "7": 0.9619686800894854
     },
     "aboveLevel": [
       "嘛",
       "直奔",
       "露面",
+      "写字楼",
+      "种种",
+      "迹象",
       "本身",
       "哎",
       "活儿",
+      "恰好",
       "销",
       "超",
       "流程",
       "而已",
       "往年",
+      "多方面",
       "好歹",
       "裁员",
+      "政策",
       "聊",
       "可信",
       "追究",
       "泄密",
+      "上班族",
       "不知",
       "哎呀"
     ],
-    "gradedAt": "2026-12-10T15:47:21.048Z"
+    "gradedAt": "2026-12-11T13:21:25.778Z"
   }
 }

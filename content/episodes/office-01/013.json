@@ -93,8 +93,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "信息是从Kevin办公室传起来的。没准儿是他故意放出来的，看谁先慌。",
-      "en": "The info started spreading from Kevin's office. Maybe he leaked it on purpose, to see who panics first.",
+      "text": "信息是从Kevin办公室传起来的，还没传到公众那儿呢。没准儿是他故意放出来的，看谁先慌。",
+      "en": "The info started spreading from Kevin's office—it hasn't even reached the public yet. Maybe he leaked it on purpose, to see who panics first.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -131,8 +131,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶诶，周姐，你是不是跟王总有旧交情？是不是当年一起救灾……",
-      "en": "Hey hey, Zhou-jie, do you have history with the boss? Like, did you two do disaster relief together back in the day...",
+      "text": "诶诶，周姐，你是不是跟王总有旧交情？是不是当年一起去灾区救灾……",
+      "en": "Hey hey, Zhou-jie, do you have history with the boss? Like, did you two go do disaster relief in the stricken area together back in the day...",
       "tone": "excited",
       "pauseAfterMs": 200
     },
@@ -157,6 +157,13 @@
       ]
     },
     {
+      "speaker": "zhoujie",
+      "text": "听姐一句，先往肚子里添点墨水，再猜也不迟。",
+      "en": "Listen to me—stock up on some knowledge first, then guess. No rush.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
       "text": "行了，房间里的大象是裁员，不是你俩的八卦。公司明天还得照常运行呢。",
       "en": "Enough. The elephant in the room is the layoffs, not your gossip. The company still has to keep running tomorrow.",
@@ -165,8 +172,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "要不咱联名写封信？人多力量大，好让王总重新考虑——",
-      "en": "How about we write a joint letter? Strength in numbers, so the boss reconsiders—",
+      "text": "要不咱发起个联名信？人多力量大，好让王总重新考虑——",
+      "en": "How about we launch a joint letter? Strength in numbers, so the boss reconsiders—",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -341,7 +348,11 @@
       "大象",
       "前景",
       "保养",
-      "运行"
+      "运行",
+      "灾区",
+      "墨水",
+      "发起",
+      "公众"
     ],
     "grammar": [
       "g5-direction-time",
@@ -349,22 +360,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9197860962566845,
-    "challengeShare": 0.08288770053475936,
+    "knownCoverage": 0.9147869674185464,
+    "challengeShare": 0.08771929824561403,
     "coverageByLevel": {
-      "1": 0.5989304812834224,
-      "2": 0.7299465240641712,
-      "3": 0.8048128342245989,
-      "4": 0.8422459893048129,
-      "5": 0.9197860962566845,
-      "6": 0.9278074866310161,
-      "7": 0.9679144385026738
+      "1": 0.5989974937343359,
+      "2": 0.7243107769423559,
+      "3": 0.7969924812030075,
+      "4": 0.8345864661654135,
+      "5": 0.9147869674185464,
+      "6": 0.9323308270676691,
+      "7": 0.9699248120300752
     },
     "aboveLevel": [
       "传出",
       "裁",
       "端",
       "塌",
+      "公众",
       "试探",
       "钓鱼",
       "执法",
@@ -373,11 +385,14 @@
       "指向",
       "交情",
       "功",
+      "添",
+      "墨水",
       "裁员",
       "八卦",
       "照常",
-      "要不"
+      "要不",
+      "发起"
     ],
-    "gradedAt": "2026-12-10T15:47:21.035Z"
+    "gradedAt": "2026-12-11T13:20:59.902Z"
   }
 }
