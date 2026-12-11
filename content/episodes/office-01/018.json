@@ -114,8 +114,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "我跟丽丽见面，不是聊裁员。公司想调我去带新部门，名头好听，其实是给我台阶，让我体面地走。",
-      "en": "My meeting with Lili wasn't about layoffs. They want to transfer me to head a new department. Sounds nice, but it's really them handing me a face-saving exit.",
+      "text": "我跟丽丽见面，不是聊裁员。公司里几拨人联手想调我去带新部门，名头好听，其实是给我台阶，让我体面地走。",
+      "en": "My meeting with Lili wasn't about layoffs. Several factions in the company joined forces to transfer me to head a new department. Sounds nice, but it's really them handing me a face-saving exit.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -176,8 +176,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "说归说，那部门要是真做起来，我倒想给大家示范一下什么叫带团队。",
-      "en": "All that said, if that department actually gets going, I might just show everyone what leading a team really looks like.",
+      "text": "说归说，那部门要是真做起来，我倒想给大家示范一下什么叫率领团队。",
+      "en": "All that said, if that department actually gets going, I might just show everyone what commanding a team really looks like.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -364,7 +364,9 @@
       "一代",
       "倾向",
       "障碍",
-      "核心"
+      "核心",
+      "率领",
+      "联手"
     ],
     "grammar": [
       "g5-object-types1",
@@ -372,16 +374,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9144050104384134,
-    "challengeShare": 0.08958333333333333,
+    "knownCoverage": 0.9111570247933884,
+    "challengeShare": 0.09278350515463918,
     "coverageByLevel": {
-      "1": 0.6012526096033403,
-      "2": 0.7745302713987474,
-      "3": 0.8434237995824635,
-      "4": 0.8684759916492694,
-      "5": 0.9144050104384134,
-      "6": 0.9498956158663883,
-      "7": 0.9791231732776617
+      "1": 0.6012396694214877,
+      "2": 0.7706611570247934,
+      "3": 0.8388429752066116,
+      "4": 0.8636363636363636,
+      "5": 0.9111570247933884,
+      "6": 0.9483471074380165,
+      "7": 0.9793388429752066
     },
     "aboveLevel": [
       "角落",
@@ -393,6 +395,8 @@
       "核心",
       "再说",
       "裁员",
+      "拨",
+      "联手",
       "体面",
       "作",
       "障碍",
@@ -410,6 +414,6 @@
       "抖",
       "瞎"
     ],
-    "gradedAt": "2026-12-11T14:49:54.899Z"
+    "gradedAt": "2026-12-11T15:29:33.002Z"
   }
 }

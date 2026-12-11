@@ -161,8 +161,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "她背地里跟我提过一嘴，她知道的比这还多。",
-      "en": "She mentioned something to me in private — she knows even more than this.",
+      "text": "她此前背地里跟我提过一嘴，她知道的比这还多。",
+      "en": "She mentioned something to me in private before — she knows even more than this.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -185,8 +185,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "开玩笑吧你？人家一路走来也没多平坦。小美的方案你自己看过，那叫能干。",
-      "en": "Are you kidding me? Her path hasn't exactly been smooth. You've seen Xiaomei's proposals yourself. That's real talent.",
+      "text": "开玩笑吧你？人家一个年轻女性，一路走来也没多平坦。小美的方案你自己看过，那叫能干。",
+      "en": "Are you kidding me? She's a young woman, and her path hasn't exactly been smooth. You've seen Xiaomei's proposals yourself. That's real talent.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -237,8 +237,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "等什么等——丽丽群发公告了！三点全员大会，让大家依次签到进场，王总亲自到场，与大家面对面！",
-      "en": "Wait for what — Lili just sent an all-staff announcement! 3pm, everyone checks in and files in one by one, and the boss himself is coming to meet everyone face to face!",
+      "text": "等什么等——丽丽群发公告了！三点全员大会，让大家依次签到进场，王总亲自到场，与大家面对面，听说还请了外头的嘉宾！",
+      "en": "Wait for what — Lili just sent an all-staff announcement! 3pm, everyone checks in and files in one by one, the boss himself is coming to meet everyone face to face, and word is they've invited outside guests too!",
       "tone": "excited",
       "pauseAfterMs": 500
     },
@@ -397,23 +397,26 @@
       "微波炉",
       "外资",
       "公主",
-      "中外"
+      "中外",
+      "女性",
+      "此前",
+      "嘉宾"
     ],
     "grammar": [
       "g6-tong-yu"
     ]
   },
   "grading": {
-    "knownCoverage": 0.9099756690997567,
-    "challengeShare": 0.0948905109489051,
+    "knownCoverage": 0.9054373522458629,
+    "challengeShare": 0.09929078014184398,
     "coverageByLevel": {
-      "1": 0.6326034063260341,
-      "2": 0.7518248175182481,
-      "3": 0.8102189781021898,
-      "4": 0.8418491484184915,
-      "5": 0.9099756690997567,
-      "6": 0.9367396593673966,
-      "7": 0.9683698296836983
+      "1": 0.6288416075650118,
+      "2": 0.7494089834515366,
+      "3": 0.806146572104019,
+      "4": 0.8368794326241135,
+      "5": 0.9054373522458629,
+      "6": 0.9385342789598109,
+      "7": 0.9692671394799054
     },
     "aboveLevel": [
       "微波炉",
@@ -426,6 +429,7 @@
       "合资",
       "裁员",
       "团队",
+      "此前",
       "公主",
       "走后门",
       "糟蹋",
@@ -437,8 +441,10 @@
       "进场",
       "与",
       "面对面",
+      "外头",
+      "嘉宾",
       "悲惨"
     ],
-    "gradedAt": "2026-12-11T15:12:54.688Z"
+    "gradedAt": "2026-12-11T15:29:58.530Z"
   }
 }

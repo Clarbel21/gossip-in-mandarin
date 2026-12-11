@@ -104,8 +104,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "你们俩，别瞎猜。我就说一个事实：小美最近老往HR那边跑。",
-      "en": "You two, stop guessing. I'll just state one fact: Xiaomei has been going to HR a lot recently.",
+      "text": "你们俩，别瞎猜什么阴谋不阴谋的。我就说一个事实：小美最近老往HR那边跑。",
+      "en": "You two, stop spinning conspiracy theories. I'll just state one fact: Xiaomei has been going to HR a lot recently.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -135,8 +135,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "欧洲那个新项目肯定要重新配备人手，她偏挑这个时候走，你说巧不巧。",
-      "en": "That new Europe project definitely needs new staffing — and she picks exactly this moment to leave. What a coincidence, huh?",
+      "text": "欧洲那个新项目肯定要重新配备人手，她偏挑这个时候走，你说巧不巧。补偿拿下来还能好好理财呢，不然呢？",
+      "en": "That new Europe project definitely needs new staffing — and she picks exactly this moment to leave. What a coincidence, huh? And with the payout she can manage her money properly, right?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -381,21 +381,23 @@
       "用于",
       "剪刀",
       "百分点",
-      "只得"
+      "只得",
+      "阴谋",
+      "理财"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9049180327868852,
-    "challengeShare": 0.10327868852459017,
+    "knownCoverage": 0.9024,
+    "challengeShare": 0.1056,
     "coverageByLevel": {
-      "1": 0.6032786885245902,
-      "2": 0.7180327868852459,
-      "3": 0.7901639344262295,
-      "4": 0.8278688524590164,
-      "5": 0.9049180327868852,
-      "6": 0.9295081967213115,
-      "7": 0.980327868852459
+      "1": 0.6016,
+      "2": 0.7136,
+      "3": 0.7872,
+      "4": 0.8256,
+      "5": 0.9024,
+      "6": 0.9312,
+      "7": 0.9808
     },
     "aboveLevel": [
       "特大",
@@ -411,6 +413,7 @@
       "权力",
       "捞",
       "瞎",
+      "阴谋",
       "哦",
       "聊",
       "深化",
@@ -421,6 +424,7 @@
       "一眼",
       "人手",
       "偏",
+      "理财",
       "推荐",
       "名额",
       "百分点",
@@ -438,6 +442,6 @@
       "诚意",
       "八卦"
     ],
-    "gradedAt": "2026-12-11T14:50:27.798Z"
+    "gradedAt": "2026-12-11T15:30:02.956Z"
   }
 }
