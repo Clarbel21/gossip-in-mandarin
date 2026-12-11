@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-025",
+  "seriesId": "uni-01",
+  "episode": 25,
+  "level": 6,
+  "title": "名单上多了个名字",
+  "teaser": "主席约老王食堂见面，原来奖学金名单上多了一个名字，而那个名字，竟然是大刘！",
+  "teaserEn": "The student council president meets Lao Wang at the canteen: the scholarship list has an extra name on it — and it's Da Liu's!",
+  "previously": "上集大刘终于回消息了，说自己送外卖是为了攒补贴；老王鼓起勇气回复了主席，今晚七点被约去食堂二楼见面。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "快快快，坐这边！我六点半就到了，心脏现在还咚咚跳。",
+      "en": "Hurry, sit here! I got here at six thirty, my heart's still pounding.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "至于吗，就聊个天，搞得跟见省长似的。瓜子吃不吃？",
+      "en": "Seriously? It's just a chat, you act like you're meeting the governor. Want sunflower seeds?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，老王，见之前你得想清楚：能答应什么，不能答应什么，别被人家牵着走。",
+      "en": "Hold on, Lao Wang. Before you meet him, figure out what you can agree to and what you can't — don't let him lead you around.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，反正天塌下来有你班长顶着，我先嗑会儿瓜子。",
+      "en": "Whatever, if the sky falls the class president will hold it up. I'll crack seeds for now.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "你俩能不能正经点，一会儿装成普通吃饭的同学，别净给我拆台。",
+      "en": "Can you two be serious? Act like ordinary students eating dinner, and stop undermining me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "他来了来了！……刚坐下一句话就开始交底：奖学金名单截至昨天，多了一个名字。",
+      "en": "He's here! ... He sat down and got straight to it: as of yesterday, one extra name on the scholarship list.",
+      "tone": "hook",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "然后他说想让我配合统一口径，把这事儿压下去，绝大多数同学根本不会注意。",
+      "en": "Then he said he wants me to go along with a unified story and bury it — the vast majority of students would never even notice.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "那名字到底是谁啊？他说了吗？",
+      "en": "So whose name is it? Did he say?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "laowang",
+      "text": "我一问，他就打太极，什么'为了大局'，什么'家和万事兴'，一句实话没有。",
+      "en": "Every time I asked, he dodged — 'for the greater good', 'harmony above all' — not one word of truth.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我追问急了，他才松口，隐约带了个'刘'字。",
+      "en": "Only when I pressed hard did he give in, vaguely letting slip the word 'Liu'.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "他解释说这是给家里应急的同学的照顾名额，手续正当，除公示那一环以外全按流程走的。",
+      "en": "He explained it's a 'consideration' slot for students facing family emergencies, all the paperwork legitimate — except for the public announcement step, everything followed procedure.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，除公示以外都'按流程'，那这流程还剩多少？形式走给谁看呢。",
+      "en": "Honestly — everything 'followed procedure' except the announcement? How much procedure is even left? Who's the formality for, then?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "这事儿怎么听怎么悬乎，我怕班长这位置最后变成我背黑锅。",
+      "en": "The whole thing feels off to me — I'm afraid the class president role ends up being me taking the blame.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我听下来，他就是提前打预防针，想让你们302宿舍打掩护，我个人是不买账的。",
+      "en": "The way I hear it, he's inoculating you in advance, hoping your dorm 302 will cover for him. I'm not buying it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yan-hu",
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "还有，别他说两句好话你就软了，你越惯着，人家越得寸进尺。",
+      "en": "And don't go soft because he sweet-talks you — the more you indulge him, the more he'll push his luck.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "不能这么说吧，大刘天天送外卖攒钱，那确实是真困难啊。",
+      "en": "You can't put it that way — Da Liu delivers food every day to save money, he really is struggling.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-neng-zhe-me-shuo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "那你也得先问问他本人愿不愿意啊，人家自己都没吭声。",
+      "en": "Then you should at least ask Da Liu himself first — he hasn't said a word.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "我这不就替他说句话嘛……诶，婷婷你到底查没查公示名单？",
+      "en": "I'm just speaking up for him... hey, Tingting, did you actually check the public list or not?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "查到了，手机开着呢……手指停住，我念了啊：刘、一、鸣。",
+      "en": "Found it, phone's open... my finger just stopped. I'll read it out: Liu. Yi. Ming.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "laowang",
+      "text": "不会吧……就是大刘？我们仨当场都愣住了，谁都没说话。",
+      "en": "No way... that's Da Liu? The three of us just froze right there, nobody said a word.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "所以他天天不回消息、偷偷送外卖，是被顶了名额，还是自己让出去的？",
+      "en": "So him never replying, secretly delivering food — was his slot taken, or did he give it up himself?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "等下，我手机震了……大刘发来一条：'班长，别问了，求你了。'",
+      "en": "Wait, my phone buzzed... a message from Da Liu: 'President, stop asking. Please.'",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tingting",
+      "text": "'求你了'三个字……他家里人到底怎么样、流程被谁动过，一个字都不提，我真是无语。",
+      "en": "'Please' — three characters. Not one word about how his family is doing or who messed with the process. I'm honestly speechless.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wu-yu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "这主席也太不靠谱了，把人名字塞进去还让别人闭嘴，笑死。",
+      "en": "This president is so unreliable — slipping a name onto the list and telling everyone to shut up. Hilarious.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-kao-pu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "他说他家在省会，爸妈做点小生意，前两年炒股亏了不少，就一直靠这点补贴撑着，我以前真不知道。",
+      "en": "He said his family's in the provincial capital, his parents run a small business and lost a lot in stocks these past two years — he's just been getting by on that subsidy. I really didn't know.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "所以……家人们，要是你们是我，这层窗户纸，你们捅还是不捅？评论区聊聊呗。",
+      "en": "So... guys, if you were me, would you pierce through this or not? Let's talk in the comments.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jiao-di",
+      "term": "交底",
+      "pinyin": "jiāo dǐ",
+      "meaningEn": "to put one's cards on the table; to reveal the real situation",
+      "register": "spoken",
+      "example": "开会第一件事，经理就向大家交了底：公司资金周转确实有困难。",
+      "exampleEn": "The first thing at the meeting, the manager laid his cards on the table: the company really did have cash-flow problems.",
+      "meaningZh": "把真实情况、底细告诉对方",
+      "usageNote": "Used when someone finally stops being vague and tells you the truth of a matter. Neutral, common in workplace and school talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:tong-yi-kou-jing",
+      "term": "统一口径",
+      "pinyin": "tǒng yī kǒu jìng",
+      "meaningEn": "to get everyone's story straight; to agree on a unified version",
+      "register": "spoken",
+      "example": "老板让客服统一口径，对外只说系统在升级，别的别提。",
+      "exampleEn": "The boss told customer service to get their story straight: publicly only say the system is being upgraded, nothing else.",
+      "meaningZh": "让大家对外说一样的话，避免说法不一致",
+      "usageNote": "Often slightly shady — implies coordinating a story so outsiders can't find contradictions. Not rude, but hints at covering something up.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-tai-ji",
+      "term": "打太极",
+      "pinyin": "dǎ tài jí",
+      "meaningEn": "to dodge and deflect; to give evasive non-answers",
+      "register": "spoken",
+      "example": "问他什么时候还钱，他净打太极，一会儿说下个月，一会儿说看情况。",
+      "exampleEn": "Ask him when he'll pay you back and he just dodges — first 'next month', then 'depends on the situation'.",
+      "meaningZh": "说话绕来绕去，不正面回答问题",
+      "usageNote": "Borrowed from tai chi — pushing questions away without answering. Mildly mocking but not rude; very common.",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-hei-guo",
+      "term": "背黑锅",
+      "pinyin": "bēi hēi guō",
+      "meaningEn": "to take the blame for something you didn't do; to be made the scapegoat",
+      "register": "spoken",
+      "example": "项目黄了，组长把责任推给实习生，让人家背了黑锅。",
+      "exampleEn": "When the project failed, the team lead pushed the blame onto the intern, making him the scapegoat.",
+      "meaningZh": "替别人承担过错、代人受过",
+      "usageNote": "Very common, slightly self-pitying tone. Used when you fear or complain about being blamed unfairly.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-yan-hu",
+      "term": "打掩护",
+      "pinyin": "dǎ yǎn hù",
+      "meaningEn": "to cover for someone; to provide cover",
+      "register": "spoken",
+      "example": "妈妈问起来，你就说我加班，帮我打个掩护。",
+      "exampleEn": "If Mom asks, just say I'm working overtime — cover for me.",
+      "meaningZh": "暗中帮别人遮掩、挡事",
+      "usageNote": "From military language; used for helping someone hide something from others. Neutral-to-slightly-negative depending on context.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-mai-zhang",
+      "term": "不买账",
+      "pinyin": "bù mǎi zhàng",
+      "meaningEn": "to not accept someone's story or authority; to refuse to be won over",
+      "register": "spoken",
+      "example": "销售把这套房夸上了天，可我一听价格就不买账了。",
+      "exampleEn": "The salesperson praised the apartment to the sky, but the moment I heard the price I wasn't buying it.",
+      "meaningZh": "不理会、不接受对方的说法或做法",
+      "usageNote": "Everyday and slightly blunt — you simply refuse to go along with someone's pitch or pressure. Not rude between friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:de-cun-jin-chi",
+      "term": "得寸进尺",
+      "pinyin": "dé cùn jìn chǐ",
+      "meaningEn": "to give an inch and take a mile; to push one's luck",
+      "register": "neutral",
+      "example": "这次让他迟到了没挨批，下回他准得寸进尺，来得更晚。",
+      "exampleEn": "This time he was late and got away with it — next time he'll surely push his luck and come even later.",
+      "meaningZh": "得到一点好处后还要更多，越来越过分",
+      "usageNote": "Classic idiom warning against indulging someone. Mildly critical of the greedy party, very common in advice.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-kao-pu",
+    "expr:bu-neng-zhe-me-shuo",
+    "expr:wu-yu"
+  ],
+  "mission": {
+    "question": "如果名单上的名字真的是大刘，你觉得老王该按主席说的统一口径压下去，还是把事情捅出去？大刘自己都没吭声，咱们替他出头有必要吗？",
+    "questionEn": "If the extra name really is Da Liu's, should Lao Wang go along with the president's 'unified story', or blow the whistle? Da Liu hasn't even spoken up himself — is it really necessary to fight this for him?",
+    "mustUse": [
+      "expr:tong-yi-kou-jing",
+      "expr:bu-mai-zhang"
+    ],
+    "starter": "讲道理，我觉得老王应该……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-11T09:24:40.731Z",
+  "focus": {
+    "words": [
+      "省会",
+      "应急",
+      "正当",
+      "心脏",
+      "截至",
+      "绝大多数"
+    ],
+    "grammar": [
+      "g6-chu",
+      "g6-scope-adverbs"
+    ]
+  },
+  "grading": {
+    "knownCoverage": 0.9235537190082644,
+    "challengeShare": 0.13786008230452676,
+    "coverageByLevel": {
+      "1": 0.5826446280991735,
+      "2": 0.7293388429752066,
+      "3": 0.8119834710743802,
+      "4": 0.8471074380165289,
+      "5": 0.878099173553719,
+      "6": 0.9235537190082644,
+      "7": 0.96900826446281
+    },
+    "aboveLevel": [
+      "瓜子",
+      "塌",
+      "正经",
+      "大局",
+      "实话",
+      "追问",
+      "隐约",
+      "公示",
+      "流程",
+      "惯",
+      "攒",
+      "愣",
+      "震",
+      "不知",
+      "捅"
+    ],
+    "gradedAt": "2026-12-11T09:24:40.742Z"
+  }
+}
