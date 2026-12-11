@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "家人们，出大事了，咱们楼停电了，群里时时有人冒泡，已经炸了。",
-      "en": "Guys, huge news—our building just lost power and the group chat keeps buzzing nonstop, it's blowing up.",
+      "text": "家人们，出大事了，咱们楼停电了，群里已经炸了。",
+      "en": "Guys, huge news—our building just lost power and the group chat is blowing up.",
       "tone": "hook",
       "pauseAfterMs": 300
     },
@@ -203,8 +203,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我觉得吧，现在表白墙都成主流了，你要真喜欢人家，明天电来了就直接去说，别等错过了再后悔。",
-      "en": "The way I see it, confession walls are the mainstream now. If you really like her, go tell her the moment the power's back tomorrow. Don't wait until you miss your chance and regret it.",
+      "text": "我觉得吧，你要真喜欢人家，明天电来了就直接去说，别等错过了再后悔。",
+      "en": "The way I see it, if you really like her, go tell her the moment the power's back tomorrow. Don't wait until you miss your chance and regret it.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -372,9 +372,7 @@
       "和谐",
       "出行",
       "清洁工",
-      "景点",
-      "主流",
-      "时时"
+      "景点"
     ],
     "grammar": [
       "g5-bude-liao",
@@ -382,21 +380,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8957528957528957,
-    "challengeShare": 0.10424710424710425,
+    "knownCoverage": 0.9013806706114399,
+    "challengeShare": 0.09861932938856016,
     "coverageByLevel": {
-      "1": 0.5617760617760618,
-      "2": 0.7084942084942085,
-      "3": 0.7837837837837838,
-      "4": 0.833976833976834,
-      "5": 0.8957528957528957,
-      "6": 0.9343629343629344,
-      "7": 0.9768339768339769
+      "1": 0.5680473372781065,
+      "2": 0.7120315581854043,
+      "3": 0.7889546351084813,
+      "4": 0.8402366863905325,
+      "5": 0.9013806706114399,
+      "6": 0.9349112426035503,
+      "7": 0.9763313609467456
     },
     "aboveLevel": [
       "停电",
-      "时时",
-      "泡",
       "炸",
       "照明",
       "后勤",
@@ -421,13 +417,12 @@
       "帖子",
       "有没有",
       "兜",
-      "主流",
       "错过",
       "来电",
       "壳",
       "掏",
       "哎"
     ],
-    "gradedAt": "2026-12-11T14:42:48.578Z"
+    "gradedAt": "2026-12-11T15:12:54.729Z"
   }
 }

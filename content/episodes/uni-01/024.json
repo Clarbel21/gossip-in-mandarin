@@ -59,13 +59,6 @@
     },
     {
       "speaker": "akai",
-      "text": "实在不行你就说日语呗，主席一听，诶，这孩子有才华！",
-      "en": "Worst case, just speak Japanese to him — the president will go, 'Whoa, this kid's got talent!'",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "akai",
       "text": "笑死。你就说：主席，您今天真迷人！您请我吃啥？烤鸭还是火锅？他买单你就点最贵的。",
       "en": "Hilarious. Just say: President, you look charming today! So what are you treating me to? Roast duck or hotpot? If he's paying, order the priciest thing.",
       "tone": "teasing",
@@ -112,8 +105,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "你们俩别吵了。反正我早知道这趟不轻松，结果怎么样还真难以预料，我心里全没底，感觉自己都偏离轨道了。",
-      "en": "Stop arguing, you two. Anyway, I knew this wouldn't be easy — how it turns out is really hard to predict, and I've got zero confidence. I feel like I've completely gone off track.",
+      "text": "你们俩别吵了。反正我早知道这趟不轻松，结果怎么样还真难以预料，我心里全没底。",
+      "en": "Stop arguing, you two. Anyway, I knew this wouldn't be easy — how it turns out is really hard to predict, and I've got zero confidence.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -201,8 +194,8 @@
     },
     {
       "speaker": "akai",
-      "text": "烤鸭你先帮我收藏一下，等你谈完出来咱俩一人一份。",
-      "en": "Hang on to one of those roast ducks for me — when you're done we'll each take one.",
+      "text": "烤鸭你先帮我留着，等你谈完出来咱俩一人一份。",
+      "en": "Save that roast duck for me. When you are done talking, we will split it.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -384,24 +377,21 @@
       "光辉",
       "争夺",
       "馒头",
-      "平台",
-      "日语",
-      "轨道",
-      "收藏"
+      "平台"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8864,
-    "challengeShare": 0.1264,
+    "knownCoverage": 0.893687707641196,
+    "challengeShare": 0.11960132890365449,
     "coverageByLevel": {
-      "1": 0.5648,
-      "2": 0.7072,
-      "3": 0.7888,
-      "4": 0.8416,
-      "5": 0.8864,
-      "6": 0.9296,
-      "7": 0.9664
+      "1": 0.5681063122923588,
+      "2": 0.7093023255813954,
+      "3": 0.7940199335548173,
+      "4": 0.8471760797342193,
+      "5": 0.893687707641196,
+      "6": 0.9318936877076412,
+      "7": 0.96843853820598
     },
     "aboveLevel": [
       "磨",
@@ -413,8 +403,6 @@
       "从头",
       "久仰",
       "光辉",
-      "日语",
-      "才华",
       "火锅",
       "争夺",
       "当着",
@@ -423,8 +411,6 @@
       "核实",
       "趟",
       "预料",
-      "偏",
-      "轨道",
       "说真的",
       "只顾",
       "胃口",
@@ -447,11 +433,10 @@
       "家常",
       "端",
       "虚",
-      "收藏",
       "嘛",
       "玩意儿",
       "开口"
     ],
-    "gradedAt": "2026-12-11T14:46:34.002Z"
+    "gradedAt": "2026-12-11T15:12:54.813Z"
   }
 }

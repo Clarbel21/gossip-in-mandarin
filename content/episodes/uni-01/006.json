@@ -111,8 +111,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "家人们，露馅儿了吧！哪个饿疯的男性给自己点奶茶加寿司？",
-      "en": "Guys, busted! What starving male would order milk tea and sushi for himself?",
+      "text": "家人们，露馅儿了吧！哪个饿疯的男生给自己点奶茶加寿司？",
+      "en": "Guys, busted! What starving guy orders milk tea and sushi for himself?",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -163,8 +163,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "行，那我给你算笔账。一份外卖二十，你要一路送下去，一个月就是六百。拿金钱买感动，连个小费都没有，何苦呢？",
-      "en": "Fine, let me do the math. Twenty per order—if you keep this up, that's six hundred a month. Spending money to buy someone's affection without even a tip—why put yourself through that?",
+      "text": "行，那我给你算笔账。一份外卖二十，你要一路送下去，一个月就是六百。拿金钱买感动，何苦呢？",
+      "en": "Fine, let me do the math. Twenty per order—if you keep this up, that's six hundred a month. Spending money to buy someone's affection—why put yourself through that?",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -246,8 +246,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "来来来，麦克风给你，你上台跟大家说说，这个小雨到底是谁？",
-      "en": "Here, take the mic—get up here and tell everyone face to face: who exactly is this Xiaoyu?",
+      "text": "来来来，麦克风给你，你对着麦跟大家说说，这个小雨到底是谁？",
+      "en": "Here, take the mic—tell everyone face to face: who exactly is this Xiaoyu?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -372,11 +372,8 @@
       "金钱",
       "空闲",
       "强壮",
-      "男性",
       "排行榜",
-      "上台",
-      "同行",
-      "小费"
+      "同行"
     ],
     "grammar": [
       "g5-degree-adverbs",
@@ -384,16 +381,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9034608378870674,
-    "challengeShare": 0.0965391621129326,
+    "knownCoverage": 0.9047619047619048,
+    "challengeShare": 0.09523809523809523,
     "coverageByLevel": {
-      "1": 0.6083788706739527,
-      "2": 0.7650273224043715,
-      "3": 0.8269581056466302,
-      "4": 0.8761384335154827,
-      "5": 0.9034608378870674,
-      "6": 0.941712204007286,
-      "7": 0.97632058287796
+      "1": 0.6117216117216118,
+      "2": 0.7692307692307693,
+      "3": 0.8296703296703297,
+      "4": 0.8791208791208791,
+      "5": 0.9047619047619048,
+      "6": 0.9395604395604396,
+      "7": 0.9743589743589743
     },
     "aboveLevel": [
       "啦",
@@ -417,7 +414,6 @@
       "情报",
       "账",
       "金钱",
-      "小费",
       "虚",
       "情",
       "哦",
@@ -428,9 +424,8 @@
       "截",
       "注",
       "别说",
-      "麦克风",
-      "上台"
+      "麦克风"
     ],
-    "gradedAt": "2026-12-11T14:42:30.115Z"
+    "gradedAt": "2026-12-11T15:12:54.715Z"
   }
 }
