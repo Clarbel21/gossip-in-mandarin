@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaozhou",
-      "text": "那个……昨晚猫的事，我想好了，今天我亲自去找张叔道歉，你们看行不？",
-      "en": "So... about the cat thing last night. I've decided—I'll go apologize to Uncle Zhang myself today. Is that okay?",
+      "text": "那个……昨晚猫的事，我想好了，今天我亲自去找张叔道歉，好不容易才下定决心，你们看行不？",
+      "en": "So... about the cat thing last night. I've decided—I'll go apologize to Uncle Zhang myself today. Took me forever to work up the resolve. Is that okay?",
       "tone": "confiding",
       "pauseAfterMs": 200
     },
@@ -107,8 +107,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……我觉得吧，他可能也有自己的困扰，还款压力什么的，要不……算了。",
-      "en": "Um... I think maybe he had his own troubles too, like repayment pressure. Or... never mind.",
+      "text": "那个……我觉得吧，他可能也有自己的困扰，日子还没走上轨道，还款压力什么的，要不……算了。",
+      "en": "Um... I think maybe he had his own troubles too—his life hasn't gotten on track, what with the repayment pressure. Or... never mind.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -144,8 +144,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "省心？你这就叫客气过头了。敢情你以前把他当偶像供着呢？我听着都替你生气，他活该，那些酸奶都记你账上。",
-      "en": "Less hassle? You are way too polite. Did you treat him like an idol before? It makes me angry just hearing it. He deserves it, and all that yoghurt went on your tab.",
+      "text": "省心？你这就叫客气过头了。敢情你以前把他当维生素供着呢？我听着都替你生气，他活该，那些酸奶都记你账上。",
+      "en": "Less hassle? You are way too polite. Did you treat him like a daily vitamin you couldn't live without? It makes me angry just hearing it. He deserves it, and all that yoghurt went on your tab.",
       "tone": "teasing",
       "pauseAfterMs": 500,
       "targets": [
@@ -215,8 +215,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "悬什么悬，真到那步咱们搬远点儿呗，天塌了先吃饱。哎，冰箱那酸奶到底谁喝的？",
-      "en": "Shaky nothing—if it comes to that we just move farther out. Eat first, panic later. Hey, whose were those yogurts in the fridge anyway?",
+      "text": "悬什么悬，真到那步咱们搬到胡同儿里去呗，天塌了先吃饱。哎，冰箱那酸奶到底谁喝的？",
+      "en": "Shaky nothing—if it comes to that we just move into one of those old alley lanes. Eat first, panic later. Hey, whose were those yogurts in the fridge anyway?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -366,7 +366,11 @@
       "化学",
       "迎来",
       "补课",
-      "症状"
+      "症状",
+      "胡同儿",
+      "好不容易",
+      "轨道",
+      "维生素"
     ],
     "grammar": [
       "g6-dong-a-xi-a",
@@ -375,16 +379,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.938622754491018,
-    "challengeShare": 0.12724550898203593,
+    "knownCoverage": 0.9411764705882353,
+    "challengeShare": 0.12794117647058822,
     "coverageByLevel": {
-      "1": 0.5793413173652695,
-      "2": 0.7215568862275449,
-      "3": 0.8098802395209581,
-      "4": 0.8488023952095808,
-      "5": 0.8862275449101796,
-      "6": 0.938622754491018,
-      "7": 0.9730538922155688
+      "1": 0.5779411764705882,
+      "2": 0.7205882352941176,
+      "3": 0.8088235294117647,
+      "4": 0.8485294117647059,
+      "5": 0.8852941176470588,
+      "6": 0.9411764705882353,
+      "7": 0.975
     },
     "aboveLevel": [
       "担当",
@@ -408,6 +412,6 @@
       "塌",
       "唉"
     ],
-    "gradedAt": "2026-12-11T15:17:30.071Z"
+    "gradedAt": "2026-12-11T16:37:55.302Z"
   }
 }

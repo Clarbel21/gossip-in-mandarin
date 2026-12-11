@@ -93,8 +93,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "十有八九不是带人租，是准备挂牌卖房。",
-      "en": "Nine times out of ten they're not renting it out — they're getting ready to list it for sale.",
+      "text": "十有八九不是带人租，是准备挂牌卖房。这地段房价眼看着升值，房东能不心动吗？",
+      "en": "Nine times out of ten they're not renting it out — they're getting ready to list it for sale. Prices in this area keep going up in value; how could the landlord not be tempted?",
       "tone": "twist",
       "pauseAfterMs": 500,
       "targets": [
@@ -339,7 +339,8 @@
       "预约",
       "娃娃",
       "拆迁",
-      "顽皮"
+      "顽皮",
+      "升值"
     ],
     "grammar": [
       "g6-ba4",
@@ -347,16 +348,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9221014492753623,
-    "challengeShare": 0.12839059674502712,
+    "knownCoverage": 0.9219858156028369,
+    "challengeShare": 0.13274336283185842,
     "coverageByLevel": {
-      "1": 0.6032608695652174,
-      "2": 0.7282608695652174,
-      "3": 0.7971014492753623,
-      "4": 0.8387681159420289,
-      "5": 0.8840579710144928,
-      "6": 0.9221014492753623,
-      "7": 0.9655797101449275
+      "1": 0.601063829787234,
+      "2": 0.723404255319149,
+      "3": 0.7943262411347518,
+      "4": 0.8351063829787234,
+      "5": 0.8794326241134752,
+      "6": 0.9219858156028369,
+      "7": 0.9663120567375887
     },
     "aboveLevel": [
       "拨",
@@ -367,6 +368,7 @@
       "要不",
       "辞",
       "委婉",
+      "地段",
       "试探",
       "从头",
       "当面",
@@ -380,6 +382,6 @@
       "筒",
       "门铃"
     ],
-    "gradedAt": "2026-12-11T15:57:07.980Z"
+    "gradedAt": "2026-12-11T16:37:44.716Z"
   }
 }

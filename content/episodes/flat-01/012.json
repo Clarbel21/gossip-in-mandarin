@@ -45,8 +45,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用怕？我跟你说，她就是在摸底，跟胡同里打听事儿的大妈似的，房租一个字不问，光问猫。",
-      "en": "What's to be scared of? I'm telling you, she's just probing — like one of those alley grannies digging for gossip. Doesn't ask a word about rent, only about the cat.",
+      "text": "这还用怕？我跟你说，她就是在摸底，跟胡同里打听事儿的大妈似的，房租一个字不问，光问猫，还顺带问了问咱太阳能热水器是什么牌子。",
+      "en": "What's to be scared of? I'm telling you, she's just probing — like one of those alley grannies digging for gossip. Doesn't ask a word about rent, only about the cat, and even asked what brand our solar water heater is.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -65,8 +65,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "怕猫毛的人半夜问猫？这说不通啊。这日子过得跟研究所做课题似的，连猫抓不抓老鼠都得研究一遍。",
-      "en": "Someone worried about cat fur asking about it at midnight? That makes no sense. She's living like she's running a research project — even studying whether the cat catches mice.",
+      "text": "怕猫毛的人半夜问猫？这说不通啊。这日子过得跟研究所做课题似的，连猫抓不抓老鼠都得研究一遍。咱家又不是什么名胜古迹，至于这样吗？",
+      "en": "Someone worried about cat fur asking about it at midnight? That makes no sense. She's living like she's running a research project — even studying whether the cat catches mice. It's not some famous scenic spot, does she really need to inspect it like this?",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -121,8 +121,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "你看她发消息那调调，一口一个'贵住户'，跟念文件似的，不知道的还以为来了位处长。",
-      "en": "Look at how she texts — 'dear resident' this, 'dear resident' that, like she's reading an official memo. You'd think a department head moved in.",
+      "text": "你看她发消息那调调，一口一个'贵住户'，跟念文件似的，不知道的还以为来了位处长。下一条估计就让咱去物业领取登记表了。",
+      "en": "Look at how she texts — 'dear resident' this, 'dear resident' that, like she's reading an official memo. You'd think a department head moved in. Her next message will probably tell us to go pick up a registration form at the property office.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说哈——这么问下去，下一步是不是连咱们国籍都要查了嘛。",
+      "en": "Just saying — at this rate, next she'll be checking our nationality, right?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -362,7 +369,11 @@
       "指定",
       "不料",
       "不通",
-      "蝴蝶"
+      "蝴蝶",
+      "国籍",
+      "领取",
+      "太阳能",
+      "名胜"
     ],
     "grammar": [
       "g5-passive3",
@@ -371,22 +382,28 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8900343642611683,
-    "challengeShare": 0.11855670103092783,
+    "knownCoverage": 0.8875,
+    "challengeShare": 0.1203125,
     "coverageByLevel": {
-      "1": 0.5652920962199313,
-      "2": 0.7216494845360825,
-      "3": 0.8109965635738832,
-      "4": 0.852233676975945,
-      "5": 0.8900343642611683,
-      "6": 0.936426116838488,
-      "7": 0.9587628865979382
+      "1": 0.5578125,
+      "2": 0.71875,
+      "3": 0.8078125,
+      "4": 0.846875,
+      "5": 0.8875,
+      "6": 0.940625,
+      "7": 0.9625
     },
     "aboveLevel": [
       "震",
+      "顺",
+      "太阳能",
+      "热水器",
       "嘛",
       "不通",
       "老鼠",
+      "名胜",
+      "古迹",
+      "至于",
       "要不",
       "算了",
       "拖",
@@ -397,6 +414,7 @@
       "住户",
       "不知",
       "处长",
+      "领取",
       "聊",
       "跟上",
       "同",
@@ -417,6 +435,6 @@
       "指定",
       "理智"
     ],
-    "gradedAt": "2026-12-11T16:32:41.216Z"
+    "gradedAt": "2026-12-11T16:38:50.490Z"
   }
 }

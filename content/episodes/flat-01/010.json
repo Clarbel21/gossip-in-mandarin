@@ -238,8 +238,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "行行行，我不吵了，我去给我收集的那堆电池打包。",
-      "en": "Fine, fine, I'll stop arguing — I'll go pack up my collection of batteries.",
+      "text": "行行行，我不吵了，我去给我收集的那堆电池打包，顺带把阳台那棵果树也收拾了。",
+      "en": "Fine, fine, I'll stop arguing — I'll go pack up my collection of batteries, and deal with that fruit tree on the balcony too.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -252,8 +252,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "放心，那边小区治安好得很，绿化也不错，就是物业费贵，每个月支出又多了一大块。",
-      "en": "Don't worry, security there is great, and the greenery's nice too. The management fee is steep though; my monthly spending just went up a lot.",
+      "text": "放心，那边小区治安好得很，连毒品都进不来，绿化也不错，就是物业费贵，每个月支出又多了一大块。",
+      "en": "Don't worry, security there is great — even drugs couldn't get in — and the greenery's nice too. The management fee is steep though; my monthly spending just went up a lot.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -414,7 +414,9 @@
       "棕色",
       "托运",
       "此致",
-      "晕车"
+      "晕车",
+      "果树",
+      "毒品"
     ],
     "grammar": [
       "g5-pivot3",
@@ -422,16 +424,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8838095238095238,
-    "challengeShare": 0.11619047619047619,
+    "knownCoverage": 0.8817005545286506,
+    "challengeShare": 0.11829944547134935,
     "coverageByLevel": {
-      "1": 0.6095238095238096,
-      "2": 0.7276190476190476,
-      "3": 0.7942857142857143,
-      "4": 0.8152380952380952,
-      "5": 0.8838095238095238,
-      "6": 0.939047619047619,
-      "7": 0.9714285714285714
+      "1": 0.6044362292051756,
+      "2": 0.7208872458410351,
+      "3": 0.789279112754159,
+      "4": 0.8133086876155268,
+      "5": 0.8817005545286506,
+      "6": 0.9408502772643254,
+      "7": 0.9722735674676525
     },
     "aboveLevel": [
       "设计师",
@@ -466,11 +468,14 @@
       "文",
       "此致",
       "敬礼",
+      "顺",
+      "果树",
       "小区",
+      "毒品",
       "绿化",
       "陌生",
       "聊"
     ],
-    "gradedAt": "2026-12-11T16:32:41.211Z"
+    "gradedAt": "2026-12-11T16:38:22.263Z"
   }
 }
