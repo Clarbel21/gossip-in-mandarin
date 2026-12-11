@@ -111,14 +111,14 @@
     },
     {
       "speaker": "ajie",
-      "text": "别吧，我听着这哪是新流程，分明是想让你们部门自己分裂，然后有人好看戏。",
-      "en": "Uh, no — the way I hear it, that's not a new process. It's clearly about getting your department to split itself apart so someone can sit back and watch.",
+      "text": "别吧，我听着这哪是新流程，分明是想让你们部门自己分裂，然后有人好看戏。人家等着坐第一排当影迷呢。",
+      "en": "Uh, no — the way I hear it, that's not a new process. It's clearly about getting your department to split itself apart so someone can sit back and watch. They're just waiting for a front-row seat like movie fans.",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "闹了半天，是让你们部门自己写裁员口径。到时候真裁了人，锅就是你们的。",
-      "en": "So after all that, they want your department to write the layoff wording yourselves. When the cuts actually land, the blame lands on you.",
+      "text": "闹了半天，是让你们部门自己写裁员口径。到时候真裁了人，锅就是你们的。这文档在系统里一传输，记录全留着。",
+      "en": "So after all that, they want your department to write the layoff wording yourselves. When the cuts actually land, the blame lands on you. And once that doc transmits through the system, the records all stay there.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -127,8 +127,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "那我不写不就行了？",
-      "en": "Then I just won't write it, right?",
+      "text": "那我不写不就行了？我又不是搞科研的，这种玩意儿我整不明白。",
+      "en": "Then I just won't write it, right? I'm not doing research here — I can't make heads or tails of this stuff.",
       "tone": "curious",
       "pauseAfterMs": 0
     },
@@ -371,7 +371,10 @@
       "增值",
       "恰恰",
       "构建",
-      "分裂"
+      "分裂",
+      "传输",
+      "科研",
+      "影迷"
     ],
     "grammar": [
       "g6-conj-sentences",
@@ -379,16 +382,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9365384615384615,
-    "challengeShare": 0.11324376199616124,
+    "knownCoverage": 0.9370503597122302,
+    "challengeShare": 0.11669658886894076,
     "coverageByLevel": {
-      "1": 0.5769230769230769,
-      "2": 0.7134615384615385,
-      "3": 0.801923076923077,
-      "4": 0.8346153846153846,
-      "5": 0.8923076923076924,
-      "6": 0.9365384615384615,
-      "7": 0.9826923076923076
+      "1": 0.5737410071942446,
+      "2": 0.710431654676259,
+      "3": 0.7985611510791367,
+      "4": 0.8327338129496403,
+      "5": 0.8884892086330936,
+      "6": 0.9370503597122302,
+      "7": 0.9838129496402878
     },
     "aboveLevel": [
       "露面",
@@ -403,6 +406,7 @@
       "分明",
       "裁员",
       "口径",
+      "玩意儿",
       "坑",
       "糊",
       "和气",
@@ -411,6 +415,6 @@
       "呵",
       "棋"
     ],
-    "gradedAt": "2026-12-11T15:28:35.456Z"
+    "gradedAt": "2026-12-11T16:47:43.140Z"
   }
 }

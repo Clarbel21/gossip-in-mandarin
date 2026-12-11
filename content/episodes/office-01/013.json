@@ -131,10 +131,17 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶诶，周姐，你是不是跟王总有旧交情？是不是当年一起去灾区救灾、资助贫困学生……",
-      "en": "Hey hey, Zhou-jie, do you have history with the boss? Like, did you two go do disaster relief and help out poor students back in the day...",
+      "text": "诶诶，周姐，你是不是跟王总有旧交情？是不是当年一起去灾区救灾、资助贫困学生……听说他还是军人出身呢？",
+      "en": "Hey hey, Zhou-jie, do you have history with the boss? Like, did you two go do disaster relief and help out poor students back in the day... I heard he was in the military, you know?",
       "tone": "excited",
       "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我跟你说，我听说王总当年在沙漠待过，还练过射击，说不定他们俩是战友呢！",
+      "en": "I'm telling you, I heard Boss Wang spent time in the desert back in the day and even trained in shooting—maybe they were army buddies!",
+      "tone": "excited",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -219,6 +226,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "ajie",
+      "text": "行吧，照你这个挖法，下回是不是连人家车牌号都得查？",
+      "en": "Sure. At the rate you dig, next thing you'll be looking up their license plate numbers.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "这个瓜我先订下了啊，不许退票！阿杰，你猜里面聊什么呢？",
       "en": "I'm calling dibs on this piece of gossip—no refunds! A-jie, guess what they're talking about in there?",
@@ -233,8 +247,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我昨晚在健身俱乐部还碰见小美穿着新背心跟丽丽一块儿跑步呢……她们俩到底什么关系啊？",
-      "en": "I even ran into Xiao-mei last night at the gym club, jogging with Li-li in a matching tank top... what exactly is their relationship?",
+      "text": "我昨晚在健身俱乐部还碰见小美穿着新背心跟丽丽一块儿跑步呢……她们俩到底什么关系啊？不过小美平时是挺好学的，见谁都问东问西。",
+      "en": "I even ran into Xiao-mei last night at the gym club, jogging with Li-li in a matching tank top... what exactly is their relationship? Though Xiao-mei is pretty eager to learn—she asks everyone about everything.",
       "tone": "curious",
       "pauseAfterMs": 0
     },
@@ -371,7 +385,12 @@
       "出台",
       "丰收",
       "贫困",
-      "参展"
+      "参展",
+      "沙漠",
+      "军人",
+      "射击",
+      "车牌",
+      "好学"
     ],
     "grammar": [
       "g5-direction-time",
@@ -379,16 +398,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9042316258351893,
-    "challengeShare": 0.09799554565701558,
+    "knownCoverage": 0.9094488188976378,
+    "challengeShare": 0.09251968503937008,
     "coverageByLevel": {
-      "1": 0.5723830734966593,
-      "2": 0.6904231625835189,
-      "3": 0.7661469933184856,
-      "4": 0.8240534521158129,
-      "5": 0.9042316258351893,
-      "6": 0.933184855233853,
-      "7": 0.9732739420935412
+      "1": 0.5767716535433071,
+      "2": 0.6968503937007874,
+      "3": 0.7677165354330708,
+      "4": 0.8287401574803149,
+      "5": 0.9094488188976378,
+      "6": 0.9389763779527559,
+      "7": 0.9763779527559056
     },
     "aboveLevel": [
       "裁员",
@@ -408,17 +427,20 @@
       "指向",
       "交情",
       "贫困",
+      "出身",
+      "战友",
       "功",
       "八卦",
       "照常",
       "要不",
       "发起",
+      "挖",
       "退票",
       "聊",
       "穿着",
       "背心",
       "参展"
     ],
-    "gradedAt": "2026-12-11T16:09:09.582Z"
+    "gradedAt": "2026-12-11T16:47:58.539Z"
   }
 }
