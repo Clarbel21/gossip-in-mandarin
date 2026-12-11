@@ -17,6 +17,25 @@ function loadGrammar(file = path.join(ROOT, 'data', 'curriculum', 'grammar.json'
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
 }
 
+function loadDrills(file = path.join(ROOT, 'content', 'drills', 'hsk-words.json')) {
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).words : [];
+}
+
+/**
+ * Coverage in the app overall: a word counts if a story uses it (as in buildCoverage)
+ * or it has an HSK word drill (content/drills/hsk-words.json, contracts §9).
+ */
+function appCoverage(storyCoverage, drills = []) {
+  const drilled = new Set(drills.map((d) => d.term));
+  const out = {};
+  for (const level of Object.keys(storyCoverage.words)) {
+    const w = storyCoverage.words[level];
+    const uncovered = w.uncovered.filter((x) => !drilled.has(x.word));
+    out[level] = { total: w.total, covered: w.total - uncovered.length, uncovered };
+  }
+  return out;
+}
+
 function episodeText(ep) {
   return [
     ...(ep.lines || []).map((l) => l.text || ''),
@@ -135,4 +154,4 @@ function formatReport(coverage) {
     .join('\n');
 }
 
-module.exports = { buildCoverage, pickFocus, focusLevel, PHASE_BAR, formatReport, loadVocab, loadGrammar, episodeText, LEVELS };
+module.exports = { buildCoverage, appCoverage, loadDrills, pickFocus, focusLevel, PHASE_BAR, formatReport, loadVocab, loadGrammar, episodeText, LEVELS };

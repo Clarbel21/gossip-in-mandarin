@@ -17,7 +17,7 @@ export interface LessonResult { xp: number; total: number; firstTry: number; sec
 interface Props {
   items: Exercise[]          // from buildLesson (after an episode) or buildReview (due expressions)
   cast: CastMember[]         // for voices and speaker avatars
-  mode?: 'lesson' | 'review'
+  mode?: 'lesson' | 'review' | 'drill'
   streak: number
   onClose(): void
   onFinish(r: LessonResult): void
@@ -190,7 +190,7 @@ export function Lesson({ items, cast, mode = 'lesson', streak, onClose, onFinish
       </div>
       {combo >= 3 && status === 'right' && <div className="combo" role="status"><FlameIcon size={16} />连对 {combo} 题！</div>}
 
-      <h2 className="lesson-q zh">{TITLE[ex.kind]}</h2>
+      <h2 className="lesson-q zh">{mode === 'drill' && ex.kind === 'meaning' ? '这个词是什么意思？' : TITLE[ex.kind]}</h2>
 
       {ex.kind === 'meaning' && (
         <div className="lesson-prompt">
@@ -308,7 +308,7 @@ function highlight(text: string, term: string) {
   return <>{text.slice(0, at)}<mark className="term-mark">{term}</mark>{text.slice(at + term.length)}</>
 }
 
-function Finish({ cast, mode, r, streak, onMission, onHome }: { cast: CastMember[]; mode: 'lesson' | 'review'; r: LessonResult; streak: number; onMission?(): void; onHome(): void }) {
+function Finish({ cast, mode, r, streak, onMission, onHome }: { cast: CastMember[]; mode: 'lesson' | 'review' | 'drill'; r: LessonResult; streak: number; onMission?(): void; onHome(): void }) {
   const acc = Math.round((r.firstTry / Math.max(r.total, 1)) * 100)
   const mins = Math.floor(r.seconds / 60)
   const secs = String(r.seconds % 60).padStart(2, '0')
@@ -316,7 +316,7 @@ function Finish({ cast, mode, r, streak, onMission, onHome }: { cast: CastMember
     <div className="screen center lesson-finish">
       <div className="confetti" aria-hidden="true">{Array.from({ length: 18 }, (_, i) => <i key={i} style={{ ['--i' as string]: i }} />)}</div>
       {cast[0] ? <CharacterAvatar id={cast[0].id} name={cast[0].name} mood="smug" size={120} /> : <TrophyIcon size={110} />}
-      <h1 className="finish-title zh">{mode === 'review' ? '复盘完成！' : '本课完成！'}</h1>
+      <h1 className="finish-title zh">{mode === 'review' ? '复盘完成！' : mode === 'drill' ? '这组词学完了！' : '本课完成！'}</h1>
       <p className="screen-sub">{acc === 100 ? '全对，一题没错！' : '错的题已经帮你再练了一遍。'}</p>
       <div className="stat-row">
         <div className="stat yellow"><b>总经验</b><span>+{r.xp} XP</span></div>

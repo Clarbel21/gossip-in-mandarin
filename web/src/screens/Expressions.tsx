@@ -19,7 +19,7 @@ export function Expressions({ bank, learner, speak, openEp, onMission, missionDo
   return (
     <div className="screen">
       <h1 className="screen-title">表达本</h1>
-      <p className="screen-sub">{Object.keys(learner.expressions).length} 个表达 · {Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)} 次说出口</p>
+      <p className="screen-sub">{Object.keys(learner.expressions).filter((id) => !id.startsWith('hsk:')).length} 个表达 · {Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)} 次说出口</p>
 
       {hasOpen && (
         <button className="mission-cta" onClick={onMission}>

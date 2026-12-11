@@ -20,3 +20,4 @@ export function sameText(a: string, b: string): boolean
 export function saidTerm(transcript: string, term: string): boolean
 export function lessonXp(total: number, firstTryCorrect: number): number
 export function buildReview(due: Expression[], pool?: Expression[], seed?: number | string, max?: number): Exercise[]
+export function buildDrill(words: Expression[], pool?: Expression[], seed?: number | string): Exercise[]

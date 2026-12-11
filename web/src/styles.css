@@ -404,3 +404,21 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .node-pop-hint { font-weight: 800; }
 @keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -4px; } }
 @media (prefers-reduced-motion: reduce) { .node.current, .path-bubble { animation: none; } }
+
+/* HSK word drills (Feed entry + hub). Same card language as .goal / .unit. */
+.drill-entry { display: flex; align-items: center; gap: 12px; background: var(--sky-soft); border-radius: 18px; padding: 12px 14px; border: 0; width: 100%; text-align: left; margin-top: 10px; box-shadow: 0 4px 0 #c8e7fc; }
+.drill-entry:active { transform: translateY(4px); box-shadow: none; }
+.drill-entry-badge { width: 46px; height: 46px; border-radius: 14px; background: var(--sky); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900; flex: none; }
+.drill-entry-go { font-size: 26px; font-weight: 900; color: var(--sky-text); }
+.drill-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 6px; }
+.drill-head > div { display: flex; flex-direction: column; gap: 4px; }
+.drill-card { border: 2px solid var(--line); border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 10px; margin-top: 14px; box-shadow: 0 4px 0 var(--line); }
+.drill-card.green { border-color: #bfe9cf; box-shadow: 0 4px 0 #bfe9cf; }
+.drill-card.sky { border-color: #c8e7fc; box-shadow: 0 4px 0 #c8e7fc; }
+.drill-card.sky .progress > span { background: var(--sky); }
+.drill-card-top { display: flex; align-items: baseline; justify-content: space-between; }
+.drill-card-top b { font-size: 20px; font-weight: 900; }
+.drill-card-top span { font-size: 14px; color: var(--muted); }
+.drill-blurb { margin: 0; font-size: 14px; color: var(--muted); }
+.drill-next { margin: 0; font-size: 15px; color: var(--ink); }
+.drill-done { margin: 0; display: flex; align-items: center; gap: 6px; color: var(--green-text); font-size: 15px; }

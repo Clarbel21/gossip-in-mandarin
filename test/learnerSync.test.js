@@ -206,3 +206,10 @@ test('lesson XP validates and merges per day without losing XP', async () => {
   assert.ok(validateLearner(merged));
   assert.ok(!validateLearner({ ...state, xp: { total: -1, byDay: {} } }));
 });
+
+test('learner state accepts HSK drill word ids next to expression ids', () => {
+  const { validateLearner } = require('../server/learnerStore');
+  const ok = { ...state, expressions: { ...state.expressions, 'hsk:胡同儿': card, 'hsk:从而': card } };
+  assert.ok(validateLearner(ok), JSON.stringify(validateLearner.errors));
+  assert.ok(!validateLearner({ ...state, expressions: { 'hsk:abc': card } }));
+});

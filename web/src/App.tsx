@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { EpisodeV2 } from './types'
-import { EPISODES, SERIES, EXPRESSION_INDEX } from './content'
+import { EPISODES, SERIES, EXPRESSION_INDEX, DRILL_WORDS, DRILL_INDEX } from './content'
 import { addExpressions, addXp, completeEpisode, dueToday, gradeExpression, loadState, markUsedInSpeech, saveState } from './state/learner'
 import { buildLesson } from './lesson/build.mjs'
 import type { Exercise } from './lesson/build.mjs'
@@ -9,6 +9,7 @@ import { Player } from './screens/Player'
 import { Expressions } from './screens/Expressions'
 import { Mission } from './screens/Mission'
 import { Review } from './screens/Review'
+import { Drills } from './screens/Drills'
 import { Profile } from './screens/Profile'
 import { Progress } from './screens/Progress'
 import { Lesson, LessonResult } from './screens/Lesson'
@@ -17,12 +18,12 @@ import { useLearnerSync } from './state/learnerSync'
 import { zhVoices } from './tts/voices'
 import { TabBook, TabFeed, TabMe, TabReview } from './components/Icons'
 
-type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress'
+type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress' | 'drills'
 
 // Where the phone's back gesture / button goes from each screen. 'feed' is home:
 // back from home leaves the app, like any native app.
 const PARENT: Record<Tab, Tab> = {
-  feed: 'feed', player: 'feed', lesson: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile',
+  feed: 'feed', player: 'feed', lesson: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile', drills: 'feed',
 }
 
 function useOnline() {
@@ -91,6 +92,9 @@ export default function App() {
   [learner.expressions])
 
   const pool = useMemo(() => Object.values(EXPRESSION_INDEX), [])
+  // Daily review covers story expressions and learned HSK drill words alike.
+  const reviewIndex = useMemo(() => ({ ...EXPRESSION_INDEX, ...DRILL_INDEX }), [])
+  const [drillActive, setDrillActive] = useState(false)
   // A review quiz hides the tab bar like a lesson; the empty state keeps it.
   const [reviewActive, setReviewActive] = useState(false)
   useEffect(() => { if (tab === 'review') setReviewActive(dueToday(learner).length > 0) }, [tab, reviewSession])
@@ -124,6 +128,15 @@ export default function App() {
   }
 
 
+  // Drill set done: XP, and each new word enters the schedule (missed → comes back sooner).
+  const finishedDrill = (r: LessonResult, ids: string[]) => {
+    setLearner((s0) => {
+      let s = addExpressions(addXp(s0, r.xp), ids)
+      for (const p of r.practised) s = gradeExpression(s, p.id, p.ok ? 2 : 1)
+      return s
+    })
+  }
+
   const speak = (text: string) => {
     if (!('speechSynthesis' in window)) return
     window.speechSynthesis.cancel()
@@ -142,7 +155,7 @@ export default function App() {
         <div className="app-banner" role="status">离线中 · 剧集和复盘照样能用</div>
       )}
       <main className="app-main" ref={mainRef}>
-        {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} />}
+        {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} onDrills={() => setTab('drills')} drillWords={DRILL_WORDS} />}
         {tab === 'player' && openEp && (
           <Player episode={openEp} onBack={() => setTab('feed')} onFinished={finishedListening} />
         )}
@@ -168,23 +181,26 @@ export default function App() {
         )}
         {tab === 'expr' && <Expressions bank={bank} learner={learner} speak={speak} openEp={openEp} onMission={() => setTab('mission')} missionDone={missionDone} />}
         {tab === 'review' && (
-          <Review key={reviewSession} index={EXPRESSION_INDEX} learner={learner} onFinish={finishedReview} onHome={() => setTab('feed')} />
+          <Review key={reviewSession} index={reviewIndex} learner={learner} onFinish={finishedReview} onHome={() => setTab('feed')} />
         )}
         {tab === 'profile' && (
           <>
             <Profile
               learner={learner}
-              bankSize={Object.keys(learner.expressions).length}
+              bankSize={Object.keys(learner.expressions).filter((id) => !id.startsWith('hsk:')).length}
               usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
               onProgress={() => setTab('progress')}
             />
             <ProgressSync sync={progressSync} learner={learner} onImport={setLearner} />
           </>
         )}
+        {tab === 'drills' && (
+          <Drills words={DRILL_WORDS} learner={learner} onFinish={finishedDrill} onHome={() => setTab('feed')} onActive={setDrillActive} />
+        )}
         {tab === 'progress' && <Progress learner={learner} onBack={() => setTab('profile')} />}
       </main>
 
-      {!(tab === 'lesson' || (tab === 'review' && reviewActive)) && <nav className="tabbar" aria-label="主导航">
+      {!(tab === 'lesson' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
         {([
           ['feed', '追剧', TabFeed],
           ['expr', '表达本', TabBook],
