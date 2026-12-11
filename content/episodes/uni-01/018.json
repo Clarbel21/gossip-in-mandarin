@@ -45,6 +45,13 @@
     },
     {
       "speaker": "laowang",
+      "text": "别说了别说了，等会儿哪来的掌声，全校的笑声还差不多！",
+      "en": "Stop, stop — where would applause come from? More like laughter from the whole school!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
       "text": "完了完了，我腿都软了，紧张得不得了。",
       "en": "I'm done for, my legs are shaking — I'm incredibly nervous.",
       "tone": "confiding",
@@ -52,8 +59,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急。除非你想清楚要说什么，不然千万别硬着头皮上去。",
-      "en": "Don't panic. Unless you know exactly what you want to say, don't force yourself up there.",
+      "text": "先别急。除非你想清楚要说什么，不然千万别硬着头皮上去。要不我给你当搭档，帮你把把关？",
+      "en": "Don't panic. Unless you know exactly what you want to say, don't force yourself up there. How about I be your partner and help you check your lines?",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -371,7 +378,9 @@
       "清晨",
       "展现",
       "彩票",
-      "技能"
+      "技能",
+      "搭档",
+      "掌声"
     ],
     "grammar": [
       "g5-degree-comp2",
@@ -379,19 +388,25 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.908235294117647,
-    "challengeShare": 0.09176470588235294,
+    "knownCoverage": 0.8938053097345132,
+    "challengeShare": 0.1145374449339207,
     "coverageByLevel": {
-      "1": 0.5976470588235294,
-      "2": 0.7294117647058823,
-      "3": 0.788235294117647,
-      "4": 0.8423529411764706,
-      "5": 0.908235294117647,
-      "6": 0.9176470588235294,
-      "7": 0.9835294117647059
+      "1": 0.5929203539823009,
+      "2": 0.7234513274336283,
+      "3": 0.7809734513274337,
+      "4": 0.831858407079646,
+      "5": 0.8938053097345132,
+      "6": 0.9092920353982301,
+      "7": 0.9800884955752213
     },
     "aboveLevel": [
       "嘿",
+      "别说",
+      "掌声",
+      "笑声",
+      "要不",
+      "搭档",
+      "把关",
       "一面",
       "坦白",
       "表白",
@@ -417,6 +432,6 @@
       "补救",
       "换成"
     ],
-    "gradedAt": "2026-12-10T15:47:21.162Z"
+    "gradedAt": "2026-12-11T13:16:59.580Z"
   }
 }

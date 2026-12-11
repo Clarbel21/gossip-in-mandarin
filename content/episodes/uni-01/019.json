@@ -45,8 +45,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "完了，全是吃瓜帖。评论区都快被点燃了，一秒钟冒出两百条。",
-      "en": "It's over, it's all gossip posts. The comment section is on fire, two hundred new comments a second.",
+      "text": "完了，全是吃瓜帖。评论区都快被点燃了，吃瓜群众众多，一秒钟冒出两百条。",
+      "en": "It's over, it's all gossip posts. The comment section is on fire—there are tons of onlookers, two hundred new comments a second.",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -108,8 +108,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "谢了啊，夸人能不能别拐着弯损我。",
-      "en": "Thanks a lot. Can you compliment me without taking a roundabout jab at me?",
+      "text": "谢了啊，夸人能不能别拐着弯损我，这种夸法我不原谅啊。",
+      "en": "Thanks a lot. Can you compliment me without taking a roundabout jab at me? I don't forgive that kind of compliment.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -125,15 +125,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，你这是给他挖坑。全校都看着呢，第二天凑上去，人家想装看不见都不行。",
-      "en": "Be reasonable—you're digging him a hole. The whole school is watching; if he shows up again the next day, she can't even pretend not to see him.",
+      "text": "讲道理啊，你这是给他挖坑。全校都看着呢，第二天凑上去，人家想装看不见都不行，还得遭到围观。",
+      "en": "Be reasonable—you're digging him a hole. The whole school is watching; if he shows up again the next day, she can't even pretend not to see him, and he'll get gawked at by everyone.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
-      "text": "那有什么关系，脸皮厚吃个够，脸皮薄吃不着，这话你没听过？",
-      "en": "What's the harm? The thick-skinned eat their fill and the thin-skinned go hungry—never heard that saying?",
+      "text": "那有什么关系，脸皮厚吃个够，脸皮薄吃不着，这话你没听过？再说表白跟考试一样，砸了就补考呗。",
+      "en": "What's the harm? The thick-skinned eat their fill and the thin-skinned go hungry—never heard that saying? Besides, a confession is like an exam: if you bomb it, you just resit.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -172,8 +172,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "不管怎么说，先把话聊起来，后面才有机会解释清楚。",
-      "en": "Anyway, get the conversation going first—only then is there a chance to explain things properly.",
+      "text": "这就是说，先把话聊起来，后面才有机会解释清楚。",
+      "en": "In other words, get the conversation going first—only then is there a chance to explain things properly.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -186,8 +186,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "别听他的，偶遇？你今晚出现的风声都比消息先到。",
-      "en": "Don't listen to him. A 'coincidental' encounter? Word of you showing up would arrive before you do.",
+      "text": "别听他的，偶遇？你今晚出现的风声都比消息先到，想隐藏都隐藏不了。",
+      "en": "Don't listen to him. A 'coincidental' encounter? Word of you showing up would arrive before you do—you couldn't stay hidden if you tried.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -200,8 +200,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "发了。发出去的瞬间我就后悔了，一个字都不敢改回来。",
-      "en": "Sent. The second it went out I regretted it, and I don't dare change a single word.",
+      "text": "发了。发出去的瞬间我就后悔了，一个字都不敢改回来。就盼着她能原谅我这个'兔子'吧。",
+      "en": "Sent. The second it went out I regretted it, and I don't dare change a single word. All I can hope is that she forgives me for that 'bunny.'",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -384,7 +384,13 @@
       "等级",
       "杀毒",
       "无疑",
-      "能量"
+      "能量",
+      "众多",
+      "补考",
+      "隐藏",
+      "这就是说",
+      "遭到",
+      "原谅"
     ],
     "grammar": [
       "g5-time-adverbs",
@@ -392,16 +398,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9183303085299456,
-    "challengeShare": 0.0852994555353902,
+    "knownCoverage": 0.9001692047377327,
+    "challengeShare": 0.10321489001692047,
     "coverageByLevel": {
-      "1": 0.5771324863883848,
-      "2": 0.7386569872958257,
-      "3": 0.8148820326678766,
-      "4": 0.8602540834845736,
-      "5": 0.9183303085299456,
-      "6": 0.9346642468239564,
-      "7": 0.9745916515426497
+      "1": 0.5702199661590525,
+      "2": 0.7241962774957699,
+      "3": 0.7986463620981388,
+      "4": 0.8409475465313029,
+      "5": 0.9001692047377327,
+      "6": 0.9289340101522843,
+      "7": 0.9729272419627749
     },
     "aboveLevel": [
       "别看",
@@ -416,23 +422,31 @@
       "说真的",
       "拐",
       "损",
+      "原谅",
       "啦",
       "当面",
       "挖",
       "坑",
       "凑",
       "不见",
+      "遭到",
+      "再说",
+      "砸",
+      "补考",
       "尴尬",
       "气氛",
       "缓",
+      "这就是说",
       "聊",
+      "隐藏",
       "瞬间",
+      "盼",
       "熬",
       "盯",
       "吓人",
       "一行",
       "巧合"
     ],
-    "gradedAt": "2026-12-10T15:47:21.168Z"
+    "gradedAt": "2026-12-11T13:17:12.468Z"
   }
 }

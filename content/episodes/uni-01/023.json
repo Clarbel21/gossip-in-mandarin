@@ -38,8 +38,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，走两步的事儿。诶，主席请客不？我正好想吃烤鸭子。",
-      "en": "No big deal, it's two steps away. Hey, is the chairman treating? I've been craving roast duck.",
+      "text": "无所谓啦，走两步的事儿。诶，主席请客不？我天天在食堂吃豆制品，正好想吃口烤鸭子。",
+      "en": "No big deal, it's two steps away. Hey, is the chairman treating? I've been eating tofu stuff at the canteen every day — I've been craving roast duck.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -63,8 +63,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "老王，听我说，就三条：一，先听他把话说完；二，别急着表态；三，奖学金必须问清楚。",
-      "en": "Lao Wang, just three things: one, hear him out; two, don't commit too fast; three, you MUST get clarity on the scholarship.",
+      "text": "老王，听我说，就三条：一，先听他把话说完；二，别急着表态；三，奖学金必须问清楚。你要帮就得全力帮，不帮就趁早拒绝。",
+      "en": "Lao Wang, just three things: one, hear him out; two, don't commit too fast; three, you MUST get clarity on the scholarship. If you help, give it your all; if not, refuse early.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -84,8 +84,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "家人们，刚回来。你们猜他第一句话说什么？他夸我书法好！说表白墙那手字一眼就认出来了。",
-      "en": "Guys, I'm back. Guess what he said first? He praised my handwriting! Recognized it from the confession wall instantly.",
+      "text": "家人们，刚回来。你们猜他第一句话说什么？他夸我书法好！还问我是不是从小练毛笔，说表白墙那手字一眼就认出来了。",
+      "en": "Guys, I'm back. Guess what he said first? He praised my handwriting! Even asked if I'd practiced brush calligraphy since I was a kid — recognized it from the confession wall instantly.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -112,8 +112,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "对啊！我就是这么想的。评分处有个主管管着，旁边还跟着个助理。他说外人一露面就打草惊蛇，我一个普通学生反而方便。",
-      "en": "Exactly! That's what I thought. A supervisor handles the scoring, and he even has an assistant by his side. He says an outsider showing up would tip people off — an ordinary student like me can move freely.",
+      "text": "对啊！我就是这么想的。评分处有个主管管着，旁边还跟着个助理，听说节假日都坐班。他说外人一露面就打草惊蛇，我一个普通学生反而方便。",
+      "en": "Exactly! That's what I thought. A supervisor handles the scoring, and he even has an assistant by his side — apparently he works even on public holidays. He says an outsider showing up would tip people off — an ordinary student like me can move freely.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -195,6 +195,13 @@
       "targets": [
         "expr:zao-zhi-dao"
       ]
+    },
+    {
+      "speaker": "akai",
+      "text": "再说大刘他姑姑跟我妈跳同一个广场舞，我俩熟得很，要拍我随时能凑近。",
+      "en": "Besides, Daliu's aunt does the same square dancing as my mom — we know each other well. If I want a close-up, I can get one anytime.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -336,21 +343,26 @@
       "向导",
       "相应",
       "助理",
-      "局面"
+      "局面",
+      "豆制品",
+      "毛笔",
+      "全力",
+      "节假日",
+      "姑姑"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9182879377431906,
-    "challengeShare": 0.08949416342412451,
+    "knownCoverage": 0.9138840070298769,
+    "challengeShare": 0.09314586994727592,
     "coverageByLevel": {
-      "1": 0.6108949416342413,
-      "2": 0.7431906614785992,
-      "3": 0.8073929961089494,
-      "4": 0.8696498054474708,
-      "5": 0.9182879377431906,
-      "6": 0.9416342412451362,
-      "7": 0.9747081712062257
+      "1": 0.6063268892794376,
+      "2": 0.7416520210896309,
+      "3": 0.8031634446397188,
+      "4": 0.8629173989455184,
+      "5": 0.9138840070298769,
+      "6": 0.9437609841827768,
+      "7": 0.9771528998242531
     },
     "aboveLevel": [
       "趟",
@@ -358,11 +370,14 @@
       "小气",
       "嘛",
       "表态",
+      "全力",
+      "趁早",
       "夸",
       "表白",
       "一眼",
       "不起眼",
       "评",
+      "节假日",
       "露面",
       "惊",
       "出面",
@@ -374,11 +389,14 @@
       "角落",
       "端",
       "凑",
+      "再说",
+      "姑姑",
+      "同",
       "棋",
       "搜集",
       "碰上",
       "私下"
     ],
-    "gradedAt": "2026-12-10T15:32:51.670Z"
+    "gradedAt": "2026-12-11T13:18:01.906Z"
   }
 }

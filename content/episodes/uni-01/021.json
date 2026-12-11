@@ -69,8 +69,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，都沉住气。你现在连问三个问号，他立马又装死了。",
-      "en": "Slow down, everyone keep calm. You fire off three question marks and he'll go silent again instantly.",
+      "text": "先别急，都沉住气。你现在连问三个问号，误会也化解不了，他立马又装死了。",
+      "en": "Slow down, everyone keep calm. Fire off three question marks like that and you won't resolve anything — he'll just go silent again instantly.",
       "tone": "setup",
       "pauseAfterMs": 500,
       "targets": [
@@ -103,10 +103,17 @@
     },
     {
       "speaker": "tingting",
-      "text": "他说主席找他发帖，围绕奖学金评选的事，说需要'造点舆论'，一单给二十。",
-      "en": "He says the president had him post about the scholarship selection, saying they needed to 'shape public opinion' — twenty yuan a job.",
+      "text": "他说主席找他发帖，围绕奖学金评选的事，说需要'造点舆论'，一单给二十，一次性结清。",
+      "en": "He says the president had him post about the scholarship selection, saying they needed to 'shape public opinion' — twenty yuan a job, all paid in one go.",
       "tone": "confiding",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "所以连发什么稿件都是主席给的呗？二十块钱卖自己的号，笑死。",
+      "en": "So even what he posts was handed to him by the president? Selling his account for twenty yuan a pop, LOL.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -173,8 +180,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "哎呀，谁能想到啊！咱就是说，这丢人的程度直接超越被解除班长职务。",
-      "en": "Ugh, who could've guessed! Honestly, this level of embarrassment surpasses even getting removed as class monitor.",
+      "text": "哎呀，谁能想到啊！咱就是说，这丢人的程度直接超越被解除班长职务、被撤销学籍。",
+      "en": "Ugh, who could've guessed! Honestly, this level of embarrassment surpasses even being removed as class monitor — or getting expelled.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -363,27 +370,35 @@
       "超越",
       "间接",
       "期望",
-      "频道"
+      "频道",
+      "撤销",
+      "一次性",
+      "化解",
+      "稿件"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9342403628117913,
-    "challengeShare": 0.07256235827664399,
+    "knownCoverage": 0.9240506329113924,
+    "challengeShare": 0.08227848101265822,
     "coverageByLevel": {
-      "1": 0.6417233560090703,
-      "2": 0.7709750566893424,
-      "3": 0.8367346938775511,
-      "4": 0.8956916099773242,
-      "5": 0.9342403628117913,
-      "6": 0.9546485260770975,
-      "7": 0.981859410430839
+      "1": 0.630801687763713,
+      "2": 0.759493670886076,
+      "3": 0.8270042194092827,
+      "4": 0.8881856540084389,
+      "5": 0.9240506329113924,
+      "6": 0.9535864978902954,
+      "7": 0.9789029535864979
     },
     "aboveLevel": [
       "憋",
+      "化解",
       "哦",
       "评选",
       "舆论",
+      "一次性",
+      "清",
+      "稿件",
       "除此之外",
       "活儿",
       "表白",
@@ -396,9 +411,10 @@
       "哎呀",
       "就是说",
       "丢人",
+      "撤销",
       "蒙",
       "截"
     ],
-    "gradedAt": "2026-12-10T15:32:27.550Z"
+    "gradedAt": "2026-12-11T13:17:28.928Z"
   }
 }
