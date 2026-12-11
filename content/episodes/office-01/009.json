@@ -62,8 +62,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "你们俩，先别吵。丽丽昨天找我闲聊过，句句打太极，问什么都是那套'公司调整，不便多说'，如同上了把锁——保不齐名单是真的。",
-      "en": "You two, stop arguing. Lili chatted with me yesterday — every answer was tai chi, all that 'company restructuring, can't say more,' like a locked door. Odds are the list is real.",
+      "text": "你们俩，先别吵。丽丽昨天找我闲聊过，一问到名单便打太极，句句都是那套'公司调整，不便多说'，如同上了把锁——保不齐名单是真的。",
+      "en": "You two, stop arguing. Lili chatted with me yesterday — the moment I asked about the list she did tai chi, every answer was 'company restructuring, can't say more,' like a locked door. Odds are the list is real.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -273,20 +273,21 @@
     ],
     "grammar": [
       "g6-degree-adverbs",
-      "g6-a-zhe-a-na"
+      "g6-a-zhe-a-na",
+      "g6-bian-conj"
     ]
   },
   "grading": {
-    "knownCoverage": 0.9335260115606936,
-    "challengeShare": 0.12138728323699421,
+    "knownCoverage": 0.9340974212034384,
+    "challengeShare": 0.12320916905444126,
     "coverageByLevel": {
-      "1": 0.5635838150289018,
-      "2": 0.7052023121387283,
-      "3": 0.7745664739884393,
-      "4": 0.8265895953757225,
-      "5": 0.8872832369942196,
-      "6": 0.9335260115606936,
-      "7": 0.9653179190751445
+      "1": 0.5616045845272206,
+      "2": 0.7048710601719198,
+      "3": 0.7736389684813754,
+      "4": 0.8252148997134671,
+      "5": 0.8853868194842407,
+      "6": 0.9340974212034384,
+      "7": 0.9656160458452722
     },
     "aboveLevel": [
       "财务",
@@ -301,6 +302,6 @@
       "一眼",
       "分寸"
     ],
-    "gradedAt": "2026-12-11T14:26:51.992Z"
+    "gradedAt": "2026-12-11T14:31:00.812Z"
   }
 }

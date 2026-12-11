@@ -86,8 +86,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶诶诶他开口了！女士们先生们……完了，他开始夹英文了。",
-      "en": "Hey hey, he's speaking! Ladies and gentlemen... it's over, he's mixing in English.",
+      "text": "诶诶诶他开口了！女士们先生们……完了，又是时而中文时而英文那一套。",
+      "en": "Hey hey, he's speaking! Ladies and gentlemen... oh no, the half-Chinese, half-English routine again.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -403,20 +403,24 @@
     ],
     "grammar": [
       "g6-zao-bu-wan-bu",
-      "g6-complex2"
+      "g6-complex2",
+      "g6-shier",
+      "g6-a-yi-liang",
+      "g6-final-particles",
+      "g6-tone-adverbs"
     ]
   },
   "grading": {
-    "knownCoverage": 0.932806324110672,
-    "challengeShare": 0.13385826771653545,
+    "knownCoverage": 0.9333333333333333,
+    "challengeShare": 0.13671875,
     "coverageByLevel": {
-      "1": 0.5909090909090909,
-      "2": 0.7035573122529645,
-      "3": 0.7984189723320159,
-      "4": 0.8399209486166008,
-      "5": 0.8952569169960475,
-      "6": 0.932806324110672,
-      "7": 0.9762845849802372
+      "1": 0.5901960784313726,
+      "2": 0.7058823529411765,
+      "3": 0.7980392156862746,
+      "4": 0.8392156862745098,
+      "5": 0.8921568627450981,
+      "6": 0.9333333333333333,
+      "7": 0.9764705882352941
     },
     "aboveLevel": [
       "裁员",
@@ -441,6 +445,6 @@
       "路子",
       "挂号"
     ],
-    "gradedAt": "2026-12-11T14:26:51.996Z"
+    "gradedAt": "2026-12-11T14:31:00.816Z"
   }
 }
