@@ -141,8 +141,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "……不过说真的，他要真认识刘阿姨那边的人，砍价也不是没可能。",
-      "en": "…But honestly, if he really knows someone on Aunt Liu's side, haggling isn't impossible.",
+      "text": "……不过说真的，他要真认识刘阿姨那边的人，砍价也不是没可能，这就算咱们眼下最切实的一条路了。",
+      "en": "…But honestly, if he really knows someone on Aunt Liu's side, haggling isn't impossible—that's the most realistic path we've got right now.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -154,6 +154,13 @@
       "text": "说白了，这一局的胜负全看他一句话，咱们现在手里没牌。",
       "en": "Bottom line: whether we win or lose this round comes down to one word from him. We don't hold any cards right now.",
       "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "所以我才说，得两手准备：一边让他去谈，一边咱自己偷偷看下家，这事儿不能押一个人身上。",
+      "en": "That's why I say we've got to prepare on both fronts: let him negotiate while we quietly scout other places. We can't bet everything on one person.",
+      "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
@@ -351,21 +358,23 @@
       "英雄",
       "为期",
       "送礼",
-      "收养"
+      "收养",
+      "两手",
+      "切实"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9115913555992141,
-    "challengeShare": 0.09411764705882353,
+    "knownCoverage": 0.906934306569343,
+    "challengeShare": 0.09836065573770492,
     "coverageByLevel": {
-      "1": 0.5795677799607073,
-      "2": 0.7328094302554028,
-      "3": 0.8113948919449901,
-      "4": 0.8585461689587426,
-      "5": 0.9115913555992141,
-      "6": 0.9292730844793713,
-      "7": 0.9666011787819253
+      "1": 0.5784671532846716,
+      "2": 0.7354014598540146,
+      "3": 0.8120437956204379,
+      "4": 0.8558394160583942,
+      "5": 0.906934306569343,
+      "6": 0.9288321167883211,
+      "7": 0.9671532846715328
     },
     "aboveLevel": [
       "竖",
@@ -383,7 +392,12 @@
       "缩",
       "英雄",
       "说真的",
+      "就算",
+      "眼下",
+      "切实",
       "说白了",
+      "两手",
+      "押",
       "殷勤",
       "哎",
       "谱",
@@ -396,6 +410,6 @@
       "算了",
       "捏"
     ],
-    "gradedAt": "2026-12-11T14:26:51.969Z"
+    "gradedAt": "2026-12-11T14:40:45.845Z"
   }
 }

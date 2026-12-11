@@ -80,8 +80,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这有什么，脸盆、拖鞋全是他的，明眼人一看就知道。我看行，这没什么争议的——要么交钱要么别来，刘阿姨提得没毛病。",
-      "en": "What's surprising? Washbasin, slippers, all his—anyone could tell. Sounds fair to me, there's no dispute here: pay up or don't come. Liu Ayi's totally reasonable.",
+      "text": "这有什么，脸盆、拖鞋全是他的，明眼人一看就知道。我看行，这个定价没毛病——要么交钱要么别来，没什么争议的。",
+      "en": "What's surprising? Washbasin, slippers, all his—anyone could tell. Sounds fair to me, that pricing is totally reasonable: pay up or don't come. No dispute here.",
       "tone": "deadpan",
       "pauseAfterMs": 200,
       "targets": [
@@ -104,8 +104,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧，刘阿姨可能只是想寻求一个说法，不是针对谁……可能是我想多了。",
-      "en": "I think Liu Ayi just wants some kind of acknowledgment, she's not targeting anyone... maybe I'm overthinking.",
+      "text": "我觉得吧，刘阿姨一个人住着，可能就是有点孤独，想寻求一个说法，不是针对谁……可能是我想多了。",
+      "en": "I think Liu Ayi lives alone, maybe she's a bit lonely and just wants some kind of acknowledgment—she's not targeting anyone... maybe I'm overthinking.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -217,8 +217,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "无语……他把我的脸盆都打包装走了？卫生间都快被他占领了，这人真是自找麻烦。",
-      "en": "Seriously... he packed up even my washbasin? He's practically taken over the bathroom. He's asking for trouble.",
+      "text": "无语……他连我的脸盆、内衣都打包装走了？卫生间都快被他占领了，这人真是自找麻烦。",
+      "en": "Seriously... he packed up even my washbasin and underwear? He's practically taken over the bathroom. He's asking for trouble.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -384,23 +384,26 @@
       "出动",
       "解放",
       "装备",
-      "一同"
+      "一同",
+      "内衣",
+      "定价",
+      "孤独"
     ],
     "grammar": [
       "g6-yaome"
     ]
   },
   "grading": {
-    "knownCoverage": 0.9239130434782609,
-    "challengeShare": 0.0812274368231047,
+    "knownCoverage": 0.9196428571428571,
+    "challengeShare": 0.08540925266903915,
     "coverageByLevel": {
-      "1": 0.6032608695652174,
-      "2": 0.7481884057971014,
-      "3": 0.8188405797101449,
-      "4": 0.8623188405797102,
-      "5": 0.9239130434782609,
-      "6": 0.9547101449275363,
-      "7": 0.9710144927536232
+      "1": 0.6053571428571428,
+      "2": 0.7446428571428572,
+      "3": 0.8160714285714286,
+      "4": 0.8589285714285714,
+      "5": 0.9196428571428571,
+      "6": 0.9553571428571429,
+      "7": 0.9714285714285714
     },
     "aboveLevel": [
       "要不",
@@ -408,8 +411,10 @@
       "语气",
       "要么",
       "拖鞋",
+      "定价",
       "嘛",
       "温馨",
+      "孤独",
       "一同",
       "出动",
       "有事",
@@ -421,8 +426,9 @@
       "撤退",
       "战略",
       "层面",
+      "内衣",
       "门铃"
     ],
-    "gradedAt": "2026-12-11T14:31:00.791Z"
+    "gradedAt": "2026-12-11T14:41:02.456Z"
   }
 }
