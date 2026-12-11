@@ -45,17 +45,10 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我跟你说，王总明天亲自抵达公司，直奔Kevin的办公室。王总诶，他多久没露面了？",
-      "en": "I'm telling you, the boss himself arrives at the office tomorrow, heading straight to Kevin's room. The boss! When was the last time he even showed up?",
+      "text": "我跟你说，王总明天亲自来公司，直奔Kevin的办公室。王总诶，他多久没露面了？",
+      "en": "I'm telling you, the boss himself is coming to the office tomorrow, straight to Kevin's room. The boss! When was the last time he even showed up?",
       "tone": "excited",
       "pauseAfterMs": 500
-    },
-    {
-      "speaker": "ajie",
-      "text": "不然呢？他又不是坐直升机来的。",
-      "en": "What else? It's not like he's arriving by helicopter.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
@@ -407,9 +400,7 @@
       "写字楼",
       "打官司",
       "高档",
-      "厂长",
-      "直升机",
-      "抵达"
+      "厂长"
     ],
     "grammar": [
       "g5-zhen-you-ni",
@@ -417,23 +408,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8877551020408163,
-    "challengeShare": 0.11428571428571428,
+    "knownCoverage": 0.8895833333333333,
+    "challengeShare": 0.1125,
     "coverageByLevel": {
-      "1": 0.5918367346938775,
-      "2": 0.746938775510204,
-      "3": 0.8122448979591836,
-      "4": 0.8469387755102041,
-      "5": 0.8877551020408163,
-      "6": 0.9306122448979591,
-      "7": 0.9653061224489796
+      "1": 0.5916666666666667,
+      "2": 0.7479166666666667,
+      "3": 0.8145833333333333,
+      "4": 0.8479166666666667,
+      "5": 0.8895833333333333,
+      "6": 0.9291666666666667,
+      "7": 0.9645833333333333
     },
     "aboveLevel": [
       "嘛",
-      "抵达",
       "直奔",
       "露面",
-      "直升机",
       "写字楼",
       "种种",
       "迹象",
@@ -463,6 +452,6 @@
       "不知",
       "哎呀"
     ],
-    "gradedAt": "2026-12-11T15:29:11.568Z"
+    "gradedAt": "2026-12-11T15:52:32.937Z"
   }
 }

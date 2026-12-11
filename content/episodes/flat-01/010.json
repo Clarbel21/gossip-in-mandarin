@@ -80,17 +80,10 @@
     },
     {
       "speaker": "dayu",
-      "text": "福田那边给了我个岗位，能往上走一走，算是个升级，圣诞节前后就得入职，天天打领带穿正装，我坐电车还晕车，可我不能耽误自己。",
-      "en": "There's a position for me in Futian, a chance to move up — basically an upgrade. I start right around Christmas, shirt and tie every day. I get carsick on the tram and all, but I can't hold myself back.",
+      "text": "福田那边给了我个岗位，能往上走一走，算是个升级，圣诞节前后就得入职，天天打领带穿正装，我不能耽误自己。",
+      "en": "There's a position for me in Futian, a chance to move up — basically an upgrade. I start right around Christmas, shirt and tie every day. I can't hold myself back.",
       "tone": "confiding",
       "pauseAfterMs": 500
-    },
-    {
-      "speaker": "aqing",
-      "text": "哈，那你一个人搬过去路上可小心点，别出个什么长短哈，没别的意思嘛。",
-      "en": "Well, be careful moving over there by yourself — don't let anything happen to you. No other meaning, just saying.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -407,10 +400,7 @@
       "升级",
       "设计师",
       "棕色",
-      "托运",
-      "电车",
-      "晕车",
-      "长短"
+      "托运"
     ],
     "grammar": [
       "g5-pivot3",
@@ -418,16 +408,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8923076923076924,
-    "challengeShare": 0.1076923076923077,
+    "knownCoverage": 0.8945233265720081,
+    "challengeShare": 0.10547667342799188,
     "coverageByLevel": {
-      "1": 0.6192307692307693,
-      "2": 0.7346153846153847,
-      "3": 0.8038461538461539,
-      "4": 0.8211538461538461,
-      "5": 0.8923076923076924,
-      "6": 0.9461538461538461,
-      "7": 0.975
+      "1": 0.6247464503042597,
+      "2": 0.7403651115618661,
+      "3": 0.8093306288032455,
+      "4": 0.8275862068965517,
+      "5": 0.8945233265720081,
+      "6": 0.9432048681541582,
+      "7": 0.973630831643002
     },
     "aboveLevel": [
       "设计师",
@@ -438,10 +428,7 @@
       "升级",
       "圣诞节",
       "入",
-      "电车",
-      "晕车",
       "耽误",
-      "长短",
       "棕色",
       "托运",
       "费劲",
@@ -465,6 +452,6 @@
       "陌生",
       "聊"
     ],
-    "gradedAt": "2026-12-11T15:17:58.384Z"
+    "gradedAt": "2026-12-11T15:52:32.846Z"
   }
 }

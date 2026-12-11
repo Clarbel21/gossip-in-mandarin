@@ -38,8 +38,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我讲道理啊，就事论事：他一个月不回消息，作业也没交，我发消息发到绝望了，好不容易攒的耐心全用完了，次数多得我自己都不好意思说。",
-      "en": "Hold on. Let me be fair and stick to the facts: he hasn't replied for a month, hasn't submitted his part. I texted until I basically gave up hope — all the patience I'd painstakingly built up is gone — so many times I'm embarrassed to even say.",
+      "text": "先别急，我讲道理啊，就事论事：他一个月不回消息，作业也没交，我发消息发到绝望了，次数多得我自己都不好意思说。",
+      "en": "Hold on. Let me be fair and stick to the facts: he hasn't replied for a month, hasn't submitted his part. I texted until I basically gave up hope — so many times I'm embarrassed to even say.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -239,8 +239,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "哎对了，学校好像有个专门帮困难学生提供援助的基金，补助都是从那边发放的，他会不会偷偷申请了？",
-      "en": "Oh right, doesn't the school have a fund that provides aid specifically for students in need? The subsidies are all handed out from there — could he have secretly applied for it?",
+      "text": "哎对了，学校好像有个专门帮困难学生的基金，补助都是从那边发放的，他会不会偷偷申请了？",
+      "en": "Oh right, doesn't the school have a fund specifically for students in need? The subsidies are all handed out from there — could he have secretly applied for it?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -416,9 +416,7 @@
       "基金",
       "次数",
       "发放",
-      "必修",
-      "好不容易",
-      "援助"
+      "必修"
     ],
     "grammar": [
       "g5-ping",
@@ -426,20 +424,18 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9071207430340558,
-    "challengeShare": 0.10046367851622875,
+    "knownCoverage": 0.9105180533751962,
+    "challengeShare": 0.09717868338557993,
     "coverageByLevel": {
-      "1": 0.5851393188854489,
-      "2": 0.7352941176470589,
-      "3": 0.8018575851393189,
-      "4": 0.8328173374613003,
-      "5": 0.9071207430340558,
-      "6": 0.9520123839009288,
-      "7": 0.9829721362229102
+      "1": 0.5902668759811617,
+      "2": 0.7409733124018838,
+      "3": 0.8084772370486656,
+      "4": 0.8383045525902669,
+      "5": 0.9105180533751962,
+      "6": 0.9529042386185244,
+      "7": 0.9827315541601256
     },
     "aboveLevel": [
-      "好不容易",
-      "攒",
       "次数",
       "啦",
       "出事",
@@ -474,7 +470,6 @@
       "补助",
       "评",
       "哎",
-      "援助",
       "发放",
       "盯",
       "评选",
@@ -483,6 +478,6 @@
       "当面",
       "聊"
     ],
-    "gradedAt": "2026-12-11T15:22:58.290Z"
+    "gradedAt": "2026-12-11T15:52:32.968Z"
   }
 }
