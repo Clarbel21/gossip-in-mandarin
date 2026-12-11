@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "都起来都起来！我跟你说个大事儿，阿豪手机里那个紧急联系人，写的是林姐。",
-      "en": "Everyone up! Big news. The emergency contact in Aha's phone is Sister Lin.",
+      "text": "都起来都起来！我跟你说个大事儿，阿豪手机里那个紧急联系人，指定的是林姐。",
+      "en": "Everyone up! Big news. The emergency contact in Aha's phone is set to Sister Lin.",
       "tone": "excited",
       "pauseAfterMs": 600
     },
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "转账记录，好几笔，金额都不小……可能是我想多了。",
-      "en": "Transfer records, several of them, pretty big amounts… maybe I'm imagining things.",
+      "text": "转账记录，好几笔，金额都不小，连手续费都扣了好几十……可能是我想多了。",
+      "en": "Transfer records, several of them, pretty big amounts—even the fees added up to tens of yuan… maybe I'm imagining things.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -362,7 +362,9 @@
       "利润",
       "接触",
       "出汗",
-      "主导"
+      "主导",
+      "指定",
+      "手续费"
     ],
     "grammar": [
       "g5-complex1",
@@ -370,18 +372,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8834080717488789,
-    "challengeShare": 0.11659192825112108,
+    "knownCoverage": 0.8788546255506607,
+    "challengeShare": 0.1211453744493392,
     "coverageByLevel": {
-      "1": 0.6188340807174888,
-      "2": 0.7376681614349776,
-      "3": 0.7959641255605381,
-      "4": 0.8318385650224215,
-      "5": 0.8834080717488789,
-      "6": 0.92152466367713,
-      "7": 0.9551569506726457
+      "1": 0.6167400881057269,
+      "2": 0.7334801762114538,
+      "3": 0.7929515418502202,
+      "4": 0.8281938325991189,
+      "5": 0.8788546255506607,
+      "6": 0.9229074889867841,
+      "7": 0.9559471365638766
     },
     "aboveLevel": [
+      "指定",
       "嚷",
       "顺手",
       "嘛",
@@ -394,6 +397,8 @@
       "窗口",
       "账",
       "金额",
+      "手续费",
+      "扣",
       "犯",
       "就算",
       "地步",
@@ -409,6 +414,6 @@
       "拎",
       "当面"
     ],
-    "gradedAt": "2026-12-10T15:47:20.961Z"
+    "gradedAt": "2026-12-11T13:12:12.396Z"
   }
 }

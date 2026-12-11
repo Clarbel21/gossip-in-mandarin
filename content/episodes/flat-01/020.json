@@ -38,8 +38,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "少来！你那笑跟藏了八百块钱似的，快说，林姐跟你透什么了？",
-      "en": "Oh come on! You're smiling like you hid eight hundred bucks somewhere. Come on, what did Lin jie tell you?",
+      "text": "少来！你现在可是咱们全楼的焦点，你那笑跟藏了八百块钱似的，快说，林姐跟你透什么了？",
+      "en": "Oh come on! You're the focus of the whole building right now. You're smiling like you hid eight hundred bucks somewhere. Come on, what did Lin jie tell you?",
       "tone": "hook",
       "pauseAfterMs": 300
     },
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧，阿豪可能脸皮薄，还债这种事说不出口，只能装模作样，装得跟没事人似的。",
-      "en": "I think A Hao might just be thin-skinned — he can't bring himself to mention the debt, so he just puts on an act like nothing's wrong.",
+      "text": "我觉得吧，阿豪可能脸皮薄，还债这种事说不出口，想着等手头好转了再还，只能装模作样，装得跟没事人似的。",
+      "en": "I think A Hao might just be thin-skinned — he can't bring himself to mention the debt, so he figured he'd wait till things improved, and just puts on an act like nothing's wrong.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -187,10 +187,17 @@
     },
     {
       "speaker": "aqing",
-      "text": "对了，刘阿姨刚在群里发语音，说卖房前将按规定重新核算水电费总数，多收的还要罚款，一本正经的。",
-      "en": "Oh right, Aunt Liu just sent a voice message in the group — all serious, saying before the sale, the total utilities will be recalculated according to regulations, and any overcharging will be fined.",
+      "text": "对了，刘阿姨刚在群里发语音，说账目有出入，卖房前将按规定重新核算水电费总数，多收的还要罚款，一本正经的。",
+      "en": "Oh right, Aunt Liu just sent a voice message in the group — all serious, saying the accounts have discrepancies, and before the sale, the total utilities will be recalculated according to regulations, with fines for any overcharging.",
       "tone": "curious",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "开头还念着“尊敬的各位业主”呢，跟居委会发通知似的，笑死我了。",
+      "en": "She even opened with 'Distinguished residents' — like a neighborhood committee notice. Cracked me up.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
@@ -346,27 +353,32 @@
       "罚款",
       "命令",
       "总数",
-      "联想"
+      "联想",
+      "尊敬",
+      "焦点",
+      "出入",
+      "好转"
     ],
     "grammar": [
       "g5-jiang-prep"
     ]
   },
   "grading": {
-    "knownCoverage": 0.8811320754716981,
-    "challengeShare": 0.11886792452830189,
+    "knownCoverage": 0.8704028021015762,
+    "challengeShare": 0.1295971978984238,
     "coverageByLevel": {
-      "1": 0.620754716981132,
-      "2": 0.7415094339622641,
-      "3": 0.7962264150943397,
-      "4": 0.8320754716981132,
-      "5": 0.8811320754716981,
-      "6": 0.9169811320754717,
-      "7": 0.9735849056603774
+      "1": 0.6112084063047285,
+      "2": 0.7320490367775832,
+      "3": 0.7880910683012259,
+      "4": 0.8231173380035026,
+      "5": 0.8704028021015762,
+      "6": 0.9124343257443083,
+      "7": 0.9702276707530648
     },
     "aboveLevel": [
       "聊",
       "嘛",
+      "焦点",
       "藏",
       "家常",
       "要不",
@@ -383,13 +395,20 @@
       "开口",
       "轰",
       "债",
+      "手头",
+      "好转",
       "趟",
       "得罪",
       "谁知道",
       "火箭",
       "挨",
+      "账",
+      "出入",
       "核",
       "正经",
+      "开头",
+      "业",
+      "主",
       "致辞",
       "顺便",
       "小区",
@@ -401,6 +420,6 @@
       "拎",
       "瞒"
     ],
-    "gradedAt": "2026-12-10T15:47:20.965Z"
+    "gradedAt": "2026-12-11T13:12:22.579Z"
   }
 }

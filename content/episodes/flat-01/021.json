@@ -49,8 +49,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "自己说的。人家根本不是普通租客，人家是房产中介，林姐就是他最大的客户。",
-      "en": "His own mouth. He's not a regular tenant at all — he's a real estate agent, and Sister Lin is his biggest client.",
+      "text": "自己说的。这事儿到现在就我们几个人晓得。人家根本不是普通租客，人家是房产中介，林姐就是他最大的客户。",
+      "en": "His own mouth. And so far only the few of us here know about it. He's not a regular tenant at all — he's a real estate agent, and Sister Lin is his biggest client.",
       "tone": "twist",
       "pauseAfterMs": 500
     },
@@ -77,15 +77,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "不会吧……所以我们仨天天在随时有人要来看房的家里面睡？",
-      "en": "No way... so the three of us have been sleeping in a place where people could show up to view it any day?",
+      "text": "不会吧……所以我们仨天天在随时有人要来看房的家里面睡？一个钟头都消停不了？",
+      "en": "No way... so the three of us have been sleeping in a place where people could show up to view it any day? We can't get a single hour of peace?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
-      "text": "对！被蒙在鼓里这么久，我还要忍受他天天蹭饭？这事儿不能惯着。",
-      "en": "Exactly! Kept in the dark this long, and I still have to put up with him freeloading meals every day? We can't let this slide.",
+      "text": "对！被蒙在鼓里这么久，这不就是让我们上当吗？我还要忍受他天天蹭饭？这事儿不能惯着。",
+      "en": "Exactly! Kept in the dark this long — isn't that just taking us for fools? And I still have to put up with him freeloading meals every day? We can't let this slide.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -135,8 +135,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "行行行，你们替他说话。那咱聊点实际的：房子真卖了，咱们是续租还是搬走？我的流动资金都得重新盘算了。",
-      "en": "Fine, fine, you defend him. Let's talk practical stuff: if the place sells, do we renew or move out? I'll have to redo my whole cash-flow plan.",
+      "text": "行行行，你们替他说话。那咱聊点实际的：房子真卖了，咱们是续租还是搬走？我的流动资金都得重新盘算了，回头也得适当地讨价还价。",
+      "en": "Fine, fine, you defend him. Let's talk practical stuff: if the place sells, do we renew or move out? I'll have to redo my whole cash-flow plan, and we should haggle a bit when the time comes.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -337,29 +337,37 @@
       "流动",
       "指责",
       "渴望",
-      "注视"
+      "注视",
+      "上当",
+      "晓得",
+      "钟头",
+      "适当"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9120689655172414,
-    "challengeShare": 0.09466437177280551,
+    "knownCoverage": 0.9050736497545008,
+    "challengeShare": 0.10130718954248366,
     "coverageByLevel": {
-      "1": 0.6241379310344828,
-      "2": 0.7448275862068966,
-      "3": 0.8189655172413793,
-      "4": 0.8672413793103448,
-      "5": 0.9120689655172414,
-      "6": 0.9310344827586207,
-      "7": 0.9672413793103448
+      "1": 0.6219312602291326,
+      "2": 0.7414075286415712,
+      "3": 0.8150572831423896,
+      "4": 0.8608837970540099,
+      "5": 0.9050736497545008,
+      "6": 0.9296235679214403,
+      "7": 0.967266775777414
     },
     "aboveLevel": [
       "嘛",
+      "晓得",
       "产",
       "顶多",
       "亲戚",
       "哎呀",
+      "钟头",
+      "消",
       "蒙",
+      "上当",
       "蹭",
       "惯",
       "凶",
@@ -373,11 +381,13 @@
       "聊",
       "续",
       "盘算",
+      "适当",
+      "讨价还价",
       "拐弯",
       "抹",
       "小气",
       "溜"
     ],
-    "gradedAt": "2026-12-10T15:28:00.770Z"
+    "gradedAt": "2026-12-11T13:12:32.143Z"
   }
 }

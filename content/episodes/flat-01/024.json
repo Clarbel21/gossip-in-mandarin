@@ -52,8 +52,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "……她说房租不涨。没别的意思哈，就是有个条件。",
-      "en": "...She says rent won't go up. No offense meant, but there's one condition.",
+      "text": "……她说房租今日起不涨。没别的意思哈，就是有个条件。",
+      "en": "...She says rent won't go up starting today. No offense meant, but there's one condition.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -97,8 +97,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "那条？谁看啊！发群里还不如贴我门上，效果一个层次——反正都没人看。",
-      "en": "That thing? Who reads it! Posting it in the group is exactly as useless as sticking it on my door—nobody reads either one.",
+      "text": "那条？谁看啊！发群里还不如贴我门上，便于大家参观呢，效果一个层次——反正都没人看。",
+      "en": "That thing? Who reads it! Posting it in the group is as useless as sticking it on my door—easier for everyone to admire it, same level of useless. Nobody reads either one.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "行，那说今晚的事。阿豪刚发消息说要来'解释'，还把林姐约上了。",
-      "en": "OK, moving on to tonight. A'Hao just messaged that he's coming to 'explain'—and he's bringing Lin Jie.",
+      "text": "行，那说今晚的事。阿豪刚发消息说要来'解释'，连林姐都出动了。",
+      "en": "OK, moving on to tonight. A'Hao just messaged that he's coming to 'explain'—he's even mobilized Lin Jie.",
       "tone": "setup",
       "pauseAfterMs": 500
     },
@@ -206,6 +206,13 @@
       "text": "这还用问？搬出去！他不是来解释的，他是来撤退的，咱们还纠结什么！",
       "en": "Is there any question? He's moving OUT! He's not here to explain, he's here to retreat—why are we even stressing!",
       "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "对，从战略层面上讲，他已经输了，还解释个啥？",
+      "en": "Right—strategically speaking, he's already lost, so what's there to explain?",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -371,21 +378,25 @@
       "争议",
       "占领",
       "约束",
-      "讨厌"
+      "讨厌",
+      "便于",
+      "今日",
+      "层面",
+      "出动"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9311663479923518,
-    "challengeShare": 0.07428571428571429,
+    "knownCoverage": 0.9261992619926199,
+    "challengeShare": 0.07904411764705882,
     "coverageByLevel": {
-      "1": 0.615678776290631,
-      "2": 0.7533460803059273,
-      "3": 0.8260038240917782,
-      "4": 0.869980879541109,
-      "5": 0.9311663479923518,
-      "6": 0.9541108986615678,
-      "7": 0.97131931166348
+      "1": 0.6088560885608856,
+      "2": 0.7490774907749077,
+      "3": 0.8191881918819188,
+      "4": 0.8634686346863468,
+      "5": 0.9261992619926199,
+      "6": 0.9538745387453874,
+      "7": 0.9704797047970479
     },
     "aboveLevel": [
       "要不",
@@ -395,14 +406,17 @@
       "拖鞋",
       "嘛",
       "温馨",
+      "出动",
       "有事",
       "口径",
       "招",
       "算了",
       "发誓",
       "撤退",
+      "战略",
+      "层面",
       "门铃"
     ],
-    "gradedAt": "2026-12-10T15:47:20.980Z"
+    "gradedAt": "2026-12-11T13:13:14.042Z"
   }
 }
