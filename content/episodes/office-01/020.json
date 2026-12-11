@@ -183,8 +183,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "别吧。你别这么消极，去了也是白碰钉子，人家凭什么跟你交代？你还想纠正她不成？",
-      "en": "Don't. Don't be so pessimistic — you'd just hit a wall. Why would she explain anything to you? You think you can talk her out of it?",
+      "text": "别吧。你别这么消极，去了也是白碰钉子，人家凭什么跟你交代？",
+      "en": "Don't. Don't be so pessimistic — you'd just hit a wall. Why would she explain anything to you?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -193,8 +193,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "先别打草惊蛇。这么讲吧，名单一天不落定，谁都不敢动。得等王总大力去谈，跟他老板把条件谈成交，才有定论。",
-      "en": "Don't startle the snake yet. Let me put it this way: until the list is finalized, nobody dares move. We have to wait for the boss to push hard and close the deal on the terms with his boss.",
+      "text": "先别打草惊蛇。这么讲吧，名单一天不落定，谁都不敢动。得等王总跟他老板把条件谈成交，才有定论。",
+      "en": "Don't startle the snake yet. Let me put it this way: until the list is finalized, nobody dares move. We have to wait for the boss and his boss to close the deal on the terms.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -335,23 +335,21 @@
       "十足",
       "有利于",
       "消极",
-      "斗争",
-      "纠正",
-      "大力"
+      "斗争"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.908641975308642,
-    "challengeShare": 0.1037037037037037,
+    "knownCoverage": 0.9141414141414141,
+    "challengeShare": 0.09848484848484848,
     "coverageByLevel": {
-      "1": 0.5876543209876544,
-      "2": 0.745679012345679,
-      "3": 0.8098765432098766,
-      "4": 0.8592592592592593,
-      "5": 0.908641975308642,
-      "6": 0.9358024691358025,
-      "7": 0.9851851851851852
+      "1": 0.5883838383838383,
+      "2": 0.75,
+      "3": 0.8131313131313131,
+      "4": 0.8636363636363636,
+      "5": 0.9141414141414141,
+      "6": 0.9343434343434344,
+      "7": 0.9848484848484849
     },
     "aboveLevel": [
       "琢磨",
@@ -373,13 +371,10 @@
       "闭",
       "真心",
       "要不",
-      "纠正",
-      "不成",
       "惊",
-      "大力",
       "定论",
       "反倒"
     ],
-    "gradedAt": "2026-12-11T13:22:04.520Z"
+    "gradedAt": "2026-12-11T13:46:27.914Z"
   }
 }

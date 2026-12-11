@@ -82,8 +82,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧……阿豪，你就说嘛，我们又不是要审你，就当咨询嘛。",
-      "en": "I think... Ahao, just tell us, we're not interrogating you—think of it as a friendly consultation.",
+      "text": "我觉得吧……阿豪，你就说嘛，我们又不是要审你。",
+      "en": "I think... Ahao, just tell us, we're not interrogating you.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -133,8 +133,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "他刚才小声说了……不是为猫。那是为了什么啊？该不会是陷入什么麻烦了吧？",
-      "en": "He just whispered... it wasn't about the cat. Then what was it for? Could he have gotten himself into some kind of trouble?",
+      "text": "他刚才小声说了……不是为猫。那是为了什么啊？该不会是遇上什么麻烦了吧？",
+      "en": "He just said quietly... it is not about the cat. Then what is it? He is not in some kind of trouble, is he?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -382,8 +382,6 @@
       "分成",
       "全世界",
       "关怀",
-      "咨询",
-      "陷入",
       "赶忙"
     ],
     "grammar": [
@@ -392,16 +390,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8901734104046243,
-    "challengeShare": 0.10982658959537572,
+    "knownCoverage": 0.8932038834951457,
+    "challengeShare": 0.10679611650485436,
     "coverageByLevel": {
-      "1": 0.5722543352601156,
-      "2": 0.7302504816955684,
-      "3": 0.7880539499036608,
-      "4": 0.8265895953757225,
-      "5": 0.8901734104046243,
-      "6": 0.9267822736030829,
-      "7": 0.9595375722543352
+      "1": 0.574757281553398,
+      "2": 0.7320388349514563,
+      "3": 0.7902912621359224,
+      "4": 0.829126213592233,
+      "5": 0.8932038834951457,
+      "6": 0.9242718446601942,
+      "7": 0.9592233009708738
     },
     "aboveLevel": [
       "要不",
@@ -411,11 +409,10 @@
       "赶忙",
       "嘛",
       "审",
-      "咨询",
       "聊",
       "折腾",
       "瞎",
-      "陷入",
+      "遇上",
       "赚",
       "房价",
       "第一手",
@@ -434,6 +431,6 @@
       "白白",
       "威胁"
     ],
-    "gradedAt": "2026-12-11T13:11:19.579Z"
+    "gradedAt": "2026-12-11T13:46:27.808Z"
   }
 }

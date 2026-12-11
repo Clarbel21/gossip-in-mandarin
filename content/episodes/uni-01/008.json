@@ -59,15 +59,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "老王你打住，讲道理肯定是硬件问题，你别把这当作抓凶手，后勤的人正在远处检修呢，跟哪个没关系。",
-      "en": "Stop right there, Wang. Honestly, it's obviously a hardware issue—don't treat this like catching some culprit; facilities are fixing it somewhere far off. It's nobody's fault.",
+      "text": "老王你打住，讲道理肯定是硬件问题，别搞得跟抓凶手似的，后勤的人正在远处检修呢，跟哪个没关系。",
+      "en": "Lao Wang, stop. It is obviously a hardware problem, do not turn this into a manhunt. The maintenance guys are fixing it over there. It is nobody's fault.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "后勤那么多人力，怎么修个电闸还这么慢？真的假的啊。回头我跟他们协商一番，催催。",
-      "en": "Facilities has all that manpower—how is fixing a breaker taking this long? Seriously? Later I'll have a word with them and hurry them along.",
+      "text": "后勤那么多人力，怎么修个电闸还这么慢？真的假的啊。",
+      "en": "Facilities has all that manpower—how is fixing a breaker taking this long? Seriously?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -367,9 +367,6 @@
       "起码",
       "传递",
       "当代",
-      "一番",
-      "协商",
-      "当作",
       "日夜"
     ],
     "grammar": [
@@ -378,16 +375,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9023861171366594,
-    "challengeShare": 0.09761388286334056,
+    "knownCoverage": 0.9116997792494481,
+    "challengeShare": 0.08830022075055188,
     "coverageByLevel": {
-      "1": 0.5770065075921909,
-      "2": 0.7136659436008677,
-      "3": 0.7917570498915402,
-      "4": 0.8373101952277657,
-      "5": 0.9023861171366594,
-      "6": 0.928416485900217,
-      "7": 0.9739696312364425
+      "1": 0.5783664459161147,
+      "2": 0.7196467991169978,
+      "3": 0.7969094922737306,
+      "4": 0.8454746136865342,
+      "5": 0.9116997792494481,
+      "6": 0.9315673289183223,
+      "7": 0.9735099337748344
     },
     "aboveLevel": [
       "停电",
@@ -396,12 +393,8 @@
       "后勤",
       "日夜",
       "要命",
-      "当作",
       "凶手",
       "闸",
-      "协商",
-      "一番",
-      "催",
       "瘫痪",
       "啦",
       "表白",
@@ -417,6 +410,6 @@
       "掏",
       "哎"
     ],
-    "gradedAt": "2026-12-11T13:14:59.220Z"
+    "gradedAt": "2026-12-11T13:46:27.952Z"
   }
 }

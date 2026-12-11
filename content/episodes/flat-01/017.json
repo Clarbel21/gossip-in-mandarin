@@ -38,8 +38,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "骑个摩托车来的，后备箱里全是礼盒，阵仗大得很。",
-      "en": "She came on a motorbike, boxes of gifts stuffed in the storage—quite the production.",
+      "text": "骑个摩托车来的，车后头绑了一摞礼盒，阵仗大得很。",
+      "en": "She came on a motorbike with a stack of gift boxes tied on the back. Quite the show.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -107,8 +107,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "她还让我劝刘阿姨，说她爸人挺强势的，说什么早点达成协议对大家都好嘛。",
-      "en": "She even asked me to talk Liu Ayi around, saying her dad is a forceful guy and that reaching a deal early would be good for everyone.",
+      "text": "她还让我劝刘阿姨，说什么早点达成协议对大家都好嘛。",
+      "en": "She even asked me to talk Liu Ayi around, saying reaching a deal early would be good for everyone.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -245,8 +245,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "他上周明明跟我说……说外出出差了……那我这些天算什么哈？",
-      "en": "But last week he told me... he'd gone away on a business trip... so what have I been all this time?",
+      "text": "他上周明明跟我说……说出差了……那我这些天算什么哈？",
+      "en": "But last week he told me... he was on a business trip... so what have I been all this time?",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
@@ -338,9 +338,7 @@
       "达成",
       "产业",
       "摩托车",
-      "缘故",
-      "强势",
-      "外出"
+      "缘故"
     ],
     "grammar": [
       "g5-ke-emph",
@@ -348,27 +346,26 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9101796407185628,
-    "challengeShare": 0.10358565737051793,
+    "knownCoverage": 0.9111111111111111,
+    "challengeShare": 0.1028225806451613,
     "coverageByLevel": {
-      "1": 0.6127744510978044,
-      "2": 0.7285429141716567,
-      "3": 0.7764471057884231,
-      "4": 0.8163672654690619,
-      "5": 0.9101796407185628,
-      "6": 0.9341317365269461,
-      "7": 0.9760479041916168
+      "1": 0.6121212121212121,
+      "2": 0.7252525252525253,
+      "3": 0.7737373737373737,
+      "4": 0.8161616161616162,
+      "5": 0.9111111111111111,
+      "6": 0.9313131313131313,
+      "7": 0.9737373737373738
     },
     "aboveLevel": [
       "摩托车",
-      "后备箱",
+      "绑",
       "要不",
       "作",
       "夸",
       "采",
       "地段",
       "嘛",
-      "强势",
       "折扣",
       "低价",
       "捡",
@@ -387,9 +384,8 @@
       "楼道",
       "打招呼",
       "伸手",
-      "外出",
       "一家人"
     ],
-    "gradedAt": "2026-12-11T13:11:52.938Z"
+    "gradedAt": "2026-12-11T13:46:27.819Z"
   }
 }

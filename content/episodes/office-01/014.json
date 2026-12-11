@@ -65,8 +65,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "还有呢！昨晚我在健身房那一带跑步，就是那个休闲区，热水器坏了没人修，光线又暗，我差点把小美认成别人——她和丽丽在一块儿。",
-      "en": "There's more! Last night I was running around the gym area—that leisure zone. The water heater was broken and nobody fixed it, the lighting's dim, I almost mistook Xiaomei for someone else—she was with Lili.",
+      "text": "还有呢！昨晚我在健身房那一带跑步，就是那个休闲区，光线暗，我差点把小美认成别人——她和丽丽在一块儿。",
+      "en": "There's more! Last night I was running around the gym area—that leisure zone. The lighting there is dim, I almost mistook Xiaomei for someone else—she was with Lili.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -82,8 +82,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "对对对！就是那个闭幕晚会！有人戴假胡子、摇着扇子唱了一首九十年代的流行歌曲，特别搞笑，小美鼓掌鼓得最起劲——毕竟人家是请来的嘉宾嘛。",
-      "en": "Yes yes yes! That closing party! Someone wore a fake beard, waved a fan and sang a nineties pop song. It was hilarious, and Xiaomei clapped the hardest—well, she was an invited guest after all.",
+      "text": "对对对！就是那个闭幕晚会！有人戴假胡子、摇着扇子唱了一首九十年代的流行歌曲，特别搞笑，小美鼓掌鼓得最起劲。",
+      "en": "Yes yes yes! That closing party! Someone wore a fake beard, waved a fan and sang a nineties pop song. It was hilarious, and Xiaomei clapped the hardest.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -385,9 +385,7 @@
       "歌曲",
       "不良",
       "自在",
-      "办事处",
-      "热水器",
-      "嘉宾"
+      "办事处"
     ],
     "grammar": [
       "g5-zai-ye",
@@ -395,16 +393,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8983402489626556,
-    "challengeShare": 0.10995850622406639,
+    "knownCoverage": 0.9014989293361885,
+    "challengeShare": 0.10706638115631692,
     "coverageByLevel": {
-      "1": 0.5560165975103735,
-      "2": 0.7095435684647303,
-      "3": 0.7759336099585062,
-      "4": 0.8319502074688797,
-      "5": 0.8983402489626556,
-      "6": 0.9315352697095436,
-      "7": 0.970954356846473
+      "1": 0.556745182012848,
+      "2": 0.7130620985010707,
+      "3": 0.7794432548179872,
+      "4": 0.8351177730192719,
+      "5": 0.9014989293361885,
+      "6": 0.9293361884368309,
+      "7": 0.9700214132762313
     },
     "aboveLevel": [
       "打断",
@@ -413,12 +411,10 @@
       "发誓",
       "推理",
       "谱",
-      "热水器",
       "搞笑",
       "起劲",
-      "嘉宾",
-      "嘛",
       "外头",
+      "嘛",
       "卧",
       "办事处",
       "盯",
@@ -440,6 +436,6 @@
       "印",
       "再说"
     ],
-    "gradedAt": "2026-12-11T13:21:08.832Z"
+    "gradedAt": "2026-12-11T13:46:27.902Z"
   }
 }
