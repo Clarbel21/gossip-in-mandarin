@@ -45,8 +45,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "……你搁这儿跟我讲侦探题材呢？",
-      "en": "...Are you pitching me a detective story here?",
+      "text": "……你搁这儿跟我讲少儿频道的侦探题材呢？",
+      "en": "...Are you pitching me a detective show off the kids' channel here?",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -56,6 +56,13 @@
       "en": "What does a tossed printout prove? Stop imagining things—you treat office gossip as entertainment, huh? Could just be a normal handover. Your intel is usually unreliable anyway.",
       "tone": "deadpan",
       "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "热心市民小林，懂不懂？我不是瞎猜，我是有实锤的！",
+      "en": "Concerned citizen Xiaolin, okay? I'm not guessing blindly—I've got solid evidence!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -204,6 +211,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "xiaolin",
+      "text": "我跟你说，八卦早就流进我的血液里了，一天不更新我就浑身难受。",
+      "en": "Let me tell you—gossip is in my blood already. If I don't get a fresh update every day, I feel awful.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
       "text": "我对八卦不感兴趣，对自己的出路感兴趣。这不一样。",
       "en": "I'm not interested in gossip. I'm interested in my own options. Different thing.",
@@ -338,32 +352,39 @@
       "娱乐",
       "题材",
       "激情",
-      "常年"
+      "常年",
+      "血液",
+      "少儿",
+      "市民"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9038817005545287,
-    "challengeShare": 0.10166358595194085,
+    "knownCoverage": 0.8967297762478486,
+    "challengeShare": 0.10843373493975904,
     "coverageByLevel": {
-      "1": 0.5970425138632163,
-      "2": 0.7504621072088724,
-      "3": 0.8077634011090573,
-      "4": 0.8613678373382625,
-      "5": 0.9038817005545287,
-      "6": 0.9408502772643254,
-      "7": 0.9833641404805915
+      "1": 0.5955249569707401,
+      "2": 0.7469879518072289,
+      "3": 0.8003442340791739,
+      "4": 0.8519793459552496,
+      "5": 0.8967297762478486,
+      "6": 0.9363166953528399,
+      "7": 0.9827882960413081
     },
     "aboveLevel": [
       "路过",
       "桶",
       "搁",
+      "少儿",
       "侦探",
       "八卦",
       "娱乐",
       "交接",
       "向来",
       "谱",
+      "市民",
+      "瞎",
+      "锤",
       "再说",
       "常年",
       "不怎么",
@@ -382,6 +403,8 @@
       "样",
       "激情",
       "藏",
+      "血液",
+      "浑身",
       "出路",
       "盯",
       "动静",
@@ -390,6 +413,6 @@
       "趟",
       "不准"
     ],
-    "gradedAt": "2026-12-11T16:32:41.349Z"
+    "gradedAt": "2026-12-11T16:50:11.720Z"
   }
 }

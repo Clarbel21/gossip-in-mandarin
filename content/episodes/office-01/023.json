@@ -89,6 +89,13 @@
     },
     {
       "speaker": "xiaolin",
+      "text": "诶，你还真别说！我看了她朋友圈，最后一条定位在山区，不会跑去山里卖煎饼吧？",
+      "en": "Hey, you might actually be onto something! I saw her WeChat Moments—the last location tag was in the mountains. Don't tell me she went to sell pancakes in the hills?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
       "text": "我查了！那家新公司网上发过招聘启事，做天然气的——不会是搞走私的吧？我顺藤摸瓜一看，好家伙——",
       "en": "I checked! The new company posted a job notice online—natural gas business. Wait, they're not smuggling it, are they? I followed the thread, and wow—",
       "tone": "excited",
@@ -99,8 +106,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "好家伙什么？话说一半最烦人了。",
-      "en": "Wow what? Finishing half a sentence is the worst.",
+      "text": "好家伙什么？话说一半最烦人了。还是说，你要亲自驾驶一辆卡车去走私天然气啊？",
+      "en": "Wow what? Finishing half a sentence is the worst. Or what, are you going to personally drive a truck to smuggle natural gas?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -209,6 +216,13 @@
       "en": "The notice is just one line: tomorrow nine a.m., all-hands meeting. Either layoffs or restructuring—think about it.",
       "tone": "deadpan",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我脑袋跟旋转木马似的，越转越晕。到底是裁人还是重组啊，能不能给个准话？",
+      "en": "My head's spinning like a carousel—I'm getting dizzy. Layoffs or restructuring, can't they just give us a straight answer?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -373,21 +387,24 @@
       "昌盛",
       "送行",
       "小麦",
-      "时时"
+      "时时",
+      "驾驶",
+      "山区",
+      "旋转"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9053497942386831,
-    "challengeShare": 0.10493827160493827,
+    "knownCoverage": 0.8961748633879781,
+    "challengeShare": 0.11293260473588343,
     "coverageByLevel": {
-      "1": 0.6008230452674898,
-      "2": 0.7489711934156379,
-      "3": 0.8106995884773662,
-      "4": 0.8436213991769548,
-      "5": 0.9053497942386831,
-      "6": 0.9362139917695473,
-      "7": 0.9794238683127572
+      "1": 0.5901639344262295,
+      "2": 0.7340619307832422,
+      "3": 0.7996357012750456,
+      "4": 0.8342440801457195,
+      "5": 0.8961748633879781,
+      "6": 0.9326047358834244,
+      "7": 0.9781420765027322
     },
     "aboveLevel": [
       "而已",
@@ -397,9 +414,12 @@
       "对外",
       "送行",
       "煎",
+      "别说",
+      "定位",
       "招聘",
       "走私",
       "好家伙",
+      "卡车",
       "追问",
       "操心",
       "不知",
@@ -414,17 +434,19 @@
       "动静",
       "裁员",
       "重组",
+      "旋转",
+      "晕",
+      "裁",
       "响应",
       "开创",
       "昌盛",
       "显出",
       "副",
-      "裁",
       "叹气",
       "再说",
       "割",
       "小麦"
     ],
-    "gradedAt": "2026-12-11T16:32:41.343Z"
+    "gradedAt": "2026-12-11T16:49:56.830Z"
   }
 }
