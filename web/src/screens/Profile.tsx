@@ -31,6 +31,7 @@ export function Profile({ learner, bankSize, usedInSpeech, onProgress }: Props) 
         <span className="screen-sub">会说，不是看懂。每个表达，都试着说出口。</span>
       </div>
       <button type="button" className="btn white block" onClick={onProgress}>查看详细进度</button>
+      <p className="ai-note">角色图片由AI生成</p>
     </div>
   )
 }

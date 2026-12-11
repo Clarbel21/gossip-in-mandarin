@@ -42,6 +42,7 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .screen.center { align-items: center; text-align: center; }
 .screen-title { margin: 0; font-size: 22px; font-weight: 900; }
 .screen-sub { margin: 0; color: var(--muted); font-size: 14px; font-weight: 700; }
+.ai-note { margin: 4px 0 0; color: var(--muted); font-size: 12px; font-weight: 700; font-family: var(--zh); }
 .empty { color: var(--muted); font-size: 15px; padding: 8px 0; }
 .zh { font-family: var(--zh); }
 .pill { display: inline-flex; align-items: center; gap: 4px; border-radius: 999px; padding: 5px 11px; font-weight: 900; font-size: 14px; }
