@@ -119,6 +119,12 @@
     },
     {
       "speaker": "ajie",
+      "text": "那按这速度，这传闻后天就该官方辟谣、当场宣告死亡了吧？",
+      "en": "At this rate, by the day after tomorrow there'll be an official denial and this rumor will be pronounced dead on the spot, right?",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "行吧，就算消息变形了，那总得有人开头吧？谁在放风？",
       "en": "Fine, say the story got distorted — somebody still had to start it. Who's floating it?",
       "tone": "teasing",
@@ -160,8 +166,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小朋友，别自己吓自己。每年端午节前公司里风声都特别多，过完节就没了。",
-      "en": "Kiddo, don't scare yourself. Every year before Dragon Boat Festival, office whispers spike — and after the holiday they're gone.",
+      "text": "小朋友，别自己吓自己。每年端午节前公司里风声都特别多，过完节它自己就'康复'了，就当这传闻病了一场，病好了就没人提了。",
+      "en": "Kiddo, don't scare yourself. Every year before Dragon Boat Festival the office whispers spike — then after the holiday the rumor 'recovers' on its own: treat it like an illness; once it's healed, nobody mentions it.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -205,8 +211,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶等等，我手机震了一下……完了，你们自己看，小美刚换了头像，和Kevin的一模一样！这象征意义还不够明显吗？",
-      "en": "Wait, my phone just buzzed... oh no. Look for yourselves — Xiao Mei just changed her avatar. It's identical to Kevin's! If that's not symbolic, what is?",
+      "text": "诶等等，我手机震了一下……完了，你们自己看，小美刚换了头像，和Kevin的一模一样！缘分这东西真是奇妙，头像都同步了，这象征意义还不够明显吗？",
+      "en": "Wait, my phone just buzzed... oh no. Look for yourselves — Xiao Mei just changed her avatar. Identical to Kevin's! Fate is truly wondrous — even their avatars are in sync. If that's not symbolic, what is?",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -317,16 +323,16 @@
   },
   "createdAt": "2026-12-01T04:02:17.611Z",
   "grading": {
-    "knownCoverage": 0.9388145315487572,
-    "challengeShare": 0.10687022900763359,
+    "knownCoverage": 0.9314586994727593,
+    "challengeShare": 0.11578947368421053,
     "coverageByLevel": {
-      "1": 0.6137667304015296,
-      "2": 0.7361376673040153,
-      "3": 0.8260038240917782,
-      "4": 0.8565965583173997,
-      "5": 0.9024856596558317,
-      "6": 0.9388145315487572,
-      "7": 0.9789674952198852
+      "1": 0.6063268892794376,
+      "2": 0.7328646748681898,
+      "3": 0.8189806678383128,
+      "4": 0.8488576449912126,
+      "5": 0.8927943760984183,
+      "6": 0.9314586994727593,
+      "7": 0.9771528998242531
     },
     "aboveLevel": [
       "而已",
@@ -334,6 +340,7 @@
       "行政",
       "传闻",
       "纯粹",
+      "宣告",
       "哎",
       "别说",
       "情报",
@@ -345,9 +352,11 @@
       "真心",
       "八卦",
       "震",
+      "缘分",
+      "同步",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T15:52:32.914Z"
+    "gradedAt": "2026-12-11T16:07:05.918Z"
   },
   "focus": {
     "words": [
@@ -361,7 +370,10 @@
       "端午节",
       "聘请",
       "发射",
-      "氧气"
+      "氧气",
+      "奇妙",
+      "死亡",
+      "康复"
     ],
     "grammar": []
   }

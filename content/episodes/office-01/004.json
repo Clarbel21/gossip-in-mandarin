@@ -80,8 +80,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "这种团建就是走过场：吃顿饭，拍几张照，喊两句口号，完了。",
-      "en": "This kind of team-building is just going through the motions: one meal, some photos, a couple of slogans. Done.",
+      "text": "这种团建就是走过场，三要素：吃顿饭，拍几张照，喊两句口号，完了。",
+      "en": "This kind of team-building is just going through the motions—three key elements: one meal, some photos, a couple of slogans. Done.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -186,6 +186,13 @@
     },
     {
       "speaker": "ajie",
+      "text": "那你们回他了吗？——母鸡，我一个字都没回。",
+      "en": "So did you reply to him? Nuh-uh—not a single word from me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "瞧把大家吓得，连感想都要统一口径，回头是不是连圆珠笔都得统一发？",
       "en": "Look how scared everyone is—even the 'reflections' need an agreed script. Next they'll hand out matching ballpoint pens, won't they?",
       "tone": "deadpan",
@@ -255,8 +262,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "他写的：「本次团建全员参加，周六早八点在公司门口乘车出发，到时候要宣布一件事。」就这一句。",
-      "en": "He wrote: 'Everyone must attend; the bus departs from the office at eight Saturday morning; an announcement will be made.' That's it.",
+      "text": "他写的：「本次团建全员参加，周六早八点在公司门口乘车出发，大巴车号到时候群里发。」后面还补了句「要宣布一件事」。",
+      "en": "He wrote: 'Everyone must attend; the bus departs from the office at eight Saturday morning; the bus number will be posted in the group.' Then he added one more line: 'Something will be announced.'",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -269,8 +276,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "都别猜了，周六一到，答案自己会来。",
-      "en": "Stop guessing. When Saturday comes, the answer will arrive on its own.",
+      "text": "都别猜了，等周六到来，答案自己会来。",
+      "en": "Stop guessing. Once Saturday arrives, the answer will come on its own.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -395,7 +402,11 @@
       "污水",
       "外观",
       "难忘",
-      "圆珠笔"
+      "圆珠笔",
+      "到来",
+      "车号",
+      "要素",
+      "母鸡"
     ],
     "grammar": [
       "g6-bushi-hai",
@@ -406,16 +417,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9206081081081081,
-    "challengeShare": 0.12080536912751678,
+    "knownCoverage": 0.9234527687296417,
+    "challengeShare": 0.12135922330097088,
     "coverageByLevel": {
-      "1": 0.5523648648648649,
-      "2": 0.6908783783783784,
-      "3": 0.7922297297297297,
-      "4": 0.8293918918918919,
-      "5": 0.8902027027027027,
-      "6": 0.9206081081081081,
-      "7": 0.9712837837837838
+      "1": 0.5537459283387622,
+      "2": 0.6889250814332247,
+      "3": 0.7915309446254072,
+      "4": 0.8289902280130294,
+      "5": 0.8892508143322475,
+      "6": 0.9234527687296417,
+      "7": 0.9723127035830619
     },
     "aboveLevel": [
       "凝聚",
@@ -444,6 +455,6 @@
       "迟早",
       "随大溜"
     ],
-    "gradedAt": "2026-12-11T14:31:00.801Z"
+    "gradedAt": "2026-12-11T16:07:16.152Z"
   }
 }

@@ -52,8 +52,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "哈哈哈，一听就是AI输出的！现在这些AI厂商就爱整这种空话。全会议室都在憋笑，我差点憋不住。",
-      "en": "Hahaha, that's straight-up AI output! These AI companies just love churning out this kind of empty talk. The whole room was trying not to laugh. I almost lost it.",
+      "text": "哈哈哈，一听就是AI输出的！现在这些AI厂商就爱整这种空话，估计还专门强化学习过，学的全是这套官腔。全会议室都在憋笑，我差点憋不住。",
+      "en": "Hahaha, that's straight-up AI output! These AI companies just love churning out this kind of empty talk — they probably did extra reinforcement training just to learn this corporate-speak. The whole room was trying not to laugh. I almost lost it.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -304,27 +304,30 @@
       "能否",
       "厂商",
       "定位",
-      "精品"
+      "精品",
+      "强化"
     ],
     "grammar": [
       "g6-wei-er"
     ]
   },
   "grading": {
-    "knownCoverage": 0.9295392953929539,
-    "challengeShare": 0.07046070460704607,
+    "knownCoverage": 0.9268929503916449,
+    "challengeShare": 0.0731070496083551,
     "coverageByLevel": {
-      "1": 0.5853658536585366,
-      "2": 0.7452574525745257,
-      "3": 0.8617886178861789,
-      "4": 0.8780487804878049,
-      "5": 0.9295392953929539,
-      "6": 0.9566395663956639,
-      "7": 0.978319783197832
+      "1": 0.5822454308093995,
+      "2": 0.741514360313316,
+      "3": 0.856396866840731,
+      "4": 0.8746736292428199,
+      "5": 0.9268929503916449,
+      "6": 0.9556135770234987,
+      "7": 0.97911227154047
     },
     "aboveLevel": [
       "以",
       "厂商",
+      "强化",
+      "腔",
       "憋",
       "能否",
       "夸",
@@ -342,6 +345,6 @@
       "当众",
       "考题"
     ],
-    "gradedAt": "2026-12-11T15:26:47.264Z"
+    "gradedAt": "2026-12-11T16:06:58.334Z"
   }
 }
