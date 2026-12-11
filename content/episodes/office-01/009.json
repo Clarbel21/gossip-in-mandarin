@@ -80,15 +80,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "Kevin上午开会才离谱，搞得跟上面派来治理整顿似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
-      "en": "Kevin's meeting this morning was the real joke. Like he'd been sent from above to clean house, he grilled us on everything: project data, attendance records, he even dug up Xiaomei's overtime records.",
+      "text": "Kevin上午开会才离谱，打着'监督项目'的旗号，搞得跟上面派来治理整顿似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
+      "en": "Kevin's meeting this morning was the real joke. Under the banner of 'supervising the projects,' like he'd been sent from above to clean house, he grilled us on everything: project data, attendance records, he even dug up Xiaomei's overtime records.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
-      "text": "不会吧……是不是有人给他透风了？他到底想查出什么？这是要让谁背锅啊？",
-      "en": "No way… did someone leak info to him? What's he actually trying to find out? Who's he trying to pin this on?",
+      "text": "不会吧……是不是有人给他透风了？公司将要有什么大动作，他到底想查出什么？这是要让谁背锅啊？",
+      "en": "No way… did someone leak info to him? Is the company about to make some big move — what's he actually trying to find out? Who's he trying to pin this on?",
       "tone": "curious",
       "pauseAfterMs": 400,
       "targets": [
@@ -107,8 +107,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "道理我都懂，可我工资刚涨啊！真被裁了，损失太大了，往后一年都缓不过来。",
-      "en": "I get the logic, but I just got a raise! If I get laid off, the loss is huge — I won't recover for a whole year.",
+      "text": "道理我都懂，可我工资刚涨啊！真被裁了，损失太大了，听说他们那边管这叫'优化人员配置'，往后一年都缓不过来。",
+      "en": "I get the logic, but I just got a raise! If I get laid off — they call it 'optimizing staffing' — the loss is huge, I won't recover for a whole year.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -265,7 +265,10 @@
       "往后",
       "分类",
       "治理",
-      "如同"
+      "如同",
+      "将要",
+      "监督",
+      "配置"
     ],
     "grammar": [
       "g6-degree-adverbs",
@@ -273,16 +276,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9361022364217252,
-    "challengeShare": 0.10862619808306709,
+    "knownCoverage": 0.9345238095238095,
+    "challengeShare": 0.1130952380952381,
     "coverageByLevel": {
-      "1": 0.5623003194888179,
-      "2": 0.7060702875399361,
-      "3": 0.7795527156549521,
-      "4": 0.8338658146964856,
-      "5": 0.9009584664536742,
-      "6": 0.9361022364217252,
-      "7": 0.9648562300319489
+      "1": 0.5625,
+      "2": 0.7023809523809523,
+      "3": 0.7767857142857143,
+      "4": 0.8303571428571429,
+      "5": 0.8958333333333334,
+      "6": 0.9345238095238095,
+      "7": 0.9642857142857143
     },
     "aboveLevel": [
       "财务",
@@ -290,11 +293,12 @@
       "谱",
       "没落",
       "裁",
+      "优化",
       "缓",
       "溜",
       "一眼",
       "分寸"
     ],
-    "gradedAt": "2026-12-10T15:47:21.016Z"
+    "gradedAt": "2026-12-11T13:20:06.925Z"
   }
 }

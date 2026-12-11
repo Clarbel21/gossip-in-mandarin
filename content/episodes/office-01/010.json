@@ -64,6 +64,13 @@
       "pauseAfterMs": 200
     },
     {
+      "speaker": "xiaolin",
+      "text": "再说了，我刚才在厕所门口碰见他，他连个笑脸都没给我，绝对有事！",
+      "en": "Besides, I just ran into him by the restroom and he didn't even give me a smile — something's definitely up!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
       "text": "行吧，饭后消食，你的想象力也算个节目。",
       "en": "Fine. After-dinner entertainment — your imagination counts as part of the show.",
@@ -93,8 +100,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "绝了。“起点”俩字让他一说，跟发布会似的，一瓶饮料讲出上市的感觉。",
-      "en": "Unbelievable. The way he says \"starting point,\" like a product launch — one bottle of soda and it feels like an IPO.",
+      "text": "绝了。搞得跟这事业部是他一手创办的似的。“起点”俩字让他一说，跟发布会似的，一瓶饮料讲出上市的感觉。",
+      "en": "Unbelievable. He makes it sound like he founded this division himself. The way he says \"starting point,\" like a product launch — one bottle of soda and it feels like an IPO.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -130,8 +137,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "你少来！那你说，早不宣布晚不宣布，偏偏挑团建这种场合？",
-      "en": "Oh come off it! Then tell me — why announce now of all times, at a team dinner of all places?",
+      "text": "你少来！把offer的事抖出来算犯规啊？那你说，早不宣布晚不宣布，偏偏挑团建这种场合？",
+      "en": "Oh come off it! Dragging the offer out counts as fouling, you know? Then tell me — why announce now of all times, at a team dinner of all places?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -168,8 +175,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小林，你注重安稳，还是注重机会？想好了再答。",
-      "en": "Xiaolin, do you value stability or opportunity? Think before you answer.",
+      "text": "小林，别这么急切，你注重安稳，还是注重机会？想好了再答。",
+      "en": "Xiaolin, don't be so eager — do you value stability or opportunity? Think before you answer.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -386,7 +393,12 @@
       "事后",
       "睡眠",
       "大熊猫",
-      "餐饮"
+      "餐饮",
+      "犯规",
+      "笑脸",
+      "厕所",
+      "创办",
+      "急切"
     ],
     "grammar": [
       "g6-zao-bu-wan-bu",
@@ -394,16 +406,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9293361884368309,
-    "challengeShare": 0.1257995735607676,
+    "knownCoverage": 0.931237721021611,
+    "challengeShare": 0.13307240704500978,
     "coverageByLevel": {
-      "1": 0.6017130620985011,
-      "2": 0.7130620985010707,
-      "3": 0.8051391862955032,
-      "4": 0.8479657387580299,
-      "5": 0.9057815845824411,
-      "6": 0.9293361884368309,
-      "7": 0.974304068522484
+      "1": 0.5913555992141454,
+      "2": 0.7053045186640472,
+      "3": 0.7996070726915521,
+      "4": 0.8408644400785854,
+      "5": 0.8958742632612967,
+      "6": 0.931237721021611,
+      "7": 0.9764243614931237
     },
     "aboveLevel": [
       "裁员",
@@ -412,6 +424,7 @@
       "消",
       "财务",
       "开口",
+      "一手",
       "发布会",
       "甜头",
       "人选",
@@ -427,6 +440,6 @@
       "路子",
       "挂号"
     ],
-    "gradedAt": "2026-12-10T15:47:21.021Z"
+    "gradedAt": "2026-12-11T13:20:17.635Z"
   }
 }

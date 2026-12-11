@@ -146,6 +146,13 @@
       ]
     },
     {
+      "speaker": "ajie",
+      "text": "私下聊两句怎么了？他还能干涉我们聊什么不成？你品。",
+      "en": "What's wrong with chatting privately? Like he can interfere with what we talk about? Think about it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "zhoujie",
       "text": "大家不买账啊。他越描越黑，本来没人多想，现在全在猜。",
       "en": "Nobody's buying it. The more he explains, the worse it gets — people weren't overthinking before, now everyone's guessing.",
@@ -190,8 +197,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "切，撤回了就是没发过，法律上等于零。行吧。",
-      "en": "Please. Unsent means never sent — legally it's zero. Fine.",
+      "text": "切，撤回了就是没发过，法律上无效。真要告，还得有人当原告呢。行吧。",
+      "en": "Please. Unsent means never sent — legally it's void. And if anyone actually sued, someone would have to be the plaintiff. Fine.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -231,6 +238,13 @@
       "en": "Hand me that screenshot. Now.",
       "tone": "excited",
       "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶等等，我私存这个截图，会不会被公司处罚啊？完了完了。",
+      "en": "Wait wait — if I kept that screenshot, could the company penalize me? I'm doomed, doomed.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -352,7 +366,11 @@
       "收购",
       "递给",
       "指标",
-      "摩擦"
+      "摩擦",
+      "处罚",
+      "无效",
+      "干涉",
+      "原告"
     ],
     "grammar": [
       "g6-prefix",
@@ -360,16 +378,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9325513196480938,
-    "challengeShare": 0.0967741935483871,
+    "knownCoverage": 0.9246753246753247,
+    "challengeShare": 0.11688311688311688,
     "coverageByLevel": {
-      "1": 0.5982404692082112,
-      "2": 0.718475073313783,
-      "3": 0.8211143695014663,
-      "4": 0.8592375366568915,
-      "5": 0.9090909090909091,
-      "6": 0.9325513196480938,
-      "7": 0.9853372434017595
+      "1": 0.5818181818181818,
+      "2": 0.7012987012987013,
+      "3": 0.8,
+      "4": 0.8337662337662337,
+      "5": 0.8883116883116883,
+      "6": 0.9246753246753247,
+      "7": 0.9792207792207792
     },
     "aboveLevel": [
       "撤",
@@ -378,15 +396,17 @@
       "口水",
       "传闻",
       "裁员",
+      "私下",
       "裁",
       "罐",
       "瞎",
       "起哄",
       "侦探",
+      "告",
       "标点",
       "下手",
       "截"
     ],
-    "gradedAt": "2026-12-10T15:47:20.999Z"
+    "gradedAt": "2026-12-11T13:19:26.846Z"
   }
 }

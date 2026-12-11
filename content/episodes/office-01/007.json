@@ -69,8 +69,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "人家俩是表兄妹。小美刚来上海，住Kevin那儿，免得一个人扛房价呗。",
-      "en": "Those two are cousins. Xiaomei just moved to Shanghai and lives at Kevin's place — saves her from shouldering rent alone.",
+      "text": "人家俩是表兄妹。小美刚来上海，住Kevin那儿，免得一个人扛房价呗。你们俩，别把他们看作小情侣。",
+      "en": "Those two are cousins. Xiaomei just moved to Shanghai and lives at Kevin's place — saves her from shouldering rent alone. You two, stop seeing them as a couple.",
       "tone": "setup",
       "pauseAfterMs": 600
     },
@@ -86,8 +86,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "不是，你听我说完——那我那截图呢？他是不是新官上任，要拿市场部开刀？",
-      "en": "No wait, hear me out — then what about my screenshot? Is he, as the new boss, planning to make an example of the marketing department?",
+      "text": "不是，你听我说完——那我那截图留着还有啥用处？他是不是新官上任，要拿市场部开刀？",
+      "en": "No wait, hear me out — then what use is my screenshot even? Is he, as the new boss, planning to make an example of the marketing department?",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -194,8 +194,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "嘘——都别说话。我刚看见丽丽拿着一张表格，正往小美工位走……",
-      "en": "Shh — everyone quiet. I just saw Lili carrying a form, heading straight for Xiaomei's desk...",
+      "text": "嘘——都别说话。我刚看见丽丽拿着一张表格，脚步明显加速，正往小美工位走……",
+      "en": "Shh — everyone quiet. I just saw Lili carrying a form, walking noticeably faster, heading straight for Xiaomei's desk...",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -346,7 +346,10 @@
       "房价",
       "表面上",
       "大厅",
-      "热门"
+      "热门",
+      "加速",
+      "看作",
+      "用处"
     ],
     "grammar": [
       "g6-yaoburan",
@@ -354,18 +357,18 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.962536023054755,
-    "challengeShare": 0.12034383954154727,
+    "knownCoverage": 0.9613259668508287,
+    "challengeShare": 0.12637362637362637,
     "coverageByLevel": {
-      "1": 0.553314121037464,
-      "2": 0.6628242074927954,
-      "3": 0.7665706051873199,
-      "4": 0.8386167146974063,
-      "5": 0.8876080691642652,
-      "6": 0.9106628242074928,
-      "7": 0.962536023054755
+      "1": 0.5441988950276243,
+      "2": 0.6519337016574586,
+      "3": 0.7569060773480663,
+      "4": 0.8287292817679558,
+      "5": 0.8812154696132597,
+      "6": 0.9088397790055248,
+      "7": 0.9613259668508287
     },
     "aboveLevel": [],
-    "gradedAt": "2026-12-10T15:47:21.007Z"
+    "gradedAt": "2026-12-11T13:19:47.863Z"
   }
 }
