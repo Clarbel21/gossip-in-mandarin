@@ -73,8 +73,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "公司群里刚发的通知：'近日将进行组织调整'。这不，人就来啦。",
-      "en": "The notice just went out in the company group chat: 'organizational adjustments will be made in the coming days.' And here he is.",
+      "text": "公司群里刚发的通知：'近日将进行组织调整，请各部门保持沟通畅通。'这不，人就来啦。",
+      "en": "The notice just went out in the company group chat: 'organizational adjustments will be made in the coming days; all departments please keep communication channels open.' And here he is.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -94,8 +94,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句。他这是来摸底的。丽丽今天挨个部门询问，问的大都是业务和人数，一句多余的都没有。",
-      "en": "Listen to me. He's here to take the pulse of the team. Li-li's been going around asking every department today — mostly about the work and headcount, not one extra word.",
+      "text": "听姐一句。他这是来摸底的。丽丽今天挨个部门询问，好似查户口似的，问的大都是业务和人数，一句多余的都没有。",
+      "en": "Listen to me. He's here to take the pulse of the team. Li-li's been going around asking every department today, like a census-taker — mostly about the work and headcount, not one extra word.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -175,6 +175,13 @@
         "expr:shuo-bu-zhun",
         "expr:zui-ying"
       ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行了行了，等你真离职那天，部门合影喊'茄子'都没你份儿，哭去吧你。",
+      "en": "Yeah, yeah — when you actually quit, they'll take the team photo yelling 'cheese' and you won't even be in it. Cry about it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -367,7 +374,10 @@
       "贺卡",
       "辅助",
       "高大",
-      "近日"
+      "近日",
+      "畅通",
+      "茄子",
+      "好似"
     ],
     "grammar": [
       "g5-scope-adverbs",
@@ -375,16 +385,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9330628803245437,
-    "challengeShare": 0.07489878542510121,
+    "knownCoverage": 0.9259962049335864,
+    "challengeShare": 0.08143939393939394,
     "coverageByLevel": {
-      "1": 0.5963488843813387,
-      "2": 0.7525354969574036,
-      "3": 0.8133874239350912,
-      "4": 0.8681541582150102,
-      "5": 0.9330628803245437,
-      "6": 0.949290060851927,
-      "7": 0.9797160243407708
+      "1": 0.5901328273244781,
+      "2": 0.7438330170777988,
+      "3": 0.8083491461100569,
+      "4": 0.8633776091081594,
+      "5": 0.9259962049335864,
+      "6": 0.9468690702087287,
+      "7": 0.9791271347248577
     },
     "aboveLevel": [
       "直奔",
@@ -392,9 +402,11 @@
       "聊",
       "裁员",
       "近日",
+      "畅通",
       "啦",
       "格",
       "挨",
+      "好似",
       "多余",
       "照办",
       "新人",
@@ -403,10 +415,13 @@
       "说到底",
       "裁",
       "顶多",
+      "离职",
+      "合影",
+      "茄子",
       "牵",
       "哎",
       "偏偏"
     ],
-    "gradedAt": "2026-12-11T13:46:27.909Z"
+    "gradedAt": "2026-12-11T14:03:48.483Z"
   }
 }

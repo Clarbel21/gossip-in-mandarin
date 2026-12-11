@@ -38,8 +38,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "半夜十一点发完就删？谁信啊。说不定就是手滑。",
-      "en": "Posting at 11pm then deleting? Who'd believe that. Maybe her finger just slipped.",
+      "text": "半夜十一点发完就删？谁信啊。说不定就是手滑。再说公司群里那句话，谁允许她提前透风了？",
+      "en": "Posting at 11pm then deleting? Who'd believe that. Maybe her finger just slipped. Besides, that kind of message in the company group — who allowed her to leak it early?",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -210,6 +210,13 @@
       "pauseAfterMs": 600
     },
     {
+      "speaker": "zhoujie",
+      "text": "听姐一句，别自己吓自己，别在心里留下阴影。",
+      "en": "Listen to me — don't scare yourselves, and don't let this leave a shadow in your mind.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "丽丽……丽丽给我发私信了，就四个字：\"别签任何东西。\"",
       "en": "Lili... Lili just DM'd me. Four words: \"Don't sign anything.\"",
@@ -347,7 +354,9 @@
       "劳动",
       "向上",
       "卫星",
-      "认同"
+      "认同",
+      "阴影",
+      "允许"
     ],
     "grammar": [
       "g5-you3",
@@ -355,19 +364,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9135021097046413,
-    "challengeShare": 0.0970464135021097,
+    "knownCoverage": 0.9121756487025948,
+    "challengeShare": 0.10179640718562874,
     "coverageByLevel": {
-      "1": 0.5759493670886076,
-      "2": 0.7236286919831224,
-      "3": 0.8059071729957806,
-      "4": 0.8396624472573839,
-      "5": 0.9135021097046413,
-      "6": 0.930379746835443,
-      "7": 0.9746835443037974
+      "1": 0.5708582834331337,
+      "2": 0.7245508982035929,
+      "3": 0.8063872255489022,
+      "4": 0.8403193612774451,
+      "5": 0.9121756487025948,
+      "6": 0.9341317365269461,
+      "7": 0.9760479041916168
     },
     "aboveLevel": [
       "删",
+      "再说",
+      "允许",
       "烧烤",
       "安抚",
       "落地",
@@ -390,8 +401,9 @@
       "料",
       "开口",
       "惊",
-      "押"
+      "押",
+      "阴影"
     ],
-    "gradedAt": "2026-12-11T13:21:55.694Z"
+    "gradedAt": "2026-12-11T14:04:01.723Z"
   }
 }

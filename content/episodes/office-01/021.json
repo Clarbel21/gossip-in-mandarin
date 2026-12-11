@@ -38,6 +38,13 @@
     },
     {
       "speaker": "ajie",
+      "text": "行吧，微波炉还热着我午饭呢，你说。",
+      "en": "Fine. My lunch is still in the microwave. Out with it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "行吧，你脸都白了，说吧。",
       "en": "Fine. Your face is white. Out with it.",
       "tone": "deadpan",
@@ -78,6 +85,13 @@
       "speaker": "xiaolin",
       "text": "配套的预算不是也砍了吗？这名单到底想干嘛？",
       "en": "Didn't they cut the whole supporting budget too? What is this list even for?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶，该不会公司真要被外资收购了吧？我前两天好像听人嘀咕过。",
+      "en": "Wait — could the company actually be getting bought by foreign investors? I think I heard someone whispering about it the other day.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -157,8 +171,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "那小美呢？小美天天陪Kevin加班……该不会有什么桃花关系吧？",
-      "en": "What about Xiaomei? She's always working late with Kevin... don't tell me there's something romantic going on?",
+      "text": "那小美呢？小美天天陪Kevin加班，真把自己当公主了……该不会有什么桃花关系吧？",
+      "en": "What about Xiaomei? Working late with Kevin every day like she's some princess... don't tell me there's something romantic going on?",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -171,8 +185,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "开玩笑吧你？小美的方案你自己看过，那叫能干。",
-      "en": "Are you kidding me? You've seen Xiaomei's proposals yourself. That's real talent.",
+      "text": "开玩笑吧你？人家一路走来也没多平坦。小美的方案你自己看过，那叫能干。",
+      "en": "Are you kidding me? Her path hasn't exactly been smooth. You've seen Xiaomei's proposals yourself. That's real talent.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -216,8 +230,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "那咱就干等着呗。行吧。",
-      "en": "So we just sit around waiting. Fine.",
+      "text": "那咱就干等着呗。总得问出个切实的说法吧。行吧。",
+      "en": "So we just sit around waiting? We've got to get a straight answer out of someone. Fine.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -378,39 +392,48 @@
       "配套",
       "脱离",
       "依次",
-      "悲惨"
+      "悲惨",
+      "平坦",
+      "微波炉",
+      "外资",
+      "切实",
+      "公主"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.923943661971831,
-    "challengeShare": 0.08169014084507042,
+    "knownCoverage": 0.9172749391727494,
+    "challengeShare": 0.08759124087591241,
     "coverageByLevel": {
-      "1": 0.6450704225352113,
-      "2": 0.7633802816901408,
-      "3": 0.8225352112676056,
-      "4": 0.856338028169014,
-      "5": 0.923943661971831,
-      "6": 0.9380281690140845,
-      "7": 0.971830985915493
+      "1": 0.6423357664233577,
+      "2": 0.7591240875912408,
+      "3": 0.8175182481751825,
+      "4": 0.8491484184914841,
+      "5": 0.9172749391727494,
+      "6": 0.9391727493917275,
+      "7": 0.9683698296836983
     },
     "aboveLevel": [
+      "微波炉",
       "捡",
       "砍",
       "预算",
       "嘛",
+      "外资",
       "裁员",
       "团队",
+      "公主",
       "走后门",
       "糟蹋",
       "瞎",
       "要不",
       "趁",
       "门槛",
+      "切实",
       "依次",
       "进场",
       "悲惨"
     ],
-    "gradedAt": "2026-12-11T13:46:27.917Z"
+    "gradedAt": "2026-12-11T14:04:17.272Z"
   }
 }

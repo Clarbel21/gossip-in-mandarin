@@ -52,15 +52,15 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小点儿声。都这种时候了，东西搬走不代表什么，说不定只是收拾收拾。",
-      "en": "Keep it down. At a time like this, a cleared desk doesn't mean much — she might just have tidied things up.",
+      "text": "小点儿声。都这种时候了，东西搬走不代表什么，说不定只是收拾收拾。谁知道她在外面遭遇了什么。",
+      "en": "Keep it down. At a time like this, a cleared desk doesn't mean much — she might just have tidied things up. Who knows what she's been going through.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "而且昨晚十二点她还在项目群里发消息，改一个注册页面的bug。像被裁的人吗？",
-      "en": "Besides, at midnight last night she was still posting in the project group, fixing a bug on a sign-up page. Does that look like someone laid off?",
+      "text": "而且昨晚十二点她还在项目群里发消息，改一个创建账号页面的bug。像被裁的人吗？",
+      "en": "Besides, at midnight last night she was still posting in the project group, fixing a bug on the account sign-up page. Does that look like someone laid off?",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -94,8 +94,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "不是，会不会是Kevin私下里给她透底了？他们俩最近走得挺近的！",
-      "en": "Wait — could Kevin have tipped her off privately? Those two have been pretty close lately!",
+      "text": "不是，会不会是Kevin私下里给她透底了？他们俩最近走得挺近的！Kevin手里有权力，想捞人还不容易？",
+      "en": "Wait — could Kevin have tipped her off privately? Those two have been pretty close lately! Kevin has real power — how hard would it be for him to pull her out?",
       "tone": "excited",
       "pauseAfterMs": 200,
       "targets": [
@@ -118,8 +118,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "公司在推一个方案，自愿离职可以拿补偿。另外听说总部想把业务转向欧洲市场。",
-      "en": "The company is pushing a plan: leave voluntarily and you get compensation. Also, word is headquarters wants to pivot the business toward the European market.",
+      "text": "公司在推一个方案，官方说法叫什么'深化人员优化'，反正自愿离职可以拿补偿。另外听说总部想把业务转向欧洲市场。",
+      "en": "The company is pushing a plan — officially it's called 'deepening personnel optimization' or something; anyway, leave voluntarily and you get compensation. Also, word is headquarters wants to pivot the business toward the European market.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -374,39 +374,50 @@
       "剪子",
       "配备",
       "打动",
-      "特大"
+      "特大",
+      "深化",
+      "权力",
+      "遭遇",
+      "创建"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9159212880143113,
-    "challengeShare": 0.09302325581395349,
+    "knownCoverage": 0.9058219178082192,
+    "challengeShare": 0.10273972602739725,
     "coverageByLevel": {
-      "1": 0.6171735241502684,
-      "2": 0.738819320214669,
-      "3": 0.8014311270125224,
-      "4": 0.8389982110912343,
-      "5": 0.9159212880143113,
-      "6": 0.9338103756708408,
-      "7": 0.9803220035778175
+      "1": 0.6095890410958904,
+      "2": 0.726027397260274,
+      "3": 0.7928082191780822,
+      "4": 0.8321917808219178,
+      "5": 0.9058219178082192,
+      "6": 0.9297945205479452,
+      "7": 0.9811643835616438
     },
     "aboveLevel": [
       "特大",
       "路过",
       "绝",
+      "谁知道",
+      "遭遇",
+      "创建",
+      "账号",
       "裁",
       "交接",
       "琢磨",
       "到位",
+      "权力",
+      "捞",
       "瞎",
       "哦",
       "聊",
+      "深化",
+      "优化",
       "离职",
       "总部",
       "一眼",
       "人手",
       "偏",
-      "捞",
       "推荐",
       "名额",
       "捡",
@@ -422,6 +433,6 @@
       "诚意",
       "八卦"
     ],
-    "gradedAt": "2026-12-11T13:46:27.921Z"
+    "gradedAt": "2026-12-11T14:04:26.554Z"
   }
 }
