@@ -72,8 +72,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "还有，王总他们那层的通道，昨天开始要刷工卡才通行，你品，你细品。",
-      "en": "Oh and — the corridor to that floor where Wang works, from yesterday you can only get through with a badge swipe. You savor that. Savor it slowly.",
+      "text": "还有，王总他们那栋楼房，昨天开始通道要刷工卡才通行，保密得跟空军基地似的，你品，你细品。",
+      "en": "Oh and — the building where Wang works, from yesterday you can only get through the corridor with a badge swipe. Secrecy on an air-force-base level. You savor that. Savor it slowly.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -124,8 +124,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "……这上面有落款吗？没有？那你可捡到要紧的东西了。",
-      "en": "...Is there a signature on it? No? Then you've picked up something serious.",
+      "text": "……这上面有落款吗？没有？那你可捡到要紧的东西了，有了这个，名单才得以确认。",
+      "en": "...Is there a signature on it? No? Then you've picked up something serious — with this, the list can finally be confirmed.",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
@@ -366,7 +366,10 @@
       "依旧",
       "抱歉",
       "通行",
-      "通道"
+      "通道",
+      "得以",
+      "楼房",
+      "空军"
     ],
     "grammar": [
       "g5-you3",
@@ -374,16 +377,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9070208728652751,
-    "challengeShare": 0.1062618595825427,
+    "knownCoverage": 0.9038817005545287,
+    "challengeShare": 0.10905730129390019,
     "coverageByLevel": {
-      "1": 0.5654648956356736,
-      "2": 0.713472485768501,
-      "3": 0.7950664136622391,
-      "4": 0.8311195445920304,
-      "5": 0.9070208728652751,
-      "6": 0.9316888045540797,
-      "7": 0.9734345351043643
+      "1": 0.5582255083179297,
+      "2": 0.7060998151571165,
+      "3": 0.7855822550831792,
+      "4": 0.8262476894639557,
+      "5": 0.9038817005545287,
+      "6": 0.9316081330868762,
+      "7": 0.9741219963031423
     },
     "aboveLevel": [
       "删",
@@ -393,8 +396,11 @@
       "安抚",
       "落地",
       "路过",
+      "栋",
+      "楼房",
       "通道",
       "通行",
+      "空军",
       "裁员",
       "说白了",
       "价值观",
@@ -417,6 +423,6 @@
       "押",
       "抱歉"
     ],
-    "gradedAt": "2026-12-11T16:10:17.320Z"
+    "gradedAt": "2026-12-11T16:49:06.591Z"
   }
 }

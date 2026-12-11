@@ -118,8 +118,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "公司在推一个方案，官方说法叫什么'深化人员优化'，说是预算专门用于这波调整，反正自愿离职可以拿补偿。另外听说总部想把业务转向欧洲市场。",
-      "en": "The company is pushing a plan — officially it's called 'deepening personnel optimization,' supposedly with a budget earmarked for this round of adjustments; anyway, leave voluntarily and you get compensation. Also, word is headquarters wants to pivot the business toward the European market.",
+      "text": "公司在推一个方案，官方说法叫什么'深化人员优化'，说预算总量专门用于这波调整，反正自愿离职可以拿补偿。另外听说总部想把业务转向欧洲市场。",
+      "en": "The company is pushing a plan — officially it's called 'deepening personnel optimization,' supposedly with the total budget earmarked for this round of adjustments; anyway, leave voluntarily and you get compensation. Also, word is headquarters wants to pivot the business toward the European market.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -279,6 +279,12 @@
       "en": "So... are we still getting the roast duck?",
       "tone": "teasing",
       "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不买叉子了吗？吃烤鸭不得配个叉子？",
+      "en": "What about forks? Don't you need a fork to eat roast duck?",
+      "pauseAfterMs": 300
     }
   ],
   "targets": [
@@ -391,21 +397,23 @@
       "只得",
       "阴谋",
       "理财",
-      "乘客"
+      "乘客",
+      "叉子",
+      "总量"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9055727554179567,
-    "challengeShare": 0.1021671826625387,
+    "knownCoverage": 0.9057750759878419,
+    "challengeShare": 0.10182370820668693,
     "coverageByLevel": {
-      "1": 0.6021671826625387,
-      "2": 0.7167182662538699,
-      "3": 0.7910216718266254,
-      "4": 0.8297213622291022,
-      "5": 0.9055727554179567,
-      "6": 0.93343653250774,
-      "7": 0.9814241486068112
+      "1": 0.6003039513677811,
+      "2": 0.7142857142857143,
+      "3": 0.7887537993920972,
+      "4": 0.8267477203647416,
+      "5": 0.9057750759878419,
+      "6": 0.9346504559270516,
+      "7": 0.9817629179331308
     },
     "aboveLevel": [
       "特大",
@@ -427,6 +435,7 @@
       "深化",
       "优化",
       "预算",
+      "总量",
       "离职",
       "总部",
       "一眼",
@@ -450,6 +459,6 @@
       "诚意",
       "八卦"
     ],
-    "gradedAt": "2026-12-11T16:32:41.338Z"
+    "gradedAt": "2026-12-11T16:49:35.229Z"
   }
 }
