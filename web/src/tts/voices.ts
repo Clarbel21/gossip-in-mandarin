@@ -1,3 +1,5 @@
+import { castVoices } from './castVoices.mjs'
+
 // Voice assignment per cast member (team_plan T1.6: "a different voice per
 // cast member"). Ported from public/app.js: Microsoft neural voices first
 // (Edge ships Xiaoxiao/Yunxi Online Natural — the same family as the Azure
@@ -12,6 +14,8 @@ export interface ZhVoice {
   name: string
   lang: string
   voice: SpeechSynthesisVoice
+  /** 1 = natural; set by assignVoices when a voice is shared or borrowed */
+  pitch?: number
 }
 
 function rank(v: SpeechSynthesisVoice): number {
@@ -37,23 +41,18 @@ export function zhVoices(): ZhVoice[] {
 }
 
 /**
- * Assign a distinct voice to each cast member:
- * - a member whose `voice` names an available browser voice gets it;
- * - otherwise members rotate through the ranked zh list (cast[0] takes the
- *   best voice, cast[1] the next, …), so two speakers never share a voice
- *   when enough voices are installed (Chrome/Edge ship several).
+ * Assign each cast member a voice that matches their gender (castVoices.mjs):
+ * the exact Azure voice when the browser has it (Edge), else a distinct voice
+ * of the same gender, else a shared one at a different pitch. Only when the
+ * device has no voice of that gender is the other gender borrowed, pitch-shifted.
  */
-export function assignVoices(cast: { id: string; voice?: string }[]): Record<string, ZhVoice | null> {
+export function assignVoices(cast: { id: string; voice?: string; gender?: string }[]): Record<string, ZhVoice | null> {
   const pool = zhVoices()
+  const picks = castVoices(cast, pool)
   const out: Record<string, ZhVoice | null> = {}
-  const used = new Set<number>()
   for (const member of cast) {
-    const exact = pool.findIndex((v) => member.voice && v.voice.name.replace(/\s/g, '').toLowerCase()
-      .includes(member.voice.replace(/neural$/i, '').toLowerCase()))
-    if (exact >= 0 && !used.has(exact)) { out[member.id] = pool[exact]; used.add(exact); continue }
-    const pick = pool.findIndex((_v, i) => !used.has(i))
-    out[member.id] = pick >= 0 ? pool[pick] : (pool[0] ?? null)
-    if (pick >= 0) used.add(pick)
+    const p = picks[member.id]
+    out[member.id] = p ? { ...pool[p.index], pitch: p.pitch } : null
   }
   return out
 }
