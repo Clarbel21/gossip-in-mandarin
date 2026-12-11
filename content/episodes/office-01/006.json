@@ -68,6 +68,13 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "zhoujie",
+      "text": "光这么机械地比衣服比发型没用，照片糊成这样，谁都认不出来。",
+      "en": "Mechanically matching jackets and hairstyles gets you nowhere — a photo this blurry could be anyone.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "那倒是，不过这灰色外套、这侧脸、这发型……",
       "en": "Fair point, but that gray jacket, that side profile, that hairstyle...",
@@ -104,15 +111,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "左边……坐地铁。医生先注射消炎药，等消下去再拔。本来不打算说这么细。",
-      "en": "Left side... took the subway. The doctor gave me an anti-inflammatory injection first, extraction once it went down. I wasn't planning on this much detail.",
+      "text": "左边……坐地铁。天天那趟车，乘务员都认识我了。医生先注射消炎药，等消下去再拔。本来不打算说这么细。",
+      "en": "Left side... took the subway — same line every day, even the attendants know me by now. The doctor gave me an anti-inflammatory injection first, extraction once it went down. I wasn't planning on this much detail.",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
     {
       "speaker": "xiaolin",
-      "text": "可照片上你是在城南，那片都算城乡结合部了，没有直达的线路，坐到终点还得倒半天车。完了，穿帮了吧？",
-      "en": "But in the photo you're way out in the south, almost city limits — no direct line there, you'd ride to the terminus and still transfer forever. Oh no, you've been caught out, haven't you?",
+      "text": "可照片上你是在城南，那片都算城乡结合部了，没有直达的线路，坐到终点还得倒半天车。你难道坐飞船去的？完了，穿帮了吧？",
+      "en": "But in the photo you're way out in the south, almost city limits — no direct line there, you'd ride to the terminus and still transfer forever. What, did you take a spaceship? Oh no, you've been caught out, haven't you?",
       "tone": "twist",
       "pauseAfterMs": 600,
       "targets": [
@@ -395,7 +402,10 @@
       "热水器",
       "报考",
       "病情",
-      "城乡"
+      "城乡",
+      "乘务员",
+      "飞船",
+      "机械"
     ],
     "grammar": [
       "g6-na-dao-shi",
@@ -405,16 +415,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9377593360995851,
-    "challengeShare": 0.1016597510373444,
+    "knownCoverage": 0.937984496124031,
+    "challengeShare": 0.10465116279069768,
     "coverageByLevel": {
-      "1": 0.5954356846473029,
-      "2": 0.7282157676348547,
-      "3": 0.7904564315352697,
-      "4": 0.8402489626556017,
-      "5": 0.8983402489626556,
-      "6": 0.9377593360995851,
-      "7": 0.983402489626556
+      "1": 0.5949612403100775,
+      "2": 0.7267441860465116,
+      "3": 0.7906976744186046,
+      "4": 0.8372093023255814,
+      "5": 0.8953488372093024,
+      "6": 0.937984496124031,
+      "7": 0.9844961240310077
     },
     "aboveLevel": [
       "拎",
@@ -436,6 +446,6 @@
       "年终",
       "哦"
     ],
-    "gradedAt": "2026-12-11T16:07:36.817Z"
+    "gradedAt": "2026-12-11T16:46:35.529Z"
   }
 }

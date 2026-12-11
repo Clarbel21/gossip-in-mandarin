@@ -110,8 +110,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "不过真要被收购，第一个跌到地板价的就是咱们持有的期权。你品。",
-      "en": "Though if we do get acquired, the first thing to hit rock-bottom price is the stock options we hold. Think about it.",
+      "text": "不过真要被收购，第一个跌到地板价的就是咱们持有的期权。你品，你细品，这都已经上升到哲学了。",
+      "en": "Though if we do get acquired, the first thing to hit rock-bottom price is the stock options we hold. Think about it, think really hard — this has basically become a philosophy question.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -161,8 +161,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "私下聊两句怎么了？他还能干涉我们聊什么不成？你品。",
-      "en": "What's wrong with chatting privately? Like he can interfere with what we talk about? Think about it.",
+      "text": "私下聊两句怎么了？他还能干涉我们聊什么不成？再管下去都管到人权去了。你品。",
+      "en": "What's wrong with chatting privately? Like he can interfere with what we talk about? Keep it up and he'll be policing our human rights next. Think about it.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -182,6 +182,13 @@
       "targets": [
         "expr:yue-miao-yue-hei"
       ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "行了，这事儿到这儿。你们俩向前看，先把手头的活儿干完。",
+      "en": "Alright, that's enough on this. You two, look forward — finish your work first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -222,6 +229,13 @@
       "en": "Loose lips sink ships — four words, a gift to you both.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行吧行吧，那我以后少说……要不我干脆皈依佛教，直接封口，绝了这招！",
+      "en": "Fine, fine, I'll talk less from now on... Or hey, maybe I should just convert to Buddhism and zip it forever — genius move!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
@@ -407,7 +421,11 @@
       "很难说",
       "说明书",
       "传媒",
-      "热线"
+      "热线",
+      "向前",
+      "哲学",
+      "人权",
+      "佛教"
     ],
     "grammar": [
       "g6-prefix",
@@ -415,16 +433,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9216867469879518,
-    "challengeShare": 0.13453815261044177,
+    "knownCoverage": 0.9192100538599641,
+    "challengeShare": 0.14183123877917414,
     "coverageByLevel": {
-      "1": 0.5763052208835341,
-      "2": 0.6947791164658634,
-      "3": 0.7871485943775101,
-      "4": 0.8152610441767069,
-      "5": 0.8694779116465864,
-      "6": 0.9216867469879518,
-      "7": 0.9779116465863453
+      "1": 0.5745062836624776,
+      "2": 0.6894075403949731,
+      "3": 0.7809694793536804,
+      "4": 0.8096947935368043,
+      "5": 0.8635547576301615,
+      "6": 0.9192100538599641,
+      "7": 0.9766606822262118
     },
     "aboveLevel": [
       "撤",
@@ -437,6 +455,8 @@
       "裁员",
       "私下",
       "出厂",
+      "手头",
+      "活儿",
       "位子",
       "业绩",
       "裁",
@@ -444,12 +464,14 @@
       "瞎",
       "起哄",
       "侦探",
+      "要不",
+      "依",
       "告",
       "标点",
       "下手",
       "截",
       "八卦"
     ],
-    "gradedAt": "2026-12-11T15:27:18.966Z"
+    "gradedAt": "2026-12-11T16:46:16.196Z"
   }
 }

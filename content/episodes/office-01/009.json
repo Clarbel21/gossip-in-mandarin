@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "诶诶诶，你们快来！财务那台打印机刚才吐出一份名单，有名字有数字，还按部门分类了！我想查出到底是谁打的！",
-      "en": "Hey hey, come quick! The finance printer just spat out a list — names, numbers, even sorted by department! I'm trying to figure out who printed it!",
+      "text": "诶诶诶，你们快来！财务那台打印机刚才吐出一份名单，有名字有数字，还按部门分类了，医药部那一栏数字最大！我想查出到底是谁打的！",
+      "en": "Hey hey, come quick! The finance printer just spat out a list — names, numbers, even sorted by department, and the pharma column had the biggest numbers! I'm trying to figure out who printed it!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -51,6 +51,13 @@
       "text": "不是，你听我说完。丽丽一上午都在传达'一切正常'，越说正常越不正常，这事儿也太蹊跷了好吧！该不会真要刮一场裁员风暴吧？",
       "en": "No, hear me out. Lili spent all morning relaying 'everything's fine' — the more she says it's fine, the less fine it is. This is way too fishy! Could a layoff storm actually be coming?",
       "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "刮风暴？你当咱们是船员呢？船连帆都没升呢。",
+      "en": "A storm? You think we're sailors on some ship? The sail isn't even up yet.",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -83,6 +90,13 @@
       "text": "Kevin上午开会才离谱，打着“此次项目监督”的旗号，搞得跟上面派来治理整顿似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
       "en": "Kevin's meeting this morning was the real joke. Under the banner of “this round of project supervision,” like he'd been sent from above to clean house, he grilled us on everything: project data, attendance records, he even dug up Xiaomei's overtime records.",
       "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我在公司八年，这阵势还真不曾见过。你们俩留点神。",
+      "en": "I've been here eight years and I've never seen a scene like this. You two, keep your eyes open.",
+      "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
@@ -278,7 +292,10 @@
       "风暴",
       "选拔",
       "危机",
-      "此次"
+      "此次",
+      "不曾",
+      "医药",
+      "船员"
     ],
     "grammar": [
       "g6-degree-adverbs",
@@ -287,21 +304,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9353099730458221,
-    "challengeShare": 0.1320754716981132,
+    "knownCoverage": 0.9343065693430657,
+    "challengeShare": 0.1362530413625304,
     "coverageByLevel": {
-      "1": 0.5579514824797843,
-      "2": 0.706199460916442,
-      "3": 0.7735849056603774,
-      "4": 0.8221024258760108,
-      "5": 0.8787061994609164,
-      "6": 0.9353099730458221,
-      "7": 0.967654986522911
+      "1": 0.5498783454987834,
+      "2": 0.7007299270072993,
+      "3": 0.7688564476885644,
+      "4": 0.8175182481751825,
+      "5": 0.8734793187347932,
+      "6": 0.9343065693430657,
+      "7": 0.9683698296836983
     },
     "aboveLevel": [
       "财务",
+      "栏",
       "年终",
       "裁员",
+      "帆",
       "谱",
       "没落",
       "裁",
@@ -311,6 +330,6 @@
       "一眼",
       "分寸"
     ],
-    "gradedAt": "2026-12-11T16:32:41.279Z"
+    "gradedAt": "2026-12-11T16:47:00.394Z"
   }
 }
