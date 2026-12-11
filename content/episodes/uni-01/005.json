@@ -133,6 +133,16 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "akai",
+      "text": "何止涨价，连勺子都换成一次性的了，叉子也没了，吃个饭跟吃外卖似的。",
+      "en": "It's not just the prices. The spoons are disposable now and the forks are gone. Eating there feels like eating takeout."
+    },
+    {
+      "speaker": "tingting",
+      "text": "我还听说原来那个川菜厨师也走了，难怪味道越来越一般。",
+      "en": "I also heard the old Sichuan chef left. No wonder the food keeps getting worse."
+    },
+    {
       "speaker": "laowang",
       "text": "可我算来算去，怎么都省不出三块的成本啊，该不会食堂后面有股东分钱吧？账目特模糊。",
       "en": "But no matter how I calculate, I can't find three yuan of saved cost — could there be shareholders taking a cut behind the scenes? The numbers are super vague.",
@@ -165,8 +175,8 @@
     },
     {
       "speaker": "akai",
-      "text": "一块多也是钱啊，无所谓啦，我天天点。",
-      "en": "A yuan is still money. Whatever, I'm ordering every day.",
+      "text": "一块多也是钱啊，无所谓啦，我天天点，躺着就有饭吃，爽。",
+      "en": "A yuan is still money. Whatever, I'm ordering every day. Food comes to me while I lie in bed. Bliss.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -385,16 +395,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8972332015810277,
-    "challengeShare": 0.1067193675889328,
+    "knownCoverage": 0.8931159420289855,
+    "challengeShare": 0.1105072463768116,
     "coverageByLevel": {
-      "1": 0.5948616600790514,
-      "2": 0.7371541501976284,
-      "3": 0.8023715415019763,
-      "4": 0.8438735177865613,
-      "5": 0.8972332015810277,
-      "6": 0.9446640316205533,
-      "7": 0.9762845849802372
+      "1": 0.592391304347826,
+      "2": 0.7336956521739131,
+      "3": 0.7989130434782609,
+      "4": 0.8405797101449275,
+      "5": 0.8931159420289855,
+      "6": 0.9420289855072463,
+      "7": 0.9746376811594203
     },
     "aboveLevel": [
       "至于",
@@ -413,6 +423,10 @@
       "窗口",
       "改装",
       "自助",
+      "止",
+      "换成",
+      "厨师",
+      "难怪",
       "股东",
       "账",
       "特",
@@ -422,6 +436,7 @@
       "赌博",
       "服",
       "啦",
+      "爽",
       "省事",
       "户外",
       "队伍",
@@ -429,6 +444,6 @@
       "嘛",
       "灵魂"
     ],
-    "gradedAt": "2026-12-11T15:52:32.964Z"
+    "gradedAt": "2026-12-11T16:58:52.608Z"
   }
 }

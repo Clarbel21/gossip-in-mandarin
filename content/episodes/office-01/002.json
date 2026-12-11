@@ -153,9 +153,14 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "xiaolin",
+      "text": "你说得这么理直气壮，一点罪恶感都没有？",
+      "en": "You say it so proudly—no guilt at all?"
+    },
+    {
       "speaker": "ajie",
-      "text": "不过说真的，开会听Kevin念这种周报，我情绪波动很大，很考验意志。",
-      "en": "But honestly, sitting through Kevin reading that kind of report really messes with my emotions. It really tests your willpower.",
+      "text": "不过说真的，开会听Kevin念这种周报，我听得头昏脑涨，情绪波动很大，很考验意志。",
+      "en": "But honestly, sitting through Kevin reading that kind of report makes my head spin and messes with my emotions. It really tests your willpower.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -312,16 +317,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9268929503916449,
-    "challengeShare": 0.0731070496083551,
+    "knownCoverage": 0.9175,
+    "challengeShare": 0.0825,
     "coverageByLevel": {
-      "1": 0.5822454308093995,
-      "2": 0.741514360313316,
-      "3": 0.856396866840731,
-      "4": 0.8746736292428199,
-      "5": 0.9268929503916449,
-      "6": 0.9556135770234987,
-      "7": 0.97911227154047
+      "1": 0.575,
+      "2": 0.7375,
+      "3": 0.8475,
+      "4": 0.865,
+      "5": 0.9175,
+      "6": 0.95,
+      "7": 0.9775
     },
     "aboveLevel": [
       "以",
@@ -339,12 +344,16 @@
       "嘛",
       "口气",
       "精品",
+      "理直气壮",
+      "罪恶",
+      "感",
       "说真的",
+      "昏",
       "情绪",
       "波动",
       "当众",
       "考题"
     ],
-    "gradedAt": "2026-12-11T16:06:58.334Z"
+    "gradedAt": "2026-12-11T16:58:52.583Z"
   }
 }
