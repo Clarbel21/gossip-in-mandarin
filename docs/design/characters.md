@@ -1,5 +1,7 @@
 # Character art brief
 
+> **Current art (2026-12-11):** realistic "AI short drama" portraits made by Clarine in 即梦 and 通义万相 from the prompts doc (one per character, used for every mood). Stored as `web/src/assets/characters/<id>/neutral.webp`, 512 px, cropped 6% per side so the platforms' corner badges fall outside the round avatar. The illustrated brief below is kept as the fallback spec.
+
 Clarine wants the characters to look **pretty**, like characters you'd follow in a drama, not stick figures. This brief is for an illustrator or an image-generation tool. The app needs, per character: **4 expressions × 1 bust portrait** (shoulders up, facing slightly to the side), transparent PNG or SVG, 1024 × 1024, plus a 256 px crop.
 
 ## Shared style (put this in every prompt)
