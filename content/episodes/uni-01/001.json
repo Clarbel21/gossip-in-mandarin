@@ -82,8 +82,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "家人们，我跟你们说，咱们这个小组现在是根本运作不起来了！",
-      "en": "Guys, let me tell you — this group of ours is basically not functioning anymore at this point!",
+      "text": "家人们，我跟你们说，咱们这个小组现在是根本运作不起来了，全靠婷婷一个人在那儿支撑！",
+      "en": "Guys, let me tell you — this group of ours is basically not functioning anymore. It's all running on Tingting holding it up alone!",
       "tone": "hook",
       "pauseAfterMs": 300
     },
@@ -120,6 +120,12 @@
       "targets": [
         "expr:shuai-guo"
       ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，再气下去我都想起诉他了。",
+      "en": "LOL, keep this up and I'll want to sue him.",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -272,35 +278,39 @@
       "用来",
       "分解",
       "以便",
-      "运作"
+      "运作",
+      "起诉",
+      "支撑"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9516616314199395,
-    "challengeShare": 0.0513595166163142,
+    "knownCoverage": 0.9484240687679083,
+    "challengeShare": 0.054441260744985676,
     "coverageByLevel": {
-      "1": 0.6435045317220544,
-      "2": 0.7885196374622356,
-      "3": 0.8670694864048338,
-      "4": 0.8942598187311178,
-      "5": 0.9516616314199395,
-      "6": 0.9697885196374623,
-      "7": 0.9879154078549849
+      "1": 0.6389684813753582,
+      "2": 0.7851002865329513,
+      "3": 0.8681948424068768,
+      "4": 0.8939828080229226,
+      "5": 0.9484240687679083,
+      "6": 0.9713467048710601,
+      "7": 0.9885386819484241
     },
     "aboveLevel": [
       "特",
       "费劲",
       "运作",
+      "支撑",
       "摊",
       "聊",
       "截",
+      "起诉",
       "一手",
       "嘛",
       "要不",
       "啦",
       "版本"
     ],
-    "gradedAt": "2026-12-11T13:46:27.935Z"
+    "gradedAt": "2026-12-11T13:55:32.984Z"
   }
 }
