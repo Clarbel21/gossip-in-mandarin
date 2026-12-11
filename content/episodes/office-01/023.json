@@ -188,8 +188,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "所以啊，别打退堂鼓，也别乱表态。这几天少说话，多干活，明白吗？",
-      "en": "So don't chicken out, but don't go making statements either. Talk less, work more these few days, understood?",
+      "text": "所以啊，别打退堂鼓，也别乱表态。这几天少说话，多干活，时时留意点动静，明白吗？",
+      "en": "So don't chicken out, but don't go making statements either. Talk less, work more these few days, keep an eye on things at all times—understood?",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -219,8 +219,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "行吧，大公司都这套话。先关心你一下，显出一副都是为你好的样子，然后裁你。",
-      "en": "Sure. Big companies all talk like that. First they show they care, act like it's all for your own good, then they lay you off.",
+      "text": "行吧，大公司都这套话，跟宗教似的，只能信，不能问。先关心你一下，显出一副都是为你好的样子，然后裁你。",
+      "en": "Sure. Big companies all talk like that—it's like a religion: you can only believe, not question. First they show they care, act like it's all for your own good, then they lay you off.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -229,6 +229,13 @@
       "text": "行了行了，别叹气了。会还没开呢，怕什么。",
       "en": "Okay, okay, stop sighing. The meeting hasn't even happened yet—what are you scared of?",
       "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "再说了，公司裁人，就跟割小麦似的，一茬一茬的。你们俩还年轻，先别把自己当那一茬。",
+      "en": "Besides, when a company cuts people, it's like harvesting wheat—one crop after another. You two are still young; don't go counting yourselves as this crop.",
+      "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
@@ -364,21 +371,24 @@
       "开创",
       "显出",
       "昌盛",
-      "送行"
+      "送行",
+      "宗教",
+      "小麦",
+      "时时"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9208791208791208,
-    "challengeShare": 0.09010989010989011,
+    "knownCoverage": 0.9048582995951417,
+    "challengeShare": 0.10526315789473684,
     "coverageByLevel": {
-      "1": 0.610989010989011,
-      "2": 0.7604395604395604,
-      "3": 0.8241758241758241,
-      "4": 0.8549450549450549,
-      "5": 0.9208791208791208,
-      "6": 0.9472527472527472,
-      "7": 0.9846153846153847
+      "1": 0.5991902834008097,
+      "2": 0.7489878542510121,
+      "3": 0.8097165991902834,
+      "4": 0.8441295546558705,
+      "5": 0.9048582995951417,
+      "6": 0.937246963562753,
+      "7": 0.979757085020243
     },
     "aboveLevel": [
       "而已",
@@ -400,16 +410,23 @@
       "多余",
       "上头",
       "表态",
+      "时时",
+      "留意",
+      "动静",
       "裁员",
       "重组",
       "响应",
       "开创",
       "昌盛",
+      "宗教",
       "显出",
       "副",
       "裁",
-      "叹气"
+      "叹气",
+      "再说",
+      "割",
+      "小麦"
     ],
-    "gradedAt": "2026-12-11T15:30:10.335Z"
+    "gradedAt": "2026-12-11T16:11:01.777Z"
   }
 }
