@@ -66,6 +66,13 @@
     },
     {
       "speaker": "laowang",
+      "text": "都给我稳住，这出戏马上就要上演了，都给我稳住。",
+      "en": "Both of you steady — this show is about to start, so steady down.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
       "text": "他来了来了！……刚坐下一句话就开始交底：奖学金名单截至昨天，多了一个名字。",
       "en": "He's here! ... He sat down and got straight to it: as of yesterday, one extra name on the scholarship list.",
       "tone": "hook",
@@ -123,6 +130,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "tingting",
+      "text": "所以说啊，师生之间讲白了也是人和人，谁糊弄谁，心里都有数。",
+      "en": "Which just goes to show — between teachers and students, it's still just people dealing with people. Everyone knows exactly who's fooling whom.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "这事儿怎么听怎么悬乎，我怕班长这位置最后变成我背黑锅。",
       "en": "The whole thing feels off to me — I'm afraid the class president role ends up being me taking the blame.",
@@ -155,8 +169,8 @@
     },
     {
       "speaker": "akai",
-      "text": "不能这么说吧，大刘天天送外卖攒钱，那确实是真困难啊。",
-      "en": "You can't put it that way — Da Liu delivers food every day to save money, he really is struggling.",
+      "text": "不能这么说吧，大刘天天跨着半个城区送外卖攒钱，那确实是真困难啊。",
+      "en": "You can't put it that way — Da Liu delivers food all over half the city every day to save money, he really is struggling.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -172,15 +186,15 @@
     },
     {
       "speaker": "akai",
-      "text": "我这不就替他说句话嘛……诶，婷婷你到底查没查公示名单？",
-      "en": "I'm just speaking up for him... hey, Tingting, did you actually check the public list or not?",
+      "text": "我这不就替他说句话嘛……诶，婷婷你到底查没查公示名单？别查个名单跟坐慢车似的。",
+      "en": "I'm just speaking up for him... hey, Tingting, did you actually check the public list or not? Checking one list slower than a local train.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
-      "text": "查到了，手机开着呢……手指停住，我念了啊：刘、一、鸣。",
-      "en": "Found it, phone's open... my finger just stopped. I'll read it out: Liu. Yi. Ming.",
+      "text": "查到了，手机开着呢，我往回翻跟考古似的……手指停住，我念了啊：刘、一、鸣。",
+      "en": "Found it, phone's open — scrolling back through it was like doing archaeology... my finger just stopped. I'll read it out: Liu. Yi. Ming.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -196,6 +210,13 @@
       "text": "所以他天天不回消息、偷偷送外卖，是被顶了名额，还是自己让出去的？",
       "en": "So him never replying, secretly delivering food — was his slot taken, or did he give it up himself?",
       "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "反正我跟大刘从大一关系就要好，他要是自己让的，我第一个不干。",
+      "en": "Anyway, Da Liu and I have been close since freshman year — if he gave it up himself, I'd be the first to say no way.",
+      "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
@@ -354,7 +375,13 @@
       "正当",
       "心脏",
       "截至",
-      "绝大多数"
+      "绝大多数",
+      "上演",
+      "城区",
+      "考古",
+      "要好",
+      "师生",
+      "慢车"
     ],
     "grammar": [
       "g6-chu",
@@ -362,16 +389,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9235537190082644,
-    "challengeShare": 0.13786008230452676,
+    "knownCoverage": 0.9323843416370107,
+    "challengeShare": 0.13120567375886524,
     "coverageByLevel": {
-      "1": 0.5826446280991735,
-      "2": 0.7293388429752066,
-      "3": 0.8119834710743802,
-      "4": 0.8471074380165289,
-      "5": 0.878099173553719,
-      "6": 0.9235537190082644,
-      "7": 0.96900826446281
+      "1": 0.5871886120996441,
+      "2": 0.7366548042704626,
+      "3": 0.8131672597864769,
+      "4": 0.8540925266903915,
+      "5": 0.8825622775800712,
+      "6": 0.9323843416370107,
+      "7": 0.9733096085409253
     },
     "aboveLevel": [
       "瓜子",
@@ -383,6 +410,7 @@
       "隐约",
       "公示",
       "流程",
+      "糊",
       "惯",
       "攒",
       "愣",
@@ -390,6 +418,6 @@
       "不知",
       "捅"
     ],
-    "gradedAt": "2026-12-11T09:24:40.742Z"
+    "gradedAt": "2026-12-11T13:18:30.674Z"
   }
 }

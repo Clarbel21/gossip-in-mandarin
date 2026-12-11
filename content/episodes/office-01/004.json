@@ -45,6 +45,13 @@
     },
     {
       "speaker": "ajie",
+      "text": "看出来了，他企图搞出点高级感。可惜，没成。",
+      "en": "I can tell—he's attempting some sense of sophistication. Sadly, it's not working.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "还挺文艺。下一步是不是得配篝火和吉他，再请几只猴子来表演？",
       "en": "How artsy. What's next—a bonfire, a guitar, and maybe a trained monkey act?",
       "tone": "deadpan",
@@ -80,6 +87,13 @@
       "targets": [
         "expr:zou-guo-chang"
       ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可人家通知里写着呢，增进团队感情！你倒是给个机会啊。",
+      "en": "But the notice says it's meant to strengthen team bonds! Give it a chance, will you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
@@ -138,6 +152,13 @@
       "en": "Oh right, I heard something else—Admin's been complaining privately: the resort Kevin picked got flooded last year.",
       "tone": "hook",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "更绝的是，听说连酒水都是去年的库存，行政都不敢订新的。",
+      "en": "Even better—they say even the drinks are last year's stock, Admin didn't dare order fresh ones.",
+      "tone": "excited",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -248,8 +269,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "都别猜了，周六一到，答案自己会来。",
-      "en": "Stop guessing. When Saturday comes, the answer will arrive on its own.",
+      "text": "都别猜了，耐心等周六到来，答案自己会来。",
+      "en": "Stop guessing. Just wait patiently for Saturday to arrive, and the answer will come on its own.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -367,7 +388,11 @@
       "熟悉",
       "总体",
       "开幕式",
-      "猴子"
+      "猴子",
+      "到来",
+      "酒水",
+      "增进",
+      "企图"
     ],
     "grammar": [
       "g6-bushi-hai",
@@ -375,19 +400,20 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9131274131274131,
-    "challengeShare": 0.11685823754789272,
+    "knownCoverage": 0.9172535211267606,
+    "challengeShare": 0.11888111888111888,
     "coverageByLevel": {
-      "1": 0.5617760617760618,
-      "2": 0.6988416988416989,
-      "3": 0.803088803088803,
-      "4": 0.8416988416988417,
-      "5": 0.8957528957528957,
-      "6": 0.9131274131274131,
-      "7": 0.9652509652509652
+      "1": 0.5528169014084507,
+      "2": 0.6901408450704225,
+      "3": 0.7940140845070423,
+      "4": 0.8309859154929577,
+      "5": 0.8926056338028169,
+      "6": 0.9172535211267606,
+      "7": 0.9683098591549296
     },
     "aboveLevel": [
       "凝聚",
+      "感",
       "吉他",
       "当着",
       "动静",
@@ -411,6 +437,6 @@
       "迟早",
       "随大溜"
     ],
-    "gradedAt": "2026-12-10T15:47:20.995Z"
+    "gradedAt": "2026-12-11T13:19:07.056Z"
   }
 }

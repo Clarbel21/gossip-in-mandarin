@@ -45,8 +45,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急。见面前咱得把台词排一遍，不然老王上去就是干瞪眼。",
-      "en": "Hold on. We have to rehearse first, or Lao Wang will just stare blankly.",
+      "text": "先别急。一会儿这可是正式会见，见面前咱得把台词排一遍，不然老王上去就是干瞪眼。",
+      "en": "Hold on. This is officially a 'meeting' now — we have to rehearse first, or Lao Wang will just stare blankly.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -93,6 +93,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "akai",
+      "text": "那啥，万一主席也是替处长跑腿的呢？你这后门直通处长办公室，小事儿。",
+      "en": "Well, what if the president is just running errands for a department head? Your backdoor leads straight to the director's office. No big deal.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "我警告你啊阿凯，不能这么说。主席没准只是想核实情况，你别把人想得那么小心眼儿。",
       "en": "I'm warning you, Akai — you can't put it that way. He might just want to verify things; don't assume he's that petty.",
@@ -115,8 +122,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "说真的，我一晚上都被紧张支配着，连晚饭都没胃口吃了。",
-      "en": "Honestly, nerves have taken over my whole evening — I can't even eat dinner.",
+      "text": "说真的，我一晚上都被紧张支配着，只顾着紧张了，连晚饭都没胃口吃。",
+      "en": "Honestly, nerves have taken over my whole evening — I've been so wrapped up in them I can't even eat dinner.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -160,8 +167,8 @@
     },
     {
       "speaker": "akai",
-      "text": "有必要吗，搞得跟高考前冲刺似的，还要做笔记？",
-      "en": "Is that necessary? You make it sound like cramming for the college entrance exam, with notes and all.",
+      "text": "有必要吗，搞得跟高考前冲刺似的，还要做笔记？我抗议啊。",
+      "en": "Is that necessary? You make it sound like cramming for the college entrance exam, with notes and all. I protest!",
       "tone": "teasing",
       "pauseAfterMs": 200,
       "targets": [
@@ -187,8 +194,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我到二楼了。他真在等，桌上……摆了两份烤鸭？还有一沓打印的表格。",
-      "en": "I'm on the second floor. He's really waiting — and there are... two roast ducks on the table? Plus a thick stack of printed forms.",
+      "text": "我到二楼了。前方就是他，真在等，桌上……摆了两份烤鸭？还有一沓打印的表格。",
+      "en": "I'm on the second floor. He's right ahead, really waiting — and there are... two roast ducks on the table? Plus a thick stack of printed forms.",
       "tone": "surprised",
       "pauseAfterMs": 600
     },
@@ -362,37 +369,45 @@
       "迷人",
       "警告",
       "阻碍",
-      "增强"
+      "增强",
+      "前方",
+      "会见",
+      "只顾",
+      "处长",
+      "抗议"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9027027027027027,
-    "challengeShare": 0.11171171171171171,
+    "knownCoverage": 0.8950930626057529,
+    "challengeShare": 0.11844331641285956,
     "coverageByLevel": {
-      "1": 0.5747747747747748,
-      "2": 0.7153153153153153,
-      "3": 0.7981981981981981,
-      "4": 0.8558558558558559,
-      "5": 0.9027027027027027,
-      "6": 0.9297297297297298,
-      "7": 0.9657657657657658
+      "1": 0.5668358714043993,
+      "2": 0.7072758037225042,
+      "3": 0.7918781725888325,
+      "4": 0.8510998307952623,
+      "5": 0.8950930626057529,
+      "6": 0.9306260575296108,
+      "7": 0.9644670050761421
     },
     "aboveLevel": [
       "磨",
       "蹭",
       "聊",
       "不见",
+      "会见",
       "瞪",
       "从头",
       "火锅",
       "当着",
       "盯",
       "评选",
+      "处长",
       "核实",
       "趟",
       "预料",
       "说真的",
+      "只顾",
       "胃口",
       "摊",
       "主",
@@ -402,16 +417,18 @@
       "承诺",
       "高考",
       "冲刺",
+      "抗议",
       "救命",
       "搁",
       "看热闹",
       "家常",
       "端",
       "虚",
+      "前方",
       "嘛",
       "玩意儿",
       "开口"
     ],
-    "gradedAt": "2026-12-10T15:47:21.173Z"
+    "gradedAt": "2026-12-11T13:18:17.868Z"
   }
 }
