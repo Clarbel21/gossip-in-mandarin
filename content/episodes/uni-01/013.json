@@ -174,8 +174,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，这事儿要是他自己暂时不想讲，我们就先别去戳，给人家留点空间。",
-      "en": "Honestly, if he doesn't want to talk about it for now, we shouldn't poke at it either. Give him some space.",
+      "text": "讲道理啊，这事儿要是他自己暂时不想讲，我们就先别去戳，别往人家伤口上撒盐，给人家留点空间。",
+      "en": "Honestly, if he doesn't want to talk about it for now, we shouldn't poke at it or rub salt in the wound. Give him some space.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -199,6 +199,12 @@
       "en": "Wait! A new group message — it's Dalin! He's NEVER texted in this group!",
       "tone": "surprised",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "消息一弹出来，群里瞬间就混乱了，家人们全在刷'真的假的'，我截个图发你们。",
+      "en": "As soon as the message popped up, the group instantly went chaotic — everyone's spamming 'for real??' Let me screenshot it for you.",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -352,7 +358,9 @@
       "物质",
       "诞生",
       "番茄",
-      "主流"
+      "主流",
+      "混乱",
+      "伤口"
     ],
     "grammar": [
       "g5-zai-kanlai",
@@ -362,16 +370,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8853383458646616,
-    "challengeShare": 0.12030075187969924,
+    "knownCoverage": 0.8827708703374778,
+    "challengeShare": 0.12255772646536411,
     "coverageByLevel": {
-      "1": 0.5939849624060151,
-      "2": 0.7349624060150376,
-      "3": 0.8082706766917294,
-      "4": 0.849624060150376,
-      "5": 0.8853383458646616,
-      "6": 0.9304511278195489,
-      "7": 0.9774436090225563
+      "1": 0.5861456483126111,
+      "2": 0.7282415630550622,
+      "3": 0.8028419182948491,
+      "4": 0.8472468916518651,
+      "5": 0.8827708703374778,
+      "6": 0.9289520426287744,
+      "7": 0.9786856127886323
     },
     "aboveLevel": [
       "路过",
@@ -409,9 +417,14 @@
       "名声",
       "生活费",
       "戳",
+      "伤口",
+      "撒",
       "澄清",
       "踩",
       "窝",
+      "瞬间",
+      "混乱",
+      "截",
       "聊",
       "诞生",
       "当面",
@@ -419,6 +432,6 @@
       "瞎",
       "议"
     ],
-    "gradedAt": "2026-12-11T16:32:41.390Z"
+    "gradedAt": "2026-12-11T16:43:11.034Z"
   }
 }
