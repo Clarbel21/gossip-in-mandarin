@@ -41,8 +41,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "你昨晚几点睡的？睡眠不足，最容易脑补了，都开始发病了。",
-      "en": "What time did you go to bed last night? Not enough sleep makes you imagine things — you're basically having an episode.",
+      "text": "你昨晚几点睡的？睡眠不足，最容易脑补了。",
+      "en": "What time did you go to bed last night? Not enough sleep makes you imagine things.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -233,8 +233,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "她跟你打太极呢，你别追问了。周姐说话自有一套原理，事后你自己再品。",
-      "en": "She's dodging you — stop pressing. Zhou Jie has her own logic to how she talks. Figure it out yourself later.",
+      "text": "她跟你打太极呢，你别追问了。事后你自己再品。",
+      "en": "She's dodging you. Stop pressing. Figure it out yourself later.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -398,9 +398,7 @@
       "厕所",
       "创办",
       "急切",
-      "原理",
       "孤儿",
-      "发病",
       "革新"
     ],
     "grammar": [
@@ -409,16 +407,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9341085271317829,
-    "challengeShare": 0.13320463320463322,
+    "knownCoverage": 0.932806324110672,
+    "challengeShare": 0.13385826771653545,
     "coverageByLevel": {
-      "1": 0.5891472868217055,
-      "2": 0.7015503875968992,
-      "3": 0.7965116279069767,
-      "4": 0.8391472868217055,
-      "5": 0.8953488372093024,
-      "6": 0.9341085271317829,
-      "7": 0.9767441860465116
+      "1": 0.5909090909090909,
+      "2": 0.7035573122529645,
+      "3": 0.7984189723320159,
+      "4": 0.8399209486166008,
+      "5": 0.8952569169960475,
+      "6": 0.932806324110672,
+      "7": 0.9762845849802372
     },
     "aboveLevel": [
       "裁员",
@@ -443,6 +441,6 @@
       "路子",
       "挂号"
     ],
-    "gradedAt": "2026-12-11T14:02:26.584Z"
+    "gradedAt": "2026-12-11T14:26:51.996Z"
   }
 }

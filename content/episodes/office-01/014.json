@@ -82,8 +82,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "对对对！就是那个闭幕晚会！好像是作为嘉宾上去的，戴假胡子、摇着扇子唱了一首九十年代的流行歌曲，特别搞笑，小美鼓掌鼓得最起劲。",
-      "en": "Yes yes yes! That closing party! The person actually went up as an invited guest—wore a fake beard, waved a fan and sang a nineties pop song. It was hilarious, and Xiaomei clapped the hardest.",
+      "text": "对对对！就是那个闭幕晚会！有人戴假胡子、摇着扇子唱了一首九十年代的流行歌曲，特别搞笑，小美鼓掌鼓得最起劲。",
+      "en": "Yes yes yes! That closing party! Someone wore a fake beard, waved a fan and sang a nineties pop song. It was hilarious, and Xiaomei clapped the hardest.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -145,8 +145,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "你别说，上次系统权限，她居然有市场部全组的访问权，信息的流通范围比好些正式员工还大。这事儿我越想越不对。",
-      "en": "I have to admit though—last time, she had access to the whole marketing team's files; the info reached further than a lot of full-time staff. The more I think about it, the weirder it gets.",
+      "text": "你别说，上次系统权限，她居然有市场部全组的访问权。这事儿我越想越不对。",
+      "en": "I have to admit though—last time, she had access to the whole marketing team's files. The more I think about it, the weirder it gets.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -386,9 +386,7 @@
       "不良",
       "自在",
       "办事处",
-      "流通",
       "加盟",
-      "嘉宾",
       "取款"
     ],
     "grammar": [
@@ -397,16 +395,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8975409836065574,
-    "challengeShare": 0.11065573770491803,
+    "knownCoverage": 0.8961864406779662,
+    "challengeShare": 0.11228813559322035,
     "coverageByLevel": {
-      "1": 0.5512295081967213,
-      "2": 0.7049180327868853,
-      "3": 0.7745901639344263,
-      "4": 0.8319672131147541,
-      "5": 0.8975409836065574,
-      "6": 0.9323770491803278,
-      "7": 0.9713114754098361
+      "1": 0.5550847457627118,
+      "2": 0.711864406779661,
+      "3": 0.7754237288135594,
+      "4": 0.8305084745762712,
+      "5": 0.8961864406779662,
+      "6": 0.9300847457627118,
+      "7": 0.9703389830508474
     },
     "aboveLevel": [
       "打断",
@@ -415,7 +413,6 @@
       "发誓",
       "推理",
       "谱",
-      "嘉宾",
       "搞笑",
       "起劲",
       "外头",
@@ -444,6 +441,6 @@
       "印",
       "再说"
     ],
-    "gradedAt": "2026-12-11T14:03:11.750Z"
+    "gradedAt": "2026-12-11T14:26:52.006Z"
   }
 }
