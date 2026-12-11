@@ -107,15 +107,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "不幸中的万幸，这事儿还没真落到咱们头上。真掉下来，咱仨就成受灾户了。",
-      "en": "Thank goodness, it hasn't actually landed on us yet. If it does, the three of us are the disaster victims.",
+      "text": "不幸中的万幸，这事儿现在就是头顶一片乌云，还没真落到咱们头上。真掉下来，咱仨就成受灾户了。",
+      "en": "Thank goodness — right now this thing is just a black cloud hanging over our heads, it hasn't actually landed on us yet. If it does, the three of us are the disaster victims.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
-      "text": "这么讲吧，那根本不是猫的事，是拿这个当作拿捏我们的筹码。",
-      "en": "Put it this way: it was never about the cat. They're treating it as leverage to squeeze us with.",
+      "text": "这么讲吧，那根本不是猫的事，这就是根炸药，他们拿这个当作拿捏我们的筹码。",
+      "en": "Put it this way: it was never about the cat. It's a stick of dynamite, and they're treating it as leverage to squeeze us with.",
       "tone": "twist",
       "pauseAfterMs": 500,
       "targets": [
@@ -361,7 +361,9 @@
       "受灾",
       "戏曲",
       "外来",
-      "不禁"
+      "不禁",
+      "乌云",
+      "炸药"
     ],
     "grammar": [
       "g5-na-lai-shuo",
@@ -369,16 +371,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8886986301369864,
-    "challengeShare": 0.1267123287671233,
+    "knownCoverage": 0.8855218855218855,
+    "challengeShare": 0.12962962962962962,
     "coverageByLevel": {
-      "1": 0.6147260273972602,
-      "2": 0.7208904109589042,
-      "3": 0.7962328767123288,
-      "4": 0.839041095890411,
-      "5": 0.8886986301369864,
-      "6": 0.922945205479452,
-      "7": 0.9623287671232876
+      "1": 0.6094276094276094,
+      "2": 0.7154882154882155,
+      "3": 0.7929292929292929,
+      "4": 0.8367003367003367,
+      "5": 0.8855218855218855,
+      "6": 0.9225589225589226,
+      "7": 0.9629629629629629
     },
     "aboveLevel": [
       "嗓子",
@@ -394,6 +396,9 @@
       "有关",
       "另",
       "说白了",
+      "头顶",
+      "乌云",
+      "炸药",
       "当作",
       "捏",
       "筹码",
@@ -415,6 +420,6 @@
       "落地",
       "门铃"
     ],
-    "gradedAt": "2026-12-11T15:12:54.579Z"
+    "gradedAt": "2026-12-11T15:18:55.354Z"
   }
 }

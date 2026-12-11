@@ -61,6 +61,13 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "xiaozhou",
+      "text": "还有那个……能先给我指一下方位吗？张叔家在左边还是右边？我怕敲错门。",
+      "en": "Also, um... could someone point me the right way? Uncle Zhang's place, left or right? I'm afraid of knocking on the wrong door.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "你不是来问猫的，是来听消息的，怕什么。",
       "en": "You're not here about the cat, you're here to hear things out. What's to be scared of?",
@@ -144,6 +151,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "xiaozhou",
+      "text": "而且吧……房价这事儿不光是钱，还有别的因素……我好像听刘阿姨提过，她身体也不太好了。",
+      "en": "And... it's not just about money with the housing prices, there are other factors too... I think I heard Auntie Liu mention her health isn't great either.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "没办法就让我们蒙在鼓里？谁信啊！",
       "en": "No choice, so we get kept in the dark? Who'd believe that!",
@@ -172,8 +186,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "张叔自己认了，说他本以为让女儿来报信是帮忙，弄得神神秘秘，纯属看走眼了。",
-      "en": "Uncle Zhang admitted it himself — he thought sending his daughter to give us a heads-up was helping, but making it so secretive, he totally misjudged it.",
+      "text": "张叔自己认了，父女俩一个报信一个瞒着，闹的。他本以为让女儿来报信是帮忙，弄得神神秘秘，纯属看走眼了。",
+      "en": "Uncle Zhang admitted it himself — the father and daughter, one passing the message, one keeping it hidden, that's what caused the mess. He thought sending his daughter to give us a heads-up was helping, but making it so secretive, he totally misjudged it.",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
@@ -238,8 +252,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "阿豪？他问猫干嘛，猫跟他有什么关系啊？",
-      "en": "Ah Hao? Why would he ask about the cat — what does the cat have to do with him?",
+      "text": "阿豪？他跟猫有什么关系啊？猫的事儿跟他无关吧，他问这个干嘛？",
+      "en": "Ah Hao? What does he have to do with the cat? The cat's got nothing to do with him — why would he ask about it?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -366,7 +380,11 @@
       "觉悟",
       "赶不上",
       "言语",
-      "冲击"
+      "冲击",
+      "因素",
+      "方位",
+      "无关",
+      "父女"
     ],
     "grammar": [
       "g5-suizhe",
@@ -374,16 +392,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9032258064516129,
-    "challengeShare": 0.0967741935483871,
+    "knownCoverage": 0.8991596638655462,
+    "challengeShare": 0.10084033613445378,
     "coverageByLevel": {
-      "1": 0.5787476280834914,
-      "2": 0.7362428842504743,
-      "3": 0.8064516129032258,
-      "4": 0.8519924098671727,
-      "5": 0.9032258064516129,
-      "6": 0.9240986717267552,
-      "7": 0.9563567362428842
+      "1": 0.5915966386554622,
+      "2": 0.7394957983193278,
+      "3": 0.8084033613445378,
+      "4": 0.8521008403361344,
+      "5": 0.8991596638655462,
+      "6": 0.9260504201680673,
+      "7": 0.9563025210084034
     },
     "aboveLevel": [
       "磨",
@@ -392,6 +410,7 @@
       "试探",
       "惯",
       "藏",
+      "方位",
       "趴",
       "正面",
       "瞒",
@@ -399,18 +418,21 @@
       "口气",
       "房价",
       "赶不上",
+      "因素",
       "蒙",
       "乖",
       "好家伙",
+      "父女",
       "嘛",
       "觉悟",
       "道歉",
       "限度",
       "临",
       "不知",
+      "无关",
       "心事",
       "审"
     ],
-    "gradedAt": "2026-12-11T15:12:54.566Z"
+    "gradedAt": "2026-12-11T15:18:40.582Z"
   }
 }

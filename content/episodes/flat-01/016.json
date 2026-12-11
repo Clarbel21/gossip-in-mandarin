@@ -54,6 +54,13 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "aqing",
+      "text": "我就随口一说哈，这架势哪像走亲戚，倒像是来游玩顺便看房的嘛。",
+      "en": "Just saying, but this whole getup doesn't look like visiting relatives — more like sightseeing with a bit of house-viewing on the side.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaozhou",
       "text": "那个……要不，我先开门？都行都行，你们定。",
       "en": "Um... maybe I should open the door? Either way's fine, whatever you two decide.",
@@ -62,8 +69,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "等等，开都开了。她一身白领打扮，一进门就弟弟妹妹叫得可亲了，这转变也太快了吧？",
-      "en": "Wait, door's open. Dressed all white-collar like that, yet the second she came in she was calling us little brother and little sister — that's quite a turnaround?",
+      "text": "等等，开都开了。她一身白领打扮，倒把咱们仨衬得跟蓝领似的哈，一进门就弟弟妹妹叫得可亲了，这转变也太快了吧？",
+      "en": "Wait, door's open. Dressed all white-collar like that, she made the three of us look like blue-collar workers — and the second she came in she was calling us little brother and little sister. That's quite a turnaround?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -76,6 +83,13 @@
       "targets": [
         "expr:hui-lai-shi"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，穿成这样跑来套近乎，八成是哪个老板身边的花瓶。",
+      "en": "Let me tell you, dressed up like that and coming to butter us up — she's probably some boss's trophy secretary.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -217,6 +231,13 @@
       "en": "At the end she dropped one line and left: no answer by Monday, and the cat matter goes to the police.",
       "tone": "twist",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "口气倒不小，跟大使下最后通牒似的。",
+      "en": "Quite the tone — like an ambassador delivering an ultimatum.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
@@ -363,7 +384,11 @@
       "极端",
       "本地",
       "白领",
-      "远离"
+      "远离",
+      "游玩",
+      "大使",
+      "花瓶",
+      "蓝领"
     ],
     "grammar": [
       "g5-shenglue",
@@ -372,26 +397,32 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9013539651837524,
-    "challengeShare": 0.10444874274661509,
+    "knownCoverage": 0.8883161512027491,
+    "challengeShare": 0.12027491408934708,
     "coverageByLevel": {
-      "1": 0.5667311411992263,
-      "2": 0.7369439071566731,
-      "3": 0.7988394584139265,
-      "4": 0.8355899419729207,
-      "5": 0.9013539651837524,
-      "6": 0.941972920696325,
-      "7": 0.9845261121856866
+      "1": 0.5549828178694158,
+      "2": 0.7302405498281787,
+      "3": 0.7903780068728522,
+      "4": 0.8264604810996563,
+      "5": 0.8883161512027491,
+      "6": 0.9329896907216495,
+      "7": 0.9776632302405498
     },
     "aboveLevel": [
       "梳",
       "拎",
       "本地",
       "亲戚",
+      "架势",
+      "游玩",
+      "顺便",
+      "嘛",
       "要不",
       "白领",
+      "蓝领",
       "夸",
       "塞",
+      "花瓶",
       "好客",
       "聊",
       "小区",
@@ -411,7 +442,6 @@
       "悬",
       "用得着",
       "极端",
-      "嘛",
       "不见",
       "低头",
       "远离",
@@ -419,8 +449,10 @@
       "光彩",
       "算了",
       "开口",
-      "便"
+      "便",
+      "口气",
+      "大使"
     ],
-    "gradedAt": "2026-12-11T14:39:31.186Z"
+    "gradedAt": "2026-12-11T15:19:08.181Z"
   }
 }

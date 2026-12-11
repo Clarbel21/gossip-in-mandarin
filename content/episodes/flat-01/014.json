@@ -41,8 +41,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……要不我先回林姐一条？她半夜发的，一直没理挺不礼貌的。",
-      "en": "Um... maybe I should reply to Sister Lin first? She messaged at midnight and it's kind of rude to ignore her.",
+      "text": "那个……要不我先回林姐一条？她当天半夜发的，一直没理挺不礼貌的。",
+      "en": "Um... maybe I should reply to Sister Lin first? She messaged that very night and it's kind of rude to ignore her.",
       "tone": "confiding",
       "pauseAfterMs": 200
     },
@@ -226,8 +226,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "都别慌。明儿我当面找刘阿姨问清楚，让她请咱们喝茶，给个说法。",
-      "en": "Nobody panic. Tomorrow I'll ask our landlady face to face—she treats us to tea and gives us answers.",
+      "text": "都别慌。明儿我当面找刘阿姨问清楚，咱们一道去，让她请咱们喝茶，给个说法。",
+      "en": "Nobody panic. Tomorrow I'll ask our landlady face to face—we'll all go together, she treats us to tea and gives us answers.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -401,7 +401,9 @@
       "拿走",
       "全新",
       "中等",
-      "隐私"
+      "隐私",
+      "一道",
+      "当天"
     ],
     "grammar": [
       "g5-mei-a-mei-b",
@@ -411,19 +413,20 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8908145580589255,
-    "challengeShare": 0.10918544194107452,
+    "knownCoverage": 0.8881239242685026,
+    "challengeShare": 0.11187607573149742,
     "coverageByLevel": {
-      "1": 0.5771230502599654,
-      "2": 0.7261698440207972,
-      "3": 0.7902946273830156,
-      "4": 0.8266897746967071,
-      "5": 0.8908145580589255,
-      "6": 0.9324090121317158,
-      "7": 0.9636048526863085
+      "1": 0.5748709122203098,
+      "2": 0.7246127366609294,
+      "3": 0.7882960413080895,
+      "4": 0.8244406196213425,
+      "5": 0.8881239242685026,
+      "6": 0.9328743545611016,
+      "7": 0.963855421686747
     },
     "aboveLevel": [
       "要不",
+      "当天",
       "理",
       "惊",
       "哎呀",
@@ -450,6 +453,7 @@
       "天使",
       "别看",
       "当面",
+      "一道",
       "算了",
       "僵",
       "惯",
@@ -458,6 +462,6 @@
       "侵犯",
       "隐私"
     ],
-    "gradedAt": "2026-12-11T15:12:54.572Z"
+    "gradedAt": "2026-12-11T15:18:46.505Z"
   }
 }
