@@ -110,7 +110,7 @@ export function usePlayer(episode: EpisodeV2) {
       const u = new SpeechSynthesisUtterance(line.text)
       u.lang = 'zh-CN'
       const v = voicesRef.current[line.speaker]
-      if (v) { u.voice = v.voice; u.lang = v.lang }
+      if (v) { u.voice = v.voice; u.lang = v.lang; u.pitch = v.pitch ?? 1 }
       u.rate = rate
 
       // per-utterance guard: cancel()/retry must not let the OLD utterance's

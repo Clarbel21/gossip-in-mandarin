@@ -79,7 +79,7 @@ The **same expression must always have the same ID** across episodes, `data/curr
 
 `{schemaVersion: 1, id, title, titleEn, premise, premiseEn?, setting, levelRange: [lo, hi], cast[], offscreen[], runningThreads[], styleNotes[], episodes[]}`
 
-- `cast[]`: `{id, name, age, role, personality, speechHabits[≥2], catchphrases?[], voice}`. **`speechHabits` is what makes characters sound different.** The scriptwriter must follow them.
+- `cast[]`: `{id, name, age, role, personality, speechHabits[≥2], catchphrases?[], voice}`. `voice` is a `zh-CN-Xiao*Neural` (female) or `zh-CN-Yun*Neural` (male) voice and must match the portrait's gender (`test/castVoices.test.js`). **`speechHabits` is what makes characters sound different.** The scriptwriter must follow them.
 - `offscreen[]`: people who are gossiped *about* but never speak `{name, who}`.
 - `episodes[]`: the arc `{n, title, level, beat, cliffhanger, expressionIdeas[]}`. `n` = 1..N in order, levels never go down and stay inside `levelRange`. `expressionIdeas` are suggestions; the showrunner step makes the final pick from `data/curriculum/spoken.json`.
 
