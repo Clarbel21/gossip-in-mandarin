@@ -38,8 +38,8 @@
     },
     {
       "speaker": "akai",
-      "text": "那啥，他上学期不也这样吗？",
-      "en": "Uh, wasn't he like this last semester too?",
+      "text": "那啥，他上学期不也这样吗？天天抱着手机看球星集锦。",
+      "en": "Uh, wasn't he like this last semester too? Glued to his phone watching highlight clips of basketball stars every day.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -72,8 +72,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我去，今天都周三了。再不动手，真的火烧眉毛了。",
-      "en": "Oh man, it's already Wednesday. If we don't start now, we're really in trouble.",
+      "text": "我去，今天都周三了。再不动手，真的火烧眉毛了。咱们现在就像在沙漠里快渴死的人。",
+      "en": "Oh man, it's already Wednesday. If we don't start now, we're really in trouble. Right now we're like people dying of thirst in the desert.",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -89,8 +89,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我觉得吧，有两个办法。一，我们把任务分解一下，先帮他把那部分做了，以便周五能按时交；二，直接跟老师摊牌。",
-      "en": "I think we have two options. One, we break the task down and do his part for him, so that we can hand it in on time Friday. Two, we lay it all out for the teacher.",
+      "text": "我觉得吧，有两个办法。一，我们把任务分解一下，先帮他把那部分做了，以便周五能按时交，可这不是长久之计；二，直接跟老师摊牌。",
+      "en": "I think we have two options. One, we break the task down and do his part for him so we can hand it in on time Friday — but that's not a long-term fix. Two, we lay it all out for the teacher.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -149,6 +149,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "akai",
+      "text": "说起来，我还挺怀念上学期大家一起熬夜赶作业的那段时光——虽然最后也是通宵。",
+      "en": "You know, I actually miss those times last semester when we all stayed up doing homework together — even though it ended in an all-nighter.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "那……阿凯，要不你去他宿舍看看？你们不是经常一起打球吗？",
       "en": "So... Akai, why don't you go check his dorm? Don't you two play basketball all the time?",
@@ -157,8 +164,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，小事儿。我晚上直接闯他宿舍去堵他。",
-      "en": "No big deal. Tonight I'll just barge into his dorm and corner him.",
+      "text": "无所谓啦，小事儿。我晚上直接闯他宿舍去堵他，正好问问他下个月那个大赛打不打。",
+      "en": "No big deal. Tonight I'll just barge into his dorm and corner him — and ask if he's playing in that tournament next month.",
       "tone": "setup",
       "pauseAfterMs": 600
     },
@@ -280,37 +287,51 @@
       "以便",
       "运作",
       "起诉",
-      "支撑"
+      "支撑",
+      "沙漠",
+      "时光",
+      "大赛",
+      "长久",
+      "球星"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9484240687679083,
-    "challengeShare": 0.054441260744985676,
+    "knownCoverage": 0.9315403422982885,
+    "challengeShare": 0.07090464547677261,
     "coverageByLevel": {
-      "1": 0.6389684813753582,
-      "2": 0.7851002865329513,
-      "3": 0.8681948424068768,
-      "4": 0.8939828080229226,
-      "5": 0.9484240687679083,
-      "6": 0.9713467048710601,
-      "7": 0.9885386819484241
+      "1": 0.6259168704156479,
+      "2": 0.7726161369193154,
+      "3": 0.8484107579462102,
+      "4": 0.8777506112469438,
+      "5": 0.9315403422982885,
+      "6": 0.960880195599022,
+      "7": 0.9877750611246944
     },
     "aboveLevel": [
+      "球星",
+      "集",
       "特",
       "费劲",
       "运作",
       "支撑",
+      "长久",
+      "之",
+      "计",
       "摊",
       "聊",
       "截",
       "起诉",
       "一手",
       "嘛",
+      "说起来",
+      "熬夜",
+      "通宵",
       "要不",
       "啦",
+      "大赛",
       "版本"
     ],
-    "gradedAt": "2026-12-11T13:55:32.984Z"
+    "gradedAt": "2026-12-11T14:41:44.006Z"
   }
 }

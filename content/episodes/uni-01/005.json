@@ -48,8 +48,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "三块怎么了？无缘无故就涨价，我们可是消费者！食堂仗着没对手，才有资本趁开学集体涨价！这就是压迫！",
-      "en": "So what if it's three yuan? They raised it for no reason, and we're consumers! The canteen has no competition, so it can afford to raise prices across the board at the start of term! This is oppression!",
+      "text": "三块怎么了？无缘无故就涨价，我们可是消费者！都说顾客是上帝，食堂仗着没对手，才有资本趁开学集体涨价！这就是压迫！",
+      "en": "So what if it's three yuan? They raised it for no reason, and we're consumers! They say the customer is God — the canteen has no competition, so it can afford to raise prices across the board at the start of term! This is oppression!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -141,8 +141,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "关键是没人给我们看账本啊。要不这样，咱们班投票，集体点外卖一周试试？",
-      "en": "The key is nobody shows us the books. How about this: our class votes, and we order delivery together for a week as a test?",
+      "text": "关键是没人给我们看账本啊。要不这样，咱们班投票，集体点外卖一周试试？跟食堂耗下去纯属赌博。",
+      "en": "The key is nobody shows us the books. How about this: our class votes, and we order delivery together for a week as a test? Staying with the canteen is just a gamble.",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
@@ -372,7 +372,9 @@
       "户外",
       "策划",
       "股东",
-      "压迫"
+      "压迫",
+      "上帝",
+      "赌博"
     ],
     "grammar": [
       "g5-de-liao",
@@ -382,21 +384,22 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9051546391752577,
-    "challengeShare": 0.09896907216494845,
+    "knownCoverage": 0.9014084507042254,
+    "challengeShare": 0.10261569416498995,
     "coverageByLevel": {
-      "1": 0.6061855670103092,
-      "2": 0.7505154639175258,
-      "3": 0.8123711340206186,
-      "4": 0.8515463917525773,
-      "5": 0.9051546391752577,
-      "6": 0.9484536082474226,
-      "7": 0.977319587628866
+      "1": 0.5995975855130785,
+      "2": 0.7424547283702213,
+      "3": 0.806841046277666,
+      "4": 0.8490945674044266,
+      "5": 0.9014084507042254,
+      "6": 0.9476861167002012,
+      "7": 0.9778672032193159
     },
     "aboveLevel": [
       "至于",
       "无缘",
       "无故",
+      "上帝",
       "趁",
       "压迫",
       "开销",
@@ -412,6 +415,8 @@
       "特",
       "要不",
       "投票",
+      "耗",
+      "赌博",
       "服",
       "啦",
       "省事",
@@ -421,6 +426,6 @@
       "嘛",
       "灵魂"
     ],
-    "gradedAt": "2026-12-11T14:31:00.835Z"
+    "gradedAt": "2026-12-11T14:42:14.435Z"
   }
 }

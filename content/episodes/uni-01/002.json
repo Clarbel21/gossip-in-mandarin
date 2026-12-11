@@ -146,8 +146,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "总之，大刘那边我今晚再催一次。他再不回，我就找陈老师，让他吃个处分。",
-      "en": "Anyway, I'll ping Da Liu one more time tonight. If he doesn't reply, I'm going to Advisor Chen and he'll get a formal warning.",
+      "text": "总之，大刘那边我今晚再催一次。他再不回，我就找陈老师——此人必将吃个处分！",
+      "en": "Anyway, I'll ping Da Liu one more time tonight. If he doesn't reply, I'm going to Advisor Chen—and this man shall inevitably receive a formal warning!",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -185,6 +185,13 @@
       "en": "Did he just quietly take off his glasses? I saw the whole thing.",
       "tone": "twist",
       "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "我就说这里头有机关！阿凯，你今天必须给我透个底！",
+      "en": "I knew there was a trick in all this! Akai, you have to tell me the truth today!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -322,16 +329,16 @@
   },
   "createdAt": "2026-12-01T03:38:04.528Z",
   "grading": {
-    "knownCoverage": 0.9245810055865922,
-    "challengeShare": 0.07541899441340782,
+    "knownCoverage": 0.9224598930481284,
+    "challengeShare": 0.0855614973262032,
     "coverageByLevel": {
-      "1": 0.6201117318435754,
-      "2": 0.7737430167597765,
-      "3": 0.8324022346368715,
-      "4": 0.888268156424581,
-      "5": 0.9245810055865922,
-      "6": 0.9497206703910615,
-      "7": 0.9804469273743017
+      "1": 0.6203208556149733,
+      "2": 0.7700534759358288,
+      "3": 0.8262032085561497,
+      "4": 0.8877005347593583,
+      "5": 0.9224598930481284,
+      "6": 0.9518716577540107,
+      "7": 0.9812834224598931
     },
     "aboveLevel": [
       "表白",
@@ -348,12 +355,14 @@
       "贴切",
       "勉强",
       "催",
+      "必将",
       "协会",
       "惦记",
       "全程",
+      "机关",
       "啦"
     ],
-    "gradedAt": "2026-12-11T14:26:52.052Z"
+    "gradedAt": "2026-12-11T14:41:52.030Z"
   },
   "focus": {
     "words": [
@@ -364,7 +373,9 @@
       "挨着",
       "协会",
       "西班牙语",
-      "打造"
+      "打造",
+      "必将",
+      "机关"
     ],
     "grammar": []
   }

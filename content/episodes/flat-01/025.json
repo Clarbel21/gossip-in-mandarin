@@ -106,9 +106,16 @@
     },
     {
       "speaker": "dayu",
-      "text": "看房的人遍地都是，可我真没见过长得这么像的姐妹。",
-      "en": "There are viewers everywhere, but I have never seen sisters who look this alike.",
+      "text": "看房的人遍地都是，大街上中介比买房的还多，可我真没见过长得这么像的姐妹。",
+      "en": "There are viewers everywhere — the streets are crawling with agents — but I have never seen sisters who look this alike.",
       "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我打小在胡同儿里长大，看人最准——这俩绝对是一家人，错不了。",
+      "en": "I grew up in an alley — I can read people. Those two are definitely family, no mistake.",
+      "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
@@ -389,21 +396,23 @@
       "目光",
       "愉快",
       "遍地",
-      "一贯"
+      "一贯",
+      "胡同儿",
+      "大街"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8866396761133604,
-    "challengeShare": 0.11336032388663968,
+    "knownCoverage": 0.8869731800766284,
+    "challengeShare": 0.11302681992337164,
     "coverageByLevel": {
-      "1": 0.6012145748987854,
-      "2": 0.7165991902834008,
-      "3": 0.7753036437246964,
-      "4": 0.819838056680162,
-      "5": 0.8866396761133604,
-      "6": 0.9311740890688259,
-      "7": 0.9696356275303644
+      "1": 0.6053639846743295,
+      "2": 0.7164750957854407,
+      "3": 0.7758620689655172,
+      "4": 0.8218390804597702,
+      "5": 0.8869731800766284,
+      "6": 0.9310344827586207,
+      "7": 0.9693486590038314
     },
     "aboveLevel": [
       "磨",
@@ -421,6 +430,8 @@
       "说真的",
       "双胞胎",
       "遍地",
+      "大街",
+      "一家人",
       "夸",
       "炒",
       "混",
@@ -439,6 +450,6 @@
       "算了",
       "换成"
     ],
-    "gradedAt": "2026-12-11T13:46:27.851Z"
+    "gradedAt": "2026-12-11T14:41:13.998Z"
   }
 }

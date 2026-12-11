@@ -66,8 +66,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "说白了，课业不行，就靠各种竞赛加分把分堆上去了。",
-      "en": "Bottom line: his grades aren't good, so he piled up points with all kinds of competition bonuses.",
+      "text": "说白了，课业不行，就靠各种竞赛加分把分堆上去了。把这些加分一去掉，他还剩什么？",
+      "en": "Bottom line: his grades aren't good, so he piled up points with competition bonuses. Take those bonus points away—what's he got left?",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -116,8 +116,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "得了吧，他加分表里的三个活动，我查了，有两个根本没有他的名字，竞赛名单里都找不到。",
-      "en": "Oh come on. I checked the three activities on his bonus-points sheet—his name isn't on two of them, not even in the competition rosters.",
+      "text": "得了吧，他加分表里的三个活动，什么座谈会、绘画比赛，我查了，有两个根本没有他的名字，竞赛名单里都找不到。",
+      "en": "Oh come on. His bonus-points sheet lists three activities—some symposium, some painting contest. I checked, and his name isn't on two of them, not even in the competition rosters.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -360,24 +360,27 @@
   },
   "createdAt": "2026-12-01T03:59:08.437Z",
   "grading": {
-    "knownCoverage": 0.9264367816091954,
-    "challengeShare": 0.09403669724770643,
+    "knownCoverage": 0.9220489977728286,
+    "challengeShare": 0.09777777777777778,
     "coverageByLevel": {
-      "1": 0.6137931034482759,
-      "2": 0.7425287356321839,
-      "3": 0.8275862068965517,
-      "4": 0.8827586206896552,
-      "5": 0.9264367816091954,
-      "6": 0.9563218390804598,
-      "7": 0.9747126436781609
+      "1": 0.6102449888641426,
+      "2": 0.7371937639198218,
+      "3": 0.8240534521158129,
+      "4": 0.8775055679287305,
+      "5": 0.9220489977728286,
+      "6": 0.9576837416481069,
+      "7": 0.9755011135857461
     },
     "aboveLevel": [
       "评",
       "业",
       "却是",
+      "去掉",
       "评委",
       "扣",
       "啦",
+      "座谈会",
+      "绘画",
       "短片",
       "老乡",
       "参赛",
@@ -390,7 +393,7 @@
       "添",
       "憋"
     ],
-    "gradedAt": "2026-12-11T13:55:55.466Z"
+    "gradedAt": "2026-12-11T14:41:59.820Z"
   },
   "focus": {
     "words": [
@@ -399,7 +402,10 @@
       "竞赛",
       "合成",
       "短片",
-      "大力"
+      "大力",
+      "去掉",
+      "座谈会",
+      "绘画"
     ],
     "grammar": []
   }
