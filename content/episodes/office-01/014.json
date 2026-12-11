@@ -82,8 +82,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "对对对！就是那个闭幕晚会！有人戴假胡子、摇着扇子唱了一首九十年代的流行歌曲，特别搞笑，小美鼓掌鼓得最起劲。",
-      "en": "Yes yes yes! That closing party! Someone wore a fake beard, waved a fan and sang a nineties pop song. It was hilarious, and Xiaomei clapped the hardest.",
+      "text": "对对对！就是那个闭幕晚会！好像是作为嘉宾上去的，戴假胡子、摇着扇子唱了一首九十年代的流行歌曲，特别搞笑，小美鼓掌鼓得最起劲。",
+      "en": "Yes yes yes! That closing party! The person actually went up as an invited guest—wore a fake beard, waved a fan and sang a nineties pop song. It was hilarious, and Xiaomei clapped the hardest.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -120,8 +120,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我跟你说，我怀疑她是王总派来的卧底！说不定是从哪个办事处调过来的，专门盯着市场部的！",
-      "en": "I'm telling you, I bet she's a mole sent by the boss! Maybe transferred in from some branch office, specifically to watch the marketing department!",
+      "text": "我跟你说，我怀疑她是王总派来的卧底！说不定是从哪个办事处挖过来加盟的，专门盯着市场部的！",
+      "en": "I'm telling you, I bet she's a mole sent by the boss! Maybe poached from some branch office to join his side, specifically to watch the marketing department!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -145,8 +145,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "你别说，上次系统权限，她居然有市场部全组的访问权。这事儿我越想越不对。",
-      "en": "I have to admit though—last time, she had access to the whole marketing team's files. The more I think about it, the weirder it gets.",
+      "text": "你别说，上次系统权限，她居然有市场部全组的访问权，信息的流通范围比好些正式员工还大。这事儿我越想越不对。",
+      "en": "I have to admit though—last time, she had access to the whole marketing team's files; the info reached further than a lot of full-time staff. The more I think about it, the weirder it gets.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -165,8 +165,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "我没怀疑。行吧，有一点。不瞒你说，我昨晚算了下自己的存款，真裁到我，撑不了半年。",
-      "en": "I'm not suspicious. Fine, a little. Honestly, I calculated my savings last night—if I get cut, I can't last six months.",
+      "text": "我没怀疑。行吧，有一点。不瞒你说，我昨晚取款的时候顺嘴查了下存款，真裁到我，撑不了半年。",
+      "en": "I'm not suspicious. Fine, a little. Honestly, when I was withdrawing cash last night I checked my balance—if I get cut, I can't last six months.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -385,7 +385,11 @@
       "歌曲",
       "不良",
       "自在",
-      "办事处"
+      "办事处",
+      "流通",
+      "加盟",
+      "嘉宾",
+      "取款"
     ],
     "grammar": [
       "g5-zai-ye",
@@ -393,16 +397,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9014989293361885,
-    "challengeShare": 0.10706638115631692,
+    "knownCoverage": 0.8975409836065574,
+    "challengeShare": 0.11065573770491803,
     "coverageByLevel": {
-      "1": 0.556745182012848,
-      "2": 0.7130620985010707,
-      "3": 0.7794432548179872,
-      "4": 0.8351177730192719,
-      "5": 0.9014989293361885,
-      "6": 0.9293361884368309,
-      "7": 0.9700214132762313
+      "1": 0.5512295081967213,
+      "2": 0.7049180327868853,
+      "3": 0.7745901639344263,
+      "4": 0.8319672131147541,
+      "5": 0.8975409836065574,
+      "6": 0.9323770491803278,
+      "7": 0.9713114754098361
     },
     "aboveLevel": [
       "打断",
@@ -411,17 +415,21 @@
       "发誓",
       "推理",
       "谱",
+      "嘉宾",
       "搞笑",
       "起劲",
       "外头",
       "嘛",
       "卧",
       "办事处",
+      "挖",
+      "加盟",
       "盯",
       "逗",
       "权",
       "限",
-      "算了",
+      "取款",
+      "顺",
       "裁",
       "撑",
       "自在",
@@ -436,6 +444,6 @@
       "印",
       "再说"
     ],
-    "gradedAt": "2026-12-11T13:46:27.902Z"
+    "gradedAt": "2026-12-11T14:03:11.750Z"
   }
 }

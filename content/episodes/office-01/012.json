@@ -104,8 +104,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "还暗示让我起草一份文档，说要“对部门职责加以划分”，让我“发挥影响力”？我听糊涂了。",
-      "en": "And she hinted I should draft a new doc — saying we need to \"divide up department duties,\" and that I should \"exercise my influence\"? I'm lost.",
+      "text": "还暗示让我起草一份文档，说要“对部门职责加以划分”，让部门“实现增值”，还让我“发挥影响力”？我听糊涂了。",
+      "en": "And she hinted I should draft a new doc — saying we need to \"divide up department duties,\" that the department should \"create added value,\" and that I should \"exercise my influence\"? I'm lost.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -138,8 +138,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "再说了，文档一出去，写的人就是责任主体。小朋友，这就是坑。",
-      "en": "Besides, once the doc goes out, whoever wrote it becomes the responsible party. Kid, that's a trap.",
+      "text": "再说了，文档一出去，谁写的、谁负责，得区分清楚，写的人就是责任主体。小朋友，这就是坑。",
+      "en": "Besides, once the doc goes out, who wrote it and who's responsible has to be clearly distinguished — whoever wrote it becomes the responsible party. Kid, that's a trap.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -360,7 +360,9 @@
       "加以",
       "大师",
       "铅笔",
-      "四处"
+      "四处",
+      "区分",
+      "增值"
     ],
     "grammar": [
       "g6-conj-sentences",
@@ -368,16 +370,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9355509355509356,
-    "challengeShare": 0.1078838174273859,
+    "knownCoverage": 0.937246963562753,
+    "challengeShare": 0.10909090909090909,
     "coverageByLevel": {
-      "1": 0.5841995841995842,
-      "2": 0.7130977130977131,
-      "3": 0.8024948024948025,
-      "4": 0.8378378378378378,
-      "5": 0.8981288981288982,
-      "6": 0.9355509355509356,
-      "7": 0.9812889812889813
+      "1": 0.5789473684210527,
+      "2": 0.7125506072874493,
+      "3": 0.8036437246963563,
+      "4": 0.8380566801619433,
+      "5": 0.8967611336032388,
+      "6": 0.937246963562753,
+      "7": 0.9817813765182186
     },
     "aboveLevel": [
       "露面",
@@ -400,6 +402,6 @@
       "呵",
       "棋"
     ],
-    "gradedAt": "2026-12-11T13:46:27.894Z"
+    "gradedAt": "2026-12-11T14:02:51.686Z"
   }
 }

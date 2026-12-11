@@ -55,15 +55,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "……行吧，跟你们说实话。是他们想挖我回去带一个新组，职位不小。",
-      "en": "...Fine, I'll be straight with you. They want me back to lead a new team—decent title.",
+      "text": "……行吧。先纠正一下你：跟你们说实话，是他们想挖我回去带一个新组，职位不小。",
+      "en": "...Fine. First, let me correct you: I'll be straight—they want me back to lead a new team, decent title.",
       "tone": "confiding",
       "pauseAfterMs": 600
     },
     {
       "speaker": "xiaolin",
-      "text": "新组？带人的？等等，那不就是他们业务线延伸出来的新摊子？你直接当负责人？",
-      "en": "A new team? Managing people? Wait—isn't that just an extension of their existing business line? You'd be the lead?",
+      "text": "新组？带人的？等等，那不就是他们金融业务线延伸出来的新摊子？你直接当负责人？",
+      "en": "A new team? Managing people? Wait—isn't that just an extension of their finance business line? You'd be the lead?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -127,8 +127,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "不能吧！小美天天加班到最晚，Kevin还让她一个人替整个项目组作战，这都照办了还不知足，得寸进尺啊这是！",
-      "en": "No way! Xiaomei stays latest every night, and Kevin even has her fight battles for the whole project team on her own—he wants even more. Talk about pushing it!",
+      "text": "不能吧！小美天天加班到最晚，Kevin还让她一个人替整个项目组作战，说要给她评杰出员工，这都照办了还不知足，得寸进尺啊这是！",
+      "en": "No way! Xiaomei stays latest every night, and Kevin even has her fight battles for the whole team—he promised her an 'outstanding employee' award on top. Talk about pushing it!",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -144,8 +144,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "所以啊，公司现在这繁荣是表面繁荣，名单早就定好了。你品，你细品。",
-      "en": "So yeah, the company's doing great right now—on paper. That list was decided ages ago. Chew on that.",
+      "text": "所以啊，公司现在这繁荣是表面繁荣，早期那批老人早换干净了，名单早就定好了。你品，你细品。",
+      "en": "So yeah, the company's doing great right now—on paper. The old guard from the early days is long gone, and that list was decided ages ago. Chew on that.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -205,8 +205,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶，门开了门开了……小美出来了，眼圈红的，手里还捏着张纸。",
-      "en": "Hey, the door's opening... Xiaomei's out—red-eyed, clutching a piece of paper.",
+      "text": "诶，门开了门开了……小美出来了，眼圈红的，手里还捏着张纸，仿佛攥着判决书似的。",
+      "en": "Hey, the door's opening... Xiaomei's out—red-eyed, clutching a piece of paper like it's a verdict.",
       "tone": "surprised",
       "pauseAfterMs": 600
     },
@@ -340,7 +340,12 @@
       "延伸",
       "繁荣",
       "推行",
-      "忽略"
+      "忽略",
+      "早期",
+      "杰出",
+      "仿佛",
+      "金融",
+      "纠正"
     ],
     "grammar": [
       "g6-faner",
@@ -348,16 +353,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.941544885177453,
-    "challengeShare": 0.10855949895615867,
+    "knownCoverage": 0.9407114624505929,
+    "challengeShare": 0.116600790513834,
     "coverageByLevel": {
-      "1": 0.6096033402922756,
-      "2": 0.7306889352818372,
-      "3": 0.7995824634655533,
-      "4": 0.8538622129436325,
-      "5": 0.9018789144050104,
-      "6": 0.941544885177453,
-      "7": 0.9812108559498957
+      "1": 0.6067193675889329,
+      "2": 0.7233201581027668,
+      "3": 0.7905138339920948,
+      "4": 0.8458498023715415,
+      "5": 0.8932806324110671,
+      "6": 0.9407114624505929,
+      "7": 0.9802371541501976
     },
     "aboveLevel": [
       "一大早",
@@ -377,8 +382,9 @@
       "活儿",
       "肩膀",
       "捏",
+      "判决",
       "扭头"
     ],
-    "gradedAt": "2026-12-11T13:46:27.889Z"
+    "gradedAt": "2026-12-11T14:02:43.318Z"
   }
 }

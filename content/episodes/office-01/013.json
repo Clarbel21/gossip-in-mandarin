@@ -93,8 +93,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "信息是从Kevin办公室传起来的。没准儿是他故意放出来的，看谁先慌。",
-      "en": "The info started spreading from Kevin's office. Maybe he leaked it on purpose, to see who panics first.",
+      "text": "信息是从Kevin办公室传起来的。没准儿是他故意放出来的，测测大家的慌张指数，看谁先慌。",
+      "en": "The info started spreading from Kevin's office. Maybe he leaked it on purpose, to measure everyone's panic index and see who panics first.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -113,8 +113,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "这事儿没那么简单。说句不好听的，裁我，赔偿金额全公司最高，最贵也最省事——摆明了有人在递刀。",
-      "en": "This isn't that simple. To put it harshly, cutting me means the biggest severance payout in the company—most expensive and most convenient. Someone's clearly handing Kevin the knife.",
+      "text": "这事儿没那么简单。说句不好听的，裁我，赔偿金额全公司最高，他们得衡量衡量划不划算——摆明了有人在递刀。",
+      "en": "This isn't that simple. To put it harshly, cutting me means the biggest severance payout in the company—they'll have to weigh whether it's worth it. Someone's clearly handing Kevin the knife.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -124,8 +124,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "你品，你细品。名单从他那出来，刀又指向你——成也是他，败也是他。",
-      "en": "Think about it, really think. The list comes from him, and the knife points at you—he wins either way.",
+      "text": "你品，你细品。名单从他那出来，刀又指向你——他把自己当船长呢，成也是他，败也是他。",
+      "en": "Think about it, really think. The list comes from him, and the knife points at you—he sees himself as the captain: he wins either way.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -220,8 +220,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我昨晚在健身俱乐部还碰见小美跟丽丽一块儿跑步呢……她们俩到底什么关系啊？",
-      "en": "I even ran into Xiao-mei jogging with Li-li at the gym club last night... what exactly is their relationship?",
+      "text": "我昨晚在健身俱乐部还碰见小美穿着新背心跟丽丽一块儿跑步呢……她们俩到底什么关系啊？",
+      "en": "I even ran into Xiao-mei last night at the gym club, jogging with Li-li in a matching tank top... what exactly is their relationship?",
       "tone": "curious",
       "pauseAfterMs": 0
     }
@@ -343,7 +343,11 @@
       "保养",
       "运行",
       "灾区",
-      "发起"
+      "发起",
+      "衡量",
+      "指数",
+      "船长",
+      "背心"
     ],
     "grammar": [
       "g5-direction-time",
@@ -351,36 +355,42 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9182058047493403,
-    "challengeShare": 0.08443271767810026,
+    "knownCoverage": 0.9040404040404041,
+    "challengeShare": 0.09848484848484848,
     "coverageByLevel": {
-      "1": 0.5989445910290238,
-      "2": 0.7282321899736148,
-      "3": 0.8021108179419525,
-      "4": 0.8390501319261213,
-      "5": 0.9182058047493403,
-      "6": 0.9287598944591029,
-      "7": 0.9683377308707124
+      "1": 0.5782828282828283,
+      "2": 0.7121212121212122,
+      "3": 0.7853535353535354,
+      "4": 0.8282828282828283,
+      "5": 0.9040404040404041,
+      "6": 0.9267676767676768,
+      "7": 0.9696969696969697
     },
     "aboveLevel": [
       "传出",
       "裁",
       "端",
       "塌",
+      "慌张",
+      "指数",
       "试探",
       "钓鱼",
       "执法",
       "金额",
-      "省事",
+      "衡量",
+      "划算",
       "指向",
+      "船长",
       "交情",
       "功",
       "裁员",
       "八卦",
       "照常",
       "要不",
-      "发起"
+      "发起",
+      "穿着",
+      "背心"
     ],
-    "gradedAt": "2026-12-11T13:46:27.898Z"
+    "gradedAt": "2026-12-11T14:03:02.314Z"
   }
 }

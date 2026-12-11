@@ -117,8 +117,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "什么？！不是裁人？那是选人？选去干嘛？",
-      "en": "What?! Not layoffs? Picking people? Picking them for what?",
+      "text": "什么？！不是裁人？那是选人？这项目是面向大客户的？选去干嘛？",
+      "en": "What?! Not layoffs? Picking people? The project is geared toward the big client? Picking them for what?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -131,15 +131,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "等一下。选人，谁选的？",
-      "en": "Hold on. Picking people — who's doing the picking?",
+      "text": "等一下。选人，谁选的？不会还要一个个审查背景吧？",
+      "en": "Hold on. Picking people — who's doing the picking? Don't tell me they're vetting everyone's background one by one?",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
     {
       "speaker": "zhoujie",
-      "text": "长话短说：Kevin 下周要带队去城里出差，见个大客户。",
-      "en": "To make a long story short: Kevin is leading a team to the city next week to meet a big client.",
+      "text": "长话短说：Kevin 下周要带队去城里出差，参加一个行业峰会，见个大客户。",
+      "en": "To make a long story short: Kevin is leading a team to the city next week for an industry summit, to meet a big client.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小美在帮他整理资料，材料都提前给他备好了，说出差的时候用得上。就这么简单。",
-      "en": "Xiaomei is helping him organize the materials — everything's ready in advance, for the trip. That's all.",
+      "text": "小美在帮他整理资料，那客户是做家电的，材料都提前给他备好了，说出差的时候用得上。就这么简单。",
+      "en": "Xiaomei is helping him organize the materials — the client is in home appliances, everything's ready in advance, for the trip. That's all.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -222,6 +222,13 @@
       "text": "八成是外头请的管理顾问。这种顾问就爱神神秘秘的，打完电话谁也不告诉。",
       "en": "Probably a management consultant they hired from outside. Those consultants love being all secretive — finish the call and tell nobody.",
       "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哎哟你们别把丽丽想成特务了……不过我跟你说，上周她跟 Kevin 在会议室差点爆发，吵了一架，会不会跟这事有关？",
+      "en": "Guys, stop treating Lily like a spy... but I'm telling you, last week she and Kevin almost exploded at each other in the meeting room — could that be related to this?",
+      "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
@@ -356,7 +363,12 @@
       "占线",
       "顾问",
       "清洗",
-      "边缘"
+      "边缘",
+      "审查",
+      "家电",
+      "面向",
+      "峰会",
+      "爆发"
     ],
     "grammar": [
       "g5-huoshi",
@@ -364,16 +376,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9076305220883534,
-    "challengeShare": 0.10040160642570281,
+    "knownCoverage": 0.9001782531194296,
+    "challengeShare": 0.10695187165775401,
     "coverageByLevel": {
-      "1": 0.608433734939759,
-      "2": 0.7469879518072289,
-      "3": 0.8172690763052208,
-      "4": 0.8534136546184738,
-      "5": 0.9076305220883534,
-      "6": 0.929718875502008,
-      "7": 0.9678714859437751
+      "1": 0.6096256684491979,
+      "2": 0.7397504456327986,
+      "3": 0.8110516934046346,
+      "4": 0.8484848484848485,
+      "5": 0.9001782531194296,
+      "6": 0.9322638146167558,
+      "7": 0.9679144385026738
     },
     "aboveLevel": [
       "裁",
@@ -387,18 +399,26 @@
       "兜",
       "哎呀",
       "裁员",
+      "面向",
       "嘛",
       "要么",
+      "审查",
       "带队",
+      "峰会",
+      "家电",
       "新人",
       "哦",
       "怪不得",
       "不知",
       "外头",
+      "哎",
+      "特",
+      "爆发",
+      "有关",
       "谱",
       "探",
       "直奔"
     ],
-    "gradedAt": "2026-12-11T13:21:16.589Z"
+    "gradedAt": "2026-12-11T14:03:22.199Z"
   }
 }

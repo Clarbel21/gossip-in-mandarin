@@ -115,8 +115,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "等等，她上个月刚换了个名牌包，实习生哪来的钱？你品，你细品。",
-      "en": "Hold on — she just got a designer bag last month. Where does an intern get that kind of money? Think about it. Think hard.",
+      "text": "等等，她上个月刚换了个名牌包，那么高档的东西，实习生哪来的钱？你品，你细品。",
+      "en": "Hold on — she just got a designer bag last month. Something that high-end — where does an intern get that kind of money? Think about it. Think hard.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -153,6 +153,12 @@
       "en": "I've been here eight years; I'm at least a model employee. No matter how they change the layoff policy, I wouldn't be first. Why are you two so nervous?",
       "tone": "confiding",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "再说了，真裁到我头上，姐也不怕跟他打官司，八年的账总得算清楚吧？",
+      "en": "Besides, if they really laid me off, I wouldn't be afraid to take them to court. Eight years of dues — someone's got to settle that.",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -384,7 +390,9 @@
       "种种",
       "政策",
       "上班族",
-      "写字楼"
+      "写字楼",
+      "打官司",
+      "高档"
     ],
     "grammar": [
       "g5-zhen-you-ni",
@@ -392,16 +400,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8956916099773242,
-    "challengeShare": 0.10430839002267574,
+    "knownCoverage": 0.8912579957356077,
+    "challengeShare": 0.10874200426439233,
     "coverageByLevel": {
-      "1": 0.6031746031746031,
-      "2": 0.7573696145124716,
-      "3": 0.8208616780045351,
-      "4": 0.854875283446712,
-      "5": 0.8956916099773242,
-      "6": 0.927437641723356,
-      "7": 0.9614512471655329
+      "1": 0.6012793176972282,
+      "2": 0.7590618336886994,
+      "3": 0.8208955223880597,
+      "4": 0.8528784648187633,
+      "5": 0.8912579957356077,
+      "6": 0.929637526652452,
+      "7": 0.9637526652452025
     },
     "aboveLevel": [
       "嘛",
@@ -415,12 +423,17 @@
       "活儿",
       "销",
       "超",
+      "高档",
       "流程",
       "而已",
       "往年",
       "好歹",
       "裁员",
       "政策",
+      "再说",
+      "裁",
+      "打官司",
+      "账",
       "聊",
       "可信",
       "追究",
@@ -429,6 +442,6 @@
       "不知",
       "哎呀"
     ],
-    "gradedAt": "2026-12-11T13:46:27.905Z"
+    "gradedAt": "2026-12-11T14:03:29.765Z"
   }
 }
