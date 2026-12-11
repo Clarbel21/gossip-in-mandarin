@@ -72,3 +72,6 @@ export const SoundIcon = ({ size = 22, on = true }: P & { on?: boolean }) => (
       : <path d="M16 9 L22 15 M22 9 L16 15" stroke="#B5B5C3" strokeWidth="2.4" strokeLinecap="round" />}
   </svg>
 )
+export const LockIcon = ({ size = 26 }: P) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="12" rx="3" fill="#AFAFBD" /><path d="M8 10 V7 A4 4 0 0 1 16 7 V10" stroke="#AFAFBD" strokeWidth="3" fill="none" /></svg>
+)

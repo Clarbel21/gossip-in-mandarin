@@ -1,8 +1,8 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { EpisodeV2, LearnerState, SeriesBible } from '../types'
 import { dailyGoal, dueToday, xpToday } from '../state/learner'
 import { CharacterAvatar } from '../components/CharacterAvatar'
-import { BoltIcon, CheckIcon, FlameIcon, GemIcon, PlayIcon } from '../components/Icons'
+import { BoltIcon, CheckIcon, FlameIcon, GemIcon, LockIcon, PlayIcon, StarIcon } from '../components/Icons'
 
 interface Props {
   series: SeriesBible[]
@@ -14,7 +14,8 @@ interface Props {
 
 // Show colours (docs/design/README.md): office coral, dorm sky, flat-share green.
 const SHOW_COLOR: Record<string, 'coral' | 'sky' | 'green'> = { 'office-01': 'coral', 'uni-01': 'sky', 'flat-01': 'green' }
-const SCENE_BG: Record<string, string> = { coral: '#FFE0E0', sky: '#D6EEFD', green: '#C9EFD8' }
+// Horizontal offsets that make the episode list wind like a path.
+const ZIGZAG = [0, 46, 70, 46, 0, -46, -70, -46]
 
 function greeting(): string {
   const h = new Date().getHours()
@@ -24,10 +25,19 @@ function greeting(): string {
 export function Feed({ series, episodes, learner, onOpen, onReview }: Props) {
   const continueEp = episodes.find((e) => !learner.episodesDone.includes(e.id)) ?? episodes[0]
   const [showId, setShowId] = useState(continueEp?.seriesId ?? series[0]?.id)
-  const continueShow = continueEp && series.find((s) => s.id === continueEp.seriesId)
   const due = dueToday(learner).length
   const bankSize = Object.keys(learner.expressions).length
   const shown = episodes.filter((e) => e.seriesId === showId)
+  const doneInShow = shown.filter((e) => learner.episodesDone.includes(e.id)).length
+  const current = shown.find((e) => !learner.episodesDone.includes(e.id))
+  const showTitle = series.find((x) => x.id === showId)?.title ?? ''
+  const [openId, setOpenId] = useState<string | null>(null)
+  const currentRef = useRef<HTMLButtonElement | null>(null)
+  // Land on the current stop, like a path app does.
+  useEffect(() => {
+    currentRef.current?.scrollIntoView({ block: 'center', behavior: 'instant' as ScrollBehavior })
+    setOpenId(null)
+  }, [showId])
   const xp = xpToday(learner)
   const goal = dailyGoal(learner)
   const goalShare = Math.min(1, xp / goal)
@@ -44,24 +54,6 @@ export function Feed({ series, episodes, learner, onOpen, onReview }: Props) {
           <span className="pill bolt" title="总经验"><BoltIcon />{learner.xp?.total ?? 0}</span>
         </div>
       </div>
-
-      {continueEp && (
-        <section className="hero" aria-label="继续听">
-          <div className="hero-scene" style={{ background: SCENE_BG[color(continueEp.seriesId)] }}>
-            <span className="hero-tag">{continueShow?.title} · 第{continueEp.episode}期</span>
-            {continueEp.cast.map((c, i) => (
-              <CharacterAvatar key={c.id} id={c.id} name={c.name} size={i === 0 ? 96 : 76} mood={i === 0 ? 'annoyed' : i === 1 ? 'smug' : 'shocked'} />
-            ))}
-          </div>
-          <h2 className="hero-title">{continueEp.title}</h2>
-          <div className="progress" aria-hidden="true">
-            <span style={{ width: `${Math.round((learner.episodesDone.length / Math.max(episodes.length, 1)) * 100)}%` }} />
-          </div>
-          <button className="btn green block" onClick={() => onOpen(continueEp)}>
-            <PlayIcon size={15} />{learner.episodesDone.length ? '继续听' : '开始听'}
-          </button>
-        </section>
-      )}
 
       <button className="goal" onClick={onReview}>
         <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true">
@@ -88,25 +80,54 @@ export function Feed({ series, episodes, learner, onOpen, onReview }: Props) {
         ))}
       </div>
 
-      <div className="ep-list">
-        {shown.length === 0 && <p className="empty">这部剧的新一期正在写。</p>}
-        {shown.map((e) => {
+      <section className={`unit ${color(showId)}`} aria-label="当前剧集">
+        <div className="unit-text">
+          <b className="zh">{showTitle}</b>
+          <span>听完 {doneInShow} / {shown.length} 期</span>
+        </div>
+        {current && <button className="unit-go" onClick={() => onOpen(current)}><PlayIcon size={14} />{doneInShow ? '继续' : '开始'}</button>}
+      </section>
+
+      {shown.length === 0 && <p className="empty">这部剧的新一期正在写。</p>}
+      <ol className="path" aria-label="剧集路线">
+        {shown.map((e, i) => {
           const done = learner.episodesDone.includes(e.id)
-          const lead = e.cast[0]
+          const isCurrent = e === current
+          const locked = !done && !isCurrent
+          const x = ZIGZAG[i % ZIGZAG.length]
+          const side = x > 0 ? -1 : 1
           return (
-            <button key={e.id} className="ep-row" onClick={() => onOpen(e)}>
-              <CharacterAvatar id={lead?.id ?? ''} name={lead?.name} size={46} />
-              <span className="ep-main">
-                <span className="ep-title">第{e.episode}期 · {e.title}</span>
-                <span className="ep-meta" style={{ display: 'block' }}>{e.targets.length} 个新表达</span>
-              </span>
-              {done
-                ? <span className="ep-check" aria-label="听过"><CheckIcon /></span>
-                : <span className="ep-level">HSK {e.level}</span>}
-            </button>
+            <li key={e.id} className="path-row" style={{ ['--x' as string]: `${x}px` }}>
+              {i % 4 === 2 && e.cast[i % e.cast.length] && (
+                <span className="path-friend" style={{ ['--side' as string]: side }} aria-hidden="true">
+                  <CharacterAvatar id={e.cast[i % e.cast.length].id} name={e.cast[i % e.cast.length].name} size={64} mood={done ? 'smug' : 'neutral'} />
+                </span>
+              )}
+              {isCurrent && <span className="path-bubble">{doneInShow ? '继续听' : '开始'}</span>}
+              <button
+                ref={isCurrent ? currentRef : undefined}
+                className={`node ${color(showId)}${done ? ' done' : ''}${isCurrent ? ' current' : ''}${locked ? ' locked' : ''}`}
+                aria-label={`第${e.episode}期 ${e.title}${done ? '，听过' : locked ? '，未解锁' : ''}`}
+                aria-expanded={openId === e.id}
+                onClick={() => setOpenId(openId === e.id ? null : e.id)}>
+                {done ? <CheckIcon size={30} /> : locked ? <LockIcon /> : <StarIcon size={32} />}
+              </button>
+              {openId === e.id && (
+                <div className={`node-pop ${locked ? 'locked' : color(showId)}`} role="dialog" aria-label={e.title}>
+                  <b className="zh">第{e.episode}期 · {e.title}</b>
+                  <span>{e.targets.length} 个新表达 · HSK {e.level}</span>
+                  {locked
+                    ? <>
+                        <span className="node-pop-hint">先听完前面的剧集来解锁</span>
+                        <button className="btn white block" onClick={() => onOpen(e)}>直接听这一期</button>
+                      </>
+                    : <button className="btn white block" onClick={() => onOpen(e)}>{done ? '再听一遍' : '开始 +XP'}</button>}
+                </div>
+              )}
+            </li>
           )
         })}
-      </div>
+      </ol>
     </div>
   )
 }

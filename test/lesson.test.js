@@ -61,3 +61,18 @@ test('speech check ignores punctuation; XP rewards a clean run', async () => {
   assert.equal(lessonXp(10, 10), 25);
   assert.equal(lessonXp(10, 7), 17);
 });
+
+test('review builds one graded exercise per due expression, capped', async () => {
+  const { buildReview } = await lessonPromise;
+  const pool = allEpisodes().flatMap((e) => e.targets);
+  const due = pool.slice(0, 20);
+  const items = buildReview(due, pool, 'r');
+  assert.equal(items.length, 15);
+  assert.equal(new Set(items.map((x) => x.exprId)).size, 15);
+  for (const x of items) {
+    assert.ok(['cloze', 'meaning', 'term'].includes(x.kind));
+    assert.equal(new Set(x.options).size, x.options.length);
+    assert.ok(x.answer >= 0);
+  }
+  assert.equal(buildReview(due.slice(0, 2), pool, 'r').length, 2);
+});
