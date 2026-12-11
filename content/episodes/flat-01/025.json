@@ -120,8 +120,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "大大咧咧就进来了，还夸咱这桌子工艺好，问是什么商标，人家说看着结实就行。",
-      "en": "Just strolled right in, all casual. She praised the table's craftsmanship, asked what brand it was — then said sturdiness is all that matters.",
+      "text": "大大咧咧就进来了，还夸咱这桌子是好木头制成的，工艺好，问是什么商标，人家说看着结实就行。",
+      "en": "Just strolled right in, all casual. She praised the table — said it's made of good wood, solid craftsmanship — asked what brand it was, then said sturdiness is all that matters.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -144,8 +144,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这就叫没眼力见儿。人家是来看房的，她非要开咱家煤气炒菜。",
-      "en": "That's what you call zero social awareness. We're showing the place, and she insists on turning on our gas to cook.",
+      "text": "这就叫没眼力见儿。人家是来看房的，她非要开咱家煤气，说煮锅大米粥尝尝。",
+      "en": "That's what you call zero social awareness. We're showing the place, and she insists on turning on our gas to cook up a pot of rice porridge.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -154,8 +154,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我就随口一说哈，那油烟再混上猫砂盆那股味儿，咱仨都得中毒，到时候谁给谁急救啊？",
-      "en": "Just saying, casually — that cooking smoke plus the litter box smell? All three of us would be poisoned. Who's giving first aid to whom then?",
+      "text": "我就随口一说哈，那油烟再混上猫砂盆那股味儿，咱仨都得中毒，邻居还以为咱在家吸毒呢，到时候谁给谁急救啊？",
+      "en": "Just saying, casually — that cooking smoke plus the litter box smell? All three of us would be poisoned, and the neighbors would think we were doing drugs at home. Who's giving first aid to whom then?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -408,21 +408,24 @@
       "布满",
       "急救",
       "珠宝",
-      "民警"
+      "民警",
+      "制成",
+      "吸毒",
+      "大米"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8835125448028673,
-    "challengeShare": 0.11648745519713262,
+    "knownCoverage": 0.8836805555555556,
+    "challengeShare": 0.11631944444444445,
     "coverageByLevel": {
-      "1": 0.5949820788530465,
-      "2": 0.7132616487455197,
-      "3": 0.7688172043010753,
-      "4": 0.8189964157706093,
-      "5": 0.8835125448028673,
-      "6": 0.931899641577061,
-      "7": 0.9713261648745519
+      "1": 0.5885416666666666,
+      "2": 0.7083333333333334,
+      "3": 0.7638888888888888,
+      "4": 0.8125,
+      "5": 0.8836805555555556,
+      "6": 0.9340277777777778,
+      "7": 0.9722222222222222
     },
     "aboveLevel": [
       "磨",
@@ -447,9 +450,11 @@
       "珠宝",
       "民警",
       "尴尬",
-      "炒",
+      "煮",
+      "粥",
       "混",
       "股",
+      "吸毒",
       "急救",
       "聊",
       "愉快",
@@ -465,6 +470,6 @@
       "算了",
       "换成"
     ],
-    "gradedAt": "2026-12-11T16:32:41.253Z"
+    "gradedAt": "2026-12-11T16:40:51.433Z"
   }
 }
