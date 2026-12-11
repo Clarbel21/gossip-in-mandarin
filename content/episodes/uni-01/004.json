@@ -55,8 +55,8 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死，闲着也是闲着，我就去球场打了个球，总比躲宿舍打牌强吧，怎么了嘛。",
-      "en": "Lol, I had nothing going on anyway, so I went to shoot hoops — better than hiding in the dorm playing cards. What's the big deal?",
+      "text": "笑死，闲着也是闲着，我就照样去球场打了个球，总比躲宿舍打牌强吧，怎么了嘛。",
+      "en": "Lol, I had nothing going on anyway, so like usual I just went to shoot hoops — better than hiding in the dorm playing cards. What's the big deal?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -75,6 +75,13 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "laowang",
+      "text": "一个人都没有？我跟你们说，教室后头的监控录像把咱俩拍得清清楚楚！",
+      "en": "Nobody there? Guys, the surveillance camera at the back of the classroom recorded the two of us crystal clear!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "我听明白了，给你们捋一下。老师说点两遍名：第一遍阿凯没应，第二遍老王答'到'，俩人声音几乎没差别。",
       "en": "Okay, I get it now, let me walk you through it. The teacher called roll twice: first time, Akai didn't answer. Second time, Lao Wang said 'here' — basically no difference between the two voices.",
@@ -83,8 +90,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "所以全班笑了一整节课，跟看小品似的。",
-      "en": "So the whole class laughed through the entire lesson — it was like watching a comedy sketch.",
+      "text": "所以全班笑了一整节课，跟看小品似的，这场景我到现在都忘不了。",
+      "en": "So the whole class laughed through the entire lesson — like watching a comedy sketch. I still can't forget that scene.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -97,8 +104,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "你们这校园生活过得可真不平凡啊，一节自习课愣是演出了春晚的效果。",
-      "en": "Your campus life really is anything but ordinary — you turned one self-study period into a Spring Festival Gala performance.",
+      "text": "你们这校园生活过得可真不平凡啊，一节课愣是演出了春晚的效果。",
+      "en": "Your campus life is really something. One class turned into a Spring Festival Gala.",
       "pauseAfterMs": 300
     },
     {
@@ -125,8 +132,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "对，老师最烦这种事，放话说下课要找我们好好聊聊，搞得跟去她那儿还得预约似的。",
-      "en": "Right. The teacher hates this kind of thing — she said she wants a good talk with us after class, like you'd need to book an appointment with her.",
+      "text": "对，老师最烦这种事，放话说下课要找我们好好聊聊。",
+      "en": "Right. The teacher hates this kind of thing — she said she wants a good talk with us after class.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -353,7 +360,9 @@
       "处处",
       "长跑",
       "平凡",
-      "预约"
+      "照样",
+      "场景",
+      "录像"
     ],
     "grammar": [
       "g5-zhe-ye-shi",
@@ -361,27 +370,33 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.903921568627451,
-    "challengeShare": 0.11545988258317025,
+    "knownCoverage": 0.8975332068311196,
+    "challengeShare": 0.12121212121212122,
     "coverageByLevel": {
-      "1": 0.6137254901960785,
-      "2": 0.7392156862745098,
-      "3": 0.7980392156862746,
-      "4": 0.8411764705882353,
-      "5": 0.903921568627451,
-      "6": 0.9431372549019608,
-      "7": 0.9784313725490196
+      "1": 0.6091081593927894,
+      "2": 0.7343453510436433,
+      "3": 0.7969639468690702,
+      "4": 0.8387096774193549,
+      "5": 0.8975332068311196,
+      "6": 0.9411764705882353,
+      "7": 0.9791271347248577
     },
     "aboveLevel": [
       "算是",
       "出名",
       "惹",
       "翘",
+      "照样",
       "打牌",
       "嘛",
       "掩护",
       "谁知道",
+      "监控",
+      "录像",
+      "清",
       "小品",
+      "场景",
+      "忘不了",
       "同",
       "平凡",
       "愣",
@@ -389,7 +404,6 @@
       "冤",
       "处处",
       "聊",
-      "预约",
       "啦",
       "耗",
       "长跑",
@@ -403,6 +417,6 @@
       "担",
       "一时"
     ],
-    "gradedAt": "2026-12-11T13:14:17.352Z"
+    "gradedAt": "2026-12-11T13:56:04.498Z"
   }
 }

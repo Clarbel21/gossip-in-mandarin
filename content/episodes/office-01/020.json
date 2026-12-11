@@ -148,15 +148,15 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句。这事儿没那么简单。一个实习生能碰到名单，说明她来头不小。",
-      "en": "Listen to me. This isn't that simple. An intern with access to the list means she's not just any intern.",
+      "text": "听姐一句。这事儿没那么简单。一个实习生能碰到名单，说明她来头不小，这背后啊，说不定就是一场斗争。",
+      "en": "Listen to me. This isn't that simple. An intern with access to the list means she's not just any intern — behind it all, this might be a real power struggle.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
       "speaker": "ajie",
-      "text": "所以Kevin开会当着大家的面说漂亮话，说白了就是用来稳住人心的，背地里让小美干脏活。逻辑闭环。",
-      "en": "So Kevin making nice speeches in front of everyone at the meeting is just to keep people calm, while behind the scenes Xiaomei does the dirty work. It all adds up.",
+      "text": "所以Kevin开会当着大家的面说漂亮话，说白了就是用来搞平衡、稳住人心的，背地里让小美干脏活。逻辑闭环。",
+      "en": "So Kevin making nice speeches in front of everyone at the meeting is just to strike a balance and keep people calm, while behind the scenes Xiaomei does the dirty work. It all adds up.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -334,21 +334,23 @@
       "仔细",
       "十足",
       "有利于",
-      "消极"
+      "消极",
+      "斗争",
+      "平衡"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9149484536082474,
-    "challengeShare": 0.0979381443298969,
+    "knownCoverage": 0.9120603015075377,
+    "challengeShare": 0.10050251256281408,
     "coverageByLevel": {
-      "1": 0.595360824742268,
-      "2": 0.7551546391752577,
-      "3": 0.8144329896907216,
-      "4": 0.8634020618556701,
-      "5": 0.9149484536082474,
-      "6": 0.9329896907216495,
-      "7": 0.9845360824742269
+      "1": 0.585427135678392,
+      "2": 0.7462311557788944,
+      "3": 0.8090452261306532,
+      "4": 0.8592964824120602,
+      "5": 0.9120603015075377,
+      "6": 0.9346733668341709,
+      "7": 0.9849246231155779
     },
     "aboveLevel": [
       "琢磨",
@@ -364,8 +366,10 @@
       "屏幕",
       "一行",
       "删",
+      "斗争",
       "当着",
       "说白了",
+      "平衡",
       "闭",
       "真心",
       "要不",
@@ -373,6 +377,6 @@
       "定论",
       "反倒"
     ],
-    "gradedAt": "2026-12-10T15:47:21.067Z"
+    "gradedAt": "2026-12-11T14:04:05.952Z"
   }
 }

@@ -73,13 +73,6 @@
     },
     {
       "speaker": "ajie",
-      "text": "人家要真试图劝退你，会先约HR谈吧。",
-      "en": "If they were actually trying to ease you out, they'd set up a meeting with HR first.",
-      "tone": "deadpan",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "ajie",
       "text": "不一定。劝退一般不会只聊两句。",
       "en": "Not necessarily. An exit push usually takes more than two sentences.",
       "tone": "deadpan",
@@ -111,15 +104,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "还暗示让我起草一份文档，说要“对部门职责加以划分”，让我“发挥影响力”？我听糊涂了。",
-      "en": "And she hinted I should draft a new doc — saying we need to \"divide up department duties,\" and that I should \"exercise my influence\"? I'm lost.",
+      "text": "还暗示让我起草一份文档，说要“对部门职责加以划分”，让部门“实现增值”，还让我“发挥影响力”？我听糊涂了。",
+      "en": "And she hinted I should draft a new doc — saying we need to \"divide up department duties,\" that the department should \"create added value,\" and that I should \"exercise my influence\"? I'm lost.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "闹了半天，是让你们部门自己写裁员口径。这流程一听就有缺陷。到时候真裁了人，锅就是你们的。",
-      "en": "So after all that, they want your department to write the layoff wording yourselves. The whole setup sounds flawed from the start. When the cuts actually land, the blame lands on you.",
+      "text": "闹了半天，是让你们部门自己写裁员口径。到时候真裁了人，锅就是你们的。",
+      "en": "So after all that, they want your department to write the layoff wording yourselves. When the cuts actually land, the blame lands on you.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -145,8 +138,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "再说了，文档一出去，写的人就是责任主体。小朋友，这就是坑。",
-      "en": "Besides, once the doc goes out, whoever wrote it becomes the responsible party. Kid, that's a trap.",
+      "text": "再说了，文档一出去，谁写的、谁负责，得区分清楚，写的人就是责任主体。小朋友，这就是坑。",
+      "en": "Besides, once the doc goes out, who wrote it and who's responsible has to be clearly distinguished — whoever wrote it becomes the responsible party. Kid, that's a trap.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -365,11 +358,11 @@
       "主体",
       "展示",
       "加以",
-      "试图",
       "大师",
       "铅笔",
-      "缺陷",
-      "四处"
+      "四处",
+      "区分",
+      "增值"
     ],
     "grammar": [
       "g6-conj-sentences",
@@ -377,16 +370,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.936,
-    "challengeShare": 0.10778443113772455,
+    "knownCoverage": 0.937246963562753,
+    "challengeShare": 0.10909090909090909,
     "coverageByLevel": {
-      "1": 0.584,
-      "2": 0.708,
-      "3": 0.8,
-      "4": 0.836,
-      "5": 0.898,
-      "6": 0.936,
-      "7": 0.982
+      "1": 0.5789473684210527,
+      "2": 0.7125506072874493,
+      "3": 0.8036437246963563,
+      "4": 0.8380566801619433,
+      "5": 0.8967611336032388,
+      "6": 0.937246963562753,
+      "7": 0.9817813765182186
     },
     "aboveLevel": [
       "露面",
@@ -409,6 +402,6 @@
       "呵",
       "棋"
     ],
-    "gradedAt": "2026-12-11T13:20:51.483Z"
+    "gradedAt": "2026-12-11T14:02:51.686Z"
   }
 }

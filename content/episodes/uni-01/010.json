@@ -59,8 +59,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我攻略都做好了，路线、时间全排好了，我看了三遍，没漏洞。问题是，钱谁来管？",
-      "en": "I already made the whole plan—routes, timing, all set. I checked it three times, no loopholes. The question is, who handles the money?",
+      "text": "我攻略都做好了，路线、时间全排好了，还找了几家知名的小吃店，我看了三遍，没漏洞。问题是，钱谁来管？",
+      "en": "I already made the whole plan—routes, timing, all set, and I found a few well-known snack spots. I checked it three times, no loopholes. The question is, who handles the money?",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -82,8 +82,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边码头吹吹风也不错，顺便尝尝街头小吃。",
-      "en": "Whatever, anywhere's fine, except climbing mountains. Catching the breeze at a seaside pier would be nice—and we could try the street food.",
+      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边码头吹吹风、听听海浪也不错，顺便尝尝街头小吃。",
+      "en": "Whatever, anywhere's fine, except climbing mountains. Catching the breeze and listening to the waves at a seaside pier would be nice—and we could try the street food.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -96,8 +96,8 @@
     },
     {
       "speaker": "akai",
-      "text": "爬山多累啊。虽然我在篮球队练出了一身肌肉，但那种雄伟的山，哪怕再知名，看看照片就行了。",
-      "en": "Climbing is exhausting. Sure I built up muscle on the basketball team, but majestic mountains, no matter how famous, are best admired in photos.",
+      "text": "爬山多累啊。虽然我在篮球队当球员练出了一身肌肉，但那种雄伟的山，看看照片就行了。",
+      "en": "Climbing is exhausting. Sure, as a player on the basketball team I built up muscle, but majestic mountains are best admired in photos.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -187,8 +187,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "你悠着点，人家女孩子心里有数，你别帮倒忙。我这也算两手准备。",
-      "en": "Take it easy. She knows what she's doing—don't make things worse. Plus, I'm covering both bases.",
+      "text": "你悠着点，人家女孩子心里有数，你别帮倒忙。",
+      "en": "Take it easy. She knows what she's doing—don't make things worse.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -225,8 +225,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我就说嘛！这趟旅行，有意思了。听众朋友们，要是你们寝室有人暗恋的对象也想去，你会怎么撮合？",
-      "en": "See, I called it! This trip just got interesting. Listeners—if a crush in your dorm wanted to join too, how would you play matchmaker?",
+      "text": "我就说嘛！这趟旅行，有意思了。听众朋友们，要是你们寝室有人暗恋的对象也想去，你会怎么撮合？先祝愿你们成功！",
+      "en": "See, I called it! This trip just got interesting. Listeners—if a crush in your dorm wanted to join too, how would you play matchmaker? I wish you success in advance!",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -347,10 +347,12 @@
       "夜间",
       "消除",
       "漏洞",
-      "两手",
-      "知名",
       "食欲",
-      "街头"
+      "街头",
+      "知名",
+      "祝愿",
+      "海浪",
+      "球员"
     ],
     "grammar": [
       "g5-shuo-a-jiu-a",
@@ -358,16 +360,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9184210526315789,
-    "challengeShare": 0.09186351706036745,
+    "knownCoverage": 0.9151670951156813,
+    "challengeShare": 0.09487179487179487,
     "coverageByLevel": {
-      "1": 0.5763157894736842,
-      "2": 0.7289473684210527,
-      "3": 0.8157894736842105,
-      "4": 0.8631578947368421,
-      "5": 0.9184210526315789,
-      "6": 0.9473684210526315,
-      "7": 0.9815789473684211
+      "1": 0.5758354755784062,
+      "2": 0.7275064267352185,
+      "3": 0.8149100257069408,
+      "4": 0.8611825192802056,
+      "5": 0.9151670951156813,
+      "6": 0.9485861182519281,
+      "7": 0.9820051413881749
     },
     "aboveLevel": [
       "保管",
@@ -376,13 +378,15 @@
       "扫兴",
       "攻",
       "略",
+      "知名",
       "谱",
       "住宿",
       "啦",
+      "海浪",
       "顺便",
       "街头",
       "惹",
-      "知名",
+      "球员",
       "翘",
       "瞎",
       "有没有",
@@ -390,9 +394,9 @@
       "嘛",
       "出场",
       "趟",
-      "两手",
-      "寝室"
+      "寝室",
+      "祝愿"
     ],
-    "gradedAt": "2026-12-11T13:15:24.489Z"
+    "gradedAt": "2026-12-11T13:57:15.906Z"
   }
 }

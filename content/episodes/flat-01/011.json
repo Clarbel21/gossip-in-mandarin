@@ -62,8 +62,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "那个……我昨晚其实已经偷偷摸过底了哈。翻了林姐的朋友圈。",
-      "en": "Well... I actually already quietly did some digging on her last night. Went through Lin Jie's Moments.",
+      "text": "那个……我昨晚其实已经偷偷摸过底了哈。翻了林姐的朋友圈，恰好翻到她转过找室友的帖子。",
+      "en": "Well... I actually already quietly did some digging on her last night. Went through Lin Jie's Moments — and as it happens, she'd reposted a roommate listing.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -124,6 +124,13 @@
       "pauseAfterMs": 100
     },
     {
+      "speaker": "aqing",
+      "text": "不料她回得特别快，一分钟都没到哈。",
+      "en": "Unexpectedly, she replied super fast — not even a minute.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "她跟我兜圈子！一会儿说朋友介绍的，一会儿说看到中介发的。",
       "en": "She kept beating around the bush with me! First a friend told her, then she saw an agent's listing.",
@@ -152,8 +159,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "往好了说，她就是个中介。往坏了说，这房子八成要卖。",
-      "en": "Best case, she's just an agent. Worst case, this place is probably being sold.",
+      "text": "往好了说，她就是个中介。往坏了说，这房子八成要卖。咱们得多方面打听打听。",
+      "en": "Best case, she's just an agent. Worst case, this place is probably being sold. We should dig around from a few different angles.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -179,8 +186,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "都行都行……要不，走一步看一步？",
-      "en": "Either works either works... how about we take it one step at a time?",
+      "text": "都行都行……要不，先过渡一下，走一步看一步？",
+      "en": "Either works either works... how about we just get through this for now and take it one step at a time?",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -352,7 +359,11 @@
       "素质",
       "互动",
       "恰当",
-      "薯片"
+      "薯片",
+      "多方面",
+      "恰好",
+      "不料",
+      "过渡"
     ],
     "grammar": [
       "g5-state-comp2",
@@ -360,21 +371,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8876889848812095,
-    "challengeShare": 0.1206896551724138,
+    "knownCoverage": 0.8828282828282829,
+    "challengeShare": 0.125,
     "coverageByLevel": {
-      "1": 0.6177105831533477,
-      "2": 0.7429805615550756,
-      "3": 0.7991360691144709,
-      "4": 0.8336933045356372,
-      "5": 0.8876889848812095,
-      "6": 0.9265658747300216,
-      "7": 0.9632829373650108
+      "1": 0.6080808080808081,
+      "2": 0.7353535353535353,
+      "3": 0.795959595959596,
+      "4": 0.8303030303030303,
+      "5": 0.8828282828282829,
+      "6": 0.9272727272727272,
+      "7": 0.9636363636363636
     },
     "aboveLevel": [
       "睁",
       "眼看",
       "宠物",
+      "恰好",
+      "帖子",
       "外企",
       "文",
       "自我",
@@ -388,10 +401,13 @@
       "人品",
       "直觉",
       "招",
+      "不料",
       "聊",
       "甩",
       "太极",
+      "多方面",
       "要不",
+      "过渡",
       "藏",
       "要紧",
       "打仗",
@@ -400,6 +416,6 @@
       "惯",
       "恰当"
     ],
-    "gradedAt": "2026-12-11T13:10:39.423Z"
+    "gradedAt": "2026-12-11T13:52:22.106Z"
   }
 }

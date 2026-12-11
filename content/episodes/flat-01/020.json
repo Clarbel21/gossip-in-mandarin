@@ -85,6 +85,13 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "dayu",
+      "text": "老熟人借了钱还不上？我跟你说，这哪是借啊，听着跟捐款似的！",
+      "en": "An old acquaintance borrowed money and can't pay it back? I'm telling you, that's not borrowing — that sounds like a donation!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaozhou",
       "text": "等等，那她现在老来找阿豪，是想要回报？",
       "en": "Wait, so now she keeps coming around because she wants something in return?",
@@ -102,6 +109,13 @@
       "speaker": "dayu",
       "text": "我快听不下去了！借了钱，还天天来蹭吃蹭住，水电费一分不掏，这算哪门子道理？",
       "en": "I can barely listen to this! He borrowed money AND freeloads food and lodging every day without paying a cent of utilities — what kind of logic is that?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "问他要水电费，他一句“账户里暂时没钱”就打发了，我都听腻了！",
+      "en": "Ask him for utilities and he just brushes you off with 'there's no money in my account right now' — I'm sick of hearing it!",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -215,6 +229,13 @@
     },
     {
       "speaker": "xiaozhou",
+      "text": "去游泳池办卡又不是买电器，他该不会连说明书都研究过了吧？",
+      "en": "Getting a pool membership isn't like buying an appliance — don't tell me he even studied the instruction manual?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
       "text": "还有，他用我的洗手液给猫消毒，一句招呼都不打，可能是我想多了，但我不太舒服。",
       "en": "Also, he used my hand sanitizer to clean the cat without even saying anything. Maybe I'm overthinking, but it bothered me.",
       "tone": "confiding",
@@ -222,8 +243,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "行了，我深呼吸一下——今晚阿豪回来，我当面问清楚，不再拐弯抹角了。",
-      "en": "Okay, deep breath — when A Hao comes back tonight, I'm asking him to his face. No more beating around the bush.",
+      "text": "行了，我深呼吸一下——感觉暴风雨要来了。今晚阿豪回来，我当面问清楚，不再拐弯抹角了。",
+      "en": "Okay, deep breath — feels like a storm's coming. When A Hao comes back tonight, I'm asking him to his face. No more beating around the bush.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -357,23 +378,27 @@
       "尊敬",
       "焦点",
       "出入",
-      "好转"
+      "好转",
+      "捐款",
+      "说明书",
+      "账户",
+      "暴风雨"
     ],
     "grammar": [
       "g5-jiang-prep"
     ]
   },
   "grading": {
-    "knownCoverage": 0.8704028021015762,
-    "challengeShare": 0.1295971978984238,
+    "knownCoverage": 0.8734375,
+    "challengeShare": 0.1265625,
     "coverageByLevel": {
-      "1": 0.6112084063047285,
-      "2": 0.7320490367775832,
-      "3": 0.7880910683012259,
-      "4": 0.8231173380035026,
-      "5": 0.8704028021015762,
-      "6": 0.9124343257443083,
-      "7": 0.9702276707530648
+      "1": 0.6171875,
+      "2": 0.7390625,
+      "3": 0.79375,
+      "4": 0.828125,
+      "5": 0.8734375,
+      "6": 0.9203125,
+      "7": 0.971875
     },
     "aboveLevel": [
       "聊",
@@ -385,10 +410,13 @@
       "算了",
       "磨",
       "好意",
+      "捐款",
       "哎",
       "瞎",
       "蹭",
       "掏",
+      "账户",
+      "打发",
       "惯",
       "哎呀",
       "好歹",
@@ -412,6 +440,9 @@
       "致辞",
       "顺便",
       "小区",
+      "电器",
+      "说明书",
+      "暴风雨",
       "当面",
       "不再",
       "拐弯",
@@ -420,6 +451,6 @@
       "拎",
       "瞒"
     ],
-    "gradedAt": "2026-12-11T13:12:22.579Z"
+    "gradedAt": "2026-12-11T13:54:19.778Z"
   }
 }

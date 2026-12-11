@@ -45,8 +45,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "可不就是嘛！她是怎么提前知道的？这事说不准已经传出去了。这种偷偷传照片的招儿，也太过时了。",
-      "en": "Exactly! How did she know beforehand? For all we know it's already spread. Sneaking photos around like that — so outdated.",
+      "text": "可不就是嘛！她是怎么提前知道的？这事说不准已经传出去了。",
+      "en": "Exactly! How did she know beforehand? For all we know it's already spread.",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -79,22 +79,22 @@
     },
     {
       "speaker": "akai",
-      "text": "诶等下，我想起来了，那天一大早我在操场跑步，看见大刘跟学生会主席说话。",
-      "en": "Oh wait, now I remember — early that morning I was running on the track and saw Da Liu talking with the student council president.",
+      "text": "诶等下，我想起来了，那天一大早我在操场跑步，远远就望见大刘跟学生会主席说话。",
+      "en": "Oh wait, now I remember — early that morning I was running on the track and spotted Da Liu from way off, talking with the student council president.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
     {
       "speaker": "laowang",
-      "text": "我跟你们说，阿凯跑个步，装备比谁都齐全，眼睛倒挺马虎。他们俩到底聊啥了？",
-      "en": "I'm telling you, Akai has the most complete gear for a jog, but his eyes are hopeless. What were the two of them actually talking about?",
-      "tone": "teasing",
+      "text": "学生会主席？那不是刚选举完上任的吗，大刘跟他凑一块儿干嘛？",
+      "en": "The student council president? Wasn't he just elected? Why would Da Liu be hanging around him?",
+      "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "瞧你那马虎劲儿，当时怎么不问一句？",
-      "en": "Look at you, careless as ever — why didn't you ask at the time?",
+      "text": "瞧你那马虎劲儿，你不会是近视了吧，那么大个人站那儿都看不清？",
+      "en": "Look at you, careless as ever — are you nearsighted or something? How do you not recognize someone standing right there?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -144,8 +144,8 @@
     },
     {
       "speaker": "akai",
-      "text": "说到大刘，他家里出了事才送外卖的，咱们花的是除夕收的压岁钱，他真挺不易的。",
-      "en": "Speaking of Da Liu — he only delivers food because of trouble at home. We're spending gift money from New Year's Eve; his life is genuinely hard.",
+      "text": "说到大刘，他家里出了事还打着官司，才出来送外卖的，咱们花的是除夕收的压岁钱，他真挺不易的。",
+      "en": "Speaking of Da Liu — he only delivers food because of trouble at home; they're even in the middle of a lawsuit. We're spending gift money from New Year's Eve; his life is genuinely hard.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -173,13 +173,6 @@
         "expr:zhuang-hu-tu",
         "expr:dian-dao-wei-zhi"
       ]
-    },
-    {
-      "speaker": "tingting",
-      "text": "行，那原有的计划就这么定了，谁也别临时改主意。",
-      "en": "Alright, the original plan stands then — nobody changes their mind at the last minute.",
-      "tone": "thoughtful",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -351,10 +344,11 @@
       "盒子",
       "除夕",
       "尽管",
-      "原有",
       "歌星",
-      "过时",
-      "装备"
+      "近视",
+      "官司",
+      "望见",
+      "选举"
     ],
     "grammar": [
       "g5-yiju",
@@ -362,33 +356,38 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9041394335511983,
-    "challengeShare": 0.10021786492374728,
+    "knownCoverage": 0.8959276018099548,
+    "challengeShare": 0.1085972850678733,
     "coverageByLevel": {
-      "1": 0.5947712418300654,
-      "2": 0.738562091503268,
-      "3": 0.8061002178649237,
-      "4": 0.8453159041394336,
-      "5": 0.9041394335511983,
+      "1": 0.6108597285067874,
+      "2": 0.746606334841629,
+      "3": 0.8076923076923077,
+      "4": 0.8416289592760181,
+      "5": 0.8959276018099548,
       "6": 0.9411764705882353,
-      "7": 0.9673202614379085
+      "7": 0.9705882352941176
     },
     "aboveLevel": [
       "嘛",
       "传出",
-      "招",
-      "过时",
       "聊",
       "渠道",
       "就是说",
       "一大早",
-      "装备",
+      "远远",
+      "望见",
+      "选举",
+      "上任",
+      "凑",
       "马虎",
+      "近视",
+      "清",
       "哪知道",
       "特意",
       "当面",
       "圈子",
       "探",
+      "官司",
       "逼",
       "思路",
       "啦",
@@ -399,6 +398,6 @@
       "道具",
       "堂"
     ],
-    "gradedAt": "2026-12-11T13:16:36.449Z"
+    "gradedAt": "2026-12-11T13:58:21.968Z"
   }
 }

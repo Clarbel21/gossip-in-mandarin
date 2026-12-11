@@ -38,8 +38,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "骑个摩托车来的，后备箱里全是礼盒，阵仗大得很。",
-      "en": "She came on a motorbike, boxes of gifts stuffed in the storage—quite the production.",
+      "text": "骑个摩托车来的，车后头绑了一摞礼盒，阵仗大得很。",
+      "en": "She came on a motorbike with a stack of gift boxes tied on the back. Quite the show.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用问？躲一次躲得了一辈子吗？开门！",
-      "en": "Is that even a question? You can hide once, not forever. Open the door!",
+      "text": "这还用问？躲一次躲得了一辈子吗？总得面对面把话说清楚。开门！",
+      "en": "Is that even a question? You can hide once, not forever. Sooner or later you've got to sit down face to face and talk it out. Open the door!",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -107,8 +107,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "她还让我劝刘阿姨，说她爸人挺强势的，说什么早点达成协议对大家都好嘛。",
-      "en": "She even asked me to talk Liu Ayi around, saying her dad is a forceful guy and that reaching a deal early would be good for everyone.",
+      "text": "她还让我劝刘阿姨，说什么早点达成协议对大家都好嘛。",
+      "en": "She even asked me to talk Liu Ayi around, saying reaching a deal early would be good for everyone.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -231,8 +231,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "等一下——我把画面放大，角落里从楼道走出来个人……你们看出是谁了吗？",
-      "en": "Wait—I zoomed in on the corner, someone's walking out of the stairwell... can you see who it is?",
+      "text": "等一下——我用指头把画面放大查看一下，角落里从楼道走出来个人……你们看出是谁了吗？",
+      "en": "Wait—let me zoom in with my finger and take a closer look. Someone's walking out of the stairwell in the corner... can you see who it is?",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -245,8 +245,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "他上周明明跟我说……说外出出差了……那我这些天算什么哈？",
-      "en": "But last week he told me... he'd gone away on a business trip... so what have I been all this time?",
+      "text": "他上周明明跟我说……说出差了……那我这些天算什么哈？",
+      "en": "But last week he told me... he was on a business trip... so what have I been all this time?",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
@@ -339,8 +339,9 @@
       "产业",
       "摩托车",
       "缘故",
-      "强势",
-      "外出"
+      "查看",
+      "指头",
+      "面对面"
     ],
     "grammar": [
       "g5-ke-emph",
@@ -348,27 +349,27 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9101796407185628,
-    "challengeShare": 0.10358565737051793,
+    "knownCoverage": 0.9072978303747534,
+    "challengeShare": 0.1062992125984252,
     "coverageByLevel": {
-      "1": 0.6127744510978044,
-      "2": 0.7285429141716567,
-      "3": 0.7764471057884231,
-      "4": 0.8163672654690619,
-      "5": 0.9101796407185628,
-      "6": 0.9341317365269461,
-      "7": 0.9760479041916168
+      "1": 0.6074950690335306,
+      "2": 0.7218934911242604,
+      "3": 0.7731755424063116,
+      "4": 0.814595660749507,
+      "5": 0.9072978303747534,
+      "6": 0.9329388560157791,
+      "7": 0.9743589743589743
     },
     "aboveLevel": [
       "摩托车",
-      "后备箱",
+      "绑",
       "要不",
       "作",
+      "面对面",
       "夸",
       "采",
       "地段",
       "嘛",
-      "强势",
       "折扣",
       "低价",
       "捡",
@@ -383,13 +384,14 @@
       "正经",
       "掰",
       "扯",
+      "指头",
+      "查看",
       "角落",
       "楼道",
       "打招呼",
       "伸手",
-      "外出",
       "一家人"
     ],
-    "gradedAt": "2026-12-11T13:11:52.938Z"
+    "gradedAt": "2026-12-11T13:53:36.727Z"
   }
 }

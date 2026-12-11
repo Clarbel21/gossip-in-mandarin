@@ -45,8 +45,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "扔个打印件能说明什么？别脑补了。说不定就是正常交接，你的消息向来不太靠谱。",
-      "en": "What does a tossed printout prove? Stop imagining things. Could just be a normal handover. Your intel is usually unreliable anyway.",
+      "text": "……你搁这儿跟我讲侦探题材呢？",
+      "en": "...Are you pitching me a detective story here?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "扔个打印件能说明什么？别脑补了，你把公司八卦当娱乐了是吧？说不定就是正常交接，你的消息向来不太靠谱。",
+      "en": "What does a tossed printout prove? Stop imagining things—you treat office gossip as entertainment, huh? Could just be a normal handover. Your intel is usually unreliable anyway.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -183,6 +190,13 @@
       ]
     },
     {
+      "speaker": "xiaolin",
+      "text": "啧，这激情，藏得可真够深的啊，平时半点都看不出来。",
+      "en": "Wow, hiding that passion deep, huh? You never show a hint of it normally.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
       "text": "我对八卦不感兴趣，对自己的出路感兴趣。这不一样。",
       "en": "I'm not interested in gossip. I'm interested in my own options. Different thing.",
@@ -191,8 +205,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小朋友，这事儿变化这么快，你们要真想跟过去，也得沉住气，紧紧盯着那边的动静，先摸清底细。",
-      "en": "Kids, things are moving fast. If you really want to follow her over, stay calm, keep a close eye on what's happening over there, and figure out what's really going on.",
+      "text": "小朋友，这事儿变化这么快，你们要真想跟过去，也得沉住气，紧紧盯着那边的动静，先摸清底细。万一在那边待不住，再想返回来可就难了。",
+      "en": "Kids, things are moving fast. If you really want to follow her over, stay calm, keep a close eye on what's happening over there, and figure out what's really going on. If it doesn't work out over there, coming back won't be easy.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -312,25 +326,33 @@
       "高于",
       "紧紧",
       "资产",
-      "环节"
+      "环节",
+      "返回",
+      "娱乐",
+      "题材",
+      "激情"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9136842105263158,
-    "challengeShare": 0.09263157894736843,
+    "knownCoverage": 0.9085714285714286,
+    "challengeShare": 0.09714285714285714,
     "coverageByLevel": {
-      "1": 0.608421052631579,
-      "2": 0.7663157894736842,
-      "3": 0.8252631578947368,
-      "4": 0.88,
-      "5": 0.9136842105263158,
-      "6": 0.9410526315789474,
-      "7": 0.9831578947368421
+      "1": 0.6038095238095238,
+      "2": 0.76,
+      "3": 0.8171428571428572,
+      "4": 0.8685714285714285,
+      "5": 0.9085714285714286,
+      "6": 0.939047619047619,
+      "7": 0.9828571428571429
     },
     "aboveLevel": [
       "路过",
       "桶",
+      "搁",
+      "侦探",
+      "八卦",
+      "娱乐",
       "交接",
       "向来",
       "谱",
@@ -347,7 +369,8 @@
       "狠",
       "作",
       "样",
-      "八卦",
+      "激情",
+      "藏",
       "出路",
       "盯",
       "动静",
@@ -356,6 +379,6 @@
       "趟",
       "不准"
     ],
-    "gradedAt": "2026-12-10T15:47:21.082Z"
+    "gradedAt": "2026-12-11T14:04:54.943Z"
   }
 }

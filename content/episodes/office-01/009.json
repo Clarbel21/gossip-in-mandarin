@@ -48,8 +48,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "不是，你听我说完。丽丽一上午都在传达'一切正常'，越说正常越不正常，这事儿也太蹊跷了好吧！",
-      "en": "No, hear me out. Lili spent all morning relaying 'everything's fine' — the more she says it's fine, the less fine it is. This is way too fishy!",
+      "text": "不是，你听我说完。丽丽一上午都在传达'一切正常'，越说正常越不正常，这事儿也太蹊跷了好吧！该不会真要刮一场裁员风暴吧？",
+      "en": "No, hear me out. Lili spent all morning relaying 'everything's fine' — the more she says it's fine, the less fine it is. This is way too fishy! Could a layoff storm actually be coming?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -80,15 +80,29 @@
     },
     {
       "speaker": "ajie",
+      "text": "行了行了。你这么崇拜周姐的判断，不如直接去崇拜那台打印机。",
+      "en": "Alright, alright. If you admire Zhou Jie's judgment that much, why not just worship the printer itself.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "Kevin上午开会才离谱，打着'监督项目'的旗号，搞得跟上面派来治理整顿似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
       "en": "Kevin's meeting this morning was the real joke. Under the banner of 'supervising the projects,' like he'd been sent from above to clean house, he grilled us on everything: project data, attendance records, he even dug up Xiaomei's overtime records.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
+      "speaker": "zhoujie",
+      "text": "小朋友，Kevin常年就这做派，你别指望他哪天突然温柔。",
+      "en": "Kids, Kevin's been like this for years. Don't expect him to turn gentle one day.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
-      "text": "不会吧……是不是有人给他透风了？公司将要有什么大动作，他到底想查出什么？这是要让谁背锅啊？",
-      "en": "No way… did someone leak info to him? Is the company about to make some big move — what's he actually trying to find out? Who's he trying to pin this on?",
+      "text": "不会吧……是不是有人给他透风了？他到底想查出什么？这是要让谁背锅啊？还是在选拔谁留谁走？",
+      "en": "No way… did someone leak info to him? What's he actually trying to find out? Who's he trying to pin this on? Or is he picking who stays and who goes?",
       "tone": "curious",
       "pauseAfterMs": 400,
       "targets": [
@@ -107,8 +121,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "道理我都懂，可我工资刚涨啊！真被裁了，损失太大了，听说他们那边管这叫'优化人员配置'，往后一年都缓不过来。",
-      "en": "I get the logic, but I just got a raise! If I get laid off — they call it 'optimizing staffing' — the loss is huge, I won't recover for a whole year.",
+      "text": "道理我都懂，可我工资刚涨啊！真被裁了，损失太大了，往后一年都缓不过来。还\"优化人员配置\"，说得真好听。",
+      "en": "I get it, but I just got a raise! If I am laid off, it is a huge loss. I would not recover for a year. And they call it \"optimising staffing\". Sounds lovely.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -266,9 +280,12 @@
       "分类",
       "治理",
       "如同",
-      "将要",
       "监督",
-      "配置"
+      "配置",
+      "风暴",
+      "选拔",
+      "常年",
+      "崇拜"
     ],
     "grammar": [
       "g6-degree-adverbs",
@@ -276,29 +293,32 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9345238095238095,
-    "challengeShare": 0.1130952380952381,
+    "knownCoverage": 0.9335106382978723,
+    "challengeShare": 0.1276595744680851,
     "coverageByLevel": {
-      "1": 0.5625,
-      "2": 0.7023809523809523,
-      "3": 0.7767857142857143,
-      "4": 0.8303571428571429,
-      "5": 0.8958333333333334,
-      "6": 0.9345238095238095,
-      "7": 0.9642857142857143
+      "1": 0.5638297872340425,
+      "2": 0.7021276595744681,
+      "3": 0.776595744680851,
+      "4": 0.824468085106383,
+      "5": 0.8803191489361702,
+      "6": 0.9335106382978723,
+      "7": 0.9680851063829787
     },
     "aboveLevel": [
       "财务",
       "年终",
+      "裁员",
       "谱",
+      "指望",
+      "温柔",
       "没落",
       "裁",
-      "优化",
       "缓",
+      "优化",
       "溜",
       "一眼",
       "分寸"
     ],
-    "gradedAt": "2026-12-11T13:20:06.925Z"
+    "gradedAt": "2026-12-11T14:02:12.476Z"
   }
 }

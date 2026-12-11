@@ -52,15 +52,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "我还以为谁写小作文呢！就一句话？我一口酸奶差点喷出来，这反响也太大了。然后呢？",
-      "en": "I thought someone wrote an essay—it's one line? I nearly sprayed my yogurt out. That's a huge reaction for one sentence. And then what?",
+      "text": "我还以为谁写小作文呢！就一句话？我一口酸奶差点喷出来。群里反响这么大，然后呢？",
+      "en": "I thought someone wrote an essay! Just one line? I nearly spat out my yoghurt. The group chat is going wild. Then what?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
       "speaker": "aqing",
-      "text": "你们都在啊。上周中介带来看房的那个人，你们猜是谁？就是阿豪本人。",
-      "en": "You're both here. The person the agent brought to view the flat last week—guess who? Ahao himself.",
+      "text": "你们都在啊。上周中介带来看房的那个人，穿得规规矩矩，跟去求职面试似的，你们猜是谁？就是阿豪本人。",
+      "en": "You're both here. The person the agent brought to view the flat last week—dressed all proper, like he was at a job interview. Guess who? Ahao himself.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -138,8 +138,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "省心？你这就叫客气过头了。敢情你以前把他当偶像供着呢？我这暴脾气都替你愤怒，他活该，那些酸奶都记你账上。",
-      "en": "Saves you worry? You're being polite to a fault. Don't tell me you used to worship the guy like an idol? Even I'm furious on your behalf—serves him right, and those yogurts were on your tab.",
+      "text": "省心？你这就叫客气过头了。敢情你以前把他当偶像供着呢？我听着都替你生气，他活该，那些酸奶都记你账上。",
+      "en": "Less hassle? You are way too polite. Did you treat him like an idol before? It makes me angry just hearing it. He deserves it, and all that yoghurt went on your tab.",
       "tone": "teasing",
       "pauseAfterMs": 500,
       "targets": [
@@ -189,8 +189,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "真是哭笑不得。他答应过的，全变成了空头支票，一句没兑现。",
-      "en": "I don't know whether to laugh or cry. Every promise he made turned out to be an empty check—not a single one kept.",
+      "text": "真是哭笑不得。我以前还真把他当王子呢，结果他答应过的，全变成了空头支票，一句没兑现。",
+      "en": "I don't know whether to laugh or cry. I actually thought he was my prince—turns out every promise he made was an empty check, not a single one kept.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -240,8 +240,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "……行，这顿面算我白煮。那你们说，咱们仨接下来到底搬还是不搬？",
-      "en": "...Fine, those noodles I cooked for nothing. So tell me—do we three move out next, or stay?",
+      "text": "……行，这顿面算我白煮。那你们说，咱们仨接下来到底搬还是不搬？这事儿得好好探讨探讨。",
+      "en": "...Fine, those noodles I cooked for nothing. So tell me—do we three move out next, or stay? This deserves a proper discussion.",
       "tone": "invite",
       "pauseAfterMs": 300
     }
@@ -354,7 +354,9 @@
       "反响",
       "刚好",
       "名义",
-      "愤怒"
+      "求职",
+      "王子",
+      "探讨"
     ],
     "grammar": [
       "g6-dong-a-xi-a",
@@ -362,20 +364,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.937394247038917,
-    "challengeShare": 0.12521150592216582,
+    "knownCoverage": 0.935064935064935,
+    "challengeShare": 0.12987012987012986,
     "coverageByLevel": {
-      "1": 0.5905245346869712,
-      "2": 0.7309644670050761,
-      "3": 0.8155668358714044,
-      "4": 0.8494077834179357,
-      "5": 0.8900169204737732,
-      "6": 0.937394247038917,
-      "7": 0.9729272419627749
+      "1": 0.5811688311688312,
+      "2": 0.7256493506493507,
+      "3": 0.8116883116883117,
+      "4": 0.8474025974025974,
+      "5": 0.8847402597402597,
+      "6": 0.935064935064935,
+      "7": 0.9707792207792207
     },
     "aboveLevel": [
       "担当",
       "哎",
+      "规矩",
       "怪不得",
       "斩",
       "算计",
@@ -393,6 +396,6 @@
       "塌",
       "唉"
     ],
-    "gradedAt": "2026-12-11T13:10:08.805Z"
+    "gradedAt": "2026-12-11T13:51:53.735Z"
   }
 }

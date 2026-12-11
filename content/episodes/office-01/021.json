@@ -38,6 +38,13 @@
     },
     {
       "speaker": "ajie",
+      "text": "行吧，微波炉还热着我午饭呢，你说。",
+      "en": "Fine. My lunch is still in the microwave. Out with it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "行吧，你脸都白了，说吧。",
       "en": "Fine. Your face is white. Out with it.",
       "tone": "deadpan",
@@ -69,8 +76,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "这三个名字，对应的都是2019年那个经费被砍掉的老项目组。",
-      "en": "These three names all correspond to that old 2019 project team whose funding got cut.",
+      "text": "这三个名字，对应的都是2019年那个经费被砍掉的老项目组，跟现在的业务早就脱离了。",
+      "en": "These three names all correspond to that old 2019 project team whose funding got cut — it broke away from the current business ages ago.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -78,6 +85,13 @@
       "speaker": "xiaolin",
       "text": "配套的预算不是也砍了吗？这名单到底想干嘛？",
       "en": "Didn't they cut the whole supporting budget too? What is this list even for?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶，该不会公司真要被外资收购了吧？我前两天好像听人嘀咕过。",
+      "en": "Wait — could the company actually be getting bought by foreign investors? I think I heard someone whispering about it the other day.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -157,8 +171,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "那小美呢？小美天天陪Kevin加班……该不会有什么桃花关系吧？",
-      "en": "What about Xiaomei? She's always working late with Kevin... don't tell me there's something romantic going on?",
+      "text": "那小美呢？小美天天陪Kevin加班，真把自己当公主了……该不会有什么桃花关系吧？",
+      "en": "What about Xiaomei? Working late with Kevin every day like she's some princess... don't tell me there's something romantic going on?",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -171,8 +185,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "开玩笑吧你？小美的方案你自己看过，那叫能干。",
-      "en": "Are you kidding me? You've seen Xiaomei's proposals yourself. That's real talent.",
+      "text": "开玩笑吧你？人家一路走来也没多平坦。小美的方案你自己看过，那叫能干。",
+      "en": "Are you kidding me? Her path hasn't exactly been smooth. You've seen Xiaomei's proposals yourself. That's real talent.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -216,15 +230,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "那咱就干等着呗。行吧。",
-      "en": "So we just sit around waiting. Fine.",
+      "text": "那咱就干等着呗。总得问出个切实的说法吧。行吧。",
+      "en": "So we just sit around waiting? We've got to get a straight answer out of someone. Fine.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaolin",
-      "text": "等什么等——丽丽群发公告了！三点全员大会，王总亲自到场！",
-      "en": "Wait for what — Lili just sent an all-staff announcement! 3pm, the boss himself is coming!",
+      "text": "等什么等——丽丽群发公告了！三点全员大会，让大家依次签到进场，王总亲自到场！",
+      "en": "Wait for what — Lili just sent an all-staff announcement! 3pm, everyone checks in and files in one by one, and the boss himself is coming!",
       "tone": "excited",
       "pauseAfterMs": 500
     },
@@ -237,8 +251,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "完了完了……你们说，下午谁要完？",
-      "en": "Oh no... who do you think is done for this afternoon?",
+      "text": "完了完了……你们说，下午谁要完？我怎么觉得场面会很悲惨。",
+      "en": "Oh no... who do you think is done for this afternoon? I have a feeling it is going to be grim.",
       "tone": "hook",
       "pauseAfterMs": 400
     },
@@ -375,36 +389,51 @@
       "所在",
       "经费",
       "对立",
-      "配套"
+      "配套",
+      "脱离",
+      "依次",
+      "悲惨",
+      "平坦",
+      "微波炉",
+      "外资",
+      "切实",
+      "公主"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9283582089552239,
-    "challengeShare": 0.07761194029850746,
+    "knownCoverage": 0.9172749391727494,
+    "challengeShare": 0.08759124087591241,
     "coverageByLevel": {
-      "1": 0.6537313432835821,
-      "2": 0.7701492537313432,
-      "3": 0.8328358208955224,
-      "4": 0.8686567164179104,
-      "5": 0.9283582089552239,
-      "6": 0.9373134328358209,
-      "7": 0.9701492537313433
+      "1": 0.6423357664233577,
+      "2": 0.7591240875912408,
+      "3": 0.8175182481751825,
+      "4": 0.8491484184914841,
+      "5": 0.9172749391727494,
+      "6": 0.9391727493917275,
+      "7": 0.9683698296836983
     },
     "aboveLevel": [
+      "微波炉",
       "捡",
       "砍",
       "预算",
       "嘛",
+      "外资",
       "裁员",
       "团队",
+      "公主",
       "走后门",
       "糟蹋",
       "瞎",
       "要不",
       "趁",
-      "门槛"
+      "门槛",
+      "切实",
+      "依次",
+      "进场",
+      "悲惨"
     ],
-    "gradedAt": "2026-12-10T15:38:04.989Z"
+    "gradedAt": "2026-12-11T14:04:17.272Z"
   }
 }

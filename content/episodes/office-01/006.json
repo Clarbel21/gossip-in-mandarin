@@ -38,8 +38,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "手里还拎着人家的工牌袋。而且那是昨天傍晚，可他今天请的是看牙的假啊！",
-      "en": "And he was carrying their employee badge bag — yesterday evening, no less! But his leave today was for a dentist appointment!",
+      "text": "手里还拎着人家的工牌袋。可他今天请的是看牙的假啊！",
+      "en": "And he was carrying their employee badge bag. But his leave today was for a dentist appointment!",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "不是，你听我说完。对方拍了照片，我有电子版！咱放大看看。",
-      "en": "No no, hear me out. Someone took a photo, I've got the digital version! Let's zoom in.",
+      "text": "不是，你听我说完。对方拍了照片，我有电子版！咱一道放大看看。",
+      "en": "No no, hear me out. Someone took a photo, I've got the digital version! Let's zoom in together.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -66,13 +66,6 @@
       "en": "This photo's as blurry as if it were pixelated—you can't even see the face. How can you say it's him?",
       "tone": "teasing",
       "pauseAfterMs": 400
-    },
-    {
-      "speaker": "xiaolin",
-      "text": "诶诶，那我也算全天候监测阿杰了吧，比打卡机还敬业。",
-      "en": "Hey, that makes me A-Jie's round-the-clock monitor — more dedicated than the attendance system.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -97,8 +90,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "智齿发炎。",
-      "en": "Wisdom tooth infection.",
+      "text": "智齿发炎，说是细菌感染。",
+      "en": "Wisdom tooth infection. They said it's a bacterial infection.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -157,8 +150,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "纸包不住火。人在裁员传闻的节骨眼上留条后路，不丢人。",
-      "en": "Paper can't wrap fire. When layoff rumors are flying, keeping a backup plan is nothing to be ashamed of.",
+      "text": "纸包不住火。公司将要裁员的传闻满天飞，人在这个节骨眼上留条后路，不丢人。",
+      "en": "Paper can't wrap fire. With rumors flying that the company's about to do layoffs, keeping a backup plan at a moment like this is nothing to be ashamed of.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -169,6 +162,13 @@
       "speaker": "xiaolin",
       "text": "那倒是，可公司对我们也不算差吧，长远看……",
       "en": "True, but the company hasn't treated us badly, has it? Long-term...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "市场占有率一年比一年难看，公司对咱们不算差，可公司对自己心里也没底。",
+      "en": "The company's market share looks worse every year. They haven't treated us badly, true — but they're not so sure about themselves either.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -372,9 +372,11 @@
       "调动",
       "诊断",
       "灰色",
-      "监测",
       "象棋",
-      "傍晚"
+      "将要",
+      "占有",
+      "一道",
+      "细菌"
     ],
     "grammar": [
       "g6-na-dao-shi",
@@ -382,23 +384,23 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9290953545232273,
-    "challengeShare": 0.10268948655256724,
+    "knownCoverage": 0.9357142857142857,
+    "challengeShare": 0.09523809523809523,
     "coverageByLevel": {
-      "1": 0.60880195599022,
-      "2": 0.7432762836185819,
-      "3": 0.8019559902200489,
-      "4": 0.843520782396088,
-      "5": 0.8973105134474327,
-      "6": 0.9290953545232273,
-      "7": 0.9706601466992665
+      "1": 0.6023809523809524,
+      "2": 0.7428571428571429,
+      "3": 0.8023809523809524,
+      "4": 0.8452380952380952,
+      "5": 0.9047619047619048,
+      "6": 0.9357142857142857,
+      "7": 0.9809523809523809
     },
     "aboveLevel": [
       "拎",
       "咽",
       "糊",
-      "敬业",
       "发型",
+      "感染",
       "消",
       "直达",
       "说到底",
@@ -406,11 +408,12 @@
       "传闻",
       "丢人",
       "不算",
+      "率",
       "哎",
       "拦",
       "年终",
       "哦"
     ],
-    "gradedAt": "2026-12-11T13:19:37.182Z"
+    "gradedAt": "2026-12-11T14:01:37.737Z"
   }
 }

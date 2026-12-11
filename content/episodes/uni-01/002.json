@@ -55,15 +55,15 @@
     },
     {
       "speaker": "akai",
-      "text": "就是说，我猜那女生八成……不是，我猜人家就挨着302住，路过随手写的。",
-      "en": "I mean, I bet the girl... no wait, I bet she lives right next to 302 and just wrote it in passing.",
+      "text": "就是说，那女生八成就挨着302住，路过随手写的。",
+      "en": "I mean, that girl probably just lives next to 302 and wrote it on her way past.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
-      "text": "打住，打住。你连照片都没看清，就开始脑补了？听得我都不禁想笑。",
-      "en": "Stop, stop. You haven't even seen a picture and you're already imagining the whole thing. I can't help laughing just listening to you.",
+      "text": "打住，打住。你连照片都没看清，就开始脑补了？",
+      "en": "Stop, stop. You haven't even seen a picture and you're already imagining the whole thing.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -72,8 +72,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "反正我觉得八成是我。这学期我头发都梳得特别精神。",
-      "en": "Anyway, I'd say it's most likely me. I've been styling my hair really nicely this semester.",
+      "text": "反正我觉得八成是我。这学期我一直在打造自己的形象，头发都梳得特别精神。",
+      "en": "Anyway, I'd say it's most likely me. I've been working on my image this semester—I've been styling my hair really nicely.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -107,8 +107,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "说不定他真有事。他这学期好像在准备什么考试。",
-      "en": "Maybe he really is busy. It seems like he's preparing for some exam this semester.",
+      "text": "而且我听说他上周末还去机场托运行李，回家待了两天，哪像有事的样子？",
+      "en": "Plus I heard he went to the airport last weekend to check in some luggage and went home for two days. Does that look like someone who's busy?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "说不定他真有事。他这学期好像在准备西班牙语的考试。",
+      "en": "Maybe he really is busy. It seems like he's preparing for a Spanish exam this semester.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -164,6 +171,13 @@
       "en": "Um... so, what's for dinner at the cafeteria today?",
       "tone": "deadpan",
       "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laowang",
+      "text": "诶先别管食堂！我跟你们说，有人看见阿凯去外语协会了，还戴着眼镜！",
+      "en": "Hey, forget the cafeteria! I heard someone saw Akai at the foreign languages society—wearing glasses!",
+      "tone": "twist",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -315,16 +329,16 @@
   },
   "createdAt": "2026-12-01T03:38:04.528Z",
   "grading": {
-    "knownCoverage": 0.930635838150289,
-    "challengeShare": 0.06936416184971098,
+    "knownCoverage": 0.9234828496042217,
+    "challengeShare": 0.07651715039577836,
     "coverageByLevel": {
-      "1": 0.6271676300578035,
-      "2": 0.7803468208092486,
-      "3": 0.8352601156069365,
-      "4": 0.8872832369942196,
-      "5": 0.930635838150289,
-      "6": 0.9508670520231214,
-      "7": 0.9826589595375722
+      "1": 0.6174142480211082,
+      "2": 0.7757255936675461,
+      "3": 0.8337730870712401,
+      "4": 0.8865435356200527,
+      "5": 0.9234828496042217,
+      "6": 0.9525065963060686,
+      "7": 0.9815303430079155
     },
     "aboveLevel": [
       "表白",
@@ -333,18 +347,21 @@
       "挨着",
       "路过",
       "清",
-      "不禁",
+      "打造",
       "梳",
       "冤枉",
+      "托运",
       "有事",
+      "西班牙语",
       "贴切",
       "勉强",
       "催",
+      "协会",
       "惦记",
       "全程",
       "啦"
     ],
-    "gradedAt": "2026-12-11T13:13:54.325Z"
+    "gradedAt": "2026-12-11T13:55:45.318Z"
   },
   "focus": {
     "words": [
@@ -353,7 +370,10 @@
       "处分",
       "抢救",
       "挨着",
-      "不禁"
+      "协会",
+      "西班牙语",
+      "打造",
+      "托运"
     ],
     "grammar": []
   }

@@ -45,8 +45,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "完了，全是吃瓜帖。评论区都快被点燃了，吃瓜群众众多，一秒钟冒出两百条。",
-      "en": "It's over, it's all gossip posts. The comment section is on fire—there are tons of onlookers, two hundred new comments a second.",
+      "text": "完了，全是吃瓜帖。评论区成分也太复杂了，都快被点燃了，一秒钟冒出两百条。",
+      "en": "It's over, it's all gossip posts. The comment section is a total mix of people, and it's on fire—two hundred new comments a second.",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -101,15 +101,15 @@
     },
     {
       "speaker": "akai",
-      "text": "我这不是夸他嘛，说真的，他那个表情挺有意思的，特别真诚，紧张成那样还能叫出兔子，真神奇。",
-      "en": "I was complimenting him! Honestly, his expression was entertaining—very sincere. Getting so nervous he blurted out 'bunny'? Truly magical.",
+      "text": "行行行，不逗伤员了。说真的，他那个表情挺有意思的，特别真诚，紧张成那样还能叫出兔子，真神奇。",
+      "en": "Fine, fine, I'll stop teasing the wounded. Honestly, his expression was entertaining—very sincere. Getting so nervous he blurted out 'bunny'? Truly magical.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
     {
       "speaker": "laowang",
-      "text": "谢了啊，夸人能不能别拐着弯损我，这种夸法我不原谅啊。",
-      "en": "Thanks a lot. Can you compliment me without taking a roundabout jab at me? I don't forgive that kind of compliment.",
+      "text": "谢了啊，夸人能不能别拐着弯损我。",
+      "en": "Thanks a lot. Can you compliment me without taking a roundabout jab at me?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -125,8 +125,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，你这是给他挖坑。全校都看着呢，第二天凑上去，人家想装看不见都不行，还得遭到围观。",
-      "en": "Be reasonable—you're digging him a hole. The whole school is watching; if he shows up again the next day, she can't even pretend not to see him, and he'll get gawked at by everyone.",
+      "text": "讲道理啊，你这是给他挖坑。你肚子里就这点墨水？全校都看着呢，第二天凑上去，人家想装看不见都不行，还得被全校围观。",
+      "en": "Come on, you're setting him up. Is that the best idea you've got? The whole school is watching. If he goes up to her the next day, she can't even pretend not to see him, and everyone will gawk.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -172,8 +172,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "这就是说，先把话聊起来，后面才有机会解释清楚。",
-      "en": "In other words, get the conversation going first—only then is there a chance to explain things properly.",
+      "text": "不管怎么说，先把话聊起来，后面才有机会解释清楚。",
+      "en": "Anyway, get the conversation going first—only then is there a chance to explain things properly.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -224,8 +224,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "今天外面晴朗得吓人，宿舍里却安静得连呼吸都听得见。",
-      "en": "It's terrifyingly sunny outside today, yet the dorm is so quiet you can hear us breathing.",
+      "text": "今天外面蓝天白云的，晴朗得吓人，宿舍里却安静得连呼吸都听得见。",
+      "en": "It's blue skies outside today, terrifyingly sunny, yet the dorm is so quiet you can hear us breathing.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -385,12 +385,13 @@
       "杀毒",
       "无疑",
       "能量",
-      "众多",
       "补考",
       "隐藏",
-      "这就是说",
-      "遭到",
-      "原谅"
+      "原谅",
+      "墨水",
+      "伤员",
+      "蓝天",
+      "成分"
     ],
     "grammar": [
       "g5-time-adverbs",
@@ -398,16 +399,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9001692047377327,
-    "challengeShare": 0.10321489001692047,
+    "knownCoverage": 0.9018302828618968,
+    "challengeShare": 0.10149750415973377,
     "coverageByLevel": {
-      "1": 0.5702199661590525,
-      "2": 0.7241962774957699,
-      "3": 0.7986463620981388,
-      "4": 0.8409475465313029,
-      "5": 0.9001692047377327,
-      "6": 0.9289340101522843,
-      "7": 0.9729272419627749
+      "1": 0.5757071547420965,
+      "2": 0.7287853577371048,
+      "3": 0.8036605657237936,
+      "4": 0.8469217970049917,
+      "5": 0.9018302828618968,
+      "6": 0.930116472545757,
+      "7": 0.9717138103161398
     },
     "aboveLevel": [
       "别看",
@@ -416,37 +417,39 @@
       "出丑",
       "表白",
       "炸",
+      "成分",
       "不知",
-      "夸",
-      "嘛",
+      "逗",
+      "伤员",
       "说真的",
+      "夸",
       "拐",
       "损",
-      "原谅",
       "啦",
       "当面",
       "挖",
       "坑",
+      "墨水",
       "凑",
       "不见",
-      "遭到",
       "再说",
       "砸",
       "补考",
       "尴尬",
       "气氛",
       "缓",
-      "这就是说",
       "聊",
       "隐藏",
       "瞬间",
       "盼",
+      "原谅",
       "熬",
       "盯",
+      "蓝天",
       "吓人",
       "一行",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T13:17:12.468Z"
+    "gradedAt": "2026-12-11T13:59:01.614Z"
   }
 }

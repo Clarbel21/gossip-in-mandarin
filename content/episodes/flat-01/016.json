@@ -79,8 +79,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我就随口一说哈，她越是热情，我心越慌，这种人的定位就是来办事的，一般心眼儿多。",
-      "en": "Just saying, but the warmer she is, the more my heart sinks — she came with an agenda, people like that usually have a lot of tricks up their sleeve.",
+      "text": "我就随口一说哈，她越是热情，我心越慌，这种人一般心眼儿多。",
+      "en": "Just saying, but the warmer she is, the more my heart sinks — people like that usually have a lot of tricks up their sleeve.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -96,8 +96,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "好客？她定位清楚得很，就是冲猫来的。她拉着阿晴聊了二十分钟钢琴，又聊她爸当年在刘阿姨小区修建的事，愣是没提猫一个字。",
-      "en": "A warm person? Her target was clear from the start — the cat. She spent twenty minutes with Aqing talking piano, then her dad helping build things in Liu Ayi's complex — never once mentioned the cat.",
+      "text": "好客？她目的清楚得很，就是冲猫来的。她拉着阿晴聊了二十分钟钢琴，又聊她爸当年在刘阿姨小区修建的事，愣是没提猫一个字。",
+      "en": "Hospitable? She knows exactly what she wants: the cat. She chatted with A-Qing about piano for twenty minutes, then about her dad building things in Auntie Liu's compound, and never once mentioned the cat.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -213,8 +213,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "最后她撂下一句就走了：周一之前没答复，猫的事只能报警了。",
-      "en": "At the end she dropped one line and left: no answer by Monday, and the cat matter goes to the police.",
+      "text": "最后她撂下一句就走了：截止到周一之前没答复，猫的事只能报警了。",
+      "en": "At the end she dropped one line and left: no answer by the Monday deadline, and the cat matter goes to the police.",
       "tone": "twist",
       "pauseAfterMs": 500
     },
@@ -360,8 +360,8 @@
       "只不过",
       "主观",
       "用得着",
-      "定位",
-      "极端"
+      "极端",
+      "截止"
     ],
     "grammar": [
       "g5-shenglue",
@@ -369,16 +369,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9076620825147348,
-    "challengeShare": 0.09823182711198428,
+    "knownCoverage": 0.9089108910891089,
+    "challengeShare": 0.09702970297029703,
     "coverageByLevel": {
-      "1": 0.5756385068762279,
-      "2": 0.7426326129666012,
-      "3": 0.8055009823182712,
-      "4": 0.8447937131630648,
-      "5": 0.9076620825147348,
-      "6": 0.9410609037328095,
-      "7": 0.9842829076620825
+      "1": 0.5762376237623762,
+      "2": 0.7465346534653465,
+      "3": 0.807920792079208,
+      "4": 0.8455445544554455,
+      "5": 0.9089108910891089,
+      "6": 0.9405940594059405,
+      "7": 0.9841584158415841
     },
     "aboveLevel": [
       "梳",
@@ -387,7 +387,6 @@
       "要不",
       "夸",
       "塞",
-      "定位",
       "好客",
       "聊",
       "小区",
@@ -412,8 +411,9 @@
       "低头",
       "光彩",
       "算了",
-      "开口"
+      "开口",
+      "截止"
     ],
-    "gradedAt": "2026-12-11T13:11:45.824Z"
+    "gradedAt": "2026-12-11T13:53:25.176Z"
   }
 }

@@ -59,15 +59,15 @@
     },
     {
       "speaker": "aqing",
-      "text": "她一直在夸这房子户型一流，还说他们全家正琢磨着在深圳买楼房呢。",
-      "en": "She keeps praising this apartment's top-notch layout, saying their whole family is thinking about buying a building unit in Shenzhen.",
+      "text": "她一直在夸这房子户型一流、装修精美，还说他们全家正琢磨着在深圳买房呢。",
+      "en": "She keeps praising this apartment's top-notch layout and beautiful finishing, saying their whole family is thinking about buying a place in Shenzhen.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
-      "text": "我说真的，她连客厅的宽度都拿手量了一遍，估摸着算多少平方米，跟验收似的。",
-      "en": "I'm telling you, she even measured the living room's width with her hands, estimating the square meters, like she was inspecting it.",
+      "text": "我说真的，她连客厅的宽度都拿手量了一遍，估摸着算多少平方米，量得可扎实了，跟验收似的。",
+      "en": "I'm telling you, she even measured the living room's width with her hands, estimating the square meters—thorough as anything, like she was inspecting it.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "等等……阿豪一周来五天，水电费一次没交过……他哪儿是谈恋爱，他是来踩点的！",
-      "en": "Wait... A-Hao comes five days a week, never pays utilities... he's not dating me—he's casing the place!",
+      "text": "等等……阿豪一周来五天，水电费一次没交过……他哪儿是谈恋爱，他是来把房子内外都踩点的！",
+      "en": "Wait... A-Hao comes five days a week, never pays utilities... he's not dating me—he's casing the whole place, inside and out!",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -117,8 +117,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我还盼望他主动交一回水电费呢？做梦去吧！",
-      "en": "You think I'm hoping he'll volunteer to pay utilities one day? Dream on!",
+      "text": "盼望他主动交一回水电费？做梦去吧！",
+      "en": "Hoping he will pay the utilities on his own for once? Dream on!",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -381,7 +381,9 @@
       "入学",
       "盼望",
       "平方米",
-      "楼房"
+      "扎实",
+      "精美",
+      "内外"
     ],
     "grammar": [
       "g5-fuzhi",
@@ -389,16 +391,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8866799204771372,
-    "challengeShare": 0.11928429423459244,
+    "knownCoverage": 0.8825831702544031,
+    "challengeShare": 0.1232876712328767,
     "coverageByLevel": {
-      "1": 0.5924453280318092,
-      "2": 0.7236580516898609,
-      "3": 0.7912524850894632,
-      "4": 0.8330019880715706,
-      "5": 0.8866799204771372,
-      "6": 0.904572564612326,
-      "7": 0.9562624254473161
+      "1": 0.5831702544031311,
+      "2": 0.7142857142857143,
+      "3": 0.7827788649706457,
+      "4": 0.8277886497064579,
+      "5": 0.8825831702544031,
+      "6": 0.9041095890410958,
+      "7": 0.9549902152641878
     },
     "aboveLevel": [
       "打喷嚏",
@@ -407,15 +409,17 @@
       "难怪",
       "直奔",
       "夸",
+      "精美",
       "琢磨",
-      "楼房",
       "说真的",
       "拿手",
       "平方米",
+      "扎实",
       "验收",
       "一个劲儿",
       "入学",
       "嘛",
+      "内外",
       "踩",
       "盼望",
       "心安理得",
@@ -432,6 +436,6 @@
       "撕",
       "质问"
     ],
-    "gradedAt": "2026-12-11T13:12:02.027Z"
+    "gradedAt": "2026-12-11T13:53:52.401Z"
   }
 }

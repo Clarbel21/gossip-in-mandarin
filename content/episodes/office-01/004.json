@@ -52,8 +52,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "还挺文艺。下一步是不是得配篝火和吉他，再请几只猴子来表演？",
-      "en": "How artsy. What's next—a bonfire, a guitar, and maybe a trained monkey act?",
+      "text": "还挺文艺。下一步是不是得配篝火和吉他，再请几只猴子来表演？包你难忘。",
+      "en": "How artsy. What's next—a bonfire, a guitar, and maybe a trained monkey act? Guaranteed unforgettable.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -114,15 +114,15 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "你们俩，小点声。听姐一句，总体上Kevin也不是针对谁，他刚来，总得搞点动静出来。",
-      "en": "You two, keep it down. Listen to me—overall, Kevin isn't targeting anyone. He just arrived, he needs to make some noise.",
+      "text": "你们俩，小点声。听姐一句，总体上Kevin也不是针对谁，他刚来，总得率领大家搞点动静出来。",
+      "en": "You two, keep it down. Listen to me—overall, Kevin isn't targeting anyone. He just arrived, he needs to lead everyone into making some noise.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
     {
       "speaker": "zhoujie",
-      "text": "去就去呗，那地方我熟悉，就当山里空气好，放松放松。",
-      "en": "Just go. I know that place well—consider it fresh mountain air, a little break.",
+      "text": "去就去呗，那地方我熟悉，外观还挺像样的，就当山里空气好，放松放松。",
+      "en": "Just go. I know that place well—it looks decent enough. Consider it fresh mountain air, a little break.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -162,8 +162,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "说那地方雨水一多就淹，床单都是潮的。想不到吧？",
-      "en": "They say the place floods whenever it rains a lot, and the sheets are damp.",
+      "text": "说那地方雨水一多就淹，床单都是潮的，搞不好院子里还有污水。想不到吧？",
+      "en": "They say the place floods whenever it rains a lot, the sheets are damp—there might even be sewage pooling in the yard. Didn't see that coming, did you?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -186,8 +186,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "瞧把大家吓得，连感想都要统一口径。",
-      "en": "Look how scared everyone is—even the 'reflections' need an agreed script.",
+      "text": "瞧把大家吓得，连感想都要统一口径，回头是不是连圆珠笔都得统一发？",
+      "en": "Look how scared everyone is—even the 'reflections' need an agreed script. Next they'll hand out matching ballpoint pens, won't they?",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -269,8 +269,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "都别猜了，耐心等周六到来，答案自己会来。",
-      "en": "Stop guessing. Just wait patiently for Saturday to arrive, and the answer will come on its own.",
+      "text": "都别猜了，周六一到，答案自己会来。",
+      "en": "Stop guessing. When Saturday comes, the answer will arrive on its own.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -389,10 +389,14 @@
       "总体",
       "开幕式",
       "猴子",
-      "到来",
       "酒水",
       "增进",
-      "企图"
+      "企图",
+      "污水",
+      "率领",
+      "外观",
+      "难忘",
+      "圆珠笔"
     ],
     "grammar": [
       "g6-bushi-hai",
@@ -400,16 +404,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9172535211267606,
-    "challengeShare": 0.11888111888111888,
+    "knownCoverage": 0.918918918918919,
+    "challengeShare": 0.12080536912751678,
     "coverageByLevel": {
-      "1": 0.5528169014084507,
-      "2": 0.6901408450704225,
-      "3": 0.7940140845070423,
-      "4": 0.8309859154929577,
-      "5": 0.8926056338028169,
-      "6": 0.9172535211267606,
-      "7": 0.9683098591549296
+      "1": 0.5489864864864865,
+      "2": 0.6891891891891891,
+      "3": 0.7905405405405406,
+      "4": 0.8277027027027027,
+      "5": 0.8902027027027027,
+      "6": 0.918918918918919,
+      "7": 0.9695945945945946
     },
     "aboveLevel": [
       "凝聚",
@@ -417,6 +421,7 @@
       "吉他",
       "当着",
       "动静",
+      "像样",
       "当众",
       "吃亏",
       "哦",
@@ -437,6 +442,6 @@
       "迟早",
       "随大溜"
     ],
-    "gradedAt": "2026-12-11T13:19:07.056Z"
+    "gradedAt": "2026-12-11T14:00:56.963Z"
   }
 }

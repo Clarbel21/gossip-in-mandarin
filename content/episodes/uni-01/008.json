@@ -38,15 +38,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，我手机还有电，起码能照明。后勤估计得日夜抢修呢。这考试周停电也太要命了吧，暖气也停了，冻死了。",
-      "en": "Don't panic, my phone still has battery, at least we've got light. Facilities will probably be working round the clock on it. A power cut in exam week is the worst. The heating's off too; I'm freezing.",
+      "text": "先别急，我手机还有电，起码能照明。后勤估计得日夜抢修呢。这考试周停电也太要命了吧，暖气也停了，冻死了，连楼道里的清洁工都在摸黑打扫。",
+      "en": "Don't panic, my phone still has battery, at least we've got light. Facilities will probably be working round the clock on it. A power cut in exam week is the worst. The heating's off too; I'm freezing—even the janitor is cleaning in the dark.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
     {
       "speaker": "akai",
-      "text": "等会儿，谁把门关了？我刚从食堂回来，摸黑差点撞玻璃门上。",
-      "en": "Wait, who closed the door? I just got back from the canteen and nearly walked into the glass door in the dark.",
+      "text": "等会儿，谁把门关了？我刚从食堂回来，摸黑差点撞玻璃门上，这大黑天的，出行基本靠摸。",
+      "en": "Wait, who closed the door? I just got back from the canteen and nearly walked into the glass door in the dark. It's so pitch-black you basically get around by feel.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -59,15 +59,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "老王你打住，讲道理肯定是硬件问题，你别把这当作抓凶手，后勤的人正在远处检修呢，跟哪个没关系。",
-      "en": "Stop right there, Wang. Honestly, it's obviously a hardware issue—don't treat this like catching some culprit; facilities are fixing it somewhere far off. It's nobody's fault.",
+      "text": "老王你打住，讲道理肯定是硬件问题，别搞得跟抓凶手似的，后勤的人正在远处检修呢，跟哪个没关系。",
+      "en": "Lao Wang, stop. It is obviously a hardware problem, do not turn this into a manhunt. The maintenance guys are fixing it over there. It is nobody's fault.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "后勤那么多人力，怎么修个电闸还这么慢？真的假的啊。回头我跟他们协商一番，催催。",
-      "en": "Facilities has all that manpower—how is fixing a breaker taking this long? Seriously? Later I'll have a word with them and hurry them along.",
+      "text": "后勤那么多人力，怎么修个电闸还这么慢？真的假的啊，我看清洁工都比他们勤快。",
+      "en": "Facilities has all that manpower—how is fixing a breaker taking this long? Seriously, even the janitor works harder than them.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -87,8 +87,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "诶对了，表白墙上那条",
-      "en": "Oh right, that post on the confession wall",
+      "text": "诶对了，表白墙上那条……不对啊，怎么刷新不出来了，该不会是被和谐了吧？",
+      "en": "Oh right, that post on the confession wall... wait, why won't it load? Don't tell me it got censored.",
       "tone": "curious",
       "pauseAfterMs": 500
     },
@@ -115,8 +115,8 @@
     },
     {
       "speaker": "akai",
-      "text": "那啥，诶你们说今天食堂吃啥？我刚才那个窗口的鸡排真不错。",
-      "en": "Uh, hey, what did you guys eat today? That chicken cutlet at the dining hall was really good.",
+      "text": "那啥，诶你们说今天食堂吃啥？我刚才那个窗口的鸡排真不错，花生米也炸得香。",
+      "en": "Uh, hey, what did you guys eat today? That chicken cutlet at the dining hall was really good—the fried peanuts too.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -367,10 +367,11 @@
       "起码",
       "传递",
       "当代",
-      "一番",
-      "协商",
-      "当作",
-      "日夜"
+      "日夜",
+      "花生",
+      "和谐",
+      "出行",
+      "清洁工"
     ],
     "grammar": [
       "g5-bude-liao",
@@ -378,16 +379,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9023861171366594,
-    "challengeShare": 0.09761388286334056,
+    "knownCoverage": 0.9041916167664671,
+    "challengeShare": 0.09580838323353294,
     "coverageByLevel": {
-      "1": 0.5770065075921909,
-      "2": 0.7136659436008677,
-      "3": 0.7917570498915402,
-      "4": 0.8373101952277657,
-      "5": 0.9023861171366594,
-      "6": 0.928416485900217,
-      "7": 0.9739696312364425
+      "1": 0.5728542914171657,
+      "2": 0.716566866267465,
+      "3": 0.7944111776447106,
+      "4": 0.844311377245509,
+      "5": 0.9041916167664671,
+      "6": 0.9341317365269461,
+      "7": 0.9760479041916168
     },
     "aboveLevel": [
       "停电",
@@ -396,16 +397,18 @@
       "后勤",
       "日夜",
       "要命",
-      "当作",
+      "清洁工",
+      "出行",
       "凶手",
       "闸",
-      "协商",
-      "一番",
-      "催",
+      "勤快",
       "瘫痪",
       "啦",
       "表白",
+      "刷新",
+      "和谐",
       "窗口",
+      "花生",
       "不见",
       "唉",
       "帖子",
@@ -417,6 +420,6 @@
       "掏",
       "哎"
     ],
-    "gradedAt": "2026-12-11T13:14:59.220Z"
+    "gradedAt": "2026-12-11T13:56:56.310Z"
   }
 }

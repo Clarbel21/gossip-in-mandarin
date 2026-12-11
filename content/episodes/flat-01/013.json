@@ -69,8 +69,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "咦，张叔还挺客气的，屋里又干净又明亮，墙上还摆着些工艺品，还让我们进屋坐……",
-      "en": "Huh, Uncle Zhang was pretty polite. His place was clean and bright, with some handicrafts on display, and he even invited us in to sit...",
+      "text": "咦，张叔还挺客气的，屋里又干净又明亮，墙上还挂着些工艺品，还让我们进屋坐……",
+      "en": "Huh, Uncle Zhang was pretty polite. His place was clean and bright, with some handicrafts on the wall, and he even invited us in...",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -117,15 +117,15 @@
     },
     {
       "speaker": "aqing",
-      "text": "那林姐说要透底……透的是什么底呀？房子，是不是要卖了？",
-      "en": "Then what was Lin Jie supposed to fill us in on...? The house — is it going to be sold?",
+      "text": "那林姐说要透底……透的是什么底呀？房子，是不是要卖了？这还真很难说。",
+      "en": "Then what was Lin Jie supposed to fill us in on...? The flat — is it going to be sold? Honestly, hard to say.",
       "tone": "curious",
       "pauseAfterMs": 500
     },
     {
       "speaker": "xiaozhou",
-      "text": "张叔没正面回答，一问到房子他就仿佛没听见一样，转换话题……我看着都替他难受。",
-      "en": "He never answered directly — whenever the house came up, it was as if he couldn't hear it, and he'd switch topics... I felt awkward just watching.",
+      "text": "张叔没正面回答，一问到房子他就不言语了，跟没听见似的，赶紧转换话题……我看着都替他难受。",
+      "en": "Uncle Zhang dodged it. The moment we mentioned the flat he just went quiet, acted like he didn't hear, and changed the subject... I felt bad for him.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -145,8 +145,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "没办法就让我们蒙在鼓里？谁信啊！再说，刘阿姨允许了吗？",
-      "en": "No choice, so we get kept in the dark? Who'd believe that! Besides, did Auntie Liu even agree to it?",
+      "text": "没办法就让我们蒙在鼓里？谁信啊！",
+      "en": "No choice, so we get kept in the dark? Who'd believe that!",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -363,10 +363,10 @@
       "落实",
       "明亮",
       "工艺品",
-      "允许",
       "觉悟",
-      "仿佛",
-      "赶不上"
+      "赶不上",
+      "言语",
+      "很难说"
     ],
     "grammar": [
       "g5-suizhe",
@@ -374,16 +374,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8980769230769231,
-    "challengeShare": 0.10192307692307692,
+    "knownCoverage": 0.9026717557251909,
+    "challengeShare": 0.09732824427480916,
     "coverageByLevel": {
-      "1": 0.5788461538461539,
-      "2": 0.7365384615384616,
-      "3": 0.8038461538461539,
-      "4": 0.85,
-      "5": 0.8980769230769231,
-      "6": 0.9230769230769231,
-      "7": 0.9557692307692308
+      "1": 0.5801526717557252,
+      "2": 0.7366412213740458,
+      "3": 0.8072519083969466,
+      "4": 0.8530534351145038,
+      "5": 0.9026717557251909,
+      "6": 0.9236641221374046,
+      "7": 0.9561068702290076
     },
     "aboveLevel": [
       "磨",
@@ -393,15 +393,13 @@
       "惯",
       "藏",
       "趴",
+      "很难说",
       "正面",
-      "仿佛",
       "瞒",
       "口气",
       "房价",
       "赶不上",
       "蒙",
-      "再说",
-      "允许",
       "乖",
       "好家伙",
       "嘛",
@@ -413,6 +411,6 @@
       "心事",
       "审"
     ],
-    "gradedAt": "2026-12-11T13:11:08.753Z"
+    "gradedAt": "2026-12-11T13:52:51.487Z"
   }
 }

@@ -82,8 +82,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧……阿豪，你就说嘛，我们又不是要审你，就当咨询嘛。",
-      "en": "I think... Ahao, just tell us, we're not interrogating you—think of it as a friendly consultation.",
+      "text": "我觉得吧……阿豪，你就说嘛，我们又不是要审你。",
+      "en": "I think... Ahao, just tell us, we're not interrogating you.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "别逗了，林姐都透底了。你们俩没声没响地折腾一晚上，当我瞎？",
-      "en": "Oh come on, Sister Lin already spilled it. You two schemed all night without a sound—you think I'm blind?",
+      "text": "别逗了，林姐都透底了。这种案例我见多了，你们俩没声没响地折腾一晚上，当我瞎？",
+      "en": "Oh come on, Sister Lin already spilled it. I've seen this playbook plenty of times—you two schemed all night without a sound, you think I'm blind?",
       "tone": "annoyed",
       "pauseAfterMs": 500,
       "targets": [
@@ -133,15 +133,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "他刚才小声说了……不是为猫。那是为了什么啊？该不会是陷入什么麻烦了吧？",
-      "en": "He just whispered... it wasn't about the cat. Then what was it for? Could he have gotten himself into some kind of trouble?",
+      "text": "他刚才小声说了……不是为猫。那是为了什么啊？该不会是遇上什么麻烦了吧？",
+      "en": "He just said quietly... it is not about the cat. Then what is it? He is not in some kind of trouble, is he?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
     {
       "speaker": "dayu",
-      "text": "中介最近老带人看房，他是不是想让张叔走后门，低于市场价把这套房买了？",
-      "en": "The agent keeps showing the place—is he trying to use Uncle Zhang's connections to buy it below market price?",
+      "text": "中介最近老带人看这套楼房，他是不是想让张叔走后门，低于市场价把这套房买了？",
+      "en": "The agent keeps showing this building to people—is he trying to use Uncle Zhang's connections to buy it below market price?",
       "tone": "twist",
       "pauseAfterMs": 700,
       "targets": [
@@ -164,8 +164,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我真是看走眼了。水电费没交过一回的人，还想捡这便宜？",
-      "en": "I really misjudged him. A guy who's never paid a cent of utilities wants to grab this bargain?",
+      "text": "我真是看走眼了。水电费没交过一回的人，还想捡这便宜？押金都别想拿走！",
+      "en": "I really misjudged him. A guy who's never paid a cent of utilities wants to grab this bargain? He wouldn't even get his deposit back!",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -382,9 +382,10 @@
       "分成",
       "全世界",
       "关怀",
-      "咨询",
-      "陷入",
-      "赶忙"
+      "赶忙",
+      "案例",
+      "拿走",
+      "楼房"
     ],
     "grammar": [
       "g5-mei-a-mei-b",
@@ -392,16 +393,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8901734104046243,
-    "challengeShare": 0.10982658959537572,
+    "knownCoverage": 0.8922495274102079,
+    "challengeShare": 0.10775047258979206,
     "coverageByLevel": {
-      "1": 0.5722543352601156,
-      "2": 0.7302504816955684,
-      "3": 0.7880539499036608,
-      "4": 0.8265895953757225,
-      "5": 0.8901734104046243,
-      "6": 0.9267822736030829,
-      "7": 0.9595375722543352
+      "1": 0.5765595463137996,
+      "2": 0.7315689981096408,
+      "3": 0.7901701323251418,
+      "4": 0.8279773156899811,
+      "5": 0.8922495274102079,
+      "6": 0.9281663516068053,
+      "7": 0.9621928166351607
     },
     "aboveLevel": [
       "要不",
@@ -411,15 +412,17 @@
       "赶忙",
       "嘛",
       "审",
-      "咨询",
       "聊",
+      "案例",
       "折腾",
       "瞎",
-      "陷入",
+      "遇上",
+      "楼房",
       "赚",
       "房价",
       "第一手",
       "捡",
+      "拿走",
       "续",
       "有关",
       "再说",
@@ -434,6 +437,6 @@
       "白白",
       "威胁"
     ],
-    "gradedAt": "2026-12-11T13:11:19.579Z"
+    "gradedAt": "2026-12-11T13:52:59.656Z"
   }
 }
