@@ -52,8 +52,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "涨一成？！往年一分没涨过，现在说涨就涨？这对咱来说简直是灾难，这不是狮子大开口吗？",
-      "en": "Ten percent?! She never raised it a cent in all these years, and now just like that? For us that's a disaster—that's daylight robbery!",
+      "text": "涨一成？！往年一分没涨过，现在说涨就涨？这一成可远远超出咱能承受的范围。这对咱来说简直是灾难，这不是狮子大开口吗？",
+      "en": "Ten percent?! She never raised it a cent in all these years, and now just like that? That jump is way beyond anything we can handle. For us that's a disaster—that's daylight robbery!",
       "tone": "surprised",
       "pauseAfterMs": 600,
       "targets": [
@@ -72,8 +72,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我在房间都听见你嗓门了，大雨。先给你打个预防针哈，没别的意思，就是冲劲儿别太猛，跟她搞好关系才是正经。",
-      "en": "I could hear you yelling from my room, Dayu. Just a heads-up—no offense, just don't go in too hot. Getting on her good side is the smarter play.",
+      "text": "我在房间都听见你嗓门了，大雨。先给你打个预防针哈，没别的意思，就是冲劲儿别太猛，跟她搞好关系才是正经，同时也得防范着点儿，别被她套路了。",
+      "en": "I could hear you yelling from my room, Dayu. Just a heads-up—no offense, just don't go in too hot. Getting on her good side is the smarter play, but stay on guard too—don't let her play you.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -107,6 +107,13 @@
       "en": "Selling?! So the rent hike is fake, and kicking us out is the real deal? I knew it—she'd never be that nice for nothing.",
       "tone": "surprised",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "我一听这话，眼睛都气得通红！好心？她那能叫好心吗？",
+      "en": "Hearing that, my eyes went red with anger! Nice? You call that nice?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
@@ -213,8 +220,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "什么忙？帮忙搬家她倒是想得美！这算盘都打到我们头上了？",
-      "en": "What favor? Helping her move, dream on! Now she's scheming on our backs too?",
+      "text": "什么忙？帮忙搬家她倒是想得美！这算盘更是打到我们头上了？",
+      "en": "What favor? Helping her move, dream on! Now she's scheming right on our backs, no less?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -342,7 +349,11 @@
       "烤肉",
       "灾难",
       "制约",
-      "搞好"
+      "搞好",
+      "防范",
+      "远远",
+      "更是",
+      "通红"
     ],
     "grammar": [
       "g6-bu-bu",
@@ -350,16 +361,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9271402550091075,
-    "challengeShare": 0.12932604735883424,
+    "knownCoverage": 0.9271186440677966,
+    "challengeShare": 0.13389830508474576,
     "coverageByLevel": {
-      "1": 0.6029143897996357,
-      "2": 0.726775956284153,
-      "3": 0.7978142076502732,
-      "4": 0.8306010928961749,
-      "5": 0.8907103825136612,
-      "6": 0.9271402550091075,
-      "7": 0.9653916211293261
+      "1": 0.5949152542372881,
+      "2": 0.7237288135593221,
+      "3": 0.7949152542372881,
+      "4": 0.8271186440677966,
+      "5": 0.8847457627118644,
+      "6": 0.9271186440677966,
+      "7": 0.9661016949152542
     },
     "aboveLevel": [
       "抖",
@@ -369,6 +380,7 @@
       "夸",
       "采",
       "好心",
+      "叫好",
       "语气",
       "扛",
       "要不",
@@ -380,6 +392,6 @@
       "算盘",
       "缓缓"
     ],
-    "gradedAt": "2026-12-10T15:47:20.903Z"
+    "gradedAt": "2026-12-11T13:09:38.261Z"
   }
 }

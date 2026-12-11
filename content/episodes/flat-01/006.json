@@ -52,15 +52,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "他指着门口一袋猫粮说证据确凿，跟犯罪现场似的。",
-      "en": "He pointed at a bag of cat food by the door, saying the evidence was conclusive—like a crime scene.",
+      "text": "他指着门口一袋猫粮，说连楼道管道里都传出过猫叫，证据确凿，跟犯罪现场似的。",
+      "en": "He pointed at a bag of cat food by the door, saying even the hallway pipes had given off cat sounds—the evidence was conclusive, like a crime scene.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
-      "text": "这还用问？肯定是小区里跑进来的野猫，我甩锅的手法你是见识过的，当场就把锅甩出去了。",
-      "en": "Was there any doubt? Obviously a stray that wandered in—my blame-shifting technique is something you've witnessed; I shifted the blame on the spot.",
+      "text": "这还用问？肯定是小区里跑进来的野猫。再说，我甩锅的手法你见识过，这回还加了点创意，当场就把锅甩出去了。",
+      "en": "Was there any doubt? Obviously a stray that wandered in. And my blame-shifting technique is something you've witnessed—this time with a bit of added creativity; I shifted the blame on the spot.",
       "tone": "twist",
       "pauseAfterMs": 400
     },
@@ -115,8 +115,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "小周，过来，咱俩先统一口径，他说什么你跟着说，行嘛？",
-      "en": "Xiaozhou, come here—let's get our story straight first. Whatever he says, you echo it, okay?",
+      "text": "小周，过来，咱俩先统一口径，他说什么你跟着说就行，别整得跟什么仪式似的，行嘛？",
+      "en": "Xiaozhou, come here—let's get our story straight first. Whatever he says, you just echo it. No need to make a ceremony out of it, okay?",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -203,8 +203,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "……是流浪猫。它生病了，我带它去治病，好之前一直养在我房间。它平时挺活泼的，真没多大事。",
-      "en": "...It's a stray. It got sick, I took it to get treated, and kept it in my room until it recovered. It's usually quite lively—it's really not a big deal.",
+      "text": "……是流浪猫。它生病了，我带它去治病，好之前一直养在我房间。它平时挺活泼的，还特别依赖我，真没多大事。",
+      "en": "...It's a stray. It got sick, I took it to get treated, and kept it in my room until it recovered. It's usually quite lively—and really attached to me. It's really not a big deal.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -373,7 +373,11 @@
       "委托",
       "微博",
       "活泼",
-      "手法"
+      "手法",
+      "创意",
+      "依赖",
+      "管道",
+      "仪式"
     ],
     "grammar": [
       "g6-suffix",
@@ -381,16 +385,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.924865831842576,
-    "challengeShare": 0.13035714285714287,
+    "knownCoverage": 0.9285714285714286,
+    "challengeShare": 0.13412563667232597,
     "coverageByLevel": {
-      "1": 0.5581395348837209,
-      "2": 0.7191413237924866,
-      "3": 0.7906976744186046,
-      "4": 0.8211091234347049,
-      "5": 0.8783542039355993,
-      "6": 0.924865831842576,
-      "7": 0.9677996422182469
+      "1": 0.5561224489795918,
+      "2": 0.7159863945578231,
+      "3": 0.7891156462585034,
+      "4": 0.8197278911564626,
+      "5": 0.8741496598639455,
+      "6": 0.9285714285714286,
+      "7": 0.9693877551020408
     },
     "aboveLevel": [
       "开口",
@@ -413,6 +417,6 @@
       "爪子",
       "缝"
     ],
-    "gradedAt": "2026-12-10T15:47:20.910Z"
+    "gradedAt": "2026-12-11T13:09:45.188Z"
   }
 }

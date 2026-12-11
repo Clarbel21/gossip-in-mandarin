@@ -38,7 +38,14 @@
     },
     {
       "speaker": "dayu",
-      "text": "关键是，这数比我自己工资涨得都快。原先两个月才五六百，这电费怕是有水分吧？",
+      "text": "一千二？你们可小点声，别把我这有心脏病的老心脏给吓出毛病来。",
+      "en": "Twelve hundred? You'd better keep it down—don't scare my poor heart into giving me actual heart disease.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "关键是，这数比我自己薪水涨得都快。原先两个月才五六百，这电费怕是有水分吧？",
       "en": "The thing is, this number is growing faster than my own salary. It used to be five or six hundred for two months—I bet there's some padding in this bill?",
       "tone": "annoyed",
       "pauseAfterMs": 400,
@@ -69,8 +76,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "还有呢！那哥们儿穿个西装在家拍形象照，补光灯一开就是俩小时，还反过来问咱屋里怎么这么暗？",
-      "en": "And that's not all! That guy puts on a suit and shoots profile photos at home, ring light on for two hours—and then turns around and asks why our place is so dim?",
+      "text": "还有呢！那哥们儿穿个西装在家拍形象照，还想当影星赚钱呢，补光灯一开就是俩小时，还反过来问咱屋里怎么这么暗？",
+      "en": "And that's not all! That guy puts on a suit and shoots profile photos at home—dreaming of becoming a film star and making money—ring light on for two hours, and then he turns around and asks why our place is so dim?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -141,8 +148,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "算是算出来了……三个版本，每个人分摊的钱都不一样。",
-      "en": "I did calculate it... three versions, and everyone's share comes out different in each.",
+      "text": "算是算出来了……我熬到凌晨两点，好容易凑出三个版本，每个人分摊的钱都不一样。",
+      "en": "I did calculate it... I stayed up till two in the morning and barely managed three versions—and everyone's share comes out different in each.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -369,7 +376,12 @@
       "裁判",
       "原先",
       "水分",
-      "羽绒服"
+      "羽绒服",
+      "心脏病",
+      "影星",
+      "薪水",
+      "赚钱",
+      "好容易"
     ],
     "grammar": [
       "g5-dao",
@@ -377,23 +389,28 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8904382470119522,
-    "challengeShare": 0.11155378486055777,
+    "knownCoverage": 0.8794063079777366,
+    "challengeShare": 0.12244897959183673,
     "coverageByLevel": {
-      "1": 0.5776892430278885,
-      "2": 0.7191235059760956,
-      "3": 0.8047808764940239,
-      "4": 0.8446215139442231,
-      "5": 0.8904382470119522,
-      "6": 0.9262948207171314,
-      "7": 0.9780876494023905
+      "1": 0.5788497217068646,
+      "2": 0.7142857142857143,
+      "3": 0.7940630797773655,
+      "4": 0.8311688311688312,
+      "5": 0.8794063079777366,
+      "6": 0.9239332096474954,
+      "7": 0.9795918367346939
     },
     "aboveLevel": [
       "发电",
       "截",
+      "心脏",
+      "出毛病",
+      "薪水",
       "家用",
       "差异",
       "水壶",
+      "影星",
+      "赚钱",
       "反过来",
       "哎呀",
       "嘛",
@@ -407,6 +424,10 @@
       "露",
       "一手",
       "算是",
+      "熬",
+      "凌晨",
+      "好容易",
+      "凑",
       "版本",
       "摊",
       "瞒",
@@ -422,6 +443,6 @@
       "一度",
       "换成"
     ],
-    "gradedAt": "2026-12-10T15:24:53.551Z"
+    "gradedAt": "2026-12-11T13:09:28.514Z"
   }
 }

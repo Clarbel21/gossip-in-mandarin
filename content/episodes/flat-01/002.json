@@ -25,8 +25,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "小周！你快看群里，出大事了！",
-      "en": "Xiaozhou! Look at the group chat, something huge just happened!",
+      "text": "小周！你快看群里，有人扔了个炸弹！",
+      "en": "Xiaozhou! Look at the group chat, someone just dropped a bomb!",
       "tone": "hook",
       "pauseAfterMs": 400
     },
@@ -60,8 +60,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "\"公共空间需要大家共同维护……\"这不明摆着话里有话吗？句句都在说我！",
-      "en": "\"Shared spaces need everyone's effort...\" Isn't it obvious there's a hidden message? Every line is aimed at me!",
+      "text": "\"公共空间需要大家共同维护……\"这不明摆着话里有话吗？\"诸位\"是谁？句句都在说我！",
+      "en": "\"Shared spaces need everyone's effort...\" Isn't it obvious there's a hidden message? Who exactly is this \"everyone\"? Every line is aimed at me!",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -150,8 +150,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "说白了，你俩都心知肚明问题在谁，就是谁都不肯先开口。",
-      "en": "Honestly? You both know perfectly well what the issue is—neither of you just won't speak up first.",
+      "text": "说白了，你俩都心知肚明问题的本质在谁，就是谁都不肯先开口。",
+      "en": "Honestly? You both know perfectly well what the real issue is—neither of you just won't speak up first.",
       "tone": "thoughtful",
       "pauseAfterMs": 600,
       "targets": [
@@ -364,25 +364,28 @@
   },
   "createdAt": "2026-12-01T03:44:50.747Z",
   "grading": {
-    "knownCoverage": 0.9279538904899135,
-    "challengeShare": 0.08069164265129683,
+    "knownCoverage": 0.9209039548022598,
+    "challengeShare": 0.08757062146892655,
     "coverageByLevel": {
-      "1": 0.622478386167147,
-      "2": 0.7636887608069164,
-      "3": 0.8530259365994236,
-      "4": 0.8933717579250721,
-      "5": 0.9279538904899135,
-      "6": 0.9394812680115274,
-      "7": 0.9827089337175793
+      "1": 0.6186440677966102,
+      "2": 0.7598870056497176,
+      "3": 0.847457627118644,
+      "4": 0.8870056497175142,
+      "5": 0.9209039548022598,
+      "6": 0.940677966101695,
+      "7": 0.9830508474576272
     },
     "aboveLevel": [
+      "炸弹",
       "温馨",
       "懒得",
       "物品",
+      "诸位",
       "当面",
       "仇",
       "要不",
       "算了",
+      "本质",
       "不肯",
       "开口",
       "聊",
@@ -392,12 +395,15 @@
       "哪知道",
       "憋"
     ],
-    "gradedAt": "2026-12-10T15:16:59.037Z"
+    "gradedAt": "2026-12-11T13:09:14.534Z"
   },
   "focus": {
     "words": [
       "胆小",
-      "虚心"
+      "虚心",
+      "本质",
+      "诸位",
+      "炸弹"
     ],
     "grammar": []
   }
