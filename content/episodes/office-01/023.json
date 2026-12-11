@@ -93,8 +93,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "好家伙什么？话说一半最烦人了。",
-      "en": "Wow what? Finishing half a sentence is the worst.",
+      "text": "好家伙什么？话说一半，试图吊人胃口，最烦人了。",
+      "en": "Wow what? Leaving people hanging mid-sentence on purpose—the worst.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -206,15 +206,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "后面还有一句，'让我们积极响应公司号召，拥抱变化，共同开创未来'！拥抱什么变化啊？！",
-      "en": "There's more: 'Let's actively respond to the company's call, embrace change, and jointly create the future'! Embrace WHAT change?!",
+      "text": "后面还有一句，'让我们积极响应公司号召，拥抱变化，共同开创昌盛未来'！拥抱什么变化啊？！",
+      "en": "There's more: 'Let's actively respond to the company's call, embrace change, and jointly create a prosperous future'! Embrace WHAT change?!",
       "tone": "excited",
       "pauseAfterMs": 500
     },
     {
       "speaker": "ajie",
-      "text": "行吧，大公司都这套话。先关心你一下，然后裁你。",
-      "en": "Sure. Big companies all talk like that. First they show they care, then they lay you off.",
+      "text": "行吧，大公司都这套话。先关心你一下，显出一副都是为你好的样子，然后裁你。",
+      "en": "Sure. Big companies all talk like that. First they show they care, act like it's all for your own good, then they lay you off.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -355,21 +355,24 @@
       "或是",
       "叹气",
       "走私",
-      "开创"
+      "开创",
+      "试图",
+      "显出",
+      "昌盛"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9254079254079254,
-    "challengeShare": 0.08624708624708624,
+    "knownCoverage": 0.9166666666666666,
+    "challengeShare": 0.0945945945945946,
     "coverageByLevel": {
-      "1": 0.6107226107226107,
-      "2": 0.7575757575757576,
-      "3": 0.8228438228438228,
-      "4": 0.8554778554778555,
-      "5": 0.9254079254079254,
-      "6": 0.9440559440559441,
-      "7": 0.9836829836829837
+      "1": 0.6058558558558559,
+      "2": 0.7522522522522522,
+      "3": 0.8153153153153153,
+      "4": 0.8468468468468469,
+      "5": 0.9166666666666666,
+      "6": 0.9436936936936937,
+      "7": 0.9842342342342343
     },
     "aboveLevel": [
       "而已",
@@ -381,6 +384,8 @@
       "招聘",
       "走私",
       "好家伙",
+      "吊",
+      "胃口",
       "追问",
       "操心",
       "不知",
@@ -394,9 +399,12 @@
       "重组",
       "响应",
       "开创",
+      "昌盛",
+      "显出",
+      "副",
       "裁",
       "叹气"
     ],
-    "gradedAt": "2026-12-11T14:26:52.047Z"
+    "gradedAt": "2026-12-11T14:50:43.664Z"
   }
 }

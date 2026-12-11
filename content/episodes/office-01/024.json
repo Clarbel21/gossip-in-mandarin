@@ -65,6 +65,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "ajie",
+      "text": "再说了，小美常年都不怎么加班，最近突然天天开夜车，你品，你细品。",
+      "en": "Besides, Xiaomei hardly ever works late year-round—suddenly she's pulling all-nighters every day. Think about it. Think hard.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "zhoujie",
       "text": "你们俩，先别吵。听姐一句。",
       "en": "You two, hold on. Listen to me for a second.",
@@ -73,8 +80,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "我昨天路过小会议室，听见王总和丽丽在聊新子公司，说是要把一部分资产划过去。采购和运营那块的预算明显高于去年，人是要重新招的。",
-      "en": "Yesterday I walked past the small meeting room and heard the boss and Lili discussing a new subsidiary—supposedly moving part of the assets over. Budget for procurement and operations is clearly above last year's, and they're hiring fresh.",
+      "text": "我昨天路过小会议室，听见王总和丽丽在聊新子公司，说是有一部分资产将要划过去。采购和运营那块的预算明显高于去年，人是要重新招的。",
+      "en": "Yesterday I walked past the small meeting room and heard the boss and Lili discussing a new subsidiary—supposedly part of the assets was going to be moved over. Budget for procurement and operations is clearly above last year's, and they're hiring fresh.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -330,21 +337,23 @@
       "返回",
       "娱乐",
       "题材",
-      "激情"
+      "激情",
+      "将要",
+      "常年"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9085714285714286,
-    "challengeShare": 0.09714285714285714,
+    "knownCoverage": 0.9038817005545287,
+    "challengeShare": 0.10166358595194085,
     "coverageByLevel": {
-      "1": 0.6038095238095238,
-      "2": 0.76,
-      "3": 0.8171428571428572,
-      "4": 0.8685714285714285,
-      "5": 0.9085714285714286,
-      "6": 0.939047619047619,
-      "7": 0.9828571428571429
+      "1": 0.5970425138632163,
+      "2": 0.7504621072088724,
+      "3": 0.8059149722735675,
+      "4": 0.8595194085027726,
+      "5": 0.9038817005545287,
+      "6": 0.9408502772643254,
+      "7": 0.9833641404805915
     },
     "aboveLevel": [
       "路过",
@@ -356,11 +365,14 @@
       "交接",
       "向来",
       "谱",
+      "再说",
+      "常年",
+      "不怎么",
+      "开夜车",
       "聊",
       "运营",
       "预算",
       "招",
-      "开夜车",
       "与其",
       "不如说",
       "位子",
@@ -379,6 +391,6 @@
       "趟",
       "不准"
     ],
-    "gradedAt": "2026-12-11T14:04:54.943Z"
+    "gradedAt": "2026-12-11T14:50:50.675Z"
   }
 }
