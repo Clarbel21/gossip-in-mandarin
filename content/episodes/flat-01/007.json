@@ -79,8 +79,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "等一下，你们注意一个细节没？上周那拨人是提前预约来的，量了房间尺寸，还把墙壁和厨房都拍了。",
-      "en": "Wait — did you two catch the detail? Last week's group booked an appointment in advance, measured the rooms, and even photographed the walls and the kitchen.",
+      "text": "等一下，你们注意一个细节没？上周那拨人是提前预约来的，量了房间尺寸，还把墙壁和厨房都拍了。这房子要真有潜力，也不至于折腾成这样吧？",
+      "en": "Wait — did you two catch the detail? Last week's group booked in advance, measured the rooms, even photographed the walls and the kitchen. If the place really had potential, they wouldn't be going to all this trouble.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -109,8 +109,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "也可能是中介故意放风试探咱们反应，看咱们会不会提前搬。",
-      "en": "Or the agent could be floating rumors on purpose, testing whether we'd move out early.",
+      "text": "也可能是中介故意放风试探咱们原有租客的反应，看咱们会不会提前搬。",
+      "en": "Or the agent could be floating rumors on purpose, testing how we existing tenants react — whether we'd move out early.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -133,8 +133,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "六十秒的语音，听着跟一节课那么漫长。从头到尾打太极，一句实的没有，她这压根儿就没打算回答，就是拖着。",
-      "en": "A sixty-second voice message that felt as long as a lecture. Dodging the whole time, not one straight answer. She has no intention of answering; she's just stalling.",
+      "text": "六十秒的语音，听着跟一个栏目那么漫长。从头到尾打太极，一句实的没有，她这压根儿就没打算回答，就是拖着。",
+      "en": "A sixty-second voice message that felt as long as a whole TV segment. Dodging the whole time, not one straight answer. She has no intention of answering; she's just stalling.",
       "tone": "annoyed",
       "pauseAfterMs": 500,
       "targets": [
@@ -337,7 +337,10 @@
       "漫长",
       "升学",
       "预约",
-      "娃娃"
+      "娃娃",
+      "原有",
+      "栏目",
+      "潜力"
     ],
     "grammar": [
       "g6-ba4",
@@ -345,16 +348,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9208103130755064,
-    "challengeShare": 0.12683823529411764,
+    "knownCoverage": 0.9194991055456172,
+    "challengeShare": 0.13214285714285715,
     "coverageByLevel": {
-      "1": 0.6040515653775322,
-      "2": 0.7274401473296501,
-      "3": 0.7974217311233885,
-      "4": 0.8397790055248618,
-      "5": 0.8858195211786372,
-      "6": 0.9208103130755064,
-      "7": 0.9650092081031307
+      "1": 0.6010733452593918,
+      "2": 0.7245080500894454,
+      "3": 0.7924865831842576,
+      "4": 0.8336314847942755,
+      "5": 0.8801431127012522,
+      "6": 0.9194991055456172,
+      "7": 0.964221824686941
     },
     "aboveLevel": [
       "拨",
@@ -378,6 +381,6 @@
       "筒",
       "门铃"
     ],
-    "gradedAt": "2026-12-11T15:12:54.511Z"
+    "gradedAt": "2026-12-11T15:17:16.852Z"
   }
 }

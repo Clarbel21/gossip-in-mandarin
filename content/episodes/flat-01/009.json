@@ -93,6 +93,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "他们老总还说什么，盼着我回去给公司带来点新气象，你说酸不酸？",
+      "en": "Their boss even said they're hoping I'll come back and bring some fresh energy to the company. How cheesy is that?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "再说老家那条高铁去年就开通了，两个小时直达，我随时能回来，怕什么？",
       "en": "Besides, that high-speed rail line back home opened last year — two hours direct, I can come back anytime. What's to be scared of?",
       "tone": "deadpan",
@@ -118,13 +125,20 @@
     },
     {
       "speaker": "dayu",
-      "text": "一个多月了。刚开始就是随便聊聊，最近在跟他们协商待遇。长话短说，待遇不差，工作以销售为主，还能陪爸妈。",
-      "en": "Over a month. At first we were just chatting; lately we've been negotiating the pay and benefits. Long story short: decent pay, mostly sales work, and I can be with my parents.",
+      "text": "一个多月了。刚开始就是随便聊聊，最近在跟他们协商待遇。长话短说，待遇不差，工作以销售为主，还得给新人讲课，还能陪爸妈。",
+      "en": "Over a month. At first we were just chatting; lately we've been negotiating the pay and benefits. Long story short: decent pay, mostly sales work, training the new hires too, and I can be with my parents.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
         "expr:chang-hua-duan-shuo"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "他们还吹呢，说我以后出去见客户，都有司机陪同。我跟你说，我一听就想笑。",
+      "en": "And get this — they bragged that once I'm there, a driver will accompany me to every client meeting. I almost laughed when I heard that.",
+      "tone": "excited",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -198,8 +212,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "他们的职能就是收钱，收完钱连楼道的灯都不修。",
-      "en": "Their only function is collecting fees — after that they won't even fix the hallway lights.",
+      "text": "他们的职能就是收钱，说白了就是收取各项费用，收完钱连楼道的灯都不修。",
+      "en": "Their only function is collecting money — I mean, collecting all these fees — and after that they won't even fix the hallway lights.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -392,7 +406,11 @@
       "协商",
       "不仅仅",
       "开通",
-      "实践"
+      "实践",
+      "气象",
+      "讲课",
+      "陪同",
+      "收取"
     ],
     "grammar": [
       "g5-manner-adverbs",
@@ -400,16 +418,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8910369068541301,
-    "challengeShare": 0.11228070175438597,
+    "knownCoverage": 0.8912,
+    "challengeShare": 0.11182108626198083,
     "coverageByLevel": {
-      "1": 0.6362038664323374,
-      "2": 0.7381370826010545,
-      "3": 0.789103690685413,
-      "4": 0.8312829525483304,
-      "5": 0.8910369068541301,
-      "6": 0.9507908611599297,
-      "7": 0.9876977152899824
+      "1": 0.6352,
+      "2": 0.7376,
+      "3": 0.7904,
+      "4": 0.8336,
+      "5": 0.8912,
+      "6": 0.952,
+      "7": 0.9888
     },
     "aboveLevel": [
       "办公",
@@ -424,6 +442,7 @@
       "大惊小怪",
       "哦",
       "通讯",
+      "盼",
       "再说",
       "开通",
       "直达",
@@ -431,6 +450,9 @@
       "哇",
       "协商",
       "以",
+      "新人",
+      "讲课",
+      "陪同",
       "不仅仅",
       "嫌",
       "跟不上",
@@ -444,6 +466,8 @@
       "铺",
       "垫",
       "夸",
+      "说白了",
+      "收取",
       "楼道",
       "哎",
       "扯",
@@ -454,6 +478,6 @@
       "算了",
       "摊"
     ],
-    "gradedAt": "2026-12-11T15:12:54.533Z"
+    "gradedAt": "2026-12-11T15:17:45.534Z"
   }
 }

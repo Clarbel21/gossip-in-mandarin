@@ -38,8 +38,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……她是不是想让我们提前搬走啊？",
-      "en": "Um... is she trying to get us to move out early?",
+      "text": "那个……她是不是想让我们提前搬走啊？总不能搬去地下室吧？",
+      "en": "Um... is she trying to get us to move out early? Surely not into some basement?",
       "tone": "curious",
       "pauseAfterMs": 200
     },
@@ -76,8 +76,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "硕士毕业，在外企做文案，证书一摞一摞的，自我介绍写得跟散文似的，特别靠谱嘛。",
-      "en": "Master's degree, copywriter at a foreign company, certificates stacked up — her self-intro reads like prose, super legit.",
+      "text": "硕士毕业，在外企做文案，证书一摞一摞的，自我介绍写得跟散文似的，都能直接出版了嘛。",
+      "en": "Master's degree, copywriter at a foreign company, certificates stacked up — her self-intro reads like prose, ready to be published.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -162,8 +162,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "大雨，话不能说死嘛，先别跟人起冲突，现在都不好说。",
-      "en": "Dayu, don't talk in absolutes — let's not pick a fight with her yet, it's hard to say at this point.",
+      "text": "大雨，话不能说死嘛，先别跟人起冲突，真闹到法庭那一步，现在都不好说。",
+      "en": "Dayu, don't talk in absolutes — let's not pick a fight with her yet. If this ever went to court, it's hard to say how things stand right now.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -179,8 +179,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "都行都行……要不，先过渡一下，走一步看一步？",
-      "en": "Either works either works... how about we just get through this for now and take it one step at a time?",
+      "text": "都行都行……要不，先过渡一下，走一步看一步？我那台游戏机还搁客厅呢，搬起来也麻烦。",
+      "en": "Either works either works... how about we just get through this for now, one step at a time? My game console's still in the living room — moving it would be a hassle.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -357,7 +357,11 @@
       "恰好",
       "过渡",
       "应对",
-      "纠正"
+      "纠正",
+      "出版",
+      "游戏机",
+      "法庭",
+      "地下室"
     ],
     "grammar": [
       "g5-state-comp2",
@@ -365,27 +369,27 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8795918367346939,
-    "challengeShare": 0.12830957230142567,
+    "knownCoverage": 0.8803088803088803,
+    "challengeShare": 0.12716763005780346,
     "coverageByLevel": {
-      "1": 0.6061224489795919,
-      "2": 0.7306122448979592,
-      "3": 0.7918367346938775,
-      "4": 0.8285714285714286,
-      "5": 0.8795918367346939,
-      "6": 0.926530612244898,
-      "7": 0.963265306122449
+      "1": 0.6061776061776062,
+      "2": 0.722007722007722,
+      "3": 0.7915057915057915,
+      "4": 0.8281853281853282,
+      "5": 0.8803088803088803,
+      "6": 0.9305019305019305,
+      "7": 0.9652509652509652
     },
     "aboveLevel": [
       "睁",
       "眼看",
+      "地下室",
       "宠物",
       "恰好",
       "帖子",
       "外企",
       "文",
       "自我",
-      "谱",
       "嘛",
       "薯片",
       "精英",
@@ -399,8 +403,11 @@
       "甩",
       "太极",
       "多方面",
+      "法庭",
       "要不",
       "过渡",
+      "游戏机",
+      "搁",
       "藏",
       "要紧",
       "打仗",
@@ -411,6 +418,6 @@
       "应对",
       "恰当"
     ],
-    "gradedAt": "2026-12-11T15:12:54.548Z"
+    "gradedAt": "2026-12-11T15:18:20.291Z"
   }
 }

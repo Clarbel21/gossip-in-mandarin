@@ -127,6 +127,12 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "dayu",
+      "text": "看来我得给小周补课了，就一门课：把话说完！你这张嘴怎么跟挤牙膏似的。",
+      "en": "Looks like I need to give Xiaozhou remedial lessons—one class only: finish your sentences! Why do you talk like squeezing toothpaste?",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "aqing",
       "text": "没别的意思哈，我跟他好聚好散。以后水电费不用他交，我还省心了呢。",
       "en": "No offense meant, but we parted on good terms. He won't be paying utilities anymore—saves me the worry.",
@@ -223,8 +229,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "话说一半最烦人！你俩要是互相说风凉话，跟做化学实验似的，一碰就炸，我面都白煮了，到底谁喝的？",
-      "en": "Half-sentences drive me crazy! You two sniping at each other is like a chemistry experiment—one spark and it blows up. My noodles were wasted. Whose were they?",
+      "text": "话说一半最烦人！小周这症状都老毛病了。你俩要是互相说风凉话，跟做化学实验似的，一碰就炸，我面都白煮了，到底谁喝的？",
+      "en": "Half-sentences drive me crazy! Xiaozhou, that symptom of yours is an old problem now. And you two sniping at each other is like a chemistry experiment—one spark and it blows up. My noodles were wasted. Whose were they?",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -240,8 +246,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "……行，这顿面算我白煮。那你们说，咱们仨接下来到底搬还是不搬？这事儿得好好探讨探讨。",
-      "en": "...Fine, those noodles I cooked for nothing. So tell me—do we three move out next, or stay? This deserves a proper discussion.",
+      "text": "……行，这顿面算我白煮。那你们说，咱们仨接下来到底搬还是不搬？这事儿得好好探讨探讨，不管搬不搬，咱们都要迎来新生活了。",
+      "en": "...Fine, those noodles I cooked for nothing. So tell me—do we three move out next, or stay? This deserves a proper discussion. Move or not, a new life is coming for us.",
       "tone": "invite",
       "pauseAfterMs": 300
     }
@@ -357,7 +363,10 @@
       "求职",
       "王子",
       "探讨",
-      "化学"
+      "化学",
+      "迎来",
+      "补课",
+      "症状"
     ],
     "grammar": [
       "g6-dong-a-xi-a",
@@ -366,16 +375,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9363057324840764,
-    "challengeShare": 0.12898089171974522,
+    "knownCoverage": 0.938622754491018,
+    "challengeShare": 0.12724550898203593,
     "coverageByLevel": {
-      "1": 0.5812101910828026,
-      "2": 0.7245222929936306,
-      "3": 0.8105095541401274,
-      "4": 0.8471337579617835,
-      "5": 0.8853503184713376,
-      "6": 0.9363057324840764,
-      "7": 0.9713375796178344
+      "1": 0.5793413173652695,
+      "2": 0.7215568862275449,
+      "3": 0.8098802395209581,
+      "4": 0.8488023952095808,
+      "5": 0.8862275449101796,
+      "6": 0.938622754491018,
+      "7": 0.9730538922155688
     },
     "aboveLevel": [
       "担当",
@@ -387,6 +396,7 @@
       "还款",
       "要不",
       "稀",
+      "牙膏",
       "过头",
       "供",
       "活该",
@@ -398,6 +408,6 @@
       "塌",
       "唉"
     ],
-    "gradedAt": "2026-12-11T15:12:54.523Z"
+    "gradedAt": "2026-12-11T15:17:30.071Z"
   }
 }

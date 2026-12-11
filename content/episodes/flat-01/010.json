@@ -80,15 +80,22 @@
     },
     {
       "speaker": "dayu",
-      "text": "福田那边给了我个岗位，能往上走一走，算是个升级，圣诞节前后就得入职，天天打领带穿正装，我不能耽误自己。",
-      "en": "There's a position for me in Futian, a chance to move up — basically an upgrade. I start right around Christmas, shirt and tie every day. I can't hold myself back.",
+      "text": "福田那边给了我个岗位，能往上走一走，算是个升级，圣诞节前后就得入职，天天打领带穿正装，我坐电车还晕车，可我不能耽误自己。",
+      "en": "There's a position for me in Futian, a chance to move up — basically an upgrade. I start right around Christmas, shirt and tie every day. I get carsick on the tram and all, but I can't hold myself back.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
     {
       "speaker": "aqing",
-      "text": "那你的书柜怎么办嘛，那么大一堆书，搬过去多费劲哈。",
-      "en": "Then what about your bookcase? That huge pile of books will be such a hassle to move.",
+      "text": "哈，那你一个人搬过去路上可小心点，别出个什么长短哈，没别的意思嘛。",
+      "en": "Well, be careful moving over there by yourself — don't let anything happen to you. No other meaning, just saying.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "那你的棕色书柜怎么办嘛，那么大一堆书，托运过去多费劲哈。",
+      "en": "Then what about your brown bookcase? Shipping that huge pile of books over will be such a hassle.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -398,7 +405,12 @@
       "绿化",
       "心愿",
       "升级",
-      "设计师"
+      "设计师",
+      "棕色",
+      "托运",
+      "电车",
+      "晕车",
+      "长短"
     ],
     "grammar": [
       "g5-pivot3",
@@ -406,16 +418,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8983739837398373,
-    "challengeShare": 0.1016260162601626,
+    "knownCoverage": 0.8923076923076924,
+    "challengeShare": 0.1076923076923077,
     "coverageByLevel": {
-      "1": 0.6260162601626016,
-      "2": 0.741869918699187,
-      "3": 0.8130081300813008,
-      "4": 0.8313008130081301,
-      "5": 0.8983739837398373,
-      "6": 0.943089430894309,
-      "7": 0.9735772357723578
+      "1": 0.6192307692307693,
+      "2": 0.7346153846153847,
+      "3": 0.8038461538461539,
+      "4": 0.8211538461538461,
+      "5": 0.8923076923076924,
+      "6": 0.9461538461538461,
+      "7": 0.975
     },
     "aboveLevel": [
       "设计师",
@@ -426,7 +438,12 @@
       "升级",
       "圣诞节",
       "入",
+      "电车",
+      "晕车",
       "耽误",
+      "长短",
+      "棕色",
+      "托运",
       "费劲",
       "唉",
       "早晚",
@@ -448,6 +465,6 @@
       "陌生",
       "聊"
     ],
-    "gradedAt": "2026-12-11T15:12:54.539Z"
+    "gradedAt": "2026-12-11T15:17:58.384Z"
   }
 }

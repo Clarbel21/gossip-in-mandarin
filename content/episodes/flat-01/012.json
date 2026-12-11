@@ -65,8 +65,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "怕猫毛的人半夜问猫？这日子过得跟研究所做课题似的，连猫抓不抓老鼠都得研究一遍。",
-      "en": "Someone worried about cat fur asking about it at midnight? She's living like she's running a research project — even studying whether the cat catches mice.",
+      "text": "怕猫毛的人半夜问猫？这说不通啊。这日子过得跟研究所做课题似的，连猫抓不抓老鼠都得研究一遍。",
+      "en": "Someone worried about cat fur asking about it at midnight? That makes no sense. She's living like she's running a research project — even studying whether the cat catches mice.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -135,8 +135,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我就说嘛！八成是中介放进来的人，想把咱们挑毛病，好赶人收房。",
-      "en": "I knew it! Probably someone the agent sent in, hunting for faults so they can kick us out and take the place back.",
+      "text": "我就说嘛！八成是中介放进来的人，想把咱们挑毛病、坏咱们名誉，好赶人收房。",
+      "en": "I knew it! Probably someone the agent sent in, hunting for faults and smearing our name so they can kick us out and take the place back.",
       "pauseAfterMs": 300,
       "targets": [
         "expr:tiao-mao-bing"
@@ -353,7 +353,9 @@
       "老鼠",
       "处长",
       "指定",
-      "不料"
+      "不料",
+      "名誉",
+      "不通"
     ],
     "grammar": [
       "g5-passive3",
@@ -362,20 +364,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8903107861060329,
-    "challengeShare": 0.11882998171846434,
+    "knownCoverage": 0.8880866425992779,
+    "challengeShare": 0.12093862815884476,
     "coverageByLevel": {
-      "1": 0.5722120658135283,
-      "2": 0.7221206581352834,
-      "3": 0.8117001828153565,
-      "4": 0.8537477148080439,
-      "5": 0.8903107861060329,
-      "6": 0.9360146252285192,
-      "7": 0.9561243144424132
+      "1": 0.5703971119133574,
+      "2": 0.7220216606498195,
+      "3": 0.8104693140794224,
+      "4": 0.851985559566787,
+      "5": 0.8880866425992779,
+      "6": 0.9368231046931408,
+      "7": 0.9566787003610109
     },
     "aboveLevel": [
       "震",
       "嘛",
+      "不通",
       "老鼠",
       "要不",
       "算了",
@@ -390,6 +393,7 @@
       "聊",
       "跟上",
       "同",
+      "名誉",
       "不怎么",
       "当成",
       "哎",
@@ -405,6 +409,6 @@
       "指定",
       "理智"
     ],
-    "gradedAt": "2026-12-11T15:12:54.559Z"
+    "gradedAt": "2026-12-11T15:18:27.042Z"
   }
 }
