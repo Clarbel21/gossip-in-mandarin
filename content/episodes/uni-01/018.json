@@ -38,8 +38,8 @@
     },
     {
       "speaker": "akai",
-      "text": "嘿，人家挑这儿，就是想让全校看看你今天怎么交代，多宏大的阵仗啊。",
-      "en": "Ha, she picked this spot so the whole school can watch you explain yourself — what a grand setup.",
+      "text": "嘿，人家挑这儿，就是想让全校看看你今天怎么交代，跟办大奖赛似的，多宏大的阵仗啊。",
+      "en": "Ha, she picked this spot so the whole school can watch you explain yourself — like hosting a grand prix, what a grand setup.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -63,6 +63,13 @@
       "en": "I'm done for, my legs are shaking — I'm incredibly nervous.",
       "tone": "confiding",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，你连说话的声调都变了，跟刚跑完五公里似的。",
+      "en": "LMAO, even your tone of voice has changed — you sound like you just ran five kilometers.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
@@ -414,7 +421,9 @@
       "意愿",
       "景象",
       "没收",
-      "宏大"
+      "宏大",
+      "大奖赛",
+      "声调"
     ],
     "grammar": [
       "g5-degree-comp2",
@@ -422,16 +431,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8848368522072937,
-    "challengeShare": 0.12237093690248566,
+    "knownCoverage": 0.8874538745387454,
+    "challengeShare": 0.11948529411764706,
     "coverageByLevel": {
-      "1": 0.5873320537428023,
-      "2": 0.7178502879078695,
-      "3": 0.7754318618042226,
-      "4": 0.8253358925143954,
-      "5": 0.8848368522072937,
-      "6": 0.9078694817658349,
-      "7": 0.9788867562380038
+      "1": 0.5830258302583026,
+      "2": 0.7177121771217713,
+      "3": 0.7767527675276753,
+      "4": 0.8284132841328413,
+      "5": 0.8874538745387454,
+      "6": 0.9114391143911439,
+      "7": 0.9797047970479705
     },
     "aboveLevel": [
       "待会儿",
@@ -443,6 +452,7 @@
       "笑声",
       "菜市场",
       "融入",
+      "声调",
       "要不",
       "搭档",
       "把关",
@@ -474,6 +484,6 @@
       "补救",
       "换成"
     ],
-    "gradedAt": "2026-12-11T15:12:54.777Z"
+    "gradedAt": "2026-12-11T15:24:51.697Z"
   }
 }

@@ -69,8 +69,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急，都沉住气。你现在连问三个问号，误会也化解不了，他立马又装死了。",
-      "en": "Slow down, everyone keep calm. Fire off three question marks like that and you won't resolve anything — he'll just go silent again instantly.",
+      "text": "先别急，都沉住气。你现在连问三个问号，适当缓缓行不行？误会也化解不了，他立马又装死了。",
+      "en": "Slow down, everyone keep calm. Fire off three question marks like that — ease up a bit, will you? You won't resolve anything, and he'll just go silent again instantly.",
       "tone": "setup",
       "pauseAfterMs": 500,
       "targets": [
@@ -103,15 +103,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "他说主席找他发帖，围绕奖学金评选的事，说需要'造点舆论'，一单给二十，一次性结清。",
-      "en": "He says the president had him post about the scholarship selection, saying they needed to 'shape public opinion' — twenty yuan a job, all paid in one go.",
+      "text": "他说主席找他发帖，围绕奖学金评选的事——这评选不就是学生会主办的嘛——还说需要'造点舆论'，一单给二十，一次性结清。",
+      "en": "He says the president had him post about the scholarship selection — which is organized by the student council anyway — saying they needed to 'shape public opinion.' Twenty yuan a job, all paid in one go.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
     {
       "speaker": "akai",
-      "text": "所以连发什么稿件都是主席给的呗？二十块钱卖自己的号，笑死。",
-      "en": "So even what he posts was handed to him by the president? Selling his account for twenty yuan a pop, LOL.",
+      "text": "所以连发什么稿件都是主席给的呗？大刘这是把主席当取款机了，笑死。",
+      "en": "So even what he posts was handed to him by the president? Daliu's basically using the guy as an ATM, LOL.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -232,6 +232,13 @@
       "targets": [
         "expr:tou-ge-di"
       ]
+    },
+    {
+      "speaker": "akai",
+      "text": "他想跟你单独谈？还想试图装个正经？拉倒吧，这坑明摆着的。",
+      "en": "He wants to talk to you alone? Now he's trying to play it all official? Come on, that trap is obvious.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -386,31 +393,39 @@
       "抵抗",
       "水泥",
       "开关",
-      "心灵"
+      "心灵",
+      "主办",
+      "试图",
+      "取款机",
+      "适当"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9149338374291115,
-    "challengeShare": 0.09073724007561437,
+    "knownCoverage": 0.9058614564831261,
+    "challengeShare": 0.10301953818827708,
     "coverageByLevel": {
-      "1": 0.6294896030245747,
-      "2": 0.7523629489603024,
-      "3": 0.8147448015122873,
-      "4": 0.8771266540642723,
-      "5": 0.9149338374291115,
-      "6": 0.9508506616257089,
-      "7": 0.9810964083175804
+      "1": 0.6181172291296625,
+      "2": 0.738898756660746,
+      "3": 0.8028419182948491,
+      "4": 0.866785079928952,
+      "5": 0.9058614564831261,
+      "6": 0.9467140319715808,
+      "7": 0.9804618117229129
     },
     "aboveLevel": [
       "憋",
+      "适当",
+      "缓缓",
       "化解",
       "哦",
       "评选",
+      "嘛",
       "舆论",
       "一次性",
       "清",
       "稿件",
+      "取款机",
       "除此之外",
       "活儿",
       "表白",
@@ -422,7 +437,6 @@
       "糊",
       "雷达",
       "开关",
-      "嘛",
       "心思",
       "高等",
       "心灵",
@@ -434,8 +448,10 @@
       "丢人",
       "撤销",
       "蒙",
-      "截"
+      "截",
+      "正经",
+      "坑"
     ],
-    "gradedAt": "2026-12-11T15:12:54.797Z"
+    "gradedAt": "2026-12-11T15:25:25.155Z"
   }
 }

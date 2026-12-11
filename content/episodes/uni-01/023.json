@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "阿凯，真的，你陪我走一趟呗，给我当个向导，我腿都软了。",
-      "en": "Akai, seriously, come with me — be my guide. My legs are already shaking.",
+      "text": "阿凯，真的，你陪我走一趟呗，给我当个野生向导，我腿都软了。",
+      "en": "Akai, seriously, come with me — be my unofficial guide. My legs are already shaking.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -91,8 +91,8 @@
     },
     {
       "speaker": "akai",
-      "text": "夸书法？这开场白跟偶像剧台词似的，笑死。",
-      "en": "Praising your calligraphy? That opener sounds like a line from an idol drama, LOL.",
+      "text": "夸书法？这开场白跟偶像剧台词似的，我还以为他下一句要考我日语呢，笑死。",
+      "en": "Praising your calligraphy? That opener sounds like an idol drama — I thought he was about to quiz me in Japanese. LOL.",
       "pauseAfterMs": 300
     },
     {
@@ -118,8 +118,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我也纳闷呢。他说申请早就截止了，可公示那天分数就是对不上。",
-      "en": "I wondered that too. He said the application deadline was long past, but the scores didn't match up on announcement day.",
+      "text": "我也纳闷呢。他说申请早就截止了，可本期名单公示那天分数就是对不上。",
+      "en": "I wondered that too. He said the application deadline was long past, but the scores didn't match up when this term's list was announced.",
       "pauseAfterMs": 300
     },
     {
@@ -165,6 +165,13 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "akai",
+      "text": "就是说啊，学生会平时不是最爱讲民主吗？让他自己大大方方查去呗。",
+      "en": "Right? Doesn't the student union love preaching democracy? Let him go investigate openly himself.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "而且听说这奖学金是个试点，规矩还没定死，藏点猫腻太容易了。",
       "en": "Plus I heard this scholarship is a pilot program — the rules aren't locked down yet, so it's easy to hide something fishy.",
@@ -196,6 +203,13 @@
       "targets": [
         "expr:shang-nao-jin"
       ]
+    },
+    {
+      "speaker": "akai",
+      "text": "别琢磨了，再琢磨下去，你脑细胞都得伤亡一半。",
+      "en": "Stop turning it over — keep this up and half your brain cells are casualties.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
@@ -367,24 +381,30 @@
       "全力",
       "品牌",
       "试点",
-      "截止"
+      "截止",
+      "日语",
+      "本期",
+      "野生",
+      "伤亡",
+      "民主"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9039087947882736,
-    "challengeShare": 0.10260586319218241,
+    "knownCoverage": 0.897125567322239,
+    "challengeShare": 0.10892586989409984,
     "coverageByLevel": {
-      "1": 0.5944625407166124,
-      "2": 0.7280130293159609,
-      "3": 0.7915309446254072,
-      "4": 0.8534201954397395,
-      "5": 0.9039087947882736,
-      "6": 0.9348534201954397,
-      "7": 0.9755700325732899
+      "1": 0.5885022692889561,
+      "2": 0.7291981845688351,
+      "3": 0.789712556732224,
+      "4": 0.8502269288956127,
+      "5": 0.897125567322239,
+      "6": 0.9364599092284418,
+      "7": 0.9742813918305597
     },
     "aboveLevel": [
       "趟",
+      "野生",
       "啦",
       "小气",
       "嘛",
@@ -396,16 +416,20 @@
       "一眼",
       "开场白",
       "剧",
+      "日语",
       "不起眼",
       "评",
       "闷",
       "截止",
+      "本期",
       "公示",
       "露面",
       "惊",
       "出面",
       "顺便",
       "捡",
+      "就是说",
+      "民主",
       "试点",
       "规矩",
       "藏",
@@ -415,6 +439,8 @@
       "撇",
       "牵",
       "哎",
+      "细胞",
+      "伤亡",
       "头疼",
       "角落",
       "端",
@@ -424,6 +450,6 @@
       "碰上",
       "私下"
     ],
-    "gradedAt": "2026-12-11T15:12:54.805Z"
+    "gradedAt": "2026-12-11T15:25:58.876Z"
   }
 }

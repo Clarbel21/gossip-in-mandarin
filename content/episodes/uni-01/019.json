@@ -84,8 +84,8 @@
     },
     {
       "speaker": "akai",
-      "text": "哟，都在呢？笑死，食堂现场视频传疯了，老王你喊兔子那下能量拉满，我看了八遍。",
-      "en": "Hey, everyone's here? LOL, the cafeteria footage is going viral—Lao Wang, your bunny yell was full of energy. I've watched it eight times.",
+      "text": "哟，都在呢？笑死，食堂现场视频传疯了，老王你喊兔子那下能量拉满，跟陆军冲锋似的，我看了八遍。",
+      "en": "Hey, everyone's here? LOL, the cafeteria footage is going viral—Lao Wang, your bunny yell was full of energy, like an army charge. I've watched it eight times.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -125,8 +125,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，你这是给他挖坑。全校都看着呢，第二天凑上去，人家想装看不见都不行，还得被全校围观。",
-      "en": "Come on, you are setting him up. The whole school is watching. If he goes up to her the next day, she cannot even pretend not to see him, and everyone will gawk.",
+      "text": "讲道理啊，你这是给他挖坑。全校都看着呢，在几百双眼睛的围观之下，人家想装看不见都不行，还得被全校围观。",
+      "en": "Come on, you are setting him up. The whole school is watching. Under the gaze of hundreds of eyes, she cannot even pretend not to see him, and everyone will gawk.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -186,8 +186,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "别听他的，偶遇？你今晚出现的风声都比消息先到，想隐藏都隐藏不了。",
-      "en": "Don't listen to him. A 'coincidental' encounter? Word of you showing up would arrive before you do—you couldn't stay hidden if you tried.",
+      "text": "别听他的，偶遇？你今晚出现的风声都比消息先到，估计连你坐几路公交、车号多少都传开了，想隐藏都隐藏不了。",
+      "en": "Don't listen to him. A 'coincidental' encounter? Word of you showing up would arrive before you do—people probably even know which bus you'd take and its number. You couldn't stay hidden if you tried.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -224,8 +224,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "今天外面蓝天白云的，晴朗得吓人，宿舍里却一下子安静下来，连呼吸都听得见。",
-      "en": "It's blue skies outside today, terrifyingly sunny, yet the dorm suddenly goes quiet—you can hear us breathing.",
+      "text": "今天外面蓝天白云的，晴朗得吓人，我心情跟烟花似的，刚升上去就炸了。宿舍里却一下子安静下来，连呼吸都听得见。",
+      "en": "It's blue skies outside today, terrifyingly sunny, and my mood is like fireworks—up it goes, then boom. The dorm suddenly goes quiet—you can hear us breathing.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -391,7 +391,11 @@
       "伤员",
       "蓝天",
       "成分",
-      "智慧"
+      "智慧",
+      "之下",
+      "车号",
+      "烟花",
+      "陆军"
     ],
     "grammar": [
       "g5-time-adverbs",
@@ -401,16 +405,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9021558872305141,
-    "challengeShare": 0.1011608623548922,
+    "knownCoverage": 0.8981191222570533,
+    "challengeShare": 0.109717868338558,
     "coverageByLevel": {
-      "1": 0.5754560530679934,
-      "2": 0.7280265339966833,
-      "3": 0.8043117744610282,
-      "4": 0.845771144278607,
-      "5": 0.9021558872305141,
-      "6": 0.9303482587064676,
-      "7": 0.9718076285240465
+      "1": 0.567398119122257,
+      "2": 0.7178683385579937,
+      "3": 0.7978056426332288,
+      "4": 0.841692789968652,
+      "5": 0.8981191222570533,
+      "6": 0.932601880877743,
+      "7": 0.9702194357366771
     },
     "aboveLevel": [
       "别看",
@@ -421,6 +425,7 @@
       "炸",
       "成分",
       "不知",
+      "陆军",
       "逗",
       "伤员",
       "说真的",
@@ -431,7 +436,6 @@
       "当面",
       "挖",
       "坑",
-      "凑",
       "不见",
       "再说",
       "砸",
@@ -441,6 +445,8 @@
       "气氛",
       "缓",
       "聊",
+      "公",
+      "车号",
       "隐藏",
       "瞬间",
       "盼",
@@ -449,9 +455,10 @@
       "盯",
       "蓝天",
       "吓人",
+      "烟花",
       "一行",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T15:12:54.785Z"
+    "gradedAt": "2026-12-11T15:25:05.180Z"
   }
 }
