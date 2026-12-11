@@ -121,6 +121,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "他倒好，把咱家当大草原了，天天过来敞开了吃，我跟你说，这日子他过得比谁都滋润！",
+      "en": "And him? He treats our place like a grassland, comes over every day and grazes freely. I'm telling you, he's living better than anyone!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "要我说，直接下命令让他搬出去住宾馆，这事儿不能惯着！",
       "en": "If you ask me, just order him out to live in a hotel. You can't let this slide!",
       "tone": "excited",
@@ -187,8 +194,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "阿豪那创业，林姐不是说了吗？钱到底花哪儿了谁知道？送火箭上太空啊？",
-      "en": "Didn't Sister Lin say it was for A-Hao's startup? Who knows where the money went. Sending a rocket into space?",
+      "text": "阿豪那创业，林姐不是说了吗？钱到底花哪儿了谁知道？送火箭上太空啊？还是拿去办车展了？",
+      "en": "Didn't Sister Lin say it was for A-Hao's startup? Who knows where the money went. Sending a rocket into space? Or throwing a motor show with it?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -208,8 +215,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "开头还念着“尊敬的各位业主”呢，跟居委会发通知似的，笑死我了。",
-      "en": "She even opened with 'Distinguished residents' — like a neighborhood committee notice. Cracked me up.",
+      "text": "开头还念着“尊敬的各位业主”呢，跟居委会发通知似的，再讲下去都该做成电视栏目了，笑死我了。",
+      "en": "She even opened with 'Distinguished residents' — like a neighborhood committee notice. A bit more and it'd be a TV segment. Cracked me up.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "刘阿姨再严肃点儿，都该带着咱们上街游行了，横幅都给你想好词儿了！",
+      "en": "If Aunt Liu gets any more serious, she'll be leading us on a street march — she's probably already drafted the banner slogan!",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -374,7 +388,11 @@
       "好转",
       "捐款",
       "账户",
-      "暴风雨"
+      "暴风雨",
+      "草原",
+      "栏目",
+      "游行",
+      "车展"
     ],
     "grammar": [
       "g5-jiang-prep",
@@ -382,16 +400,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8725806451612903,
-    "challengeShare": 0.12741935483870967,
+    "knownCoverage": 0.873546511627907,
+    "challengeShare": 0.12645348837209303,
     "coverageByLevel": {
-      "1": 0.6193548387096774,
-      "2": 0.7387096774193549,
-      "3": 0.7935483870967742,
-      "4": 0.8274193548387097,
-      "5": 0.8725806451612903,
-      "6": 0.917741935483871,
-      "7": 0.9709677419354839
+      "1": 0.6162790697674418,
+      "2": 0.7456395348837209,
+      "3": 0.7979651162790697,
+      "4": 0.8284883720930233,
+      "5": 0.873546511627907,
+      "6": 0.9200581395348837,
+      "7": 0.9709302325581395
     },
     "aboveLevel": [
       "聊",
@@ -410,6 +428,8 @@
       "掏",
       "账户",
       "打发",
+      "敞开",
+      "滋润",
       "惯",
       "哎呀",
       "好歹",
@@ -422,6 +442,7 @@
       "得罪",
       "谁知道",
       "火箭",
+      "车展",
       "挨",
       "账",
       "出入",
@@ -430,6 +451,9 @@
       "开头",
       "业",
       "主",
+      "栏目",
+      "游行",
+      "横",
       "致辞",
       "顺便",
       "小区",
@@ -442,6 +466,6 @@
       "拎",
       "瞒"
     ],
-    "gradedAt": "2026-12-11T16:32:41.235Z"
+    "gradedAt": "2026-12-11T16:39:57.254Z"
   }
 }

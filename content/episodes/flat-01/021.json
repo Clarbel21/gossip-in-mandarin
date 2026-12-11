@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "都坐下都坐下，跟凑热闹似的围着门口干嘛？阿豪刚跟我摊牌了，我跟你说，这事儿比我想的大。",
-      "en": "Everyone sit down. Why are you crowding around the door like it's a street show? A-hao just came clean with me — and trust me, it's bigger than I thought.",
+      "text": "都坐下都坐下，门口都被你们占据了，跟凑热闹似的围着门口干嘛？阿豪刚跟我摊牌了，我跟你说，这事儿比我想的大。",
+      "en": "Everyone sit down. You've taken over the whole doorway — why are you crowding around the door like it's a street show? A-hao just came clean with me — and trust me, it's bigger than I thought.",
       "tone": "hook",
       "pauseAfterMs": 500,
       "targets": [
@@ -84,8 +84,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "不会吧……所以我们仨天天在随时有人要来看房的家里面睡？一个钟头都消停不了？看个房都不用征求我们许可了？",
-      "en": "No way... so the three of us have been sleeping in a place where people could show up to view it any day? Not a single hour of peace? Now they don't even need our permission to bring people around?",
+      "text": "不会吧……所以我们仨天天在随时有人要来看房的家里面睡？这屋子都快被看房的人占据了？一个钟头都消停不了？看个房都不用征求我们许可了？",
+      "en": "No way... so the three of us have been sleeping in a place where people could show up to view it any day? The apartment's about to be taken over by viewers? Not a single hour of peace? Now they don't even need our permission to bring people around?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -218,8 +218,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "嘘——群里有条新语音，刘阿姨发的：'孩子们，有件事我想跟大家说一下。'",
-      "en": "Shh — there's a new voice message in the group, from Aunt Liu: 'Kids, there's something I want to tell you all.'",
+      "text": "嘘——群里有条新语音，刘阿姨发的，我刚接收到的：'孩子们，有件事我想跟大家说一下。'",
+      "en": "Shh — there's a new voice message in the group, from Aunt Liu, just came through on my phone: 'Kids, there's something I want to tell you all.'",
       "tone": "hook",
       "pauseAfterMs": 800
     },
@@ -357,25 +357,28 @@
       "小费",
       "淹没",
       "水库",
-      "天文"
+      "天文",
+      "接收",
+      "占据"
     ],
     "grammar": [
       "g6-huo-a-huo-b"
     ]
   },
   "grading": {
-    "knownCoverage": 0.8931750741839762,
-    "challengeShare": 0.11259259259259259,
+    "knownCoverage": 0.8908045977011494,
+    "challengeShare": 0.11477761836441894,
     "coverageByLevel": {
-      "1": 0.6112759643916914,
-      "2": 0.7225519287833828,
-      "3": 0.798219584569733,
-      "4": 0.8486646884272997,
-      "5": 0.8931750741839762,
-      "6": 0.9198813056379822,
-      "7": 0.9629080118694362
+      "1": 0.6120689655172413,
+      "2": 0.7212643678160919,
+      "3": 0.7988505747126436,
+      "4": 0.8477011494252874,
+      "5": 0.8908045977011494,
+      "6": 0.9209770114942529,
+      "7": 0.9626436781609196
     },
     "aboveLevel": [
+      "占据",
       "嘛",
       "难怪",
       "淹没",
@@ -409,8 +412,9 @@
       "拐弯",
       "抹",
       "小气",
+      "接收",
       "溜"
     ],
-    "gradedAt": "2026-12-11T16:32:41.240Z"
+    "gradedAt": "2026-12-11T16:40:04.973Z"
   }
 }
