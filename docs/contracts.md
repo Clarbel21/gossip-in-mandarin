@@ -169,3 +169,12 @@ Shape: `server/schemas/placement.v1.json`; validate with `validatePlacement`. On
 | `data/curriculum/spoken.json` | Expression object (§5) with `level` **5–7 only** (≈ 50% L5, 30% L6, 20% L7) |
 
 Every data folder has a `SOURCE.md` (URL, license, date pulled).
+
+## 9. HSK word drills (`content/drills/hsk-words.json`)
+
+Goal (Clarine, 2026-12-11): the app teaches 100% of HSK 5 and HSK 6 words. Stories use every word that fits a casual chat; the rest are taught as word drills.
+
+- Shape: `{ version: 1, note, words: [Expression (§5) + { level: 5 | 6 }] }`, `id` = `hsk:<word>` (the Chinese word itself, not pinyin, so it never collides with `expr:` ids). `register` is `neutral` or `written`. `example` is an **original** sentence (≤ 40 chars) that contains the word; never textbook text.
+- `test/drills.test.js` checks every entry and that stories ∪ drills cover every HSK 5/6 word in `data/vocab/hsk30.json`. When a story starts using a drilled word, the drill can stay.
+- Learner state: a learned drill word is a card under `expressions` with its `hsk:` id (same SRS fields); daily review (复盘) shows them with the story expressions. The 表达本 count leaves `hsk:` ids out.
+- `node scripts/coverage.js` reports coverage **in stories** and **in the app overall**.

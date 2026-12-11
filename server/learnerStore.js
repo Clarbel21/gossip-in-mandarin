@@ -28,7 +28,8 @@ const validateLearner = new Ajv().compile({
     level: { type: 'integer', minimum: 4, maximum: 7 },
     expressions: {
       type: 'object',
-      propertyNames: { pattern: '^expr:[a-z0-9-]{1,100}$' },
+      // expr: story expressions; hsk: HSK word drills (contracts §9)
+      propertyNames: { pattern: '^(expr:[a-z0-9-]{1,100}|hsk:[\\u4e00-\\u9fff]{1,8}儿?)$' },
       additionalProperties: {
         type: 'object',
         additionalProperties: false,

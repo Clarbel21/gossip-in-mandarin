@@ -76,3 +76,18 @@ test('review builds one graded exercise per due expression, capped', async () =>
   }
   assert.equal(buildReview(due.slice(0, 2), pool, 'r').length, 2);
 });
+
+test('HSK word drill: recognise each word, then use it in its example', async () => {
+  const { buildDrill } = await lessonPromise;
+  const words = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'content', 'drills', 'hsk-words.json'), 'utf8')).words;
+  const set = words.slice(0, 6);
+  const items = buildDrill(set, words, 'd');
+  assert.equal(items.length, 12);
+  assert.deepEqual(items.slice(0, 6).map((x) => x.kind), Array(6).fill('meaning'));
+  assert.equal(new Set(items.map((x) => x.key)).size, 12);
+  for (const x of items) {
+    assert.equal(new Set(x.options).size, x.options.length);
+    assert.equal(x.options.length, 4);
+    if (x.kind === 'cloze') assert.equal(x.before + x.options[x.answer] + x.after, set.find((w) => w.id === x.exprId).example);
+  }
+});

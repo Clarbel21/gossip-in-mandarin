@@ -28,3 +28,9 @@ export const EXPRESSION_INDEX: Record<string, Expression & { episodeId: string }
   }
   return out
 })()
+
+// HSK word drills (contracts §9): HSK 5–6 words the stories don't use, each with
+// an original example sentence. Ids are `hsk:<word>`, kept apart from `expr:` ids.
+const drillModules = import.meta.glob('../../content/drills/hsk-words.json', { eager: true, import: 'default' }) as Record<string, { words: (Expression & { level: number })[] }>
+export const DRILL_WORDS: (Expression & { level: number })[] = Object.values(drillModules).flatMap((d) => d.words ?? [])
+export const DRILL_INDEX: Record<string, Expression> = Object.fromEntries(DRILL_WORDS.map((w) => [w.id, w]))

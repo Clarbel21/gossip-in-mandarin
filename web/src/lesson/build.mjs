@@ -160,6 +160,30 @@ export function buildLesson(ep, pool = [], seed) {
   return [...head, ...middle, ...speak].map((x, i) => ({ ...x, key: `${ep.id}#${i}` }))
 }
 
+/**
+ * HSK word drill: learn a few new words. First recognise each one (word → meaning,
+ * with pinyin and audio), then use it: fill it into its example sentence, or pick
+ * the Chinese for the meaning when the example can't be blanked.
+ */
+export function buildDrill(words, pool = [], seed) {
+  const rand = rng(seed ?? Date.now())
+  const all = [...words, ...pool]
+  const allTerms = all.map((t) => t.term)
+  const allMeanings = all.map((t) => t.meaningEn)
+  const learn = words.map((t) => ({ kind: 'meaning', exprId: t.id, prompt: t.term, pinyin: t.pinyin, speakText: t.term, ...choice(t.meaningEn, allMeanings, rand) }))
+  const use = shuffle(words, rand).map((t) => {
+    if (t.example && t.example.includes(t.term)) {
+      const at = t.example.indexOf(t.term)
+      return {
+        kind: 'cloze', exprId: t.id, before: t.example.slice(0, at), after: t.example.slice(at + t.term.length),
+        en: t.exampleEn, speakText: t.example, ...choice(t.term, allTerms, rand),
+      }
+    }
+    return { kind: 'term', exprId: t.id, prompt: t.meaningEn, speakText: t.term, ...choice(t.term, allTerms, rand) }
+  })
+  return [...learn, ...use].map((x, i) => ({ ...x, key: `drill#${i}` }))
+}
+
 /** Is a typed/heard answer to an `order` or `speak` item right? Punctuation and spaces don't count. */
 export function sameText(a, b) {
   return stripPunct(a) === stripPunct(b)

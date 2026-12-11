@@ -10,6 +10,8 @@ interface Props {
   learner: LearnerState
   onOpen(ep: EpisodeV2): void
   onReview(): void
+  onDrills(): void
+  drillWords: { id: string }[]
 }
 
 // Show colours (docs/design/README.md): office coral, dorm sky, flat-share green.
@@ -22,11 +24,12 @@ function greeting(): string {
   return h < 11 ? '早上好' : h < 18 ? '下午好' : '晚上好'
 }
 
-export function Feed({ series, episodes, learner, onOpen, onReview }: Props) {
+export function Feed({ series, episodes, learner, onOpen, onReview, onDrills, drillWords }: Props) {
   const continueEp = episodes.find((e) => !learner.episodesDone.includes(e.id)) ?? episodes[0]
   const [showId, setShowId] = useState(continueEp?.seriesId ?? series[0]?.id)
   const due = dueToday(learner).length
-  const bankSize = Object.keys(learner.expressions).length
+  const bankSize = Object.keys(learner.expressions).filter((id) => !id.startsWith('hsk:')).length
+  const drilled = drillWords.filter((w) => learner.expressions[w.id]).length
   const shown = episodes.filter((e) => e.seriesId === showId)
   const doneInShow = shown.filter((e) => learner.episodesDone.includes(e.id)).length
   const current = shown.find((e) => !learner.episodesDone.includes(e.id))
@@ -67,6 +70,17 @@ export function Feed({ series, episodes, learner, onOpen, onReview }: Props) {
         </span>
         <span className="goal-count">{due || ''}</span>
       </button>
+
+      {drillWords.length > 0 && (
+        <button className="drill-entry" onClick={onDrills}>
+          <span className="drill-entry-badge zh" aria-hidden="true">词</span>
+          <span className="goal-text">
+            <b className="zh">HSK 词汇练习</b>
+            <span>{drilled >= drillWords.length ? '全部学完 · 去复盘巩固' : `故事里没出现的词 · 已学 ${drilled} / ${drillWords.length}`}</span>
+          </span>
+          <span className="drill-entry-go" aria-hidden="true">›</span>
+        </button>
+      )}
 
       <h2 className="section-title">追剧</h2>
       <div className="show-row" role="tablist" aria-label="剧集">
