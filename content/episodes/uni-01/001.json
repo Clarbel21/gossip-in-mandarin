@@ -72,8 +72,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我去，今天都周三了。再不动手，真的火烧眉毛了。",
-      "en": "Oh man, it's already Wednesday. If we don't start now, we're really in trouble.",
+      "text": "我去，今天都周三了。再拖下去都拖到清明节了，真的火烧眉毛了。",
+      "en": "Oh man, it's already Wednesday. Keep dragging and we'll drag clear to Qingming Festival — we're really in trouble.",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -96,8 +96,8 @@
     },
     {
       "speaker": "akai",
-      "text": "帮他做？最后大家分数一样，凭啥啊？",
-      "en": "Do it for him? Then we all get the same grade — why should we?",
+      "text": "帮他做？最后大家的分数相等，凭啥啊？",
+      "en": "Do it for him? Then we all end up with equal grades — why should we?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -170,6 +170,13 @@
       "pauseAfterMs": 600
     },
     {
+      "speaker": "akai",
+      "text": "就他现在这个状态，下个月那个比赛，能摸到铜牌都算他运气好。",
+      "en": "The shape he's in now, even scraping a bronze medal at that tournament next month would take luck.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "等等等等！他回消息了！",
       "en": "Wait, wait! He replied!",
@@ -206,8 +213,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "你们说，现在是先把他臭骂一顿，还是赶紧去跟老师解释？",
-      "en": "What do you think — give him a proper earful first, or rush to explain to the teacher?",
+      "text": "你们说，现在是先把他臭骂一顿，还是赶紧拨打老师电话解释？",
+      "en": "What do you think — give him a proper earful first, or dial the teacher right away and explain?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -293,21 +300,25 @@
       "长久",
       "球星",
       "关爱",
-      "如一"
+      "如一",
+      "相等",
+      "拨打",
+      "铜牌",
+      "清明节"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.921760391198044,
-    "challengeShare": 0.08068459657701711,
+    "knownCoverage": 0.9147465437788018,
+    "challengeShare": 0.08755760368663594,
     "coverageByLevel": {
-      "1": 0.6210268948655256,
-      "2": 0.7652811735941321,
-      "3": 0.8410757946210269,
-      "4": 0.8704156479217604,
-      "5": 0.921760391198044,
-      "6": 0.9584352078239609,
-      "7": 0.9877750611246944
+      "1": 0.6152073732718893,
+      "2": 0.7534562211981567,
+      "3": 0.8317972350230415,
+      "4": 0.8663594470046083,
+      "5": 0.9147465437788018,
+      "6": 0.9608294930875576,
+      "7": 0.988479262672811
     },
     "aboveLevel": [
       "球星",
@@ -315,6 +326,8 @@
       "如一",
       "特",
       "费劲",
+      "拖",
+      "清明节",
       "运作",
       "支撑",
       "长久",
@@ -334,8 +347,10 @@
       "关爱",
       "啦",
       "大赛",
-      "版本"
+      "铜牌",
+      "版本",
+      "拨打"
     ],
-    "gradedAt": "2026-12-11T15:21:53.377Z"
+    "gradedAt": "2026-12-11T16:01:55.221Z"
   }
 }

@@ -59,8 +59,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "你想多了。买房，这数目可不小。这几天房价直线往上蹿，她家肯定急着出手别的房子。",
-      "en": "You're overthinking it. Buying a home — that's no small sum. Prices have been shooting straight up lately; her family's probably desperate to sell something.",
+      "text": "你想多了。买房，这数目可不小。这几天房价直线往上蹿，买下来就等着升值，她家肯定急着出手别的房子。",
+      "en": "You're overthinking it. Buying a home — that's no small sum. Prices have been shooting straight up lately; buy now and you're just waiting for the value to rise. Her family's probably desperate to sell something.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -133,6 +133,13 @@
       "text": "她还翻人家抽屉，看见个首饰盒就问是不是珠宝，你说气人不气人。",
       "en": "She even went through our drawers — saw a jewelry box and asked if it was real jewels. Can you believe it?",
       "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "没别的意思哈，再这么翻下去，咱都得报警叫民警来了，多尴尬嘛。",
+      "en": "No offense meant, but if she keeps going through our stuff like that, we'd have to call the police over — how awkward would that be?",
+      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -400,21 +407,23 @@
       "大街",
       "布满",
       "急救",
-      "珠宝"
+      "珠宝",
+      "升值",
+      "民警"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8849721706864564,
-    "challengeShare": 0.1150278293135436,
+    "knownCoverage": 0.8829787234042553,
+    "challengeShare": 0.11702127659574468,
     "coverageByLevel": {
-      "1": 0.601113172541744,
-      "2": 0.7161410018552876,
-      "3": 0.7717996289424861,
-      "4": 0.8218923933209648,
-      "5": 0.8849721706864564,
-      "6": 0.9313543599257885,
-      "7": 0.9703153988868275
+      "1": 0.5957446808510638,
+      "2": 0.7127659574468085,
+      "3": 0.7695035460992907,
+      "4": 0.8191489361702128,
+      "5": 0.8829787234042553,
+      "6": 0.9326241134751773,
+      "7": 0.9716312056737588
     },
     "aboveLevel": [
       "磨",
@@ -423,6 +432,7 @@
       "小区",
       "嘛",
       "房价",
+      "升值",
       "出手",
       "门铃",
       "好家伙",
@@ -437,6 +447,8 @@
       "抽屉",
       "首饰",
       "珠宝",
+      "民警",
+      "尴尬",
       "炒",
       "混",
       "股",
@@ -455,6 +467,6 @@
       "算了",
       "换成"
     ],
-    "gradedAt": "2026-12-11T15:52:32.905Z"
+    "gradedAt": "2026-12-11T16:01:48.104Z"
   }
 }

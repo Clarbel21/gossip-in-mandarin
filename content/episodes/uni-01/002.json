@@ -38,6 +38,13 @@
     },
     {
       "speaker": "tingting",
+      "text": "先等等，原帖写的是“一位戴眼镜的男性同学”，用词还挺正式的嘛。",
+      "en": "Hold on—the original post says \"a male student with glasses,\" pretty formal wording, huh.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
       "text": "先别急。说白了，咱们宿舍俩人戴眼镜，我和你，这怎么对得上？",
       "en": "Hold on. Plainly put, two people in this room wear glasses—me and you. How does that narrow anything down?",
       "tone": "deadpan",
@@ -114,8 +121,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "说不定他真有事。他这学期好像在准备西班牙语的考试，想把基础打得更扎实。",
-      "en": "Maybe he really is busy. It seems like he's preparing for a Spanish exam this semester, trying to build a more solid foundation.",
+      "text": "说不定他真有事。他这学期中期就开始准备西班牙语的考试了，想把基础打得更扎实。",
+      "en": "Maybe he really is busy. He started preparing for a Spanish exam around midterm this semester, trying to build a more solid foundation.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -191,6 +198,13 @@
       "text": "诶先别管食堂！我跟你们说，有人看见阿凯去外语协会了，还戴着眼镜！",
       "en": "Hey, forget the cafeteria! I heard someone saw Akai at the foreign languages society—wearing glasses!",
       "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "这可是文娱委员亲眼看见的，还能有假？",
+      "en": "The recreation committee officer saw it with her own eyes—how could it be fake?",
+      "tone": "excited",
       "pauseAfterMs": 300
     },
     {
@@ -350,20 +364,22 @@
   },
   "createdAt": "2026-12-01T03:38:04.528Z",
   "grading": {
-    "knownCoverage": 0.90744920993228,
-    "challengeShare": 0.09932279909706546,
+    "knownCoverage": 0.899581589958159,
+    "challengeShare": 0.10669456066945607,
     "coverageByLevel": {
-      "1": 0.6117381489841986,
-      "2": 0.7539503386004515,
-      "3": 0.8126410835214447,
-      "4": 0.8690744920993227,
-      "5": 0.90744920993228,
-      "6": 0.9480812641083521,
-      "7": 0.9751693002257337
+      "1": 0.606694560669456,
+      "2": 0.7468619246861925,
+      "3": 0.805439330543933,
+      "4": 0.8619246861924686,
+      "5": 0.899581589958159,
+      "6": 0.9476987447698745,
+      "7": 0.9748953974895398
     },
     "aboveLevel": [
       "表白",
       "不算",
+      "原",
+      "嘛",
       "就是说",
       "挨着",
       "路过",
@@ -374,6 +390,7 @@
       "缺陷",
       "冤枉",
       "有事",
+      "中期",
       "西班牙语",
       "扎实",
       "贴切",
@@ -384,12 +401,15 @@
       "民意",
       "球拍",
       "协会",
+      "文娱",
+      "委员",
+      "亲眼",
       "惦记",
       "全程",
       "机关",
       "啦"
     ],
-    "gradedAt": "2026-12-11T15:22:05.574Z"
+    "gradedAt": "2026-12-11T16:02:10.151Z"
   },
   "focus": {
     "words": [
@@ -407,7 +427,10 @@
       "球拍",
       "缺陷",
       "民意",
-      "扎实"
+      "扎实",
+      "男性",
+      "文娱",
+      "中期"
     ],
     "grammar": []
   }
