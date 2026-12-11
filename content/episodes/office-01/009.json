@@ -48,8 +48,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "不是，你听我说完。丽丽一上午都在传达'一切正常'，越说正常越不正常，这事儿也太蹊跷了好吧！",
-      "en": "No, hear me out. Lili spent all morning relaying 'everything's fine' — the more she says it's fine, the less fine it is. This is way too fishy!",
+      "text": "不是，你听我说完。丽丽一上午都在传达'一切正常'，越说正常越不正常，这事儿也太蹊跷了好吧！该不会真要刮一场裁员风暴吧？",
+      "en": "No, hear me out. Lili spent all morning relaying 'everything's fine' — the more she says it's fine, the less fine it is. This is way too fishy! Could a layoff storm actually be coming?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -80,15 +80,29 @@
     },
     {
       "speaker": "ajie",
+      "text": "行了行了。你这么崇拜周姐的判断，不如直接去崇拜那台打印机。",
+      "en": "Alright, alright. If you admire Zhou Jie's judgment that much, why not just worship the printer itself.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "Kevin上午开会才离谱，打着'监督项目'的旗号，搞得跟上面派来治理整顿似的，把我们这这那那盘问了一遍，项目数据、考勤记录，连小美的加班记录都翻出来了。",
       "en": "Kevin's meeting this morning was the real joke. Under the banner of 'supervising the projects,' like he'd been sent from above to clean house, he grilled us on everything: project data, attendance records, he even dug up Xiaomei's overtime records.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
+      "speaker": "zhoujie",
+      "text": "小朋友，Kevin常年就这做派，你别指望他哪天突然温柔。",
+      "en": "Kids, Kevin's been like this for years. Don't expect him to turn gentle one day.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
-      "text": "不会吧……是不是有人给他透风了？他到底想查出什么？这是要让谁背锅啊？",
-      "en": "No way… did someone leak info to him? What's he actually trying to find out? Who's he trying to pin this on?",
+      "text": "不会吧……是不是有人给他透风了？他到底想查出什么？这是要让谁背锅啊？还是在选拔谁留谁走？",
+      "en": "No way… did someone leak info to him? What's he actually trying to find out? Who's he trying to pin this on? Or is he picking who stays and who goes?",
       "tone": "curious",
       "pauseAfterMs": 400,
       "targets": [
@@ -267,7 +281,11 @@
       "治理",
       "如同",
       "监督",
-      "配置"
+      "配置",
+      "风暴",
+      "选拔",
+      "常年",
+      "崇拜"
     ],
     "grammar": [
       "g6-degree-adverbs",
@@ -275,21 +293,24 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9329268292682927,
-    "challengeShare": 0.11585365853658537,
+    "knownCoverage": 0.9335106382978723,
+    "challengeShare": 0.1276595744680851,
     "coverageByLevel": {
-      "1": 0.5609756097560976,
-      "2": 0.7012195121951219,
-      "3": 0.774390243902439,
-      "4": 0.8292682926829268,
-      "5": 0.8932926829268293,
-      "6": 0.9329268292682927,
-      "7": 0.9634146341463414
+      "1": 0.5638297872340425,
+      "2": 0.7021276595744681,
+      "3": 0.776595744680851,
+      "4": 0.824468085106383,
+      "5": 0.8803191489361702,
+      "6": 0.9335106382978723,
+      "7": 0.9680851063829787
     },
     "aboveLevel": [
       "财务",
       "年终",
+      "裁员",
       "谱",
+      "指望",
+      "温柔",
       "没落",
       "裁",
       "缓",
@@ -298,6 +319,6 @@
       "一眼",
       "分寸"
     ],
-    "gradedAt": "2026-12-11T13:46:27.877Z"
+    "gradedAt": "2026-12-11T14:02:12.476Z"
   }
 }

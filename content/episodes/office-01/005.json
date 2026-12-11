@@ -88,6 +88,13 @@
       "pauseAfterMs": 500
     },
     {
+      "speaker": "zhoujie",
+      "text": "还有个事儿，听楼下行政说，总经理今天一早就被叫去开会了。",
+      "en": "And another thing — heard from the admins downstairs that the GM got called into a meeting first thing this morning.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaolin",
       "text": "完了完了，我有个大胆的猜测：是小美！她今天一上午都没在工位上！",
       "en": "Oh no oh no, I have a bold theory: it's Xiaomei! She wasn't at her desk all morning!",
@@ -100,6 +107,13 @@
       "en": "Her? She's always the last to leave—she'd hardly hit the layoff quota. Doesn't fit.",
       "tone": "teasing",
       "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "不过真要被收购，第一个跌到地板价的就是咱们的期权。你品。",
+      "en": "Though if we do get acquired, the first thing to hit rock-bottom price is our stock options. Think about it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -120,8 +134,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶，我们聊天气预报呢，今年空调开得真早！",
-      "en": "Oh, we were just chatting about the weather — the AC's on so early this year!",
+      "text": "诶，我们聊天气预报呢，严寒预警都发了，空调开得真早！",
+      "en": "Oh, we were just chatting about the weather — there's even a cold-snap warning out. The AC's on so early this year!",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -161,6 +175,13 @@
       "targets": [
         "expr:yue-miao-yue-hei"
       ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，你们说，要是收购是真的，谁来继承总经理的位子啊？",
+      "en": "Hey hey, if the acquisition is real, who gets to inherit the GM's seat?",
+      "tone": "curious",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -370,7 +391,11 @@
       "处罚",
       "无效",
       "干涉",
-      "原告"
+      "原告",
+      "继承",
+      "总经理",
+      "严寒",
+      "地板"
     ],
     "grammar": [
       "g6-prefix",
@@ -378,16 +403,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9246753246753247,
-    "challengeShare": 0.11688311688311688,
+    "knownCoverage": 0.918552036199095,
+    "challengeShare": 0.13122171945701358,
     "coverageByLevel": {
-      "1": 0.5818181818181818,
-      "2": 0.7012987012987013,
-      "3": 0.8,
-      "4": 0.8337662337662337,
-      "5": 0.8883116883116883,
-      "6": 0.9246753246753247,
-      "7": 0.9792207792207792
+      "1": 0.5723981900452488,
+      "2": 0.6877828054298643,
+      "3": 0.7850678733031674,
+      "4": 0.8144796380090498,
+      "5": 0.8733031674208145,
+      "6": 0.918552036199095,
+      "7": 0.9705882352941176
     },
     "aboveLevel": [
       "撤",
@@ -395,8 +420,10 @@
       "憋",
       "口水",
       "传闻",
+      "行政",
       "裁员",
       "私下",
+      "位子",
       "裁",
       "罐",
       "瞎",
@@ -407,6 +434,6 @@
       "下手",
       "截"
     ],
-    "gradedAt": "2026-12-11T13:19:26.846Z"
+    "gradedAt": "2026-12-11T14:01:19.206Z"
   }
 }

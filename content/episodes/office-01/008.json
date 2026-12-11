@@ -75,8 +75,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "可我就是想知道嘛！打听一下又不犯法。",
-      "en": "But I just want to know! Asking around isn't illegal.",
+      "text": "可我就是想知道嘛！打听一下又不犯规，又不犯法。",
+      "en": "But I just want to know! Asking around breaks no rules and breaks no laws.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -129,6 +129,13 @@
       "en": "I was just curious, my hand just itched. I can't help it!",
       "tone": "confiding",
       "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "再说好奇就是我的信仰，你让我戒掉比登天还难。",
+      "en": "Besides, curiosity is basically my religion. Asking me to quit is harder than climbing to heaven.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "zhoujie",
@@ -189,8 +196,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "而且他势力不小，外部渠道一大把，客户全是他带来的。",
-      "en": "Plus he's got real influence — a huge pile of outside channels, and all the clients came with him.",
+      "text": "而且他势力不小，外部渠道一大把，大批客户全是他带来的。",
+      "en": "Plus he's got real influence — a huge pile of outside channels, and large batches of clients all came with him.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -210,8 +217,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "没看。改了一天bug，颈椎快断了。",
-      "en": "Didn't. Fixed bugs all day, my neck's about to give out.",
+      "text": "没看。改了一天bug，颈椎快断了，这日子够艰苦的。",
+      "en": "Didn't. Fixed bugs all day, my neck's about to give out. Rough life, huh.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -378,7 +385,11 @@
       "尽可能",
       "盛行",
       "高科技",
-      "感人"
+      "感人",
+      "艰苦",
+      "大批",
+      "信仰",
+      "犯规"
     ],
     "grammar": [
       "g6-yishi-yishi",
@@ -386,18 +397,18 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9670588235294117,
-    "challengeShare": 0.18032786885245902,
+    "knownCoverage": 0.9688888888888889,
+    "challengeShare": 0.17920353982300885,
     "coverageByLevel": {
-      "1": 0.5552941176470588,
-      "2": 0.7105882352941176,
-      "3": 0.7717647058823529,
-      "4": 0.8094117647058824,
-      "5": 0.8494117647058823,
-      "6": 0.9035294117647059,
-      "7": 0.9670588235294117
+      "1": 0.5488888888888889,
+      "2": 0.7066666666666667,
+      "3": 0.7688888888888888,
+      "4": 0.8066666666666666,
+      "5": 0.8488888888888889,
+      "6": 0.9088888888888889,
+      "7": 0.9688888888888889
     },
     "aboveLevel": [],
-    "gradedAt": "2026-12-11T13:46:27.873Z"
+    "gradedAt": "2026-12-11T14:01:59.286Z"
   }
 }
