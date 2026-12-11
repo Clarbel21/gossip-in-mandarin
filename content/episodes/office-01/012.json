@@ -80,8 +80,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "你放心去。她要是想忽悠你，反倒说明你还值得聊。",
-      "en": "Go, don't worry. If she's trying to sweet-talk you, that means you're still worth talking to.",
+      "text": "你放心去。她要是想忽悠你，恰恰说明你还值得聊。",
+      "en": "Go, don't worry. If she's trying to sweet-talk you, that precisely means you're still worth talking to.",
       "tone": "thoughtful",
       "pauseAfterMs": 600,
       "targets": [
@@ -104,15 +104,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "还暗示让我起草一份文档，说要“对部门职责加以划分”，让部门“实现增值”，还让我“发挥影响力”？我听糊涂了。",
-      "en": "And she hinted I should draft a new doc — saying we need to \"divide up department duties,\" that the department should \"create added value,\" and that I should \"exercise my influence\"? I'm lost.",
+      "text": "还暗示让我起草一份文档，说要“对部门职责加以划分”，通过构建新流程让部门“实现增值”，还让我“发挥影响力”？我听糊涂了。",
+      "en": "And she hinted I should draft a new doc — saying we need to \"divide up department duties,\" that by building new processes the department should \"create added value,\" and that I should \"exercise my influence\"? I'm lost.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "闹了半天，是让你们部门自己写裁员口径。到时候真裁了人，锅就是你们的。",
-      "en": "So after all that, they want your department to write the layoff wording yourselves. When the cuts actually land, the blame lands on you.",
+      "text": "闹了半天，是让你们部门自己写裁员口径。欺负你们话语权薄弱呗。到时候真裁了人，锅就是你们的。",
+      "en": "So after all that, they want your department to write the layoff wording yourselves — precisely because your voice is weak. When the cuts actually land, the blame lands on you.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -159,8 +159,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我就说嘛！肯定是Kevin和小美四处打听、在后面操作，想把烂账推到老员工头上，给周姐泼脏水！",
-      "en": "I knew it! It's gotta be Kevin and Xiaomei poking around everywhere and orchestrating this, dumping the mess on the veterans — splashing mud on Zhou-jie!",
+      "text": "我就说嘛！肯定是Kevin和小美四处打听、在后面操作，想把公司当取款机，把烂账推到老员工头上，给周姐泼脏水！",
+      "en": "I knew it! It's gotta be Kevin and Xiaomei poking around everywhere and orchestrating this, treating the company like their personal ATM, dumping the mess on the veterans — splashing mud on Zhou-jie!",
       "tone": "annoyed",
       "pauseAfterMs": 200,
       "targets": [
@@ -362,7 +362,11 @@
       "铅笔",
       "四处",
       "区分",
-      "增值"
+      "增值",
+      "薄弱",
+      "取款机",
+      "恰恰",
+      "构建"
     ],
     "grammar": [
       "g6-conj-sentences",
@@ -370,22 +374,21 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.937246963562753,
-    "challengeShare": 0.10909090909090909,
+    "knownCoverage": 0.9350393700787402,
+    "challengeShare": 0.11984282907662082,
     "coverageByLevel": {
-      "1": 0.5789473684210527,
-      "2": 0.7125506072874493,
-      "3": 0.8036437246963563,
-      "4": 0.8380566801619433,
-      "5": 0.8967611336032388,
-      "6": 0.937246963562753,
-      "7": 0.9817813765182186
+      "1": 0.5669291338582677,
+      "2": 0.702755905511811,
+      "3": 0.7933070866141733,
+      "4": 0.8267716535433071,
+      "5": 0.8858267716535433,
+      "6": 0.9350393700787402,
+      "7": 0.9803149606299213
     },
     "aboveLevel": [
       "露面",
       "裁",
       "血压",
-      "反倒",
       "抽屉",
       "谱",
       "流程",
@@ -394,6 +397,7 @@
       "糊涂",
       "裁员",
       "口径",
+      "话语",
       "坑",
       "糊",
       "和气",
@@ -402,6 +406,6 @@
       "呵",
       "棋"
     ],
-    "gradedAt": "2026-12-11T14:02:51.686Z"
+    "gradedAt": "2026-12-11T14:48:57.055Z"
   }
 }

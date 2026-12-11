@@ -65,9 +65,16 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "还有呢！昨晚我在健身房那一带跑步，就是那个休闲区，光线暗，我差点把小美认成别人——她和丽丽在一块儿。",
-      "en": "There's more! Last night I was running around the gym area—that leisure zone. The lighting there is dim, I almost mistook Xiaomei for someone else—she was with Lili.",
+      "text": "还有呢！昨晚我在健身房那一带跑步，就是那个休闲区，光线暗得跟黑夜似的，我差点把小美认成别人——她和丽丽在一块儿。",
+      "en": "There's more! Last night I was running around the gym area—that leisure zone. The lighting there was dark as night, I almost mistook Xiaomei for someone else—she was with Lili.",
       "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "难怪，那一带前阵子电力老出问题，灯忽明忽暗的。",
+      "en": "No wonder—that area's had electrical problems lately, lights flickering on and off.",
+      "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
@@ -133,6 +140,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "ajie",
+      "text": "得了吧，人家上周得了流感还来加班，哪个卧底能这么拼？",
+      "en": "Give me a break—she came in to work overtime last week even with the flu. What mole works that hard?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "zhoujie",
       "text": "别看人家职级低，说到底，谁跟谁走得近才是关键。",
       "en": "Don't be fooled by her low rank—at the end of the day, who's close to whom is what matters.",
@@ -182,8 +196,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "所以再省也省不出多少钱。到时候估计得天天吃盒饭，日子过得一点都不自在，再也不敢点外卖了。",
-      "en": "So no matter how much I save, it won't amount to much. I'd be eating boxed lunches every day, totally not at ease, and never dare order delivery again.",
+      "text": "所以再省也省不出多少钱，点外卖这块占我开销的比重太大了。到时候估计得天天吃盒饭，日子过得一点都不自在，再也不敢点外卖了。",
+      "en": "So no matter how much I save, it won't amount to much—delivery takes up way too big a share of my spending. I'd be eating boxed lunches every day, totally not at ease, and never dare order delivery again.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -387,7 +401,11 @@
       "自在",
       "办事处",
       "加盟",
-      "取款"
+      "取款",
+      "比重",
+      "电力",
+      "流感",
+      "黑夜"
     ],
     "grammar": [
       "g5-zai-ye",
@@ -395,16 +413,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8961864406779662,
-    "challengeShare": 0.11228813559322035,
+    "knownCoverage": 0.8884615384615384,
+    "challengeShare": 0.11923076923076924,
     "coverageByLevel": {
-      "1": 0.5550847457627118,
-      "2": 0.711864406779661,
-      "3": 0.7754237288135594,
-      "4": 0.8305084745762712,
-      "5": 0.8961864406779662,
-      "6": 0.9300847457627118,
-      "7": 0.9703389830508474
+      "1": 0.5442307692307692,
+      "2": 0.7,
+      "3": 0.7576923076923077,
+      "4": 0.8192307692307692,
+      "5": 0.8884615384615384,
+      "6": 0.925,
+      "7": 0.9673076923076923
     },
     "aboveLevel": [
       "打断",
@@ -413,6 +431,9 @@
       "发誓",
       "推理",
       "谱",
+      "黑夜",
+      "难怪",
+      "电力",
       "搞笑",
       "起劲",
       "外头",
@@ -423,12 +444,14 @@
       "加盟",
       "盯",
       "逗",
+      "流感",
       "权",
       "限",
       "取款",
       "顺",
       "裁",
       "撑",
+      "开销",
       "自在",
       "心思",
       "活儿",
@@ -441,6 +464,6 @@
       "印",
       "再说"
     ],
-    "gradedAt": "2026-12-11T14:26:52.006Z"
+    "gradedAt": "2026-12-11T14:49:18.715Z"
   }
 }

@@ -98,8 +98,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "小美？实习生陪老板出差？我还以为她只是活儿干得快呢。",
-      "en": "Xiao Mei? The intern going on a trip with the boss? I thought she was just a fast worker.",
+      "text": "小美？实习生陪老板出差？我还以为她只是活儿干得快呢，这是陷入什么好事了？",
+      "en": "Xiao Mei? The intern going on a trip with the boss? I thought she was just a fast worker — what lucky situation has she gotten herself into?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
@@ -156,8 +156,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "再说了，真裁到我头上，姐也不怕跟他打官司，八年的账总得算清楚吧？",
-      "en": "Besides, if they really laid me off, I wouldn't be afraid to take them to court. Eight years of dues — someone's got to settle that.",
+      "text": "再说了，真裁到我头上，姐也不怕跟他打官司，赔偿金我自己去领取，八年的账总得算清楚吧？",
+      "en": "Besides, if they really laid me off, I wouldn't be afraid to take them to court — I'd go collect the severance myself. Eight years of dues — someone's got to settle that.",
       "pauseAfterMs": 300
     },
     {
@@ -392,7 +392,9 @@
       "上班族",
       "写字楼",
       "打官司",
-      "高档"
+      "高档",
+      "陷入",
+      "领取"
     ],
     "grammar": [
       "g5-zhen-you-ni",
@@ -400,16 +402,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8912579957356077,
-    "challengeShare": 0.10874200426439233,
+    "knownCoverage": 0.8898128898128899,
+    "challengeShare": 0.1101871101871102,
     "coverageByLevel": {
-      "1": 0.6012793176972282,
-      "2": 0.7590618336886994,
-      "3": 0.8208955223880597,
-      "4": 0.8528784648187633,
-      "5": 0.8912579957356077,
-      "6": 0.929637526652452,
-      "7": 0.9637526652452025
+      "1": 0.5987525987525988,
+      "2": 0.7567567567567568,
+      "3": 0.8191268191268192,
+      "4": 0.8503118503118503,
+      "5": 0.8898128898128899,
+      "6": 0.9313929313929314,
+      "7": 0.9646569646569647
     },
     "aboveLevel": [
       "嘛",
@@ -421,6 +423,7 @@
       "本身",
       "哎",
       "活儿",
+      "陷入",
       "销",
       "超",
       "高档",
@@ -433,6 +436,7 @@
       "再说",
       "裁",
       "打官司",
+      "领取",
       "账",
       "聊",
       "可信",
@@ -442,6 +446,6 @@
       "不知",
       "哎呀"
     ],
-    "gradedAt": "2026-12-11T14:03:29.765Z"
+    "gradedAt": "2026-12-11T14:49:36.788Z"
   }
 }

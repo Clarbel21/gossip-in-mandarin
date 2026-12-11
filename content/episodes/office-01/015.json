@@ -138,8 +138,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "长话短说：Kevin 下周要带队去城里出差，参加一个行业峰会，见个大客户。",
-      "en": "To make a long story short: Kevin is leading a team to the city next week for an industry summit, to meet a big client.",
+      "text": "长话短说：Kevin 下周要带队去城里出差，参加一个行业峰会，顺便巩固一下客户关系。",
+      "en": "To make a long story short: Kevin is leading a team to the city next week for an industry summit, partly to strengthen ties with the client.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小美在帮他整理资料，那客户是做家电的，材料都提前给他备好了，说出差的时候用得上。就这么简单。",
-      "en": "Xiaomei is helping him organize the materials — the client is in home appliances, everything's ready in advance, for the trip. That's all.",
+      "text": "小美在帮他整理资料，那客户是做本土家电的，材料都提前给他备好了，说出差的时候用得上。就这么简单。",
+      "en": "Xiaomei is helping him organize the materials — the client is a local home-appliance maker, everything's ready in advance, for the trip. That's all.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -176,6 +176,13 @@
       "targets": [
         "expr:na-dao-bu-zhi-yu"
       ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "带新人嘛，我熟。到时候你们俩要是愿意来当学员，姐也收啊。",
+      "en": "Mentoring newcomers — that I know well. If you two ever want to sign up as my trainees, I'd take you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
@@ -212,8 +219,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "我想再找丽丽确认一下，结果她电话一下午都占线，不知道在跟谁打。",
-      "en": "I wanted to check with Lily, but her line's been busy all afternoon — no idea who she's talking to.",
+      "text": "我想再找丽丽确认一下，结果她电话一下午都占线，也不知道是故障还是一直在跟谁打。",
+      "en": "I wanted to check with Lily, but her line's been busy all afternoon — can't tell if it's a glitch or she's just been talking to someone the whole time.",
       "tone": "curious",
       "pauseAfterMs": 500
     },
@@ -367,7 +374,11 @@
       "审查",
       "家电",
       "峰会",
-      "爆发"
+      "爆发",
+      "故障",
+      "本土",
+      "巩固",
+      "学员"
     ],
     "grammar": [
       "g5-huoshi",
@@ -375,16 +386,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8983666061705989,
-    "challengeShare": 0.1088929219600726,
+    "knownCoverage": 0.8908145580589255,
+    "challengeShare": 0.11611785095320624,
     "coverageByLevel": {
-      "1": 0.6098003629764065,
-      "2": 0.7422867513611615,
-      "3": 0.8112522686025408,
-      "4": 0.8475499092558983,
-      "5": 0.8983666061705989,
-      "6": 0.9292196007259528,
-      "7": 0.9673321234119783
+      "1": 0.5979202772963604,
+      "2": 0.7365684575389948,
+      "3": 0.8058925476603119,
+      "4": 0.8422876949740035,
+      "5": 0.8908145580589255,
+      "6": 0.9306759098786829,
+      "7": 0.9688041594454073
     },
     "aboveLevel": [
       "裁",
@@ -403,11 +414,16 @@
       "审查",
       "带队",
       "峰会",
+      "顺便",
+      "巩固",
+      "本土",
       "家电",
       "新人",
+      "学员",
       "哦",
       "怪不得",
       "不知",
+      "故障",
       "外头",
       "哎",
       "特",
@@ -418,6 +434,6 @@
       "探",
       "直奔"
     ],
-    "gradedAt": "2026-12-11T14:26:52.010Z"
+    "gradedAt": "2026-12-11T14:49:29.465Z"
   }
 }
