@@ -76,8 +76,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "她说是土豆烧肉，还配了一份蔬菜，说是特意没放酱油，是她做给咱们302的。就这样？",
-      "en": "She says it's braised pork with potatoes, plus a side of vegetables — she made sure not to use soy sauce. She made it for our room 302. That's it?",
+      "text": "她说是一大盒土豆烧肉，还配了一份蔬菜，说是特意没放酱油，是她做给咱们302的。就这样？",
+      "en": "She says it's a big box of braised pork with potatoes, plus a side of vegetables — she made sure not to use soy sauce. She made it for our room 302. That's it?",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -374,20 +374,21 @@
     ],
     "grammar": [
       "g5-dao-weizhi",
-      "g5-yidan"
+      "g5-yidan",
+      "g6-num-adj-measure"
     ]
   },
   "grading": {
-    "knownCoverage": 0.8945736434108527,
-    "challengeShare": 0.11609907120743033,
+    "knownCoverage": 0.8950617283950617,
+    "challengeShare": 0.11556240369799692,
     "coverageByLevel": {
-      "1": 0.5720930232558139,
-      "2": 0.7085271317829457,
-      "3": 0.7767441860465116,
-      "4": 0.8294573643410853,
-      "5": 0.8945736434108527,
-      "6": 0.9209302325581395,
-      "7": 0.9751937984496124
+      "1": 0.5725308641975309,
+      "2": 0.7083333333333334,
+      "3": 0.7762345679012346,
+      "4": 0.8287037037037037,
+      "5": 0.8950617283950617,
+      "6": 0.9212962962962963,
+      "7": 0.9753086419753086
     },
     "aboveLevel": [
       "前方",
@@ -434,6 +435,6 @@
       "自言自语",
       "琢磨"
     ],
-    "gradedAt": "2026-12-11T13:58:31.812Z"
+    "gradedAt": "2026-12-11T14:31:00.858Z"
   }
 }

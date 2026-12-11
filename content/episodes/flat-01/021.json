@@ -91,8 +91,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "你们也别太凶嘛。人家瞒着我们，也可能是用心良苦，怕我们知道了心里有压力……这也是给我们面子嘛。",
-      "en": "Don't be too harsh, guys. Maybe he kept it from us with good intentions, worried it'd stress us out... it was sort of to save our face.",
+      "text": "你们也别太凶嘛。人家瞒着我们，或多或少也是用心良苦，怕我们知道了心里有压力……这也是给我们面子嘛。",
+      "en": "Don't be too harsh, guys. Keeping it from us was more or less out of good intentions, worried it'd stress us out... it was sort of to save our face.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -341,18 +341,20 @@
       "钟头",
       "许可"
     ],
-    "grammar": []
+    "grammar": [
+      "g6-huo-a-huo-b"
+    ]
   },
   "grading": {
-    "knownCoverage": 0.9064516129032258,
-    "challengeShare": 0.0998389694041868,
+    "knownCoverage": 0.9048387096774193,
+    "challengeShare": 0.10144927536231885,
     "coverageByLevel": {
       "1": 0.6225806451612903,
-      "2": 0.7403225806451613,
-      "3": 0.8129032258064516,
-      "4": 0.8612903225806452,
-      "5": 0.9064516129032258,
-      "6": 0.9290322580645162,
+      "2": 0.7387096774193549,
+      "3": 0.8112903225806452,
+      "4": 0.8596774193548387,
+      "5": 0.9048387096774193,
+      "6": 0.9274193548387096,
       "7": 0.9661290322580646
     },
     "aboveLevel": [
@@ -370,6 +372,7 @@
       "惯",
       "凶",
       "瞒",
+      "或多或少",
       "用心",
       "良",
       "卧",
@@ -385,6 +388,6 @@
       "小气",
       "溜"
     ],
-    "gradedAt": "2026-12-11T14:26:51.964Z"
+    "gradedAt": "2026-12-11T14:31:00.787Z"
   }
 }

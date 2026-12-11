@@ -48,8 +48,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "三块怎么了？我们可是消费者！食堂仗着没对手，才有资本趁开学集体涨价！这就是压迫！",
-      "en": "So what if it's three yuan? We're consumers! The canteen has no competition, so it can afford to raise prices across the board at the start of term! This is oppression!",
+      "text": "三块怎么了？无缘无故就涨价，我们可是消费者！食堂仗着没对手，才有资本趁开学集体涨价！这就是压迫！",
+      "en": "So what if it's three yuan? They raised it for no reason, and we're consumers! The canteen has no competition, so it can afford to raise prices across the board at the start of term! This is oppression!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -199,8 +199,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "省事是省事，可为了躲三块钱的队伍，多花三百，何苦呢？",
-      "en": "Convenient, sure. But spending 300 to avoid a three-yuan queue — why bother?",
+      "text": "省事是省事，可放着食堂不吃，为了躲三块钱的队伍多花三百，何苦呢？",
+      "en": "Convenient, sure. But skipping the canteen and spending 300 to avoid a three-yuan queue — why bother?",
       "tone": "teasing",
       "pauseAfterMs": 500,
       "targets": [
@@ -376,23 +376,27 @@
     ],
     "grammar": [
       "g5-de-liao",
-      "g5-zenme-dou"
+      "g5-zenme-dou",
+      "g6-fangzhe",
+      "g6-wu-a-wu-b"
     ]
   },
   "grading": {
-    "knownCoverage": 0.907563025210084,
-    "challengeShare": 0.09663865546218488,
+    "knownCoverage": 0.9051546391752577,
+    "challengeShare": 0.09896907216494845,
     "coverageByLevel": {
-      "1": 0.6071428571428571,
-      "2": 0.7542016806722689,
-      "3": 0.8172268907563025,
-      "4": 0.8550420168067226,
-      "5": 0.907563025210084,
-      "6": 0.9516806722689075,
-      "7": 0.976890756302521
+      "1": 0.6061855670103092,
+      "2": 0.7505154639175258,
+      "3": 0.8123711340206186,
+      "4": 0.8515463917525773,
+      "5": 0.9051546391752577,
+      "6": 0.9484536082474226,
+      "7": 0.977319587628866
     },
     "aboveLevel": [
       "至于",
+      "无缘",
+      "无故",
       "趁",
       "压迫",
       "开销",
@@ -417,6 +421,6 @@
       "嘛",
       "灵魂"
     ],
-    "gradedAt": "2026-12-11T14:26:52.058Z"
+    "gradedAt": "2026-12-11T14:31:00.835Z"
   }
 }

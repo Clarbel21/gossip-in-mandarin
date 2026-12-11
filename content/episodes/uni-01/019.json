@@ -193,8 +193,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "行了行了，我听婷婷的。你们……让我安静一分钟，我打这条消息打了十分钟。",
-      "en": "Enough, enough, I'll go with Tingting's way. Give me a quiet minute—I've been typing this message for ten minutes.",
+      "text": "行了行了，我听婷婷的。你们……让我安静一分钟，我左想右想，打这条消息打了十分钟。",
+      "en": "Enough, enough, I'll go with Tingting's way. Give me a quiet minute—I've been going back and forth, typing this message for ten minutes.",
       "tone": "confiding",
       "pauseAfterMs": 600
     },
@@ -224,8 +224,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "今天外面蓝天白云的，晴朗得吓人，宿舍里却安静得连呼吸都听得见。",
-      "en": "It's blue skies outside today, terrifyingly sunny, yet the dorm is so quiet you can hear us breathing.",
+      "text": "今天外面蓝天白云的，晴朗得吓人，宿舍里却一下子安静下来，连呼吸都听得见。",
+      "en": "It's blue skies outside today, terrifyingly sunny, yet the dorm suddenly goes quiet—you can hear us breathing.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -394,20 +394,22 @@
     ],
     "grammar": [
       "g5-time-adverbs",
-      "g5-buguan-zenyang"
+      "g5-buguan-zenyang",
+      "g6-zuo-a-you-b",
+      "g6-direction-state"
     ]
   },
   "grading": {
-    "knownCoverage": 0.9023569023569024,
-    "challengeShare": 0.10101010101010101,
+    "knownCoverage": 0.9031719532554258,
+    "challengeShare": 0.1001669449081803,
     "coverageByLevel": {
-      "1": 0.5740740740740741,
-      "2": 0.7289562289562289,
-      "3": 0.8047138047138047,
-      "4": 0.8468013468013468,
-      "5": 0.9023569023569024,
-      "6": 0.9292929292929293,
-      "7": 0.9713804713804713
+      "1": 0.5759599332220368,
+      "2": 0.7278797996661102,
+      "3": 0.8046744574290484,
+      "4": 0.8464106844741235,
+      "5": 0.9031719532554258,
+      "6": 0.9298831385642737,
+      "7": 0.9716193656093489
     },
     "aboveLevel": [
       "别看",
@@ -448,6 +450,6 @@
       "一行",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T14:26:52.090Z"
+    "gradedAt": "2026-12-11T14:31:00.862Z"
   }
 }

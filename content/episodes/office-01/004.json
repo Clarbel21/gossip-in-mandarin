@@ -121,7 +121,7 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "去就去呗，那地方我熟悉，外观还挺像样的，就当山里空气好，放松放松。",
+      "text": "去就去吧，那地方我熟悉，外观还挺像样的，就当山里空气好，放松放松。",
       "en": "Just go. I know that place well—it looks decent enough. Consider it fresh mountain air, a little break.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "更绝的是，听说连酒水都是去年的库存，行政都不敢订新的。",
-      "en": "Even better—they say even the drinks are last year's stock, Admin didn't dare order fresh ones.",
+      "text": "更绝的是，据行政自己说，连酒水都是去年的库存，都不敢订新的。",
+      "en": "Even better—according to Admin themselves, even the drinks are last year's stock; they didn't dare order fresh ones.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -399,20 +399,23 @@
     ],
     "grammar": [
       "g6-bushi-hai",
-      "g6-kan-ba-de"
+      "g6-kan-ba-de",
+      "g6-jiu-x-ba",
+      "g6-ju",
+      "g6-benci"
     ]
   },
   "grading": {
-    "knownCoverage": 0.9186440677966101,
-    "challengeShare": 0.12121212121212122,
+    "knownCoverage": 0.9206081081081081,
+    "challengeShare": 0.12080536912751678,
     "coverageByLevel": {
-      "1": 0.5508474576271186,
-      "2": 0.6898305084745763,
-      "3": 0.7915254237288135,
-      "4": 0.8288135593220339,
-      "5": 0.8898305084745762,
-      "6": 0.9186440677966101,
-      "7": 0.9694915254237289
+      "1": 0.5523648648648649,
+      "2": 0.6908783783783784,
+      "3": 0.7922297297297297,
+      "4": 0.8293918918918919,
+      "5": 0.8902027027027027,
+      "6": 0.9206081081081081,
+      "7": 0.9712837837837838
     },
     "aboveLevel": [
       "凝聚",
@@ -441,6 +444,6 @@
       "迟早",
       "随大溜"
     ],
-    "gradedAt": "2026-12-11T14:26:51.978Z"
+    "gradedAt": "2026-12-11T14:31:00.801Z"
   }
 }
