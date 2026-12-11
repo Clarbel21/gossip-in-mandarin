@@ -90,8 +90,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "智齿发炎，说是细菌感染。",
-      "en": "Wisdom tooth infection. They said it's a bacterial infection.",
+      "text": "智齿发炎，说是细菌感染，医生说病情不算重。",
+      "en": "Wisdom tooth infection. They said it's a bacterial infection — nothing serious.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -111,8 +111,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "可照片上你是在城南，那边没有直达的线路，坐到终点还得倒半天车。完了，穿帮了吧？",
-      "en": "But in the photo you're in the south of the city — no direct line there, you'd ride to the terminus and still have to transfer forever. Oh no, you've been caught out, haven't you?",
+      "text": "可照片上你是在城南，那片都算城乡结合部了，没有直达的线路，坐到终点还得倒半天车。完了，穿帮了吧？",
+      "en": "But in the photo you're way out in the south, almost city limits — no direct line there, you'd ride to the terminus and still transfer forever. Oh no, you've been caught out, haven't you?",
       "tone": "twist",
       "pauseAfterMs": 600,
       "targets": [
@@ -393,7 +393,9 @@
       "约定",
       "信念",
       "热水器",
-      "报考"
+      "报考",
+      "病情",
+      "城乡"
     ],
     "grammar": [
       "g6-na-dao-shi",
@@ -403,16 +405,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9382978723404255,
-    "challengeShare": 0.09787234042553192,
+    "knownCoverage": 0.9377593360995851,
+    "challengeShare": 0.1016597510373444,
     "coverageByLevel": {
-      "1": 0.6,
-      "2": 0.7319148936170212,
-      "3": 0.7914893617021277,
-      "4": 0.8425531914893617,
-      "5": 0.902127659574468,
-      "6": 0.9382978723404255,
-      "7": 0.9829787234042553
+      "1": 0.5954356846473029,
+      "2": 0.7282157676348547,
+      "3": 0.7904564315352697,
+      "4": 0.8402489626556017,
+      "5": 0.8983402489626556,
+      "6": 0.9377593360995851,
+      "7": 0.983402489626556
     },
     "aboveLevel": [
       "拎",
@@ -420,13 +422,13 @@
       "糊",
       "发型",
       "感染",
+      "不算",
       "消",
       "直达",
       "说到底",
       "裁员",
       "传闻",
       "丢人",
-      "不算",
       "熬",
       "率",
       "哎",
@@ -434,6 +436,6 @@
       "年终",
       "哦"
     ],
-    "gradedAt": "2026-12-11T15:52:32.922Z"
+    "gradedAt": "2026-12-11T16:07:36.817Z"
   }
 }

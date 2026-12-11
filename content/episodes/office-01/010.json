@@ -41,8 +41,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "你昨晚几点睡的？睡眠不足，最容易脑补了。你这脑补是自学成才吧？",
-      "en": "What time did you go to bed last night? Not enough sleep makes you imagine things. Did you teach yourself that, or what?",
+      "text": "你昨晚几点睡的？睡眠不足，你这想象力就容易发病，最容易脑补了。你这脑补是自学成才吧？",
+      "en": "What time did you go to bed last night? Not enough sleep and your imagination starts acting up — that's when you imagine things most. Did you teach yourself that, or what?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -72,8 +72,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "行吧，饭后消食，你的想象力也算个节目。",
-      "en": "Fine. After-dinner entertainment — your imagination counts as part of the show.",
+      "text": "行吧，饭后消食，你这套影迷级别的脑补，也算个节目。",
+      "en": "Fine. After-dinner entertainment — your movie-fan-level imagination counts as part of the show.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -144,8 +144,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "你少来！那你说，早不宣布晚不宣布，偏偏挑团建这种场合？",
-      "en": "Oh come off it! Then tell me — why announce now of all times, at a team dinner of all places?",
+      "text": "你少来！那你说，早不宣布晚不宣布，偏偏挑团建这种场合，能不考虑时机这些因素？",
+      "en": "Oh come off it! Then tell me — why announce now of all times, at a team dinner of all places? You don't think timing was a factor?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -254,6 +254,13 @@
       "en": "Ajie, pause a second on your way out. Do you still want that tooth looked at? I'll book the specialist slot for you tomorrow — I have my own connections at the dental clinic.",
       "tone": "thoughtful",
       "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶阿杰，牙这东西一发病可不讲理，疼起来半边血管都跟着跳，你还是赶紧看吧！",
+      "en": "Hey Ajie, teeth don't play fair once they act up — when it hurts, the veins on half your face throb along. You'd better get it checked!",
+      "tone": "excited",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
@@ -411,7 +418,11 @@
       "最终",
       "自学",
       "众多",
-      "道教"
+      "道教",
+      "血管",
+      "发病",
+      "影迷",
+      "因素"
     ],
     "grammar": [
       "g6-zao-bu-wan-bu",
@@ -423,16 +434,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9312839059674503,
-    "challengeShare": 0.14234234234234233,
+    "knownCoverage": 0.9294117647058824,
+    "challengeShare": 0.1490787269681742,
     "coverageByLevel": {
-      "1": 0.5840867992766727,
-      "2": 0.6962025316455697,
-      "3": 0.7938517179023508,
-      "4": 0.8318264014466547,
-      "5": 0.8842676311030742,
-      "6": 0.9312839059674503,
-      "7": 0.9746835443037974
+      "1": 0.5764705882352941,
+      "2": 0.6873949579831933,
+      "3": 0.7848739495798319,
+      "4": 0.8235294117647058,
+      "5": 0.8756302521008403,
+      "6": 0.9294117647058824,
+      "7": 0.9714285714285714
     },
     "aboveLevel": [
       "裁员",
@@ -440,6 +451,7 @@
       "成才",
       "眼神",
       "消",
+      "级别",
       "财务",
       "开口",
       "一手",
@@ -459,6 +471,6 @@
       "路子",
       "挂号"
     ],
-    "gradedAt": "2026-12-11T15:52:32.930Z"
+    "gradedAt": "2026-12-11T16:08:30.600Z"
   }
 }

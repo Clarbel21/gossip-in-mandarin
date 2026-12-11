@@ -125,8 +125,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我就是一时好奇、一时手痒，控制不住嘛！",
-      "en": "I was just curious, my hand just itched. I can't help it!",
+      "text": "我就是一时好奇、一时手痒，控制不住嘛！好奇又不污染空气。",
+      "en": "I was just curious, my hand just itched, I can't help it! Curiosity doesn't pollute the air.",
       "tone": "confiding",
       "pauseAfterMs": 200
     },
@@ -203,8 +203,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "而且他势力不小，外部渠道一大把，大批客户全是他带来的，那支队伍还是他来了以后自己创建的。",
-      "en": "Plus he's got real influence — a huge pile of outside channels, large batches of clients all came with him, and that team of his was one he built himself after arriving.",
+      "text": "而且他势力不小，外部渠道一大把，大批客户全是他带来的，那支队伍还是他来了以后自己创建的，连原有的客户都快被他撬走了。",
+      "en": "Plus he's got real influence — a huge pile of outside channels, large batches of clients all came with him, that team was built by himself after arriving, and even our original clients are being poached by him.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -216,6 +216,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "xiaolin",
+      "text": "可不是嘛，他那口吻好似整个公司离了他就转不动了。",
+      "en": "Exactly — the way he talks, you'd think the whole company would grind to a halt without him.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "ajie",
       "text": "上周大会他原话：'加班不要计较个人花费。'行吧。",
       "en": "His exact words at the big meeting last week: 'Don't count personal expenses when working overtime.' Fine.",
@@ -224,8 +231,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "昨晚半决赛看了吗？绝了！最后那个球太感人了，我差点哭出来。",
-      "en": "Did you watch the semifinal last night? Incredible! That final play was so moving I almost cried.",
+      "text": "就这还给我们广阔空间呢，我看加班费没影儿，人权先没了。",
+      "en": "And that's their 'vast room to grow'? I see no overtime pay in sight — but our human rights? Gone first.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "昨晚半决赛看了吗？绝了！最后那个球太感人了，我差点哭出来，最后就算只拿个季军也值了。",
+      "en": "Did you watch the semifinal last night? Incredible! That final play was so moving I almost cried — even if they end up with just third place, it was worth it.",
       "tone": "excited",
       "pauseAfterMs": 200
     },
@@ -410,7 +424,12 @@
       "花费",
       "挨打",
       "融合",
-      "策略"
+      "策略",
+      "污染",
+      "原有",
+      "季军",
+      "好似",
+      "人权"
     ],
     "grammar": [
       "g6-yishi-yishi",
@@ -419,18 +438,18 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9727095516569201,
-    "challengeShare": 0.1786407766990291,
+    "knownCoverage": 0.9721254355400697,
+    "challengeShare": 0.17881944444444445,
     "coverageByLevel": {
-      "1": 0.5516569200779727,
-      "2": 0.6998050682261209,
-      "3": 0.7660818713450293,
-      "4": 0.8070175438596491,
-      "5": 0.8460038986354775,
-      "6": 0.9181286549707602,
-      "7": 0.9727095516569201
+      "1": 0.5505226480836237,
+      "2": 0.6916376306620209,
+      "3": 0.7630662020905923,
+      "4": 0.8031358885017421,
+      "5": 0.8432055749128919,
+      "6": 0.9181184668989547,
+      "7": 0.9721254355400697
     },
     "aboveLevel": [],
-    "gradedAt": "2026-12-11T15:27:48.151Z"
+    "gradedAt": "2026-12-11T16:08:03.843Z"
   }
 }
