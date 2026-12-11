@@ -104,6 +104,13 @@
     },
     {
       "speaker": "laowang",
+      "text": "你还别说，他开会就那样：'大家有什么意见，我们一定虚心听取。'官腔一套一套的。",
+      "en": "Oh he definitely does — at meetings he's all like: 'If anyone has suggestions, we'll gladly listen to them.' Official-speak through and through.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
       "text": "他去年全票当选的，坐那桌的时候，旁边好像还有个女生。",
       "en": "He got elected unanimously last year — and when he sat at that table, there seemed to be a girl next to him.",
       "tone": "teasing",
@@ -214,8 +221,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "那还商量啥，直接举报，把材料提交上去！奖学金的公平是大事，这事不能拖。",
-      "en": "Then what's there to discuss? Report it and submit the materials directly! Scholarship fairness is a big deal, we can't sit on this.",
+      "text": "那还商量啥，直接举报，把材料提交上去！奖学金的公平是大事，这种事就是在污染评选的风气，不能拖。",
+      "en": "Then what's there to discuss? Report it and submit the materials directly! Scholarship fairness is a big deal — this kind of thing poisons the whole selection process, we can't sit on it.",
       "tone": "excited",
       "pauseAfterMs": 400
     },
@@ -228,6 +235,13 @@
       "targets": [
         "expr:mo-di"
       ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "对了，具体怎么谈，可以借鉴一下上次隔壁班的做法，先私聊、留好记录，稳妥。",
+      "en": "Oh and, for how to actually talk to him, we could borrow from what the other class did last time — chat privately first, keep records, play it safe.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -386,7 +400,10 @@
       "通话",
       "薯条",
       "过后",
-      "提交"
+      "提交",
+      "污染",
+      "借鉴",
+      "听取"
     ],
     "grammar": [
       "g5-wei-de-shi",
@@ -396,16 +413,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8835978835978836,
-    "challengeShare": 0.11816578483245149,
+    "knownCoverage": 0.8784440842787682,
+    "challengeShare": 0.12317666126418152,
     "coverageByLevel": {
-      "1": 0.5908289241622575,
-      "2": 0.7213403880070547,
-      "3": 0.8042328042328042,
-      "4": 0.8518518518518519,
-      "5": 0.8835978835978836,
-      "6": 0.9241622574955908,
-      "7": 0.9611992945326279
+      "1": 0.580226904376013,
+      "2": 0.7147487844408428,
+      "3": 0.7990275526742301,
+      "4": 0.8444084278768234,
+      "5": 0.8784440842787682,
+      "6": 0.9222042139384117,
+      "7": 0.9627228525121556
     },
     "aboveLevel": [
       "炸",
@@ -421,6 +438,9 @@
       "啦",
       "不见得",
       "看得起",
+      "别说",
+      "听取",
+      "腔",
       "样",
       "料",
       "薯条",
@@ -435,10 +455,14 @@
       "特意",
       "举报",
       "提交",
+      "风气",
       "拖",
       "私下",
       "好心",
       "坏事",
+      "借鉴",
+      "聊",
+      "稳妥",
       "流程",
       "对抗",
       "赌",
@@ -449,6 +473,6 @@
       "哎",
       "不知"
     ],
-    "gradedAt": "2026-12-11T15:12:54.763Z"
+    "gradedAt": "2026-12-11T15:24:17.286Z"
   }
 }

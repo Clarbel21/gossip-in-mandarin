@@ -79,7 +79,7 @@
     },
     {
       "speaker": "akai",
-      "text": "诶等下，我想起来了，那天一大早我在操场跑步，远远就望见大刘跟学生会主席说话。",
+      "text": "诶等下，我想起来了，那天一大早我在操场奔跑，远远就望见大刘跟学生会主席说话。",
       "en": "Oh wait, now I remember — early that morning I was running on the track and spotted Da Liu from way off, talking with the student council president.",
       "tone": "twist",
       "pauseAfterMs": 600
@@ -157,9 +157,16 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "tingting",
+      "text": "是啊，他爸住院那阵儿我去过一次，病房里常常就他一个人守着，看着都难受。",
+      "en": "Yeah, I visited once when his dad was in the hospital — often he was the only one in the ward keeping watch. It was hard to see.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
-      "text": "那今晚碰见小雨，大刘那事怎么办？总不能当场逼问吧。",
-      "en": "So tonight when we meet Xiaoyu, what about Da Liu's thing? We can't grill him in front of her.",
+      "text": "那今晚碰见小雨，大刘那事怎么办？他到现在仍旧一个字没提，总不能当场逼问吧。",
+      "en": "So tonight when we meet Xiaoyu, what about Da Liu's thing? He still hasn't said a word about it — we can't grill him in front of her.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -205,6 +212,13 @@
       "speaker": "laowang",
       "text": "去去去，说正事呢。反正今晚谁都别先开口，有话回头尽管跟我说，懂吧？",
       "en": "Cut it out, we're being serious. Anyway, nobody speaks first tonight — if anything comes up, feel free to tell me later, got it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "对了，天气预报说今晚有暴雨，一会儿都把伞带上啊，别到时候淋成落汤鸡。",
+      "en": "Oh right, the forecast says there'll be a rainstorm tonight — everyone bring an umbrella, don't get soaked.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -356,7 +370,11 @@
       "望见",
       "选举",
       "协助",
-      "洗衣粉"
+      "洗衣粉",
+      "仍旧",
+      "暴雨",
+      "奔跑",
+      "病房"
     ],
     "grammar": [
       "g5-yiju",
@@ -364,16 +382,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8900634249471459,
-    "challengeShare": 0.11416490486257928,
+    "knownCoverage": 0.8909774436090225,
+    "challengeShare": 0.11278195488721804,
     "coverageByLevel": {
-      "1": 0.5983086680761099,
-      "2": 0.7357293868921776,
-      "3": 0.7991543340380549,
-      "4": 0.8393234672304439,
-      "5": 0.8900634249471459,
-      "6": 0.9365750528541226,
-      "7": 0.9682875264270613
+      "1": 0.6015037593984962,
+      "2": 0.7387218045112782,
+      "3": 0.8007518796992481,
+      "4": 0.8439849624060151,
+      "5": 0.8909774436090225,
+      "6": 0.9379699248120301,
+      "7": 0.9680451127819549
     },
     "aboveLevel": [
       "嘛",
@@ -382,6 +400,7 @@
       "渠道",
       "就是说",
       "一大早",
+      "奔跑",
       "远远",
       "望见",
       "选举",
@@ -398,10 +417,13 @@
       "当面",
       "圈子",
       "探",
+      "病房",
       "逼",
       "思路",
       "啦",
       "开口",
+      "暴雨",
+      "淋",
       "不知",
       "歌星",
       "出场",
@@ -410,6 +432,6 @@
       "捎",
       "洗衣粉"
     ],
-    "gradedAt": "2026-12-11T15:12:54.770Z"
+    "gradedAt": "2026-12-11T15:24:28.659Z"
   }
 }

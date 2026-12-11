@@ -105,6 +105,13 @@
       "pauseAfterMs": 200
     },
     {
+      "speaker": "laowang",
+      "text": "家人们，我还听说他下雨天就披件雨衣送单，摔了好几回都没跟咱们提过一个字。",
+      "en": "Guys, I also heard he'd just throw on a raincoat to deliver in the rain — fell several times and never said a word to us.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "我打算找他好好聊聊，作业重新分工，把他落下的匀出来，这样周末就能补上。",
       "en": "I'm gonna have a proper talk with him and re-split the work — shift over what he's missed so he can catch up over the weekend.",
@@ -358,7 +365,8 @@
       "摩托",
       "水灾",
       "纠纷",
-      "担忧"
+      "担忧",
+      "雨衣"
     ],
     "grammar": [
       "g5-compare5",
@@ -366,16 +374,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8702830188679245,
-    "challengeShare": 0.12971698113207547,
+    "knownCoverage": 0.8761061946902655,
+    "challengeShare": 0.12389380530973451,
     "coverageByLevel": {
-      "1": 0.5613207547169812,
-      "2": 0.6933962264150944,
-      "3": 0.7641509433962265,
-      "4": 0.8183962264150944,
-      "5": 0.8702830188679245,
-      "6": 0.910377358490566,
-      "7": 0.9599056603773585
+      "1": 0.5685840707964602,
+      "2": 0.7035398230088495,
+      "3": 0.7699115044247787,
+      "4": 0.8230088495575221,
+      "5": 0.8761061946902655,
+      "6": 0.915929203539823,
+      "7": 0.9623893805309734
     },
     "aboveLevel": [
       "懒得",
@@ -393,6 +401,7 @@
       "嘛",
       "截",
       "怪不得",
+      "雨衣",
       "聊",
       "分工",
       "落下",
@@ -413,6 +422,6 @@
       "算是",
       "私下"
     ],
-    "gradedAt": "2026-12-11T13:57:59.056Z"
+    "gradedAt": "2026-12-11T15:24:00.617Z"
   }
 }

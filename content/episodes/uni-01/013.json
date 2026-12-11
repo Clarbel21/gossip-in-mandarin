@@ -48,8 +48,8 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死，这不就是打份工嘛，赚点零花钱，有什么好看的。",
-      "en": "LOL, isn't this just a part-time job? Making some pocket money, what's there to look at?",
+      "text": "笑死，这不就是打份工嘛，现在大学生打工挺主流的，赚点零花钱，有什么好看的。",
+      "en": "LOL, isn't this just a part-time job? Working part-time is totally mainstream for students now — making some pocket money, what's there to look at?",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -153,8 +153,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我猜他有苦说不出。你忘了有传闻说评选有人开后门？这种话传出去挺损害人家名声的。",
-      "en": "My guess is he's suffering in silence. Did you forget the rumor that someone pulled strings in the selection? If that kind of talk spreads, it really hurts his reputation.",
+      "text": "我猜他有苦说不出。你忘了有传闻说评选有人开后门？这种话传出去，人家名声得遭到多大损害啊。",
+      "en": "My guess is he's suffering in silence. Did you forget the rumor that someone pulled strings in the selection? If that kind of talk spreads, imagine the damage it'd do to his reputation.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -351,7 +351,9 @@
       "补习",
       "物质",
       "诞生",
-      "番茄"
+      "番茄",
+      "主流",
+      "遭到"
     ],
     "grammar": [
       "g5-zai-kanlai",
@@ -361,16 +363,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8859315589353612,
-    "challengeShare": 0.11977186311787072,
+    "knownCoverage": 0.8841121495327103,
+    "challengeShare": 0.12149532710280374,
     "coverageByLevel": {
-      "1": 0.5950570342205324,
-      "2": 0.7338403041825095,
-      "3": 0.8079847908745247,
-      "4": 0.8498098859315589,
-      "5": 0.8859315589353612,
-      "6": 0.9296577946768061,
-      "7": 0.9771863117870723
+      "1": 0.5925233644859813,
+      "2": 0.7345794392523365,
+      "3": 0.8074766355140187,
+      "4": 0.8485981308411215,
+      "5": 0.8841121495327103,
+      "6": 0.930841121495327,
+      "7": 0.9775700934579439
     },
     "aboveLevel": [
       "路过",
@@ -379,6 +381,7 @@
       "餐",
       "亲眼",
       "嘛",
+      "主流",
       "赚",
       "零花钱",
       "补习",
@@ -405,6 +408,7 @@
       "评选",
       "传出",
       "名声",
+      "遭到",
       "生活费",
       "戳",
       "澄清",
@@ -417,6 +421,6 @@
       "瞎",
       "议"
     ],
-    "gradedAt": "2026-12-11T15:12:54.756Z"
+    "gradedAt": "2026-12-11T15:23:54.653Z"
   }
 }
