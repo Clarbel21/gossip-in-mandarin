@@ -55,8 +55,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "哎呀，人我已经'邀请'到客厅了哈。没别的意思，就是表示一下关怀嘛。",
-      "en": "Oh, I've already 'invited' him to the living room. No offense meant—just showing a little care.",
+      "text": "哎呀，人我已经'邀请'到客厅了哈，他一敲门我就赶忙去开的。没别的意思，就是表示一下关怀嘛。",
+      "en": "Oh, I've already 'invited' him to the living room—the second he knocked I hurried right down to open the door. No offense meant—just showing a little care.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -82,8 +82,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧……阿豪，你就说嘛，我们又不是要审你。",
-      "en": "I think... Ahao, just tell us, we're not interrogating you.",
+      "text": "我觉得吧……阿豪，你就说嘛，我们又不是要审你，就当咨询嘛。",
+      "en": "I think... Ahao, just tell us, we're not interrogating you—think of it as a friendly consultation.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -133,8 +133,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "他刚才小声说了……不是为猫。那是为了什么啊？",
-      "en": "He just whispered... it wasn't about the cat. Then what was it for?",
+      "text": "他刚才小声说了……不是为猫。那是为了什么啊？该不会是陷入什么麻烦了吧？",
+      "en": "He just whispered... it wasn't about the cat. Then what was it for? Could he have gotten himself into some kind of trouble?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -381,7 +381,10 @@
       "低于",
       "分成",
       "全世界",
-      "关怀"
+      "关怀",
+      "咨询",
+      "陷入",
+      "赶忙"
     ],
     "grammar": [
       "g5-mei-a-mei-b",
@@ -389,27 +392,30 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8933601609657947,
-    "challengeShare": 0.10663983903420524,
+    "knownCoverage": 0.8901734104046243,
+    "challengeShare": 0.10982658959537572,
     "coverageByLevel": {
-      "1": 0.5694164989939637,
-      "2": 0.7303822937625755,
-      "3": 0.7887323943661971,
-      "4": 0.8289738430583501,
-      "5": 0.8933601609657947,
-      "6": 0.9235412474849095,
-      "7": 0.9577464788732394
+      "1": 0.5722543352601156,
+      "2": 0.7302504816955684,
+      "3": 0.7880539499036608,
+      "4": 0.8265895953757225,
+      "5": 0.8901734104046243,
+      "6": 0.9267822736030829,
+      "7": 0.9595375722543352
     },
     "aboveLevel": [
       "要不",
       "理",
       "惊",
       "哎呀",
+      "赶忙",
       "嘛",
       "审",
+      "咨询",
       "聊",
       "折腾",
       "瞎",
+      "陷入",
       "赚",
       "房价",
       "第一手",
@@ -428,6 +434,6 @@
       "白白",
       "威胁"
     ],
-    "gradedAt": "2026-12-10T15:26:43.818Z"
+    "gradedAt": "2026-12-11T13:11:19.579Z"
   }
 }

@@ -79,8 +79,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "我就随口一说哈，她越是热情，我心越慌，这种人一般心眼儿多。",
-      "en": "Just saying, but the warmer she is, the more my heart sinks — people like that usually have a lot of tricks up their sleeve.",
+      "text": "我就随口一说哈，她越是热情，我心越慌，这种人的定位就是来办事的，一般心眼儿多。",
+      "en": "Just saying, but the warmer she is, the more my heart sinks — she came with an agenda, people like that usually have a lot of tricks up their sleeve.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -96,8 +96,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "好客？她拉着阿晴聊了二十分钟钢琴，又聊她爸当年在刘阿姨小区修建的事，愣是没提猫一个字。",
-      "en": "A warm person? She spent twenty minutes with Aqing talking piano, then her dad helping build things in Liu Ayi's complex — never once mentioned the cat.",
+      "text": "好客？她定位清楚得很，就是冲猫来的。她拉着阿晴聊了二十分钟钢琴，又聊她爸当年在刘阿姨小区修建的事，愣是没提猫一个字。",
+      "en": "A warm person? Her target was clear from the start — the cat. She spent twenty minutes with Aqing talking piano, then her dad helping build things in Liu Ayi's complex — never once mentioned the cat.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -176,15 +176,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "看什么悬？直接拒绝！差价几十万呢，她还想着天上掉馅饼？",
-      "en": "Shaky what? Just refuse her! The price difference is tens of thousands — she thinks luck falls from the sky?",
+      "text": "看什么悬？直接拒绝！这事儿用得着商量吗？差价几十万呢，她还想着天上掉馅饼？",
+      "en": "Shaky what? Just refuse her! What's there to negotiate? The price difference is tens of thousands — she thinks luck falls from the sky?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
-      "text": "答应也好，拒绝也好，先别把话说死嘛，人跟人总得互相尊重，得给台阶，不然以后抬头不见低头见的。",
-      "en": "Whether we agree or refuse, let's not slam the door — people need to respect each other, so give her a way out; we still have to see each other around.",
+      "text": "答应也好，拒绝也好，都别走极端嘛，先别把话说死，人跟人总得互相尊重，得给台阶，不然以后抬头不见低头见的。",
+      "en": "Whether we agree or refuse, let's not go to extremes or slam the door — people need to respect each other, so give her a way out; we still have to see each other around.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -358,7 +358,10 @@
       "修建",
       "尊重",
       "只不过",
-      "主观"
+      "主观",
+      "用得着",
+      "定位",
+      "极端"
     ],
     "grammar": [
       "g5-shenglue",
@@ -366,16 +369,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9130434782608695,
-    "challengeShare": 0.09316770186335403,
+    "knownCoverage": 0.9076620825147348,
+    "challengeShare": 0.09823182711198428,
     "coverageByLevel": {
-      "1": 0.5797101449275363,
-      "2": 0.7474120082815735,
-      "3": 0.8095238095238095,
-      "4": 0.8467908902691511,
-      "5": 0.9130434782608695,
-      "6": 0.9399585921325052,
-      "7": 0.9855072463768116
+      "1": 0.5756385068762279,
+      "2": 0.7426326129666012,
+      "3": 0.8055009823182712,
+      "4": 0.8447937131630648,
+      "5": 0.9076620825147348,
+      "6": 0.9410609037328095,
+      "7": 0.9842829076620825
     },
     "aboveLevel": [
       "梳",
@@ -384,6 +387,7 @@
       "要不",
       "夸",
       "塞",
+      "定位",
       "好客",
       "聊",
       "小区",
@@ -401,6 +405,8 @@
       "说真的",
       "撕",
       "悬",
+      "用得着",
+      "极端",
       "嘛",
       "不见",
       "低头",
@@ -408,6 +414,6 @@
       "算了",
       "开口"
     ],
-    "gradedAt": "2026-12-10T15:47:20.946Z"
+    "gradedAt": "2026-12-11T13:11:45.824Z"
   }
 }

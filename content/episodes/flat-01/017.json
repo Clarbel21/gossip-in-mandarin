@@ -37,6 +37,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "dayu",
+      "text": "骑个摩托车来的，后备箱里全是礼盒，阵仗大得很。",
+      "en": "She came on a motorbike, boxes of gifts stuffed in the storage—quite the production.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaozhou",
       "text": "那个……要不我们装作没人在家，从后门逃跑？",
       "en": "Um... maybe we pretend no one's home and escape out the back?",
@@ -100,8 +107,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "她还让我劝刘阿姨，说什么早点达成协议对大家都好嘛。",
-      "en": "She even asked me to talk Liu Ayi around, saying reaching a deal early would be good for everyone.",
+      "text": "她还让我劝刘阿姨，说她爸人挺强势的，说什么早点达成协议对大家都好嘛。",
+      "en": "She even asked me to talk Liu Ayi around, saying her dad is a forceful guy and that reaching a deal early would be good for everyone.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -124,8 +131,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "她说会给我们租金优惠哈，听着是能捡便宜，可我总觉得哪儿不对劲嘛。",
-      "en": "She offered a rent discount. Sounds like a bargain, but something feels off.",
+      "text": "她说会给我们租金优惠哈，听着是能捡便宜，可不知道什么缘故，我总觉得哪儿不对劲嘛。",
+      "en": "She offered a rent discount. Sounds like a bargain, but for some reason something just feels off.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -238,8 +245,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "他上周明明跟我说……说出差了……那我这些天算什么哈？",
-      "en": "But last week he told me... he was on a business trip... so what have I been all this time?",
+      "text": "他上周明明跟我说……说外出出差了……那我这些天算什么哈？",
+      "en": "But last week he told me... he'd gone away on a business trip... so what have I been all this time?",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
@@ -329,7 +336,11 @@
       "原始",
       "先前",
       "达成",
-      "产业"
+      "产业",
+      "摩托车",
+      "缘故",
+      "强势",
+      "外出"
     ],
     "grammar": [
       "g5-ke-emph",
@@ -337,28 +348,33 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.919661733615222,
-    "challengeShare": 0.0949367088607595,
+    "knownCoverage": 0.9101796407185628,
+    "challengeShare": 0.10358565737051793,
     "coverageByLevel": {
-      "1": 0.6215644820295984,
-      "2": 0.733615221987315,
-      "3": 0.7843551797040169,
-      "4": 0.8245243128964059,
-      "5": 0.919661733615222,
-      "6": 0.9365750528541226,
-      "7": 0.9767441860465116
+      "1": 0.6127744510978044,
+      "2": 0.7285429141716567,
+      "3": 0.7764471057884231,
+      "4": 0.8163672654690619,
+      "5": 0.9101796407185628,
+      "6": 0.9341317365269461,
+      "7": 0.9760479041916168
     },
     "aboveLevel": [
+      "摩托车",
+      "后备箱",
       "要不",
       "作",
       "夸",
       "采",
       "地段",
       "嘛",
+      "强势",
       "折扣",
       "低价",
       "捡",
       "租金",
+      "不知",
+      "缘故",
       "惯",
       "好歹",
       "良心",
@@ -371,8 +387,9 @@
       "楼道",
       "打招呼",
       "伸手",
+      "外出",
       "一家人"
     ],
-    "gradedAt": "2026-12-10T15:47:20.951Z"
+    "gradedAt": "2026-12-11T13:11:52.938Z"
   }
 }

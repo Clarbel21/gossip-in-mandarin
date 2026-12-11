@@ -69,8 +69,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "咦，张叔还挺客气的，屋里又干净又明亮，还让我们进屋坐……",
-      "en": "Huh, Uncle Zhang was pretty polite. His place was clean and bright, and he even invited us in to sit...",
+      "text": "咦，张叔还挺客气的，屋里又干净又明亮，墙上还摆着些工艺品，还让我们进屋坐……",
+      "en": "Huh, Uncle Zhang was pretty polite. His place was clean and bright, with some handicrafts on display, and he even invited us in to sit...",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -124,8 +124,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "张叔没正面回答，一问到房子他就转换话题……我看着都替他难受。",
-      "en": "He never answered directly — every time the house came up, he'd switch topics... I felt awkward just watching.",
+      "text": "张叔没正面回答，一问到房子他就仿佛没听见一样，转换话题……我看着都替他难受。",
+      "en": "He never answered directly — whenever the house came up, it was as if he couldn't hear it, and he'd switch topics... I felt awkward just watching.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -138,15 +138,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "张叔叹了口气，说房价涨成这样，刘阿姨也是没办法……",
-      "en": "Uncle Zhang sighed — with housing prices climbing like this, Auntie Liu didn't really have a choice...",
+      "text": "张叔叹了口气，说房价涨成这样，咱们的工资都赶不上，刘阿姨也是没办法……",
+      "en": "Uncle Zhang sighed — housing prices had climbed so fast our salaries could never keep up; Auntie Liu didn't really have a choice...",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
-      "text": "没办法就让我们蒙在鼓里？谁信啊！",
-      "en": "No choice, so we get kept in the dark? Who'd believe that!",
+      "text": "没办法就让我们蒙在鼓里？谁信啊！再说，刘阿姨允许了吗？",
+      "en": "No choice, so we get kept in the dark? Who'd believe that! Besides, did Auntie Liu even agree to it?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -189,6 +189,13 @@
       "targets": [
         "expr:hao-xin-ban-huai-shi"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "所以啊，他自己也得有点觉悟，光道歉有什么用，以后直接把话说清楚！",
+      "en": "Exactly, so he'd better wise up himself — apologies are useless, next time just say things straight!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -354,7 +361,12 @@
       "坚定",
       "转换",
       "落实",
-      "明亮"
+      "明亮",
+      "工艺品",
+      "允许",
+      "觉悟",
+      "仿佛",
+      "赶不上"
     ],
     "grammar": [
       "g5-suizhe",
@@ -362,16 +374,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9020833333333333,
-    "challengeShare": 0.09791666666666667,
+    "knownCoverage": 0.8980769230769231,
+    "challengeShare": 0.10192307692307692,
     "coverageByLevel": {
-      "1": 0.5875,
-      "2": 0.7395833333333334,
-      "3": 0.80625,
-      "4": 0.8520833333333333,
-      "5": 0.9020833333333333,
-      "6": 0.9166666666666666,
-      "7": 0.9520833333333333
+      "1": 0.5788461538461539,
+      "2": 0.7365384615384616,
+      "3": 0.8038461538461539,
+      "4": 0.85,
+      "5": 0.8980769230769231,
+      "6": 0.9230769230769231,
+      "7": 0.9557692307692308
     },
     "aboveLevel": [
       "磨",
@@ -382,19 +394,25 @@
       "藏",
       "趴",
       "正面",
+      "仿佛",
       "瞒",
       "口气",
       "房价",
+      "赶不上",
       "蒙",
+      "再说",
+      "允许",
       "乖",
       "好家伙",
       "嘛",
+      "觉悟",
+      "道歉",
       "限度",
       "临",
       "不知",
       "心事",
       "审"
     ],
-    "gradedAt": "2026-12-10T15:47:20.939Z"
+    "gradedAt": "2026-12-11T13:11:08.753Z"
   }
 }

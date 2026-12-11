@@ -59,15 +59,15 @@
     },
     {
       "speaker": "aqing",
-      "text": "她一直在夸这房子户型一流，还说他们全家正琢磨着在深圳买房呢。",
-      "en": "She keeps praising this apartment's top-notch layout, saying their whole family is thinking about buying a place in Shenzhen.",
+      "text": "她一直在夸这房子户型一流，还说他们全家正琢磨着在深圳买楼房呢。",
+      "en": "She keeps praising this apartment's top-notch layout, saying their whole family is thinking about buying a building unit in Shenzhen.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
-      "text": "我说真的，她连客厅的宽度都拿手量了一遍，跟验收似的。",
-      "en": "I'm telling you, she even measured the living room's width with her hands, like she was inspecting it.",
+      "text": "我说真的，她连客厅的宽度都拿手量了一遍，估摸着算多少平方米，跟验收似的。",
+      "en": "I'm telling you, she even measured the living room's width with her hands, estimating the square meters, like she was inspecting it.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -93,6 +93,13 @@
     },
     {
       "speaker": "aqing",
+      "text": "没别的意思哈，说不定还是为了孩子入学呢，学区房嘛，你们懂的。",
+      "en": "No offense meant—maybe it's even for their kid's school enrollment. School-district housing, you know how it is.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
       "text": "等等……阿豪一周来五天，水电费一次没交过……他哪儿是谈恋爱，他是来踩点的！",
       "en": "Wait... A-Hao comes five days a week, never pays utilities... he's not dating me—he's casing the place!",
       "tone": "twist",
@@ -107,6 +114,13 @@
       "targets": [
         "expr:lian-pi-hou"
       ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我还盼望他主动交一回水电费呢？做梦去吧！",
+      "en": "You think I'm hoping he'll volunteer to pay utilities one day? Dream on!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -363,7 +377,11 @@
       "品种",
       "赠送",
       "不利",
-      "冲动"
+      "冲动",
+      "入学",
+      "盼望",
+      "平方米",
+      "楼房"
     ],
     "grammar": [
       "g5-fuzhi",
@@ -371,16 +389,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8903225806451613,
-    "challengeShare": 0.11612903225806452,
+    "knownCoverage": 0.8866799204771372,
+    "challengeShare": 0.11928429423459244,
     "coverageByLevel": {
-      "1": 0.5978494623655914,
-      "2": 0.7311827956989247,
-      "3": 0.7956989247311828,
-      "4": 0.8344086021505376,
-      "5": 0.8903225806451613,
-      "6": 0.8989247311827957,
-      "7": 0.9548387096774194
+      "1": 0.5924453280318092,
+      "2": 0.7236580516898609,
+      "3": 0.7912524850894632,
+      "4": 0.8330019880715706,
+      "5": 0.8866799204771372,
+      "6": 0.904572564612326,
+      "7": 0.9562624254473161
     },
     "aboveLevel": [
       "打喷嚏",
@@ -390,12 +408,16 @@
       "直奔",
       "夸",
       "琢磨",
+      "楼房",
       "说真的",
       "拿手",
+      "平方米",
       "验收",
       "一个劲儿",
-      "踩",
+      "入学",
       "嘛",
+      "踩",
+      "盼望",
       "心安理得",
       "当面",
       "戳",
@@ -410,6 +432,6 @@
       "撕",
       "质问"
     ],
-    "gradedAt": "2026-12-10T15:47:20.956Z"
+    "gradedAt": "2026-12-11T13:12:02.027Z"
   }
 }
