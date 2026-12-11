@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { EpisodeV2, LearnerState, SeriesBible } from '../types'
-import { dueToday } from '../state/learner'
+import { dailyGoal, dueToday, xpToday } from '../state/learner'
 import { CharacterAvatar } from '../components/CharacterAvatar'
-import { CheckIcon, FlameIcon, GemIcon, PlayIcon } from '../components/Icons'
+import { BoltIcon, CheckIcon, FlameIcon, GemIcon, PlayIcon } from '../components/Icons'
 
 interface Props {
   series: SeriesBible[]
@@ -28,6 +28,9 @@ export function Feed({ series, episodes, learner, onOpen, onReview }: Props) {
   const due = dueToday(learner).length
   const bankSize = Object.keys(learner.expressions).length
   const shown = episodes.filter((e) => e.seriesId === showId)
+  const xp = xpToday(learner)
+  const goal = dailyGoal(learner)
+  const goalShare = Math.min(1, xp / goal)
 
   const color = (id?: string) => SHOW_COLOR[id ?? ''] ?? 'sky'
 
@@ -38,6 +41,7 @@ export function Feed({ series, episodes, learner, onOpen, onReview }: Props) {
         <div className="feed-pills">
           <span className="pill flame" title="连续天数"><FlameIcon size={18} />{learner.streak.current}</span>
           <span className="pill gem" title="表达本"><GemIcon />{bankSize}</span>
+          <span className="pill bolt" title="总经验"><BoltIcon />{learner.xp?.total ?? 0}</span>
         </div>
       </div>
 
@@ -62,11 +66,14 @@ export function Feed({ series, episodes, learner, onOpen, onReview }: Props) {
       <button className="goal" onClick={onReview}>
         <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true">
           <circle cx="23" cy="23" r="19" fill="none" stroke="#FFE7A3" strokeWidth="7" />
-          <circle cx="23" cy="23" r="19" fill="none" stroke="#FFC93C" strokeWidth="7" strokeLinecap="round"
-            strokeDasharray={`${due ? 20 : 120} 120`} transform="rotate(-90 23 23)" />
+          {xp > 0 && <circle cx="23" cy="23" r="19" fill="none" stroke={goalShare >= 1 ? '#3DBE6B' : '#FFC93C'} strokeWidth="7" strokeLinecap="round"
+            strokeDasharray={`${goalShare * 119.4} 120`} transform="rotate(-90 23 23)" />}
         </svg>
-        <span className="goal-text"><b>今日复盘</b><span>{due ? `还有 ${due} 个表达等你复习` : '今天的复习都做完啦'}</span></span>
-        <span className="goal-count">{due}</span>
+        <span className="goal-text">
+          <b>{goalShare >= 1 ? '今日目标完成！' : '今日目标'}</b>
+          <span>{xp} / {goal} XP{due ? ` · ${due} 个表达待复习` : ''}</span>
+        </span>
+        <span className="goal-count">{due || ''}</span>
       </button>
 
       <h2 className="section-title">追剧</h2>

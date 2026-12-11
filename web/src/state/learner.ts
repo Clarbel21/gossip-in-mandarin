@@ -92,3 +92,23 @@ export function dueToday(s: LearnerState): string[] {
   const t = TODAY()
   return Object.keys(s.expressions).filter((id) => s.expressions[id].due <= t)
 }
+
+// ---- XP (lessons) ----
+export const DEFAULT_DAILY_GOAL = 30
+
+export function xpToday(s: LearnerState): number {
+  return s.xp?.byDay[TODAY()] ?? 0
+}
+
+export function dailyGoal(s: LearnerState): number {
+  return s.xp?.dailyGoal ?? DEFAULT_DAILY_GOAL
+}
+
+/** Add lesson XP for today. A lesson also counts as a study day for the streak. */
+export function addXp(s: LearnerState, n: number): LearnerState {
+  const t = TODAY()
+  const byDay = { ...(s.xp?.byDay ?? {}) }
+  byDay[t] = (byDay[t] ?? 0) + n
+  for (const d of Object.keys(byDay)) if (daysBetween(d, t) > 60) delete byDay[d]
+  return { ...s, streak: bumpStreak(s), xp: { ...s.xp, total: (s.xp?.total ?? 0) + n, byDay } }
+}

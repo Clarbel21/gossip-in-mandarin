@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { EpisodeV2 } from './types'
 import { EPISODES, SERIES, EXPRESSION_INDEX } from './content'
-import { addExpressions, completeEpisode, gradeExpression, loadState, markUsedInSpeech, saveState } from './state/learner'
+import { addExpressions, addXp, completeEpisode, gradeExpression, loadState, markUsedInSpeech, saveState } from './state/learner'
 import { Feed } from './screens/Feed'
 import { Player } from './screens/Player'
 import { Expressions } from './screens/Expressions'
@@ -9,17 +9,18 @@ import { Mission } from './screens/Mission'
 import { Review } from './screens/Review'
 import { Profile } from './screens/Profile'
 import { Progress } from './screens/Progress'
+import { Lesson, LessonResult } from './screens/Lesson'
 import { ProgressSync } from './screens/ProgressSync'
 import { useLearnerSync } from './state/learnerSync'
 import { zhVoices } from './tts/voices'
 import { TabBook, TabFeed, TabMe, TabReview } from './components/Icons'
 
-type Tab = 'feed' | 'player' | 'mission' | 'expr' | 'review' | 'profile' | 'progress'
+type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress'
 
 // Where the phone's back gesture / button goes from each screen. 'feed' is home:
 // back from home leaves the app, like any native app.
 const PARENT: Record<Tab, Tab> = {
-  feed: 'feed', player: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile',
+  feed: 'feed', player: 'feed', lesson: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile',
 }
 
 function useOnline() {
@@ -88,8 +89,21 @@ export default function App() {
 
   const finishedListening = (ep: EpisodeV2, targetIds: string[]) => {
     setLearner((s) => addExpressions(completeEpisode(s, ep.id), targetIds))
-    setTab('expr')
+    setTab('lesson')
   }
+
+  // Lesson done: XP for today, spoken expressions counted, and each practised
+  // expression scheduled (right first time → tomorrow, missed → 'hard').
+  const finishedLesson = (r: LessonResult) => {
+    setLearner((s0) => {
+      let s = addXp(s0, r.xp)
+      for (const id of r.spoken) s = markUsedInSpeech(s, id)
+      for (const p of r.practised) s = gradeExpression(s, p.id, p.ok ? 2 : 1)
+      return s
+    })
+  }
+
+  const pool = useMemo(() => Object.values(EXPRESSION_INDEX), [])
 
   const speak = (text: string) => {
     if (!('speechSynthesis' in window)) return
@@ -112,6 +126,18 @@ export default function App() {
         {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} />}
         {tab === 'player' && openEp && (
           <Player episode={openEp} onBack={() => setTab('feed')} onFinished={finishedListening} />
+        )}
+        {tab === 'lesson' && openEp && (
+          <Lesson
+            key={openEp.id}
+            episode={openEp}
+            pool={pool}
+            streak={learner.streak.current}
+            onClose={() => setTab('feed')}
+            onFinish={finishedLesson}
+            onMission={() => setTab('mission')}
+            onHome={() => setTab('feed')}
+          />
         )}
         {tab === 'mission' && openEp && (
           <Mission
@@ -139,7 +165,7 @@ export default function App() {
         {tab === 'progress' && <Progress learner={learner} onBack={() => setTab('profile')} />}
       </main>
 
-      <nav className="tabbar" aria-label="主导航">
+      {tab !== 'lesson' && <nav className="tabbar" aria-label="主导航">
         {([
           ['feed', '追剧', TabFeed],
           ['expr', '表达本', TabBook],
@@ -154,7 +180,7 @@ export default function App() {
             </button>
           )
         })}
-      </nav>
+      </nav>}
     </div>
   )
 }

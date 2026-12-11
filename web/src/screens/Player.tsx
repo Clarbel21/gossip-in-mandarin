@@ -76,7 +76,7 @@ export function Player({ episode, onBack, onFinished }: Props) {
             {episode.targets.map((t) => <span key={t.id} className="chip">{t.term}</span>)}
           </div>
         </div>
-        <button className="btn green block" onClick={() => onFinished(episode, episode.targets.map((t) => t.id))}>收进表达本，去开口</button>
+        <button className="btn green block" onClick={() => onFinished(episode, episode.targets.map((t) => t.id))}>开始练习</button>
         <button className="link-btn" onClick={() => setFinishing(false)}>再听一遍</button>
       </div>
     )

@@ -61,3 +61,14 @@ export const TabReview = ({ on }: { on: boolean }) => (
 export const TabMe = ({ on }: { on: boolean }) => (
   <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill={on ? '#4FB3F6' : '#C7C7D1'} /><circle cx="13" cy="10" r="4" fill="#FFFFFF" /><path d="M6 20 C8 15 18 15 20 20" fill="#FFFFFF" /></svg>
 )
+export const BoltIcon = ({ size = 16 }: P) => (
+  <svg width={size * 0.75} height={size} viewBox="0 0 12 16" aria-hidden="true"><path d="M7 0 L0 9 H5 L4 16 L12 6 H7 Z" fill="#FFC93C" stroke="#E8A21C" strokeWidth="1" strokeLinejoin="round" /></svg>
+)
+export const SoundIcon = ({ size = 22, on = true }: P & { on?: boolean }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M3 9 H7 L12 4 V20 L7 15 H3 Z" fill="#B5B5C3" />
+    {on
+      ? <path d="M16 8 A5 5 0 0 1 16 16 M18.5 5 A9 9 0 0 1 18.5 19" stroke="#B5B5C3" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+      : <path d="M16 9 L22 15 M22 9 L16 15" stroke="#B5B5C3" strokeWidth="2.4" strokeLinecap="round" />}
+  </svg>
+)
