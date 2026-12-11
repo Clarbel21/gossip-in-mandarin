@@ -45,15 +45,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "不是电费。她说下个月房租涨一成，群里还发了个附件，截图上涨多少写得清清楚楚。",
-      "en": "Not the bill. She says rent goes up ten percent next month, and she attached a screenshot—the numbers are all spelled out.",
+      "text": "不是电费。她说下个月房租涨一成，就是十个百分点，群里还发了个附件，截图上涨多少写得清清楚楚。",
+      "en": "Not the bill. She says rent goes up ten percent next month—ten percentage points—and she attached a screenshot, the numbers all spelled out.",
       "tone": "setup",
       "pauseAfterMs": 500
     },
     {
       "speaker": "dayu",
-      "text": "涨一成？！往年一分没涨过，现在说涨就涨？这对咱来说简直是灾难，早超出咱的承受范围了，这不是狮子大开口吗？",
-      "en": "Ten percent?! It never went up a cent before, and now it just jumps? That is a disaster for us, way past what we can afford. Talk about asking for the moon!",
+      "text": "涨一成？！往年一分没涨过，现在新政策说出台就出台？这对咱来说简直是灾难，早超出咱的承受范围了，这不是狮子大开口吗？",
+      "en": "Ten percent?! It never went up a cent before, and now this new policy just drops out of nowhere? That is a disaster for us, way past what we can afford. Talk about asking for the moon!",
       "tone": "surprised",
       "pauseAfterMs": 600,
       "targets": [
@@ -134,8 +134,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "同仇敌忾我赞成，但咱们内部先统一口径哈，别她一个电话过来，有人说涨点也行。",
-      "en": "I'm all for standing together, but let's get our story straight first—so nobody folds when she calls and says a small raise is fine.",
+      "text": "同仇敌忾我赞成，但咱们内部先统一口径，一齐对外哈，别她一个电话过来，有人说涨点也行。",
+      "en": "I'm all for standing together, but let's get our story straight and face her as one—so nobody folds when she calls and says a small raise is fine.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -351,7 +351,10 @@
       "制约",
       "搞好",
       "防范",
-      "通红"
+      "通红",
+      "百分点",
+      "出台",
+      "一齐"
     ],
     "grammar": [
       "g6-bu-bu",
@@ -359,16 +362,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9278350515463918,
-    "challengeShare": 0.13058419243986255,
+    "knownCoverage": 0.9288135593220339,
+    "challengeShare": 0.13898305084745763,
     "coverageByLevel": {
-      "1": 0.5979381443298969,
-      "2": 0.7268041237113402,
-      "3": 0.7989690721649485,
-      "4": 0.8316151202749141,
-      "5": 0.8883161512027491,
-      "6": 0.9278350515463918,
-      "7": 0.9656357388316151
+      "1": 0.5949152542372881,
+      "2": 0.7220338983050848,
+      "3": 0.7949152542372881,
+      "4": 0.8271186440677966,
+      "5": 0.8796610169491526,
+      "6": 0.9288135593220339,
+      "7": 0.9661016949152542
     },
     "aboveLevel": [
       "抖",
@@ -390,6 +393,6 @@
       "算盘",
       "缓缓"
     ],
-    "gradedAt": "2026-12-11T13:46:27.767Z"
+    "gradedAt": "2026-12-11T13:51:11.016Z"
   }
 }
