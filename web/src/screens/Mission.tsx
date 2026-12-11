@@ -4,6 +4,7 @@ import { markUsedInSpeech } from '../state/learner'
 import { assignVoices } from '../tts/voices'
 import { startMission, missionTurn } from '../api/mission'
 import { useServerSpeech } from '../api/serverSpeech'
+import { getRecognition, isChromeNotEdge, RecognitionLike } from '../tts/recognition'
 import type { MissionHistoryItem, MissionStart, MissionTurn } from '../api/mission'
 import { CharacterAvatar } from '../components/CharacterAvatar'
 import { ArrowIcon, BulbIcon, CheckIcon, MicIcon, SpeakerIcon, StopIcon } from '../components/Icons'
@@ -21,33 +22,6 @@ interface Props {
 // 「母语者会说：…」 and the nudge as a small hint. All partner traffic goes
 // through src/api/mission.ts — the real T2.2 backend (PR #14), proxied to
 // localhost:3000 in dev; the fake stays in src/api/missionFake.ts for tests.
-
-interface RecognitionLike {
-  lang: string
-  interimResults: boolean
-  continuous: boolean
-  start(): void
-  stop(): void
-  onresult: ((ev: { resultIndex: number; results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void) | null
-  onstart: (() => void) | null
-  onend: (() => void) | null
-  onerror: ((ev: { error: string }) => void) | null
-}
-
-function getRecognition(): RecognitionLike | null {
-  const w = window as unknown as { SpeechRecognition?: new () => RecognitionLike; webkitSpeechRecognition?: new () => RecognitionLike }
-  const Ctor = w.SpeechRecognition ?? w.webkitSpeechRecognition
-  if (!Ctor) return null
-  try {
-    const rec = new Ctor()
-    rec.lang = 'zh-CN'
-    rec.interimResults = true
-    rec.continuous = false
-    return rec
-  } catch {
-    return null // some Chromium builds construct but cannot run
-  }
-}
 
 export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
   const [start, setStart] = useState<MissionStart | null>(null)
@@ -331,8 +305,3 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
 }
 
 export { markUsedInSpeech }
-
-function isChromeNotEdge() {
-  const ua = navigator.userAgent
-  return /Chrome\//.test(ua) && !/Edg\//.test(ua)
-}

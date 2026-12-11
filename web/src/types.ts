@@ -107,10 +107,14 @@ export interface ExpressionCard {
   lastUsed?: string // ISO datetime
 }
 
+/** XP from lessons (optional, contracts §6). byDay keeps the last 60 days. */
+export interface LearnerXp { total: number; byDay: Record<string, number>; dailyGoal?: number }
+
 export interface LearnerState {
   version: 2
   level: number
   expressions: Record<string, ExpressionCard>
   episodesDone: string[]
   streak: { current: number; lastDay: string }
+  xp?: LearnerXp
 }

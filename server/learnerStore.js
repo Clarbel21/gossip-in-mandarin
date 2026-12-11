@@ -96,6 +96,16 @@ const validateLearner = new Ajv().compile({
       properties: { supportMode: { type: 'boolean' } },
     },
     levelUpSnoozeUntilEpisodes: count,
+    xp: {
+      type: 'object',
+      additionalProperties: false,
+      required: ['total', 'byDay'],
+      properties: {
+        total: count,
+        byDay: { type: 'object', propertyNames: day, additionalProperties: count },
+        dailyGoal: { type: 'integer', minimum: 10, maximum: 200 },
+      },
+    },
   },
 });
 

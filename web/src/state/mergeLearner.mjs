@@ -66,5 +66,18 @@ export function mergeLearner(local, remote) {
             local.levelUpSnoozeUntilEpisodes ?? remote.levelUpSnoozeUntilEpisodes,
         }
       : {}),
+    ...(local.xp || remote.xp ? { xp: mergeXp(local.xp, remote.xp) } : {}),
+  };
+}
+
+// Per day keep the larger count (same lessons seen from two devices), total never goes down.
+function mergeXp(a, b) {
+  if (!a || !b) return a ?? b;
+  const byDay = { ...b.byDay };
+  for (const [d, n] of Object.entries(a.byDay)) byDay[d] = Math.max(n, byDay[d] ?? 0);
+  return {
+    total: Math.max(a.total, b.total),
+    byDay,
+    ...(a.dailyGoal ?? b.dailyGoal ? { dailyGoal: a.dailyGoal ?? b.dailyGoal } : {}),
   };
 }

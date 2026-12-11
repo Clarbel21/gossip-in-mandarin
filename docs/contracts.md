@@ -143,6 +143,18 @@ Wrap every `localStorage` read/write in `try/catch`; an unreadable state starts 
 ```
 `level` stays the single source of truth for the current level; `levelHistory` only records how it got there.
 
+**Lesson XP (optional, added with the post-episode lesson):**
+```jsonc
+{
+  "xp": {
+    "total": 125,                                   // all-time lesson XP
+    "byDay": { "2026-12-11": 27 },                  // YYYY-MM-DD → XP that day; the client keeps the last 60 days
+    "dailyGoal": 30                                 // optional, default 30
+  }
+}
+```
+Finishing a lesson also counts as a study day for `streak`. Sync merge keeps the larger value per day and the larger `total`.
+
 ## 7. Placement clips (`content/placement/hsk{5,6,7}.json`)
 
 Shape: `server/schemas/placement.v1.json`; validate with `validatePlacement`. One clip per level: 6–12 dialogue lines `{speaker, text ≤ 60, en}` and exactly 2 questions `{q, qEn, options[3–4], answer}`. Questions test implied meaning, not vocabulary.

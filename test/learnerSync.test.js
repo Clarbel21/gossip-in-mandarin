@@ -193,3 +193,16 @@ test('synced progress retains the latest manual level and placement fields', asy
   assert.equal(result.settings.supportMode, true);
   assert.equal(require('../server/learnerStore').validateLearner(result), true);
 });
+
+test('lesson XP validates and merges per day without losing XP', async () => {
+  const { validateLearner } = require('../server/learnerStore');
+  const { mergeLearner } = await import('../web/src/state/mergeLearner.mjs');
+  const a = { ...state, xp: { total: 40, byDay: { '2026-12-10': 25, '2026-12-11': 15 } } };
+  const b = { ...state, xp: { total: 30, byDay: { '2026-12-11': 30 }, dailyGoal: 50 } };
+  assert.ok(validateLearner(a), JSON.stringify(validateLearner.errors));
+  assert.ok(validateLearner(b), JSON.stringify(validateLearner.errors));
+  const merged = mergeLearner(a, b);
+  assert.deepEqual(merged.xp, { total: 40, byDay: { '2026-12-10': 25, '2026-12-11': 30 }, dailyGoal: 50 });
+  assert.ok(validateLearner(merged));
+  assert.ok(!validateLearner({ ...state, xp: { total: -1, byDay: {} } }));
+});
