@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "xiaozhou",
-      "text": "大雨，你别刷手机了……刘阿姨群里连发三条语音，我这手机接收不太好，我点开第三条，手都抖了。",
-      "en": "Dayu, put your phone down... Aunt Liu sent three voice messages in a row. My phone's reception is spotty—I played the third one and my hands were shaking.",
+      "text": "大雨，你别刷手机了……刘阿姨群里连发三条语音，我点开第三条，手都抖了。",
+      "en": "Dayu, put your phone down... Aunt Liu sent three voice messages in a row. I played the third one and my hands were shaking.",
       "tone": "hook",
       "pauseAfterMs": 500
     },
     {
       "speaker": "dayu",
-      "text": "怎么了怎么了？她又催电费？我说呢，她这人从不打折，收取电费倒是准时得很。",
-      "en": "What now? Chasing us for the electricity bill again? No wonder—she never gives discounts, but collecting the bill, she's always right on time.",
+      "text": "怎么了怎么了？她又催电费？我说呢，她这人从不打折，催账倒是准时得很。",
+      "en": "What now? Chasing us for the electricity bill again? No wonder—she never gives discounts, but she's always on time chasing money.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -356,8 +356,6 @@
       "兴旺",
       "音量",
       "观光",
-      "收取",
-      "接收",
       "直升机"
     ],
     "grammar": [
@@ -366,16 +364,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9292604501607717,
-    "challengeShare": 0.13665594855305466,
+    "knownCoverage": 0.926829268292683,
+    "challengeShare": 0.13821138211382114,
     "coverageByLevel": {
-      "1": 0.5884244372990354,
-      "2": 0.7170418006430869,
-      "3": 0.792604501607717,
-      "4": 0.8279742765273312,
-      "5": 0.8810289389067524,
-      "6": 0.9292604501607717,
-      "7": 0.9662379421221865
+      "1": 0.5869918699186992,
+      "2": 0.7154471544715447,
+      "3": 0.7902439024390244,
+      "4": 0.8260162601626017,
+      "5": 0.8796747967479674,
+      "6": 0.926829268292683,
+      "7": 0.9658536585365853
     },
     "aboveLevel": [
       "抖",
@@ -398,6 +396,6 @@
       "算盘",
       "缓缓"
     ],
-    "gradedAt": "2026-12-11T15:56:30.723Z"
+    "gradedAt": "2026-12-11T16:32:41.207Z"
   }
 }

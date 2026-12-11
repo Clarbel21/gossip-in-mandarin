@@ -48,8 +48,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "就是林姐，打扮得跟走亲戚似的。这时节还拎着两盒茶叶来。开不开？",
-      "en": "It's Lin Jie, dressed up like she's visiting relatives. Bringing two boxes of tea at this time of year. Do we open or not?",
+      "text": "就是林姐，打扮得跟走亲戚似的。开不开？",
+      "en": "It's Lin Jie, dressed up like she's visiting relatives. Do we open or not?",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -83,13 +83,6 @@
       "targets": [
         "expr:hui-lai-shi"
       ]
-    },
-    {
-      "speaker": "dayu",
-      "text": "我跟你说，养猫的群体里，这种带着目的来套近乎的，我见多了。",
-      "en": "I'm telling you, among cat people, I've seen plenty of this kind — coming with an agenda, trying to buddy up.",
-      "tone": "annoyed",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -388,8 +381,6 @@
       "游玩",
       "大使",
       "蓝领",
-      "群体",
-      "时节",
       "古典"
     ],
     "grammar": [
@@ -399,16 +390,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8888888888888888,
-    "challengeShare": 0.11952861952861953,
+    "knownCoverage": 0.8861209964412812,
+    "challengeShare": 0.11921708185053381,
     "coverageByLevel": {
-      "1": 0.5538720538720538,
-      "2": 0.7289562289562289,
-      "3": 0.7878787878787878,
-      "4": 0.8249158249158249,
-      "5": 0.8888888888888888,
-      "6": 0.9326599326599326,
-      "7": 0.9781144781144782
+      "1": 0.5533807829181495,
+      "2": 0.7241992882562278,
+      "3": 0.7846975088967971,
+      "4": 0.8220640569395018,
+      "5": 0.8861209964412812,
+      "6": 0.9323843416370107,
+      "7": 0.9786476868327402
     },
     "aboveLevel": [
       "梳",
@@ -455,6 +446,6 @@
       "口气",
       "大使"
     ],
-    "gradedAt": "2026-12-11T16:00:04.681Z"
+    "gradedAt": "2026-12-11T16:32:41.226Z"
   }
 }

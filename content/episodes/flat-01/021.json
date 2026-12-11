@@ -128,8 +128,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "你看，小周都懂他。林姐那种大客户，他跟个助手似的天天陪人家看房，他就当自己是林姐和刘阿姨之间的桥梁嘛，他敢说个不字吗？",
-      "en": "See, even Xiao-zhou gets him. A big client like Sister Lin — he trails along like her assistant to every viewing, playing the go-between between her and Aunt Liu. Dare he say no?",
+      "text": "你看，小周都懂他。林姐那种大客户，他跟个助手似的天天陪人家看房，他敢说个不字吗？",
+      "en": "See, even Xiao-zhou gets him. A big client like Sister Lin — he trails along like her assistant to every viewing. Dare he say no?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -142,8 +142,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "喜欢？我看是林姐大方，看一趟房跟给小费似的，他当然笑呵呵了。这不，蹭饭都蹭出哲学来了。",
-      "en": "Love him? I think it's just that Sister Lin's generous — every viewing is like leaving him a tip. Of course he's all smiles. Heck, he's even turned freeloading into a whole philosophy.",
+      "text": "喜欢？我看是林姐大方，看一趟房跟给小费似的，他当然笑呵呵了。",
+      "en": "Love him? I think it's just that Sister Lin's generous — every viewing is like leaving him a tip. Of course he's all smiles.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -357,25 +357,23 @@
       "小费",
       "淹没",
       "水库",
-      "天文",
-      "桥梁",
-      "哲学"
+      "天文"
     ],
     "grammar": [
       "g6-huo-a-huo-b"
     ]
   },
   "grading": {
-    "knownCoverage": 0.8879310344827587,
-    "challengeShare": 0.11764705882352941,
+    "knownCoverage": 0.8931750741839762,
+    "challengeShare": 0.11259259259259259,
     "coverageByLevel": {
-      "1": 0.610632183908046,
-      "2": 0.7212643678160919,
-      "3": 0.7945402298850575,
-      "4": 0.8448275862068966,
-      "5": 0.8879310344827587,
-      "6": 0.9181034482758621,
-      "7": 0.9626436781609196
+      "1": 0.6112759643916914,
+      "2": 0.7225519287833828,
+      "3": 0.798219584569733,
+      "4": 0.8486646884272997,
+      "5": 0.8931750741839762,
+      "6": 0.9198813056379822,
+      "7": 0.9629080118694362
     },
     "aboveLevel": [
       "嘛",
@@ -401,11 +399,9 @@
       "卧",
       "叮嘱",
       "开口",
-      "桥梁",
       "呵",
       "趟",
       "小费",
-      "哲学",
       "聊",
       "续",
       "盘算",
@@ -415,6 +411,6 @@
       "小气",
       "溜"
     ],
-    "gradedAt": "2026-12-11T16:01:07.479Z"
+    "gradedAt": "2026-12-11T16:32:41.240Z"
   }
 }
