@@ -66,6 +66,13 @@
     },
     {
       "speaker": "ajie",
+      "text": "新老板一上来就闭门聊俩小时，无非是想确立自己的权威呗。不然呢，聊奶茶配方？",
+      "en": "A new boss locks the door for two hours right off the bat — he's just establishing his authority. What else, comparing bubble tea recipes?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
       "text": "裁员呗。不然呢？",
       "en": "Layoffs, obviously. What else?",
       "tone": "deadpan",
@@ -94,8 +101,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句。他这是来摸底的。丽丽今天挨个部门询问，问的大都是业务和人数，一句多余的都没有。",
-      "en": "Listen to me. He's here to take the pulse of the team. Li-li's been going around asking every department today — mostly about the work and headcount, not one extra word.",
+      "text": "听姐一句。他这是来摸底的。丽丽今天挨个部门询问，问的大都是业务和人数，还要跟去年同期比一比，一句多余的都没有。",
+      "en": "Listen to me. He's here to take the pulse of the team. Li-li's been going around asking every department today — mostly about the work and headcount, even comparing numbers to the same period last year, not one extra word.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -379,7 +386,9 @@
       "茄子",
       "常规",
       "国王",
-      "重建"
+      "重建",
+      "确立",
+      "同期"
     ],
     "grammar": [
       "g5-scope-adverbs",
@@ -388,16 +397,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9188191881918819,
-    "challengeShare": 0.08839779005524862,
+    "knownCoverage": 0.9111498257839721,
+    "challengeShare": 0.09565217391304348,
     "coverageByLevel": {
-      "1": 0.5867158671586716,
-      "2": 0.7398523985239852,
-      "3": 0.8062730627306273,
-      "4": 0.8560885608856088,
-      "5": 0.9188191881918819,
-      "6": 0.9464944649446494,
-      "7": 0.9797047970479705
+      "1": 0.5818815331010453,
+      "2": 0.7282229965156795,
+      "3": 0.7979094076655052,
+      "4": 0.8501742160278746,
+      "5": 0.9111498257839721,
+      "6": 0.9442508710801394,
+      "7": 0.9790940766550522
     },
     "aboveLevel": [
       "直奔",
@@ -405,6 +414,9 @@
       "国王",
       "宫",
       "聊",
+      "闭",
+      "无非",
+      "权威",
       "裁员",
       "因",
       "近日",
@@ -412,6 +424,7 @@
       "啦",
       "格",
       "挨",
+      "同期",
       "多余",
       "重建",
       "照办",
@@ -429,6 +442,6 @@
       "哎",
       "偏偏"
     ],
-    "gradedAt": "2026-12-11T15:52:32.943Z"
+    "gradedAt": "2026-12-11T16:09:56.029Z"
   }
 }

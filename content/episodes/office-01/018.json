@@ -142,8 +142,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "这不算裁员吧？不至于吧？你八年老员工，说调就调？",
-      "en": "This isn't a layoff, right? It wouldn't come to that? Eight years here and they just transfer you out?",
+      "text": "这不算裁员吧？不至于吧？你八年老员工，说调就调？把你当民工使唤啊？",
+      "en": "This isn't a layoff, right? It wouldn't come to that? Eight years here and they just transfer you out? Like you're some temp worker they can push around?",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -166,6 +166,13 @@
     },
     {
       "speaker": "xiaolin",
+      "text": "就是就是，周姐在公司就是根柱子，你一走，这楼都得晃三晃。",
+      "en": "Exactly — Zhou-jie, you're a pillar of this company. If you leave, the whole building would shake three times.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
       "text": "我看悬。多半是公司倾向于让你自己主动辞职，这样一分钱赔偿都省了。",
       "en": "I'd say it's shaky. The company is probably leaning toward getting you to quit on your own, so they don't pay a cent of severance.",
       "tone": "annoyed",
@@ -176,8 +183,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "说归说，那部门要是真做起来，我倒想给大家示范一下什么叫带团队。",
-      "en": "All that said, if that department actually gets going, I might just show everyone what leading a team really looks like.",
+      "text": "说归说，那部门要是真做起来，我倒想给大家示范一下什么叫带团队，什么叫将军点兵。",
+      "en": "All that said, if that department actually gets going, I might just show everyone what leading a team really looks like — what it's like when a general commands her troops.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -364,7 +371,10 @@
       "一代",
       "倾向",
       "障碍",
-      "核心"
+      "核心",
+      "柱子",
+      "将军",
+      "民工"
     ],
     "grammar": [
       "g5-object-types1",
@@ -372,16 +382,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9144050104384134,
-    "challengeShare": 0.08958333333333333,
+    "knownCoverage": 0.9072978303747534,
+    "challengeShare": 0.09645669291338582,
     "coverageByLevel": {
-      "1": 0.6012526096033403,
-      "2": 0.7745302713987474,
-      "3": 0.8434237995824635,
-      "4": 0.8684759916492694,
-      "5": 0.9144050104384134,
-      "6": 0.9498956158663883,
-      "7": 0.9791231732776617
+      "1": 0.591715976331361,
+      "2": 0.7633136094674556,
+      "3": 0.8362919132149902,
+      "4": 0.863905325443787,
+      "5": 0.9072978303747534,
+      "6": 0.9467455621301775,
+      "7": 0.980276134122288
     },
     "aboveLevel": [
       "角落",
@@ -398,10 +408,15 @@
       "障碍",
       "服",
       "不算",
+      "民工",
+      "使唤",
+      "柱子",
+      "晃",
       "多半",
       "倾向",
       "于",
       "团队",
+      "将军",
       "呵",
       "一代",
       "与其",
@@ -410,6 +425,6 @@
       "抖",
       "瞎"
     ],
-    "gradedAt": "2026-12-11T15:52:32.947Z"
+    "gradedAt": "2026-12-11T16:10:12.730Z"
   }
 }

@@ -118,13 +118,20 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "公司在推一个方案，官方说法叫什么'深化人员优化'，说是预算专门用于这波调整，反正自愿离职可以拿补偿。另外听说总部想把业务转向欧洲市场。",
-      "en": "The company is pushing a plan — officially it's called 'deepening personnel optimization,' supposedly with a budget earmarked for this round of adjustments; anyway, leave voluntarily and you get compensation. Also, word is headquarters wants to pivot the business toward the European market.",
+      "text": "公司在推一个方案，官方说法叫什么'深化人员优化'，说是预算专门用于这波调整，反正自愿离职可以拿补偿。另外听说总部想把医药仪器的业务转向欧洲市场。",
+      "en": "The company is pushing a plan — officially it's called 'deepening personnel optimization,' supposedly with a budget earmarked for this round of adjustments; anyway, leave voluntarily and you get compensation. Also, word is headquarters wants to pivot the medical-device business toward the European market.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
         "expr:zi-yuan"
       ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "说白了，这方案再这么推下去，就是部门自杀。",
+      "en": "Honestly, if they keep pushing this plan, it's the department killing itself.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
@@ -137,6 +144,13 @@
       "speaker": "ajie",
       "text": "欧洲那个新项目肯定要重新配备人手，她偏挑这个时候走，你说巧不巧。补偿拿下来还能好好理财呢，不然呢？",
       "en": "That new Europe project definitely needs new staffing — and she picks exactly this moment to leave. What a coincidence, huh? And with the payout she can manage her money properly, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "这么一说，我们不就是船上的乘客吗？船往哪儿开，根本轮不到我们说话！",
+      "en": "Going by that, we're just passengers on the ship — no matter where it sails, nobody asks us!",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -383,21 +397,25 @@
       "百分点",
       "只得",
       "阴谋",
-      "理财"
+      "理财",
+      "乘客",
+      "自杀",
+      "仪器",
+      "医药"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9024,
-    "challengeShare": 0.1056,
+    "knownCoverage": 0.9028831562974203,
+    "challengeShare": 0.1047040971168437,
     "coverageByLevel": {
-      "1": 0.6016,
-      "2": 0.7136,
-      "3": 0.7872,
-      "4": 0.8256,
-      "5": 0.9024,
-      "6": 0.9312,
-      "7": 0.9808
+      "1": 0.5948406676783005,
+      "2": 0.7101669195751138,
+      "3": 0.787556904400607,
+      "4": 0.8270106221547799,
+      "5": 0.9028831562974203,
+      "6": 0.9332321699544764,
+      "7": 0.9817905918057663
     },
     "aboveLevel": [
       "特大",
@@ -421,6 +439,9 @@
       "预算",
       "离职",
       "总部",
+      "医药",
+      "仪器",
+      "说白了",
       "一眼",
       "人手",
       "偏",
@@ -442,6 +463,6 @@
       "诚意",
       "八卦"
     ],
-    "gradedAt": "2026-12-11T15:30:02.956Z"
+    "gradedAt": "2026-12-11T16:10:39.956Z"
   }
 }
