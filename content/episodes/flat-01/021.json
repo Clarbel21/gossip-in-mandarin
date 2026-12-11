@@ -48,6 +48,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "xiaozhou",
+      "text": "难怪难怪……我就说嘛，群里最近快被看房消息淹没了，原来根儿在这儿。",
+      "en": "That explains it... I was wondering why the group chat's been flooded with viewing messages lately — so this is where it all comes from.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "自己说的。这事儿到现在就我们几个人晓得。人家根本不是普通租客，人家是房产中介，林姐就是他最大的客户。",
       "en": "His own mouth. And so far only the few of us here know about it. He's not a regular tenant at all — he's a real estate agent, and Sister Lin is his biggest client.",
@@ -135,6 +142,13 @@
     },
     {
       "speaker": "dayu",
+      "text": "喜欢？我看是林姐大方，看一趟房跟给小费似的，他当然笑呵呵了。",
+      "en": "Love him? I think it's just that Sister Lin's generous — every viewing is like leaving him a tip. Of course he's all smiles.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
       "text": "行行行，你们替他说话。那咱聊点实际的：房子真卖了，咱们是续租还是搬走？我的流动资金都得重新盘算了，回头还得跟人家讨价还价。",
       "en": "Fine, fine, take his side. Let us talk about something real: if the flat is sold, do we renew or move out? I will have to rethink my spare cash, and we will have to haggle with them.",
       "tone": "thoughtful",
@@ -159,8 +173,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "那随你。不过话说回来，阿豪一周住五天，水电费一分没交过，这次总该他买单了吧？",
-      "en": "Suit yourself. But back to the point — A-hao's stayed five days a week and never paid a cent of utilities. He should foot the bill this time, right?",
+      "text": "那随你。不过话说回来，阿豪一周住五天，水电费一分没交过，人家不曾主动提过钱吧？这次总该他买单了吧？",
+      "en": "Suit yourself. But back to the point — A-hao's stayed five days a week and never paid a cent of utilities. Has he ever once brought up money himself? He should foot the bill this time, right?",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -339,26 +353,31 @@
       "上当",
       "晓得",
       "钟头",
-      "许可"
+      "许可",
+      "不曾",
+      "小费",
+      "淹没"
     ],
     "grammar": [
       "g6-huo-a-huo-b"
     ]
   },
   "grading": {
-    "knownCoverage": 0.9048387096774193,
-    "challengeShare": 0.10144927536231885,
+    "knownCoverage": 0.8938714499252616,
+    "challengeShare": 0.11194029850746269,
     "coverageByLevel": {
-      "1": 0.6225806451612903,
-      "2": 0.7387096774193549,
-      "3": 0.8112903225806452,
-      "4": 0.8596774193548387,
-      "5": 0.9048387096774193,
-      "6": 0.9274193548387096,
-      "7": 0.9661290322580646
+      "1": 0.6128550074738416,
+      "2": 0.7249626307922272,
+      "3": 0.7997010463378177,
+      "4": 0.8505231689088192,
+      "5": 0.8938714499252616,
+      "6": 0.9207772795216741,
+      "7": 0.9626307922272048
     },
     "aboveLevel": [
       "嘛",
+      "难怪",
+      "淹没",
       "晓得",
       "产",
       "顶多",
@@ -379,6 +398,8 @@
       "叮嘱",
       "开口",
       "呵",
+      "趟",
+      "小费",
       "聊",
       "续",
       "盘算",
@@ -388,6 +409,6 @@
       "小气",
       "溜"
     ],
-    "gradedAt": "2026-12-11T14:31:00.787Z"
+    "gradedAt": "2026-12-11T15:20:49.454Z"
   }
 }
