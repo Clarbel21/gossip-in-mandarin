@@ -39,8 +39,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "阿晴在群里发了条三百字的温馨提示，讲公共卫生，共建美好家园。",
-      "en": "Aqing posted a three-hundred-character \"friendly reminder\" in the group about shared hygiene—\"building our beautiful home together.\"",
+      "text": "阿晴在群里发了条三百字的温馨提示，写得跟个官方网页似的，讲公共卫生，共建美好家园。",
+      "en": "Aqing posted a three-hundred-character \"friendly reminder\" in the group—written like some official web page—about shared hygiene, \"building our beautiful home together.\"",
       "tone": "setup",
       "pauseAfterMs": 500
     },
@@ -67,8 +67,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "\"请诸位共同维护公共空间……\"这不明摆着话里有话吗？句句都在说我！",
-      "en": "\"Would everyone please help keep the shared space tidy...\" That obviously means something else, right? Every line is about me!",
+      "text": "\"请诸位共同维护公共空间……\"这不明摆着话里有话吗？我掰着指头都能数出来，句句都在说我！",
+      "en": "\"Would everyone please help keep the shared space tidy...\" That obviously means something else, right? I can count it on my fingers—every line is about me!",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -84,8 +84,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "不好意思？这叫阴阳怪气！她又不是皇帝下圣旨，有话直说不行吗？",
-      "en": "Embarrassed? This is pure passive-aggressive! She's not the emperor issuing an edict—can't she just say what she means?",
+      "text": "不好意思？我看完那三百字，心情直接跳水！这叫阴阳怪气！她又不是皇帝下圣旨，有话直说不行吗？",
+      "en": "Embarrassed? Reading those three hundred characters, my mood just took a nosedive! This is pure passive-aggressive! She's not the emperor issuing an edict—can't she just say what she means?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -175,8 +175,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "就事论事的话，厨房确实挺乱的，鞋柜上也是。可能是我想多了啊。",
-      "en": "Objectively speaking, the kitchen really is messy, and the shoe rack too. Maybe I'm overthinking it.",
+      "text": "就事论事的话，厨房确实挺乱的，鞋柜上更是。可能是我想多了啊。",
+      "en": "Objectively speaking, the kitchen really is messy, and the shoe rack even more so. Maybe I'm overthinking it.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -399,20 +399,21 @@
   },
   "createdAt": "2026-12-01T03:44:50.747Z",
   "grading": {
-    "knownCoverage": 0.8987341772151899,
-    "challengeShare": 0.10759493670886076,
+    "knownCoverage": 0.893574297188755,
+    "challengeShare": 0.11244979919678715,
     "coverageByLevel": {
-      "1": 0.609704641350211,
-      "2": 0.7447257383966245,
-      "3": 0.820675105485232,
-      "4": 0.8607594936708861,
-      "5": 0.8987341772151899,
-      "6": 0.9409282700421941,
-      "7": 0.9789029535864979
+      "1": 0.6044176706827309,
+      "2": 0.7429718875502008,
+      "3": 0.8152610441767069,
+      "4": 0.857429718875502,
+      "5": 0.893574297188755,
+      "6": 0.9417670682730924,
+      "7": 0.9799196787148594
     },
     "aboveLevel": [
       "炸弹",
       "温馨",
+      "网页",
       "家园",
       "首次",
       "懒得",
@@ -420,7 +421,10 @@
       "此事",
       "法语",
       "诸位",
+      "掰",
+      "指头",
       "当面",
+      "跳水",
       "皇帝",
       "仇",
       "要不",
@@ -428,6 +432,7 @@
       "本质",
       "不肯",
       "开口",
+      "更是",
       "美容",
       "再说",
       "专用",
@@ -444,7 +449,7 @@
       "哪知道",
       "憋"
     ],
-    "gradedAt": "2026-12-11T16:32:41.190Z"
+    "gradedAt": "2026-12-11T16:36:39.379Z"
   },
   "focus": {
     "words": [
@@ -463,7 +468,11 @@
       "家园",
       "专用",
       "三明治",
-      "首次"
+      "首次",
+      "网页",
+      "跳水",
+      "更是",
+      "指头"
     ],
     "grammar": [
       "g6-suanle"

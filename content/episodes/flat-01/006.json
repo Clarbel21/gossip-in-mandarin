@@ -38,8 +38,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "他就为了半夜猫叫啊？老一辈迷信，说半夜猫叫不吉利，这说法流传得还挺广泛嘛，张叔该不会真信这个吧哈。",
-      "en": "He came over just because a cat yowled at midnight? Older folks have this superstition that a cat crying at night is bad luck—and it's spread pretty widely, too. Uncle Zhang doesn't actually believe that, does he?",
+      "text": "他就为了半夜猫叫啊？老一辈迷信，说半夜猫叫不吉利，这说法流传得还挺广泛嘛，都快成宗教了哈，张叔该不会真信这个吧。",
+      "en": "He came over just because a cat yowled at midnight? Older folks have this superstition that a cat crying at night is bad luck—it's spread so widely it's practically a religion now. Uncle Zhang doesn't actually believe that, does he?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -66,8 +66,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "大半夜的，张叔您先别激动哈。猫叫声嘛，家家都可能有，没别的意思哈。",
-      "en": "It's the middle of the night, Uncle Zhang, please calm down. Cat sounds could come from anyone's place—no offense meant.",
+      "text": "大半夜的，张叔您先别激动哈。我给您当个沟通的桥梁嘛。猫叫声嘛，家家都可能有，没别的意思哈。",
+      "en": "It's the middle of the night, Uncle Zhang, please calm down—let me be the bridge here. Cat sounds could come from anyone's place—no offense meant.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -159,8 +159,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "要按张叔那意思，恨不得今晚就把猫消灭掉，连猫粮袋都当呈堂证供了。",
-      "en": "By Uncle Zhang's logic, he'd love to get rid of the cat tonight—he's treating the cat food bag like courtroom evidence.",
+      "text": "要按张叔那意思，恨不得今晚就把猫消灭掉，连猫粮袋都当呈堂证供了。我这愤怒值都快爆表了。",
+      "en": "By Uncle Zhang's logic, he'd love to get rid of the cat tonight—he's treating the cat food bag like courtroom evidence. My rage meter is about to max out.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -203,8 +203,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "沉不住气的是你才对。看管一只猫，这事儿小周一个人能干？你别欺负老实人行不行。",
-      "en": "You're the one losing your cool. Looking after a cat—could Xiaozhou really manage that all alone? Quit picking on the honest guy, will you.",
+      "text": "沉不住气的是你才对。猫生个病，你不会以为宠物医院还分儿科吧？看管一只猫，这事儿小周一个人能干？你别欺负老实人行不行。",
+      "en": "You're the one losing your cool. The cat was just sick—don't tell me you thought the vet hospital has a pediatrics department? Looking after a cat—could Xiaozhou really manage that all alone? Quit picking on the honest guy, will you.",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -389,7 +389,11 @@
       "欺负",
       "广泛",
       "公众",
-      "为何"
+      "为何",
+      "宗教",
+      "桥梁",
+      "愤怒",
+      "儿科"
     ],
     "grammar": [
       "g6-suffix",
@@ -397,16 +401,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9206842923794712,
-    "challengeShare": 0.14751552795031056,
+    "knownCoverage": 0.925,
+    "challengeShare": 0.14977973568281938,
     "coverageByLevel": {
-      "1": 0.5334370139968896,
-      "2": 0.6982892690513219,
-      "3": 0.7713841368584758,
-      "4": 0.8040435458786936,
-      "5": 0.8600311041990669,
-      "6": 0.9206842923794712,
-      "7": 0.9657853810264385
+      "1": 0.5367647058823529,
+      "2": 0.7014705882352941,
+      "3": 0.7720588235294118,
+      "4": 0.8029411764705883,
+      "5": 0.8573529411764705,
+      "6": 0.925,
+      "7": 0.9676470588235294
     },
     "aboveLevel": [
       "开口",
@@ -434,6 +438,6 @@
       "爪子",
       "缝"
     ],
-    "gradedAt": "2026-12-11T15:52:32.825Z"
+    "gradedAt": "2026-12-11T16:37:36.298Z"
   }
 }

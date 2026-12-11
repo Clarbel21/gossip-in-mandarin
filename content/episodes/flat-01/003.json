@@ -45,8 +45,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "水费都能创纪录了，要不要给他送面锦旗祝贺一下？",
-      "en": "The water bill's breaking records. Should we send him a banner to congratulate him?",
+      "text": "水费都能创纪录了，要不要给他送面锦旗祝贺一下？墨水我出，字你来写。",
+      "en": "The water bill's breaking records. Should we send him a banner to congratulate him? I'll supply the ink, you do the calligraphy.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -120,8 +120,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "顺路？他家在城东，咱家在城西，这路是绕着地球走的吧？我看他洗澡洗得还挺骄傲的，都洗出优越感了。",
-      "en": "On the way? His place is east, ours is west. What kind of route is that, around the globe? And he sounds pretty proud of it too — like showering here is a privilege.",
+      "text": "顺路？他家在城东，咱家在城西，这路是绕着地球走的吧？快车都没法开。我看他洗澡洗得还挺骄傲的，都洗出优越感了。",
+      "en": "On the way? His place is east, ours is west. What kind of route is that, around the globe? Even an express bus couldn't handle it. And he sounds pretty proud of it too — like showering here is a privilege.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -203,8 +203,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "说到底，大家不舒服的不是钱，是没人提前打个招呼。",
-      "en": "At the end of the day, what bothers everyone isn't the money — it's that nobody gave a heads-up.",
+      "text": "说到底，大家不舒服的不是钱，是没人提前打个招呼，这因素最大。",
+      "en": "At the end of the day, what bothers everyone isn't the money — it's that nobody gave a heads-up. That's the biggest factor.",
       "tone": "thoughtful",
       "pauseAfterMs": 600,
       "targets": [
@@ -237,8 +237,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "再憋着犯不着，憋出病来还得自己花钱看病。",
-      "en": "No point bottling it up — you'll just pay for the doctor later.",
+      "text": "再憋着犯不着，憋出病来还得自己花钱看病，康复又得花一笔。",
+      "en": "No point bottling it up — you'll pay for the doctor later, and recovering from it costs another bill.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -392,22 +392,23 @@
   },
   "createdAt": "2026-12-01T03:59:59.403Z",
   "grading": {
-    "knownCoverage": 0.9046610169491526,
-    "challengeShare": 0.1059322033898305,
+    "knownCoverage": 0.9008097165991903,
+    "challengeShare": 0.10931174089068826,
     "coverageByLevel": {
-      "1": 0.6461864406779662,
-      "2": 0.7711864406779662,
-      "3": 0.8389830508474576,
-      "4": 0.8686440677966102,
-      "5": 0.9046610169491526,
-      "6": 0.9300847457627118,
-      "7": 0.9766949152542372
+      "1": 0.645748987854251,
+      "2": 0.771255060728745,
+      "3": 0.8360323886639676,
+      "4": 0.8663967611336032,
+      "5": 0.9008097165991903,
+      "6": 0.9331983805668016,
+      "7": 0.9777327935222672
     },
     "aboveLevel": [
       "浴室",
       "节能",
       "创",
       "锦旗",
+      "墨水",
       "算了",
       "要不",
       "战场",
@@ -415,22 +416,25 @@
       "聊",
       "顺路",
       "嘛",
+      "快车",
       "骄傲",
       "优越",
       "感",
       "不算",
       "公道",
+      "因素",
       "噪音",
       "捅",
       "惯",
       "憋",
+      "康复",
       "小区",
       "传言",
       "温馨",
       "好歹",
       "换成"
     ],
-    "gradedAt": "2026-12-11T16:32:41.195Z"
+    "gradedAt": "2026-12-11T16:36:50.127Z"
   },
   "focus": {
     "words": [
@@ -443,7 +447,11 @@
       "战场",
       "骄傲",
       "节能",
-      "地带"
+      "地带",
+      "康复",
+      "快车",
+      "墨水",
+      "因素"
     ],
     "grammar": []
   }
