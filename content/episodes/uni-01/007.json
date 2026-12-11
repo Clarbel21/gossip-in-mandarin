@@ -103,15 +103,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "别打岔！墙上还贴着排班表，白天上课晚上值班，两点一线中间都不停留，一口气干到十二点。",
-      "en": "Stop interrupting! There was a shift schedule on the wall — class by day, work by night, nonstop in between, straight through until midnight.",
+      "text": "别打岔！墙上还贴着排班表，白天上课晚上值班，两点一线中间都不停留，来回奔跑着赶，一口气干到十二点。",
+      "en": "Stop interrupting! There was a shift schedule on the wall — class by day, work by night, running back and forth nonstop in between, straight through until midnight.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
     {
       "speaker": "akai",
-      "text": "就是说，他白天得上课，晚上打工……那还有时间睡觉吗？卧室估计就是随便一躺。难怪他最近瘦了一圈。",
-      "en": "So class by day, work by night... does he even sleep? His bedroom's probably just somewhere to crash. No wonder he's lost weight lately.",
+      "text": "就是说，他白天得上课，晚上打工……那还有时间睡觉吗？卧室估计就是随便一躺，说不定还是租的旧楼房。难怪他最近瘦了一圈。",
+      "en": "So class by day, work by night... does he even sleep? His bedroom's probably just somewhere to crash — maybe a rented room in an old building. No wonder he's lost weight lately.",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -164,8 +164,8 @@
     },
     {
       "speaker": "akai",
-      "text": "诶我想起来了，之前跟他打过一场球，他好像说漏嘴，提过家里让他自己挣奶粉钱……",
-      "en": "Oh wait, I remember — we played ball once and he let something slip about his family making him earn the milk money himself...",
+      "text": "诶我想起来了，之前当球员跟他打过一场球，他好像说漏嘴，提过家里让他自己挣奶粉钱……",
+      "en": "Oh wait, I remember — we were teammates for one game once, and he let something slip about his family making him earn the milk money himself...",
       "tone": "twist",
       "pauseAfterMs": 600,
       "targets": [
@@ -283,8 +283,8 @@
     },
     {
       "speaker": "akai",
-      "text": "那你们说，要是大刘家里真有困难，咱们仨该怎么帮他还不伤他面子？评论区聊聊？",
-      "en": "So tell me — if Dalin's family really is struggling, how could the three of us help without hurting his pride? Drop a comment.",
+      "text": "那你们说，要是大刘家里真有困难，咱们仨该怎么帮他还不伤他面子？评论区聊聊，顺手收藏一下？",
+      "en": "So tell me — if Dalin's family really is struggling, how could the three of us help without hurting his pride? Drop a comment and bookmark this one while you're at it?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -416,7 +416,11 @@
       "基金",
       "次数",
       "发放",
-      "必修"
+      "必修",
+      "奔跑",
+      "球员",
+      "楼房",
+      "收藏"
     ],
     "grammar": [
       "g5-ping",
@@ -424,16 +428,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9105180533751962,
-    "challengeShare": 0.09717868338557993,
+    "knownCoverage": 0.9035222052067381,
+    "challengeShare": 0.10397553516819572,
     "coverageByLevel": {
-      "1": 0.5902668759811617,
-      "2": 0.7409733124018838,
-      "3": 0.8084772370486656,
-      "4": 0.8383045525902669,
-      "5": 0.9105180533751962,
-      "6": 0.9529042386185244,
-      "7": 0.9827315541601256
+      "1": 0.5834609494640123,
+      "2": 0.7335375191424196,
+      "3": 0.8024502297090352,
+      "4": 0.8330781010719756,
+      "5": 0.9035222052067381,
+      "6": 0.9509954058192955,
+      "7": 0.9831546707503829
     },
     "aboveLevel": [
       "次数",
@@ -451,7 +455,10 @@
       "响声",
       "打岔",
       "一线",
+      "来回",
+      "奔跑",
       "就是说",
+      "楼房",
       "难怪",
       "别说",
       "翘",
@@ -462,6 +469,7 @@
       "罪",
       "光顾",
       "懒得",
+      "球员",
       "算了",
       "瞎",
       "泡",
@@ -476,8 +484,10 @@
       "学会",
       "悬",
       "当面",
-      "聊"
+      "聊",
+      "顺手",
+      "收藏"
     ],
-    "gradedAt": "2026-12-11T15:52:32.968Z"
+    "gradedAt": "2026-12-11T16:03:00.293Z"
   }
 }

@@ -38,8 +38,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我跟你们说，海边的小吃可多了，简直就是吃货的天堂，保管你们食欲大开！",
-      "en": "I am telling you, there are tons of snacks by the sea, a real foodie paradise. Your appetite will be through the roof!",
+      "text": "我跟你们说，海边的小吃可多了，水产品新鲜得不得了，简直就是吃货的天堂，保管你们食欲大开！",
+      "en": "I am telling you, there are tons of snacks by the sea, and the seafood is incredibly fresh—a real foodie paradise. Your appetite will be through the roof!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -59,8 +59,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我攻略都做好了，路线、时间全排好了，还找了几家知名的小吃店，我看了三遍，没漏洞。问题是，钱谁来管？",
-      "en": "I already made the whole plan—routes, timing, all set, and I found a few well-known snack spots. I checked it three times, no loopholes. The question is, who handles the money?",
+      "text": "我攻略都做好了，路线、时间、地名全排好了，还找了几家知名的小吃店，我看了三遍，没漏洞。问题是，钱谁来管？",
+      "en": "I already made the whole plan—routes, timing, place names, all set, and I found a few well-known snack spots. I checked it three times, no loopholes. The question is, who handles the money?",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -89,8 +89,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边沿着码头走走，吹吹风、听听海浪，或者找个乡村住两天也不错，顺便尝尝街头小吃。",
-      "en": "Whatever, anywhere's fine, except climbing mountains. A walk along the pier, catching the breeze and listening to the waves, or even two days in the countryside would be nice—and we could try the street food.",
+      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边沿着码头走走，吹吹风、听听海浪，或者找个乡村住两天也不错，顺便尝尝当地的农产品和街头小吃。",
+      "en": "Whatever, anywhere's fine, except climbing mountains. A walk along the pier, catching the breeze and listening to the waves, or even two days in the countryside would be nice—and we could try the local farm produce and street food.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -370,7 +370,10 @@
       "天堂",
       "凉鞋",
       "股票",
-      "金融"
+      "金融",
+      "农产品",
+      "水产品",
+      "地名"
     ],
     "grammar": [
       "g5-shuo-a-jiu-a",
@@ -379,16 +382,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9118942731277533,
-    "challengeShare": 0.10329670329670329,
+    "knownCoverage": 0.9114470842332614,
+    "challengeShare": 0.10344827586206896,
     "coverageByLevel": {
-      "1": 0.5704845814977973,
-      "2": 0.7224669603524229,
-      "3": 0.8061674008810573,
-      "4": 0.8568281938325991,
-      "5": 0.9118942731277533,
-      "6": 0.9537444933920705,
-      "7": 0.9845814977973568
+      "1": 0.5637149028077754,
+      "2": 0.714902807775378,
+      "3": 0.7991360691144709,
+      "4": 0.8509719222462203,
+      "5": 0.9114470842332614,
+      "6": 0.9546436285097192,
+      "7": 0.9848812095032398
     },
     "aboveLevel": [
       "天堂",
@@ -398,6 +401,7 @@
       "扫兴",
       "攻",
       "略",
+      "地名",
       "知名",
       "谱",
       "跌",
@@ -423,6 +427,6 @@
       "寝室",
       "祝愿"
     ],
-    "gradedAt": "2026-12-11T15:52:32.972Z"
+    "gradedAt": "2026-12-11T16:03:41.981Z"
   }
 }

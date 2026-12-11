@@ -141,6 +141,13 @@
       ]
     },
     {
+      "speaker": "tingting",
+      "text": "欲盖弥彰——这成语我都不用翻辞典，说的就是你本人。",
+      "en": "'The more you explain, the more obvious it gets'—I don't even need a dictionary for that one. It's describing you exactly.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
       "text": "再说了，天天爬楼送外卖，人都给你练强壮了，健身卡都省了，兄弟。",
       "en": "Besides, climbing stairs every day to deliver food—you'll get so strong you can skip the gym membership, bro.",
@@ -177,6 +184,13 @@
       "en": "Uh... hey, what's the canteen serving today? Did they roll out anything new? I'm suddenly starving, hungry enough to bite someone.",
       "tone": "deadpan",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "行行行，饿得想咬人是吧？那看来得先派个人去救援一下你的肚子。",
+      "en": "Fine, fine, hungry enough to bite someone? Sounds like we need to send someone on a rescue mission for your stomach first.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
@@ -374,7 +388,9 @@
       "强壮",
       "排行榜",
       "同行",
-      "推出"
+      "推出",
+      "辞典",
+      "救援"
     ],
     "grammar": [
       "g5-degree-adverbs",
@@ -382,16 +398,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9023508137432188,
-    "challengeShare": 0.09764918625678119,
+    "knownCoverage": 0.9064625850340136,
+    "challengeShare": 0.0935374149659864,
     "coverageByLevel": {
-      "1": 0.6094032549728752,
-      "2": 0.7667269439421338,
-      "3": 0.8264014466546112,
-      "4": 0.8752260397830018,
-      "5": 0.9023508137432188,
-      "6": 0.9385171790235082,
-      "7": 0.972875226039783
+      "1": 0.6105442176870748,
+      "2": 0.7619047619047619,
+      "3": 0.8231292517006803,
+      "4": 0.8741496598639455,
+      "5": 0.9064625850340136,
+      "6": 0.9421768707482994,
+      "7": 0.9744897959183674
     },
     "aboveLevel": [
       "啦",
@@ -416,6 +432,7 @@
       "账",
       "金钱",
       "推出",
+      "救援",
       "虚",
       "情",
       "哦",
@@ -428,6 +445,6 @@
       "别说",
       "麦克风"
     ],
-    "gradedAt": "2026-12-11T15:22:39.433Z"
+    "gradedAt": "2026-12-11T16:02:48.330Z"
   }
 }
