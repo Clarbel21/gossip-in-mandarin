@@ -142,8 +142,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "这不算裁员吧？不至于吧？你八年老员工，说调就调？把你当民工使唤啊？",
-      "en": "This isn't a layoff, right? It wouldn't come to that? Eight years here and they just transfer you out? Like you're some temp worker they can push around?",
+      "text": "这不算裁员吧？不至于吧？你八年老员工，说调就调？",
+      "en": "This isn't a layoff, right? It wouldn't come to that? Eight years here and they just transfer you out?",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -183,8 +183,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "说归说，那部门要是真做起来，我倒想给大家示范一下什么叫带团队，什么叫将军点兵。",
-      "en": "All that said, if that department actually gets going, I might just show everyone what leading a team really looks like — what it's like when a general commands her troops.",
+      "text": "说归说，那部门要是真做起来，我倒想给大家示范一下什么叫带团队。",
+      "en": "All that said, if that department actually gets going, I might just show everyone what leading a team really looks like.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -372,9 +372,7 @@
       "倾向",
       "障碍",
       "核心",
-      "柱子",
-      "将军",
-      "民工"
+      "柱子"
     ],
     "grammar": [
       "g5-object-types1",
@@ -382,16 +380,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9072978303747534,
-    "challengeShare": 0.09645669291338582,
+    "knownCoverage": 0.9112903225806451,
+    "challengeShare": 0.0925553319919517,
     "coverageByLevel": {
-      "1": 0.591715976331361,
-      "2": 0.7633136094674556,
-      "3": 0.8362919132149902,
-      "4": 0.863905325443787,
-      "5": 0.9072978303747534,
-      "6": 0.9467455621301775,
-      "7": 0.980276134122288
+      "1": 0.5967741935483871,
+      "2": 0.7681451612903226,
+      "3": 0.8407258064516129,
+      "4": 0.8669354838709677,
+      "5": 0.9112903225806451,
+      "6": 0.9475806451612904,
+      "7": 0.9798387096774194
     },
     "aboveLevel": [
       "角落",
@@ -408,15 +406,12 @@
       "障碍",
       "服",
       "不算",
-      "民工",
-      "使唤",
       "柱子",
       "晃",
       "多半",
       "倾向",
       "于",
       "团队",
-      "将军",
       "呵",
       "一代",
       "与其",
@@ -425,6 +420,6 @@
       "抖",
       "瞎"
     ],
-    "gradedAt": "2026-12-11T16:10:12.730Z"
+    "gradedAt": "2026-12-11T16:32:41.327Z"
   }
 }

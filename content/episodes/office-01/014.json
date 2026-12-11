@@ -127,15 +127,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我跟你说，我怀疑她是王总派来的卧底！说不定是从哪个城镇的办事处挖过来加盟的，专门盯着市场部的！",
-      "en": "I'm telling you, I bet she's a mole sent by the boss! Maybe poached from some branch office in some small town to join his side, specifically to watch the marketing department!",
+      "text": "我跟你说，我怀疑她是王总派来的卧底！说不定是从哪个办事处挖过来加盟的，专门盯着市场部的！",
+      "en": "I'm telling you, I bet she's a mole sent by the boss! Maybe poached from some branch office to join his side, specifically to watch the marketing department!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "别逗了。实习生哪有这待遇？她一个专科出身，能破格进来就顶天了。",
-      "en": "Come on. When does an intern ever get that kind of treatment? She only has an associate degree—getting in at all was already a stretch.",
+      "text": "别逗了。实习生哪有这待遇？",
+      "en": "Come on. When does an intern ever get that kind of treatment?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -408,9 +408,7 @@
       "池子",
       "今日",
       "歌词",
-      "转化",
-      "城镇",
-      "专科"
+      "转化"
     ],
     "grammar": [
       "g5-zai-ye",
@@ -418,16 +416,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8835978835978836,
-    "challengeShare": 0.12345679012345678,
+    "knownCoverage": 0.8876811594202898,
+    "challengeShare": 0.11956521739130435,
     "coverageByLevel": {
-      "1": 0.5432098765432098,
-      "2": 0.6948853615520282,
-      "3": 0.7530864197530864,
-      "4": 0.8112874779541446,
-      "5": 0.8835978835978836,
-      "6": 0.9241622574955908,
-      "7": 0.9682539682539683
+      "1": 0.5416666666666666,
+      "2": 0.697463768115942,
+      "3": 0.7554347826086957,
+      "4": 0.8134057971014492,
+      "5": 0.8876811594202898,
+      "6": 0.9257246376811594,
+      "7": 0.967391304347826
     },
     "aboveLevel": [
       "打断",
@@ -447,15 +445,11 @@
       "外头",
       "嘛",
       "卧",
-      "城镇",
       "办事处",
       "挖",
       "加盟",
       "盯",
       "逗",
-      "专科",
-      "出身",
-      "格",
       "流感",
       "权",
       "限",
@@ -474,6 +468,6 @@
       "一眼",
       "再说"
     ],
-    "gradedAt": "2026-12-11T16:09:17.550Z"
+    "gradedAt": "2026-12-11T16:32:41.310Z"
   }
 }

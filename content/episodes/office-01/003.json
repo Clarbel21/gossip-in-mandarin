@@ -166,8 +166,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "小朋友，别自己吓自己。每年端午节前公司里风声都特别多，过完节它自己就'康复'了，就当这传闻病了一场，病好了就没人提了。",
-      "en": "Kiddo, don't scare yourself. Every year before Dragon Boat Festival the office whispers spike — then after the holiday the rumor 'recovers' on its own: treat it like an illness; once it's healed, nobody mentions it.",
+      "text": "小朋友，别自己吓自己。每年端午节前公司里风声都特别多，过完节就没了。",
+      "en": "Kiddo, don't scare yourself. Every year before Dragon Boat Festival, office whispers spike — and after the holiday they're gone.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -211,8 +211,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶等等，我手机震了一下……完了，你们自己看，小美刚换了头像，和Kevin的一模一样！缘分这东西真是奇妙，头像都同步了，这象征意义还不够明显吗？",
-      "en": "Wait, my phone just buzzed... oh no. Look for yourselves — Xiao Mei just changed her avatar. Identical to Kevin's! Fate is truly wondrous — even their avatars are in sync. If that's not symbolic, what is?",
+      "text": "诶等等，我手机震了一下……完了，你们自己看，小美刚换了头像，和Kevin的一模一样！这象征意义还不够明显吗？",
+      "en": "Wait, my phone just buzzed... oh no. Look for yourselves — Xiao Mei just changed her avatar. It's identical to Kevin's! If that's not symbolic, what is?",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -323,16 +323,16 @@
   },
   "createdAt": "2026-12-01T04:02:17.611Z",
   "grading": {
-    "knownCoverage": 0.9314586994727593,
-    "challengeShare": 0.11578947368421053,
+    "knownCoverage": 0.9333333333333333,
+    "challengeShare": 0.11275415896487985,
     "coverageByLevel": {
-      "1": 0.6063268892794376,
-      "2": 0.7328646748681898,
-      "3": 0.8189806678383128,
-      "4": 0.8488576449912126,
-      "5": 0.8927943760984183,
-      "6": 0.9314586994727593,
-      "7": 0.9771528998242531
+      "1": 0.6074074074074074,
+      "2": 0.7277777777777777,
+      "3": 0.8185185185185185,
+      "4": 0.85,
+      "5": 0.8962962962962963,
+      "6": 0.9333333333333333,
+      "7": 0.975925925925926
     },
     "aboveLevel": [
       "而已",
@@ -352,11 +352,9 @@
       "真心",
       "八卦",
       "震",
-      "缘分",
-      "同步",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T16:07:05.918Z"
+    "gradedAt": "2026-12-11T16:32:41.257Z"
   },
   "focus": {
     "words": [
@@ -371,9 +369,7 @@
       "聘请",
       "发射",
       "氧气",
-      "奇妙",
-      "死亡",
-      "康复"
+      "死亡"
     ],
     "grammar": []
   }

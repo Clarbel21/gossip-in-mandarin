@@ -128,8 +128,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "……等等，我在网页版上翻到聊天记录了。大致一看，林姐的头像，跟上回来'看房'那个租客，是同一张照片。",
-      "en": "...Wait, I found it in the chat history on the web version. At a glance, Lin Jie's profile picture is the same photo as that 'prospective tenant' from last time.",
+      "text": "……等等，我翻到聊天记录了。大致一看，林姐的头像，跟上回来'看房'那个租客，是同一张照片。",
+      "en": "...Wait, I found it in the chat history. At a glance, Lin Jie's profile picture is the same photo as that 'prospective tenant' from last time.",
       "tone": "surprised",
       "pauseAfterMs": 600
     },
@@ -207,8 +207,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "她写……'你们别查了，我不是租客——我是张叔的女儿，他的直系亲属，我爸让我来给你们透个底的。'",
-      "en": "It says... 'Stop investigating. I'm not a tenant — I'm Uncle Zhang's daughter, his direct relative. Dad sent me to tip you off.'",
+      "text": "她写……'你们别查了，我不是租客——我是张叔的女儿，我爸让我来给你们透个底的。'",
+      "en": "It says... 'Stop investigating. I'm not a tenant — I'm Uncle Zhang's daughter. Dad sent me to tip you off.'",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -362,9 +362,7 @@
       "指定",
       "不料",
       "不通",
-      "蝴蝶",
-      "亲属",
-      "网页"
+      "蝴蝶"
     ],
     "grammar": [
       "g5-passive3",
@@ -373,16 +371,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8883248730964467,
-    "challengeShare": 0.12013536379018612,
+    "knownCoverage": 0.8900343642611683,
+    "challengeShare": 0.11855670103092783,
     "coverageByLevel": {
-      "1": 0.5634517766497462,
-      "2": 0.7174280879864636,
-      "3": 0.8087986463620981,
-      "4": 0.8494077834179357,
-      "5": 0.8883248730964467,
-      "6": 0.937394247038917,
-      "7": 0.9593908629441624
+      "1": 0.5652920962199313,
+      "2": 0.7216494845360825,
+      "3": 0.8109965635738832,
+      "4": 0.852233676975945,
+      "5": 0.8900343642611683,
+      "6": 0.936426116838488,
+      "7": 0.9587628865979382
     },
     "aboveLevel": [
       "震",
@@ -399,7 +397,6 @@
       "住户",
       "不知",
       "处长",
-      "网页",
       "聊",
       "跟上",
       "同",
@@ -414,13 +411,12 @@
       "盯",
       "觉",
       "踏实",
-      "亲属",
       "眼神",
       "凶",
       "皱",
       "指定",
       "理智"
     ],
-    "gradedAt": "2026-12-11T15:59:05.729Z"
+    "gradedAt": "2026-12-11T16:32:41.216Z"
   }
 }

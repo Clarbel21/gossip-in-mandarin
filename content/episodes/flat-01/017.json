@@ -114,8 +114,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "还说会给予我们租金优惠哈，定金先汇款过来，一分都不让我为难哈。",
-      "en": "She even said they'd grant us a rent discount, and her dad could wire the deposit first, so I wouldn't be put out at all.",
+      "text": "还说定金可以先汇款过来，一分都不让我为难哈。",
+      "en": "She even said her dad could wire the deposit first, so I wouldn't be put out at all.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "难受什么？我当场就摇头拒绝了，这事儿不能惯着。向前看，再拖下去我血压都得爆炸。",
-      "en": "What's to agonize over? I shook my head and refused on the spot. Can't indulge this. Look forward—any more of this and my blood pressure would explode.",
+      "text": "难受什么？我当场就摇头拒绝了，这事儿不能惯着。再拖下去我血压都得爆炸。",
+      "en": "What's to agonize over? I shook my head and refused on the spot. Can't indulge this. Any more of this and my blood pressure would explode.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -220,12 +220,6 @@
       "text": "看一遍脸色差一遍，你们都别管我，我就随口一说。",
       "en": "I look worse with each viewing—leave me alone, I'm just saying.",
       "tone": "annoyed",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "dayu",
-      "text": "阿晴，你这患者当得可真顽强，一遍遍看，都快成科研了。",
-      "en": "Aqing, you make one tenacious patient—rewatching over and over, it's practically scientific research now.",
       "pauseAfterMs": 300
     },
     {
@@ -355,12 +349,7 @@
       "海外",
       "要不然",
       "汇款",
-      "爆炸",
-      "向前",
-      "顽强",
-      "给予",
-      "科研",
-      "患者"
+      "爆炸"
     ],
     "grammar": [
       "g5-ke-emph",
@@ -370,16 +359,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9023508137432188,
-    "challengeShare": 0.11010830324909747,
+    "knownCoverage": 0.9073724007561437,
+    "challengeShare": 0.10566037735849057,
     "coverageByLevel": {
-      "1": 0.5985533453887885,
-      "2": 0.7160940325497287,
-      "3": 0.7631103074141049,
-      "4": 0.8028933092224232,
-      "5": 0.9023508137432188,
-      "6": 0.9367088607594937,
-      "7": 0.976491862567812
+      "1": 0.6049149338374291,
+      "2": 0.720226843100189,
+      "3": 0.7693761814744802,
+      "4": 0.8109640831758034,
+      "5": 0.9073724007561437,
+      "6": 0.9338374291115312,
+      "7": 0.9754253308128544
     },
     "aboveLevel": [
       "摩托车",
@@ -390,12 +379,11 @@
       "采",
       "地段",
       "嘛",
-      "给予",
-      "租金",
       "定金",
       "折扣",
       "低价",
       "捡",
+      "租金",
       "不知",
       "缘故",
       "惯",
@@ -405,9 +393,6 @@
       "好歹",
       "良心",
       "迟早",
-      "患者",
-      "顽强",
-      "科研",
       "瞎",
       "正经",
       "掰",
@@ -419,6 +404,6 @@
       "海外",
       "一家人"
     ],
-    "gradedAt": "2026-12-11T16:00:13.884Z"
+    "gradedAt": "2026-12-11T16:32:41.231Z"
   }
 }
