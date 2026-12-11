@@ -100,8 +100,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "楼下张叔怕电器着火闹火灾，专门买了台录音机，天天录咱们的动静当证据呢，搞得咱跟被告似的。",
-      "en": "Uncle Zhang is worried the appliances could start a fire, so he bought a tape recorder specifically to record our noise every day as evidence—like we're the defendants.",
+      "text": "楼下张叔怕电器着火闹火灾，专门买了台录音机，天天录咱们的动静当证据呢，人家说不定还当成乐曲欣赏了，搞得咱跟被告似的。",
+      "en": "Uncle Zhang is worried the appliances could start a fire, so he bought a tape recorder to record our noise every day as evidence—probably enjoying it like a musical composition at this point—like we're the defendants.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -207,8 +207,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "家属？家属用水用电都不花钱啊？",
-      "en": "Family? Since when does family get free water and electricity?",
+      "text": "家属？家属用水用电都不花钱啊？连自来水都免费？",
+      "en": "Family? Since when does family get free water and electricity? Free tap water too?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -228,8 +228,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "哎？你怎么突然门儿这么清了？怎么，装修了客厅就想当我们恩人啦？刚才不是还随口一说嘛？",
-      "en": "Hey? How come you're suddenly so crystal clear about your accounts? What, fix up the living room and now you're our benefactor? Weren't you 'just saying' a minute ago?",
+      "text": "哎？你怎么突然门儿这么清了？怎么，装修了客厅就想当我们恩人啦？刚才不是还随口一说嘛？这会儿笑容都挂脸上了？",
+      "en": "Hey? How come you're suddenly so crystal clear about your accounts? What, fix up the living room and now you're our benefactor? Weren't you 'just saying' a minute ago? There's even a smile on your face now?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -262,8 +262,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "要不，我们干脆分开住吧。",
-      "en": "Or... how about we just live apart.",
+      "text": "要不，我们干脆分开住吧，反正我这钱够去住旅店了。",
+      "en": "Or... how about we just live apart—at this rate I could afford to stay at an inn.",
       "tone": "twist",
       "pauseAfterMs": 1200
     },
@@ -400,7 +400,11 @@
       "恩人",
       "宇航员",
       "元素",
-      "被告"
+      "被告",
+      "旅店",
+      "自来水",
+      "乐曲",
+      "笑容"
     ],
     "grammar": [
       "g5-dao",
@@ -408,16 +412,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8811544991511036,
-    "challengeShare": 0.12054329371816638,
+    "knownCoverage": 0.8766233766233766,
+    "challengeShare": 0.125,
     "coverageByLevel": {
-      "1": 0.568760611205433,
-      "2": 0.7113752122241087,
-      "3": 0.7860780984719864,
-      "4": 0.831918505942275,
-      "5": 0.8811544991511036,
-      "6": 0.9303904923599321,
-      "7": 0.9813242784380306
+      "1": 0.5633116883116883,
+      "2": 0.702922077922078,
+      "3": 0.7792207792207793,
+      "4": 0.827922077922078,
+      "5": 0.8766233766233766,
+      "6": 0.9318181818181818,
+      "7": 0.9821428571428571
     },
     "aboveLevel": [
       "发电",
@@ -434,6 +438,8 @@
       "电器",
       "录音机",
       "动静",
+      "当成",
+      "乐曲",
       "被告",
       "裹",
       "宇航员",
@@ -457,16 +463,20 @@
       "糊涂",
       "账",
       "吊",
+      "自来水",
       "掏钱",
       "元素",
       "清",
       "恩人",
       "啦",
+      "这会儿",
+      "笑容",
       "算了",
       "说到底",
       "一度",
+      "旅店",
       "换成"
     ],
-    "gradedAt": "2026-12-11T15:52:32.808Z"
+    "gradedAt": "2026-12-11T15:56:19.962Z"
   }
 }

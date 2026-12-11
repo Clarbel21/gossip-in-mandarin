@@ -89,6 +89,13 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "xiaozhou",
+      "text": "而且摄像机能传输的画面，估计就是他拎着洗漱包进门……算了，算了。",
+      "en": "Besides, all the camera would transmit is him walking in with his wash bag... never mind, never mind.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "dayu",
       "text": "等阿晴回来，这客厅马上就得成战场，你们俩都给我沉住气。",
       "en": "When A-Qing gets back, this living room's about to become a battlefield — you two keep your cool.",
@@ -162,6 +169,13 @@
       "targets": [
         "expr:shuo-ju-bu-hao-ting-de"
       ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，他这种就属于住在灰色地带的，既不算客人也不算室友……可能是我想多了。",
+      "en": "I mean, he's living in a gray zone — neither guest nor flatmate... maybe I'm overthinking.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -385,16 +399,16 @@
   },
   "createdAt": "2026-12-01T03:59:59.403Z",
   "grading": {
-    "knownCoverage": 0.905829596412556,
-    "challengeShare": 0.10538116591928251,
+    "knownCoverage": 0.8961303462321792,
+    "challengeShare": 0.11405295315682282,
     "coverageByLevel": {
-      "1": 0.6502242152466368,
-      "2": 0.7780269058295964,
-      "3": 0.8430493273542601,
-      "4": 0.8721973094170403,
-      "5": 0.905829596412556,
-      "6": 0.9327354260089686,
-      "7": 0.9775784753363229
+      "1": 0.6374745417515275,
+      "2": 0.7596741344195519,
+      "3": 0.8268839103869654,
+      "4": 0.8553971486761711,
+      "5": 0.8961303462321792,
+      "6": 0.9266802443991853,
+      "7": 0.9735234215885947
     },
     "aboveLevel": [
       "浴室",
@@ -403,6 +417,8 @@
       "锦旗",
       "算了",
       "要不",
+      "传输",
+      "拎",
       "战场",
       "啦",
       "聊",
@@ -411,6 +427,7 @@
       "骄傲",
       "优越",
       "感",
+      "不算",
       "公道",
       "噪音",
       "捅",
@@ -422,7 +439,7 @@
       "好歹",
       "换成"
     ],
-    "gradedAt": "2026-12-11T15:16:34.196Z"
+    "gradedAt": "2026-12-11T15:56:07.915Z"
   },
   "focus": {
     "words": [
@@ -434,7 +451,9 @@
       "传言",
       "战场",
       "骄傲",
-      "节能"
+      "节能",
+      "地带",
+      "传输"
     ],
     "grammar": []
   }

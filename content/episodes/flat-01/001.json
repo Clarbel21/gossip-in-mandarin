@@ -52,8 +52,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我自己喝的我能不知道？一周少了三瓶，这消耗得也太快了吧，我数得清清楚楚。说实话，我高度怀疑有人偷喝。",
-      "en": "Wouldn't I know if I drank them? Three gone in one week — that's a crazy rate of consumption. I counted, believe me. Honestly, I highly suspect someone's been sneaking them.",
+      "text": "我自己喝的我能不知道？酸奶一直放在低温里，一周少了三瓶，这消耗得也太快了吧，我数得清清楚楚。说实话，我高度怀疑有人偷喝。",
+      "en": "Wouldn't I know if I drank them? They've been sitting in the fridge the whole time, and three are gone in one week — that's a crazy rate. I counted, believe me. Honestly, I highly suspect someone's been sneaking them.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -83,8 +83,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "搞混？瓶子上写着我的名字呢，这还能搞混？",
-      "en": "Mixed up? My name is written on the bottles. How do you mix that up?",
+      "text": "搞混？瓶子上写着我的名字呢，这还能搞混？真搞混了那更是笑话了。",
+      "en": "Mixed up? My name is written on the bottles. How do you mix that up? If you actually did, that'd be an even bigger joke.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -291,24 +291,27 @@
       "胶水",
       "仓库",
       "脚印",
-      "整治"
+      "整治",
+      "更是",
+      "低温"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9256594724220624,
-    "challengeShare": 0.07673860911270983,
+    "knownCoverage": 0.9211136890951276,
+    "challengeShare": 0.08120649651972157,
     "coverageByLevel": {
-      "1": 0.6690647482014388,
-      "2": 0.7889688249400479,
-      "3": 0.8345323741007195,
-      "4": 0.8776978417266187,
-      "5": 0.9256594724220624,
-      "6": 0.9712230215827338,
-      "7": 0.9856115107913669
+      "1": 0.6635730858468677,
+      "2": 0.7842227378190255,
+      "3": 0.8283062645011601,
+      "4": 0.8723897911832946,
+      "5": 0.9211136890951276,
+      "6": 0.9721577726218097,
+      "7": 0.9860788863109049
     },
     "aboveLevel": [
       "不知",
+      "低温",
       "消耗",
       "清",
       "说实话",
@@ -316,6 +319,7 @@
       "整治",
       "要不",
       "混",
+      "更是",
       "仓库",
       "地板",
       "脚印",
@@ -328,6 +332,6 @@
       "作废",
       "当面"
     ],
-    "gradedAt": "2026-12-11T15:16:19.360Z"
+    "gradedAt": "2026-12-11T15:55:43.527Z"
   }
 }

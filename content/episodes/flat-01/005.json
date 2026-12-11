@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "xiaozhou",
-      "text": "大雨，你别刷手机了……刘阿姨群里连发三条语音，我点开第三条，手都抖了。",
-      "en": "Dayu, put your phone down... Aunt Liu sent three voice messages in a row. I played the third one and my hands were shaking.",
+      "text": "大雨，你别刷手机了……刘阿姨群里连发三条语音，我这手机接收不太好，我点开第三条，手都抖了。",
+      "en": "Dayu, put your phone down... Aunt Liu sent three voice messages in a row. My phone's reception is spotty—I played the third one and my hands were shaking.",
       "tone": "hook",
       "pauseAfterMs": 500
     },
     {
       "speaker": "dayu",
-      "text": "怎么了怎么了？她又催电费？我说呢，她这人从不打折，催账倒是准时得很。",
-      "en": "What now? Chasing us for the electricity bill again? No wonder—she never gives discounts, but she's always on time chasing money.",
+      "text": "怎么了怎么了？她又催电费？我说呢，她这人从不打折，收取电费倒是准时得很。",
+      "en": "What now? Chasing us for the electricity bill again? No wonder—she never gives discounts, but collecting the bill, she's always right on time.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "涨一成？！往年一分没涨过，现在说涨就涨？这对咱来说简直是灾难，早超出咱的承受范围了，这不是狮子大开口吗？",
-      "en": "Ten percent?! It never went up a cent before, and now it just jumps? That is a disaster for us, way past what we can afford. Talk about asking for the moon!",
+      "text": "涨一成？！往年一分没涨过，现在说涨就涨，跟坐直升机似的往上蹿？这对咱来说简直是灾难，早超出咱的承受范围了，这不是狮子大开口吗？",
+      "en": "Ten percent?! It never went up a cent before, and now it shoots up like a helicopter? That is a disaster for us, way past what we can afford. Talk about asking for the moon!",
       "tone": "surprised",
       "pauseAfterMs": 600,
       "targets": [
@@ -355,7 +355,10 @@
       "一齐",
       "兴旺",
       "音量",
-      "观光"
+      "观光",
+      "收取",
+      "接收",
+      "直升机"
     ],
     "grammar": [
       "g6-bu-bu",
@@ -363,16 +366,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9276315789473685,
-    "challengeShare": 0.13651315789473684,
+    "knownCoverage": 0.9292604501607717,
+    "challengeShare": 0.13665594855305466,
     "coverageByLevel": {
-      "1": 0.5888157894736842,
-      "2": 0.7171052631578947,
-      "3": 0.7927631578947368,
-      "4": 0.8273026315789473,
-      "5": 0.881578947368421,
-      "6": 0.9276315789473685,
-      "7": 0.9671052631578947
+      "1": 0.5884244372990354,
+      "2": 0.7170418006430869,
+      "3": 0.792604501607717,
+      "4": 0.8279742765273312,
+      "5": 0.8810289389067524,
+      "6": 0.9292604501607717,
+      "7": 0.9662379421221865
     },
     "aboveLevel": [
       "抖",
@@ -395,6 +398,6 @@
       "算盘",
       "缓缓"
     ],
-    "gradedAt": "2026-12-11T15:52:32.817Z"
+    "gradedAt": "2026-12-11T15:56:30.723Z"
   }
 }

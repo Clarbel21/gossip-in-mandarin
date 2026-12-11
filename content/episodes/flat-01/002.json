@@ -46,8 +46,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "三百字？她平时在群里连表情都懒得发。",
-      "en": "Three hundred characters? She never even bothers with emojis in the group.",
+      "text": "三百字？这怕是她首次在群里发这么长的东西，平时连表情都懒得发。",
+      "en": "Three hundred characters? This is probably the first time she's ever posted something this long—she never even bothers with emojis.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -122,8 +122,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "小周！你这话什么意思？说来说去不就是在说我吗？",
-      "en": "Xiaozhou! What's that supposed to mean? So you're saying it's actually me?",
+      "text": "小周！你这话什么意思？说来说去不就是在说我吗？我这颗心深深受伤了！",
+      "en": "Xiaozhou! What's that supposed to mean? So you're saying it's actually me? My heart is deeply wounded!",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -185,8 +185,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "行吧，厨房是该做个大美容了，这点我认。",
-      "en": "Fine, the kitchen could use a full makeover—I'll admit that much.",
+      "text": "行吧，我又不是厨师，厨房是该做个大美容了，这点我认。",
+      "en": "Fine, I'm no chef, but the kitchen could use a full makeover—I'll admit that much.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -199,8 +199,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "外卖盒子和过期果酱摆一块儿，这搭配……行，也不光我一个。",
-      "en": "Takeout boxes next to expired jam—what a combo... fine, I'm not the only one at fault.",
+      "text": "外卖盒子和过期果酱摆一块儿，再算上冰箱里那半个三明治，这搭配……行，也不光我一个。",
+      "en": "Takeout boxes next to expired jam, plus that half a sandwich in the fridge—what a combo... fine, I'm not the only one at fault.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -399,21 +399,22 @@
   },
   "createdAt": "2026-12-01T03:44:50.747Z",
   "grading": {
-    "knownCoverage": 0.8991228070175439,
-    "challengeShare": 0.1074561403508772,
+    "knownCoverage": 0.897119341563786,
+    "challengeShare": 0.10905349794238683,
     "coverageByLevel": {
-      "1": 0.6118421052631579,
-      "2": 0.7412280701754386,
-      "3": 0.8201754385964912,
-      "4": 0.8596491228070176,
-      "5": 0.8991228070175439,
-      "6": 0.9385964912280702,
-      "7": 0.9780701754385965
+      "1": 0.6069958847736625,
+      "2": 0.7407407407407407,
+      "3": 0.8189300411522634,
+      "4": 0.8580246913580247,
+      "5": 0.897119341563786,
+      "6": 0.9423868312757202,
+      "7": 0.9794238683127572
     },
     "aboveLevel": [
       "炸弹",
       "温馨",
       "家园",
+      "首次",
       "懒得",
       "物品",
       "此事",
@@ -422,16 +423,19 @@
       "当面",
       "皇帝",
       "仇",
+      "深深",
       "要不",
       "算了",
       "本质",
       "不肯",
       "开口",
+      "厨师",
       "美容",
       "再说",
       "专用",
       "果酱",
       "过期",
+      "三明治",
       "搭配",
       "谦虚",
       "辩解",
@@ -442,7 +446,7 @@
       "哪知道",
       "憋"
     ],
-    "gradedAt": "2026-12-11T15:52:32.797Z"
+    "gradedAt": "2026-12-11T15:55:52.843Z"
   },
   "focus": {
     "words": [
@@ -459,7 +463,11 @@
       "法语",
       "此事",
       "家园",
-      "专用"
+      "专用",
+      "三明治",
+      "厨师",
+      "深深",
+      "首次"
     ],
     "grammar": [
       "g6-suanle"
