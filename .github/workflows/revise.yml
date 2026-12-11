@@ -22,6 +22,11 @@ on:
         type: choice
         options: [standard, coding-plan]
         default: standard
+      pass:
+        description: Pass name (progress log data/revisions/<pass>.json; a new name revisits every episode)
+        type: choice
+        options: [weave, hsk6]
+        default: weave
       model:
         description: Model override (blank = the LLM_MODEL secret, or glm-5.3-flash)
         type: string
@@ -55,6 +60,7 @@ jobs:
           LLM_MODEL: ${{ inputs.model || secrets.LLM_MODEL || 'glm-5.3-flash' }}
           LLM_EXTRA_BODY: ${{ secrets.LLM_EXTRA_BODY || '{"thinking":{"type":"disabled"}}' }}
           LLM_BASE_URL: ${{ inputs.endpoint == 'coding-plan' && 'https://open.bigmodel.cn/api/coding/paas/v4' || secrets.LLM_BASE_URL || '' }}
+          WEAVE_PASS: ${{ inputs.pass }}
           SERIES: ${{ inputs.series }}
           COUNT: ${{ inputs.count }}
           GH_TOKEN: ${{ github.token }}
