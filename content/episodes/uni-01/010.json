@@ -38,8 +38,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我跟你们说，海边的小吃可多了，简直就是吃货的天堂，保管你们食欲大开！",
-      "en": "I am telling you, there are tons of snacks by the sea, a real foodie paradise. Your appetite will be through the roof!",
+      "text": "我跟你们说，沿海城市的小吃可多了，简直就是吃货的天堂，保管你们食欲大开！",
+      "en": "I am telling you, coastal towns have tons of snacks, a real foodie paradise. Your appetite will be through the roof!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -88,9 +88,19 @@
       "pauseAfterMs": 300
     },
     {
+      "speaker": "laowang",
+      "text": "要不干脆去岛上？坐船过去，我长这么大还没坐过船呢。",
+      "en": "Why not go to an island? We take a boat over. I've never been on a boat in my life."
+    },
+    {
+      "speaker": "tingting",
+      "text": "我查了，港口离火车站不远。就是这个时节风大，浪一大船就停。",
+      "en": "I checked, the port isn't far from the train station. It's just windy this time of year; when the waves get big, the boats stop."
+    },
+    {
       "speaker": "akai",
-      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边沿着码头走走，吹吹风、听听海浪，或者找个乡村住两天也不错，顺便尝尝街头小吃。",
-      "en": "Whatever, anywhere's fine, except climbing mountains. A walk along the pier, catching the breeze and listening to the waves, or even two days in the countryside would be nice—and we could try the street food.",
+      "text": "无所谓啦，去哪儿都行，除了爬山都行。去海边沿着码头走走，吹吹风、听听海浪，或者找个海边的乡村小镇住两天也不错，顺便尝尝街头小吃。",
+      "en": "Whatever, anywhere's fine, except climbing mountains. A walk along the pier, catching the breeze and listening to the waves, or two days in a little seaside village would be nice—and we could try the street food.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -103,8 +113,8 @@
     },
     {
       "speaker": "akai",
-      "text": "爬山多累啊。虽然我在篮球队练出了一身肌肉，但那种雄伟的山，看看照片就行了。",
-      "en": "Climbing is exhausting. Sure I built up muscle on the basketball team, but majestic mountains are best admired in photos.",
+      "text": "爬山多累啊。虽然我在篮球队练出了一身肌肉，但那种雄伟的山峰，看看照片就行了。",
+      "en": "Climbing is exhausting. Sure I built up muscle on the basketball team, but majestic peaks are best admired in photos.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -366,7 +376,6 @@
       "知名",
       "祝愿",
       "海浪",
-      "乡村",
       "天堂",
       "凉鞋",
       "股票",
@@ -380,18 +389,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9047619047619048,
-    "challengeShare": 0.1101511879049676,
+    "knownCoverage": 0.8972332015810277,
+    "challengeShare": 0.11637080867850098,
     "coverageByLevel": {
-      "1": 0.5670995670995671,
-      "2": 0.7186147186147186,
-      "3": 0.8008658008658008,
-      "4": 0.8506493506493507,
-      "5": 0.9047619047619048,
-      "6": 0.9523809523809523,
-      "7": 0.9826839826839827
+      "1": 0.5652173913043478,
+      "2": 0.7213438735177866,
+      "3": 0.8003952569169961,
+      "4": 0.8458498023715415,
+      "5": 0.8972332015810277,
+      "6": 0.9525691699604744,
+      "7": 0.9841897233201581
     },
     "aboveLevel": [
+      "沿海",
       "天堂",
       "保管",
       "食欲",
@@ -406,12 +416,19 @@
       "就是说",
       "金融",
       "住宿",
+      "要不",
+      "岛",
+      "港口",
+      "时节",
+      "浪",
       "啦",
       "沿着",
       "海浪",
+      "镇",
       "顺便",
       "街头",
       "惹",
+      "山峰",
       "翘",
       "瞎",
       "有没有",
@@ -427,6 +444,6 @@
       "寝室",
       "祝愿"
     ],
-    "gradedAt": "2026-12-11T16:52:33.398Z"
+    "gradedAt": "2026-12-11T16:59:06.800Z"
   }
 }

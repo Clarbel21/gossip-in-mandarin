@@ -124,8 +124,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我去，我们可能真的错怪他了。人家靠自己打工赚学费，我们还在背后念叨他不回消息不交作业。",
-      "en": "Whoa, we might've really wronged him. He's out there earning his own tuition, and we were going on about how he ignores messages and doesn't hand in work.",
+      "text": "我去，我们可能真的错怪他了。人家又好学又能吃苦，靠自己打工赚学费，我们还在背后念叨他不回消息不交作业。",
+      "en": "Whoa, we might've really wronged him. He's studious, works hard, and earns his own tuition, and we were going on about how he ignores messages and doesn't hand in work.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -178,16 +178,6 @@
       "en": "Wait, earn it himself? So his family... never mind, we shouldn't speculate about that.",
       "tone": "curious",
       "pauseAfterMs": 300
-    },
-    {
-      "speaker": "akai",
-      "text": "这么一说，我更好奇他为啥从来不吭声了，群里发个",
-      "en": "Now that you say that, I'm even more curious why he never says anything — not even a",
-      "tone": "curious",
-      "pauseAfterMs": 0,
-      "targets": [
-        "expr:zhe-me-yi-shuo"
-      ]
     },
     {
       "speaker": "akai",
@@ -427,16 +417,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9058641975308642,
-    "challengeShare": 0.1016949152542373,
+    "knownCoverage": 0.9043887147335423,
+    "challengeShare": 0.10328638497652583,
     "coverageByLevel": {
-      "1": 0.5910493827160493,
-      "2": 0.7407407407407407,
-      "3": 0.8070987654320988,
-      "4": 0.8348765432098766,
-      "5": 0.9058641975308642,
-      "6": 0.9521604938271605,
-      "7": 0.9830246913580247
+      "1": 0.5924764890282131,
+      "2": 0.7429467084639498,
+      "3": 0.8056426332288401,
+      "4": 0.8338557993730408,
+      "5": 0.9043887147335423,
+      "6": 0.9529780564263323,
+      "7": 0.9858934169278997
     },
     "aboveLevel": [
       "次数",
@@ -461,6 +451,8 @@
       "别说",
       "翘",
       "必修",
+      "好学",
+      "吃苦",
       "赚",
       "道歉",
       "要不",
@@ -485,6 +477,6 @@
       "顺手",
       "收藏"
     ],
-    "gradedAt": "2026-12-11T16:52:33.382Z"
+    "gradedAt": "2026-12-11T16:58:52.616Z"
   }
 }

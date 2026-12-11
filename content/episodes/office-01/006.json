@@ -111,8 +111,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "左边……坐地铁。医生先注射消炎药，等消下去再拔。本来不打算说这么细。",
-      "en": "Left side... took the subway. The doctor gave me an anti-inflammatory injection first, extraction once it went down. I wasn't planning on this much detail.",
+      "text": "左边……坐地铁。医生先注射消炎药，等肿消下去再去口腔外科拔。本来不打算说这么细。",
+      "en": "Left side... took the subway. The doctor gave me an anti-inflammatory injection first; once the swelling goes down I'll go to oral surgery to get it pulled. I wasn't planning on this much detail.",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
@@ -254,8 +254,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "高三成？！我工资交完房租，剩下的也就够换个热水器，你居然还在这儿犹豫？",
-      "en": "Thirty percent?! My pay, after rent, is just about enough to replace a water heater — and you're still hesitating?",
+      "text": "高三成？！我工资扣完税交完房租，剩下的也就够换个热水器，你居然还在这儿犹豫？",
+      "en": "Thirty percent?! My pay, after tax and rent, is just about enough to replace a water heater — and you're still hesitating?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -413,16 +413,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.936,
-    "challengeShare": 0.104,
+    "knownCoverage": 0.9349112426035503,
+    "challengeShare": 0.11242603550295859,
     "coverageByLevel": {
-      "1": 0.59,
-      "2": 0.726,
-      "3": 0.79,
-      "4": 0.838,
-      "5": 0.896,
-      "6": 0.936,
-      "7": 0.984
+      "1": 0.5838264299802761,
+      "2": 0.7199211045364892,
+      "3": 0.7830374753451677,
+      "4": 0.8303747534516766,
+      "5": 0.8875739644970414,
+      "6": 0.9349112426035503,
+      "7": 0.9842209072978304
     },
     "aboveLevel": [
       "拎",
@@ -432,6 +432,7 @@
       "感染",
       "不算",
       "消",
+      "口腔",
       "直达",
       "说到底",
       "裁员",
@@ -444,6 +445,6 @@
       "年终",
       "哦"
     ],
-    "gradedAt": "2026-12-11T16:52:33.249Z"
+    "gradedAt": "2026-12-11T16:58:52.592Z"
   }
 }

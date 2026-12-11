@@ -210,8 +210,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用问？搬出去！他不是来解释的，他是来撤退的，走了正好咱们也解放了，还纠结什么！",
-      "en": "Is there any question? He's moving OUT! He's not here to explain, he's here to retreat—good riddance, we're liberated, why are we even stressing!",
+      "text": "这还用问？搬出去！他不是来解释的，他是来撤退的，怕咱们当面揭穿他，走了正好咱们也解放了，还纠结什么！",
+      "en": "Is there any question? He's moving OUT! He's not here to explain, he's here to retreat, scared we'll expose him to his face—good riddance, we're liberated, why are we even stressing!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -260,6 +260,11 @@
       "en": "'Jie'?! He's calling Liu Ayi 'jie'?!",
       "tone": "surprised",
       "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "这辈分乱成这样，我脑子一片混乱。",
+      "en": "The family tree's such a mess now, my head is spinning."
     },
     {
       "speaker": "xiaozhou",
@@ -402,16 +407,16 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9192439862542955,
-    "challengeShare": 0.08561643835616438,
+    "knownCoverage": 0.9165275459098498,
+    "challengeShare": 0.08818635607321132,
     "coverageByLevel": {
-      "1": 0.6048109965635738,
-      "2": 0.7439862542955327,
-      "3": 0.8161512027491409,
-      "4": 0.8591065292096219,
-      "5": 0.9192439862542955,
-      "6": 0.9570446735395189,
-      "7": 0.9725085910652921
+      "1": 0.5976627712854758,
+      "2": 0.7412353923205343,
+      "3": 0.8130217028380634,
+      "4": 0.8547579298831386,
+      "5": 0.9165275459098498,
+      "6": 0.9565943238731218,
+      "7": 0.9732888146911519
     },
     "aboveLevel": [
       "要不",
@@ -434,10 +439,13 @@
       "装备",
       "发誓",
       "撤退",
+      "当面",
+      "揭",
       "战略",
       "层面",
-      "门铃"
+      "门铃",
+      "混乱"
     ],
-    "gradedAt": "2026-12-11T16:52:33.216Z"
+    "gradedAt": "2026-12-11T16:58:52.579Z"
   }
 }
