@@ -55,8 +55,8 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死，闲着也是闲着，我就去球场打了个球，怎么了嘛。",
-      "en": "Lol, I had nothing going on anyway, so I went to shoot hoops. What's the big deal?",
+      "text": "笑死，闲着也是闲着，我就去球场打了个球，总比躲宿舍打牌强吧，怎么了嘛。",
+      "en": "Lol, I had nothing going on anyway, so I went to shoot hoops — better than hiding in the dorm playing cards. What's the big deal?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -96,9 +96,15 @@
       "pauseAfterMs": 400
     },
     {
+      "speaker": "tingting",
+      "text": "你们这校园生活过得可真不平凡啊，一节自习课愣是演出了春晚的效果。",
+      "en": "Your campus life really is anything but ordinary — you turned one self-study period into a Spring Festival Gala performance.",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "laowang",
-      "text": "凭什么连我也叫去办公室？讲道理，我就是替兄弟讲义气一下，挨这么个打击，冤不冤啊！",
-      "en": "Why am I being summoned to the office too? Seriously, I was just being loyal to a friend — taking a hit like this, isn't that unfair?",
+      "text": "凭什么连我也叫去办公室？讲道理，我就是替兄弟讲义气一下，挨这么个打击，冤不冤啊！这下好了，我在老师眼里处处都是毛病。",
+      "en": "Why am I being summoned to the office too? Seriously, I was just being loyal to a friend — taking a hit like this, isn't that unfair? Now I'm suddenly full of faults in the teacher's eyes.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -119,15 +125,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "对，老师最烦这种事，放话说下课要找我们好好聊聊。",
-      "en": "Right. The teacher hates this kind of thing — she said she wants a good talk with us after class.",
+      "text": "对，老师最烦这种事，放话说下课要找我们好好聊聊，搞得跟去她那儿还得预约似的。",
+      "en": "Right. The teacher hates this kind of thing — she said she wants a good talk with us after class, like you'd need to book an appointment with her.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，去就去呗，反正我也翘来翘去习惯了。",
-      "en": "Whatever. Go if we must — I'm used to skipping back and forth anyway.",
+      "text": "无所谓啦，去就去呗，反正我也翘来翘去习惯了，跟老师耗着就像长跑，撑到毕业就赢了。",
+      "en": "Whatever. Go if we must — I'm used to skipping back and forth anyway. Outlasting the teacher is like a long-distance race: just hold out till graduation and you win.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -342,7 +348,12 @@
       "打击",
       "差别",
       "戏剧",
-      "有害"
+      "有害",
+      "打牌",
+      "处处",
+      "长跑",
+      "平凡",
+      "预约"
     ],
     "grammar": [
       "g5-zhe-ye-shi",
@@ -350,31 +361,39 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9121621621621622,
-    "challengeShare": 0.10112359550561797,
+    "knownCoverage": 0.903921568627451,
+    "challengeShare": 0.11545988258317025,
     "coverageByLevel": {
-      "1": 0.6283783783783784,
-      "2": 0.7545045045045045,
-      "3": 0.8085585585585585,
-      "4": 0.8490990990990991,
-      "5": 0.9121621621621622,
-      "6": 0.9436936936936937,
-      "7": 0.9797297297297297
+      "1": 0.6137254901960785,
+      "2": 0.7392156862745098,
+      "3": 0.7980392156862746,
+      "4": 0.8411764705882353,
+      "5": 0.903921568627451,
+      "6": 0.9431372549019608,
+      "7": 0.9784313725490196
     },
     "aboveLevel": [
       "算是",
       "出名",
       "惹",
       "翘",
+      "打牌",
       "嘛",
       "掩护",
       "谁知道",
       "小品",
       "同",
+      "平凡",
+      "愣",
       "挨",
       "冤",
+      "处处",
       "聊",
+      "预约",
       "啦",
+      "耗",
+      "长跑",
+      "撑",
       "兜",
       "掏",
       "袖珍",
@@ -384,6 +403,6 @@
       "担",
       "一时"
     ],
-    "gradedAt": "2026-12-10T15:47:21.100Z"
+    "gradedAt": "2026-12-11T13:14:17.352Z"
   }
 }

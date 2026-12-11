@@ -105,6 +105,13 @@
       ]
     },
     {
+      "speaker": "dayu",
+      "text": "我干销售这么多年，看房的买家遍地都是，可没见过长得这么像的姐妹。",
+      "en": "I've been in sales forever — buyers are everywhere, but I've never seen sisters who look this much alike.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "xiaozhou",
       "text": "她……她进来了进来了，正在摸咱们的桌子。",
       "en": "She… she's coming in, she's touching our table.",
@@ -120,6 +127,13 @@
       "targets": [
         "expr:da-da-lie-lie"
       ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……她还真追问了半天这桌子的品牌，我都答不上来。",
+      "en": "Um… she really did keep asking about the table's brand, and I couldn't even answer.",
+      "tone": "curious",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
@@ -147,6 +161,13 @@
       "targets": [
         "expr:lu-yi-shou"
       ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "聊得还挺愉快的哈，她还夸我会来事儿呢。",
+      "en": "It was actually a pleasant chat, ha — she even complimented me on being good with people.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
@@ -229,8 +250,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "她哪是三心二意的人啊，说干就干，效率高得吓人。",
-      "en": "This is no wishy-washy person — she says it, then does it. Frighteningly efficient.",
+      "text": "她哪是三心二意的人啊，一贯都是说干就干，效率高得吓人。",
+      "en": "This is no wishy-washy person — she's always been like this: says it, then does it. Frighteningly efficient.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -372,21 +393,25 @@
       "发觉",
       "煤气",
       "自豪",
-      "目光"
+      "目光",
+      "愉快",
+      "遍地",
+      "品牌",
+      "一贯"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8927789934354485,
-    "challengeShare": 0.10722100656455143,
+    "knownCoverage": 0.887378640776699,
+    "challengeShare": 0.11262135922330097,
     "coverageByLevel": {
-      "1": 0.6061269146608315,
-      "2": 0.7155361050328227,
-      "3": 0.7789934354485777,
-      "4": 0.824945295404814,
-      "5": 0.8927789934354485,
-      "6": 0.9321663019693655,
-      "7": 0.9715536105032823
+      "1": 0.6038834951456311,
+      "2": 0.7165048543689321,
+      "3": 0.7747572815533981,
+      "4": 0.8213592233009709,
+      "5": 0.887378640776699,
+      "6": 0.9320388349514563,
+      "7": 0.970873786407767
     },
     "aboveLevel": [
       "磨",
@@ -403,22 +428,27 @@
       "而已",
       "说真的",
       "双胞胎",
+      "遍地",
       "夸",
+      "追问",
+      "品牌",
       "炒",
       "混",
       "股",
       "聊",
+      "愉快",
       "折扣",
       "惯",
       "好歹",
       "省钱",
       "踏实",
+      "一贯",
       "说干就干",
       "吓人",
       "要不",
       "算了",
       "换成"
     ],
-    "gradedAt": "2026-12-10T15:28:40.158Z"
+    "gradedAt": "2026-12-11T13:13:33.315Z"
   }
 }

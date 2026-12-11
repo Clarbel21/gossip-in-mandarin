@@ -48,8 +48,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "三块怎么了？我们可是消费者！食堂仗着没对手，才有资本趁开学集体涨价！",
-      "en": "So what if it's three yuan? We're consumers! The canteen has no competition, so it can afford to raise prices across the board at the start of term!",
+      "text": "三块怎么了？我们可是消费者！食堂仗着没对手，也没同行跟它抢，才有资本趁开学集体涨价！",
+      "en": "So what if it's three yuan? We're consumers! The canteen has no competition and no rivals in the same trade, so it can afford to raise prices across the board at the start of term!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -65,8 +65,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "二，生活费本来就不宽裕，对学生来说真吃不消。说到底，这就是变相收钱。",
-      "en": "Two: our budgets are already tight. For students it's really hard to bear. At the end of the day, it's sneaky extra charges.",
+      "text": "二，生活费本来就不宽裕，对学生来说真吃不消。说到底，这就是变相收钱，太没道德了。",
+      "en": "Two: our budgets are already tight. For students it's really hard to bear. At the end of the day, it's sneaky extra charges — just plain unethical.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "问了。老师还严厉地补了一句，说上级让各校食堂自己想办法，减轻人工成本，他们就砍了打饭窗口。",
-      "en": "I asked. The teacher even sternly added that higher-ups told each school to figure it out themselves and cut labor costs, so they removed the serving windows.",
+      "text": "问了。老师还严厉地补了一句，说上级让各校食堂自己应对、自己想办法，减轻人工成本，他们就砍了打饭窗口。",
+      "en": "I asked. The teacher even sternly added that higher-ups told each school to deal with it and figure it out themselves, cut labor costs, so they removed the serving windows.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -182,8 +182,8 @@
     },
     {
       "speaker": "akai",
-      "text": "你还别说，外卖是真省事，我上周连着点了五天，没排过一次队。",
-      "en": "I have to admit though, delivery really is convenient — I ordered five days straight last week, never queued once.",
+      "text": "你还别说，外卖是真省事，我上周连着点了五天，没排过一次队，大热天也不用站户外。",
+      "en": "I have to admit though, delivery really is convenient — I ordered five days straight last week, never queued once, and didn't have to stand outside in the heat.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -360,7 +360,11 @@
       "增大",
       "资本",
       "拥有",
-      "严厉"
+      "严厉",
+      "道德",
+      "同行",
+      "户外",
+      "应对"
     ],
     "grammar": [
       "g5-de-liao",
@@ -368,25 +372,27 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.9074074074074074,
-    "challengeShare": 0.09259259259259259,
+    "knownCoverage": 0.9046563192904656,
+    "challengeShare": 0.09534368070953436,
     "coverageByLevel": {
-      "1": 0.6087962962962963,
-      "2": 0.7592592592592593,
-      "3": 0.8194444444444444,
-      "4": 0.8518518518518519,
-      "5": 0.9074074074074074,
-      "6": 0.9467592592592593,
-      "7": 0.9745370370370371
+      "1": 0.6097560975609756,
+      "2": 0.7583148558758315,
+      "3": 0.8159645232815964,
+      "4": 0.8470066518847007,
+      "5": 0.9046563192904656,
+      "6": 0.9490022172949002,
+      "7": 0.975609756097561
     },
     "aboveLevel": [
       "至于",
+      "同行",
       "趁",
       "开销",
       "生活费",
       "消",
       "懒得",
       "扯",
+      "应对",
       "砍",
       "窗口",
       "账",
@@ -396,11 +402,12 @@
       "服",
       "啦",
       "省事",
+      "户外",
       "队伍",
       "算了",
       "嘛",
       "灵魂"
     ],
-    "gradedAt": "2026-12-10T15:47:21.105Z"
+    "gradedAt": "2026-12-11T13:14:27.742Z"
   }
 }

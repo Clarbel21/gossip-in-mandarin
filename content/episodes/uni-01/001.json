@@ -54,6 +54,13 @@
       ]
     },
     {
+      "speaker": "akai",
+      "text": "就是说，数据分析是挺艰苦的，但再艰苦也不能三天不回消息吧？",
+      "en": "I mean, data analysis is pretty rough, but no matter how rough, you can't just go three days without replying, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
       "text": "先别急。讲道理，先别把他看成故意划水，他负责的数据分析确实是最费劲的。",
       "en": "Hold on. To be fair, don't assume he's slacking off on purpose — data analysis really is the most work.",
@@ -81,9 +88,16 @@
       ]
     },
     {
+      "speaker": "laowang",
+      "text": "家人们，我跟你们说，咱们这个小组现在是根本运作不起来了！",
+      "en": "Guys, let me tell you — this group of ours is basically not functioning anymore at this point!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
       "speaker": "tingting",
-      "text": "我觉得吧，有两个办法。一，我们把任务分解一下，先帮他把那部分做了；二，直接跟老师摊牌。",
-      "en": "I think we have two options. One, we break the task down and do his part for him. Two, we lay it all out for the teacher.",
+      "text": "我觉得吧，有两个办法。一，我们把任务分解一下，先帮他把那部分做了，以便周五能按时交；二，直接跟老师摊牌。",
+      "en": "I think we have two options. One, we break the task down and do his part for him, so that we can hand it in on time Friday. Two, we lay it all out for the teacher.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -263,25 +277,30 @@
       "看成",
       "共享",
       "用来",
-      "分解"
+      "分解",
+      "以便",
+      "艰苦",
+      "运作"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9512987012987013,
-    "challengeShare": 0.05194805194805195,
+    "knownCoverage": 0.9514285714285714,
+    "challengeShare": 0.05142857142857143,
     "coverageByLevel": {
-      "1": 0.6461038961038961,
-      "2": 0.7857142857142857,
-      "3": 0.8668831168831169,
-      "4": 0.8928571428571429,
-      "5": 0.9512987012987013,
-      "6": 0.9675324675324676,
-      "7": 0.987012987012987
+      "1": 0.64,
+      "2": 0.7828571428571428,
+      "3": 0.86,
+      "4": 0.8885714285714286,
+      "5": 0.9514285714285714,
+      "6": 0.9714285714285714,
+      "7": 0.9885714285714285
     },
     "aboveLevel": [
       "特",
+      "就是说",
       "费劲",
+      "运作",
       "摊",
       "聊",
       "截",
@@ -291,6 +310,6 @@
       "啦",
       "版本"
     ],
-    "gradedAt": "2026-12-10T15:47:21.087Z"
+    "gradedAt": "2026-12-11T13:13:41.942Z"
   }
 }
