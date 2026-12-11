@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "别看我，谁都别看我。我双手捂着脸从食堂跑回来的，这辈子没这么丢人过，出丑出到全校了。",
-      "en": "Don't look at me, nobody look at me. I ran back from the canteen with my face in my hands. I've never been so embarrassed; I made a fool of myself in front of the whole school.",
+      "text": "别看我，谁都别看我。我双手捂着脸从食堂跑回来的，这辈子没这么丢人过，出丑出到全校了，罪恶感拉满。",
+      "en": "Don't look at me, nobody look at me. I ran back from the canteen with my face in my hands. I've never been so embarrassed; I made a fool of myself in front of the whole school—the guilt is maxed out.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -45,8 +45,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "完了，全是吃瓜帖。评论区成分也太复杂了，都快被点燃了，一秒钟冒出两百条。",
-      "en": "It's over, it's all gossip posts. The comment section is a total mix of people, and it's on fire—two hundred new comments a second.",
+      "text": "完了，全是吃瓜帖。评论区成分也太复杂了，都快被点燃了，评论跟波浪似的一秒钟冒出两百条。",
+      "en": "It's over, it's all gossip posts. The comment section is a total mix of people, and it's on fire—the comments come in waves, two hundred a second.",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "有人说你紧张，也有人说你是故意的，靠兔子凑热闹。我都不知道该信哪条。",
-      "en": "Some say you were nervous, others say you did it on purpose to jump on the bandwagon. I don't know which to believe.",
+      "text": "有人说你紧张，也有人说你是故意的，靠兔子凑热闹，剩下的一大半都是跟随别人乱站队的。我都不知道该信哪条。",
+      "en": "Some say you were nervous, others say you did it on purpose to jump on the bandwagon, and most of the rest are just following whatever others say. I don't know which to believe.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -84,8 +84,8 @@
     },
     {
       "speaker": "akai",
-      "text": "哟，都在呢？笑死，食堂现场视频传疯了，老王你喊兔子那下能量拉满，跟陆军冲锋似的，我看了八遍。",
-      "en": "Hey, everyone's here? LOL, the cafeteria footage is going viral—Lao Wang, your bunny yell was full of energy, like an army charge. I've watched it eight times.",
+      "text": "哟，都在呢？笑死，食堂现场视频传疯了，老王你喊兔子那下能量拉满，跟陆军冲锋似的——不对，跟军舰开炮似的，我看了八遍。",
+      "en": "Hey, everyone's here? LOL, the cafeteria footage is going viral—Lao Wang, your bunny yell was full of energy, like an army charge—no wait, like a warship firing cannons. I've watched it eight times.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -115,8 +115,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，你明天脸皮厚一点，再当面表白一次，这事就翻篇了。",
-      "en": "Whatever. Just be thick-skinned tomorrow, confess to her face again, and this whole thing blows over.",
+      "text": "无所谓啦，你明天脸皮厚一点，敢于再当面表白一次，这事就翻篇了。",
+      "en": "Whatever. Just be thick-skinned tomorrow, dare to confess to her face again, and this whole thing blows over.",
       "tone": "setup",
       "pauseAfterMs": 400,
       "targets": [
@@ -245,8 +245,8 @@
     },
     {
       "speaker": "akai",
-      "text": "然后呢？卡住了？！是不是网络连接出问题了？谁的手机都刷不出来？",
-      "en": "And then? It's frozen?! Is there a problem with the network connection? It won't load on anyone's phone?",
+      "text": "然后呢？卡住了？！是不是网络连接出问题了？这网速慢得跟马车似的，谁的手机都刷不出来？",
+      "en": "And then? It's frozen?! Is there a problem with the network? This connection is slow as a horse-drawn cart—it won't load on anyone's phone?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -394,7 +394,13 @@
       "智慧",
       "烟花",
       "陆军",
-      "连接"
+      "连接",
+      "跟随",
+      "敢于",
+      "马车",
+      "罪恶",
+      "军舰",
+      "波浪"
     ],
     "grammar": [
       "g5-time-adverbs",
@@ -404,27 +410,32 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8992,
-    "challengeShare": 0.104,
+    "knownCoverage": 0.8925869894099848,
+    "challengeShare": 0.11346444780635401,
     "coverageByLevel": {
-      "1": 0.568,
-      "2": 0.72,
-      "3": 0.7968,
-      "4": 0.8432,
-      "5": 0.8992,
-      "6": 0.9312,
-      "7": 0.9712
+      "1": 0.5612708018154312,
+      "2": 0.7125567322239031,
+      "3": 0.7866868381240545,
+      "4": 0.8350983358547656,
+      "5": 0.8925869894099848,
+      "6": 0.9319213313161876,
+      "7": 0.9712556732223904
     },
     "aboveLevel": [
       "别看",
       "捂",
       "丢人",
       "出丑",
+      "罪恶",
+      "感",
       "表白",
       "炸",
       "成分",
+      "波浪",
       "不知",
       "陆军",
+      "军舰",
+      "炮",
       "逗",
       "伤员",
       "说真的",
@@ -432,6 +443,7 @@
       "拐",
       "损",
       "啦",
+      "敢于",
       "当面",
       "挖",
       "坑",
@@ -455,8 +467,9 @@
       "吓人",
       "烟花",
       "一行",
+      "马车",
       "巧合"
     ],
-    "gradedAt": "2026-12-11T16:32:41.446Z"
+    "gradedAt": "2026-12-11T16:44:01.973Z"
   }
 }

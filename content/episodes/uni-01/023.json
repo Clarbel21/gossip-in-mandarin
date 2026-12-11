@@ -142,8 +142,8 @@
     },
     {
       "speaker": "akai",
-      "text": "你想多了吧？人家这是看你有眼力见儿，觉得找对人了。无所谓啦，帮一把呗。",
-      "en": "You're overthinking. He noticed you're observant and thought you were the right guy. No big deal, just help him out.",
+      "text": "你想多了吧？人家这是看你有眼力见儿，觉得找对人了。无所谓啦，又不是让你单打独斗，帮一把呗。",
+      "en": "You're overthinking. He noticed you're observant and thought you were the right guy. No big deal — it's not like you'd be going it alone. Just help him out.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -166,8 +166,8 @@
     },
     {
       "speaker": "akai",
-      "text": "就是说啊，学生会平时不是最爱讲民主吗？让他自己大大方方查去呗。",
-      "en": "Right? Doesn't the student union love preaching democracy? Let him go investigate openly himself.",
+      "text": "就是说啊，学生会平时不是最爱讲民主吗？让他率领全体成员大大方方查去呗。",
+      "en": "Right? Doesn't the student union love preaching democracy? Let him lead the whole crew and investigate openly himself.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -387,21 +387,23 @@
       "野生",
       "伤亡",
       "民主",
-      "信箱"
+      "信箱",
+      "率领",
+      "单打"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.896551724137931,
-    "challengeShare": 0.10944527736131934,
+    "knownCoverage": 0.8936484490398818,
+    "challengeShare": 0.11225997045790251,
     "coverageByLevel": {
-      "1": 0.5862068965517241,
-      "2": 0.7271364317841079,
-      "3": 0.7886056971514243,
-      "4": 0.848575712143928,
-      "5": 0.896551724137931,
-      "6": 0.9370314842578711,
-      "7": 0.974512743628186
+      "1": 0.5819793205317577,
+      "2": 0.723781388478582,
+      "3": 0.7858197932053176,
+      "4": 0.844903988183161,
+      "5": 0.8936484490398818,
+      "6": 0.9350073855243722,
+      "7": 0.9748892171344166
     },
     "aboveLevel": [
       "趟",
@@ -426,6 +428,9 @@
       "公示",
       "露面",
       "惊",
+      "单打",
+      "独",
+      "斗",
       "塞",
       "出面",
       "顺便",
@@ -452,6 +457,6 @@
       "碰上",
       "私下"
     ],
-    "gradedAt": "2026-12-11T16:32:41.460Z"
+    "gradedAt": "2026-12-11T16:44:52.683Z"
   }
 }

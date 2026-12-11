@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "家人们，她怎么把咱们约到食堂中央来了？这儿可是全校人最多的地方，待会儿那个景象想想都吓人。",
-      "en": "Guys, why did she pick the dead center of the cafeteria? This is the most crowded spot on campus — just imagining that scene is terrifying.",
+      "text": "家人们，她怎么把咱们约到食堂中央来了？这儿可是全校师生最多的地方，待会儿那个景象想想都吓人。",
+      "en": "Guys, why did she pick the dead center of the cafeteria? This is where the most teachers and students hang out on campus — just imagining that scene is terrifying.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -162,8 +162,8 @@
     },
     {
       "speaker": "akai",
-      "text": "换我我也懵，谁让你每天清晨绕远路帮她占座。",
-      "en": "I'd be confused too — you do get up at dawn and take the long way to save her a seat.",
+      "text": "换我我也懵，谁让你每天清晨绕过那条大道帮她占座。",
+      "en": "I'd be confused too — you do get up at dawn and go around that main avenue to save her a seat.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -425,7 +425,9 @@
       "大奖赛",
       "声调",
       "演奏",
-      "遗憾"
+      "遗憾",
+      "师生",
+      "大道"
     ],
     "grammar": [
       "g5-degree-comp2",
@@ -433,18 +435,19 @@
     ]
   },
   "grading": {
-    "knownCoverage": 0.8834244080145719,
-    "challengeShare": 0.12341197822141561,
+    "knownCoverage": 0.8802177858439202,
+    "challengeShare": 0.12658227848101267,
     "coverageByLevel": {
-      "1": 0.5828779599271403,
-      "2": 0.7122040072859745,
-      "3": 0.7741347905282332,
-      "4": 0.825136612021858,
-      "5": 0.8834244080145719,
-      "6": 0.912568306010929,
-      "7": 0.9799635701275046
+      "1": 0.5789473684210527,
+      "2": 0.7096188747731398,
+      "3": 0.7713248638838476,
+      "4": 0.822141560798548,
+      "5": 0.8802177858439202,
+      "6": 0.9128856624319419,
+      "7": 0.9800362976406534
     },
     "aboveLevel": [
+      "师生",
       "待会儿",
       "吓人",
       "嘿",
@@ -468,6 +471,7 @@
       "就是说",
       "真心",
       "演戏",
+      "大道",
       "心意",
       "哎",
       "直奔",
@@ -489,6 +493,6 @@
       "补救",
       "换成"
     ],
-    "gradedAt": "2026-12-11T16:32:41.407Z"
+    "gradedAt": "2026-12-11T16:43:44.710Z"
   }
 }
