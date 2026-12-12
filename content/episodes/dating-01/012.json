@@ -7,7 +7,7 @@
   "title": "王先生带着合同来了",
   "teaser": "王先生回来了，说这次真出了国，还要投资火锅店——小雅看完合同，脸都变了。",
   "teaserEn": "Mr. Wang is back, claiming he really went abroad this time—and he wants to invest in the hotpot shop. Then Xiaoya reads the contract.",
-  "previously": "上集苏苏当场拆穿王先生的\"海归\"人设，礼貌拒绝了他；Coco答应来火锅店见面，还捎话说老周想见小雅。",
+  "previously": "苏苏妈妈带着\"投资人\"来了火锅店，三个人一看，就是当年的王先生。",
   "cast": [
     {
       "id": "susu",
@@ -31,22 +31,22 @@
   "lines": [
     {
       "speaker": "susu",
-      "text": "都别动筷子啊，这锅底是王先生买单的，咱们得对得起人家这份心意。",
-      "en": "Nobody touch the food yet—Mr. Wang is paying for the hotpot base. We should honor his generosity.",
+      "text": "都别动筷子啊。王先生说今天这锅他请，可这是咱们自己的店，他请哪门子客？",
+      "en": "Nobody touch your chopsticks. Mr Wang says this pot is on him, but it's our own shop. What's he treating us to?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "acheng",
-      "text": "等等，他怎么进来的？咱们订的不是包间吗？",
-      "en": "Wait, how did he even get in? Didn't we book a private room?",
+      "text": "阿姨还在那边跟他聊得火热呢，我看她是真想拉他入股。",
+      "en": "Auntie's still chatting away with him over there. I think she really wants him to buy in.",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
       "speaker": "xiaoya",
-      "text": "吃人锅底，嘴短。让他先说，说得越细越好。",
-      "en": "Once you eat someone's hotpot, your mouth goes soft. Let him talk—and the more detail, the better.",
+      "text": "吃人嘴短，拿人手短。让他先说，说得越细越好。",
+      "en": "Eat someone's food and you owe them. Let him talk first, the more detail the better.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -62,15 +62,15 @@
     },
     {
       "speaker": "acheng",
-      "text": "我跟你们说，他这次真出国考察了，说什么看好了中华餐饮的市场，还带了份合同要投咱们的火锅店！",
-      "en": "I'm telling you guys, he really did go abroad this time. He says he saw huge potential in Chinese food overseas, and he brought a contract to invest in our hotpot shop!",
+      "text": "我跟你们说，他说这次真出国考察了，看好咱们这种老火锅店，还带了份合同要投钱！",
+      "en": "I'm telling you, he says this time he really went abroad on a business trip, he likes old hotpot shops like ours, and he brought a contract to invest!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "susu",
-      "text": "公司名字里带\"中华\"俩字就精英了？按我的评分模型，这一项直接把总分砍到三分。",
-      "en": "Having \"Zhonghua\" in the company name makes him elite now? By my scoring model, that item alone slashes his total down to three points.",
+      "text": "他公司名字里带\"中华\"俩字，就显得高大上了？按我的评分模型，这一项直接扣到三分。",
+      "en": "His company has \"China\" in its name, so it sounds fancy? By my scoring model, that alone drops him to a three.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -92,9 +92,9 @@
       ]
     },
     {
-      "speaker": "susu",
-      "text": "闹了半天，他就给我发了一张名片？别的材料呢？",
-      "en": "After all that, all he sent me was a business card? Where's the rest of the material?",
+      "speaker": "xiaoya",
+      "text": "闹了半天，就一张名片？营业执照呢？银行流水呢？",
+      "en": "After all that, just a business card? Where's the business licence? Bank statements?",
       "tone": "surprised",
       "pauseAfterMs": 500,
       "targets": [
@@ -120,8 +120,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "一码归一码。锅底可以吃，合同我来审。打住，拿来。",
-      "en": "One thing at a time. We can eat the hotpot; I'll review the contract. Stop—hand it over.",
+      "text": "一码归一码。锅可以吃，合同我来审。拿来。",
+      "en": "One thing at a time. We can eat the hotpot; I'll check the contract. Hand it over.",
       "tone": "setup",
       "pauseAfterMs": 400,
       "targets": [
@@ -130,13 +130,12 @@
     },
     {
       "speaker": "acheng",
-      "text": "明摆着人家是想合作嘛，你们别一上来就把人往坏处想。再说了，真亏了钱也是他背锅，又轮不到咱们。",
-      "en": "It's obvious he wants to partner up. Don't assume the worst right away. Besides, if we lose money, he takes the blame—not us.",
+      "text": "明摆着人家是想合作嘛，你们别一上来就把人往坏处想。",
+      "en": "It's obvious he wants to work with us. Don't assume the worst right away.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
-        "expr:ming-bai-zhe",
-        "expr:bei-guo"
+        "expr:ming-bai-zhe"
       ]
     },
     {
@@ -148,8 +147,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "嗯……第四条：\"船只及建造设备的产权归属……\"",
-      "en": "Hmm... Clause four: \"Ownership of vessels and construction equipment...\"",
+      "text": "嗯……第四条：\"乙方负责船只的日常维护……\"",
+      "en": "Hmm... clause four: \"Party B is responsible for routine maintenance of the vessels...\"",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -169,15 +168,15 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "第九条更精彩：\"保障妇女同胞的宗教信仰自由。\"火锅店需要这个？",
-      "en": "Clause nine is even better: \"Safeguard the freedom of religion of women and compatriots.\" Since when does a hotpot shop need that?",
+      "text": "第九条更精彩：\"本合同最终解释权归甲方所有。\"这是合同还是超市促销？",
+      "en": "Clause nine is even better: \"Party A reserves the right of final interpretation.\" Is this a contract or a supermarket promotion?",
       "tone": "deadpan",
       "pauseAfterMs": 500
     },
     {
       "speaker": "susu",
-      "text": "噗——我笑得眼泪都出来了，这不就是他从头到尾在忽悠咱们吗？",
-      "en": "Pfft—I'm laughing till I cry. So he's been conning us from start to finish, hasn't he?",
+      "text": "噗，我笑得眼泪都出来了。他从头到尾就是在忽悠咱们吧？",
+      "en": "Pfft, I'm laughing so hard I'm crying. He's been fooling us from start to finish, hasn't he?",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -200,8 +199,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "\"中华\"俩字唬唬外行可以，想让我买账？先把他欠的模板费结了再说。",
-      "en": "The word \"Zhonghua\" can fool outsiders, but me? He can settle the template fees he owes my firm first.",
+      "text": "\"中华\"俩字唬唬外行可以，想让我买账？先把我们律所的模板费结了再说。",
+      "en": "\"China\" in the name can fool amateurs, but if he wants me to buy it? He can pay my firm for the template first.",
       "tone": "teasing",
       "pauseAfterMs": 600,
       "targets": [
@@ -210,15 +209,15 @@
     },
     {
       "speaker": "susu",
-      "text": "我就说嘛，上次的牛皮还没吹完呢。这顿锅底吃得我胃疼。",
-      "en": "I knew it—he wasn't done bragging from last time. This free hotpot is giving me a stomachache.",
+      "text": "我就说嘛，他上次的牛皮还没吹完呢。",
+      "en": "I knew it. He hasn't finished bragging from last time.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
-      "speaker": "susu",
-      "text": "换成是你们，这顿锅底，你收还是不收？评论区告诉我。",
-      "en": "If it were you—would you accept this free hotpot or not? Tell me in the comments.",
+      "speaker": "acheng",
+      "text": "那阿姨那边谁去说？我可不敢当这个坏人。",
+      "en": "So who's telling Auntie? I'm not brave enough to be the bad guy.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -299,8 +298,7 @@
   ],
   "reviewTargets": [
     "expr:da-tai-ji",
-    "expr:bu-ling-qing",
-    "expr:bei-guo"
+    "expr:bu-ling-qing"
   ],
   "mission": {
     "question": "王先生上次吹牛皮被拆穿，这次又回来请客还带合同，你要是苏苏，这锅底收不收？合同看不看？",
@@ -319,53 +317,43 @@
   "createdAt": "2026-12-12T08:31:02.015Z",
   "focus": {
     "words": [
-      "建造",
       "船只",
-      "妇女",
-      "中华",
-      "同胞",
-      "宗教"
+      "中华"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9213483146067416,
-    "challengeShare": 0.11910112359550562,
+    "knownCoverage": 0.9294117647058824,
+    "challengeShare": 0.11058823529411765,
     "coverageByLevel": {
-      "1": 0.5550561797752809,
-      "2": 0.6831460674157304,
-      "3": 0.7595505617977528,
-      "4": 0.8404494382022472,
-      "5": 0.8808988764044944,
-      "6": 0.9213483146067416,
-      "7": 0.9820224719101124
+      "1": 0.5670588235294117,
+      "2": 0.6941176470588235,
+      "3": 0.7647058823529411,
+      "4": 0.8541176470588235,
+      "5": 0.8894117647058823,
+      "6": 0.9294117647058824,
+      "7": 0.9764705882352941
     },
     "aboveLevel": [
-      "对得起",
-      "心意",
+      "火热",
       "当面",
       "设",
       "火锅",
-      "精英",
-      "砍",
       "好歹",
       "诚意",
       "正经",
+      "执照",
+      "流水",
       "好意",
       "一回事",
       "审",
-      "及",
-      "产",
-      "归属",
       "删",
       "哎",
-      "保障",
       "从头",
       "码",
       "懒得",
-      "外行",
-      "换成"
+      "外行"
     ],
-    "gradedAt": "2026-12-12T08:31:02.021Z"
+    "gradedAt": "2026-12-12T09:01:55.752Z"
   }
 }

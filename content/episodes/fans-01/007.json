@@ -7,7 +7,7 @@
   "title": "线人约我在片场",
   "teaser": "磊哥终于交底了：他的内部消息全来自一个神秘小号，今晚对方约他见面——地点居然是江屿新剧的片场。",
   "teaserEn": "Leige finally reveals his \"insider info\" all comes from one mysterious account—who just invited him to meet... on Jiang Yu's film set.",
-  "previously": "瓜田李下放出耍大牌录音，甜甜发现最早的爆料来自小号，杰姐还私信了甜甜，大家逼磊哥说清楚他的消息来源。",
+  "previously": "营销号\"瓜田李下\"放出林晚晚耍大牌的录音。磊哥沉默了很久，说：那个号……是我朋友的。",
   "cast": [
     {
       "id": "tiantian",
@@ -58,8 +58,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "不是！你们听我说！我们哥哥都被黑成这样了，你还想绕到几点？",
-      "en": "No! Listen to me! Our guy is already getting trashed—how long are you going to keep circling around?",
+      "text": "不是！你们听我说！群里都快吵翻天了，你还想绕到几点？",
+      "en": "No! Listen to me! The group chats are blowing up, how long are you going to beat around the bush?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -117,13 +117,10 @@
     },
     {
       "speaker": "tiantian",
-      "text": "想得美。你自己惹的事自己背锅，我才不给你补。",
-      "en": "Dream on. You made this mess, you take the blame—I'm not patching it up for you.",
+      "text": "想得美。你自己惹的事自己扛，我才不帮你圆。",
+      "en": "In your dreams. You made this mess, you deal with it. I'm not covering for you.",
       "tone": "teasing",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:bei-guo"
-      ]
+      "pauseAfterMs": 400
     },
     {
       "speaker": "leige",
@@ -151,15 +148,15 @@
     },
     {
       "speaker": "leige",
-      "text": "等等，手机响了，我看看……是那个线人，我回拨过去，接通了。",
-      "en": "Wait, my phone's ringing, let me see... it's the informant. I called back and it connected.",
+      "text": "等等，他给我打电话了，我先接一下。",
+      "en": "Wait, he's calling me. Let me pick up.",
       "tone": "surprised",
       "pauseAfterMs": 600
     },
     {
       "speaker": "leige",
-      "text": "他说可以当面把一切说清楚，地点定在……江屿新剧的片场，明天下午。",
-      "en": "He says he can explain everything in person. The location is... Jiang Yu's new drama set, tomorrow afternoon.",
+      "text": "他说想当面把话说清楚，地点在……江屿新剧的片场，明天下午。",
+      "en": "He says he wants to explain everything face to face, at... the set of Jiang Yu's new drama, tomorrow afternoon.",
       "tone": "twist",
       "pauseAfterMs": 700
     },
@@ -199,8 +196,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "就这？上次你也是这么说的，然后呢？",
-      "en": "That's it? You said the same thing last time, and how did that turn out?",
+      "text": "上次你也是这么说的，然后呢？",
+      "en": "You said that last time too, and then what?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -319,16 +316,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9226804123711341,
-    "challengeShare": 0.12307692307692308,
+    "knownCoverage": 0.9234828496042217,
+    "challengeShare": 0.12335958005249344,
     "coverageByLevel": {
-      "1": 0.6237113402061856,
-      "2": 0.7577319587628866,
-      "3": 0.8505154639175257,
-      "4": 0.8917525773195877,
-      "5": 0.904639175257732,
-      "6": 0.9226804123711341,
-      "7": 0.9716494845360825
+      "1": 0.633245382585752,
+      "2": 0.7572559366754618,
+      "3": 0.8469656992084432,
+      "4": 0.8918205804749341,
+      "5": 0.9050131926121372,
+      "6": 0.9234828496042217,
+      "7": 0.9709762532981531
     },
     "aboveLevel": [
       "哎",
@@ -338,16 +335,15 @@
       "销",
       "当众",
       "惹",
+      "扛",
       "澄清",
       "塌",
       "不知",
       "情",
-      "拨",
-      "接通",
       "当面",
       "偏偏",
       "现成"
     ],
-    "gradedAt": "2026-12-12T08:40:44.968Z"
+    "gradedAt": "2026-12-12T09:04:08.512Z"
   }
 }

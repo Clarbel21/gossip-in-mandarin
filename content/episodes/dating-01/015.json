@@ -7,7 +7,7 @@
   "title": "一桌人的周五",
   "teaser": "火锅店重新开张那晚，老周、王先生、Coco全赶巧来了，三个人的周五硬生生变一桌。",
   "teaserEn": "The hotpot place reopens and, of all nights, Lao Zhou, Mr. Wang, and Coco all show up—turning their Friday for three into a table of six.",
-  "previously": "上集苏苏当场拆穿王先生的\"海归\"人设，礼貌拒绝了他；Coco答应来火锅店见面，还捎话说老周想见小雅。",
+  "previously": "苏苏终于打电话向老板表白。对方沉默了很久，说：我等这句话，等了三年。",
   "cast": [
     {
       "id": "susu",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "susu",
-      "text": "锅底我点好了，今晚规矩就一条：只谈吃的，不谈感情。",
-      "en": "I've ordered the broth. One rule tonight: we only talk about food, not relationships.",
+      "text": "今天重新开张，规矩就一条：只谈吃的，不谈感情。",
+      "en": "We reopen today, and there's one rule: talk about food, not feelings.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -45,25 +45,22 @@
     },
     {
       "speaker": "acheng",
-      "text": "你们怎么这样？Coco马上就到，我心跳得跟做有氧似的。",
-      "en": "Come on, you two! Coco's almost here—my heart's beating like I'm doing cardio.",
+      "text": "你们怎么这样？Coco马上就到，我紧张得跟第一次上课似的。",
+      "en": "How can you be like this? Coco's almost here, I'm as nervous as my first day teaching.",
       "tone": "excited",
       "pauseAfterMs": 200
     },
     {
       "speaker": "susu",
-      "text": "让他激动一会儿吧。不过我先交代，王先生的事我还窝火呢，别提。",
-      "en": "Let him be excited for a bit. Full disclosure though—I'm still fuming about Mr. Wang, don't bring it up.",
+      "text": "我先说好，王先生要是来了，谁也别给他好脸色。",
+      "en": "Let me say this first: if Mr Wang shows up, nobody be nice to him.",
       "tone": "confiding",
-      "pauseAfterMs": 300,
-      "targets": [
-        "expr:wo-huo"
-      ]
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoya",
-      "text": "你少来，明明是你自己把人家查了个底朝天。",
-      "en": "Oh, cut it out—you're the one who dug through his entire background.",
+      "text": "你少来，最先给他倒茶的肯定是你妈。",
+      "en": "Come off it, your mum will be the first to pour him tea.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -72,8 +69,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "哎，门口……那不是王先生吗？后面那位是Coco？！真的！",
-      "en": "Wait—isn't that Mr. Wang at the door? And the one behind him... that's Coco?! Seriously!",
+      "text": "哎，门口……那不是王先生吗？后面是Coco！还有……老周？",
+      "en": "Hey, at the door... isn't that Mr Wang? Coco's behind him! And... Lao Zhou?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -89,8 +86,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "王先生过来道歉了，拍胸脯说自己是真海归，名片都递我手上了。",
-      "en": "Mr. Wang came over to apologize—he swore on his life he really studied abroad, even handed me his business card.",
+      "text": "王先生说他是来道歉的，还拍胸脯说合同的事是助理弄错了。",
+      "en": "Mr Wang says he came to apologise, and he swears the contract thing was his assistant's mistake.",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
@@ -99,8 +96,8 @@
     },
     {
       "speaker": "susu",
-      "text": "名片上那家公司我一查，注册资本零，空壳。当场穿帮。",
-      "en": "I looked up the company on the card—zero registered capital, a shell. Caught red-handed on the spot.",
+      "text": "助理？他名片上那家公司我查过，就他一个人。当场穿帮。",
+      "en": "Assistant? I looked up the company on his card: it's just him. Busted on the spot.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -116,22 +113,22 @@
     },
     {
       "speaker": "susu",
-      "text": "他来了句 \"well, just a misunderstanding\"，然后溜了。这算哪门子道歉？",
-      "en": "He said, \"well, just a misunderstanding,\" and slipped away. What kind of apology is that?",
+      "text": "他说了句\"误会，都是误会\"，放下个红包就走了。",
+      "en": "He said \"a misunderstanding, it's all a misunderstanding,\" left a red envelope and walked off.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
     {
       "speaker": "acheng",
-      "text": "先别管他！我跟你们说，Coco本人比照片还好看，那身时装绝了，我话都说不利索。",
-      "en": "Forget him! Guys, Coco looks even better in person—her outfit is amazing, I could barely get a word out.",
+      "text": "先别管他！Coco说了：她去上海，我留下，周末她回来吃火锅。",
+      "en": "Forget him! Coco said: she goes to Shanghai, I stay, and she comes back for hotpot on weekends.",
       "tone": "excited",
       "pauseAfterMs": 200
     },
     {
       "speaker": "xiaoya",
-      "text": "搞了半天，你总算确认是她本人了吧？",
-      "en": "So after all that, you finally confirmed it's really her?",
+      "text": "搞了半天，你们俩商量出这么个办法？",
+      "en": "So after all that, this is the plan you two came up with?",
       "tone": "teasing",
       "pauseAfterMs": 0,
       "targets": [
@@ -140,15 +137,15 @@
     },
     {
       "speaker": "acheng",
-      "text": "确认了！说话跟微信里一个味儿，这颗心总算落了地。",
-      "en": "Confirmed! She talks exactly like she texts—my heart can finally rest.",
+      "text": "对！异地就异地，我这颗心总算落了地。",
+      "en": "Yes! Long distance it is. My heart can finally rest.",
       "tone": "excited",
       "pauseAfterMs": 200
     },
     {
       "speaker": "xiaoya",
-      "text": "还差不多，人是对的，照片没骗你。",
-      "en": "Now that's more like it—the person checks out. The photos didn't lie.",
+      "text": "还差不多，这才像两个大人商量出来的。",
+      "en": "That's more like it. Now that sounds like two adults talking.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -181,12 +178,12 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "我说，长痛不如短痛，有些账翻不了篇。",
-      "en": "I told him: better a short sharp pain than a long one—some accounts can't be closed.",
+      "text": "我说，那一页我早就翻篇了。今天我是来吃火锅的。",
+      "en": "I said I turned that page long ago. Today I'm here for the hotpot.",
       "tone": "deadpan",
       "pauseAfterMs": 500,
       "targets": [
-        "expr:chang-tong-bu-ru-duan-tong"
+        "expr:fan-pian"
       ]
     },
     {
@@ -198,8 +195,8 @@
     },
     {
       "speaker": "susu",
-      "text": "行了行了，两桌拼一桌吧，再聊下去该伤和气了。肥牛在小雅那边！",
-      "en": "Okay okay, let's just push the tables together—keep this up and we'll hurt the mood. The fatty beef is on Xiaoya's side!",
+      "text": "行了行了，两桌拼一桌吧。今天开张，别伤和气。",
+      "en": "Okay, okay, let's push the two tables together. It's opening day, no hard feelings.",
       "tone": "setup",
       "pauseAfterMs": 200,
       "targets": [
@@ -222,22 +219,22 @@
     },
     {
       "speaker": "susu",
-      "text": "哎哟，这场面好似过年。综合评分一下这桌人……哎不行，我自己先笑场了。",
-      "en": "Wow, it feels just like New Year's dinner. Let me rate this table out of ten... nope, can't do it, I'm cracking up.",
+      "text": "哎哟，这场面跟过年似的……对了，老板刚给我发消息，说下周回深圳。",
+      "en": "Wow, it's like Chinese New Year... oh, the boss just texted me. He's coming back to Shenzhen next week.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "acheng",
-      "text": "等会儿，那位端着茶杯的是……阿姨？她朝咱们走过来了。",
-      "en": "Hold on—the one with the teacup... is that your mom? She's walking this way.",
+      "text": "等会儿，那位端着酒杯的是……阿姨？她朝咱们走过来了。",
+      "en": "Wait, the one holding a glass is... Auntie? She's coming our way.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
     {
       "speaker": "susu",
-      "text": "我妈又来了。她那人才库的储存量，比我们行客户数据库还大。",
-      "en": "Mom strikes again. Her matchmaking \"talent database\" stores more entries than our bank's client system.",
+      "text": "我妈又来了。她那人才库，比我们行的客户数据库还大。",
+      "en": "Here comes my mum. Her talent pool is bigger than my bank's client database.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -257,8 +254,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "证据呢……不是，打住。苏苏，谁能把我的脸捡回去。",
-      "en": "Where's the evidence... I mean—stop. Susu, somebody pick my face up off the floor.",
+      "text": "打住。苏苏，你妈这是要我的命啊。",
+      "en": "Stop. Susu, your mum is going to be the death of me.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -350,8 +347,6 @@
     }
   ],
   "reviewTargets": [
-    "expr:wo-huo",
-    "expr:chang-tong-bu-ru-duan-tong",
     "expr:ni-shao-lai"
   ],
   "mission": {
@@ -370,38 +365,33 @@
   },
   "createdAt": "2026-12-12T08:34:15.914Z",
   "focus": {
-    "words": [
-      "时装",
-      "储存",
-      "好似"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9331683168316832,
-    "challengeShare": 0.10643564356435643,
+    "knownCoverage": 0.9342105263157895,
+    "challengeShare": 0.08421052631578947,
     "coverageByLevel": {
-      "1": 0.5915841584158416,
-      "2": 0.7153465346534653,
-      "3": 0.7797029702970297,
-      "4": 0.8366336633663366,
-      "5": 0.8985148514851485,
-      "6": 0.9331683168316832,
-      "7": 0.9653465346534653
+      "1": 0.6368421052631579,
+      "2": 0.7684210526315789,
+      "3": 0.8289473684210527,
+      "4": 0.8710526315789474,
+      "5": 0.9184210526315789,
+      "6": 0.9342105263157895,
+      "7": 0.968421052631579
     },
     "aboveLevel": [
+      "开张",
       "规矩",
       "破例",
-      "氧",
       "哎",
       "凑",
       "排练",
-      "壳",
-      "溜",
+      "火锅",
       "复合",
       "捞",
       "数据库"
     ],
-    "gradedAt": "2026-12-12T08:34:15.926Z"
+    "gradedAt": "2026-12-12T09:01:56.174Z"
   }
 }
