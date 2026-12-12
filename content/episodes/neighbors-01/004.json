@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-004",
+  "seriesId": "neighbors-01",
+  "episode": 4,
+  "level": 6,
+  "title": "涨的是服务还是价钱",
+  "teaser": "物业费一口气涨三成，说是提升服务，电梯却三天两头罢工——钱到底花哪儿了？",
+  "teaserEn": "Property fees jump 30% overnight for \"improved service\" — but the elevator keeps breaking down. Where's the money going?",
+  "previously": "502原来是兽医研究生，收养了一窝小猫。可孙大爷突然在业主群@所有人，暗示刘阿姨跟物业早就串通好了。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "老陈！物业费下个月涨三成，群里都炸了，你早知道吧？",
+      "en": "Mr. Chen! Property fees jump thirty percent next month — the group chat exploded. You knew already, didn't you?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……物业上周就给各楼打预防针了，贴了张通知，在最不起眼的角落。",
+      "en": "Hmm... the property office gave everyone a heads-up last week. Put up a notice, in the most inconspicuous corner.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yu-fang-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "就那角落？我找了半天愣是没找着，跟藏宝图似的。",
+      "en": "That corner? I looked forever and still couldn't find it. Like a treasure map.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎哟气死我了！孙大爷暗示我跟物业串通，我跟他根本不熟，这像话吗？",
+      "en": "Oh, I'm furious! Grandpa Sun implied I'm colluding with the property office? I barely know them. Is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，一会儿我把话挑明，你帮我帮腔。",
+      "en": "Xiao Tang, in a moment I'm going to spell things out — you back me up.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bang-qiang",
+        "expr:tiao-ming"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。哎，赵经理正好下楼贴通知！",
+      "en": "...Fine. Oh hey — Manager Zhao is downstairs putting up a notice right now!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "都是一个楼里住着的，有话当面说！我问他涨的钱花哪儿了，他满嘴服务品质、优化资源配置，三句话全在打太极。",
+      "en": "We all live in the same building — speak face to face! I asked where the money's going, and he gave me a mouthful of 'service quality' and 'optimized resources.' Three sentences, all dodging.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "还说什么电梯维修成本经过第三方测定，听着一板一眼，全是空话。",
+      "en": "He also said elevator repair costs were assessed by a third party. Sounded all official, but it was pure fluff.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我问电梯三天两头坏，服务提升在哪儿？他说这是工程部的事，跟物业办没关系。",
+      "en": "I asked: the elevator breaks down every few days — where's the improvement? He said that's the engineering department's business, nothing to do with the property office.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "明摆着踢皮球嘛，我在旁边都替他脸红。",
+      "en": "Clearly just passing the buck. I was embarrassed for him just standing there.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ti-pi-qiu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他还甩锅给业委会，说涨价方案是孙大爷签的字！我一句都不买账。",
+      "en": "And he dumped the blame on the owners' committee — said Grandpa Sun signed off on the fee hike! I don't buy a word of it.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuai-guo",
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "合着大伙儿对他的解释不买账，锅倒是甩得挺利索。",
+      "en": "So nobody buys his explanation, but he sure passes that hot potato smoothly.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "这就跟快递一样，面单上写的，和箱子里装的，经常不是一回事。",
+      "en": "It's just like packages — what's written on the label and what's actually in the box are often two different things.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "liuayi",
+      "text": "什么意思，你交底！",
+      "en": "What do you mean? Come clean!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "这涨价的风声，半个月前就有人放出来了，当时谁也没当回事。",
+      "en": "Word about the price hike was leaked half a month ago. Nobody took it seriously at the time.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "谁放的风？！你倒是说啊！",
+      "en": "Who leaked it?! Come on, tell us!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……一个常来取件的、戴鸭舌帽的老头……哎，我可什么都没说啊。",
+      "en": "Hmm... an old fella who's always picking up packages, wears a baseball cap... hey, I said nothing, alright?",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "戴鸭舌帽的老头？孙大爷天天戴那个……不是吧？",
+      "en": "An old man with a baseball cap? Grandpa Sun wears one every day... no way?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我就说嘛！他在群里阴阳怪气，原来自己半个月前就知道了！",
+      "en": "I knew it! He's been making snide remarks in the group, when he himself knew half a month ago!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "等等，我看看最近到件记录……物业办公室这半个月收的包裹，签收栏写的全是孙大爷的名字。这下穿帮了。",
+      "en": "Hold on, let me check recent deliveries... All the packages the property office received this month — the signature line says Grandpa Sun, every one. Now he's been caught red-handed.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:chuan-bang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？这……包裹总量得有十几件了吧？",
+      "en": "For real? That... must be over a dozen packages total, right?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "东西倒不大，看着像资料。就是电梯三天两头罢工，维修单我都替他们记着呢，就没见它好利索过。",
+      "en": "The parcels are small — look like documents. It's just that the elevator keeps breaking down. I've been keeping track of the repair orders; it's never been fully fixed.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他前两天还在群里说，小区流浪猫的防治是乱花钱！他自己呢？",
+      "en": "Just two days ago he said in the group that spending money on stray cat prevention and treatment was a waste! And what about him?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "502那窝小猫倒是都康复了，比电梯争气多了。",
+      "en": "Meanwhile that litter of kittens from 502 has fully recovered — doing better than the elevator.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "听说他还提过什么\"零件再生利用\"，旧零件翻新接着用，难怪三天两头坏。",
+      "en": "Word is he mentioned something about 'reusing parts' — refurbishing old parts and putting them back in. No wonder it keeps breaking down.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "你们说，孙大爷到底是替大家盯着物业，还是跟物业之间有什么……算了，我就不该问。你觉得呢？",
+      "en": "Tell me — is Grandpa Sun actually watching the property office for us, or does he have some kind of... deal with them? Forget it, I shouldn't have asked. What do you think?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-yu-fang-zhen",
+      "term": "打预防针",
+      "pinyin": "dǎ yùfángzhēn",
+      "meaningEn": "to give someone a heads-up in advance; to prepare someone for bad news",
+      "register": "spoken",
+      "example": "妈妈提前给我打了预防针，说今年过年不太可能回老家。",
+      "exampleEn": "Mom gave me a heads-up in advance that we probably won't go back to my hometown this New Year.",
+      "meaningZh": "提前打招呼，让人有心理准备",
+      "usageNote": "figurative, very common in daily speech. Neutral tone, often used when someone announces something unpleasant early to soften the reaction.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-tai-ji",
+      "term": "打太极",
+      "pinyin": "dǎ tàijí",
+      "meaningEn": "to dodge questions; to give evasive, vague answers",
+      "register": "spoken",
+      "example": "我问老板什么时候发工资，他就跟我打太极，半天说不到点子上。",
+      "exampleEn": "I asked my boss when we'd get paid, and he just dodged — never got to the point.",
+      "meaningZh": "说话绕圈子、回避正题",
+      "usageNote": "Comes from tai chi's slow circular movements. Mildly mocking; used for officials, customer service, or anyone avoiding a straight answer.",
+      "level": 6
+    },
+    {
+      "id": "expr:ti-pi-qiu",
+      "term": "踢皮球",
+      "pinyin": "tī píqiú",
+      "meaningEn": "to pass the buck; each party pushes responsibility to another",
+      "register": "spoken",
+      "example": "退个货，商家让我找快递，快递让我找平台，这不是踢皮球吗？",
+      "exampleEn": "To return something: the seller sends me to the courier, the courier sends me to the platform — isn't that just passing the buck?",
+      "meaningZh": "互相推卸责任，谁也不肯管",
+      "usageNote": "Very common complaint about bureaucracy or customer service. Negative but not rude; implies frustration.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuai-guo",
+      "term": "甩锅",
+      "pinyin": "shuǐ guō",
+      "meaningEn": "to shift the blame onto someone else",
+      "register": "slang",
+      "example": "项目黄了他第一反应就是甩锅给实习生，太不地道了。",
+      "exampleEn": "The moment the project failed, his first move was to pin it on the intern. Pretty low.",
+      "meaningZh": "把责任推给别人",
+      "usageNote": "Popular internet-age slang, now fully mainstream. Blunt and slightly mocking, but fine among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-mai-zhang",
+      "term": "不买账",
+      "pinyin": "bù mǎi zhàng",
+      "meaningEn": "to not buy it; to refuse to accept someone's excuse or show of authority",
+      "register": "spoken",
+      "example": "他搬出领导来压我们，可大家根本不买账。",
+      "exampleEn": "He invoked the boss to pressure us, but nobody bought it at all.",
+      "meaningZh": "不认可、不吃那一套",
+      "usageNote": "Neutral-negative, everyday phrase. Used when someone's explanation or intimidation fails to persuade.",
+      "level": 5
+    },
+    {
+      "id": "expr:chuan-bang",
+      "term": "穿帮",
+      "pinyin": "chuān bāng",
+      "meaningEn": "to be exposed; the truth slipping out; a flaw revealing itself",
+      "register": "spoken",
+      "example": "他假装加班，结果朋友圈发了张烧烤照片，一下就穿帮了。",
+      "exampleEn": "He pretended to work late, then posted a barbecue photo on his feed — busted instantly.",
+      "meaningZh": "露馅儿，秘密或谎言被揭穿",
+      "usageNote": "Casual and vivid. Used for lies falling apart, actors' mistakes showing on camera, or tricks getting exposed.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bang-qiang",
+    "expr:tiao-ming"
+  ],
+  "mission": {
+    "question": "孙大爷一边在群里暗讽刘阿姨跟物业串通，一边自己签收物业的包裹——你觉得他是在为大家盯着物业，还是跟物业之间有什么交易？你要是业主，站哪边？",
+    "questionEn": "Grandpa Sun hinted that Ms. Liu is in bed with the property company, yet he's the one signing for all their packages — is he watchdogging the property office, or cutting a deal with them? Whose side are you on?",
+    "mustUse": [
+      "expr:chuan-bang",
+      "expr:ti-pi-qiu"
+    ],
+    "starter": "要我说，孙大爷这事儿有点……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:26:51.281Z",
+  "focus": {
+    "words": [
+      "防治",
+      "总量",
+      "再生",
+      "康复",
+      "测定"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9278131634819533,
+    "challengeShare": 0.11889596602972399,
+    "coverageByLevel": {
+      "1": 0.5902335456475584,
+      "2": 0.7282377919320594,
+      "3": 0.7707006369426752,
+      "4": 0.8535031847133758,
+      "5": 0.9002123142250531,
+      "6": 0.9278131634819533,
+      "7": 0.9787685774946921
+    },
+    "aboveLevel": [
+      "不起眼",
+      "角落",
+      "愣",
+      "哎",
+      "当面",
+      "优化",
+      "一眼",
+      "业",
+      "甩",
+      "利索",
+      "一回事",
+      "栏",
+      "小区",
+      "流浪",
+      "窝",
+      "争气",
+      "零件",
+      "难怪",
+      "盯"
+    ],
+    "gradedAt": "2026-12-12T07:26:51.288Z"
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-013",
+  "seriesId": "neighbors-01",
+  "episode": 13,
+  "level": 6,
+  "title": "电梯风波",
+  "teaser": "加装电梯方案一曝光，一楼二楼直接炸了，刘阿姨的签名名单还能成吗？",
+  "teaserEn": "The elevator plan is out — floors 1 and 2 revolt, and Aunt Liu's signature list is suddenly in danger.",
+  "previously": "年夜饭上老陈一句拆迁风声吓坏全楼，结果刘阿姨拿到的名单里独缺6号楼；小唐追查发现，卡住的文件竟是《6号楼加装电梯方案》。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔！这《加装电梯方案》是怎么回事？合着你早知道，一直不说？",
+      "en": "Uncle Chen! What's with this elevator plan? So you knew all along and just never said anything?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这个嘛，文件是物业送来代收的，我可什么都没说啊。",
+      "en": "Hmm... well, the property office just dropped it off for me to hold. I didn't say a thing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "您光顾着扫码，跟只把头埋进沙子里的鸵鸟似的。然后呢？文件里写了什么？",
+      "en": "You just kept scanning packages like an ostrich burying its head in the sand. And then? What does the file say?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，来了正好！这是赵经理的意思，想给咱们楼装电梯。我一楼一楼去问，都问遍了。",
+      "en": "Xiao Tang, perfect timing! It was Manager Zhao's idea to install an elevator. I went door to door asking everyone.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "五楼六楼的老人最积极，签名拉了一整页。人家心里有数，早盼着这一天呢，你说是不是？",
+      "en": "The folks on floors 5 and 6 were the most eager — I filled a whole page of signatures. They've been waiting for this day, don't you think?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "一整页……刘阿姨，您这热情比广场舞场地还宽阔。",
+      "en": "A whole page... Aunt Liu, your enthusiasm has a wider reach than your dance plaza.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……不过我得跟你们说个事儿。一楼二楼听说以后，已经放话坚决反对了。",
+      "en": "Hmm... but I have to tell you something. Floors 1 and 2 heard about it and flatly announced they're against it.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？二楼不是总说自家采光好吗，怎么连电梯都不要？",
+      "en": "Really? Doesn't the second floor always complain about their lighting? Why reject an elevator too?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "laochen",
+      "text": "二楼小两口图的是房子将来好卖，一楼王奶奶怕施工吵、挡光。这话一说，这事就够呛了。",
+      "en": "The young couple on 2 care about resale value; Granny Wang on 1 fears the noise and blocked light. Once that got said, the whole thing was a long shot.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，五楼六楼的老人腿脚不便，爬一层喘半天，跟刚动完手术似的，他们容易吗？",
+      "en": "Let me be reasonable here — the old folks upstairs can barely climb stairs, panting like they'd just come out of surgery. Isn't that hard enough?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "楼上上个楼都费劲，你们站在门口说得轻巧！这像话吗？",
+      "en": "You stand there at the doorway and make it sound easy! Is that even reasonable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "别急别急，这就跟快递一样。大件谁收谁付运费，不能光让一楼白背黑锅。",
+      "en": "Easy now. It's just like packages: whoever takes the big delivery pays the shipping fee. You can't let floor 1 take the blame for nothing.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……说穿了，签字的全住五楼六楼，出钱的矛盾全堆在一楼二楼，人家心里能有着落才怪。",
+      "en": "...To put it plainly, everyone who signed lives on floors 5 and 6, and all the costs land on 1 and 2. No wonder they feel uneasy.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐！你这话我可不答应，装电梯是给全楼老人谋福利，怎么就伤和气了？",
+      "en": "Xiao Tang! I won't accept that. An elevator benefits the whole building's elderly — how does that ruin anyone's relationship?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我没说伤和气，我只是……算了，我就不该问。",
+      "en": "I didn't say it ruins anything, I was just... never mind. I shouldn't have asked.",
+      "tone": "confiding",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "刘姨啊，我把丑话说前头：预算要是超出五楼六楼愿意摊的那份，你也别把话说死，给一楼留余地。",
+      "en": "Liu, let me be blunt: if the budget ends up more than what 5 and 6 are willing to chip in, don't close the door — leave floor 1 some room.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liu-yu-di"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我知道分摊是个坎儿，可再怎么商量，也不能让人翻旧账啊。",
+      "en": "I know splitting the cost is a hurdle, but no matter how we negotiate, people shouldn't be dragging up old grievances.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "你跟一楼说'少数服从多数'，人家今天就能把去年广场舞音响吵人的事翻出来。中国老话讲，买卖不成仁义在。",
+      "en": "If you tell floor 1 'majority rules,' they'll dig out last year's plaza-dance-speaker complaint today. As the old saying goes, even a failed deal shouldn't ruin goodwill.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "等等，去年吵的不是您带的队吗？刘阿姨，这可真是——说穿了您自己也有一份啊。",
+      "en": "Wait, wasn't that your group making the noise? Aunt Liu, so to put it plainly, you're part of it too.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那事早说清楚了！我们后来换到北边那块小园地跳，音量调得比规定的分贝还低，这还能赖我？",
+      "en": "That got settled long ago! We moved to the little green patch on the north side and kept the volume below the allowed level. How can you blame me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……话说回来，王奶奶不是爱在窗台摆太阳能小灯吗？她那扇窗，去年好像坏过一回。",
+      "en": "Hmm... come to think of it, doesn't Granny Wang keep little solar lamps on her windowsill? Her window, I think, broke once last year.",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "坏了跟装电梯有什么关系……哎不是吧，你们看门口——",
+      "en": "What does a broken window have to do with an elevator... wait, is that— look at the door—",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "王奶奶，慢点儿，门口台阶高。",
+      "en": "Granny Wang, careful — the doorstep is high.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "王奶奶您这是来取件？",
+      "en": "Granny Wang, are you here to pick up a package?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "laochen",
+      "text": "她说装电梯可以啊，但得先把她家去年被弄坏的窗户说清楚——一码归一码。",
+      "en": "She says the elevator is fine, but first settle who broke her window last year — one thing is one thing.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，她人是来了还是……您怎么突然低头扫码啊？",
+      "en": "Uncle Chen, did she actually come in or... why did you suddenly start scanning packages?",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……我可什么都没说啊。",
+      "en": "Hmm... I never said a word.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那窗户的事……会不会跟周先生半夜那动静有关？哎哟你看，说这个我脸都僵了。你们说，这事会怎么收场？",
+      "en": "Could that window... have something to do with Mr. Zhou's late-night noises? Oh, just saying it makes my face go stiff. So how do you think this will end?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yī mǎ guī yī mǎ",
+      "meaningEn": "one thing is one thing; separate accounts, settle issues separately",
+      "register": "spoken",
+      "example": "工资的事我帮你争取，但迟到罚款一码归一码。",
+      "exampleEn": "I'll help you fight for the raise, but the late fine is a separate matter.",
+      "meaningZh": "不同的事情分开处理，不能混在一起",
+      "usageNote": "Very colloquial, neutral tone. Used when someone insists two matters shouldn't be mixed, often in negotiations.",
+      "level": 6
+    },
+    {
+      "id": "expr:shang-he-qi",
+      "term": "伤和气",
+      "pinyin": "shāng héqi",
+      "meaningEn": "to hurt the friendly relationship between people",
+      "register": "spoken",
+      "example": "借钱给朋友最怕伤和气，还是想清楚再答应。",
+      "exampleEn": "Lending money to a friend risks hurting the friendship — think it over before agreeing.",
+      "meaningZh": "破坏彼此之间和睦的关系",
+      "usageNote": "Common in disputes among neighbors, friends, or business partners. Mild warning tone, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:liu-yu-di",
+      "term": "留余地",
+      "pinyin": "liú yúdì",
+      "meaningEn": "to leave room for maneuver; not to go to extremes",
+      "register": "spoken",
+      "example": "答应客户之前先留余地，万一交货延迟呢？",
+      "exampleEn": "Leave yourself some wiggle room before promising the client — what if the delivery is late?",
+      "meaningZh": "说话做事不把话说死、做绝，给以后留转圜空间",
+      "usageNote": "Often used as advice: don't make absolute promises or threats. Neutral, commonly heard.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-jiu-zhang",
+      "term": "翻旧账",
+      "pinyin": "fān jiùzhàng",
+      "meaningEn": "to dig up old grievances when arguing",
+      "register": "spoken",
+      "example": "他们每次吵架都要翻旧账，十年前的事都能翻出来。",
+      "exampleEn": "Every time they argue, they dig up old grievances — even stuff from ten years ago.",
+      "meaningZh": "吵架时把以前的老矛盾拿出来重新指责",
+      "usageNote": "Usually negative, describing annoying behavior during arguments. Not rude but clearly critical.",
+      "level": 6
+    },
+    {
+      "id": "expr:gou-qiang",
+      "term": "够呛",
+      "pinyin": "gòuqiàng",
+      "meaningEn": "a long shot; unlikely to work out; tough",
+      "register": "spoken",
+      "example": "这周想订到那家餐厅？够呛，得排一个月。",
+      "exampleEn": "Getting a reservation at that restaurant this week? Fat chance — there's a month-long wait.",
+      "meaningZh": "事情很难办成，希望不大",
+      "usageNote": "Very common spoken word for 'that's not going to happen easily'. Casual, slightly pessimistic tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:he-zhe",
+      "term": "合着",
+      "pinyin": "hézhe",
+      "meaningEn": "so basically...; turns out... (with a hint of complaint)",
+      "register": "slang",
+      "example": "合着你早就订好机票了，就瞒着我一个人？",
+      "exampleEn": "So you'd already booked the flight and just kept it from me?",
+      "meaningZh": "表示恍然大悟或不满的口头语，'原来是这样'",
+      "usageNote": "Spoken only, carries mild sarcasm or realization: 'so you've known all along?' Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-de-qing-qiao",
+      "term": "说得轻巧",
+      "pinyin": "shuō de qīngqiǎo",
+      "meaningEn": "easy for you to say",
+      "register": "spoken",
+      "example": "让我搬去外地工作？你说得轻巧，我全家都在这儿。",
+      "exampleEn": "You want me to relocate for work? Easy for you to say — my whole family is here.",
+      "meaningZh": "反驳别人把事情说得太容易，自己没受影响",
+      "usageNote": "A retort when someone downplays a difficulty they don't personally suffer. Slightly confrontational but common.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-chuan-le",
+    "expr:xin-li-you-shu",
+    "expr:bei-hei-guo"
+  ],
+  "mission": {
+    "question": "加装电梯这种事，你觉得该少数服从多数，还是得先满足一楼二楼的条件？王奶奶要一码归一码，你觉得有道理吗？",
+    "questionEn": "For installing an elevator, should the majority rule, or should floors 1 and 2 get their demands met first? Granny Wang wants to settle the window issue first — does that make sense to you?",
+    "mustUse": [
+      "expr:yi-ma-gui-yi-ma",
+      "expr:liu-yu-di"
+    ],
+    "starter": "我觉得……，毕竟一码归一码，不过……",
+    "partnerRole": "laochen"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:37:09.406Z",
+  "focus": {
+    "words": [
+      "有着",
+      "宽阔",
+      "园地",
+      "太阳能"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9433962264150944,
+    "challengeShare": 0.08904109589041095,
+    "coverageByLevel": {
+      "1": 0.614065180102916,
+      "2": 0.7650085763293311,
+      "3": 0.8267581475128645,
+      "4": 0.8850771869639794,
+      "5": 0.9193825042881647,
+      "6": 0.9433962264150944,
+      "7": 0.9725557461406518
+    },
+    "aboveLevel": [
+      "光顾",
+      "码",
+      "盼",
+      "采",
+      "施工",
+      "喘",
+      "费劲",
+      "姨",
+      "预算",
+      "摊",
+      "音响",
+      "哎",
+      "动静",
+      "僵"
+    ],
+    "gradedAt": "2026-12-12T07:37:09.411Z"
+  }
+}

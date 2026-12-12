@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-006",
+  "seriesId": "family-01",
+  "episode": 6,
+  "level": 6,
+  "title": "浩浩在直播间卖茶？",
+  "teaser": "考试日全家人在考场外等消息，浩浩却出现在一个卖茶叶的直播间里。",
+  "teaserEn": "While the whole family waits outside the exam hall for news, Haohao shows up in a tea-selling livestream.",
+  "previously": "三姨打听到新娘小敏是二舅公司的会计，婚事是二舅介绍的，姥姥却在群里说不同意。散会后志强私信佳佳借五万，三姨的消息快得吓人。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，考得怎么样啊？姐随口一问。",
+      "en": "Haohao, how'd the exam go? Just asking casually.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "还行还行，别问了，我还有点事。",
+      "en": "Fine, fine, stop asking, I've got stuff going on.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "有事？什么事能比考试日还忙？我发你个截图。",
+      "en": "Stuff? What stuff is busier than exam day? Let me send you a screenshot.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "某茶叶直播间，主播背后横幅上写着谁的名字，自己看。",
+      "en": "A tea livestream — check whose name is on the banner behind the host.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "啊？谁截的？……完了，穿帮了。",
+      "en": "Huh? Who took that? …Crap, I've been busted.",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chuan-bang"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。你可别在群里说。",
+      "en": "My mom's in the next room, let me keep it down. Don't post this in the group.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "考试日上午直播卖茶，你脑子里的信号是怎么传输的？",
+      "en": "Livestreaming tea on exam morning — how exactly does your brain transmit signals?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我上个月就不打算考了。跟着二舅公司做直播，茶叶是苏北平原那边茶场直采的。",
+      "en": "I decided last month not to take it. I've been doing livestreams with Second Uncle's company — the tea comes straight from farms on the Subei plain.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "低温烘的，不是那种大火炒的，口感真的不一样。",
+      "en": "It's roasted at low temperature, not flash-fried — the taste really is different.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "对了姐，到底谁走漏风声了？应该就你一个人知道啊。",
+      "en": "By the way, who leaked this? I thought only you knew.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-lou-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我可什么都没说，我就随口一问，你倒是稳啊，《好茶福利专场》。",
+      "en": "I never said a thing — just asking casually. And you're so calm, 'Great Tea福利 Special'.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "别阴阳我了。你说，是不是谁打小报告？",
+      "en": "Don't be sarcastic with me. Come on, did somebody snitch?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我怀疑三姨。这个数据量，不像普通人查得到的。",
+      "en": "I suspect Third Aunt. This level of intel isn't something a normal person could dig up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我赌是大舅妈。她上次想拍照发群，被我挡回去了。",
+      "en": "I bet it's Auntie One. She tried to take photos for the group last time — I blocked her.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有？直播间挂着二舅公司的名字，还让观众跟随主播领优惠券。",
+      "en": "Did you notice? The stream has Second Uncle's company name on it, and tells viewers to follow the host for coupons.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "下单还另外收取一笔会员服务费。浩浩，这事儿悬，你别掺和。",
+      "en": "Plus they charge an extra membership fee on orders. Haohao, that sounds sketchy — don't get involved.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "我在家憋屈够了。考不考都没谱儿，不如先赚点钱。",
+      "en": "I was fed up being stuck at home. The exam was a coin toss anyway — might as well earn some money first.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "真不行我就去当船员，跟着货船跑茶，多浪漫。",
+      "en": "Worst case I'll become a sailor, ferrying tea on cargo ships. How romantic.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浪漫什么呀，你是给二舅背锅还不自知。",
+      "en": "Romantic my foot — you're taking the fall for Second Uncle and you don't even realize it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我跟你们讲，王浩这事儿我还没跟他算账呢。",
+      "en": "Jiajia, listen — I haven't even settled accounts with Wang Hao over this yet.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "晚上姥姥要是问起来，咱仨得统一口径，就说他身体不舒服缓考了。",
+      "en": "If Grandma asks tonight, the three of us need a unified story: he postponed because he wasn't feeling well.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你让大舅妈在群里打掩护，越描越黑，那才要露馅儿。",
+      "en": "If you let Auntie One run cover in the group chat, it'll just make things worse — that's how you really get exposed.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yan-hu",
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，那我透个底啊：咱们这是集体给姥姥编故事，这叫打预防针还是撒谎？",
+      "en": "Third Aunt, just so we're clear: we're collectively making up stories for Grandma. Is that 'preparing her' or just lying?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，有些事缓一缓再说，不叫骗，叫给老人留个台阶。",
+      "en": "You young people don't get it. Softening some things isn't lying — it's saving face for the elderly.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈……那您先跟我交个底，您到底从哪儿知道直播间的？",
+      "en": "Mom… then clue me in first — how did you even know about the livestream?",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这个嘛，三言两语够呛说得清。王浩，其实我早就知道了。",
+      "en": "Well, that won't be easy to explain in a few words. Wang Hao — I've actually known for a long time.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "完了，收听本期节目的人，猜猜三姨到底知道多少？评论区见。",
+      "en": "It's over. Everyone listening — guess how much Third Aunt actually knows. See you in the comments.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chuan-bang",
+      "term": "穿帮",
+      "pinyin": "chuān bāng",
+      "meaningEn": "to be exposed; a slip-up that gives the game away",
+      "register": "spoken",
+      "example": "他假称在开会，结果朋友圈发了个海边自拍，直接穿帮了。",
+      "exampleEn": "He claimed he was in a meeting, then posted a beach selfie — instantly busted.",
+      "meaningZh": "露馅、被拆穿",
+      "usageNote": "Very common in entertainment and daily talk, used when a trick or disguise accidentally fails. Casual, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-lou-feng-sheng",
+      "term": "走漏风声",
+      "pinyin": "zǒu lòu fēng shēng",
+      "meaningEn": "news of a secret leaks out",
+      "register": "spoken",
+      "example": "搬家的事还没定，消息就走漏风声，房东先找上门了。",
+      "exampleEn": "We hadn't even settled on moving, but word leaked out and the landlord came knocking first.",
+      "meaningZh": "秘密消息被透露出去",
+      "usageNote": "Used when a plan or secret reaches the wrong ears. Neutral tone, often with blame attached.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yan-hu",
+      "term": "打掩护",
+      "pinyin": "dǎ yǎn hù",
+      "meaningEn": "to run interference; to cover for someone",
+      "register": "spoken",
+      "example": "爸妈问起来你就说我加班，帮我打个掩护。",
+      "exampleEn": "If my parents ask, tell them I'm working late — cover for me.",
+      "meaningZh": "替别人遮掩、挡着",
+      "usageNote": "Can be literal military slang turned everyday; often used when someone diverts attention to protect another person. Neutral-casual.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-xiao-bao-gao",
+      "term": "打小报告",
+      "pinyin": "dǎ xiǎo bào gào",
+      "meaningEn": "to snitch; to tattle to someone in authority",
+      "register": "spoken",
+      "example": "他把同事迟到的事告诉老板，大家都说他爱打小报告。",
+      "exampleEn": "He told the boss his coworker was late — everyone says he loves to snitch.",
+      "meaningZh": "偷偷向上级或长辈告状",
+      "usageNote": "Clearly negative — implies sneaky reporting behind someone's back. Common in school and office contexts.",
+      "level": 6
+    },
+    {
+      "id": "expr:tong-yi-kou-jing",
+      "term": "统一口径",
+      "pinyin": "tǒng yī kǒu jìng",
+      "meaningEn": "to get everyone's story straight",
+      "register": "neutral",
+      "example": "明天领导来检查，咱们先统一口径，别说岔了。",
+      "exampleEn": "The boss inspects tomorrow — let's get our story straight so nobody slips.",
+      "meaningZh": "让所有人对外说法一致",
+      "usageNote": "Originally official/journalistic language, now used jokingly in families too. Slightly conspiratorial flavor.",
+      "level": 6
+    },
+    {
+      "id": "expr:gou-qiang",
+      "term": "够呛",
+      "pinyin": "gòu qiàng",
+      "meaningEn": "a long shot; unlikely; tough",
+      "register": "spoken",
+      "example": "这周想凑齐十个人聚餐？够呛。",
+      "exampleEn": "Getting ten people together for dinner this week? Not likely.",
+      "meaningZh": "很难、可能性不大、够难的",
+      "usageNote": "Very colloquial northern-flavored but nationwide. Used to say something is unlikely to happen or really difficult. Informal, not rude.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tou-ge-di",
+    "expr:lou-xianr"
+  ],
+  "mission": {
+    "question": "浩浩瞒着全家不考公去卖茶叶，你觉得三姨最后那句'我早就知道了'，她是早就支持还是憋着大招？要是你，你先交底还是先打掩护？",
+    "questionEn": "Haohao secretly quit the civil-service exam to sell tea livestreams. When Third Aunt says 'I've known all along' — is she secretly supportive, or holding back a bigger move? If you were Haohao, would you come clean first or cover it up first?",
+    "mustUse": [
+      "expr:da-yan-hu"
+    ],
+    "starter": "要是我的话，我肯定先……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:14:45.285Z",
+  "focus": {
+    "words": [
+      "跟随",
+      "平原",
+      "船员",
+      "收取",
+      "传输",
+      "低温"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9264705882352942,
+    "challengeShare": 0.13447432762836187,
+    "coverageByLevel": {
+      "1": 0.5857843137254902,
+      "2": 0.7058823529411765,
+      "3": 0.7892156862745098,
+      "4": 0.8357843137254902,
+      "5": 0.8848039215686274,
+      "6": 0.9264705882352942,
+      "7": 0.9656862745098039
+    },
+    "aboveLevel": [
+      "截",
+      "主",
+      "采",
+      "烘",
+      "口感",
+      "普通人",
+      "掺",
+      "憋",
+      "谱",
+      "算账",
+      "缓",
+      "撒谎"
+    ],
+    "gradedAt": "2026-12-12T07:14:45.292Z"
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-009",
+  "seriesId": "family-01",
+  "episode": 9,
+  "level": 6,
+  "title": "年夜饭之争",
+  "teaser": "为了年夜饭在谁家办，三家群里直接吵翻，旧账全被翻出来了。",
+  "teaserEn": "The three families blow up the group chat fighting over who hosts New Year's dinner — and every old grudge gets dragged out.",
+  "previously": "三姨查出新娘小敏是二舅公司的会计，婚事是二舅介绍的。散会后志强还私信佳佳借五万，二舅则在饭桌风波后突然退了群。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，睡了吗？你看群了没，姥姥十一点发起投票，问年夜饭在谁家办，五分钟群里就炸了。",
+      "en": "Haohao, you asleep? Did you check the group? Grandma started a poll at eleven about who hosts New Year's dinner — five minutes later it exploded.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？谁这么胆大，敢让姥姥牵头投票。",
+      "en": "Seriously? Who's brave enough to let Grandma run a poll?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "去年在我家，前年在你家，按规矩今年该轮到大舅家了，加上志强下个月结婚，大舅妈更是觉得理所当然。",
+      "en": "Last year it was mine, the year before yours — by rotation it's Big Uncle's family this year, and with Zhigiang marrying next month, Big Aunt thinks it's only natural.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "可二舅不是刚退群吗？大舅妈这时候办，等于明摆着替他撑场面，保不齐大家心里都有意见。",
+      "en": "But Second Uncle just left the group. If Big Aunt hosts now, it's clearly covering for him — people might well have opinions.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就随口一问，你怎么知道得这么细？",
+      "en": "I just asked casually — how do you know all this in such detail?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。我偷听到大舅妈打电话，说二舅这次投资赔了不少。",
+      "en": "Mom's next door, I'll whisper. I overheard Big Aunt on the phone — Second Uncle lost a lot on that investment.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不会吧，所以年夜饭就是她想摆一桌给大家看：我们家没事，别瞎猜。",
+      "en": "No way — so the dinner is just her showing everyone: we're fine, stop guessing.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "对啊。到时候饭桌上谁多问一句，我们家不就替二舅背黑锅了？",
+      "en": "Right. If anyone asks one extra question at the table, our side takes the blame for him.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有，投票里大舅妈那票是她自己投的，投完还写了一行字。",
+      "en": "Did you notice? Big Aunt voted for her own place and even added a line of text.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，先到六十秒长语音了，三姨上线。",
+      "en": "Unbelievable — here comes a sixty-second voice message. Sanyi's online.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，王浩，我跟你们讲，我不是爱管闲事的人啊，但这个投票我看不下去了。",
+      "en": "Jiajia, Wang Hao, let me tell you — I'm not one to meddle, but I can't stand this poll.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "大舅妈去年就说咱们家饺子不如她家那只公鸡炖得香，今年又提，这不是翻旧账吗？",
+      "en": "Last year Big Aunt already said our dumplings weren't as good as her stewed rooster, and now she brings it up again — that's dredging up old grudges.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，你自己听听，她每条点评后面都补一句'志强他们家也不容易'，你这是劝架还是拉偏架啊？",
+      "en": "Mom, listen to yourself — after every point you add 'Zhigiang's family has it rough too.' Are you mediating or taking sides?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:la-pian-jia"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，我这叫讲人情。大舅妈都开始抬杠了，再不劝真要吵到过年。",
+      "en": "You young people don't get it — this is called courtesy. Big Aunt's already arguing for the sake of arguing; if I don't step in, they'll fight till New Year.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，您嘴上说中立，群里谁都看得出来您站队站到哪边去了。",
+      "en": "Auntie, you say you're neutral, but everyone in the group can see which side you've picked.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhan-dui"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "而且大舅妈刚在群里暗指别人家饭菜糊弄事儿，我妈火气一下就上来了。",
+      "en": "And Big Aunt just hinted in the group that other people's cooking is slapdash — Mom's temper flared right up.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "她还说前年那桌菜是钱花得少，这不是甩锅吗？明明是她自己舍不得请人。",
+      "en": "She even said that table two years ago was cheap — that's passing the blame! She was the one stingy about hiring help.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuai-guo"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你们两家不买账对方，可不就在群里你一句我一句吗，饭还没吃呢。",
+      "en": "Neither family accepts the other's story — no wonder you're going back and forth in the group, and dinner's not even here yet.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐你可别再说风凉话了，你一句'为顿饭伤和气不值得'，大舅妈直接回你三个感叹号。",
+      "en": "Sis, stop making snide comments from the sidelines — your 'not worth ruining family ties over a meal' got three exclamation marks back.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我说得轻巧？我是真觉得，一家人为个做饭的地方吵成这样，图什么呀。",
+      "en": "You think it's easy for me to say? I genuinely think — why would one family fight this hard over where to cook?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "大舅和志强这父子俩倒好，全程没吭声，装死装得可熟练了。",
+      "en": "Big Uncle and Zhigiang, father and son, haven't said a word the whole time — they're experts at playing dead.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "等等，群里安静三分钟了，正常早就接上了，怎么没人说话？",
+      "en": "Wait — the group's been quiet for three minutes. Normally someone would've jumped in already. Why so silent?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "姥姥发语音了！她说今年谁家都不去，她自己订了饭店，省得看人脸色。",
+      "en": "Grandma sent a voice message! She says nobody's hosting this year — she booked a restaurant herself, so no one has to put on airs.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "您往下听，重点在后头，订的是二舅公司楼下的那家。",
+      "en": "Keep listening — the key point comes after: she booked the place downstairs from Second Uncle's company.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这……她这是让二舅自己上门来解释啊，跑是跑不掉了。",
+      "en": "Oh… she's forcing Second Uncle to show up and explain himself. No escaping now.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "不愧是家里说了算的人，咱们吵了一晚上，人家一句话全收走了。",
+      "en": "That's the one who rules this family — we argued all night, and she wrapped it all up with one sentence.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "那问题来了：到时候饭桌上，你是站姥姥这边装傻，还是替二舅说话？我可先说好，我才懒得管。",
+      "en": "So here's the question: at that dinner, will you play dumb on Grandma's side or speak up for Second Uncle? Just saying — I can't be bothered.",
+      "tone": "invite",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我先站姥姥，谁让她订饭钱都不用我们掏。你说呢？",
+      "en": "I'm with Grandma first — she's not even making us pay. What about you?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fan-jiu-zhang",
+      "term": "翻旧账",
+      "pinyin": "fān jiù zhàng",
+      "meaningEn": "to dredge up old grievances from past disputes",
+      "register": "spoken",
+      "example": "每次吵架他都翻旧账，连三年前的事都拿出来讲。",
+      "exampleEn": "Every time we argue he drags up old grievances, even things from three years ago.",
+      "meaningZh": "把过去的事重新拿出来计较",
+      "usageNote": "Very common when arguing in families or between friends; mildly accusing, implies someone won't let the past go.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhan-dui",
+      "term": "站队",
+      "pinyin": "zhàn duì",
+      "meaningEn": "to pick a side in a conflict",
+      "register": "spoken",
+      "example": "公司两个领导闹矛盾，谁都不敢轻易站队。",
+      "exampleEn": "The two managers are at odds, so nobody dares pick a side easily.",
+      "meaningZh": "表明支持哪一方",
+      "usageNote": "Neutral but slightly political; used for family disputes, office conflicts, anything where people split into camps.",
+      "level": 6
+    },
+    {
+      "id": "expr:la-pian-jia",
+      "term": "拉偏架",
+      "pinyin": "lā piān jià",
+      "meaningEn": "to pretend to mediate while secretly helping one side",
+      "register": "spoken",
+      "example": "他劝架的时候净帮着他弟，典型拉偏架。",
+      "exampleEn": "Whenever he breaks up a fight he always sides with his little brother — classic one-sided mediating.",
+      "meaningZh": "名义上劝架，实际上偏袒一方",
+      "usageNote": "Accusatory; used when someone claims to be a peacemaker but clearly favors one party.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuai-guo",
+      "term": "甩锅",
+      "pinyin": "shuǎi guō",
+      "meaningEn": "to shift blame onto someone else",
+      "register": "slang",
+      "example": "项目出了问题，经理第一时间甩锅给实习生。",
+      "exampleEn": "When the project failed, the manager immediately shifted the blame to the intern.",
+      "meaningZh": "把责任推给别人",
+      "usageNote": "Casual, workplace-and-internet slang; mildly negative but widely accepted.",
+      "level": 6
+    },
+    {
+      "id": "expr:tai-gang",
+      "term": "抬杠",
+      "pinyin": "tái gàng",
+      "meaningEn": "to argue for the sake of arguing; to bicker pointlessly",
+      "register": "spoken",
+      "example": "不管我说什么他都反对，就是爱跟我抬杠。",
+      "exampleEn": "Whatever I say, he disagrees — he just loves arguing for the sake of it.",
+      "meaningZh": "故意唱反调、无意义地争论",
+      "usageNote": "Everyday word; scolding tone, like 'stop being contrary.'",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-de-qing-qiao",
+      "term": "说得轻巧",
+      "pinyin": "shuō de qīngqiǎo",
+      "meaningEn": "easy for you to say",
+      "register": "spoken",
+      "example": "让我加班到半夜？你说得轻巧，你自己怎么不来。",
+      "exampleEn": "You want me working till midnight? Easy for you to say — why don't you do it yourself?",
+      "meaningZh": "表示对方站着说话不腰疼",
+      "usageNote": "A retort when someone gives advice from a comfortable position; slightly defensive but common.",
+      "level": 5
+    },
+    {
+      "id": "expr:bao-bu-qi",
+      "term": "保不齐",
+      "pinyin": "bǎo bu qí",
+      "meaningEn": "quite possibly; you never know",
+      "register": "spoken",
+      "example": "他今天没来开会，保不齐又堵在路上了。",
+      "exampleEn": "He didn't show at the meeting today — quite possibly stuck in traffic again.",
+      "meaningZh": "说不定、有可能",
+      "usageNote": "Northern colloquial; casual speculation, no offense implied.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bei-hei-guo",
+    "expr:bu-mai-zhang",
+    "expr:shuo-feng-liang-hua"
+  ],
+  "mission": {
+    "question": "姥姥订饭店这招你觉得高明吗？如果你在群里，你会站谁队？",
+    "questionEn": "Do you think Grandma booking a restaurant is a smart move? If you were in the group, which side would you pick?",
+    "mustUse": [
+      "expr:zhan-dui",
+      "expr:la-pian-jia"
+    ],
+    "starter": "我觉得姥姥这招……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:18:01.853Z",
+  "focus": {
+    "words": [
+      "公鸡",
+      "父子"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9497307001795332,
+    "challengeShare": 0.08602150537634409,
+    "coverageByLevel": {
+      "1": 0.6140035906642729,
+      "2": 0.7737881508078994,
+      "3": 0.8438061041292639,
+      "4": 0.8850987432675045,
+      "5": 0.9245960502692998,
+      "6": 0.9497307001795332,
+      "7": 0.9820466786355476
+    },
+    "aboveLevel": [
+      "年夜饭",
+      "牵头",
+      "规矩",
+      "理所当然",
+      "瞎",
+      "炖",
+      "点评",
+      "人情",
+      "中立",
+      "看得出",
+      "糊",
+      "和气",
+      "感叹",
+      "人为",
+      "全程",
+      "不愧",
+      "懒得"
+    ],
+    "gradedAt": "2026-12-12T07:18:01.862Z"
+  }
+}

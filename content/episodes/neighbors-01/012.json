@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-012",
+  "seriesId": "neighbors-01",
+  "episode": 12,
+  "level": 6,
+  "title": "6号楼去哪儿了",
+  "teaser": "拆迁名单上1到5号楼、7号楼都在，偏偏没有6号楼。全楼炸了锅：到底是谁动了手脚？",
+  "teaserEn": "The demolition rumor list includes every building except Building 6. Who's behind it?",
+  "previously": "年夜饭上，老陈一句拆迁的风声，把全楼人都惊着了：刘阿姨三十年老楼要拆，小唐房租刚交一年，还惦记着502那窝猫往哪儿搬。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，取个件……咦，刘阿姨您怎么把打印机都搬驿站来了？",
+      "en": "Uncle Chen, picking up a package... wait, Auntie Liu, why did you bring your printer to the station?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，来得正好！你看这名单，一到五号楼、七号楼全在，就是没有咱们六号楼，这像话吗？",
+      "en": "Xiao Tang, perfect timing! Look at this list—buildings one through five and seven are all on it, just not our Building 6. How is that fair?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？群里传得有鼻子有眼的，我还以为板上钉钉了呢。",
+      "en": "Really? The group chat made it sound so convincing, I thought it was basically settled.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这就跟快递一样，单子上少了一件，不代表那件不存在。可能是有人不想让它出现。",
+      "en": "Hmm... it's just like packages: one item missing from the list doesn't mean it doesn't exist. Maybe someone didn't want it there.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，我就不该问……您这话什么意思？",
+      "en": "Uncle Chen, I shouldn't have asked... what do you mean by that?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊。就是昨天孙大爷来取件，脸色不太对，站在门口打物业电话，说名单的事你们看着办。",
+      "en": "I didn't say anything. It's just Grandpa Sun came by yesterday looking off, stood at the door calling property management, saying 'you handle the list as you see fit.'",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你听听！这叫什么话？孙大爷摆明了是想抢业委会说话的份儿，才把咱们楼从名单上划掉的！",
+      "en": "Did you hear that? What kind of talk is that? Grandpa Sun is clearly trying to grab control of the committee—that's why he crossed our building off the list!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，会不会……就是打印的时候漏了一页……",
+      "en": "Auntie, could it be... just a page got left out when printing...",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "漏一页？小唐啊，我教了三十年书，认字比你早，还会被一张纸糊弄？",
+      "en": "A page left out? Xiao Tang, I taught school for thirty years—I learned to read before you were born. You think a piece of paper can fool me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，是我多嘴。",
+      "en": "...Fine, I'll shut up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎，你们看群里，孙大爷刚发通知，说拆迁是谣言，让大家统一口径，谁也别外传。",
+      "en": "Hey, look at the group—Grandpa Sun just posted a notice saying the demolition is a rumor and everyone should keep the story straight and not spread it.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "统一口径？这话本身就是在搅浑水！真没的事你捂什么？越捂越有人信！",
+      "en": "Keep the story straight? That itself is muddying the waters! If it's nothing, why cover it up? The more you hush it, the more people believe it!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-hun-shui"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这通知一出来，反倒把大家都提醒了：本来没人当真，他一捂，全都心里犯嘀咕。",
+      "en": "Hmm... that notice ended up reminding everyone: nobody took it seriously before, but once he covered it up, everybody got suspicious.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，拆迁这么大块肥肉，他孙大爷在背后下绊子，把主任位子坐稳，好安排自己人，你说是不是？",
+      "en": "Let me reason with you: demolition is such a big prize. Grandpa Sun trips people up from behind, secures his chairman seat, and places his own people. Am I right?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xia-ban-zi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "也可能他就是不想让楼里乱起来呢？万一他也是被忽悠的那个……",
+      "en": "Maybe he just doesn't want the building thrown into chaos? What if he's the one being played...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "这跟快递丢件一样，丢件不可怕，可怕的是有人故意改了地址。老陈我扫了十年件，心里有数，赵经理八成只是跑腿的。",
+      "en": "It's like a lost package: losing one isn't scary—what's scary is someone deliberately changed the address. I've scanned parcels for ten years; I have a pretty good idea. Manager Zhao is probably just an errand boy.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那真出事，谁来背黑锅？总不会是我们这些交物业费的吧。",
+      "en": "Then if it blows up, who takes the fall? Surely not those of us paying property fees.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "说穿了，就是有人想让咱们和孙大爷斗起来，他在旁边看戏。明天我亲自去物业，当面拆穿赵经理那套官腔！",
+      "en": "To put it plainly, someone wants us fighting with Grandpa Sun while they watch the show. Tomorrow I'm going to property management myself and exposing Manager Zhao's bureaucratic talk face to face!",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chai-chuan",
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……那你去，材料我帮你复印，我这机器快。",
+      "en": "Hmm... you go ahead, I'll copy the documents for you—my machine's fast.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨我下午正好去物业帮忙复印。哎，陈叔你机器卡纸了……",
+      "en": "Auntie, I'm heading to the office to help copy stuff this afternoon anyway. Oh, Uncle Chen, your machine's jammed...",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "等一下……这卡着的文件谁打印的？标题是……《6号楼加装电梯方案》？",
+      "en": "Wait... whose document is stuck in here? The title is... 'Building 6 Elevator Installation Plan'?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧……所以不是拆，是要装电梯？那这名单……我忽然心里没底了，到底谁在忽悠谁啊？",
+      "en": "No way... so it's not demolition, it's an elevator? Then this list... I suddenly feel totally unsure—who's fooling whom here?",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:xin-li-mei-di",
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "什么电梯？小唐，你把那张纸给我拿回来！这事没完！",
+      "en": "What elevator? Xiao Tang, bring that paper back to me! This isn't over!",
+      "tone": "excited",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jiao-hun-shui",
+      "term": "搅浑水",
+      "pinyin": "jiǎo hún shuǐ",
+      "meaningEn": "to muddy the waters; to stir things up to confuse people",
+      "register": "spoken",
+      "example": "谈判的时候他故意提一堆不相干的问题，明摆着是在搅浑水。",
+      "exampleEn": "During the negotiation he kept raising irrelevant issues—he was obviously muddying the waters.",
+      "meaningZh": "把局面搞乱，让人看不清真相，好从中得利",
+      "usageNote": "Common in gossip and disputes about someone who deliberately creates confusion. Mildly negative but everyday.",
+      "level": 6
+    },
+    {
+      "id": "expr:xia-ban-zi",
+      "term": "下绊子",
+      "pinyin": "xià bàn zi",
+      "meaningEn": "to trip someone up behind their back; to sabotage secretly",
+      "register": "spoken",
+      "example": "同事嘴上说帮你，背地里净给你下绊子。",
+      "exampleEn": "A coworker says they'll help you, but secretly keeps tripping you up.",
+      "meaningZh": "暗中使坏，让别人出丑或失败",
+      "usageNote": "Used for behind-the-scenes sabotage among colleagues or neighbors. Negative but common in casual complaint.",
+      "level": 6
+    },
+    {
+      "id": "expr:chai-chuan",
+      "term": "拆穿",
+      "pinyin": "chāi chuān",
+      "meaningEn": "to expose; to see through and call out a lie",
+      "register": "neutral",
+      "example": "他谎称加班，结果被朋友在商场撞见，当场就拆穿了。",
+      "exampleEn": "He claimed to be working late, but a friend spotted him at the mall and called his bluff on the spot.",
+      "meaningZh": "把谎言或伪装当众揭开来",
+      "usageNote": "Neutral verb, everyday use; often about exposing lies or pretenses, sometimes with satisfaction.",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-hei-guo",
+      "term": "背黑锅",
+      "pinyin": "bēi hēi guō",
+      "meaningEn": "to take the blame for something you didn't do; to be the scapegoat",
+      "register": "spoken",
+      "example": "项目黄了，最后让实习的小王背了黑锅，大家都替他不平。",
+      "exampleEn": "When the project failed, the intern Wang was made the scapegoat, and everyone felt it was unfair.",
+      "meaningZh": "替别人承担过错和责任",
+      "usageNote": "Very common idiom, usually with sympathy for the person blamed. Neutral politeness.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-you-shu",
+      "term": "心里有数",
+      "pinyin": "xīn lǐ yǒu shù",
+      "meaningEn": "to know what's going on; to have a clear idea without saying it",
+      "register": "spoken",
+      "example": "他没多说什么，但对谁干了什么，他心里有数。",
+      "exampleEn": "He didn't say much, but he knew exactly who had done what.",
+      "meaningZh": "心里清楚，明白情况，但不说出来",
+      "usageNote": "Everyday and positive-ish; describes quiet confidence or insider knowledge.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-chuan-le",
+      "term": "说穿了",
+      "pinyin": "shuō chuān le",
+      "meaningEn": "to put it plainly; when you strip away the pretense",
+      "register": "spoken",
+      "example": "说穿了，他不想去不是因为忙，是嫌钱少。",
+      "exampleEn": "To put it plainly, he doesn't want to go not because he's busy—he thinks the pay is too low.",
+      "meaningZh": "说白了，把事情的真相直接讲出来",
+      "usageNote": "Common discourse marker before delivering the blunt truth. Casual and neutral.",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-ming-le",
+      "term": "摆明了",
+      "pinyin": "bǎi míng le",
+      "meaningEn": "clearly, obviously (someone is doing something deliberately)",
+      "register": "spoken",
+      "example": "他连电话都不接，摆明了不想理你。",
+      "exampleEn": "He won't even answer your phone calls—he's clearly ignoring you on purpose.",
+      "meaningZh": "明摆着，意图非常明显",
+      "usageNote": "Very colloquial, often with a slightly annoyed or accusatory tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:you-bi-zi-you-yan",
+    "expr:xin-li-mei-di",
+    "expr:hu-you"
+  ],
+  "mission": {
+    "question": "你觉得这事是孙大爷在背后下绊子，还是有人故意搅浑水、想让刘阿姨和孙大爷斗起来自己得利？说穿了，你会站哪边？",
+    "questionEn": "Do you think Grandpa Sun is sabotaging things behind the scenes, or is someone deliberately muddying the waters to make Liu Ayi and him fight while they profit? Who would you side with?",
+    "mustUse": [
+      "expr:xia-ban-zi",
+      "expr:jiao-hun-shui"
+    ],
+    "starter": "要我说，这事儿就是有人在……",
+    "partnerRole": "liuayi"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:35:21.786Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.935064935064935,
+    "challengeShare": 0.09656652360515021,
+    "coverageByLevel": {
+      "1": 0.5714285714285714,
+      "2": 0.7554112554112554,
+      "3": 0.8398268398268398,
+      "4": 0.8896103896103896,
+      "5": 0.922077922077922,
+      "6": 0.935064935064935,
+      "7": 0.974025974025974
+    },
+    "aboveLevel": [
+      "钉",
+      "业",
+      "糊",
+      "哎",
+      "谣言",
+      "口径",
+      "捂",
+      "反倒",
+      "当真",
+      "位子",
+      "斗",
+      "当面",
+      "腔"
+    ],
+    "gradedAt": "2026-12-12T07:35:21.795Z"
+  }
+}

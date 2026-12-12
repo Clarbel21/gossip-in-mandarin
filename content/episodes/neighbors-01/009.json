@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-009",
+  "seriesId": "neighbors-01",
+  "episode": 9,
+  "level": 6,
+  "title": "孙大爷的秘密",
+  "teaser": "刘阿姨住院了，老陈却差点说漏嘴：那个没署名的果篮，是孙大爷送的。俩人居然是几十年前闹掰的老同学。",
+  "teaserEn": "Liu Ayi is in the hospital, and Lao Chen almost spills a secret: that unnamed fruit basket came from Grandpa Sun. The two are old classmates who fell out decades ago.",
+  "previously": "502原来是兽医研究生，收养了一窝小猫；孙大爷暗示刘阿姨和物业串通，两人明里暗里较上了劲。刘阿姨搬花盆闪了腰，住进了医院。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，取个颜料。哎，那个果篮挺高档啊，谁送的？上面连个名字都没有。",
+      "en": "Chen Shu, picking up paint. Hey, that fruit basket looks fancy—who sent it? There's not even a name on it.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……我先扫个码啊。这果篮啊，跟快递不一样，不能扫。",
+      "en": "Hmm... let me scan this first. That basket isn't like a package—can't scan it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不能扫？那您脸怎么红了。是不是赵经理送来做人情的？",
+      "en": "Can't scan it? Then why is your face turning red? Was it a courtesy gift from Manager Zhao?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "不是他。我给你交个底吧，是孙大爷送的。",
+      "en": "Not him. I'll level with you—it was Grandpa Sun.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "孙大爷？他俩不是见面就较劲吗？这什么操作？",
+      "en": "Grandpa Sun? Aren't they at each other's throats every time they meet? What's going on?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊。他俩啊，几十年前是同班同学。",
+      "en": "You didn't hear this from me. Those two were classmates decades ago.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？同学？",
+      "en": "Seriously? Classmates?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "这就跟快递一样，光看包装没用，里头的东西才是重点。当年运动会，孙大爷跑第一。",
+      "en": "It's like a package—wrapping means nothing, what's inside is what counts. Back then, at a sports meet, Sun came first in the race.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "刘阿姨认定他使了小手段，就为这点小事，俩人闹掰了，谁也不理谁。",
+      "en": "Liu Ayi was sure he'd pulled some trick. Over that tiny thing they fell out and never spoke again.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:nao-bai"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧！闹了半天，他俩较劲的根子是一场跑步比赛？",
+      "en": "No way! So after all this, their whole feud started with a running race?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-le-ban-tian",
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "怪不得见面就抬杠，一句好话都没有。心里过不去几十年，也真够呛。",
+      "en": "No wonder they bicker the moment they meet. Holding a grudge for decades is exhausting.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang",
+        "expr:xin-li-guo-bu-qu"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "一个巴掌拍不响嘛，当年俩人各有各的犟，谁也不肯先低头。",
+      "en": "It takes two to tango—back then both were stubborn, neither would bow first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yi-ge-ba-zhang-pai-bu-xiang"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "孙大爷送果篮，是想把那个结解开。就怕刘阿姨不领情，反倒更伤和气。",
+      "en": "Sun sent the basket hoping to untie that knot. I just worry Liu Ayi won't accept it, and it'll sour things further.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-ling-qing",
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，这话我当没听见。反正您什么都没说。",
+      "en": "...Fine, I never heard any of this. Officially you said nothing.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，好点没？腰还疼吗？今天没那么疼了吧？",
+      "en": "Liu Ayi, feeling better? Does your back still hurt? Not as bad today, right?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，这点疼算什么？我年轻时候天天在操场上跑来跑去的。",
+      "en": "Let me tell you, this little pain is nothing. Back in the day I was running around the playground every day.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "对了，驿站有个果篮……好像是送给您的。",
+      "en": "Oh, and there's a fruit basket at the delivery station... seems to be for you.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "不用别人假好心！几十年了突然送果篮？哼，这就叫连说风凉话都懒得说了。",
+      "en": "I don't need anyone's fake kindness! After decades, suddenly a fruit basket? Hmph—he can't even be bothered with snide remarks anymore.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "……当年他要当面说清楚，哪至于这样。你不懂，小唐啊。",
+      "en": "...If he'd explained it to my face back then, things wouldn't be like this. You wouldn't understand, Xiao Tang.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "（小声）合着您也惦记呢……我就不该问。",
+      "en": "(quietly) So you do think about it too... I shouldn't have asked.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "说什么呢？行了，扶我下楼，今天办出院。",
+      "en": "What did you say? Come on, help me downstairs—I'm being discharged today.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "哎哎您慢点……楼下怎么这么多人？广场舞队都来了？",
+      "en": "Whoa, careful... why are there so many people downstairs? The whole dance team is here?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "502抱着猫也来了，连孙大爷都杵在花园里……刘阿姨？您橘子掉了。",
+      "en": "Even 502 is here with his cat, and Grandpa Sun's standing in the garden... Liu Ayi? You dropped your orange.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他……他这是干什么？这像话吗？！",
+      "en": "He... what is he doing? What is all this?!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "要不……您去问问？要不我帮您去探探口风？",
+      "en": "Maybe... go ask him? Or I could go sound him out for you?",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "你们说，孙大爷排这么大阵仗，刘阿姨这回会不会还不领情啊？",
+      "en": "So what do you think—with a setup this big, will Liu Ayi still refuse to accept it this time?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:bu-ling-qing"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:nao-bai",
+      "term": "闹掰",
+      "pinyin": "nào bāi",
+      "meaningEn": "to fall out; to break up (friends, partners,合作关系)",
+      "register": "spoken",
+      "example": "他俩合伙开店，去年因为分钱闹掰了。",
+      "exampleEn": "They opened a shop together but fell out last year over splitting the money.",
+      "meaningZh": "关系破裂，不再来往",
+      "usageNote": "Very common colloquial word for friendships or relationships falling apart. Neutral, everyday tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-le-ban-tian",
+      "term": "闹了半天",
+      "pinyin": "nào le bàn tiān",
+      "meaningEn": "so after all this / turns out (after all the fuss)",
+      "register": "spoken",
+      "example": "闹了半天，钥匙一直在你自己兜里？",
+      "exampleEn": "So after all that, the key was in your own pocket the whole time?",
+      "meaningZh": "折腾了这么久，原来是这么回事",
+      "usageNote": "Expresses mild exasperation when a long confusion is finally explained. Very natural in spoken Chinese.",
+      "level": 6
+    },
+    {
+      "id": "expr:tai-gang",
+      "term": "抬杠",
+      "pinyin": "tái gàng",
+      "meaningEn": "to bicker for the sake of arguing; to deliberately contradict someone",
+      "register": "spoken",
+      "example": "别跟他抬杠了，他就喜欢说反话。",
+      "exampleEn": "Stop arguing with him—he just loves playing devil's advocate.",
+      "meaningZh": "故意唱反调、争辩",
+      "usageNote": "Common and slightly negative but light; describes pointless arguing rather than real conflict.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-ge-ba-zhang-pai-bu-xiang",
+      "term": "一个巴掌拍不响",
+      "pinyin": "yí ge bā zhang pāi bu xiǎng",
+      "meaningEn": "it takes two to tango; one hand can't clap",
+      "register": "spoken",
+      "example": "你们俩吵架，一个巴掌拍不响，各让一步吧。",
+      "exampleEn": "You two fought, but it takes two to tango—meet each other halfway.",
+      "meaningZh": "冲突双方都有责任，不能只怪一方",
+      "usageNote": "A well-known proverb used to say both sides share blame in a conflict. Often sounds slightly diplomatic.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-ling-qing",
+      "term": "不领情",
+      "pinyin": "bù lǐng qíng",
+      "meaningEn": "to not appreciate someone's kindness; to reject a goodwill gesture",
+      "register": "spoken",
+      "example": "我好心帮她搬家，她还不领情，嫌我弄坏了箱子。",
+      "exampleEn": "I kindly helped her move, but she didn't appreciate it—complained I damaged a box.",
+      "meaningZh": "不接受别人的好意",
+      "usageNote": "Used when a kind gesture is refused. Slightly critical of the person refusing, but common and mild.",
+      "level": 6
+    },
+    {
+      "id": "expr:shang-he-qi",
+      "term": "伤和气",
+      "pinyin": "shāng hé qi",
+      "meaningEn": "to hurt the harmony between people; to sour a relationship",
+      "register": "spoken",
+      "example": "都是朋友，别为几百块钱伤了和气。",
+      "exampleEn": "We're all friends—don't let a few hundred bucks sour the relationship.",
+      "meaningZh": "破坏彼此的和气、关系",
+      "usageNote": "Often used with 别 or 怕, warning that an argument could damage a relationship. Neutral tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:jiao-jin",
+    "expr:shuo-feng-liang-hua",
+    "expr:xin-li-guo-bu-qu"
+  ],
+  "mission": {
+    "question": "你觉得孙大爷这个果篮是真心想和解，还是做人情做样子？换成你，会收这个果篮吗？",
+    "questionEn": "Do you think Grandpa Sun's fruit basket is a sincere attempt to make up, or just a show? If you were Liu Ayi, would you accept it?",
+    "mustUse": [
+      "expr:bu-ling-qing",
+      "expr:nao-bai"
+    ],
+    "starter": "要我说，这个果篮……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:32:04.913Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9038961038961039,
+    "challengeShare": 0.12886597938144329,
+    "coverageByLevel": {
+      "1": 0.6363636363636364,
+      "2": 0.7662337662337663,
+      "3": 0.8077922077922078,
+      "4": 0.8623376623376623,
+      "5": 0.8883116883116883,
+      "6": 0.9038961038961039,
+      "7": 0.9558441558441558
+    },
+    "aboveLevel": [
+      "哎",
+      "码",
+      "人情",
+      "不理",
+      "怪不得",
+      "够呛",
+      "不肯",
+      "反倒",
+      "好心",
+      "哼",
+      "懒得",
+      "当面",
+      "惦记",
+      "橘子",
+      "要不",
+      "探"
+    ],
+    "gradedAt": "2026-12-12T07:32:04.915Z"
+  }
+}

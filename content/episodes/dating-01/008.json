@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-008",
+  "seriesId": "dating-01",
+  "episode": 8,
+  "level": 6,
+  "title": "老周的喜帖",
+  "teaser": "前夫的喜帖寄到律所，小雅笑得比谁都平静——然后说要带个男朋友去。",
+  "teaserEn": "Her ex-husband's wedding invitation lands at her law firm. Xiaoya smiles—then announces she'll bring a 'boyfriend.'",
+  "previously": "上集苏苏发现王先生的\"海归\"人设穿帮，礼貌拒绝了他；Coco答应下周五来火锅店，还捎来一句话：老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "都别涮了都别涮了，我手里这个信封，你们猜是谁寄的？",
+      "en": "Stop eating for a second—guess who sent me this envelope?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "这么喜庆的红色，喜帖吧？谁的？",
+      "en": "Such a festive red envelope—a wedding invite? Whose?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "不是寄给我的，是寄到小雅律所前台的。落款：周先生。",
+      "en": "Not for me—it arrived at Xiaoya's firm's front desk. Signed: Mr. Zhou.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "老周？！她前夫那个老周？他要再婚了？",
+      "en": "Lao Zhou?! Her ex Lao Zhou? He's getting remarried?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "小点声，毛肚老了。喜帖今天才到，人早就放风放了一个月了。",
+      "en": "Keep it down, my tripe's overcooking. The invite only came today—he'd been spreading the word for a month already.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "等一下，放风？谁给他放的风？",
+      "en": "Wait—spreading the word? Who leaked it for him?",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "共同朋友呗。说穿了他就是想让消息先到我耳朵里，看我什么反应。",
+      "en": "Mutual friends, obviously. Basically he wanted the news to reach my ears first, to see how I'd react.",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "时间线我帮你捋一下啊：上个月他主动约你喝茶，说是想跟你透个底，聊聊近况。",
+      "en": "Let me lay out the timeline: last month he asked you out for tea, saying he wanted to level with you and catch up.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "对。那时候他婚期估计都订好了，敢情那次不是叙旧，是来探口风的。",
+      "en": "Right. His wedding date was probably already set then—turns out that wasn't a catch-up, it was recon.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "十有八九是。喜帖卡在婚礼前一个月寄到，分寸感满分，他就是不想显得太刻意。",
+      "en": "Nine times out of ten. The invite arriving exactly one month out—perfect calibration, he just didn't want to seem too deliberate.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "这也太有心机了吧！你们怎么这样，我听着都替小雅难受了。",
+      "en": "That's so calculating! Come on guys, even I feel bad for Xiaoya just hearing this.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "小雅，我刚才注意到一个细节——你夹毛肚的手，停了半秒。",
+      "en": "Xiaoya, I caught one detail—your chopsticks froze for half a second.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "那是毛肚滑了。我心里毫无波澜，谢谢关心。",
+      "en": "It slipped, that's all. My heart is perfectly calm, thanks for your concern.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "综合我三年观察数据，你这就是心里不是滋味。不是滋味就承认嘛。",
+      "en": "Based on three years of observational data: you feel bad about it. Just admit you feel bad.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……行吧，有一点点。但我不打算打掉牙往肚子里咽，也不打算哭。",
+      "en": "...Fine, a tiny bit. But I'm not going to swallow it all in silence, and I'm not going to cry either.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-diao-ya-wang-du-zi-li-yan"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我就说嘛！你让我去，我当场替你讨个说法！",
+      "en": "I knew it! Let me go—I'll confront him on the spot for you!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。你去了只会给人家添喜气，礼金还得你自己掏。",
+      "en": "Stop. You'd just add to their festive mood—and pay for the gift out of your own pocket.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "而且我猜他巴不得有人闹场。新娘子那边一笑，就显得她全赢了。",
+      "en": "And I bet he's hoping someone makes a scene. Then the bride just smiles and comes out looking like the total winner.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "对，他赌的是我不买账。我不去，剧本就按他写的演了。",
+      "en": "Exactly—he's betting I won't play along. If I don't go, his script plays out as written.",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那你的意思是……你要去？",
+      "en": "So what you're saying is... you're going?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "去。盛装出席，微笑，随礼，祝他幸福。气氛再尴尬我也稳住。",
+      "en": "Going. Dressed up, smiling, gift included, wishing him happiness—however awkward it gets, I'll hold steady.",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "什么'前妻耿耿于怀'的剧本，我当场撕了。他要是套近乎来敬酒，我照单全收。",
+      "en": "The whole 'bitter ex-wife can't let go' script—I'm tearing it up on the spot. If he comes over schmoozing with a toast, I'll play along graciously.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "这操作我给满分……等等，他毛肚——不是，我毛肚掉了！",
+      "en": "Ten out of ten move... wait—the tripe—no, MY tripe dropped!",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "对了，忘说一件事：我要带个男朋友去。",
+      "en": "Oh, one thing I forgot to mention: I'm bringing a boyfriend.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "acheng",
+      "text": "男朋友？！你什么时候有的男朋友？！",
+      "en": "A boyfriend?! Since when do you have a boyfriend?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "证据呢？姓名、职业、认识时间，一条一条说清楚。",
+      "en": "Where's the evidence? Name, job, how long you've known him—lay it out point by point.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你们再转移话题我也不会说的。到时候，你们就知道了。",
+      "en": "Change the subject all you want—I'm not telling. When the time comes, you'll find out.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "那我现在就给你打电话问，你接不接？",
+      "en": "Then I'm calling you right now to ask—will you pick up?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "行了行了，先吃先吃。你们觉得小雅这个\"男朋友\"是真的，还是雇来撑场面的？",
+      "en": "Okay okay, eat first. So do you all think Xiaoya's 'boyfriend' is real, or hired for the occasion?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fang-feng",
+      "term": "放风",
+      "pinyin": "fàng fēng",
+      "meaningEn": "to leak news on purpose; to spread word in advance to test reactions",
+      "register": "spoken",
+      "example": "公司还没正式宣布裁员，但已经有人在外面放风了。",
+      "exampleEn": "The company hasn't officially announced layoffs yet, but someone's already leaking word outside.",
+      "meaningZh": "故意放出消息，试探别人的反应",
+      "usageNote": "口语常用，多指有人故意把消息透出去，看别人什么反应，略带心机的意味，不粗俗。",
+      "level": 6
+    },
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu ge dǐ",
+      "meaningEn": "to reveal the real situation; to level with someone",
+      "register": "spoken",
+      "example": "我先跟你透个底，这次的预算其实已经砍了一半。",
+      "exampleEn": "Let me level with you first—the budget this time has actually been cut in half.",
+      "meaningZh": "把真实情况说出来，交个底",
+      "usageNote": "很常用的口语，表示把底细告诉对方，语气比较诚恳，可以用在朋友之间。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-chuan-le",
+      "term": "说穿了",
+      "pinyin": "shuō chuān le",
+      "meaningEn": "to put it bluntly; when you get right down to it",
+      "register": "spoken",
+      "example": "说穿了他就是不想掏钱，别的都是借口。",
+      "exampleEn": "Put bluntly, he just doesn't want to pay—everything else is an excuse.",
+      "meaningZh": "把事情的本质直接点破，说白了",
+      "usageNote": "口语中很自然，后面接对事情本质的判断，语气直接但不粗鲁。",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-bu-shi-zi-wei",
+      "term": "心里不是滋味",
+      "pinyin": "xīn li bú shì zī wèi",
+      "meaningEn": "to feel bad; to feel a pang of hurt or jealousy",
+      "register": "spoken",
+      "example": "看着同事升职，自己心里多少有点不是滋味。",
+      "exampleEn": "Watching a coworker get promoted, I couldn't help feeling a bit sour inside.",
+      "meaningZh": "心里难过、不舒服，常和嫉妒、失落有关",
+      "usageNote": "非常常用的口语表达，形容隐约的难受，不严重但真实，男女都用。",
+      "level": 5
+    },
+    {
+      "id": "expr:da-diao-ya-wang-du-zi-li-yan",
+      "term": "打掉牙往肚子里咽",
+      "pinyin": "dǎ diào yá wǎng dù zi lǐ yàn",
+      "meaningEn": "to swallow one's pain in silence; to suffer without complaint",
+      "register": "spoken",
+      "example": "他亏了那么多钱，也不跟家里说，打掉牙往肚子里咽。",
+      "exampleEn": "He lost so much money and never told his family—swallowing the pain in silence.",
+      "meaningZh": "受了委屈不说出来，自己默默扛着",
+      "usageNote": "俗语，画面感强，形容硬扛委屈，常用于劝别人别硬撑，不粗俗。",
+      "level": 6
+    },
+    {
+      "id": "expr:tao-jin-hu",
+      "term": "套近乎",
+      "pinyin": "tào jìn hū",
+      "meaningEn": "to curry favor; to act overly friendly to get something",
+      "register": "spoken",
+      "example": "他最近老给领导带咖啡，明摆着是在套近乎。",
+      "exampleEn": "He keeps bringing the boss coffee lately—he's obviously currying favor.",
+      "meaningZh": "故意装亲近，拉近关系以达到目的",
+      "usageNote": "常用口语，略带贬义，指那种目的性很强的假热情，但不算骂人。",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-mai-zhang",
+      "term": "不买账",
+      "pinyin": "bù mǎi zhàng",
+      "meaningEn": "to not buy it; to refuse to go along with someone's act",
+      "register": "spoken",
+      "example": "他怎么道歉她都不买账，这次是真的生气了。",
+      "exampleEn": "No matter how he apologizes, she's not buying it—she's genuinely angry this time.",
+      "meaningZh": "不接受、不配合对方那一套",
+      "usageNote": "很地道的口语，表示不吃对方那一套，语气可以随意也可以强硬。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:gan-qing",
+    "expr:shi-you-ba-jiu"
+  ],
+  "mission": {
+    "question": "小雅带\"男朋友\"去婚礼，你觉得是真的有了新恋情，还是雇人演一场体面？你自己遇到前任的喜帖，会去还是不去？",
+    "questionEn": "Do you think Xiaoya actually has a new boyfriend, or is she hiring an actor for a graceful exit? And would YOU attend your ex's wedding?",
+    "mustUse": [
+      "expr:xin-li-bu-shi-zi-wei",
+      "expr:shuo-chuan-le"
+    ],
+    "starter": "说穿了，我觉得小雅……",
+    "partnerRole": "susu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:07:14.330Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9043478260869565,
+    "challengeShare": 0.11739130434782609,
+    "coverageByLevel": {
+      "1": 0.6326086956521739,
+      "2": 0.7304347826086957,
+      "3": 0.7978260869565217,
+      "4": 0.8478260869565217,
+      "5": 0.8826086956521739,
+      "6": 0.9043478260869565,
+      "7": 0.9434782608695652
+    },
+    "aboveLevel": [
+      "涮",
+      "喜庆",
+      "前台",
+      "探",
+      "分寸",
+      "感",
+      "刻意",
+      "毫无",
+      "波澜",
+      "滋味",
+      "讨",
+      "巴不得",
+      "盛",
+      "尴尬",
+      "撕",
+      "敬酒",
+      "雇"
+    ],
+    "gradedAt": "2026-12-12T07:07:14.335Z"
+  }
+}

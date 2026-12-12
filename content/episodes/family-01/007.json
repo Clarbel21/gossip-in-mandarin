@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-007",
+  "seriesId": "family-01",
+  "episode": 7,
+  "level": 6,
+  "title": "新娘进门，人人打量",
+  "teaser": "小敏第一次登门吃饭，姥姥的脸色变了三回，她临走前问佳佳的那句话，才是重头戏。",
+  "teaserEn": "Xiaomin visits the family for the first time. Grandma's face changes three times — but the real bombshell is the question Xiaomin asks Jiajia on her way out.",
+  "previously": "三姨查出新娘小敏是二舅公司的会计，婚事是二舅介绍的，姥姥嘴上说不同意。散会后志强还私信佳佳借五万。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，明儿吃饭，咱俩先统一口径，别瞎问小敏，装自然点。",
+      "en": "Haohao, dinner tomorrow — let's get our story straight and stop randomly grilling Xiaomin. Just act natural.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，全家演戏比我国考面试还认真，我压力好大。",
+      "en": "Unbelievable. The whole family's acting is more serious than my civil service interview. I'm stressed.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你就少提游戏，昨晚打到两点，射击排位都开麦了，被我妈听见了。",
+      "en": "Just don't bring up gaming — you were ranking in a shooter till 2 a.m. with mic on, my mom heard you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "害，说到演戏，凭我经验，明天够呛能装到底，姥姥那眼神跟扫描一样。",
+      "en": "Honestly, based on experience, acting all the way through tomorrow is a long shot — Grandma's eyes are like a scanner.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你们讲，明天都机灵点，人家小敏第一次上门，谁也别冷场。",
+      "en": "Listen, everyone be smart tomorrow — it's Xiaomin's first visit, nobody let things get awkward.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈你在隔壁，我小声点——你不是说不喜欢她吗？",
+      "en": "Mom, you're next door, I'll keep it down — didn't you say you didn't like her?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "那是我的态度，饭桌上得有气氛，你们年轻人不懂。",
+      "en": "That's my personal stance. The table still needs a good vibe — you young people wouldn't get it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "后来小敏一进门就帮姥姥拎包，还聊养生，你注意到没有？",
+      "en": "Then when Xiaomin arrived, she grabbed Grandma's bag and started chatting about health stuff — did you notice?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？最绝的是姥姥手机卡死，她三分钟修好了。",
+      "en": "For real? The best part was Grandma's phone froze and she fixed it in three minutes.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我当场打圆场，说现在的年轻人不都懂这些嘛，老太太脸立马就缓过来了。",
+      "en": "I smoothed things over right there — said all young people know this stuff these days — and Grandma's face softened instantly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-yuan-chang"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "姥姥嘴上仍旧不同意，可给小敏夹了三回菜，心里早就松动了。",
+      "en": "Grandma still claimed she was against it, but she served Xiaomin food three times — deep down she'd already softened.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "她还说年轻时坐马车去赶集，跟小敏聊了半小时，俩人处得来。",
+      "en": "She even talked about riding a cart to market in her youth — chatted with Xiaomin half an hour, they really hit it off.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chu-de-lai"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "可我总觉得不对，她跟志强说话的样子，不像刚看对眼的，像认识多年的老熟人。",
+      "en": "But something felt off — the way she talks to Zhiqiang isn't like two people who just clicked, it's like old friends of many years.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:kan-dui-yan"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "然后呢？你接着猜，我最爱听你分析。",
+      "en": "And then? Keep going with your theories, I love your analysis.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就随口一问——她毕业照上写的是田径队的，跟志强同一届，哪个学校我还没查。",
+      "en": "Just asking casually — her graduation photo shows she was on the track team, same year as Zhiqiang. Which school, I haven't checked yet.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我偷听我妈打电话了，二舅那个项目赶上股市跳水，中期汇报都开不了。",
+      "en": "I overheard Mom on the phone — Second Uncle's project got hit by the stock market plunge, they can't even hold the mid-term review.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "那项目说是搞少儿编程，还扯什么办学，我越听越觉得悬。",
+      "en": "That project claims to be kids' coding classes, even mentions running a school — the more I hear, the fishier it sounds.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "可大舅妈当着全桌夸二舅项目稳当，还说要给志强买电车当彩礼。",
+      "en": "But Auntie praised the project as rock solid in front of everyone, even said they'd buy Zhiqiang an electric car as a wedding gift.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我当面就追问了，她支支吾吾差点下不来台，我说错了吗？",
+      "en": "I pressed her on the spot — she fumbled and nearly couldn't save face. Was I wrong to?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，她那话谁买账啊，就是姥姥发话了，让你别在饭桌上较劲。",
+      "en": "Auntie, who'd buy that line anyway? It's just that Grandma stepped in and told you not to fight at the dinner table.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "所以我才给你们俩打预防针——别看小敏今天靠谱，先别急着改口叫嫂子。",
+      "en": "That's why I'm giving you two a heads-up now — don't assume Xiaomin's reliable just because of today, and don't rush to call her sister-in-law.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yu-fang-zhen"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "话说满了将来没余地。在姥姥面前，这门亲事还得继续打掩护。",
+      "en": "Say too much now and there's no room left later. In front of Grandma, we still have to keep covering for the engagement.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "行吧，你打你的掩护，我考我的公，互不耽误。",
+      "en": "Fine, you keep your cover-ups, I'll keep studying — we don't get in each other's way.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "重点在后头呢——小敏临走单独拦住我，压低声音问：二舅的事，家里到底知道多少？",
+      "en": "But here's the real bombshell — as she was leaving, Xiaomin pulled me aside and whispered: how much does the family actually know about Second Uncle?",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "haohao",
+      "text": "不会吧？新娘子自己想交底？那志强借你五万的事她知道没？",
+      "en": "No way? The bride herself wants to come clean? Does she know about Zhiqiang asking you for fifty grand?",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就说嘛，这桌上演技最好的，不是咱们全家人。",
+      "en": "I knew it — the best actor at that table isn't anyone in our family.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你说，她是真心想交底，还是二舅派她来打探的？",
+      "en": "So tell me — does she genuinely want to come clean, or did Second Uncle send her to probe?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:kan-dui-yan",
+      "term": "看对眼",
+      "pinyin": "kàn duì yǎn",
+      "meaningEn": "to hit it off romantically at first sight; to click as a couple",
+      "register": "spoken",
+      "example": "他俩是相亲看对眼的，第二个月就领证了。",
+      "exampleEn": "They hit it off on a blind date and got their marriage certificate the very next month.",
+      "meaningZh": "互相看中了，一见就有好感",
+      "usageNote": "Very common when talking about how a couple got together, especially in family gossip. Neutral, friendly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:chu-de-lai",
+      "term": "处得来",
+      "pinyin": "chǔ de lái",
+      "meaningEn": "to get along well with someone",
+      "register": "spoken",
+      "example": "我跟我室友特别处得来，三年没红过脸。",
+      "exampleEn": "My roommate and I get along really well — three years without a single argument.",
+      "meaningZh": "相处得来，关系融洽",
+      "usageNote": "Everyday spoken Chinese for judging whether two people get along. Neutral and warm.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-yuan-chang",
+      "term": "打圆场",
+      "pinyin": "dǎ yuán chǎng",
+      "meaningEn": "to smooth things over; to break up an awkward moment",
+      "register": "spoken",
+      "example": "眼看俩人要吵起来，经理赶紧过来打圆场。",
+      "exampleEn": "Just as the two were about to argue, the manager rushed over to smooth things over.",
+      "meaningZh": "调解尴尬气氛，替人缓解局面",
+      "usageNote": "Used when someone eases a tense or awkward social situation. Positive, helpful connotation.",
+      "level": 6
+    },
+    {
+      "id": "expr:xia-bu-lai-tai",
+      "term": "下不来台",
+      "pinyin": "xià bu lái tái",
+      "meaningEn": "to be unable to save face; to be stuck in an embarrassing position",
+      "register": "spoken",
+      "example": "他吹牛说会做满汉全席，结果当众下不来台。",
+      "exampleEn": "He bragged he could cook a royal banquet, then got publicly humiliated when he couldn't deliver.",
+      "meaningZh": "处境尴尬，没法收场",
+      "usageNote": "Describes someone publicly embarrassed with no graceful way out. Sympathetic or teasing depending on tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:mai-zhang",
+      "term": "买账",
+      "pinyin": "mǎi zhàng",
+      "meaningEn": "to buy it; to accept someone's story or authority",
+      "register": "spoken",
+      "example": "老板又是画饼又是加薪，可员工根本不买账。",
+      "exampleEn": "The boss made big promises and offered raises, but the employees weren't buying it at all.",
+      "meaningZh": "接受、认可（某人的说法或做法）",
+      "usageNote": "Usually negative: 不买账 means refusing to accept someone's claims. Casual, slightly confrontational.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-di",
+      "term": "交底",
+      "pinyin": "jiāo dǐ",
+      "meaningEn": "to come clean; to reveal one's true cards or bottom line",
+      "register": "spoken",
+      "example": "谈判之前，他先跟我们交了底，说预算只有这么多。",
+      "exampleEn": "Before the negotiation, he came clean with us — the budget was only this much.",
+      "meaningZh": "把真实情况、底细说清楚",
+      "usageNote": "Used when someone finally tells the truth or lays out the real situation. Trust-related, serious but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yu-fang-zhen",
+      "term": "打预防针",
+      "pinyin": "dǎ yùfáng zhēn",
+      "meaningEn": "to give someone a heads-up in advance; to prepare them for bad news",
+      "register": "spoken",
+      "example": "我先给你打个预防针，这次的面试可能不太顺利。",
+      "exampleEn": "Let me give you a heads-up first — this interview might not go smoothly.",
+      "meaningZh": "事先提醒，让人有心理准备",
+      "usageNote": "Figurative, from getting a vaccine. Friendly, caring tone — often used by elders or careful planners.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tong-yi-kou-jing",
+    "expr:da-yan-hu",
+    "expr:gou-qiang"
+  ],
+  "mission": {
+    "question": "你觉得小敏问佳佳那句话是真心想交底，还是二舅派她来打探家里人知道多少？",
+    "questionEn": "Do you think Xiaomin was genuinely trying to come clean, or was she sent by Second Uncle to probe how much the family knows?",
+    "mustUse": [
+      "expr:jiao-di",
+      "expr:da-yu-fang-zhen"
+    ],
+    "starter": "我觉得她是来……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:15:40.601Z",
+  "focus": {
+    "words": [
+      "仍旧",
+      "射击",
+      "田径",
+      "跳水",
+      "少儿",
+      "中期",
+      "办学",
+      "电车",
+      "马车"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9006342494714588,
+    "challengeShare": 0.14135021097046413,
+    "coverageByLevel": {
+      "1": 0.6067653276955602,
+      "2": 0.7293868921775899,
+      "3": 0.7864693446088795,
+      "4": 0.8245243128964059,
+      "5": 0.8604651162790697,
+      "6": 0.9006342494714588,
+      "7": 0.9577167019027484
+    },
+    "aboveLevel": [
+      "瞎",
+      "演戏",
+      "眼神",
+      "扫描",
+      "机灵",
+      "拎",
+      "养生",
+      "缓",
+      "股市",
+      "扯",
+      "当着",
+      "夸",
+      "当面",
+      "追问",
+      "较劲",
+      "别看",
+      "谱",
+      "嫂子",
+      "余地",
+      "掩护",
+      "耽误",
+      "临",
+      "拦",
+      "演技",
+      "真心",
+      "探"
+    ],
+    "gradedAt": "2026-12-12T07:15:40.609Z"
+  }
+}

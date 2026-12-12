@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-007",
+  "seriesId": "dating-01",
+  "episode": 7,
+  "level": 6,
+  "title": "苏苏的心动",
+  "teaser": "苏苏相亲一整年，最想汇报八卦的对象，居然不是我妈？",
+  "teaserEn": "Susu realizes the person she most wants to share gossip with... isn't her mom?",
+  "previously": "上周苏苏发现王先生的\"海归\"是假的，决定礼貌拒绝；Coco答应下周五来火锅店见面，还带来一句话——老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说！Coco回我消息了！",
+      "en": "You guys! Coco finally replied to my message!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "回的什么？",
+      "en": "What did she say?",
+      "tone": "deadpan",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "acheng",
+      "text": "就一个字，\"见\"。这次真的不一样，她愿意见面了！",
+      "en": "Just one word: \"sure.\" This time it's really different — she's willing to meet!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。真人照片呢？视频呢？证据呢？",
+      "en": "Stop. Real photos? Video calls? Where's the evidence?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "一个字就让你激动成这样，你这心态去参加马拉松都能提前跑完全程。",
+      "en": "One word gets you this excited? You could finish a marathon before it even starts.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "唉……我妈又来了，这次一口气安排了三个。",
+      "en": "Sigh... my mom's at it again — three new blind dates in one go.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "三个？然后呢？都见了吗？",
+      "en": "Three? And then? Did you meet any of them?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "susu",
+      "text": "一个自称坐头等舱回国、带着五十人团队，照片一查，全是精修图。",
+      "en": "One claims he flew back first-class and runs a fifty-person team — his photos turned out to be all retouched.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "老套路。下一个呢？",
+      "en": "Same old tricks. Next one?",
+      "tone": "deadpan",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "susu",
+      "text": "还有一个在老家县城开连锁超市的，还有个自称搞金融的，业绩我没核实，别人给的评价倒是先存了一堆。",
+      "en": "One runs a supermarket chain back in his hometown, another claims he's \"in finance\" — I didn't check his numbers, but I've already saved up a pile of comments about him.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，这三位，你点开资料了吗？",
+      "en": "Just one question: did you even open their profiles?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "……没有。奇怪了，明明心里有数该问什么，就是一条都没点开。",
+      "en": "...No. Weird — I know exactly what to ask, but I didn't open a single one.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你表格呢？综合评分六分那一套，今天没打分？",
+      "en": "What about your spreadsheet? Your \"overall score: six\" routine — no scoring today?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "susu",
+      "text": "打了，打完我自己都笑了——这几天我满脑子想的是周日怎么帮你把关求婚计划。",
+      "en": "I did, and then I cracked up — all week my mind's been on helping you vet your proposal plan.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "那我问下一个问题。拒绝王先生那天，你第一通电话打给谁？",
+      "en": "Then next question. The day you turned down Mr. Wang — who did you call first?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我妈啊，我们还聊了外币理财，谈了半个多小时呢。",
+      "en": "My mom, obviously. We even talked forex products for over half an hour.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "时间线对不上。你和王先生吃饭是七点，你妈十点才下班。",
+      "en": "The timeline doesn't add up. You had dinner with him at seven; your mom doesn't get off until ten.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "呃，那可能是……",
+      "en": "Uh, then maybe it was...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "敢情你每次相亲回来，复盘对象都是我们俩啊！",
+      "en": "So that's it! Every time you come back from a date, the ones you debrief are the two of us!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "十条消息九条先发群里，十有八九，你喜欢的不是相亲对象，是这两个听众。",
+      "en": "Nine out of ten messages go to the group first. I'd say it's very likely the person you like isn't any of your dates — it's these two listeners.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你们别跟我较劲了行不行，我只是抹不开面子拒绝我妈的安排而已。",
+      "en": "Can you quit pushing me on this? I just can't bring myself to refuse my mom's arrangements.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi",
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "那心跳加速、想秒回消息的那位呢？综合评分不到六分的，你见一个躲一个，这数据怎么解释？",
+      "en": "Then what about the one who makes your heart race, the one you reply to instantly? The ones scoring under six, you dodge — how do you explain that data?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的，别跟自己的心较劲了！喜欢就挑明，憋着多累，跟憋气训练似的。",
+      "en": "Seriously, stop fighting your own heart! Just spell it out — holding it in is exhausting, like breath-hold training.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-ming",
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "行了行了，难得我说句人话：差不多得了，跟谁心动是你自己的事，我们只负责吃瓜和补台。",
+      "en": "Okay, okay — rare honesty from me: ease up. Who you fall for is your own business. We're just here for the gossip and backup.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cha-bu-duo-de-le"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "保不齐，你心里早有人选了。苏苏，你眼神别飘。",
+      "en": "For all we know, you already have someone picked out. Susu, your eyes just wandered.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "哪有！我这是在给毛肚算涮几秒……",
+      "en": "No way! I was just calculating how many seconds to dip the tripe...",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我早就看出来了，你喜欢的是——",
+      "en": "I've known all along. The person you like is—",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "acheng",
+      "text": "老板端着冰盘过来了，白雾糊了一桌子，三双筷子全停在半空。",
+      "en": "The boss arrives with the ice platter — the mist clouds the whole table, and three pairs of chopsticks freeze midair.",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "毛肚可以先吃，答案逃不掉。你说，她心里那个人到底是谁？",
+      "en": "The tripe can wait, but the answer can't escape. So — who do you think she actually likes?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xin-li-you-shu",
+      "term": "心里有数",
+      "pinyin": "xīn lǐ yǒu shù",
+      "meaningEn": "to know what's what; to have a clear idea in one's mind",
+      "register": "spoken",
+      "example": "老板嘴上不说，其实对谁干活最卖力心里有数。",
+      "exampleEn": "The boss never says it, but he knows exactly who works the hardest.",
+      "meaningZh": "心里清楚、有底",
+      "usageNote": "Casual, positive-neutral; used when someone has a plan or understanding they haven't said out loud.",
+      "level": 6
+    },
+    {
+      "id": "expr:mo-bu-kai-mian-zi",
+      "term": "抹不开面子",
+      "pinyin": "mǒ bu kāi miàn zi",
+      "meaningEn": "to be unable to refuse someone for the sake of face / awkwardness",
+      "register": "spoken",
+      "example": "他其实不想借车，就是抹不开面子才答应的。",
+      "exampleEn": "He didn't really want to lend his car — he only agreed because he couldn't say no.",
+      "meaningZh": "碍于情面，不好意思拒绝",
+      "usageNote": "Very common in daily talk; implies reluctance to say no to avoid awkwardness. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ming",
+      "term": "挑明",
+      "pinyin": "tiǎo míng",
+      "meaningEn": "to lay things out clearly; to spell it out (often feelings or a conflict)",
+      "register": "spoken",
+      "example": "既然两人都想在一起了，不如早点挑明。",
+      "exampleEn": "Since they both want to be together, they might as well just spell it out.",
+      "meaningZh": "把话说明白，尤其是感情或矛盾",
+      "usageNote": "Used for confessing feelings or addressing an awkward issue head-on; direct but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:gan-qing",
+      "term": "敢情",
+      "pinyin": "gǎn qíng",
+      "meaningEn": "so it turns out; oh, so that's it (a realization)",
+      "register": "spoken",
+      "example": "敢情你早就买好票了，就等我们上钩？",
+      "exampleEn": "Oh, so you'd already bought the tickets and were just waiting for us to bite?",
+      "meaningZh": "原来如此，恍然大悟时用",
+      "usageNote": "Northern colloquial; expresses sudden realization, sometimes with a teasing or sarcastic edge.",
+      "level": 7
+    },
+    {
+      "id": "expr:shi-you-ba-jiu",
+      "term": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "meaningEn": "nine times out of ten; most likely",
+      "register": "spoken",
+      "example": "他这个点还没回，十有八九是又睡着了。",
+      "exampleEn": "He hasn't replied at this hour — nine times out of ten he fell asleep again.",
+      "meaningZh": "非常有可能，八九不离十",
+      "usageNote": "Common for making confident guesses; light, everyday tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bao-bu-qi",
+      "term": "保不齐",
+      "pinyin": "bǎo bu qí",
+      "meaningEn": "you never know; quite possibly",
+      "register": "spoken",
+      "example": "他嘴上说不想去，保不齐心里早想好了。",
+      "exampleEn": "He says he doesn't want to go, but who knows — he may have already made up his mind.",
+      "meaningZh": "说不定，有可能",
+      "usageNote": "Colloquial and casual, often teasing or speculating; not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-jin",
+      "term": "较劲",
+      "pinyin": "jiào jìn",
+      "meaningEn": "to keep pushing back / to keep struggling against (a person or oneself)",
+      "register": "spoken",
+      "example": "都过去两年了，别再跟那件事较劲了。",
+      "exampleEn": "It's been two years — stop wrestling with that thing already.",
+      "meaningZh": "不停地对着干，或跟自己过不去",
+      "usageNote": "Everyday word for stubborn contention, including with oneself; mild, often used in advice.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:cha-bu-duo-de-le"
+  ],
+  "mission": {
+    "question": "你觉得苏苏心里那个人到底是谁？要不要帮她挑明？要是你，是继续抹不开面子拖着，还是直接摊牌？",
+    "questionEn": "Who do you think Susu actually likes? Should she spell it out — or keep hiding behind her excuses?",
+    "mustUse": [
+      "expr:tiao-ming",
+      "expr:mo-bu-kai-mian-zi"
+    ],
+    "starter": "要我说，苏苏就是抹不开面子，其实她……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:06:16.509Z",
+  "focus": {
+    "words": [
+      "外币"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9457700650759219,
+    "challengeShare": 0.08026030368763558,
+    "coverageByLevel": {
+      "1": 0.6550976138828634,
+      "2": 0.7722342733188721,
+      "3": 0.8568329718004338,
+      "4": 0.8915401301518439,
+      "5": 0.9262472885032538,
+      "6": 0.9457700650759219,
+      "7": 0.9848156182212582
+    },
+    "aboveLevel": [
+      "唉",
+      "自称",
+      "舱",
+      "连锁",
+      "业绩",
+      "核实",
+      "把关",
+      "求婚",
+      "而已",
+      "憋",
+      "人选",
+      "眼神",
+      "飘",
+      "涮",
+      "雾",
+      "糊"
+    ],
+    "gradedAt": "2026-12-12T07:06:16.517Z"
+  }
+}

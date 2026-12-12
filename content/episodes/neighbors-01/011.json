@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-011",
+  "seriesId": "neighbors-01",
+  "episode": 11,
+  "level": 6,
+  "title": "拆迁的风声",
+  "teaser": "拆迁消息一夜之间传遍6号楼，有人做梦都想笑，有人半夜睡不着，刘阿姨连夜开会，结果赵经理一句话把所有人干沉默了。",
+  "teaserEn": "Word of demolition spreads through Building 6 overnight—some dream of payouts, some lose sleep, Liu Ayi calls an emergency meeting, and then Manager Zhao drops one sentence that silences everyone.",
+  "previously": "年夜饭上，老陈一句拆迁的风声，把全楼人都惊着了：刘阿姨三十年老楼要拆，小唐房租刚交一年，还惦记着502那窝猫往哪儿搬。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，你这门口队伍怎么排到马路牙子上了？我就下来取个快递啊。",
+      "en": "Mr. Chen, why is the line stretching all the way to the curb? I just came down to grab a package.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……你来得不巧。今天这阵仗，跟双十一天一模样。",
+      "en": "Hmm... you picked a bad time. Today's turnout looks just like Singles' Day.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "都是咱楼的？怎么还有5号楼的人？",
+      "en": "Are they all from our building? Why are there people from Building 5 too?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "消息一晚上就传开了，5号楼的都来打听他们那儿拆不拆。",
+      "en": "The news spread overnight—even Building 5 came asking whether they're getting demolished.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-kai-le"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？那源头到底是谁啊？",
+      "en": "Seriously? So who actually started it?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "我就是听倒垃圾的师傅听到风声，说这一片将要重新规划。我可什么都没说啊。",
+      "en": "I only heard it secondhand from the garbage collector—that this whole area might be rezoned. And I never said a word.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ting-dao-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "结果传到群里就变得有鼻子有眼了，连一平米补多少都编出来了。",
+      "en": "But by the time it hit the group chat, it sounded completely real—they even made up the compensation rate per square meter.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "所以源头就一句模糊不清的话啊？",
+      "en": "So the source was just one vague sentence?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "这就跟快递一样，包裹还没到呢，取件码先满天飞了。我可什么都没说啊。",
+      "en": "It's just like packages—the box hasn't even arrived yet, but pickup codes are flying everywhere. And I never said a word.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "谁在业主群里放的风？站出来！我教了三十年书，都没这么大火气过！",
+      "en": "Who leaked this in the owners' group? Step forward! I taught school for thirty years and I've never been this worked up!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，肯定是孙大爷放的，想搅局抢业委会的功劳！这像话吗？",
+      "en": "Let's be reasonable here—it's got to be Mr. Sun stirring things up to grab credit for the owners' committee! Is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "敢情这楼里消息比快递跑得还快……我就不该问。",
+      "en": "So news travels faster than packages in this building... I shouldn't have asked.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "光站在这儿猜没用！今晚七点，活动室，紧急开会！",
+      "en": "Guessing out here won't help! Seven tonight, activity room, emergency meeting!",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "咱们得统一口径去跟物业谈补偿。小唐啊，你来做会议记录。",
+      "en": "We need to get our story straight before negotiating compensation with the property office. Xiao Tang, you'll take the minutes.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我做记录？我连业主群里都不敢发言啊。",
+      "en": "Me, take minutes? I don't even dare speak up in the owners' group chat.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "说实话我心里没底。我一个租客，谈补偿能有我什么事儿。",
+      "en": "Honestly, I'm not confident at all. I'm just a tenant—what does compensation have to do with me?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-mei-di"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "晚上那会，吵成一锅粥！老王家做梦都在算补偿款，笑出声了。",
+      "en": "The meeting was pure chaos! Old Wang's family was counting compensation money in their dreams—laughing out loud.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "结果孙大爷也来了，说我忽悠居民、给自己卖人情！我当场就炸了。",
+      "en": "Then Mr. Sun showed up too, saying I was conning residents to win favors for myself! I blew up on the spot.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "俩人吵成那样，不知道的还以为是亲兄弟在争家产。",
+      "en": "They fought so hard that anyone watching would think they were brothers fighting over an inheritance.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "后来大伙儿把陈叔逼得没办法，非让他交底。",
+      "en": "Eventually everyone cornered Mr. Chen and demanded he lay his cards on the table.",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这事儿八字没一撇，走一步看一步吧。说完我就低头扫码去了。",
+      "en": "Hmm... this thing isn't even close to settled—we'll just take it one step at a time. And with that, I lowered my head and went back to scanning packages.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "吵到一半，赵经理突然出现，官腔一套一套的，说有重要通知。",
+      "en": "Mid-argument, Manager Zhao suddenly appeared, rattling off his official jargon about an important announcement.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他说名单已经白纸黑字写成正式文件了，上面清清楚楚——6号楼，不在拆迁范围。",
+      "en": "He said the list had been put in writing as an official document, crystal clear—Building 6 is not in the demolition zone.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "全场死一般安静。刚才还愤怒拍桌子的，全蔫了。",
+      "en": "Dead silence. The same people who'd been slamming tables in fury all deflated.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这就跟快递一样，等了半年的大件，人家告诉你压根没发货。奇妙吧？",
+      "en": "Hmm... it's just like waiting half a year for a big parcel, then being told it never shipped. Strange, right?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "又宽敞又亮堂的新客厅没影儿了……不行，明天我亲自去物业问！小唐啊，你陪我。",
+      "en": "So much for my nice, spacious new living room... Fine, tomorrow I'm going to the property office myself! Xiao Tang, you're coming with me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。哎，你们说，这名单到底是真是假啊？",
+      "en": "...Fine. So, tell me—do you think that list is real or fake?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ting-dao-feng-sheng",
+      "term": "听到风声",
+      "pinyin": "tīng dào fēng shēng",
+      "meaningEn": "to catch wind of something; to hear rumors",
+      "register": "spoken",
+      "example": "公司要裁员的事，我上周就听到风声了。",
+      "exampleEn": "I'd already caught wind of the company layoffs last week.",
+      "meaningZh": "听到一些没有证实的消息、传闻",
+      "usageNote": "Very common in everyday gossip. Implies the info is unofficial and not yet confirmed—mild, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:you-bi-zi-you-yan",
+      "term": "有鼻子有眼",
+      "pinyin": "yǒu bí zi yǒu yǎn",
+      "meaningEn": "described in vivid, convincing detail (often a rumor)",
+      "register": "spoken",
+      "example": "他说得有鼻子有眼，我差点就信了。",
+      "exampleEn": "He told it in such convincing detail that I almost believed him.",
+      "meaningZh": "形容把传闻讲得活灵活现、好像真的一样",
+      "usageNote": "Used to comment that a story sounds suspiciously detailed. Often implies the details were embellished. Neutral, slightly skeptical tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-kai-le",
+      "term": "传开了",
+      "pinyin": "chuán kāi le",
+      "meaningEn": "the news has spread (around)",
+      "register": "spoken",
+      "example": "他俩分手的事，两天就在公司传开了。",
+      "exampleEn": "News of their breakup spread through the office in two days.",
+      "meaningZh": "消息扩散开了，很多人都知道了",
+      "usageNote": "Neutral and extremely common for gossip or news getting around. Often paired with 一晚上、很快.",
+      "level": 5
+    },
+    {
+      "id": "expr:tong-yi-kou-jing",
+      "term": "统一口径",
+      "pinyin": "tǒng yī kǒu jìng",
+      "meaningEn": "to get everyone's story straight; to present a united front",
+      "register": "neutral",
+      "example": "面试之前，我们先统一口径，别说的不一样。",
+      "exampleEn": "Before the interview, let's get our story straight so we don't say different things.",
+      "meaningZh": "让大家说法一致，对外不说两样话",
+      "usageNote": "Used for organizations or groups coordinating their message. Can sound slightly scheming in casual gossip—like agreeing on a script.",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-you",
+      "term": "忽悠",
+      "pinyin": "hū you",
+      "meaningEn": "to bamboozle; to hoodwink; to talk someone into something",
+      "register": "slang",
+      "example": "那销售把这款保险忽悠得跟捡钱似的。",
+      "exampleEn": "The salesman made that insurance policy sound like free money.",
+      "meaningZh": "用话术蒙人、骗人，让人信以为真",
+      "usageNote": "Popular colloquial word, playful but pointed. Accusing someone of 忽悠 is a mild insult—use among friends or about salesmen, not to a superior.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-yi-bu-kan-yi-bu",
+      "term": "走一步看一步",
+      "pinyin": "zǒu yī bù kàn yī bù",
+      "meaningEn": "to take things one step at a time",
+      "register": "spoken",
+      "example": "工作先接着干，考研的事走一步看一步。",
+      "exampleEn": "I'll keep working for now and figure out grad school as I go.",
+      "meaningZh": "不着急做长远打算，边走边看情况再说",
+      "usageNote": "Very common when the future is uncertain. Neutral, calm tone—signals flexibility rather than laziness.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-mei-di",
+      "term": "心里没底",
+      "pinyin": "xīn lǐ méi dǐ",
+      "meaningEn": "to feel unsure; to have no confidence about how things will go",
+      "register": "spoken",
+      "example": "第一次独自面试，我心里一点底都没有。",
+      "exampleEn": "It was my first interview alone—I had zero confidence.",
+      "meaningZh": "心里不踏实，对结果没有把握",
+      "usageNote": "Everyday expression for anxiety about an outcome. Opposite is 心里有底. Neutral and very natural.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:jiao-di",
+    "expr:gan-qing"
+  ],
+  "mission": {
+    "question": "赵经理说6号楼不在拆迁名单上——你信吗？还是觉得这只是统一口径忽悠大家？要是你家真要拆了，你是盼着拿钱走人，还是想办法留住老邻居？",
+    "questionEn": "Manager Zhao says Building 6 isn't on the demolition list—do you believe him, or is this just a party line to fob everyone off? If your building were really being demolished, would you take the money and run, or fight to keep the old neighbors together?",
+    "mustUse": [
+      "expr:tong-yi-kou-jing",
+      "expr:hu-you"
+    ],
+    "starter": "我觉得赵经理这就是在……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:34:34.704Z",
+  "focus": {
+    "words": [
+      "将要",
+      "愤怒",
+      "奇妙"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9239130434782609,
+    "challengeShare": 0.1019522776572668,
+    "coverageByLevel": {
+      "1": 0.5413043478260869,
+      "2": 0.7065217391304348,
+      "3": 0.8021739130434783,
+      "4": 0.8543478260869565,
+      "5": 0.9021739130434783,
+      "6": 0.9239130434782609,
+      "7": 0.967391304347826
+    },
+    "aboveLevel": [
+      "源头",
+      "码",
+      "业",
+      "主",
+      "搅",
+      "功劳",
+      "一锅粥",
+      "人情",
+      "不知",
+      "产",
+      "撇",
+      "腔",
+      "宽敞",
+      "堂",
+      "哎"
+    ],
+    "gradedAt": "2026-12-12T07:34:34.713Z"
+  }
+}

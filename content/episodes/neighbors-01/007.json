@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-007",
+  "seriesId": "neighbors-01",
+  "episode": 7,
+  "level": 6,
+  "title": "告示被谁撕了",
+  "teaser": "消防通道停了辆电动车，刘阿姨贴告示、第二天告示被撕，老陈一调监控，脸色全变了。",
+  "teaserEn": "Someone keeps parking an e-bike in the fire escape. Aunt Liu posts a notice — it gets torn down by morning. Old Chen checks the footage and his face changes.",
+  "previously": "502原来是兽医研究生，收养了一窝小猫；可孙大爷暗示刘阿姨和物业串通，两人明里暗里较上了劲，小唐那票还悬着。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "老陈叔，取个颜料……哎，门口消防通道那电动车谁家的？还插着电呢。",
+      "en": "Uncle Chen, picking up my paints... hey, whose e-bike is that in the fire escape? It's plugged in.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……你别看车，你看线。充电的人想不引人注意，可电瓶不会撒谎。",
+      "en": "Hmm... don't look at the bike, look at the cord. Whoever's charging wants to keep a low profile, but the battery doesn't lie.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？那人一直没露面？",
+      "en": "Seriously? That person never showed up?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "晚上十点准时到，早上七点准时走。这就跟快递一样，面单上信息全有，就是不给你签收。",
+      "en": "It shows up at ten sharp every night, leaves at seven sharp. It's just like a package—full info on the label, but it never lets you sign for it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "消防通道堵车，这像话吗？我跟你讲道理啊，三年前三号楼着火，前年车库进水，去年电梯困人，哪次不是通道被堵？",
+      "en": "A vehicle blocking the fire escape—is that acceptable? Let me reason with you: the fire in Building 3, the flooded garage, people trapped in the elevator—every time, a blocked passage.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我今晚就贴一张告示在通道口，谁敢撕，就是跟全楼作对！",
+      "en": "Tonight I'm putting a notice right at the passage entrance. Whoever dares tear it down is going against the whole building!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……阿姨，就为辆电动车，会不会有点挑刺了？",
+      "en": "...Auntie, just over one e-bike—isn't that a bit nitpicky?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，这不是挑刺，是人命关天！年轻人体会不到。",
+      "en": "Xiao Tang, this isn't nitpicking—it's a matter of life and death! You young people don't get it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "第二天早上……我就不该问。告示没了，还被揉成一团扔回阿姨家门口。",
+      "en": "Next morning... I shouldn't have asked. The notice was gone—crumpled into a ball and thrown back at Auntie's door.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "存心的！绝对是给我下绊子！我在群里连发了十几条语音，一个回的都没有，全当耳边风！",
+      "en": "Deliberate! Someone's definitely tripping me up! I posted a dozen voice messages in the group—not one reply. All treated like wind past their ears!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:er-bian-feng",
+        "expr:xia-ban-zi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "当着半个小区的面被人这么回敬，阿姨这下可真是下不来台了。",
+      "en": "Getting this kind of payback in front of half the neighborhood—Auntie really can't save face now.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……保不齐人家压根没看见告示，先别急着定罪。",
+      "en": "Hmm... maybe they never even saw the notice. Don't rush to convict.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我看孙大爷倒是巴不得，正好借这事给阿姨泼脏水，说她仗着群主欺负人。",
+      "en": "I think Grandpa Sun is thrilled—he can sling mud at Auntie over this, say she throws her group-owner weight around.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:po-zang-shui"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他敢！我这就给物业打电话，让赵经理给个说法！",
+      "en": "Let him try! I'm calling property management right now—Manager Zhao owes us an answer!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他说什么？'消防检查历来走过场，请广大业主互相体谅'——体谅？他体谅过谁？",
+      "en": "And what did he say? 'Fire inspections have always been a formality; kindly residents should be mutually considerate'—considerate? When did he ever consider anyone?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "赵经理这官腔打得，比我搁驿站门口听老陈叔打比方还圆滑。",
+      "en": "Manager Zhao's bureaucrat-speak is smoother than even Uncle Chen's analogies.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……物业那话就是和稀泥，谁也不得罪，谁的事也不办。",
+      "en": "Hmm... property management is just smoothing things over—offending no one, solving nothing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "可邻居们也随大溜，群里没人敢吱声，就怕站错队。",
+      "en": "But the neighbors just follow the crowd—nobody in the group dares speak up, afraid of picking the wrong side.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:sui-da-liu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，差不多得了，为辆车把街坊四邻全得罪了，不值当……",
+      "en": "Auntie, let it go already—offending the whole neighborhood over a bike isn't worth it...",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cha-bu-duo-de-le"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "差不多得了？消防通道是人命关天的事，能差不多吗？老陈，调监控！驿站门口那个！",
+      "en": "Let it go? The fire escape is a matter of life and death—how can we 'let it go'? Old Chen, pull up the footage! The one at your door!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:cha-bu-duo-de-le"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊……这车的事我可一个字都没提。",
+      "en": "I didn't say anything... not one word about that bike from me.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "行了行了，就调昨晚十一点到今早七点的，快！",
+      "en": "Enough, enough—just pull last night eleven p.m. to seven a.m., quick!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……行，就当帮我练练手，我这摄像头好久没派上用场了。",
+      "en": "Hmm... fine, good practice—my camera hasn't been put to use in ages.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎哟……",
+      "en": "Oh no...",
+      "tone": "surprised",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "怎么了？看见谁了？老陈叔，你手都停了！",
+      "en": "What? Who is it? Uncle Chen, your hand's frozen mid-scan!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "这人我熟得很，天天从我门口过……可他还在屋里没出来呢。",
+      "en": "I know this person very well—they walk past my door every day... and they're still inside, haven't come out.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "这事儿，比物业费还难办。",
+      "en": "This one's harder to handle than unpaid property fees.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧……那你到底说不说？我可先声明，我就不该问。",
+      "en": "No way... so are you going to say it or not? For the record, I shouldn't have asked.",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tiao-ci",
+      "term": "挑刺",
+      "pinyin": "tiāo cì",
+      "meaningEn": "to nitpick; to deliberately find fault",
+      "register": "spoken",
+      "example": "他天天对我的报告挑刺，连标点都不放过。",
+      "exampleEn": "He nitpicks my reports every day—he won't even let a comma slide.",
+      "meaningZh": "故意找毛病、找茬",
+      "usageNote": "Very common in daily speech; mildly critical but not rude. Often used about someone who complains over small things.",
+      "level": 6
+    },
+    {
+      "id": "expr:sui-da-liu",
+      "term": "随大溜",
+      "pinyin": "suí dà liū",
+      "meaningEn": "to follow the crowd; to go along with the majority",
+      "register": "spoken",
+      "example": "大家买什么我也买什么，纯粹是随大溜。",
+      "exampleEn": "I buy whatever everyone else buys—I'm just following the crowd.",
+      "meaningZh": "跟着大多数人走，没有自己的主见",
+      "usageNote": "Neutral to slightly critical. Used when someone has no opinion of their own and just follows others.",
+      "level": 6
+    },
+    {
+      "id": "expr:cha-bu-duo-de-le",
+      "term": "差不多得了",
+      "pinyin": "chàbuduō dé le",
+      "meaningEn": "that's enough already; don't overdo it",
+      "register": "spoken",
+      "example": "你吐槽他半小时了，差不多得了。",
+      "exampleEn": "You've been roasting him for half an hour—that's enough already.",
+      "meaningZh": "劝人别太过分、适可而止",
+      "usageNote": "Very colloquial. Can be a friendly nudge or a warning depending on tone; slightly dismissive.",
+      "level": 5
+    },
+    {
+      "id": "expr:xia-bu-lai-tai",
+      "term": "下不来台",
+      "pinyin": "xià bu lái tái",
+      "meaningEn": "to be unable to save face; stuck in an awkward position",
+      "register": "spoken",
+      "example": "他被当众指出念错了老板的名字，一下下不来台。",
+      "exampleEn": "When his mispronouncing the boss's name was pointed out publicly, he was left completely unable to save face.",
+      "meaningZh": "处境尴尬，没法收场",
+      "usageNote": "Describes someone publicly embarrassed with no graceful way out. Neutral, often used for others.",
+      "level": 6
+    },
+    {
+      "id": "expr:bao-bu-qi",
+      "term": "保不齐",
+      "pinyin": "bǎobuqí",
+      "meaningEn": "you never know; it's quite possible",
+      "register": "spoken",
+      "example": "保不齐他临时加班，才没来聚会。",
+      "exampleEn": "He might've had to work overtime—maybe that's why he missed the party.",
+      "meaningZh": "说不定、有可能",
+      "usageNote": "Common northern colloquialism, casual and neutral. Introduces a possibility you're not sure about.",
+      "level": 6
+    },
+    {
+      "id": "expr:er-bian-feng",
+      "term": "耳边风",
+      "pinyin": "ěrbiān fēng",
+      "meaningEn": "words that go in one ear and out the other; unheeded advice",
+      "register": "spoken",
+      "example": "医生的嘱咐他全当耳边风，照样熬夜。",
+      "exampleEn": "He treats the doctor's advice like wind past his ears and stays up late anyway.",
+      "meaningZh": "不把别人的话当回事",
+      "usageNote": "Usually with 当/当作. Mildly reproachful; used about ignored advice or warnings.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:xia-ban-zi",
+    "expr:po-zang-shui"
+  ],
+  "mission": {
+    "question": "监控里撕告示的人马上要被公开了，你觉得老陈该直接说出来，还是保不齐先瞒着、私下透个底？要是你，站哪边？",
+    "questionEn": "The camera footage is about to expose who tore the notice. Should Old Chen reveal it publicly, or quietly give the person a private heads-up first? Which side are you on?",
+    "mustUse": [
+      "expr:bao-bu-qi",
+      "expr:cha-bu-duo-de-le"
+    ],
+    "starter": "我觉得老陈应该……保不齐……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:29:31.185Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9045643153526971,
+    "challengeShare": 0.12603305785123967,
+    "coverageByLevel": {
+      "1": 0.5933609958506224,
+      "2": 0.7053941908713693,
+      "3": 0.7655601659751037,
+      "4": 0.8236514522821576,
+      "5": 0.8796680497925311,
+      "6": 0.9045643153526971,
+      "7": 0.9688796680497925
+    },
+    "aboveLevel": [
+      "哎",
+      "别看",
+      "撒谎",
+      "露面",
+      "告示",
+      "撕",
+      "作对",
+      "人体",
+      "揉",
+      "存心",
+      "当着",
+      "小区",
+      "敬",
+      "巴不得",
+      "主",
+      "历来",
+      "走过场",
+      "业",
+      "体谅",
+      "腔",
+      "搁",
+      "稀",
+      "得罪",
+      "监控"
+    ],
+    "gradedAt": "2026-12-12T07:29:31.193Z"
+  }
+}

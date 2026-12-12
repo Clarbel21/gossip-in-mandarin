@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-014",
+  "seriesId": "neighbors-01",
+  "episode": 14,
+  "level": 6,
+  "title": "二十年的旧窗户",
+  "teaser": "王奶奶家那扇碎了二十年的窗户，终于有人要赔不是了——可这人是谁，全楼都没想到。",
+  "teaserEn": "Granny Wang's window has been broken for twenty years, and now someone is finally stepping up to apologize — but who it is shocks everyone.",
+  "previously": "小唐发现卡住的文件竟是《6号楼加装电梯方案》，王奶奶那扇碎窗户的事也浮出水面，老陈却欲言又止。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，取件。顺便问一句，业主群今天怎么炸了？都围着王奶奶那窗户吵。",
+      "en": "Chen Shu, package pickup. Quick question—why has the owners' group chat exploded today? Everyone's arguing about Granny Wang's window.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……那扇窗啊，比你取的这箱东西年头都长。慢慢问，先扫码。",
+      "en": "Mm... that window's older than this box you're picking up. Take it slow, let me scan first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨在群里刨根问底，问施工队、问物业，连502都没放过。",
+      "en": "Liu Ayi's grilling everyone in the group—the construction crew, the property company, even 502 wasn't spared.",
+      "tone": "confiding",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "她那个劲头，跟催件似的。可有些人就爱添油加醋，传着传着，窗户砸成地震了。",
+      "en": "She's got the energy of someone chasing a lost package. But some people love to embellish—by the end it sounds like an earthquake hit the window.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "合着真相还得从群聊里挖？我就不该问。到底怎么回事啊？",
+      "en": "So the truth has to be dug out of a group chat? I never should have asked. So what actually happened?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……二十年前这楼刚盖好，502那家装空调，施工的把楼下王奶奶的窗户给砸了。",
+      "en": "Mm... twenty years ago, right after this building was finished, 502 had an AC installed and the workers smashed Granny Wang's window downstairs.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "愣是没人赔不是。王奶奶信佛教，嘴上不提，心里过不去了一辈子。",
+      "en": "And no one ever apologized. Granny Wang is a Buddhist—she never brought it up, but it weighed on her her whole life.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:pei-bu-shi",
+        "expr:xin-li-guo-bu-qu"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "她老家那个村庄讲究，破了不补的窗，福气全漏光。",
+      "en": "In the village she's from, they say an unrepaired window lets all your good fortune leak out.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "所以一直拿纸板糊着？我路过那么多次，还当是遭了什么自然灾害呢。",
+      "en": "So that's why it's been patched with cardboard? I've walked past so many times, I figured it was some natural disaster.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊！来得正好！孙大爷竟在群里替物业说话，说什么早赔过钱了，说得轻巧！",
+      "en": "Xiao Tang! Perfect timing! Grandpa Sun is actually defending the property company in the group—saying they already paid. Easy for him to say!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……那笔钱是当年施工队出的，跟道歉是两码事。这明摆着有人找茬。",
+      "en": "Mm... that money came from the construction crew back then—it's got nothing to do with an apology. Someone's clearly picking a fight.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "找茬？好啊，我就陪他找到底！该背锅的，必须站出来道歉，你说是不是？",
+      "en": "Picking a fight? Fine, I'll see it through with him! Whoever's responsible must step up and apologize—am I right or what?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-guo",
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨您先消消气……我这可不是翻旧账啊，昨晚把老账本翻出来一看，真相全在这儿了。",
+      "en": "Ayi, take a breath first... I'm not trying to dig up old grudges here—I went through the old account books last night, and the whole truth is right here.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "搞了半天，那笔维修费是602垫付的。真砸窗的人压根没露面，只出钱消灾。",
+      "en": "After all that digging, turns out 602 covered the repair cost. The person who actually smashed it never showed their face—just paid to make it go away.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我就说嘛！砸了窗连面都不敢见？这事没完！",
+      "en": "I knew it! Smashed a window and didn't even dare show up? This isn't over!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "孙大爷当过海军，九十年代还去过海湾，最爱摆资历，你别跟他硬碰。",
+      "en": "Grandpa Sun served in the navy, was in the Gulf in the nineties—loves flaunting his record. Don't go head-to-head with him.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "不硬碰，难道让他骑到头上？明天我就照账本上这个老电话打过去！",
+      "en": "If I don't, should I just let him walk all over me? Tomorrow I'm calling this old number from the account book!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我来打可以……不过陈叔说得对，话别说太满，万一人家早不在了呢。",
+      "en": "I can make the call... but Chen Shu's right, don't promise too much—what if they're long gone?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……我什么都没说，就提一句：当年敢爬六楼外墙干活的，全楼就一个人。",
+      "en": "Mm... I didn't say anything—just one thing: back then, only one person in this whole building dared to climb the sixth-floor outer wall.",
+      "tone": "hook",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "liuayi",
+      "text": "照片呢？施工队有合影……哎？这爬窗台的年轻人，怎么这么眼熟……",
+      "en": "Where's the photo? The crew had a group picture... huh? This young guy climbing onto the windowsill—why does he look so familiar...",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的……阿姨，这是……叔叔年轻的时候吧？",
+      "en": "No way... Ayi, that's... your husband when he was young, isn't it?",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "liuayi",
+      "text": "……",
+      "en": "......",
+      "tone": "thoughtful",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这照片我都收了二十年。我可什么都没说啊。",
+      "en": "Mm... I've kept this photo for twenty years. I never said a thing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。阿姨，明天这电话，您还让我打吗？",
+      "en": "...Fine. Ayi, do you still want me to make that call tomorrow?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bei-guo",
+      "term": "背锅",
+      "pinyin": "bēi guō",
+      "meaningEn": "to take the blame for someone else's mistake; to be the scapegoat",
+      "register": "slang",
+      "example": "项目黄了，最后是我背锅，真正拍板的人一点事没有。",
+      "exampleEn": "The project flopped and I ended up taking the blame—the person who actually made the call got off scot-free.",
+      "meaningZh": "替别人承担过错、责任",
+      "usageNote": "非常口语，带点无奈或抱怨的语气。朋友聊天、吐槽职场都很常用，不礼貌程度低。",
+      "level": 6
+    },
+    {
+      "id": "expr:pei-bu-shi",
+      "term": "赔不是",
+      "pinyin": "péi bú shi",
+      "meaningEn": "to apologize (to someone)",
+      "register": "spoken",
+      "example": "他意识到自己说错话了，赶紧上门给人家赔不是。",
+      "exampleEn": "Once he realized he'd said the wrong thing, he hurried over to apologize in person.",
+      "meaningZh": "向人道歉、认错",
+      "usageNote": "比\"道歉\"更口语、更生活化，常带一点态度上的让步意味，长辈口中尤其常见。",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-guo-bu-qu",
+      "term": "心里过不去",
+      "pinyin": "xīn li guò bu qù",
+      "meaningEn": "to feel bad about something; it keeps weighing on one's conscience",
+      "register": "spoken",
+      "example": "借了同事的钱一直没还上，我心里过不去。",
+      "exampleEn": "I still owe a coworker money and haven't paid it back—it really weighs on me.",
+      "meaningZh": "心里愧疚、放不下某件事",
+      "usageNote": "描述内疚、不安，语气平和真诚，日常聊天极常用。",
+      "level": 6
+    },
+    {
+      "id": "expr:zhao-cha",
+      "term": "找茬",
+      "pinyin": "zhǎo chá",
+      "meaningEn": "to pick a fight; to nitpick on purpose",
+      "register": "spoken",
+      "example": "我字写得好好的，他非说看不清，纯粹是找茬。",
+      "exampleEn": "My handwriting was perfectly fine, but he insisted he couldn't read it—he was just picking a fight.",
+      "meaningZh": "故意挑毛病、故意为难人",
+      "usageNote": "指对方故意挑衅，语气较冲，稍微带指责意味，但日常吵架、吐槽很常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:tian-you-jia-cu",
+      "term": "添油加醋",
+      "pinyin": "tiān yóu jiā cù",
+      "meaningEn": "to embellish a story; to add exaggerated details",
+      "register": "spoken",
+      "example": "这事本来很小，被传了三遍之后添油加醋，都变味儿了。",
+      "exampleEn": "It was a tiny thing at first, but after being retold three times with embellishments, it was completely twisted.",
+      "meaningZh": "叙述时故意夸大、编造细节",
+      "usageNote": "形容传话、讲故事时越传越离谱，略带批评但不粗鲁，聊八卦时高频出现。",
+      "level": 6
+    },
+    {
+      "id": "expr:pao-gen-wen-di",
+      "term": "刨根问底",
+      "pinyin": "páo gēn wèn dǐ",
+      "meaningEn": "to dig to the bottom of something; to keep probing for details",
+      "register": "spoken",
+      "example": "我妈一见我回家就刨根问底，连我中午吃了什么都问。",
+      "exampleEn": "The moment I get home, my mom interrogates me down to the last detail—even what I had for lunch.",
+      "meaningZh": "追查事情的根底，问个不停",
+      "usageNote": "中性偏形容执着的追问，可用于佩服也可用于嫌弃，日常口语常用。",
+      "level": 6
+    },
+    {
+      "id": "expr:gao-le-ban-tian",
+      "term": "搞了半天",
+      "pinyin": "gǎo le bàn tiān",
+      "meaningEn": "after all that effort...; turns out (with a hint of frustration)",
+      "register": "spoken",
+      "example": "搞了半天，手机不是坏了，是静音开了一整天。",
+      "exampleEn": "After all that, my phone wasn't broken—I'd just left it on silent all day.",
+      "meaningZh": "费了半天功夫才发现，常带失望语气",
+      "usageNote": "口语感很强，后面常接一个让人意外或泄气的结果，吐槽时特别好使。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:fan-jiu-zhang",
+    "expr:he-zhe",
+    "expr:shuo-de-qing-qiao"
+  ],
+  "mission": {
+    "question": "刘阿姨的丈夫当年砸了王奶奶的窗户，你说她该不该站出来替丈夫赔不是？还是让这事继续瞒着？",
+    "questionEn": "Should Liu Ayi step up and apologize on behalf of her husband for the broken window, or let the secret stay buried?",
+    "mustUse": [
+      "expr:pei-bu-shi",
+      "expr:xin-li-guo-bu-qu"
+    ],
+    "starter": "我觉得刘阿姨应该……",
+    "partnerRole": "laochen"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:38:19.052Z",
+  "focus": {
+    "words": [
+      "灾害",
+      "村庄",
+      "海湾",
+      "佛教",
+      "海军"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9059633027522935,
+    "challengeShare": 0.13302752293577982,
+    "coverageByLevel": {
+      "1": 0.5321100917431193,
+      "2": 0.6903669724770642,
+      "3": 0.7614678899082569,
+      "4": 0.8325688073394495,
+      "5": 0.8761467889908257,
+      "6": 0.9059633027522935,
+      "7": 0.9747706422018348
+    },
+    "aboveLevel": [
+      "顺便",
+      "业",
+      "主",
+      "码",
+      "施工",
+      "放过",
+      "劲头",
+      "催",
+      "砸",
+      "愣",
+      "福气",
+      "糊",
+      "竟",
+      "消",
+      "可不是",
+      "垫",
+      "露面",
+      "资历",
+      "别说",
+      "合影",
+      "哎"
+    ],
+    "gradedAt": "2026-12-12T07:38:19.061Z"
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-008",
+  "seriesId": "family-01",
+  "episode": 8,
+  "level": 6,
+  "title": "原来志强在还债",
+  "teaser": "饭桌上新娘亲口交底：志强借的五万，全是为了帮小敏把二舅项目里的钱要回来。",
+  "teaserEn": "At the family dinner, the bride comes clean: Zhiqiang borrowed money to help Xiaomin claw back what her uncle's 'investment' swallowed.",
+  "previously": "三姨查出新娘小敏是二舅公司的会计，婚事是二舅介绍的。散会后志强还私信佳佳借五万，全家在饭桌上等着看新娘到底想说什么。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，三姨就在隔壁桌，我先小声点啊。等会儿小敏要说什么，你可别一惊一乍的。",
+      "en": "Sis, Auntie Three is right at the next table, so I'll keep my voice down. Whatever Xiaomin's about to say, don't make a scene.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我有什么好慌的？我又不是新郎他妈，我就是来吃顿饭的。",
+      "en": "Why would I panic? I'm not the groom's mom, I'm just here for a meal.",
+      "tone": "teasing",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "haohao",
+      "text": "行行行，你演得挺好，跟没事儿人似的。",
+      "en": "Sure, sure, you're playing it cool really well.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，浩浩，我跟你们讲，今天这顿饭不简单，都坐好了，看亲家怎么说。",
+      "en": "Jiajia, Haohao, let me tell you, this meal isn't simple. Sit tight and let's hear what the in-law has to say.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有？小敏敬酒的时候手一直在抖。",
+      "en": "Did you notice? Xiaomin's hands were shaking the whole time she was toasting.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哎，小敏刚才跟我交底了。她说她不是冲着志强的钱来的，她是二舅公司的会计。",
+      "en": "Hey, Xiaomin just came clean with me. She said she's not in it for Zhiqiang's money — she's an accountant at Uncle Two's company.",
+      "tone": "surprised",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "二舅那个投资项目，卷走了她三年的积蓄。她是想留下来，把人看住，把钱要回来。",
+      "en": "Uncle Two's investment project swallowed three years of her savings. She's staying to keep an eye on him and get the money back.",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "jiajia",
+      "text": "等一下……志强借那五万，敢情根本不是结婚缺钱，是替小敏撑腰啊！",
+      "en": "Wait… so Zhiqiang borrowing that fifty thousand wasn't for the wedding at all — he's backing Xiaomin up!",
+      "tone": "twist",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "合着咱全家被蒙在鼓里，坐这儿看了一场戏，票钱还没人给呢。",
+      "en": "So the whole family's been kept in the dark watching a play, and nobody even paid us for tickets.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，你别贫。我听了三条语音才听明白，这孩子不敢跟二舅撕破脸，只能打掉牙往肚子里咽。",
+      "en": "Wang Hao, quit joking. It took me three voice messages to figure it out — the poor girl can't confront Uncle Two openly, she just has to swallow it all.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-diao-ya-wang-du-zi-li-yan"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "所以志强才不敢说，他要敢提前挑明，二舅肯定有防备。",
+      "en": "That's why Zhiqiang couldn't say anything — if he'd dared to lay it out early, Uncle Two would've been on guard.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "这婚结得跟卧底似的，说出来我都没人信。",
+      "en": "This wedding is basically an undercover operation. Nobody would believe me if I said it out loud.",
+      "tone": "teasing",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，人家正难受呢，你就别在这说风凉话了。",
+      "en": "Haohao, they're hurting right now — stop making sarcastic comments.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂。二舅早就给全家打过预防针，说那项目稳赚，谁想到钱要不回来，他不认了。",
+      "en": "You young people don't get it. Uncle Two gave the whole family a heads-up ages ago that the project was a sure win. Now the money's gone and he won't admit it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "他还暗示是小敏自己没看清合同。我说句公道话，怎么就成了我们错了呢。",
+      "en": "He even hinted it was Xiaomin's fault for not reading the contract carefully. I just spoke fairly — how did that make us the ones in the wrong?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "自己圈的钱自己不认，这不是让小敏背黑锅吗？亏他还在饭桌上笑着敬酒。",
+      "en": "He took the money himself and won't admit it — he's making Xiaomin take the blame? And he's still smiling and toasting at the table.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "他还盼着咱随份子呢，这不是得寸进尺嘛。",
+      "en": "And he still expects us to give a wedding gift — talk about pushing it further and further.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "大舅妈面子放不下，说什么都不买账，非说婚照办、亲家照处。",
+      "en": "Auntie One can't swallow her pride — no matter what, she won't buy it and insists the wedding goes ahead and the in-law ties stay.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bu-mai-zhang",
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "最惨的是志强，一头是亲妈，一头是媳妇，夹在中间心里肯定不是滋味。",
+      "en": "The worst off is Zhiqiang — his mom on one side, his bride on the other, stuck in the middle feeling awful.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "唉，我看小敏眼睛都红了。这新娘也不容易，账要是不弄清楚，往后的日子怎么过。",
+      "en": "Sigh, I saw Xiaomin's eyes were red. It's not easy for this bride either — if the accounts aren't settled, how can they go on?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐……姐，你看群，二舅……退群了。",
+      "en": "Sis… Sis, look at the group chat. Uncle Two… just left the group.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他退群？这是心虚还是准备摊牌——",
+      "en": "He left the group? Is that guilt, or is he getting ready to go all in—",
+      "tone": "hook",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:gan-qing",
+      "term": "敢情",
+      "pinyin": "gǎnqíng",
+      "meaningEn": "so it turns out; actually (expressing a sudden realization)",
+      "register": "spoken",
+      "example": "他天天迟到不扣钱？敢情老板是他亲舅舅啊。",
+      "exampleEn": "He's late every day and never gets fined? Oh, so the boss is his uncle!",
+      "meaningZh": "表示恍然大悟：原来如此",
+      "usageNote": "Used when you suddenly realize the real situation. Casual and common in northern spoken Chinese, friendly tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-hei-guo",
+      "term": "背黑锅",
+      "pinyin": "bēi hēiguō",
+      "meaningEn": "to take the blame for something you didn't do",
+      "register": "spoken",
+      "example": "方案是经理定的，出了问题却让实习生背黑锅，太不像话了。",
+      "exampleEn": "The manager decided the plan, but when things went wrong the intern had to take the blame. Shameful.",
+      "meaningZh": "替别人承担过错或责任",
+      "usageNote": "Very common and slightly informal; expresses unfairness and sympathy for the person blamed.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-diao-ya-wang-du-zi-li-yan",
+      "term": "打掉牙往肚子里咽",
+      "pinyin": "dǎ diào yá wǎng dùzi lǐ yàn",
+      "meaningEn": "to swallow one's suffering; to endure hardship without telling anyone",
+      "register": "spoken",
+      "example": "他被老板骂了一顿也不敢辞职，只能打掉牙往肚子里咽。",
+      "exampleEn": "His boss scolded him but he didn't dare quit — he just had to swallow it.",
+      "meaningZh": "受了委屈不敢说，自己默默忍着",
+      "usageNote": "A vivid common saying, sympathetic tone. Used for people who suffer silently to protect face or avoid conflict.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-mai-zhang",
+      "term": "不买账",
+      "pinyin": "bù mǎi zhàng",
+      "meaningEn": "to refuse to accept someone's story, authority or way of doing things",
+      "register": "spoken",
+      "example": "销售说了半天这个套餐多划算，我妈就是不买账。",
+      "exampleEn": "The salesman talked forever about how good the deal was, but my mom just wasn't buying it.",
+      "meaningZh": "不理会、不承认对方的说法或做法",
+      "usageNote": "Casual, often about stubborn people rejecting pressure or excuses. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:de-cun-jin-chi",
+      "term": "得寸进尺",
+      "pinyin": "dé cùn jìn chǐ",
+      "meaningEn": "to push one's luck; given an inch, take a mile",
+      "register": "neutral",
+      "example": "室友借了我的电脑不还，还想用我的会员账号，真是得寸进尺。",
+      "exampleEn": "My roommate borrowed my laptop and won't return it, and now he wants my streaming account too — pushing his luck.",
+      "meaningZh": "得到一点好处后还想要求更多",
+      "usageNote": "A common idiom with a critical tone; used when someone keeps asking for more after being accommodated.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-feng-liang-hua",
+      "term": "说风凉话",
+      "pinyin": "shuō fēngliánghuà",
+      "meaningEn": "to make snide comments from the sidelines; to talk without sympathy",
+      "register": "spoken",
+      "example": "人家创业失败正难过呢，你别说风凉话了。",
+      "exampleEn": "He's heartbroken his startup failed — stop making sarcastic remarks.",
+      "meaningZh": "在别人遇到难处时说风凉、不负责任的话",
+      "usageNote": "Criticizes people who comment casually while others suffer. Mildly disapproving.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:jiao-di",
+    "expr:mai-zhang"
+  ],
+  "mission": {
+    "question": "志强瞒着全家用结婚打掩护帮小敏要钱，你觉得他这是重情义，还是根本不该拉全家下水？",
+    "questionEn": "Zhiqiang hid all this from the family and used the wedding as cover to help Xiaomin get her money back. Do you think he's loyal, or that he never should have dragged the family into it?",
+    "mustUse": [
+      "expr:da-diao-ya-wang-du-zi-li-yan",
+      "expr:bei-hei-guo"
+    ],
+    "starter": "我觉得他挺不容易的，小敏也只能打掉牙往肚子里咽，不过话说回来……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:17:06.804Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9117647058823529,
+    "challengeShare": 0.12254901960784313,
+    "coverageByLevel": {
+      "1": 0.6078431372549019,
+      "2": 0.7156862745098039,
+      "3": 0.7965686274509803,
+      "4": 0.8627450980392157,
+      "5": 0.8921568627450981,
+      "6": 0.9117647058823529,
+      "7": 0.9583333333333334
+    },
+    "aboveLevel": [
+      "惊",
+      "敬酒",
+      "抖",
+      "哎",
+      "积蓄",
+      "撕",
+      "卧",
+      "要不",
+      "公道",
+      "盼",
+      "照办",
+      "一头",
+      "媳妇",
+      "滋味",
+      "唉",
+      "虚",
+      "摊"
+    ],
+    "gradedAt": "2026-12-12T07:17:06.807Z"
+  }
+}

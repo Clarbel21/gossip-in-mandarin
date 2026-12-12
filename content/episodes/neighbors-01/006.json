@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-006",
+  "seriesId": "neighbors-01",
+  "episode": 6,
+  "level": 6,
+  "title": "两边都来拉票",
+  "teaser": "业委会换届，刘阿姨和孙大爷各使各招，小唐成了香饽饽，可孙大爷的筹码是502的秘密。",
+  "teaserEn": "The residents' committee election heats up as Liu Ayi and Grandpa Sun fight over Xiao Tang's vote — and Grandpa Sun is bargaining with 502's secret.",
+  "previously": "502原来是兽医研究生，收养了一窝小猫。可孙大爷突然在业主群里暗示刘阿姨跟物业早就串通好了，两人明里暗里较上了劲。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "老陈叔，取个件……哎？快递架上怎么贴了两张纸，正反面整整齐齐的，跟发传单似的。",
+      "en": "Mr. Chen, picking up a package... huh? Why are there two sheets taped on the shelf, back to back, all neat like flyers?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……一张是刘阿姨的竞选宣言，一张是孙大爷的告业主书。为了这俩人，我连货架都得腾位置。",
+      "en": "Hmm... one is Liu Ayi's campaign statement, one is Grandpa Sun's open letter to residents. For these two, I even had to clear space on my shelf.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "业委会还要竞选？我以为就是几个大爷大妈开会呢。",
+      "en": "The residents' committee has actual campaigns? I thought it was just some seniors holding meetings.",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊！可算逮着你了。来来，自家包的包子，刚出锅的，趁热吃！",
+      "en": "Xiao Tang! Finally caught you. Here, dumplings I made myself, fresh out of the pot, eat them while they're hot!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "哎……谢谢阿姨。您这是……怎么突然对我这么好，跟认干闺女似的。",
+      "en": "Oh... thanks. Why are you suddenly so nice to me? It's like you're adopting me as your goddaughter.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，我不是套近乎，我是觉得年轻人该参与小区事务！下个月换届，你那一票可有分量了。",
+      "en": "Let me be reasonable with you — I'm not buttering you up, I just think young people should get involved! The election's next month, and your vote carries weight.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧，送包子原来是这个意思……行吧，我懂了。",
+      "en": "No way — so the dumplings were for this... Fine, I get it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……孙大爷嫌刘阿姨管得太宽，这三天，俩人在群里互相泼脏水，我一天刷八百条。",
+      "en": "Hmm... Grandpa Sun thinks Liu Ayi meddles too much. These three days they've been slinging mud at each other in the group chat — I scroll eight hundred posts a day.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:po-zang-shui"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。那孙大爷平时不挺和气的吗，怎么也这样？",
+      "en": "I shouldn't have asked. Isn't Grandpa Sun usually nice? How did it come to this?",
+      "tone": "annoyed",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？您这话……有证据吗？",
+      "en": "Really? Do you... have proof of that?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "好啊，他前脚刚走是吧？当着人家小姑娘的面给我下绊子，这像话吗？",
+      "en": "Oh great, he just left, didn't he? Sabotaging me right in front of this poor girl — is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xia-ban-zi"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎哎，你们俩都消消气，这就跟快递一样，包裹里装什么，拆开才知道，我先扫个码……",
+      "en": "Hey hey, both of you calm down. It's just like packages — you don't know what's inside until you open them. Let me just scan this...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈你别在这儿和稀泥打圆场！上次他造谣我，你还替他打掩护，你俩什么关系？",
+      "en": "Old Chen, stop smoothing things over! Last time he spread rumors, you covered for him too — what's going on between you two?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yuan-chang",
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊……好嘛，火最后全撒我头上了，我这台都下不来了。",
+      "en": "I didn't say anything... Great, now both sides are taking it out on me, and I can't save face either way.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "（小声）我才搬来三个月，两边轮着拉我站队，这包子攻势都开始得寸进尺了，跟都市传说似的，越传越邪乎。",
+      "en": "(quietly) I've only lived here three months and both sides keep taking turns trying to get me to pick a side — the dumpling offensive is getting bolder and bolder. It's like an urban legend: the more it spreads, the weirder it gets.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhan-dui",
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……小唐，你沉住气。纸包不住火，谁跟物业有没有猫腻，早晚会露馅儿。",
+      "en": "Hmm... Xiao Tang, keep your cool. Paper can't wrap up fire — if anyone has dirty dealings with property management, it'll come out sooner or later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chen-zhu-qi",
+        "expr:zhi-bao-bu-zhu-huo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……什么叫不曾见过面的老熟人？这话本身就矛盾啊！",
+      "en": "...What does 'old acquaintances who've never met' even mean? That contradicts itself!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……话里有话。这就跟快递单号一样，绕来绕去，最后总能查到东西。",
+      "en": "Hmm... there's more to that than he said. It's just like a tracking number — twist it around however you like, it'll always lead somewhere.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "好家伙，一票还没投，先欠下两个秘密了。这选票比洪水猛兽还难躲。",
+      "en": "Unbelievable — before casting a single vote, I already owe two secrets. This ballot is harder to dodge than floodwaters and beasts.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "哎，要是换你手里这一票，刘阿姨的包子香，孙大爷的秘密诱人，你站哪边？",
+      "en": "Hey, if that vote were yours — Liu Ayi's dumplings smell great, Grandpa Sun's secret sounds tempting — which side would you pick?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhan-dui",
+      "term": "站队",
+      "pinyin": "zhàn duì",
+      "meaningEn": "to pick a side; to align with a faction",
+      "register": "spoken",
+      "example": "公司两个领导闹矛盾，谁都不想提前站队。",
+      "exampleEn": "Two managers at the company are fighting, so nobody wants to pick a side too early.",
+      "meaningZh": "选择支持哪一方",
+      "usageNote": "Very common in discussions of office politics or conflicts; neutral but implies you're being pressured to choose.",
+      "level": 6
+    },
+    {
+      "id": "expr:xia-ban-zi",
+      "term": "下绊子",
+      "pinyin": "xià bàn zi",
+      "meaningEn": "to trip someone up; to sabotage covertly",
+      "register": "spoken",
+      "example": "他在背后给同事下绊子，抢了人家的项目。",
+      "exampleEn": "He secretly sabotaged a colleague behind their back and stole their project.",
+      "meaningZh": "暗中使坏，让人吃亏",
+      "usageNote": "Describes sneaky behind-the-back tricks; mildly negative, common in gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:tao-jin-hu",
+      "term": "套近乎",
+      "pinyin": "tào jìn hū",
+      "meaningEn": "to get chummy with someone to gain favor",
+      "register": "spoken",
+      "example": "他一听说我认识经理，就拼命跟我套近乎。",
+      "exampleEn": "As soon as he heard I know the manager, he started sucking up to me like crazy.",
+      "meaningZh": "故意亲近别人，想占好处",
+      "usageNote": "Slightly cynical; used when someone's friendliness seems to have an agenda.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yuan-chang",
+      "term": "打圆场",
+      "pinyin": "dǎ yuán chǎng",
+      "meaningEn": "to smooth things over; to mediate an awkward moment",
+      "register": "spoken",
+      "example": "眼看两人要吵起来，服务员赶紧过来打圆场。",
+      "exampleEn": "Seeing the two about to argue, the waiter hurried over to smooth things over.",
+      "meaningZh": "调解尴尬或冲突，让场面缓和",
+      "usageNote": "Positive or neutral; describes someone defusing tension between others.",
+      "level": 6
+    },
+    {
+      "id": "expr:po-zang-shui",
+      "term": "泼脏水",
+      "pinyin": "pō zāng shuǐ",
+      "meaningEn": "to sling mud; to smear someone",
+      "register": "spoken",
+      "example": "没凭没据就给人泼脏水，太不厚道了。",
+      "exampleEn": "Slinging mud at someone with no evidence is really low.",
+      "meaningZh": "诬蔑、败坏别人的名声",
+      "usageNote": "Strongly negative; used when someone unfairly damages another's reputation.",
+      "level": 6
+    },
+    {
+      "id": "expr:de-cun-jin-chi",
+      "term": "得寸进尺",
+      "pinyin": "dé cùn jìn chǐ",
+      "meaningEn": "to give an inch and take a mile",
+      "register": "neutral",
+      "example": "帮他一次两次还行，他越来越得寸进尺了。",
+      "exampleEn": "Helping him once or twice is fine, but he keeps pushing for more and more.",
+      "meaningZh": "得到一点好处后还要更多",
+      "usageNote": "Complains about someone escalating their demands; mild annoyance.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:chen-zhu-qi",
+    "expr:zhi-bao-bu-zhu-huo",
+    "expr:da-yan-hu"
+  ],
+  "mission": {
+    "question": "刘阿姨给你送包子拉票，孙大爷拿502的秘密跟你换票——你会把票投给谁？还是干脆谁也不站队？",
+    "questionEn": "Liu Ayi wins you over with dumplings, Grandpa Sun offers 502's secret for your vote — who gets it? Or do you refuse to pick a side at all?",
+    "mustUse": [
+      "expr:zhan-dui"
+    ],
+    "starter": "要是我的话，我肯定……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:28:37.867Z",
+  "focus": {
+    "words": [
+      "不曾",
+      "都市"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.900990099009901,
+    "challengeShare": 0.12839506172839507,
+    "coverageByLevel": {
+      "1": 0.556930693069307,
+      "2": 0.6806930693069307,
+      "3": 0.7524752475247525,
+      "4": 0.8415841584158416,
+      "5": 0.8762376237623762,
+      "6": 0.900990099009901,
+      "7": 0.9826732673267327
+    },
+    "aboveLevel": [
+      "哎",
+      "反面",
+      "传单",
+      "竞选",
+      "宣言",
+      "告",
+      "业",
+      "主",
+      "腾",
+      "逮",
+      "趁",
+      "闺女",
+      "小区",
+      "事务",
+      "分量",
+      "和气",
+      "当着",
+      "消",
+      "码",
+      "稀",
+      "撒",
+      "攻",
+      "邪",
+      "馅儿",
+      "好家伙",
+      "诱人"
+    ],
+    "gradedAt": "2026-12-12T07:28:37.875Z"
+  }
+}

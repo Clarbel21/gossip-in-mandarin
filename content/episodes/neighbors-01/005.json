@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-005",
+  "seriesId": "neighbors-01",
+  "episode": 5,
+  "level": 6,
+  "title": "402半夜咚咚咚",
+  "teaser": "402半夜的怪声吵得全楼睡不好，健身？装修？还是……什么都不能说？",
+  "teaserEn": "Strange thumping from 402 every midnight—workout? renovation? Or something nobody dares to say?",
+  "previously": "502原来是兽医研究生，收养了一窝小猫。可孙大爷突然在业主群里暗示刘阿姨跟物业早就串通好了，两人明里暗里较上了劲。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "老陈叔，取个件……哎，我这一宿没睡，你知道402那动静吗？咚咚咚，跟打鼓似的。",
+      "en": "Uncle Chen, I'm here to pick up a package... Ugh, I didn't sleep at all. Did you hear the noise from 402? Thump thump thump, like drumming.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……听见了，十一点多就开始。你是不是心里直犯嘀咕，琢磨人家在干什么呢？",
+      "en": "Mm... I heard it, started past eleven. Are you secretly wondering what they're up to in there?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "能不犯嘀咕吗？咚一下咚一下，节奏还挺稳，搞得跟半夜地下演唱会似的。",
+      "en": "Of course I'm wondering. One thump, another thump, steady rhythm—it's like an underground concert at midnight.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，我分析了三种可能：健身、装修，还有——半夜偷偷办班招生！小唐啊，你说是不是？",
+      "en": "Let me reason with you. I've analyzed three possibilities: working out, renovating, or—running a secret tutoring class to recruit students at night! Xiao Tang, don't you agree?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……招生？半夜十一点？那学生家长能同意吗，阿姨。",
+      "en": "...Tutoring? At eleven at night? Would the parents even agree, Auntie?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "特殊时期什么招儿使不出来？孙大爷那边还有人造谣呢，这像话吗？",
+      "en": "In special times, what tricks don't people try? There are even people spreading rumors on Grandpa Sun's side—is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "这事儿吧，就跟快递一样。包裹外头看着没谱儿，撕开才知道里头装的是什么。",
+      "en": "This thing, it's just like a package. From the outside you can't tell anything—you only know what's inside once you tear it open.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mei-pur"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "所以啊，沉住气。咱都别乱猜，猜错了伤和气。",
+      "en": "So keep calm. Let's not guess wildly—wrong guesses hurt neighborly feelings.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "行吧……哎不对，老陈叔，你这话说得这么笃定，是不是知道点什么？",
+      "en": "Fine... wait, Uncle Chen, you sound so sure about that. Do you actually know something?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊。不过……上周给402送件，签收的是个陌生老头，收的还都是松香和琴弦。",
+      "en": "I never said anything. But... last week I delivered a package to 402, and the person signing was a strange old man—for rosin and erhu strings.",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "琴弦？！不是吧，那咚咚咚难道是……二胡？",
+      "en": "Strings?! No way—is that thumping... an erhu?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎，你要这么追，那我就只能说来话长了，剩下的去问物业吧。他们跟赵经理一个样，问他什么都打太极。",
+      "en": "Hey, if you keep pressing like that, all I can say is it's a long story—go ask the property office for the rest. They're just like Manager Zhao; they play tai chi with every question.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-lai-hua-chang",
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "群里已经吵翻天了。真有人造谣说402吸毒，就因为收的箱子大，这锅甩得也太随便了。",
+      "en": "The group chat has already exploded. Some people are actually spreading rumors that 402 does drugs, just because the boxes are big. Talk about passing the blame carelessly.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "吸什么毒！这是往人身上泼脏水，造谣的把责任甩给谁都不行！我要在群里说清楚，你说是不是？",
+      "en": "Drugs, my foot! That's smearing mud on someone. Whoever spread it can't shift the blame onto anyone! I'm going to set things straight in the group, right?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "402本人不买账也正常，换了谁天天被猜也烦。可纸包不住火，早晚得露馅儿。",
+      "en": "It's normal that 402 doesn't buy the rumors—anyone would be annoyed being guessed about daily. But paper can't wrap up a fire; the truth will come out sooner or later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhi-bao-bu-zhu-huo",
+        "expr:lou-xianr",
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "唉，我招生那阵子，隔壁办公室出了事总有人替领导打掩护，最后领导没事，底下人背锅。这世道啊……",
+      "en": "Sigh. Back when I was recruiting students, whenever something went wrong in the next office, someone would cover for the boss. In the end the boss was fine, and the underlings took the fall. This world...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨您别叹气了，说一半留一半最折磨人。电视剧里演的王后都没您这么神秘。",
+      "en": "Auntie, don't sigh halfway through. Leaving things half-said is torture. Even the queens in TV dramas aren't as mysterious as you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，我们都站在岸上看热闹，人家402才是当事人，将心比心嘛。",
+      "en": "Xiao Tang, we're all just standing on the riverbank watching the show—402 is the one actually in it. Put yourself in their shoes.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，那我先把快递抱回去睡觉。",
+      "en": "...Fine, I'll take my package home and get some sleep.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "结果当天夜里又被咚咚咚吵醒了！我实在忍不住，摸黑上了四楼，正要敲门——",
+      "en": "And that very night the thumping woke me up again! I couldn't help it, I crept up to the fourth floor in the dark, and just as I was about to knock—",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "402的门开了一条缝，屋里传出一段呜呜咽咽的二胡声。而且……门缝里，有一只眼睛正看着我。",
+      "en": "402's door cracked open, and a mournful erhu tune drifted out from inside. And... through the crack, an eye was staring right at me.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "换成是你，敲门问个明白，还是赶紧下楼装没看见？我现在心还在跳呢。",
+      "en": "If it were you, would you knock and ask what's going on, or hurry back downstairs and pretend you saw nothing? My heart's still pounding.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fan-di-gu",
+      "term": "犯嘀咕",
+      "pinyin": "fàn dígu",
+      "meaningEn": "to wonder secretly; to feel uneasy and keep guessing",
+      "register": "spoken",
+      "example": "他今天一反常态地客气，我心里直犯嘀咕。",
+      "exampleEn": "He was unusually polite today, which made me wonder what he was up to.",
+      "meaningZh": "心里暗自猜疑、琢磨",
+      "usageNote": "Very common casual phrase for the nagging feeling when something puzzles or worries you. Light, everyday tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:mei-pur",
+      "term": "没谱儿",
+      "pinyin": "méi pǔr",
+      "meaningEn": "unreliable; uncertain; no clue",
+      "register": "spoken",
+      "example": "天气预报这周没谱儿，说下雨又出太阳。",
+      "exampleEn": "The weather forecast is all over the place this week—it says rain, then the sun comes out.",
+      "meaningZh": "没把握、不靠谱、说不准",
+      "usageNote": "Colloquial northern-flavored phrase; can describe a person as unreliable or a situation as unpredictable. Casual, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:chen-zhu-qi",
+      "term": "沉住气",
+      "pinyin": "chén zhù qì",
+      "meaningEn": "to stay calm; to hold one's nerve",
+      "register": "spoken",
+      "example": "面试的时候沉住气，别一紧张就说错话。",
+      "exampleEn": "Stay calm during the interview—don't blurt out the wrong thing when nervous.",
+      "meaningZh": "保持冷静，不慌不急",
+      "usageNote": "Used as advice or self-reminder when someone might panic or act rashly. Encouraging tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-lai-hua-chang",
+      "term": "说来话长",
+      "pinyin": "shuō lái huà cháng",
+      "meaningEn": "it's a long story",
+      "register": "spoken",
+      "example": "你问我怎么认识他的？说来话长，改天慢慢讲。",
+      "exampleEn": "You ask how I met him? It's a long story—I'll tell you another time.",
+      "meaningZh": "事情复杂，一句话说不清",
+      "usageNote": "Standard way to dodge or postpone explaining something complicated. Neutral, can be used to playfully avoid a question.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-yan-hu",
+      "term": "打掩护",
+      "pinyin": "dǎ yǎnhù",
+      "meaningEn": "to cover for someone; to provide a smokescreen",
+      "register": "spoken",
+      "example": "他迟到那回，同事替他打掩护，说是路上堵车。",
+      "exampleEn": "When he was late, his coworker covered for him, saying there was traffic.",
+      "meaningZh": "替别人遮掩、挡着",
+      "usageNote": "Often used for covering up someone's mistake or secret; slightly negative depending on context.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhi-bao-bu-zhu-huo",
+      "term": "纸包不住火",
+      "pinyin": "zhǐ bāo bù zhù huǒ",
+      "meaningEn": "the truth will out; you can't hide a fire with paper",
+      "register": "neutral",
+      "example": "账目做两套早晚被查出来，纸包不住火。",
+      "exampleEn": "Keeping two sets of account books will get discovered sooner or later—the truth always comes out.",
+      "meaningZh": "秘密早晚藏不住",
+      "usageNote": "A common proverb used when predicting that a secret will eventually be revealed. Matter-of-fact tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:lou-xianr",
+      "term": "露馅儿",
+      "pinyin": "lòu xiànr",
+      "meaningEn": "to give oneself away; to have the secret exposed",
+      "register": "spoken",
+      "example": "他谎称会弹钢琴，上台一摸琴键就露馅儿了。",
+      "exampleEn": "He claimed he could play piano, but the moment he touched the keys on stage, he gave himself away.",
+      "meaningZh": "秘密暴露、露出破绽",
+      "usageNote": "Very colloquial, from dumpling filling leaking out. Used when someone's cover-up falls apart.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-tai-ji",
+    "expr:bu-mai-zhang"
+  ],
+  "mission": {
+    "question": "402的门已经开了一条缝，你说是敲门进去问个明白，还是赶紧下楼装作什么都没看见？",
+    "questionEn": "402's door just cracked open with erhu music inside—do you knock and ask what's going on, or sneak back downstairs and pretend you saw nothing?",
+    "mustUse": [
+      "expr:fan-di-gu",
+      "expr:chen-zhu-qi"
+    ],
+    "starter": "要是我，我会先沉住气……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:27:44.213Z",
+  "focus": {
+    "words": [
+      "岸上",
+      "招生",
+      "王后",
+      "吸毒",
+      "时期"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9010989010989011,
+    "challengeShare": 0.14035087719298245,
+    "coverageByLevel": {
+      "1": 0.5274725274725275,
+      "2": 0.6725274725274726,
+      "3": 0.7472527472527473,
+      "4": 0.8087912087912088,
+      "5": 0.8747252747252747,
+      "6": 0.9010989010989011,
+      "7": 0.9472527472527472
+    },
+    "aboveLevel": [
+      "哎",
+      "动静",
+      "琢磨",
+      "撕",
+      "和气",
+      "陌生",
+      "弦",
+      "甩",
+      "唉",
+      "折磨",
+      "看热闹",
+      "当事人",
+      "缝",
+      "呜咽",
+      "咽",
+      "换成"
+    ],
+    "gradedAt": "2026-12-12T07:27:44.221Z"
+  }
+}

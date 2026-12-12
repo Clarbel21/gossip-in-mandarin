@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-005",
+  "seriesId": "dating-01",
+  "episode": 5,
+  "level": 6,
+  "title": "八人相亲宴",
+  "teaser": "苏苏妈妈锁定八人相亲宴，苏苏拉阿诚打掩护，结果我妈一眼看上了挡箭牌。",
+  "teaserEn": "Mom locks Susu into an eight-person blind-date banquet; Susu recruits Acheng as cover — and Mom falls for the human shield.",
+  "previously": "上周苏苏发现王先生的\"海归\"是假的，决定礼貌拒绝；Coco答应下周五来火锅店见面，还带来一句话——老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "小雅，老周那个事儿你到底打算怎么办？我跟你说，换我早就拉黑了。",
+      "en": "Xiaoya, what are you actually going to do about Lao Zhou? Honestly, I'd have blocked him ages ago.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，我离婚都两年了，他急什么？",
+      "en": "Let me ask just one thing — I've been divorced two years. What's his rush?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "先别聊他了。我妈又来了——你们帮我分析分析这张表。",
+      "en": "Forget him for now. My mom's at it again — help me analyze this spreadsheet.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "周六中午？八个人一起相亲？这是什么操作？",
+      "en": "Saturday noon? Eight people at one group blind date? What kind of setup is that?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "她从人才库里南北各挑四个，凑了一桌。我做完综合评分，平均分五点五以下，不去没得商量。",
+      "en": "She picked four from the north and four from the south out of her 'talent pool' to fill a table. I ran my scoring — average under 5.5. And I'm not allowed to skip it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-de-shang-liang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "她说让你自己决定了吧？",
+      "en": "And she said it's your call, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "对，你说了算——前提是你先嫁出去。我妈的话术越来越高级了。",
+      "en": "Yes — 'you decide,' as long as you're married off first. My mom's rhetoric keeps leveling up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-shuo-le-suan"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "要不我陪你一起去，假装你男朋友，给你打个掩护？",
+      "en": "How about I come with you as your fake boyfriend, to cover for you?",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。你俩认识几年？怎么认识的？先统一口径，一个字不能错。",
+      "en": "Hold on. How long have you two known each other? How did you meet? Get your story straight first — not one word off.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "三年，健身房认识的。细节我都写好了，回去你俩背熟，说错了就露馅儿了。",
+      "en": "Three years, met at the gym. I've written up the details — memorize them, one slip and the whole thing falls apart.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "要不……干脆说我们下个月订婚？这诚意不就拉满了吗？",
+      "en": "Or... why not just say we're getting engaged next month? That's full commitment, right?",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住——你这戏加得太多了，第一个穿帮的就是你。",
+      "en": "Stop — you're overacting the script. You'll be the first one exposed.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，我这叫投入。",
+      "en": "How can you two be like this — I'm just committed to the role.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "问题是，我怕我妈得寸进尺。信了假恋情，回头催订婚催买房，一环比一环紧。",
+      "en": "The problem is I'm scared my mom will push for more once she believes it — engagement, buying a home, each demand tighter than the last.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "所以你得沉住气，别到时候自己下不来台。",
+      "en": "So keep your composure — don't end up unable to back down later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xia-bu-lai-tai",
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "真到那步，背黑锅的就是我，名正言顺，毕竟提议的是我。",
+      "en": "If it gets that far, I'm the one who takes the blame, fair and square — after all, I was the one who suggested it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "八个相亲对象、一个假男朋友、一个看戏的律师，这热闹简直没法看。不过苏苏演技比阿诚强，至少不会自己先笑场。",
+      "en": "Eight blind dates, one fake boyfriend, one lawyer watching the show — that's quite a circus. Still, Susu acts better than Acheng — she won't crack up first.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "别笑，认真讨论流程——",
+      "en": "Stop laughing, let's discuss the plan seriously—",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "等等，我妈电话。我开免提了啊。",
+      "en": "Wait, my mom's calling. I'm putting her on speaker.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "嘘，都别出声。",
+      "en": "Shh, nobody make a sound.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "妈，周六我可能带个朋友……对，就是上次提过的那个健身教练。",
+      "en": "Mom, Saturday I might bring a friend... yeah, that fitness coach I mentioned before.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "来了。",
+      "en": "Here it comes.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "完了，她开始查户口了。",
+      "en": "Oh no, she's running a background check.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "他？一米八三，属虎的。妈你别想太多啊。",
+      "en": "Him? 1.83 meters, born in the Year of the Tiger. Mom, don't read too much into it.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "到时候她想得美，咱这挡箭牌可就变成正主了。",
+      "en": "Then her dream would come true — our human shield would become the leading man.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "她挂了之前来了句：这个小伙子，不错啊。",
+      "en": "Before hanging up she said: 'This young man — not bad at all.'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "acheng",
+      "text": "等一下，什么叫不错？我怎么感觉锅还没背，先被相中了？",
+      "en": "Wait, what does 'not bad' mean? I feel like before taking any blame, I've already been picked out.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "恭喜，从挡箭牌升级成种子选手。你觉得这掩护还打得下去吗？",
+      "en": "Congrats — promoted from human shield to top candidate. You think this cover can still hold?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ni-shuo-le-suan",
+      "term": "你说了算",
+      "pinyin": "nǐ shuō le suàn",
+      "meaningEn": "it's your call; you decide",
+      "register": "spoken",
+      "example": "周末去哪儿玩你说了算，我都可以。",
+      "exampleEn": "Wherever we go this weekend, it's your call — I'm fine with anything.",
+      "meaningZh": "由你决定，听你的",
+      "usageNote": "Very common in daily talk; can be sincere or, like here, sarcastic when the choice isn't really free.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-de-shang-liang",
+      "term": "没得商量",
+      "pinyin": "méi de shāng liang",
+      "meaningEn": "not open for negotiation; non-negotiable",
+      "register": "spoken",
+      "example": "这个规矩是老板定的，没得商量，迟到就扣钱。",
+      "exampleEn": "This rule came from the boss — no negotiating. Late means docked pay.",
+      "meaningZh": "没有商量的余地",
+      "usageNote": "Firm and slightly blunt; signals the decision is final. Common between family or friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-de-mei",
+      "term": "想得美",
+      "pinyin": "xiǎng de měi",
+      "meaningEn": "dream on; in your dreams",
+      "register": "spoken",
+      "example": "你想让我替你写报告？想得美。",
+      "exampleEn": "You want me to write your report for you? Dream on.",
+      "meaningZh": "别做梦了，事情没你想的那么好",
+      "usageNote": "Playful mockery, not rude between friends; shoots down someone's wishful thinking.",
+      "level": 5
+    },
+    {
+      "id": "expr:xia-bu-lai-tai",
+      "term": "下不来台",
+      "pinyin": "xià bù lái tái",
+      "meaningEn": "to be stuck in an awkward position, unable to save face",
+      "register": "spoken",
+      "example": "他当众夸了半天那位新同事，结果发现认错人了，当场下不来台。",
+      "exampleEn": "He praised the new colleague at length in public, then realized he had the wrong person — total embarrassment.",
+      "meaningZh": "处境尴尬，没法收场",
+      "usageNote": "Describes embarrassment you can't escape; neutral, everyday use.",
+      "level": 6
+    },
+    {
+      "id": "expr:de-cun-jin-chi",
+      "term": "得寸进尺",
+      "pinyin": "dé cùn jìn chǐ",
+      "meaningEn": "to give an inch and take a mile; to push for more",
+      "register": "neutral",
+      "example": "借他一次电脑，他就得寸进尺，天天来借。",
+      "exampleEn": "I lent him my laptop once, and he pushed his luck — now he borrows it every day.",
+      "meaningZh": "得到一点好处后要求越来越多",
+      "usageNote": "Idiom with a complaining tone about someone overreaching; common and not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-hei-guo",
+      "term": "背黑锅",
+      "pinyin": "bēi hēi guō",
+      "meaningEn": "to take the blame for something; to be a scapegoat",
+      "register": "spoken",
+      "example": "项目黄了，组长甩手不管，最后是实习生背黑锅。",
+      "exampleEn": "When the project flopped, the team lead washed his hands of it, and the intern ended up taking the blame.",
+      "meaningZh": "替别人承担过错、挨骂",
+      "usageNote": "Very common; usually complaining about unfair blame, though here it's said jokingly.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tong-yi-kou-jing",
+    "expr:chen-zhu-qi"
+  ],
+  "mission": {
+    "question": "苏苏让阿诚假装男朋友去相亲宴打掩护，你觉得这招能瞒住她妈吗？要是你家人逼你相亲，你会找朋友打掩护，还是直接把话说清楚？",
+    "questionEn": "Susu wants Acheng to pose as her boyfriend at the blind-date banquet. Do you think the cover will hold? If your family pushed you into dates, would you recruit a friend as cover, or just say it straight?",
+    "mustUse": [
+      "expr:de-cun-jin-chi"
+    ],
+    "starter": "我觉得打掩护……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:04:21.564Z",
+  "focus": {
+    "words": [
+      "南北"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9264705882352942,
+    "challengeShare": 0.097799511002445,
+    "coverageByLevel": {
+      "1": 0.6102941176470589,
+      "2": 0.75,
+      "3": 0.8186274509803921,
+      "4": 0.8651960784313726,
+      "5": 0.9093137254901961,
+      "6": 0.9264705882352942,
+      "7": 0.9754901960784313
+    },
+    "aboveLevel": [
+      "凑",
+      "嫁",
+      "要不",
+      "假装",
+      "掩护",
+      "馅儿",
+      "订婚",
+      "诚意",
+      "情",
+      "催",
+      "提议",
+      "演技",
+      "流程",
+      "免",
+      "主",
+      "恭喜"
+    ],
+    "gradedAt": "2026-12-12T07:04:21.572Z"
+  }
+}

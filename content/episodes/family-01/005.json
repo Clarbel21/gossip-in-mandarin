@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-005",
+  "seriesId": "family-01",
+  "episode": 5,
+  "level": 6,
+  "title": "二舅的养老项目",
+  "teaser": "二舅深夜在家族群里推销年化收益18%的养老项目，三姨已经把二十万定期取出来了，而宣传册上的联系人写的居然是小敏。",
+  "teaserEn": "Second Uncle is pushing a retirement project promising 18% returns in the family group chat, San-yi has already pulled out 200k from her savings — and the contact on the brochure turns out to be Xiao-min.",
+  "previously": "三姨打听到新娘小敏是二舅公司的会计，婚事是二舅介绍的，姥姥却在群里说不同意。散会后志强私信佳佳借五万，三姨的消息快得吓人。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，你看群了没？二舅半夜连发七八条语音，一个养老项目，年化收益百分之十八。",
+      "en": "Haohao, did you check the group? Second Uncle sent like seven or eight voice messages at midnight — some retirement project, 18% annual return.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "百分之十八？年化百分之十八？他这吹牛皮也不打草稿啊。",
+      "en": "18%? Annualized 18%? He's bragging without even a draft.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chui-niu-pi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "更离谱的是三姨，她在下面回了句'靠谱吗？我研究研究'。",
+      "en": "What's worse is San-yi — she replied 'Is it legit? Let me look into it.'",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "完了。我妈说研究研究，就是已经动心了。她一天到晚说我不靠谱，她这比我没谱儿多了。",
+      "en": "That's it. When Mom says 'let me look into it,' she's already hooked. She lectures me all day about being flaky — she's way flakier than I am.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-pur"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有，她上午刚把定期存款取了？我听你妈说，二十万，明天就转。",
+      "en": "Did you notice she pulled out her fixed deposit this morning? I heard from your mom — 200k, transferring tomorrow.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。对，我偷听她打电话听见的，二十万，明天一早就转。",
+      "en": "Mom's next door, let me keep it down. Yeah, I overheard her on the phone — 200k, transferring first thing tomorrow.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "这也太悬乎了，收益高成这样，连份正经合同都没有，就一个群里的语音。",
+      "en": "That's way too sketchy — returns that high and not even a proper contract, just voice messages in a group chat.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xuan-hu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "不行，给她打电话。这种事不能等，等她转了就来不及了。",
+      "en": "We can't wait. Let's call her — once she transfers, it's too late.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我不是爱管闲事的人啊，我给你们透个底——你们二舅说了，名额有限，过这村没这店。",
+      "en": "I'm not one to meddle, but let me tell you the inside scoop — your Second Uncle said spots are limited; you miss this village, you miss this inn.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，名额有限这种话，街边推销的都会说。您先别急着转钱。",
+      "en": "San-yi, 'limited spots' is what every street salesman says. Please don't rush the transfer.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们俩就是抬杠！我跟你们讲，这项目二舅自己都投了……",
+      "en": "You two just love arguing! I'm telling you, Second Uncle invested in it himself...",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "您还记得上回他说认识什么大领导吗？饭桌上吹得天花乱坠，最后连人家秘书的面都没见过。",
+      "en": "Remember last time he claimed he knew some big official? Bragged up a storm at dinner, and in the end he never even met the guy's secretary.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "就是，他最近见谁都套近乎，连姥姥那边都天天献殷勤，又是送菜又是陪聊天。",
+      "en": "Exactly — lately he's buttering up everyone he meets, even sweet-talking Grandma daily, bringing vegetables and chatting.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，这叫稀缺资源！二舅还给我打包票，说保本保息。",
+      "en": "You young people don't get it — it's called a scarce resource! Second Uncle even guaranteed me it's principal-safe with fixed interest.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，我不跟您打太极，就问一句：收益这么高，他自己怎么不找银行的朋友投？",
+      "en": "San-yi, I won't dodge around — just one question: if returns are that good, why didn't he ask his bank friends to invest?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这……银行的手续多麻烦呀……人家看不上这点钱……",
+      "en": "Well... banks have too much paperwork... and they'd look down on such a small amount...",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "三姨，志强那五万的事还没理清呢，家里这个节骨眼上，万一老人有个长短，二十万就更要攥在手里了。",
+      "en": "San-yi, the 50k from Zhiqiang isn't even sorted out yet. At a time like this, if anything happens to the elders, we really need to keep that 200k on hand.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "……行吧，明天再说，我先沉住气。你们俩也是，别在外面瞎说啊。",
+      "en": "...Fine, we'll talk tomorrow, I'll keep my cool. And you two — don't go blabbing outside.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，她这口气就是没打算退。得，咱俩还是得让二舅自己露馅儿。",
+      "en": "Unbelievable — the way she said it, she has no plan to back out. Fine, we still need Second Uncle to expose himself.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "对，当面拆穿没用，得有实锤。你把二舅发群里的宣传册翻出来看看。",
+      "en": "Right, calling him out to his face is useless — we need hard proof. Go pull up the brochure he posted in the group.",
+      "tone": "setup",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "haohao",
+      "text": "我找找……封面挺唬人的，有个咨询热线……佳佳。",
+      "en": "Let me look... the cover looks impressive, there's a hotline... Jiajia.",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "怎么了？",
+      "en": "What is it?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了……这宣传册上的联系人，写的不是二舅，是小敏。",
+      "en": "Unbelievable... the contact person on this brochure isn't Second Uncle — it's Xiao-min.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "jiajia",
+      "text": "小敏？就是下个月要嫁给志强的那个小敏？这下全串起来了。明天等三姨的下一步，你再盯紧点。",
+      "en": "Xiao-min? The same Xiao-min marrying Zhiqiang next month? Now everything connects. Wait for San-yi's next move tomorrow — keep a close eye on it.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "行，我盯着。哎，你说，二舅这是搞项目呢，还是给自家侄媳妇拉业绩呢？",
+      "en": "Got it, I'm on it. Hey, so tell me — is Second Uncle running a project, or drumming up sales for his nephew's fiancée?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chui-niu-pi",
+      "term": "吹牛皮",
+      "pinyin": "chuī niú pí",
+      "meaningEn": "to brag; to boast wildly",
+      "register": "slang",
+      "example": "他总说自己一个月挣十万，纯属吹牛皮。",
+      "exampleEn": "He always claims he makes 100k a month — pure bragging.",
+      "meaningZh": "说大话、夸口",
+      "usageNote": "Very common and casual; teasing but slightly mocking, fine among friends and family.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-pur",
+      "term": "没谱儿",
+      "pinyin": "méi pǔr",
+      "meaningEn": "unreliable; not dependable",
+      "register": "spoken",
+      "example": "这个人办事没谱儿，重要的事别交给他。",
+      "exampleEn": "This guy is unreliable with tasks — don't give him anything important.",
+      "meaningZh": "不靠谱、心里没数",
+      "usageNote": "Colloquial northern-flavored spoken Chinese; describes people or plans that can't be trusted.",
+      "level": 5
+    },
+    {
+      "id": "expr:xuan-hu",
+      "term": "悬乎",
+      "pinyin": "xuánhu",
+      "meaningEn": "sketchy; risky; dubious",
+      "register": "spoken",
+      "example": "这么晚走山路太悬乎了，明天再走吧。",
+      "exampleEn": "Taking the mountain road this late is too risky — let's go tomorrow.",
+      "meaningZh": "不牢靠、危险、靠不住",
+      "usageNote": "Casual; warns something feels risky or fishy. Mild, everyday word.",
+      "level": 5
+    },
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu ge dǐ",
+      "meaningEn": "to reveal the inside story; to clue someone in",
+      "register": "spoken",
+      "example": "我跟你怎么说呢，这话我只跟你透个底。",
+      "exampleEn": "How should I put this — I'm only cluing you in on this.",
+      "meaningZh": "透露一些内部消息或实情",
+      "usageNote": "Friendly, informal; often used when sharing info not meant for everyone.",
+      "level": 5
+    },
+    {
+      "id": "expr:tao-jin-hu",
+      "term": "套近乎",
+      "pinyin": "tào jìnhu",
+      "meaningEn": "to cozy up to someone; to curry favor",
+      "register": "spoken",
+      "example": "他一听说我是经理，立马过来套近乎。",
+      "exampleEn": "As soon as he heard I was the manager, he came over to cozy up to me.",
+      "meaningZh": "拉关系、刻意亲近别人以图好处",
+      "usageNote": "Usually slightly critical — implies the friendliness has an agenda.",
+      "level": 5
+    },
+    {
+      "id": "expr:lou-xianr",
+      "term": "露馅儿",
+      "pinyin": "lòu xiànr",
+      "meaningEn": "to give oneself away; to have one's deception exposed",
+      "register": "spoken",
+      "example": "他假装会做菜，一进厨房就露馅儿了。",
+      "exampleEn": "He pretended he could cook, but got exposed the moment he stepped into the kitchen.",
+      "meaningZh": "秘密或谎言暴露了",
+      "usageNote": "Very common; used when a lie or scheme falls apart on its own. Neutral tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:chen-zhu-qi",
+    "expr:da-tai-ji",
+    "expr:da-bao-piao"
+  ],
+  "mission": {
+    "question": "三姨差一点就把二十万投进二舅那个悬乎的养老项目了——你觉得我们该当面拆穿二舅吹牛皮，还是先让他露馅儿再说？换作是你家亲戚，你会怎么办？",
+    "questionEn": "San-yi almost put 200k into Second Uncle's dicey retirement project — should we call out his bragging to his face, or wait for him to expose himself? What would you do with a relative like this?",
+    "mustUse": [
+      "expr:chui-niu-pi",
+      "expr:lou-xianr"
+    ],
+    "starter": "我觉得当面拆穿不行，因为……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:13:47.144Z",
+  "focus": {
+    "words": [
+      "长短"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9348268839103869,
+    "challengeShare": 0.09979633401221996,
+    "coverageByLevel": {
+      "1": 0.604887983706721,
+      "2": 0.725050916496945,
+      "3": 0.8126272912423625,
+      "4": 0.8839103869653768,
+      "5": 0.9083503054989817,
+      "6": 0.9348268839103869,
+      "7": 0.9755600814663951
+    },
+    "aboveLevel": [
+      "谱",
+      "一天到晚",
+      "正经",
+      "都会",
+      "坠",
+      "殷勤",
+      "稀",
+      "瞎",
+      "口气",
+      "当面",
+      "锤",
+      "封面",
+      "嫁",
+      "盯",
+      "哎",
+      "媳妇",
+      "业绩"
+    ],
+    "gradedAt": "2026-12-12T07:13:47.152Z"
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-005",
+  "seriesId": "fans-01",
+  "episode": 5,
+  "level": 6,
+  "title": "破纪录？糊弄谁呢",
+  "teaser": "收视跳水宣传却喊破纪录，小鱼越看越不对劲。",
+  "teaserEn": "The ratings tanked but the publicity still claims record-breaking — and Xiaoyu spots something fishy.",
+  "previously": "甜甜承认江屿和林晚晚同框的照片是自己拍的，磊哥发现最早爆料来自一个小号。散伙前杰姐私信甜甜：\"方便聊聊吗？\"",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "都来了？先说个猛的：新剧开播三天，收视像坐滑梯，宣传通稿居然还写着破平台纪录。",
+      "en": "Everyone here? Big news first: three days in, ratings are sliding like a playground slide, yet the press releases still claim record-breaking.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "跳水的是收视，上涨的是脸皮。你品这操作。",
+      "en": "The ratings dive, but the thick skin keeps rising. Savor that move.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等等，我先说别的事——杰姐昨晚私信我了，问方不方便聊聊，我到现在还没回。",
+      "en": "Wait, first something else — Jie jie DM'd me last night asking if we could talk. I still haven't replied.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "这时候你千万别慌，先沉住气，别一句话没谈好就撕破脸。",
+      "en": "Don't panic now — stay calm, and don't burn bridges before you've even talked.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:si-po-lian",
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "谁慌了？我才没慌！我就是……行吧，说收视率，说收视率！",
+      "en": "Who's panicking? I'm not! I just... fine, let's talk ratings, ratings!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我刚截了曲线图，那条线像波浪一样，一个浪头比一个浪头低。",
+      "en": "I just screenshotted the curve — it looks like waves, each crest lower than the last.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "观众早就不买账了，通稿写破纪录有什么用，大家又不傻。",
+      "en": "Audiences stopped buying it ages ago. Writing \"record-breaking\" in press releases is useless — people aren't stupid.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你们别光看我哥哥啊，剧难看是剧本的锅，凭什么骂他！",
+      "en": "Stop going after my gege only! If the show is bad, that's the script's fault — why roast him?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "片方打肿脸充胖子，骂名让演员担着，这笔账挺划算的嘛。",
+      "en": "The studio puffs itself up while the actors carry the blame. Pretty convenient deal.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-zhong-lian-chong-pang-zi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "据我所知，片方开播前就知道收视撑不住，故意提前放风炒CP，把视线全引到感情线上。",
+      "en": "From what I know, the studio knew the ratings wouldn't hold, so they deliberately planted rumors about the CP beforehand to pull all attention to the romance.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "懂的都懂是吧？我看水产品市场的鱼都比你那消息新鲜。",
+      "en": "\"You know how it is,\" right? Even the fish at the seafood market is fresher than your \"info.\"",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "哎，你这话伤人了，我这个公众号小编也就是个熬夜民工，好歹消息是真的。",
+      "en": "Hey, that hurts. I'm just an overworked temp in this gossip game — but at least my info is real.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！我哥哥就是在给剧打掩护，两边一吵架，谁还盯收视？",
+      "en": "No! Listen to me! My gege is just cover for the show — once both fandoms fight, who's watching the ratings?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "所以他是挡箭牌，锅是全背上了，这锅甩得挺熟练。",
+      "en": "So he's the shield — and he's taken the blame in full. That blame-shifting was pretty slick.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "他本来就是在粉丝和路人中间当桥梁的，现在倒好，两头挨骂，评论区铺天盖地全是脏话，我都刷不到底。",
+      "en": "He's supposed to be the bridge between fans and casual viewers — now he's getting flak from both sides, with a flood of insults in the comments I can't even scroll to the end of.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "网络暴力这部分我站你，骂人肯定不对。但数据是数据，得看证据。",
+      "en": "On the cyberbullying part I'm with you — insulting people is wrong. But data is data; let's look at evidence.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我把海报跟平台后台的数据一对比，好家伙，一个数字都对不上。",
+      "en": "I compared the poster against the platform's backend numbers — wow, not a single figure matches.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "真的假的？那他们率领整个宣传团队就为了吹一个假数字？",
+      "en": "For real? So they led a whole publicity team just to inflate one fake number?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "牛皮吹太大，当场穿帮，这都不能叫宣传了，纯糊弄事儿。",
+      "en": "The boast was too big and got busted on the spot — this isn't publicity anymore, it's pure going-through-the-motions.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hu-nong-shir",
+        "expr:chuan-bang"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "无语……那评论区岂不是要炸？我去看看我哥哥微博，你们等我一下。",
+      "en": "Unbelievable... the comments are going to explode then. Let me check my gege's Weibo, wait a sec.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "回来再听我说个关键的：这么明显的假数据敢印上海报，肯定有人想让片方栽跟头。",
+      "en": "Come back and hear the key part: daring to print such obviously fake numbers on a poster — someone must want the studio to fall flat on its face.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zai-gen-tou"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？别又是一个小号编的故事。",
+      "en": "Where's the evidence? Don't tell me it's another sock-puppet story.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细，但你们猜，这张海报最后是谁审的？",
+      "en": "I can't go into too much detail — but guess who signed off on that poster in the end?",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等等，杰姐私信我说想聊聊……该不会就是聊这个吧？",
+      "en": "Hold on — Jie jie DM'd me wanting to talk... could it be about exactly this?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "所以问题来了：海报上那个假数字，你觉得是内部有人故意使坏，还是真算错了？",
+      "en": "So here's the question: that fake number on the poster — do you think someone inside did it on purpose, or was it an honest mistake?",
+      "tone": "invite",
+      "pauseAfterMs": 400
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-zhong-lian-chong-pang-zi",
+      "term": "打肿脸充胖子",
+      "pinyin": "dǎ zhǒng liǎn chōng pàngzi",
+      "meaningEn": "to slap one's face swollen to look fat — to overreach just to keep up appearances",
+      "register": "spoken",
+      "example": "他工资不高还非要买跑车，纯属打肿脸充胖子。",
+      "exampleEn": "His salary isn't high, yet he insists on buying a sports car — pure keeping up appearances.",
+      "meaningZh": "明明做不到还硬撑面子，为了好看硬充有实力",
+      "usageNote": "Common everyday idiom, mildly mocking tone; used when someone pretends to be better off or stronger than they really are. Not rude, but teasing.",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-nong-shir",
+      "term": "糊弄事儿",
+      "pinyin": "hùnong shìr",
+      "meaningEn": "to just go through the motions; to do a sloppy, careless job",
+      "register": "spoken",
+      "example": "这份报告他两个小时就写完了，一看就是糊弄事儿。",
+      "exampleEn": "He finished the report in two hours — you can tell he was just phoning it in.",
+      "meaningZh": "做事不认真、敷衍了事，应付一下就算完",
+      "usageNote": "Very colloquial, often with a critical or dismissive tone. Used for work, services, or anything done half-heartedly. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-mai-zhang",
+      "term": "不买账",
+      "pinyin": "bù mǎi zhàng",
+      "meaningEn": "to not buy it; to refuse to accept someone's act or excuse",
+      "register": "spoken",
+      "example": "他道了三次歉，网友还是不买账。",
+      "exampleEn": "He apologized three times, but netizens still weren't buying it.",
+      "meaningZh": "不相信、不接受对方的说法或做法",
+      "usageNote": "Everyday expression for when people reject a claim, a marketing stunt, or an apology. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:fang-feng",
+      "term": "放风",
+      "pinyin": "fàng fēng",
+      "meaningEn": "to leak information deliberately; to float rumors",
+      "register": "spoken",
+      "example": "公司要裁员的消息，是有人故意放风试探员工反应的。",
+      "exampleEn": "The news about layoffs was deliberately leaked to test employees' reactions.",
+      "meaningZh": "故意把消息透露出去，看看反应或引导舆论",
+      "usageNote": "Used in gossip and media contexts for intentional leaks. Slightly conspiratorial flavor, neutral politeness.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yan-hu",
+      "term": "打掩护",
+      "pinyin": "dǎ yǎnhù",
+      "meaningEn": "to provide cover; to shield someone from scrutiny",
+      "register": "spoken",
+      "example": "我替你打掩护，你趁老板没注意赶紧溜。",
+      "exampleEn": "I'll cover for you — sneak off before the boss notices.",
+      "meaningZh": "替别人遮掩、挡住注意力或批评",
+      "usageNote": "Originally military, now everyday: drawing attention away so someone else is protected. Neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-bang",
+      "term": "穿帮",
+      "pinyin": "chuān bāng",
+      "meaningEn": "to be exposed; for a lie or trick to fall apart",
+      "register": "spoken",
+      "example": "他谎称加班，结果朋友发照片他其实在打游戏，当场穿帮。",
+      "exampleEn": "He claimed he was working late, but a friend's photo showed him gaming — busted on the spot.",
+      "meaningZh": "假的东西露馅了，被人当场看出来",
+      "usageNote": "From film bloopers, now used for any lie or scam being exposed. Casual, neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:zai-gen-tou",
+      "term": "栽跟头",
+      "pinyin": "zāi gēntou",
+      "meaningEn": "to take a fall; to suffer a big failure",
+      "register": "spoken",
+      "example": "他第一次开店没做市场调查，栽了个大跟头。",
+      "exampleEn": "He opened his first shop without market research and took a big fall.",
+      "meaningZh": "遭受重大失败、摔个大跟头",
+      "usageNote": "Common metaphor for a visible failure after overconfidence. Neutral, can be pitying or gleeful depending on context.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:si-po-lian",
+    "expr:chen-zhu-qi"
+  ],
+  "mission": {
+    "question": "宣传吹\"破纪录\"但收视一路跳水，你觉得片方这是糊弄事儿，还是打肿脸充胖子？你买账吗？",
+    "questionEn": "The publicity claims record-breaking but ratings keep dropping — do you think it's just sloppy spin, or saving face at all costs? Do you buy it?",
+    "mustUse": [
+      "expr:hu-nong-shir",
+      "expr:da-zhong-lian-chong-pang-zi"
+    ],
+    "starter": "要我说，这就是……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:24:17.237Z",
+  "focus": {
+    "words": [
+      "率领",
+      "水产品",
+      "桥梁",
+      "暴力",
+      "波浪",
+      "民工"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.934020618556701,
+    "challengeShare": 0.1360824742268041,
+    "coverageByLevel": {
+      "1": 0.5195876288659794,
+      "2": 0.6639175257731958,
+      "3": 0.756701030927835,
+      "4": 0.8061855670103093,
+      "5": 0.8639175257731959,
+      "6": 0.934020618556701,
+      "7": 0.9752577319587629
+    },
+    "aboveLevel": [
+      "滑梯",
+      "收视率",
+      "截",
+      "曲线",
+      "浪",
+      "担",
+      "划算",
+      "视线",
+      "哎",
+      "熬夜",
+      "好歹",
+      "盯",
+      "甩",
+      "粉丝",
+      "路人",
+      "后台",
+      "好家伙",
+      "审"
+    ],
+    "gradedAt": "2026-12-12T07:24:17.242Z"
+  }
+}

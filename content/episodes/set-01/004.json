@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-004",
+  "seriesId": "set-01",
+  "episode": 4,
+  "level": 6,
+  "title": "工资，黄了？",
+  "teaser": "工资说延迟就延迟，制片电话没人接，剧组群一夜之间统一口径——这钱，还发得下来吗？",
+  "teaserEn": "Payday gets 'delayed' with no new date, the producer won't pick up, and the crew chat suddenly sounds rehearsed — is the money gone?",
+  "previously": "上一集：剧本大改，陆铭放话",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoqi",
+      "text": "群演全围在那儿念通知呢。我本子上记着呢：第一，工资延迟；第二，延到哪天，没写。",
+      "en": "The extras are all crowded around reading the notice. It's in my notebook: one, pay is delayed; two, delayed till when — not written.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "没写日期，那就是没下文。我今早来的路上，群里已经刷了三百多条。",
+      "en": "No date means no follow-up at all. On my way in this morning, the group chat already had three hundred-plus messages.",
+      "tone": "hook",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:mei-xia-wen"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "有人看到底了吗？最后写了什么？",
+      "en": "Did anyone read to the end? What's the last line?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "dafei",
+      "text": "最后一句是“请大家理解一下”。理解什么啊？我房租都快没着落了。",
+      "en": "The last line is 'please understand.' Understand what? My rent is about to have no backing either.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，先别吵。胖哥在里面发怒呢，吼自己昨晚才被通知。",
+      "en": "It's a film set, calm down first. Director Pang is fuming inside — yelling he only got told last night.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "真的假的？导演也是昨天才知道？",
+      "en": "Seriously? Even the director only found out yesterday?",
+      "tone": "surprised",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "laozhao",
+      "text": "他就是替人背锅的。有人问钱总哪天抵达剧组，回答就俩字：不来。",
+      "en": "He's just the fall guy. Someone asked when Boss Qian would arrive on set — the answer was two words: not coming.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，陆铭前天放话一点不留余地，今天碰上钱的事，倒一声不吭了。",
+      "en": "My god, Lu Ming talked big with zero room left the other day, but now that it's about money, he's suddenly silent.",
+      "tone": "surprised",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:liu-yu-di"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我就说嘛，一沾钱，谁都不敢接话。",
+      "en": "I knew it — the second money comes up, nobody dares to say a word.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "等等——群里刚冒出来一条官方解释。",
+      "en": "Wait — an official explanation just popped up in the group.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dafei",
+      "text": "我念啊：“资金暂时遇到点困难，很快解决，请大家理解。”",
+      "en": "Let me read it: 'Our cash flow hit a temporary problem, it will be resolved soon, please understand.'",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "这话怎么圆得跟妆似的，一个实在日期都不给？",
+      "en": "Why is this worded so smoothly, like makeup covering a blemish — not one concrete date?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "dafei",
+      "text": "你猜怎么着，几个组的通告措辞、标点用法全都一样，明显提前统一口径了。",
+      "en": "You know what? Every crew notice has identical wording, even identical punctuation — clearly they got their story straight beforehand.",
+      "tone": "twist",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那打财务电话总行了吧？",
+      "en": "Then surely calling the finance people works?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "dafei",
+      "text": "财务说找制片，制片说问财务，俩人踢皮球，你问急了，人家就开始跟你打太极。",
+      "en": "Finance says ask production, production says ask finance — they just pass the buck, and if you push, they stall you with empty talk.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-tai-ji",
+        "expr:ti-pi-qiu"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "沉住气，先别闹。闹早了，反而把自己搭进去。",
+      "en": "Keep your cool, don't kick up a fuss yet. If you make noise too early, you're the one who gets dragged in.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "群演还在传，说钱总常年在国外，连国籍都换了。这种我能往本子上记吗？",
+      "en": "The extras are saying Boss Qian lives abroad year-round and has even changed nationality. Can I write that down in my notebook?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "传闻别乱记，上回那条就穿帮了。可说真的，我房租加给家里打钱，手头是真紧。",
+      "en": "Don't write down rumors — the last one got debunked. But honestly, with rent plus sending money home, I'm really strapped for cash.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那要是扛不住呢？",
+      "en": "And if you can't hold up?",
+      "tone": "curious",
+      "pauseAfterMs": 100,
+      "targets": [
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "扛不住也得扛啊，怎么也得撑个十来天看看。",
+      "en": "Even if I can't, I have to — I've got to tough it out ten days or so at least.",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "熬过去就好了。再说棚里冷气足，饿不死人。",
+      "en": "Just get through it. Besides, the AC in this studio is strong enough — nobody's starving here.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ao-guo-qu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵，你给个准话，打包票，下个月一定发！",
+      "en": "Lao Zhao, give me a straight answer — guarantee me next month's pay will come!",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "这种票我不打。少说话，多干活。",
+      "en": "I'm not giving that guarantee. Talk less, work more.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "大飞哥，那你觉得到底会不会出事？",
+      "en": "Da Fei, so do you think something's actually wrong?",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "应该……没事吧？这灯烤得我脑门全是汗，都说不利索了。",
+      "en": "Probably... nothing? These lights baking down on me have me sweating so much I can't talk straight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "上一个这样的剧组，第二天制片就找不着人了——跑路了。",
+      "en": "The last crew like this — by the next day, the producer was nowhere to be found. He'd skipped town.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:pao-lu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧！然后呢？钱呢？我本子都翻开了，你快说啊！",
+      "en": "No way! Then what? The money? My notebook's open — tell me!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "先别管然后了——你要是群演，是沉住气等下个月，还是趁手头没那么紧，赶紧找下家？",
+      "en": "Forget 'then what' for a second — if you were an extra, would you keep your cool and wait for next month, or find your next gig fast while you're not broke yet?",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:mei-xia-wen",
+      "term": "没下文",
+      "pinyin": "méi xiàwén",
+      "meaningEn": "no follow-up; nothing came of it",
+      "register": "spoken",
+      "example": "我上周给房东发了三封邮件，至今没下文。",
+      "exampleEn": "I sent my landlord three emails last week — still nothing back.",
+      "meaningZh": "事情之后没有任何消息或结果",
+      "usageNote": "Used when someone promises something or a matter is raised, but afterwards there is total silence. Mild complaint, very common.",
+      "level": 6
+    },
+    {
+      "id": "expr:tong-yi-kou-jing",
+      "term": "统一口径",
+      "pinyin": "tǒngyī kǒujìng",
+      "meaningEn": "get one's story straight",
+      "register": "spoken",
+      "example": "客服们像是提前统一了口径，谁都说",
+      "exampleEn": "The customer service reps all seem to have their story straight — every one says 'within 24 hours.'",
+      "meaningZh": "让所有人对外说一样的话",
+      "usageNote": "Often slightly suspicious in tone, implying people coordinated their story. Neutral politeness, very common in gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-tai-ji",
+      "term": "打太极",
+      "pinyin": "dǎ tàijí",
+      "meaningEn": "to dodge and stall with vague talk",
+      "register": "spoken",
+      "example": "问他到底去不去旅游，他就打太极，一会儿说看情况。",
+      "exampleEn": "Ask him if he's actually going on the trip and he just dodges — first he says 'we'll see.'",
+      "meaningZh": "说话绕圈子，不正面回答",
+      "usageNote": "Describes someone giving evasive, non-committal answers. Mildly critical but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:ti-pi-qiu",
+      "term": "踢皮球",
+      "pinyin": "tī píqiú",
+      "meaningEn": "pass the buck",
+      "register": "spoken",
+      "example": "退货这事，门店和客服踢了三天皮球，谁也不管。",
+      "exampleEn": "For this refund, the store and customer service passed the buck for three days — nobody handled it.",
+      "meaningZh": "互相推卸责任，把问题推来推去",
+      "usageNote": "Complains that departments or people keep pushing responsibility to each other. Common, mildly critical.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-bao-piao",
+      "term": "打包票",
+      "pinyin": "dǎ bāopiào",
+      "meaningEn": "to guarantee; to give one's word",
+      "register": "spoken",
+      "example": "谁也不敢打包票说这个项目一定赚钱。",
+      "exampleEn": "Nobody dares guarantee that this project will definitely make money.",
+      "meaningZh": "明确保证某事一定发生",
+      "usageNote": "Often used in negative or challenging contexts: 'you can't guarantee that.' Neutral.",
+      "level": 6
+    },
+    {
+      "id": "expr:pao-lu",
+      "term": "跑路",
+      "pinyin": "pǎolù",
+      "meaningEn": "to run off; skip town (often dodging debts or trouble)",
+      "register": "slang",
+      "example": "那家健身房老板收完年费就跑路了。",
+      "exampleEn": "The gym owner collected a year's fees and then skipped town.",
+      "meaningZh": "逃跑，尤指躲债或躲麻烦",
+      "usageNote": "Very colloquial, often about bosses or businesses disappearing owing money. Dramatic but common in gossip.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:liu-yu-di",
+    "expr:kang-bu-zhu",
+    "expr:ao-guo-qu"
+  ],
+  "mission": {
+    "question": "工资延迟、制片玩失踪，你会沉住气接着拍，赌下个月熬过去，还是趁现在手头还没那么紧，赶紧找下家先跑路？",
+    "questionEn": "Pay's delayed and the producer's gone quiet — would you keep your cool and bet the money comes next month, or bail now while you're still not broke?",
+    "mustUse": [
+      "expr:mei-xia-wen",
+      "expr:tong-yi-kou-jing"
+    ],
+    "starter": "要是我的话，我会……因为现在再不……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:40:38.625Z",
+  "focus": {
+    "words": [
+      "国籍",
+      "冷气",
+      "用法",
+      "发怒",
+      "抵达"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9237875288683602,
+    "challengeShare": 0.1382488479262673,
+    "coverageByLevel": {
+      "1": 0.6073903002309469,
+      "2": 0.7205542725173211,
+      "3": 0.8314087759815243,
+      "4": 0.8729792147806005,
+      "5": 0.8960739030023095,
+      "6": 0.9237875288683602,
+      "7": 0.9838337182448037
+    },
+    "aboveLevel": [
+      "延",
+      "着落",
+      "剧组",
+      "吼",
+      "碰上",
+      "一声不吭",
+      "沾",
+      "通告",
+      "辞",
+      "标点",
+      "财务",
+      "制",
+      "传闻",
+      "说真的",
+      "手头",
+      "扛",
+      "烤",
+      "趁"
+    ],
+    "gradedAt": "2026-12-12T07:40:38.632Z"
+  }
+}

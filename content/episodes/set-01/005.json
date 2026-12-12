@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-005",
+  "seriesId": "set-01",
+  "episode": 5,
+  "level": 6,
+  "title": "陆铭上热搜了",
+  "teaser": "陆铭被拍上热搜：过气偶像片场耍大牌。视频到底是谁拍的？",
+  "teaserEn": "Lu Ming hits trending: 'washed-up idol throws tantrum on set.' But who filmed the video?",
+  "previously": "上一集：剧本天天大改，陆铭当众放话不满，工资又延迟发，老赵提醒大家上一个剧组就是这样跑路的。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "你猜怎么着？陆铭上热搜了，词条是“过气偶像片场耍大牌”，视频里他把剧本摔地上骂人！",
+      "en": "Guess what? Lu Ming's trending—the tag says 'washed-up idol throws tantrum on set.' The video shows him slamming the script down and yelling!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？我本子上记着呢，那条摔剧本是三天前下午三点拍的呀。",
+      "en": "No way? It's in my notebook—that script-slamming scene was shot three days ago, at three in the afternoon.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，你没发现吗，视频是今天才冒出来的。",
+      "en": "My God, didn't you notice? The video only surfaced today.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第一，那天片场外人根本进不来；第二，隔了三天才发出来。那视频是怎么走漏风声的？",
+      "en": "One, no outsiders could get on set that day; two, it only went up three days later. So how did the video leak out?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-lou-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，肯定是有人打小报告，把视频卖给营销号了。",
+      "en": "I'm telling you, someone snitched and sold the video to a gossip account.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "好让所有人以为陆铭在耍大牌？那这人可就没安好心了吧。",
+      "en": "Just to make everyone think Lu Ming's a diva? Whoever did that has some nerve.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "还有呢！胖哥炸了，说这是有人往剧组脸上泼脏水，这事儿遮瑕都盖不住。",
+      "en": "And more! Pang blew up, saying someone's throwing mud at the whole crew—this stuff can't even be covered with concealer.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:po-zang-shui"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "然后呢？钱总那边什么反应？",
+      "en": "Then what? How did Mr. Qian react?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "打电话让所有人统一口径，还打包票说这事他能摆平。可上次打包票，结果差点卷钱跑路，我可不买账。",
+      "en": "He called telling everyone to get their story straight and guaranteed he could fix it. But last time he made that guarantee, he nearly took off with the money—count me out, I don't buy it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-mai-zhang",
+        "expr:tong-yi-kou-jing",
+        "expr:da-bao-piao",
+        "expr:pao-lu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "就是，工资都拖了半个月了，谁还信他的保证啊。",
+      "en": "Right, wages are half a month late already—who believes his promises now?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "哎，人来了人来了，陆铭来补妆，都装没事啊。",
+      "en": "Hey, he's coming—Lu Ming's here for touch-ups. Act like nothing's wrong.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他脸好黑，坐那儿一句话不说，比疼得龇牙咧嘴的时候还难看。",
+      "en": "He looks so grim—sitting there silent, looking worse than someone gritting their teeth in pain.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "他刚跟我说了，说他根本没耍大牌，是有人故意拆台，把他的话掐头去尾发出去的。",
+      "en": "He just told me he never threw his weight around—someone deliberately sabotaged him, cutting his words in and out of context.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-tai"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "所以他是说，剧组想让他背黑锅，好转移工资延迟的矛盾？",
+      "en": "So he's saying the crew wants him to take the fall, to shift attention away from the delayed wages?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "对，替制片甩锅呗，他原话是“我不吃这一套”。绝了，这瓜一个接一个。",
+      "en": "Yep, take the blame for the producer. His exact words: 'I'm not swallowing that.' Amazing—these melons just keep coming.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuai-guo"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，什么事都有。报纸都不如手机快，热搜这东西，谁受益谁嫌疑最大。",
+      "en": "It's a film set—anything can happen. Even newspapers can't beat a phone these days. With hot searches, whoever benefits is the prime suspect.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laozhao",
+      "text": "你们想想，工资一黄，热搜一来，眼睛就不盯着钱了。我干灯光的，眼睛毒着呢，什么事儿看不清？",
+      "en": "Think about it—wages go cold, a scandal drops, and suddenly no one's watching the money anymore. I work the lights—I've got sharp eyes, nothing escapes me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "懂了，这是在挡枪啊！那到底是谁拍的？",
+      "en": "Got it—someone's drawing fire away! But who actually filmed it?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我怀疑白露的助理。她带资进组，最想让陆铭下不来台。",
+      "en": "I suspect Bai Lu's assistant. She came in with money behind her—she'd most want Lu Ming humiliated.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我也记了一笔。还有剧务那个小王，天天跟营销号套近乎，坐地铁都刷手机拍到没电。",
+      "en": "I made a note of that too. And there's Xiao Wang from production—always schmoozing gossip accounts, riding the subway scrolling till his phone dies.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "少说话，多干活。陆铭当年红的时候，跑遍大江南北开演唱会，那才叫风光。现在嘛……",
+      "en": "Talk less, work more. When Lu Ming was big, he toured every corner of the country doing concerts—that was glory. Now, well...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "现在嘛，别说了别说了，广播都喊了，准备开机！",
+      "en": "Now, well—okay okay, stop, they're calling it—ready to roll!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，我再翻一下本子……那个视频的角度和高度……",
+      "en": "Wait, let me check my notebook again... the angle and height of that video...",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "全剧组只有一个位置能拍得到——化妆间。就咱们仨待的地方。",
+      "en": "There's only one spot in the whole crew it could've been filmed from—the makeup room. Where the three of us hang out.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天……",
+      "en": "My God...",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laozhao",
+      "text": "别愣着，开机了。回了化妆间再说。",
+      "en": "Stop gawking, we're rolling. Talk when we're back in the makeup room.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "化妆间里就大飞、白露的助理和一个实习生……你猜，到底是谁拍的？要是你被冤枉上热搜，你会当场甩锅自保，还是宁可背黑锅也别伤和气？",
+      "en": "In that room it's just Dafei, Bai Lu's assistant, and an intern... Guess—who filmed it? If you got wrongly accused online, would you shift the blame to protect yourself, or take the fall to keep the peace?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:bei-hei-guo",
+        "expr:shuai-guo"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-xiao-bao-gao",
+      "term": "打小报告",
+      "pinyin": "dǎ xiǎo bàogào",
+      "meaningEn": "to snitch; to tattle (to someone in power)",
+      "register": "spoken",
+      "example": "他老爱找老板打小报告，同事都不待见他。",
+      "exampleEn": "He loves tattling to the boss, so his coworkers can't stand him.",
+      "meaningZh": "向领导或有关的人偷偷告状",
+      "usageNote": "日常口语，带贬义，多用于职场、学校等有上下级关系的地方，语气不算太重。",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-lou-feng-sheng",
+      "term": "走漏风声",
+      "pinyin": "zǒulòu fēngshēng",
+      "meaningEn": "the news leaked out; word got out",
+      "register": "spoken",
+      "example": "年会要裁人的消息走漏风声，办公室一下子炸锅了。",
+      "exampleEn": "Word leaked that there'd be layoffs at the annual meeting, and the office exploded.",
+      "meaningZh": "秘密的消息被传出去",
+      "usageNote": "中性偏贬，用于计划、消息本该保密却被泄露的场合。",
+      "level": 5
+    },
+    {
+      "id": "expr:po-zang-shui",
+      "term": "泼脏水",
+      "pinyin": "pō zāngshuǐ",
+      "meaningEn": "to sling mud at someone; to smear",
+      "register": "spoken",
+      "example": "他自己做错了事，反倒来给我泼脏水。",
+      "exampleEn": "He messed up himself, then turned around and smeared me.",
+      "meaningZh": "故意造谣诋毁别人",
+      "usageNote": "带强烈贬义，用于指责别人恶意抹黑，语气较重。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-mai-zhang",
+      "term": "不买账",
+      "pinyin": "bù mǎizhàng",
+      "meaningEn": "not to buy it; to refuse to be won over",
+      "register": "spoken",
+      "example": "他道了三次歉，我还是不买账。",
+      "exampleEn": "He apologized three times, but I still wasn't buying it.",
+      "meaningZh": "不相信、不接受某人说的话或做法",
+      "usageNote": "很常用的口语，表示不买某人的账，语气直接但不粗鲁。",
+      "level": 5
+    },
+    {
+      "id": "expr:chai-tai",
+      "term": "拆台",
+      "pinyin": "chāi tái",
+      "meaningEn": "to sabotage; to undermine someone (often in public)",
+      "register": "spoken",
+      "example": "开会的时候他当着客户的面拆台，气得经理够呛。",
+      "exampleEn": "He sabotaged the manager in front of the client at the meeting, and the manager was furious.",
+      "meaningZh": "故意让别人出丑、下不来台",
+      "usageNote": "口语，贬义，常指当众或背后拆别人的台，让人难堪。",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-hei-guo",
+      "term": "背黑锅",
+      "pinyin": "bēi hēiguō",
+      "meaningEn": "to take the blame for something you didn't do",
+      "register": "spoken",
+      "example": "项目黄了，最后是实习生背了黑锅。",
+      "exampleEn": "The project failed, and in the end it was the intern who took the fall.",
+      "meaningZh": "替别人承担过错、责任",
+      "usageNote": "非常常用的口语，强调冤枉，替人受过。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuai-guo",
+      "term": "甩锅",
+      "pinyin": "shuǎi guō",
+      "meaningEn": "to shift the blame onto someone else",
+      "register": "slang",
+      "example": "出了问题别急着甩锅，先想想怎么解决。",
+      "exampleEn": "When something goes wrong, don't rush to shift the blame—think about fixing it first.",
+      "meaningZh": "把责任推给别人",
+      "usageNote": "网络流行但已完全日常化，贬义，指推卸责任，语气偏随意。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tong-yi-kou-jing",
+    "expr:da-bao-piao",
+    "expr:pao-lu"
+  ],
+  "mission": {
+    "question": "你猜是谁拍的？化妆间里就三个人——大飞、白露的助理、还有实习生。要是你自己被冤枉上热搜，你会当场甩锅自保，还是宁可背黑锅也别伤和气？",
+    "questionEn": "Who do you think filmed it? If you were wrongly trending online, would you shift the blame to protect yourself, or take the fall to keep the peace?",
+    "mustUse": [
+      "expr:shuai-guo",
+      "expr:bei-hei-guo"
+    ],
+    "starter": "我觉得是……拍的，因为……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:41:35.013Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.91796875,
+    "challengeShare": 0.12840466926070038,
+    "coverageByLevel": {
+      "1": 0.599609375,
+      "2": 0.73046875,
+      "3": 0.787109375,
+      "4": 0.826171875,
+      "5": 0.8984375,
+      "6": 0.91796875,
+      "7": 0.974609375
+    },
+    "aboveLevel": [
+      "耍",
+      "销",
+      "好心",
+      "剧组",
+      "遮",
+      "摆平",
+      "哎",
+      "咧嘴",
+      "掐",
+      "延",
+      "制",
+      "受益",
+      "嫌疑",
+      "盯",
+      "别说",
+      "化妆",
+      "愣",
+      "冤枉",
+      "宁可",
+      "和气"
+    ],
+    "gradedAt": "2026-12-12T07:41:35.022Z"
+  }
+}

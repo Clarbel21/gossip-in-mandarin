@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-010",
+  "seriesId": "neighbors-01",
+  "episode": 10,
+  "level": 6,
+  "title": "楼下年夜饭",
+  "teaser": "除夕夜6号楼头一回在楼下吃年夜饭，刘阿姨和孙大爷居然坐在了一桌——饭还没吃完，老陈就放了个大招。",
+  "teaserEn": "Building 6 hosts its first New Year's Eve dinner downstairs. Liu Ayi and Grandpa Sun end up at the same table—but before dinner's over, Lao Chen drops a bombshell.",
+  "previously": "502原来是兽医研究生，收养了一窝小猫；孙大爷暗示刘阿姨和物业串通，两人明里暗里较上了劲。刘阿姨搬花盆闪了腰住进医院，孙大爷又送来一个没署名的果篮。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，大年三十驿站还开门呢？我下来拿个颜料，结果看见你支桌子。",
+      "en": "Uncle Chen, the pickup station's open on New Year's Eve? I just came down for paint supplies, and I find you setting up a table.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……饺子得就着热气吃。今晚这桌子啊，有点讲究。",
+      "en": "Mm... dumplings need to be eaten hot. This table tonight is a bit special.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，碗筷摆这边！这栋楼三十年头一回在楼下吃年夜饭，你说像不像话？我是说，像不像话的好事！",
+      "en": "Xiao Tang, put the bowls here! First time in thirty years we're having New Year's Eve dinner downstairs—isn't that something? I mean, something good!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，出力可以，别让我表演节目就行。",
+      "en": "...Fine. I'll help, just don't make me perform.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "哎，502抱着猫笼子下来了，全桌一下安静得跟考试似的。敢情这顿饭就是给您俩搭台子的，我们都是陪吃的。",
+      "en": "Hey, 502 just came down holding a cat carrier and the whole table went dead quiet. So this dinner was staged for you two—we're just the supporting cast.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "快快快，小兄弟坐我旁边，猫也坐！来，这块排骨我给你夹的啊。",
+      "en": "Come, come, young man, sit by me—the cat can sit too! Here, this rib, I'm serving it to you myself.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……孙大爷也端着酒过来了啊。为业委会那点事伤和气，不值当。这就跟快递一样，箱子摔了补个盒，里头东西没坏就行。",
+      "en": "Mm... and here comes Grandpa Sun with his drink. Ruining the peace over a bit of committee business isn't worth it. It's just like a package—the box got dinged, you patch it up, and if what's inside is fine, no harm done.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "讲和？我跟你讲道理啊，他上回送果篮我没领情，这回也别指望我领情。",
+      "en": "Make peace? Let me be reasonable here—he sent that fruit basket and I didn't appreciate it; don't expect me to appreciate it this time either.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiang-he",
+        "expr:ling-qing"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧阿姨，孙大爷刚还在那儿说，您上回不领情，这回总得给个面子吧……",
+      "en": "No way, Auntie—he just said, 'You didn't accept my goodwill last time; this time at least give me some face'...",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ling-qing",
+        "expr:bu-ling-qing"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……抬杠归抬杠，饭归饭。你看你俩，筷子都往一个盘子里伸。",
+      "en": "Mm... bickering is bickering, dinner is dinner. Look at you two—your chopsticks keep reaching into the same plate.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我看你们还端着呢，这不早就翻篇了吗。",
+      "en": "You two are still putting on a show—this was water under the bridge ages ago.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-pian"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刚才孙大爷跟我交底了，说果篮是他送的，阿姨住院那趟也是他张罗的。",
+      "en": "Grandpa Sun just came clean to me—the fruit basket was from him, and he was the one who arranged things when Auntie was in the hospital.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他还特意说，物业费那笔账一码归一码，开春照样查。哼……那我就说一句，明年业委会的事，坐下来好好谈。",
+      "en": "And he made a point of saying the property fee accounts are a separate matter—he'll still audit them in spring. Hmph... fine, then I'll say this: next year's committee business, we'll sit down and talk it through properly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "等会儿……陈叔，这俩人怎么就凑到一块儿了？天上掉馅饼都正好掉你们俩嘴里，还偏偏掉今天？",
+      "en": "Hold on... Uncle Chen, how did these two end up at the same table? A pie falls from the sky and it lands right in their mouths—on this exact day?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……我先扫个件啊，这个件挺急的。",
+      "en": "Mm... let me scan this package first, it's urgent.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔！大过年的，驿站能有几个件啊你扫！",
+      "en": "Uncle Chen! It's New Year's—how many packages could there possibly be to scan!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊。就是年前给两边各放风，说对方想聊聊。",
+      "en": "I said nothing, alright. I just quietly dropped word to each of them before the new year that the other wanted to talk.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就说嘛！搞了半天是你设的局！你这张脸，藏都藏不住。",
+      "en": "I knew it! So you set the whole thing up! And that face of yours—can't hide a thing.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……我这张嘴最严了。谁信呢，你们仨都不信。",
+      "en": "Mm... I have the tightest lips in this whole building. Who believes that? None of you three do.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "烟花响了……好好吃啊。这楼啊，热闹了三十年了。",
+      "en": "The fireworks are going... eat well, everyone. This building's been lively for thirty years.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "laochen",
+      "text": "明年这时候……这儿就要拆迁了。物业下个月开始跟开发商办接收手续。",
+      "en": "This time next year... this place is getting demolished. The property office starts the takeover procedures with the developer next month.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "liuayi",
+      "text": "拆……拆迁？我筷子都掉了。三十年，我这楼里教过的学生都当奶奶了，怎么说拆就拆？",
+      "en": "D-Demolished? My chopsticks just fell. Thirty years—students I taught here are grandmothers now. How can they just tear it down?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我月初刚交一年房租……我就不该问今晚的事。等等，那502的猫往哪儿搬？",
+      "en": "I just paid a full year's rent this month... I shouldn't have asked about tonight. Wait—where are 502's cats supposed to go?",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "你说，这最后一顿楼下年夜饭，明年还吃得成吗？要是你家楼要拆了，你是趁早搬，还是想办法留住这个年？",
+      "en": "So tell me—will there even be one more downstairs New Year's dinner? If your building were coming down, would you move out early, or try to hold on to this one last celebration?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jiang-he",
+      "term": "讲和",
+      "pinyin": "jiǎng hé",
+      "meaningEn": "to make peace; to reconcile",
+      "register": "spoken",
+      "example": "他们俩吵了半个月，昨天总算讲和了。",
+      "exampleEn": "After arguing for half a month, they finally made peace yesterday.",
+      "meaningZh": "停止争执，恢复和好",
+      "usageNote": "Neutral, everyday word for patching things up after a quarrel. Often used with 跟 or 和.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-pian",
+      "term": "翻篇",
+      "pinyin": "fān piān",
+      "meaningEn": "to turn the page; to let something go and move on",
+      "register": "spoken",
+      "example": "那次误会的责任在我，我道过歉了，咱们翻篇吧。",
+      "exampleEn": "That misunderstanding was my fault—I've apologized, let's move on.",
+      "meaningZh": "把过去的事当成过去，不再提",
+      "usageNote": "Very common colloquially. Suggests an old conflict is settled and shouldn't be brought up again.",
+      "level": 6
+    },
+    {
+      "id": "expr:ling-qing",
+      "term": "领情",
+      "pinyin": "lǐng qíng",
+      "meaningEn": "to accept and appreciate someone's goodwill",
+      "register": "spoken",
+      "example": "我特意绕路给她带了早餐，她还嫌凉，真是不领情。",
+      "exampleEn": "I went out of my way to bring her breakfast, and she complained it was cold—so ungrateful.",
+      "meaningZh": "接受别人的好意并心存感激",
+      "usageNote": "Often used in the negative 不领情, which sounds a bit reproachful but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-di",
+      "term": "交底",
+      "pinyin": "jiāo dǐ",
+      "meaningEn": "to reveal the whole truth; to lay one's cards on the table",
+      "register": "spoken",
+      "example": "谈判之前，老板先跟我们交了底，说预算最多就这么多。",
+      "exampleEn": "Before the negotiation, the boss laid it out for us: the budget was capped at this amount.",
+      "meaningZh": "把真实情况或底细说出来",
+      "usageNote": "Used when someone finally discloses the key facts, often after holding back. Sounds candid and sincere.",
+      "level": 6
+    },
+    {
+      "id": "expr:fang-feng",
+      "term": "放风",
+      "pinyin": "fàng fēng",
+      "meaningEn": "to drop hints; to leak word informally",
+      "register": "spoken",
+      "example": "公司还没正式通知，但已经有人放风说年底要裁员。",
+      "exampleEn": "The company hasn't announced officially, but someone's been dropping hints about layoffs at year-end.",
+      "meaningZh": "私下透露消息，让对方先知道",
+      "usageNote": "Informal. Often used deliberately—to test the waters or prepare someone for news. 常说“放风声”。",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yī mǎ guī yī mǎ",
+      "meaningEn": "one thing is one thing; to keep separate matters separate",
+      "register": "spoken",
+      "example": "借你的钱我下周一定还，但一码归一码，你迟到还是得道歉。",
+      "exampleEn": "I'll pay you back next week for sure—but that's separate: you were late and you still owe me an apology.",
+      "meaningZh": "两件事分开算，互不牵扯",
+      "usageNote": "Colloquial and firm. Used to insist that a favor or a fight shouldn't affect a separate issue.",
+      "level": 6
+    },
+    {
+      "id": "expr:gan-qing",
+      "term": "敢情",
+      "pinyin": "gǎn qíng",
+      "meaningEn": "so it turns out; so that's what's going on (often with a hint of realization or sarcasm)",
+      "register": "slang",
+      "example": "你天天不接电话，敢情躲在老家打游戏呢？",
+      "exampleEn": "You never answer your phone—turns out you've been hiding at home playing games?",
+      "meaningZh": "原来如此，表示恍然大悟，常带点调侃",
+      "usageNote": "Very northern colloquial. Often sarcastic: “敢情你早就知道了”。Not rude, but informal.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-ling-qing",
+    "expr:tai-gang",
+    "expr:shang-he-qi"
+  ],
+  "mission": {
+    "question": "你觉得刘阿姨和孙大爷这算是真讲和了，还是只是过年给大家一个面子？要是你，会翻篇还是会继续抬杠？",
+    "questionEn": "Do you think Liu Ayi and Grandpa Sun really made peace, or are they just saving face for New Year's? If it were you, would you let it go or keep arguing?",
+    "mustUse": [
+      "expr:jiang-he",
+      "expr:fan-pian"
+    ],
+    "starter": "我觉得他们……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:33:15.181Z",
+  "focus": {
+    "words": [
+      "接收"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.916015625,
+    "challengeShare": 0.13060428849902533,
+    "coverageByLevel": {
+      "1": 0.595703125,
+      "2": 0.744140625,
+      "3": 0.794921875,
+      "4": 0.849609375,
+      "5": 0.880859375,
+      "6": 0.916015625,
+      "7": 0.953125
+    },
+    "aboveLevel": [
+      "热气",
+      "栋",
+      "年夜饭",
+      "不像话",
+      "哎",
+      "笼子",
+      "业",
+      "指望",
+      "罗",
+      "哼",
+      "凑",
+      "偏偏",
+      "设",
+      "开发商",
+      "月初",
+      "趁早"
+    ],
+    "gradedAt": "2026-12-12T07:33:15.188Z"
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-011",
+  "seriesId": "family-01",
+  "episode": 11,
+  "level": 6,
+  "title": "相亲对象在隔壁桌",
+  "teaser": "年夜饭桌上，三姨突然宣布给佳佳介绍对象——人就在隔壁桌坐着呢。",
+  "teaserEn": "At the New Year's dinner table, Aunt Three announces she's set Jiajia up on a blind date—and the guy is sitting at the next table.",
+  "previously": "寿宴上大家闹翻了天：查出新娘小敏是二舅公司的会计，二舅饭桌风波后退了群，志强还私信佳佳借五万。姥姥一句玩笑话，眼看就要变成真的了。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，站这儿呢！票不好取吧？我跟你说，今晚这顿饭有情况，你心里有个数。",
+      "en": "Sis, over here! Train tickets were a pain to get, huh? Listen, tonight's dinner has something going on—keep your guard up.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "什么情况？你每次都卖关子，说。",
+      "en": "What kind of situation? You always leave me hanging. Spit it out.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈最近老打听你几点到家、坐几排，还跟大舅妈打了两个电话。我总觉得跟大舅家婚礼翻篇之后有点关系。",
+      "en": "Mom keeps asking what time you arrive and where you're sitting, and she called Aunt One twice. I feel like it's connected somehow, now that the wedding drama's behind us.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-pian"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行，我随口一问啊——她连我坐几排都关心，至于吗？",
+      "en": "Okay, just asking casually—which row I sit in? Really, is that necessary?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，可算到了！来来坐这边，挨着我。这孩子瘦的，平时一个人在杭州也不好好吃饭。",
+      "en": "Jiajia, finally you're here! Come sit next to me. Look how thin you are—you never eat properly living alone in Hangzhou.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，我挺好的，真不用操心我吃饭。",
+      "en": "Aunt Three, I'm doing fine. You really don't need to worry about my eating.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "大舅妈今儿笑容可真多，一句话不对就递菜，我看着都累。我妈说了，这叫场面。",
+      "en": "Aunt One's smiling so much tonight—she hands over dishes the second anyone pauses. Watching her is exhausting. My mom says that's called keeping up appearances.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你们讲，婚礼的事都翻篇了，见好就收，别再提。大过年的，咱们高高兴兴吃顿饭。",
+      "en": "Let me tell you all, the wedding stuff is over—quit while you're ahead and stop bringing it up. It's New Year's; we eat happily.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fan-pian",
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "不过呢，有件事正好趁人齐说一声。佳佳呀，三姨给你介绍了个对象。",
+      "en": "But, now that everyone's here, one thing. Jiajia—Aunt Three has found you a match.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……介绍对象？介绍谁？什么时候的事，我怎么一点都不知道？",
+      "en": "A match? Who? Since when? How come I've heard nothing about this?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jie-shao-dui-xiang"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "人就在隔壁桌，一会儿过来敬酒。我跟你大舅妈合计好的，你看着办就行。",
+      "en": "He's at the next table and will come over to toast in a bit. Your Aunt One and I arranged it—you just play along.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我才懒得管呢。三姨，您这口气，哪是商量啊，这是通知吧？",
+      "en": "Like I could care less. Aunt Three, with that tone of yours—this isn't discussing anything with me, it's a notice.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "通知就通知，没得商量。都张罗好了，你敢说不成？",
+      "en": "Fine, a notice then—there's nothing to discuss. It's all set up. What, you dare say no?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mei-de-shang-liang"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "哎姐，其实人家小伙子条件真不赖，你就当认识个朋友嘛，我这不是给你补台——",
+      "en": "Hey sis, the guy's actually not bad. Just treat it as meeting a new friend—I'm trying to help you out here—",
+      "tone": "setup",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，你闭嘴吧，你越描越黑。",
+      "en": "Haohao, shut it—you're making it worse.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "好，我小声点。但我听说这事儿是大舅妈求我妈办的，算是给那边做人情……你懂我意思吧。",
+      "en": "Fine, I'll keep it down. But I heard Aunt One begged Mom to arrange this—it's a favor for their side... you know what I mean.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "合着我不是相亲，我是还人情债？这哪叫牵线，这叫往我头上泼脏水，回头不成了算我欠大舅妈家一个人情？",
+      "en": "So I'm not going on a date, I'm paying off a favor? That's not matchmaking, that's throwing mud on me—like I owe Aunt One's family something.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:po-zang-shui"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，你少插嘴！佳佳，我好心好意给你张罗，你还敢不领情？我不是爱管闲事的人啊。",
+      "en": "Wang Hao, stay out of this! Jiajia, I went to all this trouble for you and you won't even appreciate it? I'm not a busybody, you know.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-ling-qing"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "人家条件我早打听清楚了：本地人，有房，在银行上班。十有八九你能看上。",
+      "en": "I already checked him out thoroughly: local, owns a place, works at a bank. Nine times out of ten you'll like him.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "闹了半天，就因为姥姥那句玩笑话？我说过想找个会做饭的，你们还真敢当真。",
+      "en": "So after all this, it's because of Grandma's joke? I said I wanted someone who can cook—you actually took that seriously.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "玩笑话也是话，我记性好着呢。",
+      "en": "A joke is still words. My memory's just fine.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行行行。还十有八九能看上呢——您想得美，看不上又怎样，罚我多吃两碗饭啊？",
+      "en": "Fine, fine. \"Nine times out of ten I'll like him\"? Dream on. And if I don't, what then, do I get penalized with two extra bowls of rice?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shi-you-ba-jiu",
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，你俩这嘴，一个不让一个。哎——别吵了别吵了，隔壁桌有人站起来了。",
+      "en": "Unbelievable, you two—neither backs down. Hey—okay, stop arguing, someone's getting up from the next table.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "端着酒杯，冲咱这边来了……不会吧。",
+      "en": "Holding a wine glass, coming this way... no way.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，你脸色怎么变了？认识啊？",
+      "en": "Sis, why did your face just change? You know him?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "高中同学。当年跟我表白，我当场拒绝的那个。",
+      "en": "A high school classmate. The one who confessed to me back then—and I turned him down on the spot.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……你说这顿饭，我该怎么下嘴？浩浩，你先替我挡一下，还是说，我该自己迎上去？",
+      "en": "...Tell me, how am I supposed to get through this dinner? Haohao, block for me first—or should I just face him myself?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jie-shao-dui-xiang",
+      "term": "介绍对象",
+      "pinyin": "jièshào duìxiàng",
+      "meaningEn": "to set someone up; to introduce a potential romantic partner",
+      "register": "spoken",
+      "example": "我姑妈总想给我介绍对象，说她同事的女儿特别好。",
+      "exampleEn": "My aunt is always trying to set me up, saying her colleague's daughter is wonderful.",
+      "meaningZh": "给单身的人牵线搭桥，介绍潜在的恋爱或结婚对象",
+      "usageNote": "Very common in Chinese family contexts, especially around holidays when relatives play matchmaker. Neutral, no negative tone by itself, but often carries the flavor of family pressure.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-de-shang-liang",
+      "term": "没得商量",
+      "pinyin": "méi de shāngliang",
+      "meaningEn": "no room for negotiation; not up for discussion",
+      "register": "spoken",
+      "example": "周五晚上我要加班，这周聚会改下周，没得商量。",
+      "exampleEn": "I have to work late Friday, so the get-together moves to next week—no negotiating.",
+      "meaningZh": "完全没有商量的余地，必须照办",
+      "usageNote": "Firm and a bit blunt; often used jokingly between friends but can sound bossy from elders. Safe in casual speech.",
+      "level": 5
+    },
+    {
+      "id": "expr:po-zang-shui",
+      "term": "泼脏水",
+      "pinyin": "pō zāngshuǐ",
+      "meaningEn": "to sling mud at someone; to smear someone unfairly",
+      "register": "spoken",
+      "example": "项目黄了就说是我拖后腿，这不是泼脏水吗？",
+      "exampleEn": "The project failed and now they say I held it back—isn't that just slinging mud at me?",
+      "meaningZh": "故意把坏名声、责任强加到别人身上，败坏别人的名声",
+      "usageNote": "Used when someone unfairly shifts blame or damages another's reputation. Strongly negative toward the person doing the smearing, but fine in casual complaint.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-ling-qing",
+      "term": "不领情",
+      "pinyin": "bù lǐngqíng",
+      "meaningEn": "to not appreciate someone's kindness or effort",
+      "register": "spoken",
+      "example": "我特意绕路给她带了热包子，她居然不领情，说不喜欢吃面食。",
+      "exampleEn": "I went out of my way to bring her warm steamed buns, but she didn't appreciate it at all—said she doesn't like wheat food.",
+      "meaningZh": "别人付出了好意，自己却不接受、不感激",
+      "usageNote": "Common in family arguments; the speaker feels their goodwill was wasted. Mildly reproachful tone, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-le-ban-tian",
+      "term": "闹了半天",
+      "pinyin": "nào le bàntiān",
+      "meaningEn": "so after all that...; turns out (with mild exasperation)",
+      "register": "spoken",
+      "example": "闹了半天你约我就是想借我的自行车啊？",
+      "exampleEn": "So after all that, you asked me out just to borrow my bike?",
+      "meaningZh": "折腾、议论了很久之后发现真相，常带无奈或失望的语气",
+      "usageNote": "Expresses 'all that fuss, and it was just this?!' Slight complaint or sarcasm, very natural in chat.",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-you-ba-jiu",
+      "term": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "meaningEn": "nine times out of ten; very likely",
+      "register": "spoken",
+      "example": "他下班从来不做饭，十有八九又在点外卖。",
+      "exampleEn": "He never cooks after work—nine times out of ten he's ordering delivery again.",
+      "meaningZh": "可能性非常大，八九不离十",
+      "usageNote": "Casual way to say something is highly likely. Neutral, usable anywhere in conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-de-mei",
+      "term": "想得美",
+      "pinyin": "xiǎng de měi",
+      "meaningEn": "dream on; in your dreams; wishful thinking",
+      "register": "spoken",
+      "example": "你想让我替你值周末的班？想得美。",
+      "exampleEn": "You want me to cover your weekend shift? Dream on.",
+      "meaningZh": "你想得太好了，不可能，做梦去吧",
+      "usageNote": "Playful or teasing way to shoot down someone's unrealistic hope. Between friends it's joking; to a stranger it can sound dismissive.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-tai",
+    "expr:fan-pian",
+    "expr:jian-hao-jiu-shou"
+  ],
+  "mission": {
+    "question": "如果你是佳佳，当场会怎么应对三姨这顿'没得商量'的安排？你敢不敢直接拒绝，还是先看一眼再说？",
+    "questionEn": "If you were Jiajia, how would you handle Aunt Three's 'no-discussion' setup on the spot? Would you dare refuse directly, or take a look first?",
+    "mustUse": [
+      "expr:mei-de-shang-liang",
+      "expr:xiang-de-mei"
+    ],
+    "starter": "要是我，我肯定……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:20:07.992Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9332023575638507,
+    "challengeShare": 0.11350293542074363,
+    "coverageByLevel": {
+      "1": 0.650294695481336,
+      "2": 0.787819253438114,
+      "3": 0.8467583497053045,
+      "4": 0.8703339882121808,
+      "5": 0.9056974459724951,
+      "6": 0.9332023575638507,
+      "7": 0.9744597249508841
+    },
+    "aboveLevel": [
+      "操心",
+      "趁",
+      "不知",
+      "敬酒",
+      "合计",
+      "懒得",
+      "口气",
+      "罗",
+      "哎",
+      "人情",
+      "插嘴",
+      "好心",
+      "好意",
+      "当真",
+      "记性",
+      "表白",
+      "迎"
+    ],
+    "gradedAt": "2026-12-12T07:20:08.000Z"
+  }
+}

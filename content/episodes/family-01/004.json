@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-004",
+  "seriesId": "family-01",
+  "episode": 4,
+  "level": 6,
+  "title": "五万块，借不借",
+  "teaser": "志强开口借五万还让保密，佳佳还在纠结，三姨的电话就来了。",
+  "teaserEn": "Zhiqiang asks Jiajia for 50,000 yuan and swears her to secrecy — before she can decide, Third Aunt's call comes in.",
+  "previously": "三姨套话得知新娘小敏是二舅公司的会计，婚事是二舅介绍的，姥姥却在群里发语音说这个婚她不同意。散会后志强私信佳佳：借我五万，别告诉我妈。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，睡了没？没睡正好，出事了——志强昨晚私信我，开口就借五万。",
+      "en": "Haohao, you up? Good, something's happened — Zhiqiang messaged me last night asking to borrow fifty thousand.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？服了，这波操作给了我深深的震撼，谁半夜张嘴借钱啊？",
+      "en": "Seriously? Unbelievable. That move left me deeply shaken — who asks to borrow money in the middle of the night?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "更绝的在后头，他还补了一句：这事别告诉我妈。",
+      "en": "The best part comes after — he added: don't tell my mom about this.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。亲妈都不能说？那我更得听了，然后呢然后呢？",
+      "en": "My mom's next door, let me whisper. Can't even tell his own mom? Now I really have to hear this — and then?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我捋了一下，他这婚事急得反常，请帖上新娘连正脸都没有，就一个背影。",
+      "en": "I pieced it together — the wedding is rushed in a weird way, and on the invitation the bride shows no face, just her back.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "可大舅妈朋友圈晒新公寓呢，两侧都是落地窗，亮堂得跟样板间似的。",
+      "en": "But Auntie One's been posting their new apartment — floor-to-ceiling windows on both sides, bright as a showroom.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "对，婚礼主题还叫什么\"星空飞船\"，光布置就得小二十万吧。",
+      "en": "Right, and the wedding theme is apparently \"starry spaceship\" — the decorations alone must cost close to two hundred thousand.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "请帖上还写着放华语老歌怀旧专场呢。人家大老板，怎么会手头紧呢？",
+      "en": "The invitation even promises a nostalgic Chinese classics playlist. Such a big boss — how could he possibly be short on cash?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shou-tou-jin"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "那还用说，大老板缺的从来都是\"小钱\"。",
+      "en": "Of course — big bosses are only ever short on \"small money.\"",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:na-hai-yong-shuo"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我看他朋友圈，蜜月都定好了，直飞高原，这架势不像缺钱的样子。",
+      "en": "His posts show the honeymoon's all set — direct flight to the plateau. Doesn't exactly look like someone short on money.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "等等，我想起来了，昨晚偷听我妈打电话——志强去年找老同学借过两万，到现在没还。",
+      "en": "Wait, I remember now — I overheard my mom on the phone. Zhiqiang borrowed twenty thousand from an old classmate last year and still hasn't paid it back.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我说呢！怪不得放着家里人不借，跑来找我这个八百年不联系的表妹。",
+      "en": "That explains it! No wonder he skips his own family and comes to a cousin he hasn't talked to in ages.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "得亏他找的是你，要找我，我考公的早饭钱都得搭进去。",
+      "en": "Lucky he came to you. If it were me, even my breakfast money for exam prep would go into it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dei-kui"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你这话等于什么都没说。所以我现在纠结的就一个：借，怕打水漂；不借……",
+      "en": "What you just said amounts to nothing. So here's my one big dilemma: if I lend it, the money's probably gone; if I don't...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "不借又抹不开面子，是吧？服了，这题比我行测还难。",
+      "en": "You can't refuse without feeling awkward about the face thing, right? Ugh, this question is harder than my civil-service exam.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "五万不是小数，最后多半伤和气，钱和亲戚两头空。",
+      "en": "Fifty thousand is no small sum — it'll probably end up hurting family ties, losing both the money and the relative.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我跟你们讲——天下没有不透风的墙，志强的事，我早听说风声了。",
+      "en": "Jiajia, let me tell you — no wall is airtight. I heard about Zhiqiang's situation ages ago.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你先沉住气，千万别急着转账；见面聊的时候跟他打太极，拖两天看看。",
+      "en": "Keep your composure, and whatever you do don't rush to transfer anything. When you talk to him, stall him for a couple of days and see what happens.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chen-zhu-qi",
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "亲戚之间互相给予帮助没错，但不能不明不白。哎说到不明不白，你们二舅那个投资……哎呀，跑题了，回来回来。",
+      "en": "Relatives helping each other is fine, but not blindly. Oh, speaking of blind — your Second Uncle's investment... oops, I'm off track, back to the point.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "这语音两分半，信息量比我俩聊半小时都多。",
+      "en": "That voice message was two and a half minutes — more information than our half-hour chat.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "二舅那个我听过，在隔壁城镇搞什么养老基地，说是要引进德国仪器。",
+      "en": "I've heard about Second Uncle's thing — some elder-care complex in the next town over, supposedly importing German equipment.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我还听说他名片上印着\"秘书长\"，自己封的，乐死我了。",
+      "en": "I heard his business card says \"Secretary-General\" — a title he gave himself. Kills me.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "行了，统一口径：这事打死我不说，你放一百个心，我拍胸脯保证。",
+      "en": "Okay, we're on the same page: I'll take this to my grave. Relax, I swear on my chest.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我再打包票：我妈那边的电话，我帮你盯着，有风吹草动我第一时间报信。",
+      "en": "And I'll guarantee it again: I'll keep an eye on my mom's calls for you, and report the moment anything stirs.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，再问一句啊，我不是爱管闲事的人——志强是不是找你借钱了？",
+      "en": "Jiajia, one more question — and I'm not one to meddle — did Zhiqiang ask you for money?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……他消息怎么这么快？浩浩，你刚才不是拍着胸脯说……",
+      "en": "...How is information traveling this fast? Haohao, didn't you just swear on your chest that...",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "算了，先别管她怎么知道的。就问你一句：这五万，换作是你，你借不借？",
+      "en": "Forget how she found out. Just answer me one thing: if it were you, would you lend that fifty thousand?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shou-tou-jin",
+      "term": "手头紧",
+      "pinyin": "shǒu tóu jǐn",
+      "meaningEn": "to be short on money; strapped for cash",
+      "register": "spoken",
+      "example": "这个月房租交完，我手头紧，聚餐就先不去了。",
+      "exampleEn": "After paying rent this month I'm strapped for cash, so I'll skip the group dinner.",
+      "meaningZh": "手边的钱不够，经济紧张",
+      "usageNote": "Very common everyday phrase, said about oneself or others with no rudeness; often softens an actual request for money.",
+      "level": 5
+    },
+    {
+      "id": "expr:mo-bu-kai-mian-zi",
+      "term": "抹不开面子",
+      "pinyin": "mǒ bu kāi miàn zi",
+      "meaningEn": "to find it hard to refuse or speak up for fear of embarrassment or hurting face",
+      "register": "spoken",
+      "example": "同事总让我帮他加班，我抹不开面子，一直没拒绝。",
+      "exampleEn": "A coworker keeps asking me to cover his overtime; I can't bring myself to refuse.",
+      "meaningZh": "碍于情面，不好意思拒绝或开口",
+      "usageNote": "Used when someone can't say no because of social awkwardness; mildly self-critical or teasing tone, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:shang-he-qi",
+      "term": "伤和气",
+      "pinyin": "shāng hé qi",
+      "meaningEn": "to hurt the harmony or relationship between people",
+      "register": "spoken",
+      "example": "合伙做生意最怕的就是账算不清，最后伤了和气。",
+      "exampleEn": "The worst thing about business partnerships is unclear accounts that end up ruining the friendship.",
+      "meaningZh": "破坏彼此之间的友好关系",
+      "usageNote": "Often used with 别 or 怕 when talking about arguments over money or disagreements; neutral, everyday.",
+      "level": 5
+    },
+    {
+      "id": "expr:chen-zhu-qi",
+      "term": "沉住气",
+      "pinyin": "chén zhù qì",
+      "meaningEn": "to stay calm; keep one's composure; not act rashly",
+      "register": "spoken",
+      "example": "面试没回音别慌，先沉住气，过两天再问。",
+      "exampleEn": "Don't panic if the interview goes quiet — stay calm and follow up in a couple of days.",
+      "meaningZh": "克制情绪，不慌不忙，不急着行动",
+      "usageNote": "Common advice before making a decision or in a tense moment; encouraging tone, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-tai-ji",
+      "term": "打太极",
+      "pinyin": "dǎ tài jí",
+      "meaningEn": "to stall, dodge, or give evasive non-answers; to string someone along",
+      "register": "spoken",
+      "example": "问他什么时候签合同，他就一直打太极，不给你准话。",
+      "exampleEn": "Ask him when he'll sign the contract and he just dodges, never giving you a straight answer.",
+      "meaningZh": "故意回避、敷衍推脱，不给明确答复",
+      "usageNote": "Borrowed from tai chi; slightly critical when describing someone else, but can be a deliberate tactic without being insulting.",
+      "level": 6
+    },
+    {
+      "id": "expr:pai-xiong-pu",
+      "term": "拍胸脯",
+      "pinyin": "pāi xiōng pú",
+      "meaningEn": "to slap one's chest and vow confidently; to assure someone emphatically",
+      "register": "spoken",
+      "example": "他拍胸脯说周五一定交稿，结果又拖了一周。",
+      "exampleEn": "He swore up and down he'd submit by Friday, then dragged it out another week.",
+      "meaningZh": "很有把握地做出保证",
+      "usageNote": "Vivid everyday image for a confident promise; sometimes used mockingly when the promise later falls through.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-bao-piao",
+      "term": "打包票",
+      "pinyin": "dǎ bāopiào",
+      "meaningEn": "to guarantee something; to promise it will definitely happen",
+      "register": "spoken",
+      "example": "天气预报说没雨，但谁也不敢打包票，伞还是带上吧。",
+      "exampleEn": "The forecast says no rain, but nobody can guarantee it — bring an umbrella anyway.",
+      "meaningZh": "对事情的结果做出完全的保证",
+      "usageNote": "Strong assurance, often in the negative (不敢打包票) when someone isn't fully certain; casual and common.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:wo-shuo-ne",
+    "expr:dei-kui",
+    "expr:na-hai-yong-shuo"
+  ],
+  "mission": {
+    "question": "如果你是佳佳，这五万你借不借？借了怕打水漂，不借又怕伤和气，你站哪边？",
+    "questionEn": "If you were Jiajia, would you lend the 50,000? Lend it and it might never come back; refuse and you hurt family ties — which side are you on?",
+    "mustUse": [
+      "expr:mo-bu-kai-mian-zi",
+      "expr:shang-he-qi"
+    ],
+    "starter": "要是我，我肯定不借，因为……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:13:01.067Z",
+  "focus": {
+    "words": [
+      "高原",
+      "华语",
+      "飞船",
+      "两侧",
+      "秘书长",
+      "给予",
+      "仪器",
+      "城镇",
+      "深深"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9356060606060606,
+    "challengeShare": 0.12075471698113208,
+    "coverageByLevel": {
+      "1": 0.6401515151515151,
+      "2": 0.7670454545454546,
+      "3": 0.8200757575757576,
+      "4": 0.8693181818181818,
+      "5": 0.8882575757575758,
+      "6": 0.9356060606060606,
+      "7": 0.9734848484848485
+    },
+    "aboveLevel": [
+      "开口",
+      "震撼",
+      "反常",
+      "请帖",
+      "公寓",
+      "落地",
+      "堂",
+      "怀旧",
+      "蜜月",
+      "架势",
+      "怪不得",
+      "漂",
+      "亲戚",
+      "哎",
+      "哎呀",
+      "德",
+      "口径",
+      "盯"
+    ],
+    "gradedAt": "2026-12-12T07:13:01.077Z"
+  }
+}

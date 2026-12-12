@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-011",
+  "seriesId": "dating-01",
+  "episode": 11,
+  "level": 6,
+  "title": "我们真开店了？",
+  "teaser": "三个人真把火锅店盘下来了，第一周就亏钱，连王先生都杀回来了。",
+  "teaserEn": "They actually bought the hotpot place—and lost money in week one. Even Mr. Wang is back.",
+  "previously": "上集苏苏戳穿了王先生的\"海归\"人设，礼貌拒绝了他；Coco答应来火锅店，还捎话：老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，这家店在胡同儿里位置多好，可第一周账一算，亏了一万二。",
+      "en": "I'm telling you, this spot in the alley is great, but week one we're down twelve thousand.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "一万二……我妈知道了能心疼得睡不着觉，我都不敢给她打电话汇报。",
+      "en": "Twelve thousand... if my mom found out she'd be too upset to sleep. I don't even dare call her to report it.",
+      "tone": "confiding",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "手头紧就直说，绕什么弯子。",
+      "en": "We're short on cash, just say it. No need to beat around the bush.",
+      "tone": "deadpan",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:shou-tou-jin"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的，主要是我上周让燃气公司来查过，怕煤气漏了，这不也是为了安全嘛。",
+      "en": "Honestly, mainly I had the gas company come check last week—worried the gas was leaking. But that's for safety, right?",
+      "tone": "excited",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。查完之后呢？",
+      "en": "Stop. And after the inspection?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "之后……之后师傅说管子老化，换了一下，也不贵。",
+      "en": "After... the guy said the pipes were old, so we replaced them. Not expensive.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "susu",
+      "text": "不贵？表在这儿呢，光这一项就三千八。你们帮我分析分析，这钱花得值不值？",
+      "en": "Not expensive? It's right here in the spreadsheet—3800 for that item alone. Help me analyze: was it worth it?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "表做得挺漂亮，可惜一个客人没看它一眼。数据再漂亮，救不了空桌子。",
+      "en": "The spreadsheet's lovely, pity not a single customer ever looked at it. Pretty data can't fill empty tables.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "行吧，这跟头算我栽的，我认。那阿诚呢，免单那部分谁负责？",
+      "en": "Fine, this stumble is mine, I admit it. Then Acheng—who's responsible for all the free meals?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "不是不是，就……朋友来嘛，哪能收钱，真的。",
+      "en": "No no, friends come over, how could I charge them? Really.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，免单几次？",
+      "en": "Just one question: how many free meals?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "呃，这个……次数不重要，重要的是感情，你们怎么这样。",
+      "en": "Uh, well... the number doesn't matter, what matters is friendship. Why are you guys like this?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？账本上八次免单，一次都没记名字。别打太极了，说。",
+      "en": "Where's the evidence? Eight free meals in the books, not one name recorded. Stop dodging—talk.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "好好好，八次，我背锅还不行吗……其实有几次是请隔壁基督教堂唱诗班的李哥，人家上次还送了我们一箱饮料呢。",
+      "en": "Fine, fine, eight times, I'll take the blame, okay... Actually some were for Brother Li from the church choir next door—he even gave us a case of drinks.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "捐赠一箱饮料，换八顿火锅？这个买卖我综合评分给负三分。",
+      "en": "One case of drinks for eight hotpot dinners? My composite score for that deal: minus three.",
+      "tone": "teasing",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "昨天供应商来吵，我在谈判桌上就说了一句：胳膊拧不过大腿，人家大公司，你跟人家耗什么？阿诚当场就不吭声了。",
+      "en": "The supplier came arguing yesterday. At the negotiating table I said one thing: you can't twist your arm against a thigh—they're a big company, why fight them? Acheng went quiet on the spot.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ge-bo-ning-bu-guo-da-tui"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那我不领情是不对……以前人家让了步，我还觉得丢面子。这次不一样，真的，我改。",
+      "en": "It was wrong of me not to appreciate it... Before, when people made concessions, I felt I lost face. This time it's different, really, I'll change.",
+      "tone": "confiding",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:bu-ling-qing"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "那咱仨约好，以后有事先交底，谁也别背后自作主张，行不行？",
+      "en": "Then let's all agree: level with each other first, nobody acts behind the others' backs. Deal?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "行！拉钩发誓那种……哎你笑什么。",
+      "en": "Deal! Pinky-swear level serious... hey, what are you laughing at?",
+      "tone": "excited",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "susu",
+      "text": "没什么，我电话响了，是我妈，果然。",
+      "en": "Nothing, my phone's ringing—it's my mom. Of course.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "妈，我们不开音乐会，店里放国歌也不能把客人唱回来……什么投资人？",
+      "en": "Mom, we're not holding a concert—even playing the national anthem won't sing customers back in... What investor?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我说了你可别拆台啊——她今晚要带一位投资人到店里，半句话没说完就把电话挂了。",
+      "en": "Don't sabotage me here—she's bringing an investor to the shop tonight, and hung up before finishing her sentence.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chai-tai"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "投资人？你妈的人才库什么时候升级到投资板块了。",
+      "en": "An investor? When did your mom's talent pool upgrade to an investment division?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，来就来呗，多个朋友多条路，真的。",
+      "en": "I'm telling you, let them come—more friends, more paths. Really.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你上次也是这么说的，然后呢？",
+      "en": "You said the same thing last time. And then?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样……哎，有人推门了。",
+      "en": "Why are you guys like this... hey, someone's pushing the door open.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这口罩一摘——我可没说风凉话，我早说过他会回来的。",
+      "en": "Once that mask comes off—I'm not making snide remarks, I told you he'd come back.",
+      "tone": "twist",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "王先生？！",
+      "en": "Mr. Wang?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "好久不见。他刚说，这次换他请我们吃锅底。信吗？你们要是我，这钱收还是不收？",
+      "en": "Long time no see. He just said this time it's his treat for the broth. Would you believe him? If you were me, would you take the money?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shou-tou-jin",
+      "term": "手头紧",
+      "pinyin": "shǒu tóu jǐn",
+      "meaningEn": "to be short on money",
+      "register": "spoken",
+      "example": "这个月房租一交，我手头紧得很。",
+      "exampleEn": "After paying rent this month, I'm really short on cash.",
+      "meaningZh": "钱不够用，经济紧张",
+      "usageNote": "Very common, neutral way to say you're low on cash; not impolite.",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-guo",
+      "term": "背锅",
+      "pinyin": "bēi guō",
+      "meaningEn": "to take the blame (possibly for others)",
+      "register": "slang",
+      "example": "项目黄了，最后是新来的实习生背的锅。",
+      "exampleEn": "When the project flopped, it was the new intern who took the blame.",
+      "meaningZh": "替别人承担责任、挨骂",
+      "usageNote": "Very colloquial; often implies the blame may be unfair or taken willingly.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-tai-ji",
+      "term": "打太极",
+      "pinyin": "dǎ tài jí",
+      "meaningEn": "to dodge; to give evasive non-answers",
+      "register": "spoken",
+      "example": "问他钱花哪儿了，他就跟我打太极，半天说不出一句实话。",
+      "exampleEn": "I asked where the money went and he just dodged, never giving a straight answer.",
+      "meaningZh": "故意回避问题，不正面回答",
+      "usageNote": "Used when someone dodges questions with vague answers; mildly critical but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-ling-qing",
+      "term": "不领情",
+      "pinyin": "bù lǐng qíng",
+      "meaningEn": "to not appreciate someone's kindness or goodwill",
+      "register": "spoken",
+      "example": "我特意绕路给她带了早餐，她还不领情。",
+      "exampleEn": "I made a detour to bring her breakfast, and she didn't even appreciate it.",
+      "meaningZh": "别人对你好却不接受、不感激",
+      "usageNote": "Everyday phrase, often used about rejected favors; slightly reproachful.",
+      "level": 5
+    },
+    {
+      "id": "expr:ge-bo-ning-bu-guo-da-tui",
+      "term": "胳膊拧不过大腿",
+      "pinyin": "gē bo nǐng bú guò dà tuǐ",
+      "meaningEn": "the weak can't beat the strong; you can't fight a much more powerful opponent",
+      "register": "spoken",
+      "example": "跟大公司打官司耗不起，胳膊拧不过大腿，还是谈和解吧。",
+      "exampleEn": "You can't afford a lawsuit against a big company—the weak arm can't twist the strong thigh. Better settle.",
+      "meaningZh": "弱势一方斗不过强势一方",
+      "usageNote": "Common folk saying used to advise someone not to fight a hopeless battle; folksy but not rude.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:jiao-di",
+    "expr:chai-tai",
+    "expr:shuo-feng-liang-hua"
+  ],
+  "mission": {
+    "question": "王先生说这次是真心入股帮我们，你信吗？你要是我，收还是不收？",
+    "questionEn": "Mr. Wang says he genuinely wants to invest this time. Do you believe him? If you were me, would you take the money?",
+    "mustUse": [
+      "expr:da-tai-ji",
+      "expr:ge-bo-ning-bu-guo-da-tui"
+    ],
+    "starter": "我就问一句，一个之前",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:10:05.477Z",
+  "focus": {
+    "words": [
+      "胡同儿",
+      "基督教",
+      "国歌",
+      "捐赠"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9483471074380165,
+    "challengeShare": 0.08264462809917356,
+    "coverageByLevel": {
+      "1": 0.621900826446281,
+      "2": 0.756198347107438,
+      "3": 0.8099173553719008,
+      "4": 0.8657024793388429,
+      "5": 0.9173553719008265,
+      "6": 0.9483471074380165,
+      "7": 0.9834710743801653
+    },
+    "aboveLevel": [
+      "燃气",
+      "管子",
+      "老化",
+      "一眼",
+      "栽",
+      "免",
+      "堂",
+      "火锅",
+      "耗",
+      "钩",
+      "发誓",
+      "哎",
+      "板块",
+      "口罩"
+    ],
+    "gradedAt": "2026-12-12T07:10:05.482Z"
+  }
+}

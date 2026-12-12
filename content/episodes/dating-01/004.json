@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-004",
+  "seriesId": "dating-01",
+  "episode": 4,
+  "level": 6,
+  "title": "小雅要见前夫",
+  "teaser": "嘴上说不见老周的小雅，三天没睡好——最后她决定去，还带上了两个",
+  "teaserEn": "Xiaoya claims she won't see her ex-husband, then can't sleep for three days. She decides to go — and drags her friends along as backup.",
+  "previously": "苏苏发现王先生的\"海归\"是假的，决定礼貌拒绝。阿诚的网恋对象Coco答应下周五来火锅店见面，临走却带来一句话：老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "毛肚我涮好了啊……哎，小雅，你这黑眼圈，是眼影没卸干净吧？",
+      "en": "I cooked the tripe for you... Hey, Xiaoya, those dark circles—or is that eye shadow you didn't wash off?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "开玩笑。我这三天一共睡了七个小时，你算算够不够。",
+      "en": "Funny. I've slept seven hours total in three days. Do the math.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "我就问一句，你到底想不想见老周？",
+      "en": "Just one question: do you actually want to see Lao Zhou or not?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "不见。有什么好见的，都翻篇的人了。",
+      "en": "No. What's there to see? That chapter's closed.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，证据来了啊——你手机三天搜了八次\"南山咖啡\"，昨天帮你拿外卖的时候我瞅见的，我掐着表数的。",
+      "en": "I gotta tell you guys, evidence: your phone searched \"Nanshan Cafe\" eight times in three days. I saw it yesterday when I grabbed your delivery—I counted.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。你怎么知道我搜了什么？",
+      "en": "Stop. How do you know what I searched?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你半夜十一点给老周回消息，截图自己发到群里了……我这是给你打预防针，怕你到时候措手不及。",
+      "en": "You replied to Lao Zhou at 11 pm and screenshotted it into the group chat yourself... I'm just giving you a heads-up so you're not caught off guard.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-yu-fang-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "那叫手滑。你们怎么这样，帮拿个外卖还偷看人家手机。",
+      "en": "That was a slip of the finger. How can you two be like this—helping grab a delivery and peeking at my phone.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样！我好心当驴肝肺……",
+      "en": "Why are you like this! I'm being kind and treated like a fool...",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "哎哎，你先听我说完。按我的模型算，你的失眠指数远高于对前夫的厌恶指数。",
+      "en": "Hey hey, you listen to me first. By my model, your insomnia index is way higher than your disgust-toward-your-ex index.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ni-xian-ting-wo-shuo-wan"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "综合评分：你不是不想见他，你是……想见他。",
+      "en": "Overall score: you don't not want to see him. You... do want to.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……行吧。我就是心里过不去。他当年离婚的时候，一句道歉都没有，拍拍屁股就走了。",
+      "en": "...Fine. I just can't let it go. When we divorced, he didn't even apologize—just walked away.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-guo-bu-qu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那就去！咱们仨一起，我帮你把场子撑住，我最近练出了八块腹肌，气势上先赢一半。",
+      "en": "Then go! All three of us—I'll back you up. I've got an eight-pack now, we win half the battle on presence alone.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我当打圆场专员，预案我都排了三版了，Excel都做好了，哪句话冷场我就上。",
+      "en": "I'll be the tension-defusing specialist. I've got three contingency plans in an Excel already—I jump in whenever it gets awkward.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yuan-chang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你们这是去谈判还是去拍偶像剧？",
+      "en": "Is this a negotiation or a K-drama shoot?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "不开玩笑。先统一口径：他肯定翻旧账，把当年的错全推到我头上。",
+      "en": "Not kidding. First, we get our story straight: he'll definitely dig up old grievances and pin everything on me.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-yi-kou-jing",
+        "expr:fan-jiu-zhang",
+        "expr:bu-kai-wan-xiao"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你们俩记住：不接话、不站队。沉住气，就当来吃火锅的。",
+      "en": "You two remember: don't engage, don't take sides. Keep calm—pretend you're just here for hotpot.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的，我就是担心你一个人扛不住。",
+      "en": "Seriously, I'm just worried you can't handle it alone.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "对，我纯粹是为了你的情绪健康。",
+      "en": "Right, I'm purely here for your emotional wellbeing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "Excel都排到第四版了还说纯粹？……算了，知道你们护着我。",
+      "en": "Excel's on version four and you call it pure? ...Whatever. I know you've got my back.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "那到底见不见啊？你倒是给个痛快话。",
+      "en": "So, are you going or not? Give us a straight answer.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我去。划清界限，把话说完。",
+      "en": "I'll go. Draw the line, say what needs saying.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hua-qing-jie-xian"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你们俩——坐隔壁桌。点最贵的锅底，账我出。",
+      "en": "You two—next table. Order the priciest broth, it's on me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-yu-fang-zhen",
+      "term": "打预防针",
+      "pinyin": "dǎ yùfángzhēn",
+      "meaningEn": "to give someone a heads-up; to prepare someone in advance",
+      "register": "spoken",
+      "example": "开会前我先给你打预防针，老板今天心情不太好。",
+      "exampleEn": "Let me give you a heads-up before the meeting—the boss is in a bad mood today.",
+      "meaningZh": "提前提醒某人，让他有心理准备",
+      "usageNote": "Casual and friendly; used when warning someone before something difficult happens. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-guo-bu-qu",
+      "term": "心里过不去",
+      "pinyin": "xīnli guò bu qù",
+      "meaningEn": "can't let something go; feels unsettled about it",
+      "register": "spoken",
+      "example": "上次借了你的伞一直没还，我心里总有点过不去。",
+      "exampleEn": "I still owe you that umbrella I borrowed—I can't quite let it go.",
+      "meaningZh": "对某件事放不下、一直觉得别扭",
+      "usageNote": "Very common in daily talk about guilt or unresolved feelings. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-yuan-chang",
+      "term": "打圆场",
+      "pinyin": "dǎ yuánchǎng",
+      "meaningEn": "to smooth things over; to defuse an awkward moment",
+      "register": "spoken",
+      "example": "他们俩吵得快翻脸了，还是经理过来打了个圆场。",
+      "exampleEn": "They were about to fall out, but the manager stepped in and smoothed things over.",
+      "meaningZh": "在尴尬或争执时出面缓和气氛",
+      "usageNote": "Used when someone steps in to ease tension between people. Positive, helpful connotation.",
+      "level": 6
+    },
+    {
+      "id": "expr:tong-yi-kou-jing",
+      "term": "统一口径",
+      "pinyin": "tǒngyī kǒujìng",
+      "meaningEn": "to get one's story straight; to agree on what to say",
+      "register": "spoken",
+      "example": "咱俩先统一口径，妈问起来就说我们八点到的。",
+      "exampleEn": "Let's get our story straight first—if Mom asks, we say we arrived at eight.",
+      "meaningZh": "几个人事先商量好，对外说一样的话",
+      "usageNote": "Often slightly playful or conspiratorial among friends; also used seriously in work contexts.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-jiu-zhang",
+      "term": "翻旧账",
+      "pinyin": "fān jiùzhàng",
+      "meaningEn": "to dig up old grievances; to bring up past disputes",
+      "register": "spoken",
+      "example": "每次吵架他都翻旧账，两年前的事还记得一清二楚。",
+      "exampleEn": "Every time we argue he digs up old grievances—he remembers everything from two years ago.",
+      "meaningZh": "重新提起以前发生过的矛盾",
+      "usageNote": "Negative connotation; used when someone keeps bringing up the past during arguments.",
+      "level": 6
+    },
+    {
+      "id": "expr:chen-zhu-qi",
+      "term": "沉住气",
+      "pinyin": "chén zhù qì",
+      "meaningEn": "to stay calm; to keep one's composure",
+      "register": "spoken",
+      "example": "面试的时候沉住气，别一紧张就语无伦次。",
+      "exampleEn": "Stay calm during the interview—don't get flustered the moment you're nervous.",
+      "meaningZh": "保持冷静，不慌不急",
+      "usageNote": "Common advice before a tense situation. Encouraging, neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:hua-qing-jie-xian",
+      "term": "划清界限",
+      "pinyin": "huàqīng jièxiàn",
+      "meaningEn": "to draw a clear line; to cut ties cleanly",
+      "register": "neutral",
+      "example": "那家公司信誉太差，我们决定跟它划清界限。",
+      "exampleEn": "That company's reputation is terrible, so we decided to cut all ties with it.",
+      "meaningZh": "明确断开关系，不再纠缠",
+      "usageNote": "Used for relationships or responsibilities; slightly serious, implies a final decision.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ni-xian-ting-wo-shuo-wan",
+    "expr:bu-kai-wan-xiao"
+  ],
+  "mission": {
+    "question": "见前夫这种\"最后一面\"，你觉得是彻底翻篇的机会，还是他没安好心？如果是你，你会让朋友坐隔壁桌，还是自己去？",
+    "questionEn": "A \"final talk\" with an ex — a chance to truly close the chapter, or is he up to something? Would you bring friends to the next table, or go alone?",
+    "mustUse": [
+      "expr:xin-li-guo-bu-qu",
+      "expr:hua-qing-jie-xian"
+    ],
+    "starter": "要是我，我肯定心里过不去，所以我会……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:03:27.395Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9178082191780822,
+    "challengeShare": 0.136986301369863,
+    "coverageByLevel": {
+      "1": 0.6383561643835617,
+      "2": 0.7561643835616438,
+      "3": 0.8164383561643835,
+      "4": 0.8438356164383561,
+      "5": 0.8794520547945206,
+      "6": 0.9178082191780822,
+      "7": 0.9698630136986301
+    },
+    "aboveLevel": [
+      "涮",
+      "哎",
+      "卸",
+      "瞅",
+      "掐",
+      "截",
+      "措手不及",
+      "偷看",
+      "好心",
+      "失眠",
+      "厌恶",
+      "屁股",
+      "气势",
+      "火锅",
+      "扛",
+      "纯粹"
+    ],
+    "gradedAt": "2026-12-12T07:03:27.401Z"
+  }
+}

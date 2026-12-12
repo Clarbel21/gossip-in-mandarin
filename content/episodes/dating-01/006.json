@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-006",
+  "seriesId": "dating-01",
+  "episode": 6,
+  "level": 6,
+  "title": "三个月就求婚？",
+  "teaser": "阿诚要在健身房向只见过照片的Coco求婚，苏苏拉响警报，小雅只问了一句要证据。",
+  "teaserEn": "Acheng plans to propose to Coco—whom he's never video-called—after just three months. Susu panics; Xiaoya demands evidence.",
+  "previously": "上周苏苏发现王先生的\"海归\"是假的，决定礼貌拒绝；Coco答应下周五来火锅店见面，还带来一句话——老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，这周日，我要在健身房向Coco求婚！",
+      "en": "Guys, listen—this Sunday I'm proposing to Coco at the gym!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "咳咳——你等会儿，我汤都差点喷了。求婚？你们不是连视频都没开过吗？",
+      "en": "Cough—hold on, I almost sprayed my soup. A proposal? Haven't you two never even video-called?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "这次真的不一样！我全计划好了，订了旁边楼房的天台场地，气球里充的是氦气，灯光一打起来，我单膝跪地——",
+      "en": "This time it really is different! Everything's planned—booked the rooftop of the building next door, helium in the balloons, and when the lights come up, I drop to one knee—",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "打住。场地、气球、跪地，全都想了，就是Coco本人靠不靠谱你不想？这计划我看处处没谱儿。",
+      "en": "Stop. Venue, balloons, kneeling—you thought of everything except whether Coco herself is reliable. This whole plan feels totally up in the air to me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-pur"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样！人家Coco爸爸是军人，最看重诚意，我办这么大阵仗就是诚意！",
+      "en": "Why are you like this! Coco's dad is a serviceman—he values sincerity most. This whole production IS my sincerity!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "她爸是军人这事儿，你也是听她说的吧？综合评分的话，你这套论证顶多两分。",
+      "en": "And the 'her dad's a serviceman' part—you only know that because she told you, right? By my scoring, your argument gets two points at most.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们就是小题大做！恋爱又不是做报表！",
+      "en": "You're making a mountain out of a molehill! Love isn't a spreadsheet!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-ti-da-zuo"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句。认识三个月，没视频过，你凭什么打包票说她是真心？",
+      "en": "Just one question. Three months of knowing each other, zero video calls—on what basis can you guarantee she's sincere?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "她是儿科护士，特别忙，每次视频都不方便，我也没法逼她啊。",
+      "en": "She's a pediatric nurse, super busy—video calls were never convenient for her. I couldn't force her.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "儿科护士忙，我信。那她前男友呢？你上次说他是空军的，常飞外地？时间线对不上啊。",
+      "en": "A busy pediatric nurse, fine, I buy that. What about her ex? Last time you said he was air force, always flying somewhere? The timeline doesn't add up.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "那个……她原话怎么说的来着，啊，这里头的门道你们不懂，总之她很坦诚！",
+      "en": "That... what were her exact words again—uh, it's complicated, you wouldn't get it. Anyway, she's very honest!",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "诶，你们看我做了个表。她发的照片背景，我一张张对过，全是网图。",
+      "en": "Hey, look, I made a chart. Her photo backgrounds—I checked them one by one, they're all stock images from the internet.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "不可能，她说那张是在山谷度假拍的……",
+      "en": "No way. She said that one was taken on her valley vacation...",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "山谷那张，原图是别人的游记，连建筑都一模一样。这不就露馅儿了吗？",
+      "en": "That valley one? The original is from someone else's travel blog—even the buildings match exactly. Hasn't she already given herself away?",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "结论很清楚，这段关系已经亮红灯了。周日，先别求婚。",
+      "en": "My conclusion is clear: this relationship is flashing red. Sunday—don't propose yet.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liang-hong-deng"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们就是见不得我好！万一她真的是忙呢？",
+      "en": "You just can't stand seeing me happy! What if she really is just busy?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "想得美。三个月就让一个没见过面的人点头？你自己信吗？",
+      "en": "Dream on. Getting a nod from someone you've never met in three months? Do you even believe that yourself?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我——你们——行，这事儿太悬乎了是吧，我下不来台了行吧！",
+      "en": "I—you—fine! It's all super dicey, huh, and now I can't back down gracefully, happy?!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xuan-hu",
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。阿诚，我们不是拆台，是不想看你把三个月赌在一句话上。",
+      "en": "Stop. Acheng, we're not tearing you down—we just don't want you betting three months on one sentence.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "……行，差不多得了，听你们一次，周日我改成普通约会。",
+      "en": "...Fine, enough, I'll listen to you this once. Sunday becomes a normal date.",
+      "tone": "confiding",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:cha-bu-duo-de-le"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "诶，可他周五发消息说，还是把Coco约到健身房了。",
+      "en": "Um, but on Friday he texted saying he invited Coco to the gym anyway.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "别骂我！她到了，看了那个场景，只说了句\"我需要时间想一想\"……",
+      "en": "Don't yell at me! She showed up, saw the setup, and only said, \"I need some time to think\"...",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "然后呢？",
+      "en": "And then?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "然后整整一周，一条消息都没回。我现在就一个念头：她是不是……其实根本不存在？",
+      "en": "Then a whole week of nothing—not one reply. Now I've got just one thought: does she... not actually exist at all?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "呵，我早说过证据呢。这周她要再不出来，这案子我只能按\"查无此人\"结了。",
+      "en": "Hah, I told you—where's the evidence? If she doesn't surface this week, I'm closing the case as 'person not found.'",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "要是换成你们，会拦着这场求婚吗？评论区说说，你站哪边？",
+      "en": "If it were you, would you have stopped that proposal? Tell us in the comments—which side are you on?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-bao-piao",
+      "term": "打包票",
+      "pinyin": "dǎ bāopiào",
+      "meaningEn": "to guarantee; to vouch for something with certainty",
+      "register": "spoken",
+      "example": "天气这东西谁敢打包票，出门还是带把伞吧。",
+      "exampleEn": "Who can guarantee the weather? Better bring an umbrella just in case.",
+      "meaningZh": "担保、保证某事一定没问题",
+      "usageNote": "Very common in daily conversation. Often used in the negative ('谁敢打包票') to express doubt. Neutral tone, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-ti-da-zuo",
+      "term": "小题大做",
+      "pinyin": "xiǎo tí dà zuò",
+      "meaningEn": "to make a big fuss over a small issue",
+      "register": "neutral",
+      "example": "不就是迟到了五分钟嘛，至于这么小题大做吗？",
+      "exampleEn": "I was only five minutes late—do you really have to make such a fuss about it?",
+      "meaningZh": "把小事当成大事来处理，夸张了",
+      "usageNote": "Common idiom. Usually said defensively when you feel others are overreacting to your choices. Mild, can sound a bit accusatory.",
+      "level": 5
+    },
+    {
+      "id": "expr:cha-bu-duo-de-le",
+      "term": "差不多得了",
+      "pinyin": "chàbuduō dé le",
+      "meaningEn": "that's enough, let it go; rein it in a bit",
+      "register": "spoken",
+      "example": "你赢了一局就够了，差不多得了，别逼你弟删游戏。",
+      "exampleEn": "Winning one round is enough—let it go, don't force your little brother to delete the game.",
+      "meaningZh": "别太过分/别再闹了，到此为止吧",
+      "usageNote": "Very colloquial. Can be a light reminder to stop pushing something too far; tone matters—can be friendly or impatient.",
+      "level": 6
+    },
+    {
+      "id": "expr:mei-pur",
+      "term": "没谱儿",
+      "pinyin": "méi pǔr",
+      "meaningEn": "unreliable; no solid basis; up in the air",
+      "register": "spoken",
+      "example": "他连几点开会都说不清，这事儿八成没谱儿。",
+      "exampleEn": "He can't even say what time the meeting is—this whole thing probably won't happen.",
+      "meaningZh": "不靠谱、没有把握",
+      "usageNote": "Very colloquial northern-flavored but widely used. Describes plans or people that can't be counted on. Casual, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:xuan-hu",
+      "term": "悬乎",
+      "pinyin": "xuánhu",
+      "meaningEn": "dicey; risky; too close for comfort",
+      "register": "spoken",
+      "example": "你开车看手机也太悬乎了，差点撞上护栏。",
+      "exampleEn": "Checking your phone while driving is way too risky—you nearly hit the guardrail.",
+      "meaningZh": "危险、不保险、悬",
+      "usageNote": "Colloquial, often with a nervous or teasing tone. Use for situations that could easily go wrong.",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-hong-deng",
+      "term": "亮红灯",
+      "pinyin": "liàng hóngdēng",
+      "meaningEn": "to show warning signs; to be in trouble",
+      "register": "spoken",
+      "example": "连着加班一个月，我的身体已经亮红灯了。",
+      "exampleEn": "After a month of constant overtime, my health is flashing red.",
+      "meaningZh": "出现危险信号，情况不妙",
+      "usageNote": "Metaphor from traffic lights. Very common for relationships, projects, health. Neutral, often slightly serious tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:lou-xianr",
+      "term": "露馅儿",
+      "pinyin": "lòu xiànr",
+      "meaningEn": "to give oneself away; to have the truth leak out",
+      "register": "spoken",
+      "example": "他说是自己做的蛋糕，结果盒子上超市标签没撕，一下就露馅儿了。",
+      "exampleEn": "He claimed he baked the cake himself, but he forgot to peel off the supermarket label—instantly busted.",
+      "meaningZh": "藏不住的秘密暴露了",
+      "usageNote": "Very colloquial. Used when a lie or disguise accidentally gets exposed. Often said with '这不就……了吗'.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:xiang-de-mei",
+    "expr:xia-bu-lai-tai"
+  ],
+  "mission": {
+    "question": "你觉得阿诚该趁Coco没回消息之前再去追问一次，还是彻底晾她一周？换你是阿诚的朋友，你会拦着这场求婚吗？",
+    "questionEn": "Should Acheng chase Coco for an answer before it's too late, or leave her alone for a week? Would you have stopped that proposal?",
+    "mustUse": [
+      "expr:liang-hong-deng",
+      "expr:mei-pur"
+    ],
+    "starter": "要我说，这事儿已经很悬乎了，因为……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:05:18.510Z",
+  "focus": {
+    "words": [
+      "军人",
+      "建筑",
+      "楼房",
+      "山谷",
+      "空军",
+      "儿科"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9417879417879418,
+    "challengeShare": 0.0997920997920998,
+    "coverageByLevel": {
+      "1": 0.6257796257796258,
+      "2": 0.7505197505197505,
+      "3": 0.8253638253638254,
+      "4": 0.8669438669438669,
+      "5": 0.9043659043659044,
+      "6": 0.9417879417879418,
+      "7": 0.9792099792099792
+    },
+    "aboveLevel": [
+      "求婚",
+      "充",
+      "谱",
+      "看重",
+      "诚意",
+      "论证",
+      "顶多",
+      "真心",
+      "坦诚",
+      "度假",
+      "念头",
+      "呵",
+      "换成",
+      "拦"
+    ],
+    "gradedAt": "2026-12-12T07:05:18.517Z"
+  }
+}

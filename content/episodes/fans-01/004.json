@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-004",
+  "seriesId": "fans-01",
+  "episode": 4,
+  "level": 6,
+  "title": "照片是我拍的",
+  "teaser": "甜甜坦白热搜照片是她拍的，可图是被谁偷走的？杰姐的私信说来就来。",
+  "teaserEn": "Tiantian confesses she took the viral photo—but who leaked it? And just like that, the manager slides into her DMs.",
+  "previously": "江屿工作室发声明说两人\"只是邻居\"，磊哥发现最早爆料的照片来自一个不到一百粉的小号。正纳闷时，甜甜突然承认：那张照片是她拍的。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！先别骂，这事说来话长，我得从头讲。",
+      "en": "No no, listen to me! Don't roast me yet—this is a long story, let me start from the beginning.",
+      "tone": "hook",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-lai-hua-chang"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "从头讲？热搜第一都被你这张图占据了，你慢慢讲，我有的是时间。",
+      "en": "Start from the beginning? Your photo's been sitting at number one on trending—take your time, I've got all night.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那晚我坐末班地铁去林晚晚小区，蹲到凌晨两点，就为了拍点物料，谁想到被扒了！",
+      "en": "That night I took the last subway to Lin Wanwan's neighborhood, waited till 2 a.m. just for some fan photos—who knew someone would steal them!",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "凌晨两点蹲点，你这毅力。证据呢？空口说图是你拍的，谁信？",
+      "en": "Staking out till 2 a.m.—talk about dedication. Where's the proof? Who's going to believe the photo's yours just because you say so?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我在角落留了暗水印，连背景招牌上的地名都没抹掉，懂行的一对比就露馅儿，百分之百是我的。",
+      "en": "I left a hidden watermark in the corner, and the place name on the sign in the background wasn't even blurred—anyone who knows photos can tell instantly. It's one hundred percent mine.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "行，这个我信。那你的小号图片，怎么飞到营销号手上的？",
+      "en": "Fine, I buy that. So how did the photo on your fan account fly into the marketing account's hands?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "问到点子上了。收图的那个人，我隐约有数，但这个我不能说太细。",
+      "en": "Now you're asking the right question. I have a vague idea who bought the photo, but I can't go into detail.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "又是懂的都懂。行，我不问了，不知道就不知道。",
+      "en": "\"Those who know, know\" again. Fine, I'll stop asking—if you don't know, you don't know.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "谁说我不懂？要不你自己去问营销号，别在我这儿刨根问底行不行。",
+      "en": "Who says I don't know? Go ask the marketing account yourself—stop interrogating me, okay?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你们别吵了……那图是我拍的，这波热搜因我而起，我心里过不去，想发声明站出来。",
+      "en": "Stop arguing, you two... I took that photo, and this whole trending mess started because of me. I can't live with it—I want to post a statement and come forward.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-guo-bu-qu"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "站出来？谈恋爱的又不是你，你站出来等于替工作室背黑锅。",
+      "en": "Come forward? You're not the one dating anyone. Step out now and you're just taking the fall for the agency.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "什么背黑锅，是工作室把锅甩给粉丝好吗，声明里那句邻居谁都看出来了！",
+      "en": "Taking the fall? It's the agency dumping the blame on fans, okay! Everyone saw through that 'just neighbors' line in the statement!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "那更别掺和，让杰姐自己甩锅去，看最后甩到谁头上。",
+      "en": "Then stay out of it—let Jie jie do her own blame-shifting and see who it lands on in the end.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuai-guo"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "都沉住气。你可拉倒吧，杰姐的公关手段一流，人家昨晚就把话题导向理顺了。",
+      "en": "Everyone calm down. Oh come on—Jie jie's PR skills are top-notch; she'd already steered the narrative by last night.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chen-zhu-qi",
+        "expr:ni-ke-la-dao-ba"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "可我睡不着啊，一闭眼全是评论区在骂，我才没难过，就是……就是气。",
+      "en": "But I can't sleep—every time I close my eyes it's all the comments roasting them. I'm not upset, I'm just... just angry.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "你现在站出来，等于跟工作室撕破脸，粉丝圈再一内讧，最惨的还是我们哥哥。",
+      "en": "If you come out now, it's an open break with the agency—and if the fandom turns on itself, our gege suffers most.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "粉丝圈那些事不提也罢。反正声明里\"邻居\"两个字本来就没几个人买账，她一张照片顶半个公关部。",
+      "en": "Let's not even get into fandom drama. Nobody bought the 'neighbors' claim anyway—one photo of hers beats half a PR department.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-ti-ye-ba"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你就损我呗。照你这哲学，我拍图就是免费供给工作室、面向全网宣传的？",
+      "en": "You just love mocking me, don't you? By your philosophy, my photo was free supply for the agency's whole-internet PR?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "嘿，还真别说，白嫖的图最香。选站长你俩都能投票了，跟选政党似的。",
+      "en": "Hey, honestly, free photos are the best. At this rate the fandom could vote for a new fan-club head, like picking a political party.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "离谱。人家甜甜是拿无人机在空中拍的吗？不就是蹲点拍的吗，功劳先分清。",
+      "en": "Ridiculous. Did she shoot it with a drone in the sky? She staked it out on the ground—let's get the credit straight first.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "论蹲点谁比得过我？我上辈子怕不是个飞行员，不然怎么可能盯那么久不眨眼。",
+      "en": "Who could out-stakeout me? I must've been a pilot in a past life—how else could I stare that long without blinking?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "行行行，摄影界的天花板。所以声明你到底写不写？要写咱们现在就动笔。",
+      "en": "Fine, fine, the ceiling of photography. So are you writing the statement or not? If yes, let's start drafting now.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "写，当然写，我美工都排好了，标题都想——",
+      "en": "Writing it, of course—my graphics are ready, and I've even got a title—",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "她怎么不说话了？喂，甜甜？",
+      "en": "Why did she go quiet? Hello? Tiantian?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你们等等……手机震了，杰姐给我发私信了，就五个字：\"方便聊聊吗？\"",
+      "en": "Wait, you guys... my phone just buzzed—Jie jie sent me a DM. Just five characters: 'Got a moment to chat?'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "leige",
+      "text": "完了完了，这是先给你打预防针呢，知道照片出处瞒不住了。",
+      "en": "It's over, it's over—she's giving you a heads-up shot. She knows the photo's origin can't stay hidden.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "回不回，怎么回，一个字都不能乱发。这事明天必须接着聊。",
+      "en": "Reply or not, and how—don't send a single word carelessly. We have to pick this up tomorrow.",
+      "tone": "deadpan",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-lai-hua-chang",
+      "term": "说来话长",
+      "pinyin": "shuō lái huà cháng",
+      "meaningEn": "it's a long story",
+      "register": "spoken",
+      "example": "你问我为什么辞职？说来话长，改天请你吃饭慢慢讲。",
+      "exampleEn": "You're asking why I quit? It's a long story—I'll tell you over dinner someday.",
+      "meaningZh": "事情复杂，一句话讲不清楚",
+      "usageNote": "用来拖延解释、表示事情背景复杂，语气轻松，无冒犯。",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-guo-bu-qu",
+      "term": "心里过不去",
+      "pinyin": "xīn lǐ guò bù qù",
+      "meaningEn": "to feel bad about something; can't let it go",
+      "register": "spoken",
+      "example": "那天冲你发火之后，我心里一直过不去。",
+      "exampleEn": "After I snapped at you that day, I couldn't stop feeling bad about it.",
+      "meaningZh": "良心上觉得不安、愧疚",
+      "usageNote": "表示内心愧疚不安，常用于自己做的事影响到别人时，语气诚恳。",
+      "level": 5
+    },
+    {
+      "id": "expr:lou-xianr",
+      "term": "露馅儿",
+      "pinyin": "lòu xiànr",
+      "meaningEn": "to give oneself away; the truth slips out",
+      "register": "spoken",
+      "example": "他说是第一次来这家店，结果熟练地报出菜单，一下就露馅儿了。",
+      "exampleEn": "He claimed it was his first time at the restaurant, then rattled off the menu like a regular—instant giveaway.",
+      "meaningZh": "隐瞒的事暴露了",
+      "usageNote": "口语，多用于谎言或伪装被识破的场合，带点狼狈的幽默感。",
+      "level": 5
+    },
+    {
+      "id": "expr:pao-gen-wen-di",
+      "term": "刨根问底",
+      "pinyin": "páo gēn wèn dǐ",
+      "meaningEn": "to dig to the bottom of things; interrogate relentlessly",
+      "register": "spoken",
+      "example": "我妈一见我回家就刨根问底，连工资条都想看。",
+      "exampleEn": "The moment I get home, my mom interrogates me down to the last detail—even wants to see my payslip.",
+      "meaningZh": "追问事情的根源和细节",
+      "usageNote": "中性偏口语，常带一点不耐烦，被问的人用它抱怨对方问太多。",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-hei-guo",
+      "term": "背黑锅",
+      "pinyin": "bēi hēi guō",
+      "meaningEn": "to take the blame for someone else; be the scapegoat",
+      "register": "spoken",
+      "example": "项目黄了，最后是实习生背了黑锅。",
+      "exampleEn": "When the project fell apart, the intern ended up taking all the blame.",
+      "meaningZh": "替别人承担本不该自己承担的责任",
+      "usageNote": "常用口语，替人受过时用，通常带同情或不满的语气。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuai-guo",
+      "term": "甩锅",
+      "pinyin": "shuǎi guō",
+      "meaningEn": "to shift the blame onto someone else",
+      "register": "slang",
+      "example": "系统出错他第一反应就是甩锅给客服，太没担当了。",
+      "exampleEn": "When the system crashed, his first move was to pin it on customer service—no backbone at all.",
+      "meaningZh": "把责任推给别人",
+      "usageNote": "网络时代常用口语，带贬义，指责对方推卸责任时用。",
+      "level": 6
+    },
+    {
+      "id": "expr:chen-zhu-qi",
+      "term": "沉住气",
+      "pinyin": "chén zhù qì",
+      "meaningEn": "to stay calm; keep one's composure",
+      "register": "spoken",
+      "example": "面试再紧张也得沉住气，手抖就输了。",
+      "exampleEn": "However nervous the interview gets, stay composed—if your hands shake, you've lost.",
+      "meaningZh": "沉下心来，不慌不冲动",
+      "usageNote": "劝人冷静、别急着行动时常说，语气是关心或提醒。",
+      "level": 5
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to fall out openly; burn bridges",
+      "register": "spoken",
+      "example": "合作谈崩之后，两家公司彻底撕破脸，连群都退了。",
+      "exampleEn": "After the deal collapsed, the two companies fell out completely and even left each other's group chats.",
+      "meaningZh": "关系彻底闹翻，不再讲情面",
+      "usageNote": "形容关系公开破裂，语气较重，劝人慎用时常用。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ni-ke-la-dao-ba",
+    "expr:bu-ti-ye-ba"
+  ],
+  "mission": {
+    "question": "甜甜该不该站出来说明照片是她拍的？你觉得她是主动坦白，还是被工作室当了背黑锅的？",
+    "questionEn": "Should Tiantian come forward and claim the photo? Is she being honest, or is the agency just using her as the scapegoat?",
+    "mustUse": [
+      "expr:bei-hei-guo",
+      "expr:chen-zhu-qi"
+    ],
+    "starter": "我觉得她应该先沉住气，因为……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:23:16.662Z",
+  "focus": {
+    "words": [
+      "空中",
+      "供给",
+      "飞行员",
+      "地名",
+      "占据",
+      "面向",
+      "哲学",
+      "政党"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9132841328413284,
+    "challengeShare": 0.143646408839779,
+    "coverageByLevel": {
+      "1": 0.5811808118081181,
+      "2": 0.6937269372693727,
+      "3": 0.7988929889298892,
+      "4": 0.8357933579335793,
+      "5": 0.8671586715867159,
+      "6": 0.9132841328413284,
+      "7": 0.977859778597786
+    },
+    "aboveLevel": [
+      "从头",
+      "小区",
+      "凌晨",
+      "扒",
+      "毅力",
+      "角落",
+      "招牌",
+      "抹",
+      "销",
+      "点子",
+      "隐约",
+      "不知",
+      "要不",
+      "甩",
+      "粉丝",
+      "掺",
+      "公关",
+      "导向",
+      "损",
+      "嘿",
+      "别说",
+      "谱",
+      "功劳",
+      "盯",
+      "眨眼",
+      "震",
+      "瞒"
+    ],
+    "gradedAt": "2026-12-12T07:23:16.672Z"
+  }
+}

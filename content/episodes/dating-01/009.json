@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-009",
+  "seriesId": "dating-01",
+  "episode": 9,
+  "level": 6,
+  "title": "火锅店要关了",
+  "teaser": "房租一涨，老火锅店下个月关门，三人眼看要没地方过周五了。",
+  "teaserEn": "Rent spikes, the hotpot place announces it's closing, and the trio's Friday tradition is about to lose its home.",
+  "previously": "上集苏苏发现王先生的\"海归\"人设说穿了，礼貌拒绝了他；Coco答应下周五来火锅店，还捎来一句话：老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "哎，你们看吧台那张纸——\"本店月底结业\"？",
+      "en": "Hey, look at that paper by the counter — 'Closing at the end of the month'?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧，我筷子刚拿起来。老板！老板你出来！",
+      "en": "No way, I just picked up my chopsticks. Boss! Get out here!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住，别喊了，他自己会说的。",
+      "en": "Stop, don't shout. He'll tell us himself.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "老板，这消息也太突然了吧？三年了，我们每周五都来。",
+      "en": "Boss, this is way too sudden? Three years, we've come every Friday.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，到底为什么？",
+      "en": "I'll just ask one thing: why exactly?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "老板刚说的，房租下季度涨一半。房东还把这事甩锅给市场行情，说是大环境的问题。",
+      "en": "The boss just told us: rent's going up by half next quarter. And the landlord is shifting the blame onto 'market conditions,' saying it's the bigger environment.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuai-guo"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "涨一半？房租、人工、食材，哪个因素单独拿出来都够呛，何况一起涨。",
+      "en": "Up by half? Rent, labor, ingredients — any one factor alone would be rough, let alone all rising together.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "而且我打听了一下，房东半年前就透风要把楼卖了。合着咱们老板是最后一个知道的。",
+      "en": "And I heard the landlord was dropping hints about selling the building six months ago. Turns out our boss was the last to know.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "……我心里不是滋味。这条街的老板从我上班第一天就在，突然说没就没。",
+      "en": "...I feel awful about this. He's been on this street since my first day at work, and suddenly he's just gone.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，周五没这口锅，我去哪儿喘口气？练完一身汗，就想来这儿坐坐。",
+      "en": "I'm telling you, if Friday has no hotpot, where do I go to catch my breath? After a sweaty workout I just want to sit here.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-kou-qi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你说得轻巧，锅底费谁付的？",
+      "en": "Easy for you to say — who's been paying for the soup base?",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，我还没说完呢！",
+      "en": "How can you two be like this? I wasn't finished!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "说穿了，这三年再难我们也一道熬过去了，突然要散，谁都不习惯。",
+      "en": "Put it bluntly: however hard these three years got, we got through them together. Suddenly it's all ending — nobody's used to that.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ao-guo-qu",
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "先缓一缓。店可以关门，周五不能散，人齐了换哪儿都是老地方。",
+      "en": "Let's slow down first. The shop can close, but Friday can't fall apart — as long as we're all there, anywhere is the old spot.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:huan-yi-huan"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "来来来，职业病发作一下，我当场算算……按我估的营收减掉新租金，接手肯定够呛。",
+      "en": "Come on, my work-brain is acting up, let me do the math right here... By my estimate, revenue minus the new rent — taking it over would definitely be a stretch.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "……噗，我居然真在算，你们别管我。",
+      "en": "...Pfft, I'm actually doing the math. Ignore me.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "其实我刚才一直在想一件事……",
+      "en": "Actually I've been thinking about something this whole time...",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "要不，我们三个把它盘下来？",
+      "en": "What if the three of us take it over?",
+      "tone": "excited",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……证据呢？",
+      "en": "...Where's your evidence?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "别说，他这次敢往大了想，我还挺佩服的。",
+      "en": "I'll say this for him — he actually dared to think big this time. Kind of admire it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的！你们听我说完——楼一卖，新房东说不定愿意低价签三年，这波行情就是给我们的！",
+      "en": "Seriously! Hear me out — once the building sells, the new landlord might sign three years cheap. This market wave is ours for the taking!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "房东还没表态呢，先别激动。等见着他，咱们当面谈。",
+      "en": "The landlord hasn't even said anything yet — don't get worked up. When we actually meet him, we'll talk face to face.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "这附近晚上冷清得像沙漠，新租客估计也是这个想法——要敢接的人不少，敢亏的没几个。",
+      "en": "This area gets so deserted at night it's like a desert. Prospective tenants probably think the same — plenty dare to take it on, few dare to lose money.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "那就更该我们上了！三人凑一凑，把风险摊薄。就跟练深蹲一个道理——一起扛，就不沉。",
+      "en": "All the more reason it should be us! Pool our money, spread the risk. It's just like heavy squats — when we carry it together, it doesn't crush you.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "别把话说得没边儿，下周我约房东，你们俩把账算清楚再谈。",
+      "en": "Don't get carried away. Next week I'll set up a meeting with the landlord; you two get the numbers straight before we negotiate.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "行，那今晚这顿，就当是我们的告别演出了？",
+      "en": "Fine, so tonight's meal — does that count as our farewell performance?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "告别什么，是开幕式。快涮，菜都要老了。",
+      "en": "Farewell nothing — it's an opening ceremony. Hurry up and cook, the food's getting overdone.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "那我问问大家：要是你们的老店要关，你会咬牙盘下来，还是换个新地方从头来？",
+      "en": "So let me ask everyone: if your old spot were closing, would you grit your teeth and take it over, or start fresh somewhere new?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ao-guo-qu",
+      "term": "熬过去",
+      "pinyin": "áo guò qù",
+      "meaningEn": "to get through a hard period; to endure and come out the other side",
+      "register": "spoken",
+      "example": "去年生意最难的时候，全家省吃俭用也熬过去了。",
+      "exampleEn": "During the toughest stretch last year, the whole family scrimped but made it through.",
+      "meaningZh": "艰难地挺过一段困难时期",
+      "usageNote": "Very common and neutral; used for hard stretches like illness, money trouble, or busy seasons. Warm, slightly gritty tone, not negative about the speaker.",
+      "level": 5
+    },
+    {
+      "id": "expr:huan-yi-huan",
+      "term": "缓一缓",
+      "pinyin": "huǎn yi huǎn",
+      "meaningEn": "to slow down for a bit; to pause before deciding or acting",
+      "register": "spoken",
+      "example": "这决定太大了，咱们先缓一缓，下周再说。",
+      "exampleEn": "This decision is too big — let's hold off a bit and talk next week.",
+      "meaningZh": "先停下来，暂时不做决定或行动",
+      "usageNote": "Casual and gentle; used to suggest pausing instead of rushing. Softens disagreement, never rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:chuan-kou-qi",
+      "term": "喘口气",
+      "pinyin": "chuǎn kǒu qì",
+      "meaningEn": "to catch one's breath; to get a moment of relief",
+      "register": "spoken",
+      "example": "项目终于上线了，我这周末总算能喘口气。",
+      "exampleEn": "The project finally launched — this weekend I can finally catch my breath.",
+      "meaningZh": "忙里偷闲，得到一点放松",
+      "usageNote": "Very colloquial; describes brief relief from pressure. Often figurative, like a weekend getaway. Friendly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuai-guo",
+      "term": "甩锅",
+      "pinyin": "shuǎi guō",
+      "meaningEn": "to shift the blame onto someone else",
+      "register": "slang",
+      "example": "方案是他定的，出了问题却甩锅给我们执行的人。",
+      "exampleEn": "He set the plan, but when things went wrong he dumped the blame on us executors.",
+      "meaningZh": "把责任推给别人",
+      "usageNote": "Popular internet-era slang, mildly critical of the person blamed. Fine among friends; avoid in formal writing.",
+      "level": 5
+    },
+    {
+      "id": "expr:he-zhe",
+      "term": "合着",
+      "pinyin": "hé zhe",
+      "meaningEn": "so it turns out; so basically (used to voice sudden realization, often annoyed)",
+      "register": "slang",
+      "example": "合着你们俩早就商量好了，就我一个人蒙在鼓里？",
+      "exampleEn": "So you two had it all arranged — I was the only one left in the dark?",
+      "meaningZh": "原来如此（带点不满的恍然大悟）",
+      "usageNote": "Northern colloquial; used when realizing you've been kept in the dark. Carries mild sarcasm or indignation, casual only.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-de-qing-qiao",
+      "term": "说得轻巧",
+      "pinyin": "shuō de qīng qiǎo",
+      "meaningEn": "easy for you to say",
+      "register": "spoken",
+      "example": "你说辞职就辞职，你房租谁交？说得轻巧。",
+      "exampleEn": "You say just quit — who pays your rent? Easy for you to say.",
+      "meaningZh": "站着说话不腰疼，事情没那么简单",
+      "usageNote": "Pushes back on someone being glib. Slightly sharp but normal between friends, not offensive.",
+      "level": 5
+    },
+    {
+      "id": "expr:gou-qiang",
+      "term": "够呛",
+      "pinyin": "gòu qiàng",
+      "meaningEn": "a long shot; probably won't work; tough",
+      "register": "spoken",
+      "example": "只复习三天就去考试，想及格够呛。",
+      "exampleEn": "With only three days of review, passing the exam is a long shot.",
+      "meaningZh": "很困难，成功的可能性不大",
+      "usageNote": "Very common northern colloquial for 'unlikely / really hard.' Casual, a bit resigned, not rude.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-chuan-le",
+    "expr:xin-li-bu-shi-zi-wei"
+  ],
+  "mission": {
+    "question": "如果你们的老店要关门，你会咬牙盘下来，还是找个新地方从头开始？",
+    "questionEn": "If your old hangout was closing, would you grit your teeth and take it over, or start fresh somewhere new?",
+    "mustUse": [
+      "expr:gou-qiang",
+      "expr:ao-guo-qu"
+    ],
+    "starter": "我觉得盘下来……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:08:11.809Z",
+  "focus": {
+    "words": [
+      "沙漠",
+      "因素",
+      "一道"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9377777777777778,
+    "challengeShare": 0.08,
+    "coverageByLevel": {
+      "1": 0.5911111111111111,
+      "2": 0.7288888888888889,
+      "3": 0.8488888888888889,
+      "4": 0.8888888888888888,
+      "5": 0.9244444444444444,
+      "6": 0.9377777777777778,
+      "7": 0.98
+    },
+    "aboveLevel": [
+      "哎",
+      "业",
+      "行情",
+      "何况",
+      "职业病",
+      "发作",
+      "接手",
+      "要不",
+      "别说",
+      "佩服",
+      "低价",
+      "表态",
+      "凑",
+      "摊",
+      "扛",
+      "涮",
+      "从头"
+    ],
+    "gradedAt": "2026-12-12T07:08:11.817Z"
+  }
+}

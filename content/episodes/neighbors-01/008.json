@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-008",
+  "seriesId": "neighbors-01",
+  "episode": 8,
+  "level": 6,
+  "title": "刘阿姨住院了",
+  "teaser": "刘阿姨搬花盆闪了腰住院，业主群群龙无首，孙大爷却拎着果篮堵在医院门口，就是不进去……",
+  "teaserEn": "Auntie Liu throws out her back moving a flowerpot and lands in the hospital; the owners' group chat falls apart, and Grandpa Sun parks himself at the hospital door with a fruit basket—refusing to go in…",
+  "previously": "502原来是兽医研究生，收养了一窝小猫；孙大爷暗示刘阿姨和物业串通，两人明里暗里较上了劲。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "老陈叔，取个颜料……哎，今天驿站门口怎么这么安静？刘阿姨呢？",
+      "en": "Uncle Chen, picking up some paint… hey, why's it so quiet at the station today? Where's Auntie Liu?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……你先扫这个码。我给你透个底，刘阿姨昨晚搬花盆闪了腰，住院了。",
+      "en": "Mm… scan this one first. Let me clue you in: Auntie Liu threw out her back moving a flowerpot last night. She's in the hospital.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？严重吗？",
+      "en": "Seriously? Is it bad?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "伤的部位在腰上，医生说得静养，十有八九得躺半个月。",
+      "en": "The injury is in her lower back. The doctor says she needs bed rest—nine times out of ten she'll be laid up for half a month.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那业主群谁管啊？群里一天没她说话，我还真有点不习惯……我就不该问。",
+      "en": "Then who runs the group chat? One day without her messages and I actually feel weird… I shouldn't have asked.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……现在那群，就跟没船长的船似的，各行驶各的。",
+      "en": "Mm… that group right now is like a ship without a captain—everyone drifting their own way.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "孙大爷今天还发了条公告，写得跟首相讲话似的，群里消息发出去跟扔进海洋一样，没人接。",
+      "en": "Grandpa Sun even posted an announcement today, written like a prime minister's address. Messages in the group are like stones dropped into the ocean—nobody picks them up.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……我可什么都没说啊，保不齐他就是想把群主的位置接过来。",
+      "en": "Mm… I never said anything, but odds are he's hoping to take over as group admin.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他俩较劲这么久，这时候惦记群主，不太合适吧……要不咱买点水果去看看阿姨？",
+      "en": "They've been locking horns for ages—eyeing the admin spot right now feels off… Want to grab some fruit and go visit her?",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "走。嗯……医生说了，这毛病上了年纪容易得，阿姨这是替咱们先体验。",
+      "en": "Let's go. Mm… the doctor said you get this easily as you age—Auntie's just test-driving it for us.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "等等，医院门口那个拎果篮的……不是孙大爷吗？",
+      "en": "Wait—the guy at the hospital entrance with the fruit basket… isn't that Grandpa Sun?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他正跟保安嚷嚷呢，非说他的电动三轮也是机动车，能在机动车道上停。",
+      "en": "He's arguing with the security guard, insisting his electric trike counts as a motor vehicle and can park in the motor lane.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……保安说这条道只许机动车行驶，他那三轮不算。",
+      "en": "Mm… the guard says only motor vehicles may drive on that lane, and his trike doesn't qualify.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真需要轮椅的残疾人看了都得皱眉，差不多得了，人家病房里还躺着人呢。",
+      "en": "People who actually need wheelchairs would frown at this. Give it a rest already—there's a patient inside.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:cha-bu-duo-de-le"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……他要真是来看人，直接进去便是，杵在门口算怎么回事。",
+      "en": "Mm… if he really came to visit, he'd just walk in. What's the point of standing around at the door?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我懂了，上回他在群里把话说那么绝，现在进去，怕下不来台。",
+      "en": "Oh, I get it—he said such harsh things in the group last time, now he's scared he can't save face by walking in.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……就跟寄丢了件不知道找谁赔的快递员似的，在门口转圈。他心里过不去呢。",
+      "en": "Mm… like a courier who lost a package and doesn't know who to compensate—circling at the door. He feels bad about it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-guo-bu-qu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "群里还有人说风凉话，说她平时管那么宽……哎，算了，不说这个了。",
+      "en": "Some people in the group even say she had it coming for being so nosy… ugh, never mind, forget it.",
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "群里有人说风凉话，管那么宽，活该。我看着真不来劲。",
+      "en": "Some people in the group are sneering, saying she had it coming for meddling. It really leaves a bad taste.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "别听那些。医生说这关熬过去就好了，阿姨那腰，比谁都能撑。",
+      "en": "Don't listen to them. The doctor says once she gets through this she'll be fine—that back of hers is tougher than anyone's.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ao-guo-qu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，我也得学着放宽心，说不定阿姨就是想借机歇几天。",
+      "en": "…Fine, I should learn to relax about it. Maybe she just wants an excuse to rest for a few days.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-kuan-xin"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "进去吧。果篮里再塞俩橘子，跟快递一样，多点赠品总没错。",
+      "en": "Let's go in. Toss a couple of mandarins in the basket too—like shipping, extra freebies never hurt.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "哎，那孙大爷的果篮，阿姨到底该不该收啊？你说是不是？",
+      "en": "Hey—so should Auntie accept Grandpa Sun's fruit basket or not? What do you think?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu ge dǐ",
+      "meaningEn": "to give someone the inside story; to let them in on something",
+      "register": "spoken",
+      "example": "这事儿我先跟你透个底，别的部门下周要裁员。",
+      "exampleEn": "Let me give you the inside scoop first—another department is laying people off next week.",
+      "meaningZh": "把内情悄悄告诉别人",
+      "usageNote": "Casual, friendly; used when sharing info discreetly, often before others hear it. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-you-ba-jiu",
+      "term": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "meaningEn": "nine times out of ten; very likely",
+      "register": "spoken",
+      "example": "他这么晚还没回消息，十有八九是又加班了。",
+      "exampleEn": "It's so late and he still hasn't replied—nine times out of ten he's working overtime again.",
+      "meaningZh": "可能性非常大",
+      "usageNote": "Neutral, common in everyday speech when making a confident guess. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-jin",
+      "term": "较劲",
+      "pinyin": "jiào jìn",
+      "meaningEn": "to lock horns with someone; to be at odds / compete stubbornly",
+      "register": "spoken",
+      "example": "他俩为了谁请客，较劲了半天，最后各付各的。",
+      "exampleEn": "The two of them bickered forever over who'd pay the bill, and in the end each paid their own.",
+      "meaningZh": "跟别人比着干、对着干，互不相让",
+      "usageNote": "Describes ongoing rivalry or stubborn competition, often over something petty. Mildly negative but common.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-feng-liang-hua",
+      "term": "说风凉话",
+      "pinyin": "shuō fēngliáng huà",
+      "meaningEn": "to make snide remarks from the sidelines; to sneer at others' misfortune",
+      "register": "spoken",
+      "example": "人家创业失败了，你还在旁边说风凉话，也太不应该了。",
+      "exampleEn": "Their startup just failed and you're still making snide remarks—that's really out of line.",
+      "meaningZh": "在旁边说不着边际的风凉话，不负责任地讽刺",
+      "usageNote": "Clearly negative; criticizes people who mock instead of helping. Use it to call out unsympathetic comments.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-guo-bu-qu",
+      "term": "心里过不去",
+      "pinyin": "xīnli guò bu qù",
+      "meaningEn": "to feel guilty; unable to let something go inside",
+      "register": "spoken",
+      "example": "把人家的杯子摔了还没赔，这事我一直心里过不去。",
+      "exampleEn": "I broke their mug and never replaced it—I still feel bad about it.",
+      "meaningZh": "因为愧疚或不安，心里放不下",
+      "usageNote": "Common, warm expression for guilt or a bad conscience. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:ao-guo-qu",
+      "term": "熬过去",
+      "pinyin": "áo guòqù",
+      "meaningEn": "to get through a hard period; to endure until it's over",
+      "register": "spoken",
+      "example": "这几个月最难熬，咬咬牙熬过去就好了。",
+      "exampleEn": "These few months are the hardest—grit your teeth, get through it, and it'll be fine.",
+      "meaningZh": "忍受困难，坚持到困难结束",
+      "usageNote": "Often used for illness, hardship, tough times; encouraging tone. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:fang-kuan-xin",
+      "term": "放宽心",
+      "pinyin": "fàng kuān xīn",
+      "meaningEn": "to relax and stop worrying; to set your mind at ease",
+      "register": "spoken",
+      "example": "手术很成功，你放宽心，好好休息。",
+      "exampleEn": "The surgery went well—stop worrying and get some good rest.",
+      "meaningZh": "别担心，放心",
+      "usageNote": "Warm, comforting phrase used to reassure someone. Not rude.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bao-bu-qi",
+    "expr:xia-bu-lai-tai",
+    "expr:cha-bu-duo-de-le"
+  ],
+  "mission": {
+    "question": "孙大爷拎着果篮站在病房门口就是不进去，你觉得刘阿姨该不该收这个果篮？为什么？",
+    "questionEn": "Grandpa Sun is standing at the hospital door with his fruit basket, refusing to go in. Should Auntie Liu accept the basket? Why or why not?",
+    "mustUse": [
+      "expr:tou-ge-di",
+      "expr:jiao-jin",
+      "expr:xin-li-guo-bu-qu"
+    ],
+    "starter": "要我说，这果篮……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:30:35.755Z",
+  "focus": {
+    "words": [
+      "行驶",
+      "部位",
+      "机动车",
+      "残疾人",
+      "首相",
+      "海洋",
+      "船长",
+      "便是",
+      "残疾"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.913151364764268,
+    "challengeShare": 0.12158808933002481,
+    "coverageByLevel": {
+      "1": 0.5409429280397022,
+      "2": 0.6625310173697271,
+      "3": 0.749379652605459,
+      "4": 0.8486352357320099,
+      "5": 0.8784119106699751,
+      "6": 0.913151364764268,
+      "7": 0.9652605459057072
+    },
+    "aboveLevel": [
+      "哎",
+      "码",
+      "业",
+      "主",
+      "惦记",
+      "要不",
+      "拎",
+      "嚷",
+      "机动",
+      "车道",
+      "许",
+      "不算",
+      "皱",
+      "不知",
+      "活该",
+      "橘子"
+    ],
+    "gradedAt": "2026-12-12T07:30:35.760Z"
+  }
+}

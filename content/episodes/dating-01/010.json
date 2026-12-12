@@ -1,0 +1,458 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-010",
+  "seriesId": "dating-01",
+  "episode": 10,
+  "level": 6,
+  "title": "最后一锅，说真话",
+  "teaser": "火锅店最后一晚，三个人边涮边把憋了十集的实话全说了。",
+  "teaserEn": "On the hotpot shop's last night, the three of them finally say everything they've been holding in.",
+  "previously": "上集苏苏戳穿了王先生的\"海归\"人设，礼貌拒绝了他；Coco答应这周五来火锅店，还捎来一句话：老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "最后一顿了啊，我特意做了个表，给这家店的综合评分——九点五。",
+      "en": "Last meal here, huh. I actually made a spreadsheet — overall score for this place: nine point five.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "扣的零点五呢？你别是抠在老板上次没收你锅底钱上吧。",
+      "en": "Where'd the half point go? Don't tell me it's because the boss didn't charge you for the broth last time.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "别提了，我妈要是按她那套评分，我早相亲八百回了……唉，我妈又来了。",
+      "en": "Don't get me started. If my mom scored things her way, I'd have been on eight hundred blind dates by now… ugh, my mom again.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。今天不许提相亲，先说正事——这店到底怎么回事？",
+      "en": "Stop. No blind-date talk today. First, the real question — what's actually happening with this shop?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "老板刚才跟我交底了：房租翻倍，谈不拢，月底真关。",
+      "en": "The boss just leveled with me: the rent's doubling, they couldn't reach a deal, he's really closing at the end of the month.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "翻倍？这数字一出来，任何模型都救不了。",
+      "en": "Doubled? The moment that number shows up, no model can save this place.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "他说要回老家种农产品，电商直播那种。可我在这吃了三年啊……",
+      "en": "He says he's going back to his hometown to grow farm produce, sell it through livestreams. But I've eaten here for three years…",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "三个月。我认识你才三个月零六天，别蹭时长。",
+      "en": "Three months. I've known you for three months and six days — don't pad your numbers.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "那就……正好，我宣布个事：我攒了三年钱，一直想盘下这个店。",
+      "en": "Well then… perfect timing. I have an announcement: I've been saving for three years, and I've always wanted to take over this shop.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "susu",
+      "text": "真的假的？",
+      "en": "Wait, seriously?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "我还写了份商业计划书，连三年的现金流都算了！苏苏你帮我看看模型？",
+      "en": "I even wrote a business plan — three whole years of cash flow! Susu, can you check my model?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "行，给我看……阿诚，你这翻台率估得也太高了，人工成本是负的是怎么算出来的？",
+      "en": "Sure, hand it over… Acheng, your table turnover is way too optimistic, and how on earth did you get labor costs in the negative?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "那个……那行数据是我手滑删的，原理我懂，就是操作糙了点。",
+      "en": "That… I accidentally deleted that row. I understand the principle, I'm just clumsy with spreadsheets.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "得，我重算一遍吧，照你这表开店，开业那天就是结业那天。",
+      "en": "Fine, I'll redo it. Opening with numbers like these, your opening day would also be your closing day.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就说一句：健身教练开火锅店，够呛。",
+      "en": "Just one observation: a personal trainer running a hotpot shop? Long shot.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样！有小雅说风凉话，还有苏苏当着面拆台……",
+      "en": "Why are you two like this! Xiaoyas making snide remarks, Susu tearing my plan apart to my face…",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:chai-tai",
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我拆台怎么了，我这不是刚把现金流帮你补台补回来了嘛。",
+      "en": "So I tore it apart — and I just patched your cash flow back up for you, didn't I?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-tai",
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "顺便说下，法律顾问我报名了，合同我来盯。",
+      "en": "By the way, I'm signing up as your legal counsel. I'll handle the contracts.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "我就说嘛！你们嘴上不饶人，手比谁都快。",
+      "en": "See! You two talk tough, but you act faster than anyone.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "小雅，说正事——老周约你，见了没？",
+      "en": "Xiaoya, real talk — Lao Zhou asked to meet you. Did you go?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "见了。见之前我疼得睡不着，不是身上疼那种，是心口那种。",
+      "en": "I did. Before the meeting I couldn't sleep from the ache — not the body kind, the kind in your chest.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "结果他约我，是想让我在公司人事调整里替他甩锅。医药行业那次事故，他想算我头上。",
+      "en": "Turns out he wanted me to take the blame in the company restructuring — for that incident in pharma, he wanted it pinned on me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuai-guo"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "合着这顿\"叙旧\"就是个局？",
+      "en": "So this whole \"catching up\" was a setup?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "当场拒了，连桥都替他搭好了他不上。这次，翻篇。",
+      "en": "I refused on the spot. I'd even built him a bridge and he wouldn't cross it. This time, I'm done — moving on.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fan-pian"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "小雅你说得轻巧，翻篇两个字你练了多久？",
+      "en": "Easy for you to say, Xiaoya — how long did it take you to get to \"moving on\"?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-pian",
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "三个月零六天。想开点这事，跟健身一样，得练。",
+      "en": "Three months and six days. Learning to let go is like working out — you have to train for it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那我也交个底：Coco前天视频了，真人，没修图。这次真的不一样。",
+      "en": "Then here's my confession too: Coco video-called me two days ago. Real person, no filters. This time really is different.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？截图呢？",
+      "en": "Proof? Screenshots?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "行了行了，该我了……王先生那条线，我不是见好就收，是心里……算了，反正另有其人。",
+      "en": "Okay okay, my turn… I didn't walk away from Mr. Wang because things were going well — it's that in my heart… never mind, there's someone else, that's all.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "谁？名字。我就问一句。",
+      "en": "Who? Give me a name. Just one question.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "哎呀再给我点时间嘛，我这表格……还没填完呢。",
+      "en": "Ugh, give me a bit more time — my spreadsheet… I haven't filled it in yet.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "别催别催，让数据自己说话……等等，门开了？",
+      "en": "Leave her alone, let the data speak for itself… wait, is the door opening?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "我妈！她怎么……",
+      "en": "That's my mom! How did she…",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "她说……\"听说你们要开火锅店？我入股。人才库里正好有个司长儿子——\"",
+      "en": "She said… \"I hear you're opening a hotpot shop? I want in. My talent bank happens to have a bureau chief's son—\"",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "所以各位股东，最后一个问题：苏苏那份没填完的表格，咱们查，还是不查？",
+      "en": "So, fellow shareholders, one last question: Susu's unfinished spreadsheet — do we audit it or not?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fan-pian",
+      "term": "翻篇",
+      "pinyin": "fān piān",
+      "meaningEn": "to turn the page; to put something behind you and move on",
+      "register": "spoken",
+      "example": "那次吵架的事就翻篇吧，别老拿出来翻旧账了。",
+      "exampleEn": "Let's just turn the page on that fight — stop bringing it up all the time.",
+      "meaningZh": "把过去的事彻底放下，不再提",
+      "usageNote": "Very common in casual talk about arguments, breakups, old grudges. Neutral, friendly tone; often said with a sense of finality and relief.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-kai-dian",
+      "term": "想开点",
+      "pinyin": "xiǎng kāi diǎn",
+      "meaningEn": "to take it easy, look on the bright side, stop dwelling on it",
+      "register": "spoken",
+      "example": "工作没了可以再找，你想开点，别天天闷在家里。",
+      "exampleEn": "You can find another job — try to take it easy instead of staying home moping all day.",
+      "meaningZh": "劝人别钻牛角尖，放宽心",
+      "usageNote": "What you say to comfort someone who's stuck on something. Gentle, but can sound a bit dismissive if you say it too casually.",
+      "level": 5
+    },
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while you're ahead; stop when things are still good",
+      "register": "spoken",
+      "example": "股票涨了百分之三十，我劝你见好就收，别贪。",
+      "exampleEn": "Your stocks are up thirty percent — I'd quit while you're ahead, don't get greedy.",
+      "meaningZh": "情况正好就及时停下来，别贪",
+      "usageNote": "Used about gambling, investing, or any situation where pushing further risks losing what you've gained. Neutral, often advisory.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-di",
+      "term": "交底",
+      "pinyin": "jiāo dǐ",
+      "meaningEn": "to level with someone; to reveal the real situation or bottom line",
+      "register": "spoken",
+      "example": "合作之前咱们先把各自预算交个底，免得后面扯皮。",
+      "exampleEn": "Before we partner up, let's each lay our real budgets on the table so there's no bickering later.",
+      "meaningZh": "把真实情况和底细说出来",
+      "usageNote": "Used when someone finally tells the whole truth about plans, money, or intentions. Implies trust; neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:chai-tai",
+      "term": "拆台",
+      "pinyin": "chāi tái",
+      "meaningEn": "to undermine someone; to sabotage their plan or expose them, often in front of others",
+      "register": "spoken",
+      "example": "我正跟老板汇报呢，你非得在旁边拆台说我数据算错了。",
+      "exampleEn": "I was reporting to the boss and you just had to undermine me by saying my numbers were wrong.",
+      "meaningZh": "当场揭短或破坏别人的安排，让人下不来台",
+      "usageNote": "Common among friends jokingly exposing each other, but can be serious. Slightly negative; often said half-jokingly.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-tai",
+      "term": "补台",
+      "pinyin": "bǔ tái",
+      "meaningEn": "to cover for someone; to patch things up and help them save face",
+      "register": "spoken",
+      "example": "他忘词的时候，搭档赶紧接了两句话帮他补台。",
+      "exampleEn": "When he forgot his lines, his partner jumped in with a couple of sentences to cover for him.",
+      "meaningZh": "帮人把场子圆回来，救场",
+      "usageNote": "The opposite of 拆台. Positive, warm; used when someone quietly helps another person out of an awkward spot.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-feng-liang-hua",
+      "term": "说风凉话",
+      "pinyin": "shuō fēngliánghuà",
+      "meaningEn": "to make snide remarks from the sidelines; to criticize without helping",
+      "register": "spoken",
+      "example": "你倒是来帮把手啊，光在旁边说风凉话谁不会。",
+      "exampleEn": "Come give us a hand — anyone can stand on the sidelines making snarky comments.",
+      "meaningZh": "站在一边说三道四，不帮忙还泼冷水",
+      "usageNote": "Slightly accusatory; used when someone comments coolly on trouble they're not involved in. Among friends it can be teasing.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:he-zhe",
+    "expr:shuai-guo",
+    "expr:shuo-de-qing-qiao"
+  ],
+  "mission": {
+    "question": "阿诚要盘下要关的火锅店，你说这是重感情还是感情用事？换了你，是咬牙接手，还是趁店还在翻篇往前走？",
+    "questionEn": "Acheng wants to take over the closing hotpot shop. Is that loyalty or reckless sentimentality? Would you grit your teeth and take it over, or let it go and move on while it's still good?",
+    "mustUse": [
+      "expr:fan-pian",
+      "expr:jian-hao-jiu-shou"
+    ],
+    "starter": "要我说，这事儿得……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:09:15.187Z",
+  "focus": {
+    "words": [
+      "农产品",
+      "原理",
+      "司长",
+      "医药"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9481481481481482,
+    "challengeShare": 0.08687615526802218,
+    "coverageByLevel": {
+      "1": 0.6240740740740741,
+      "2": 0.7444444444444445,
+      "3": 0.8407407407407408,
+      "4": 0.8925925925925926,
+      "5": 0.9148148148148149,
+      "6": 0.9481481481481482,
+      "7": 0.9851851851851852
+    },
+    "aboveLevel": [
+      "抠",
+      "别提了",
+      "唉",
+      "蹭",
+      "攒",
+      "率",
+      "删",
+      "业",
+      "火锅",
+      "够呛",
+      "当着",
+      "顺便",
+      "盯",
+      "饶",
+      "人事",
+      "截",
+      "哎呀",
+      "催"
+    ],
+    "gradedAt": "2026-12-12T07:09:15.196Z"
+  }
+}

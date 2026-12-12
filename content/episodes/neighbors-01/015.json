@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-015",
+  "seriesId": "neighbors-01",
+  "episode": 15,
+  "level": 6,
+  "title": "一楼的签字",
+  "teaser": "刘阿姨替丈夫上门道歉，502居然抱猫出场，二十年旧账能不能一笔翻篇？",
+  "teaserEn": "Liu Ayi shows up to apologize for her husband, 502 makes a surprise appearance with his cat — can a twenty-year grudge finally be laid to rest?",
+  "previously": "小唐发现卡住的文件竟是《6号楼加装电梯方案》，王奶奶那扇碎窗户的事也浮出水面，老陈却欲言又止。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "liuayi",
+      "text": "老周，这句再来一遍，说好话的时候腰要弯一点，态度放低，懂吗？",
+      "en": "Lao Zhou, run that line again. When you say the nice words, bend a little, lower your attitude, got it?",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-hao-hua"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，一大早的，你们……这是在排什么节目呢？",
+      "en": "Liu Ayi, it's early morning — what kind of show are you two rehearsing?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "什么节目！是替这个老东西上门道歉去。他说一句'那时候我也有责任'，剩下的他自己想得美，我才不管。",
+      "en": "What show! I'm making this old man go apologize in person. He gets one line — 'I had my share of responsibility too' — beyond that he can dream on, I'm not covering for him.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "跟王奶奶？不是说好了不掺和这事吗，我就不该问。",
+      "en": "To Grandma Wang? Didn't we agree to stay out of this… I shouldn't have asked.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这事吧，跟快递一样，压得太久，箱子都变形了。我也就提一句啊——当年王奶奶老伴儿在老周手里背了锅，一直没个说法。她心里不是滋味，可不是一天两天了。",
+      "en": "Mm… it's like a package — pressed too long, the box gets warped. I'll just mention one thing: Grandma Wang's husband took the blame for something Lao Zhou did, and never got any explanation. She's been bitter about it for years.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我也是后来才听说的！那老头碍于面子，二十年了愣是一个字没提过。这像话吗？",
+      "en": "I only heard about it later! That old man, for the sake of his pride, didn't breathe a word for twenty years. Is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ai-yu-mian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "所以她死活不肯在电梯方案上签字，是因为这个啊……行吧，那咱们现在就去？",
+      "en": "So THAT's why she refuses to sign the elevator plan… fine, so we're going now?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "王奶奶，我们今天是专门来赔不是的。老周他那时候年轻，考虑不周，因而让您家受了委屈，这心里头，一直过意不去。",
+      "en": "Grandma Wang, we came specially to apologize. Lao Zhou was young back then and thoughtless, and as a result your family was wronged — he's felt terrible about it ever since.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "这道歉词跟新闻发言人念稿子似的，一句实在的都没有。",
+      "en": "This apology sounds like a press spokesperson reading a script — not one concrete word in it.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "王奶奶，您跟我们家老周当年不是一个识字班的吗，您还教过他呢，这点情分总还在吧？",
+      "en": "Grandma Wang, you and my Lao Zhou were in the same literacy class back then — you even taught him. Surely there's still some goodwill between us?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "您二位那时候还一起教过低年级的班呢，我都记得。王奶奶，话您听不听是一回事，可这页真不翻篇，楼里谁心里都堵得慌。",
+      "en": "You two even taught the younger classes together, I remember. Grandma Wang — whether you accept the words is one thing, but if this never gets turned over, the whole building feels stuck.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fan-pian"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "咦，门口……那是502吧？他不是从来不露面吗？还抱着只猫？",
+      "en": "Huh, at the door… isn't that the guy from 502? He never shows his face — and he's holding a cat?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "（学着502的腔调）\"我们家猫啊，是专门来帮忙劝架的。\"哈哈哈哈。",
+      "en": "(imitating the guy from 502) \"My cat here came specially to help mediate.\" Hahaha.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "你们看那猫，一进门就往王奶奶腿上蹭，满屋奔跑撒欢。我压低声音跟你们说啊——他这是在跟全楼做人情呢，明摆着给电梯投票拉好感。",
+      "en": "Look at that cat — the moment it walked in it rubbed against Grandma Wang's legs, running around the room all playful. Lower your voices — he's doing the whole building a favor, clearly banking goodwill for the elevator vote.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我说他怎么天天收猫粮大箱子呢，合着早有准备。",
+      "en": "So THAT's why he gets huge cat food boxes every day — he'd planned it all along.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "王奶奶，老周特意把当年的照片做成了一本相册，您看看这张，咱俩站在讲台边上，您那时候笑得多好看。他这些年一直收着这些老照片，就是不敢来见您。",
+      "en": "Grandma Wang, Lao Zhou had the old photos made into an album. Look at this one — the two of us by the podium, you looked so lovely smiling. He's kept these old photos all these years, just never dared to face you.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "我这儿还存着另一张呢，两边的都对上了——王奶奶，您瞅瞅，人对上了，账也该对上了吧。",
+      "en": "I've kept another photo too — the two match up now. Grandma Wang, look — the faces match, so the accounts should settle too.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "她叹气了……半年了，我头一回见她松脸。就这猫一撒欢，比说一百句好话都管用。",
+      "en": "She sighed… six months and it's the first time I've seen her face soften. One playful cat worked better than a hundred kind words.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "您说这页该翻篇了？哎呀，那可太好了！我就说嘛，天底下没有解不开的疙瘩。",
+      "en": "You say this page can finally be turned? Oh wonderful! I knew it — there's no knot under heaven that can't be untied.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-pian"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "也不知道业主群里那些添油加醋的传言造了多少孽，差点全楼的和都让流言搅了。",
+      "en": "Who knows how much damage those exaggerated rumors in the owners' group chat caused — gossip almost ruined the harmony of the entire building.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……所以啊，我从来不传话。我这嘴最严，我可什么都没说啊。",
+      "en": "Mm… that's why I never pass gossip along. My lips are sealed — I said nothing, remember.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，全楼就数您知道的最多，还说嘴严呢。",
+      "en": "Uncle Chen, you know more than anyone in this building and you claim to be tight-lipped.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "王奶奶拿起笔了！同意栏……签了！她签了！",
+      "en": "Grandma Wang picked up the pen! In the 'agree' box… she signed it! She signed!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "等会儿，她把笔又拿回去了……在旁边写什么呢，慢悠悠的。",
+      "en": "Wait, she took the pen back… what is she writing next to it, so leisurely?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "'电梯装好那天，我要第一个坐。'",
+      "en": "'The day the elevator is finished, I want to be the first to ride it.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "老陈你可别瞎猜，想得美……她签都签了，难不成还藏着条件？",
+      "en": "Lao Chen, don't over-read it. Dream on… she already signed, there can't be a hidden condition, right?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "这话啊，跟包裹上的字一样，看着简单，里头装什么，不到拆开那天谁也不知道。",
+      "en": "That line is like writing on a package — it looks simple, but what's inside, nobody knows until the day it's opened.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "要我说就是句玩笑话！小唐啊，你说是不是？回头你替我问问她？",
+      "en": "It's just a joke if you ask me! Xiao Tang, don't you think? You could go ask her for me later?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "让我去刨根问底？……行吧，不过要真问出点别的什么，可别怪我提前知道了不告诉你们。",
+      "en": "You want ME to dig into it? …Fine. But if I dig something else up, don't blame me if I keep it to myself first.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fan-pian",
+      "term": "翻篇",
+      "pinyin": "fān piān",
+      "meaningEn": "to turn the page; to let something in the past be over and done with",
+      "register": "spoken",
+      "example": "那次吵架的事咱俩就翻篇吧，别再互相翻旧账了。",
+      "exampleEn": "Let's just turn the page on that argument — no more dredging up the past.",
+      "meaningZh": "过去的事情不再计较，不再提",
+      "usageNote": "Very common in daily talk when suggesting to stop dwelling on an old conflict. Casual, friendly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-hao-hua",
+      "term": "说好话",
+      "pinyin": "shuō hǎo huà",
+      "meaningEn": "to say nice things to please someone; to sweet-talk",
+      "register": "spoken",
+      "example": "为了多要几天假期，他在老板面前说了不少好话。",
+      "exampleEn": "To get a few extra days off, he said a lot of nice things in front of his boss.",
+      "meaningZh": "说讨人喜欢、求人原谅或帮忙的话",
+      "usageNote": "Neutral daily phrase, often about flattering someone or asking for leniency; slightly pragmatic tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-bu-shi-zi-wei",
+      "term": "心里不是滋味",
+      "pinyin": "xīn lǐ bù shì zī wèi",
+      "meaningEn": "to feel bad / upset inside; a bitter, uncomfortable feeling",
+      "register": "spoken",
+      "example": "看着别人都升职了，自己还在原地，心里真不是滋味。",
+      "exampleEn": "Watching everyone else get promoted while I stayed put, I felt awful inside.",
+      "meaningZh": "心里难过、不舒服，常因委屈或不平",
+      "usageNote": "Soft, empathetic way to describe someone's quiet hurt. Not dramatic — suitable for everyday sympathy.",
+      "level": 5
+    },
+    {
+      "id": "expr:ai-yu-mian-zi",
+      "term": "碍于面子",
+      "pinyin": "ài yú miàn zi",
+      "meaningEn": "for the sake of one's pride / face; held back by concern about appearances",
+      "register": "spoken",
+      "example": "他明明想借钱，碍于面子一直没开口。",
+      "exampleEn": "He clearly wanted to borrow money, but pride kept him from ever bringing it up.",
+      "meaningZh": "因为怕丢面子、拉不下脸，所以不敢做某事",
+      "usageNote": "Explains why someone won't do something obvious — apologize, admit fault, ask for help. Neutral, very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:zuo-ren-qing",
+      "term": "做人情",
+      "pinyin": "zuò rén qíng",
+      "meaningEn": "to do a favor deliberately to gain goodwill or build a relationship",
+      "register": "spoken",
+      "example": "他借车给你不是好心，是想跟你做人情，以后好求你办事。",
+      "exampleEn": "He didn't lend you his car out of kindness — he was building a favor to cash in later.",
+      "meaningZh": "故意给人好处或帮忙，换取对方的好感和人情",
+      "usageNote": "Slightly knowing tone — implies the favor isn't entirely selfless. Common in neighbor and workplace talk.",
+      "level": 5
+    },
+    {
+      "id": "expr:xiang-de-mei",
+      "term": "想得美",
+      "pinyin": "xiǎng de měi",
+      "meaningEn": "dream on; in your dreams; you wish",
+      "register": "slang",
+      "example": "让我替你值周末的班？想得美！",
+      "exampleEn": "You want me to cover your weekend shift? Dream on!",
+      "meaningZh": "你打错了主意，事情不会像你想的那样",
+      "usageNote": "Playful or dismissive put-down between friends. Can be teasing or mildly sarcastic; not rude among equals.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:pao-gen-wen-di",
+    "expr:tian-you-jia-cu"
+  ],
+  "mission": {
+    "question": "你觉得王奶奶那句'我要第一个坐'是玩笑话，还是还有别的没说出口的条件？如果你是小唐，你敢当场刨根问底吗？",
+    "questionEn": "Do you think Grandma Wang's 'I want to be the first to ride it' is a joke, or an unspoken condition? If you were Xiao Tang, would you dare dig into it on the spot?",
+    "mustUse": [
+      "expr:fan-pian",
+      "expr:xin-li-bu-shi-zi-wei"
+    ],
+    "starter": "我觉得这句话……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T07:39:28.178Z",
+  "focus": {
+    "words": [
+      "因而",
+      "奔跑",
+      "识字"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9382183908045977,
+    "challengeShare": 0.09913793103448276,
+    "coverageByLevel": {
+      "1": 0.625,
+      "2": 0.7787356321839081,
+      "3": 0.8247126436781609,
+      "4": 0.8778735632183908,
+      "5": 0.9137931034482759,
+      "6": 0.9382183908045977,
+      "7": 0.9813218390804598
+    },
+    "aboveLevel": [
+      "一大早",
+      "掺",
+      "老伴儿",
+      "可不是",
+      "愣",
+      "不肯",
+      "委屈",
+      "过意不去",
+      "情",
+      "一回事",
+      "从来不",
+      "露面",
+      "腔",
+      "蹭",
+      "撒",
+      "好感",
+      "瞅",
+      "管用",
+      "哎呀",
+      "疙瘩",
+      "不知",
+      "业",
+      "主",
+      "搅",
+      "栏",
+      "瞎"
+    ],
+    "gradedAt": "2026-12-12T07:39:28.188Z"
+  }
+}
