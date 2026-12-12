@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-014",
+  "seriesId": "set-01",
+  "episode": 14,
+  "level": 6,
+  "title": "热搜第一，钱总跑了",
+  "teaser": "白露一夜上了热搜第一，投资方要撤资，陆铭却突然发微博：我挺。",
+  "teaserEn": "Bailu trends at #1 overnight, the investor threatens to pull out, and then Lu Ming posts two words: 'I've got her back.'",
+  "previously": "上一集：钱总突然回组，大家猜白露是金主；小七翻出场记本，发现当年摔伤退组的替身小姑娘，监护人一栏写的是陆铭。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "哎哎哎，放下你那个粉扑，你猜怎么着？白露热搜第一了！",
+      "en": "Hey hey, put down that powder puff — guess what? Bailu is trending number one!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，因为什么？我昨晚收工就睡了，一觉醒来天塌了？",
+      "en": "No way, because of what? I went straight to sleep after wrap — did the sky fall while I was out?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "当年替身摔伤那事，旧料全被翻出来了，配图配文，齐得跟宣传稿似的。",
+      "en": "That old stunt double injury got dug up — full photos and write-ups, polished like a press release.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第一，时间挑在开机前，掐得刚刚好；第二，这措辞太整齐，不像路人随手爆的。",
+      "en": "First, the timing is right before we start shooting — calculated. Second, the wording is too polished for some random netizen.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "你的意思是有人故意往外透风？我看评论区倒是看热闹不嫌事大，一个个的。",
+      "en": "So you think someone deliberately leaked it? And the comment section is just loving the drama, every one of them.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-feng",
+        "expr:kan-ren-ao-bu-xian-shi-da"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那到底是谁放的料？剧组内部的人，还是外面?",
+      "en": "But who leaked it? Someone inside the production, or outside?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "别急——我的天，胖哥在群里发飙了。",
+      "en": "Hold on— oh my god, Pang just exploded in the group chat.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "写的什么？",
+      "en": "What does it say?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "dafei",
+      "text": "钱总下午来开会，说投资方要撤资。这消息一传开，化妆间门口都站满了人打听。",
+      "en": "Qian's coming back for a meeting this afternoon — the investor wants to pull out. Once the word got out, people were crowding the makeup room door asking around.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "这么严重？大家什么反应？",
+      "en": "It's that serious? How's everyone taking it?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "人心惶惶啊，灯光组都在偷偷改简历，说实在的，谁心里都没底。",
+      "en": "Everyone's panicking — the lighting crew's quietly updating their resumes. Honestly, nobody feels sure about anything.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，说穿了就是钱撑着，钱一撤全散。",
+      "en": "It's a production crew — bottom line, it runs on money. Money goes, everyone scatters.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "你们年轻人觉得这关扛不住，我干了二十多年，哪部剧没熬过去几个坎儿？",
+      "en": "You young folks think this hurdle can't be gotten over. I've been at this twenty-some years — what show hasn't squeaked through a few rough patches?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kang-bu-zhu",
+        "expr:ao-guo-qu"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "话说回来，白露这是在翻陆家的旧账，还是替谁出头，还没人知道。",
+      "en": "Then again — is Bailu digging up old Lu family scores, or standing up for someone? Nobody knows yet.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，脸不会骗人。上次白露跟陆铭对戏，眼神里那点东西，可不全是为了剧情。有没有人帮腔，我看不出。",
+      "en": "I'm telling you, faces don't lie. When Bailu and Lu Ming had that scene together, there was something in her eyes that wasn't just acting. Whether anyone's backing her up, I can't tell.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bang-qiang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "难道当年陆家想让这事烂在肚子里，她就不肯吃哑巴亏？",
+      "en": "Could it be the Lu family wanted it buried forever, and she just refused to swallow the loss in silence?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chi-ya-ba-kui"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "有戏。这么一说，她要是真憋了这么多年，现在爆出来也算撕开个口子。",
+      "en": "Interesting. Now that you put it that way — if she's kept it in all these years, coming out now does crack the door open.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上记着呢，替身小姑娘的名字我抄下来了，就等哪天对上。",
+      "en": "It's in my notebook — I copied down that stunt girl's name, just waiting for the day it matches something.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "行了行了，少说话，多干活。这瓜再大也是别人的，光顾着吃瓜，手上活儿穿帮了，饭碗可就没了。",
+      "en": "Alright, alright — talk less, work more. However big the melon, it's somebody else's. If you're so busy munching gossip that your own work slips up, your rice bowl's gone for good.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:chuan-bang"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵你这冷笑话，比胖哥骂人还冷。",
+      "en": "Zhao, that cold joke of yours is colder than Pang's yelling.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等一下——陆铭转发了白露的微博，就俩字：我挺。",
+      "en": "Wait a second— Lu Ming just reposted Bailu's post. Two words: 'I've got her back.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dafei",
+      "text": "十年了，头一回为当年那事开口……这是替她挡，还是要把水搅得更浑？",
+      "en": "Ten years, and this is the first time he's spoken up about it… Is he shielding her, or muddying the water even more?",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你觉得呢？要是你在他那个位置，你敢在这节骨眼上发这条微博吗？",
+      "en": "What do you think? If you were in his shoes, would you dare post that at a moment like this?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tou-feng",
+      "term": "透风",
+      "pinyin": "tòu fēng",
+      "meaningEn": "to leak information (deliberately or carelessly)",
+      "register": "spoken",
+      "example": "这个方案还没公布呢，肯定有人提前透风了。",
+      "exampleEn": "This plan hasn't been announced yet — someone must have leaked it early.",
+      "meaningZh": "把消息偷偷透露出去",
+      "usageNote": "指有人把不该说的事往外透露，常用于猜测消息来源，语气偏口语，不礼貌程度低。",
+      "level": 6
+    },
+    {
+      "id": "expr:kan-ren-ao-bu-xian-shi-da",
+      "term": "看热闹不嫌事大",
+      "pinyin": "kàn rènao bù xián shì dà",
+      "meaningEn": "to enjoy watching drama without caring how big the mess gets",
+      "register": "slang",
+      "example": "评论区里好多人就是看热闹不嫌事大，巴不得吵起来。",
+      "exampleEn": "A lot of people in the comments just want to watch the world burn — the bigger the fight, the better.",
+      "meaningZh": "只顾着看热闹，不管事情闹得多大",
+      "usageNote": "调侃那些唯恐天下不乱、只管围观起哄的人，带一点批评但不严重。",
+      "level": 6
+    },
+    {
+      "id": "expr:kang-bu-zhu",
+      "term": "扛不住",
+      "pinyin": "káng bu zhù",
+      "meaningEn": "unable to withstand or hold up under pressure",
+      "register": "spoken",
+      "example": "连着加班一个月，我真扛不住了。",
+      "exampleEn": "A whole month of overtime straight — I really can't take it anymore.",
+      "meaningZh": "支撑不住，顶不住",
+      "usageNote": "表示压力大到顶不住，很口语，可以形容身体或局面。",
+      "level": 5
+    },
+    {
+      "id": "expr:ao-guo-qu",
+      "term": "熬过去",
+      "pinyin": "áo guòqù",
+      "meaningEn": "to endure through a hard period and come out the other side",
+      "register": "spoken",
+      "example": "那几年最难的时候，一家人互相撑着，总算熬过去了。",
+      "exampleEn": "During those hardest years, the family held each other up and finally made it through.",
+      "meaningZh": "艰难地撑过一段困难时期",
+      "usageNote": "强调咬牙坚持到困难结束，常用于生病、难关、低谷。",
+      "level": 5
+    },
+    {
+      "id": "expr:bang-qiang",
+      "term": "帮腔",
+      "pinyin": "bāng qiāng",
+      "meaningEn": "to chime in and back somebody up in an argument or conversation",
+      "register": "spoken",
+      "example": "我俩跟房东讲价的时候，我老公一直在旁边帮腔。",
+      "exampleEn": "When my husband and I were haggling with the landlord, he kept chiming in to back me up.",
+      "meaningZh": "替别人说话、附和支持",
+      "usageNote": "指在一旁替某人说话助势，可以是真心支持，也可以只是随声附和。",
+      "level": 6
+    },
+    {
+      "id": "expr:chi-ya-ba-kui",
+      "term": "吃哑巴亏",
+      "pinyin": "chī yǎba kuī",
+      "meaningEn": "to suffer a loss without being able to complain about it",
+      "register": "spoken",
+      "example": "合同没写清楚，最后只能吃哑巴亏。",
+      "exampleEn": "The contract wasn't written clearly, so in the end we just had to eat the loss in silence.",
+      "meaningZh": "吃了亏却说不出来，只能忍着",
+      "usageNote": "指受委屈或有理说不清只能认栽，带同情或惋惜的语气。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-chuan-le",
+    "expr:chuan-bang",
+    "expr:hua-shuo-hui-lai"
+  ],
+  "mission": {
+    "question": "陆铭发\"我挺\"到底是真心帮白露，还是看热闹不嫌事大、想借热搜翻红？你觉得他该不该在这个节骨眼上站出来？",
+    "questionEn": "Is Lu Ming's 'I've got her back' genuine, or is he stirring the pot to ride the trending topic and revive his career? Should he have spoken up at a moment like this?",
+    "mustUse": [
+      "expr:kan-ren-ao-bu-xian-shi-da",
+      "expr:bang-qiang"
+    ],
+    "starter": "我觉得陆铭这是……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:16:34.607Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8921568627450981,
+    "challengeShare": 0.1466992665036675,
+    "coverageByLevel": {
+      "1": 0.5857843137254902,
+      "2": 0.6887254901960784,
+      "3": 0.7647058823529411,
+      "4": 0.821078431372549,
+      "5": 0.8651960784313726,
+      "6": 0.8921568627450981,
+      "7": 0.9656862745098039
+    },
+    "aboveLevel": [
+      "哎",
+      "粉",
+      "醒来",
+      "塌",
+      "替身",
+      "文",
+      "掐",
+      "辞",
+      "路人",
+      "剧组",
+      "撤",
+      "化妆",
+      "出头",
+      "骗人",
+      "眼神",
+      "剧情",
+      "不肯",
+      "憋",
+      "撕",
+      "口子",
+      "光顾",
+      "活儿",
+      "饭碗",
+      "开口",
+      "搅"
+    ],
+    "gradedAt": "2026-12-12T09:16:34.615Z"
+  }
+}

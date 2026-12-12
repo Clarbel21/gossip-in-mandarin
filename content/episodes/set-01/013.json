@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-013",
+  "seriesId": "set-01",
+  "episode": 13,
+  "level": 6,
+  "title": "当年打戏不是我拍的",
+  "teaser": "陆铭折腾半个剧组，原来是为了替妹妹讨个说法，白露却抢先发了微博。",
+  "teaserEn": "Lu Ming's been stirring up the whole crew for his sister's sake — but Bai Lu strikes first with a weibo post.",
+  "previously": "上一集：钱总突然回组，大家猜白露是金主；收工时小七翻出场记本，发现当年摔伤退组的替身小姑娘，监护人写的是陆铭。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "你俩进来把门带上，我跟你说个事，千万别外传。",
+      "en": "Come in and close the door — I've got something to tell you, don't let it leave this room.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "这么神秘？你先说，我本子上记着呢。",
+      "en": "Why so secretive? Go on, I've got my notebook ready.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "昨晚我请陆铭的助理喝酒，套出来一桩大事——那个替身，是陆铭亲妹妹。",
+      "en": "Last night I got Lu Ming's assistant drunk and pried it out of him — that stunt double is Lu Ming's own sister.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？怪不得监护人那栏写的是他！",
+      "en": "No way! No wonder his name was in the guardian column!",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "海报上印着'全程亲自上阵'，妹妹摔伤之后，剧组让她吃哑巴亏，一个字都不许说。",
+      "en": "The poster said she did all her own stunts. After his sister got hurt, the crew made her swallow the injustice and keep completely silent.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chi-ya-ba-kui"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，这种事我见过。海报吹得越响，最后主创越容易栽跟头。",
+      "en": "It's always like this on sets. The louder the poster bragging, the harder the fall for everyone involved.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zai-gen-tou"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，我对一下时间……陆铭进组的日期比换角还早。说穿了，他一开始就是冲着白露来的。",
+      "en": "Hold on, let me check the dates… Lu Ming joined before the role was recast. To put it plainly, he came here for Bai Lu from the start.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "绝了，小七你这脑子借我用两天。那你说他图什么？",
+      "en": "Amazing, Xiaoqi, lend me that brain for two days. So what's he after?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，他闹这么半天，不是要撤胖哥，是逼白露当众赔不是。",
+      "en": "Here's the thing — all this drama isn't about firing the director. He's forcing Bai Lu to publicly apologize.",
+      "tone": "hook",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:pei-bu-shi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那剧组天天改剧本，大家跟着担惊受怕算什么？我不是抬杠，凭一句道歉就该折腾全组吗？",
+      "en": "Then what about the script changing daily and everyone on edge? I'm not just arguing for the sake of it — is one apology worth putting the whole crew through this?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "人家讨的是公道，别急着站队伤了和气。",
+      "en": "They're seeking justice — don't rush to pick sides and wreck the peace.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "道理我懂。就是她妹妹受了伤还不能说，我这心里过不去。",
+      "en": "I get the logic. It's just that his sister got hurt and couldn't even speak up — it doesn't sit right with me.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-guo-bu-qu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "话说回来，钱总今天上午单独把白露叫去，打了预防针似的。",
+      "en": "That said, the producer called Bai Lu in alone this morning — like giving her a heads-up shot.",
+      "tone": "setup",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "让她发个走过场的声明，不点名，不道歉。",
+      "en": "Get her to put out a token statement — no names, no apology.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那要是白露不领情呢？她是网红出身，最会自己搞事。",
+      "en": "And if Bai Lu doesn't appreciate the favor? She's an influencer — best at running her own show.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-ling-qing"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "嘘——她来了，门没关严……",
+      "en": "Shh — she's here, the door isn't shut all the way…",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "她手机屏幕亮了，是微博编辑页面！",
+      "en": "Her phone screen just lit up — it's a weibo draft page!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "发了……我的天，第一句：当年那场打戏，不是我拍的。",
+      "en": "It's posted… oh my god. First line: 'That fight scene back then — it wasn't me.'",
+      "tone": "hook",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laozhao",
+      "text": "少说话，多干活。这条微博，够全组喝一壶的。",
+      "en": "Talk less, work more. That one post is going to cost this whole crew plenty.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "她是替陆家妹妹说话，还是要把当年的事全抖出来？再抖下去，这剧可就全穿帮了。",
+      "en": "Is she speaking up for Lu Ming's sister, or about to spill everything? If she keeps going, the whole show falls apart.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chuan-bang"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "这事儿啊，遮瑕都盖不住了。你说她下一步干什么？",
+      "en": "This isn't something concealer can cover anymore. So what do you think she does next?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:pei-bu-shi",
+      "term": "赔不是",
+      "pinyin": "péi bú shì",
+      "meaningEn": "to apologize, make amends",
+      "register": "spoken",
+      "example": "他撞了人家的车，第一件事就是下车赔不是。",
+      "exampleEn": "After he rear-ended someone's car, the first thing he did was get out and apologize.",
+      "meaningZh": "向人道歉、赔礼",
+      "usageNote": "口语，比'道歉'更口语化，常用于要求别人道歉或主动道歉的场合，语气不算重。",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-guo-bu-qu",
+      "term": "心里过不去",
+      "pinyin": "xīn li guò bu qù",
+      "meaningEn": "to feel uneasy or guilty about something",
+      "register": "spoken",
+      "example": "借了她的伞一直没还，我总觉得心里过不去。",
+      "exampleEn": "I borrowed her umbrella and never returned it — I just can't stop feeling bad about it.",
+      "meaningZh": "内心觉得愧疚、不安，放不下",
+      "usageNote": "很常见的口语表达，用于描述做了或看到不对的事之后内心的愧疚感，语气温和。",
+      "level": 5
+    },
+    {
+      "id": "expr:chi-ya-ba-kui",
+      "term": "吃哑巴亏",
+      "pinyin": "chī yǎba kuī",
+      "meaningEn": "to suffer a loss without being able to complain",
+      "register": "spoken",
+      "example": "合同没写清楚，他被扣了半个月工资，只能吃哑巴亏。",
+      "exampleEn": "The contract wasn't clear, so half a month's pay was docked and he just had to swallow it.",
+      "meaningZh": "吃了亏却说不出口，只能忍着",
+      "usageNote": "常用俗语，形容受了委屈或损失却没法说出来，语气里带着同情或愤愤不平。",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-bang",
+      "term": "穿帮",
+      "pinyin": "chuān bāng",
+      "meaningEn": "for a secret or trick to be exposed; (in filming) a continuity error",
+      "register": "spoken",
+      "example": "他谎称在家加班，结果朋友圈发了张海滩照，当场穿帮。",
+      "exampleEn": "He claimed he was working from home, but posted a beach photo — busted on the spot.",
+      "meaningZh": "秘密露馅；拍摄中画面出现漏洞",
+      "usageNote": "影视行业日常用语，也引申为谎言或秘密被拆穿，口语常用，不礼貌程度低。",
+      "level": 6
+    },
+    {
+      "id": "expr:zai-gen-tou",
+      "term": "栽跟头",
+      "pinyin": "zāi gēntou",
+      "meaningEn": "to suffer a setback or fall flat",
+      "register": "spoken",
+      "example": "第一次开店没做市场调查，栽了个大跟头。",
+      "exampleEn": "He opened his first shop without any market research and took a big fall.",
+      "meaningZh": "遭遇失败或挫折，跌了跤",
+      "usageNote": "比喻性的口语表达，多用于警示或总结教训的语境，语气可轻可重。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-chuan-le",
+      "term": "说穿了",
+      "pinyin": "shuō chuān le",
+      "meaningEn": "to put it bluntly, when you get right down to it",
+      "register": "spoken",
+      "example": "说穿了，他就是嫌工资低才走的。",
+      "exampleEn": "To put it bluntly, he left because he thought the pay was too low.",
+      "meaningZh": "把事情的本质直截了当地说出来",
+      "usageNote": "口语中用于引出对事情本质的直白判断，常带一点一针见血的意味。",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-shuo-hui-lai",
+      "term": "话说回来",
+      "pinyin": "huà shuō huí lái",
+      "meaningEn": "having said that, on the other hand",
+      "register": "spoken",
+      "example": "他是不靠谱，不过话说回来，这方案也得有人敢接。",
+      "exampleEn": "He's unreliable, but then again, someone had to have the guts to take on this project.",
+      "meaningZh": "话题拉回来或转换角度再说",
+      "usageNote": "口语连接语，用来在聊了别的话题后拉回正题，或从另一面补充看法，很自然。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tai-gang",
+    "expr:bu-ling-qing"
+  ],
+  "mission": {
+    "question": "白露这条微博你觉得是帮了陆铭妹妹，还是把事情搅得更穿帮？如果是你，会公开赔不是，还是吃哑巴亏保平安？",
+    "questionEn": "Does Bai Lu's post help Lu Ming's sister, or blow the whole thing open? If you were her, would you apologize publicly or swallow the injustice and stay quiet?",
+    "mustUse": [
+      "expr:pei-bu-shi",
+      "expr:chuan-bang"
+    ],
+    "starter": "我觉得白露这条微博……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:15:41.743Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.913946587537092,
+    "challengeShare": 0.13274336283185842,
+    "coverageByLevel": {
+      "1": 0.5875370919881305,
+      "2": 0.7210682492581603,
+      "3": 0.7952522255192879,
+      "4": 0.8367952522255193,
+      "5": 0.8813056379821959,
+      "6": 0.913946587537092,
+      "7": 0.9851632047477745
+    },
+    "aboveLevel": [
+      "桩",
+      "替身",
+      "怪不得",
+      "监护",
+      "栏",
+      "全程",
+      "剧组",
+      "主",
+      "创",
+      "撤",
+      "当众",
+      "担",
+      "惊",
+      "折腾",
+      "讨",
+      "公道",
+      "和气",
+      "走过场",
+      "出身",
+      "抖",
+      "遮"
+    ],
+    "gradedAt": "2026-12-12T09:15:41.750Z"
+  }
+}

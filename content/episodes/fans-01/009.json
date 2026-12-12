@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-009",
+  "seriesId": "fans-01",
+  "episode": 9,
+  "level": 6,
+  "title": "甜甜失联第三天",
+  "teaser": "甜甜三天没进语音房，磊哥小鱼瞎猜她怎么了，结果她一开口就是辞职宣言。",
+  "teaserEn": "Tiantian has gone silent for three days. Leige and Xiaoyu guess what happened — then she drops a bombshell.",
+  "previously": "磊哥的线人约他见面，杰姐提前到场，承认江屿和林晚晚那张同框照片是他们安排的；磊哥问：要是换你喝那杯咖啡，你配合到底还是当场不领情？",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "九点整，人齐了……不对，怎么就咱俩？我给她打电话试试，直接没接。",
+      "en": "Nine sharp, everyone's here... wait, just us two? I tried calling her—went straight to no answer.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "第三天了。她超话也停更了，一个每天发图跟打卡似的人。",
+      "en": "Day three. Her fan page stopped updating too—and she posts like clockwork every day.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "据我所知，出事就在那天咖啡之后。杰姐承认照片是他们安排的，大事化小那种姿态。",
+      "en": "From what I know, it started right after that coffee. Jie-jie admitted the photo was staged—classic damage control.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "可杰姐提前给她打了预防针，人家照样不领情。说明这次不是闹脾气，是真往心里去了。",
+      "en": "But Jie-jie gave her a heads-up beforehand, and she still wouldn't accept it. This isn't a tantrum—it really cut deep.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wang-xin-li-qu",
+        "expr:bu-ling-qing"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "她这三天十有八九是在钻牛角尖。会不会……是我那期爆料害的？",
+      "en": "These three days she's almost definitely spiraling. Could it be... my exposé episode caused this?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuan-niu-jiao-jian",
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "行了，别自我感动了，你一个写公众号的，还没那么大能量。",
+      "en": "Enough with the self-pity—you run a gossip account, you're not that powerful.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "我认真反省呢！你就不能给点情绪价值？",
+      "en": "I'm being serious here! Can't you offer a little emotional support?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你冷静分析一下：杰姐那句『照片是我们安排的』，配上那个道歉的架势，全程端着，摆明了是收买人心。",
+      "en": "Look at it coolly: that 'we staged the photo' line, plus the apology posture—totally keeping up an image, clearly buying hearts and minds.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duan-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "甜甜信了三年『我们哥哥』，等于被人忽悠了三年。这口气，她咽得下去才怪。",
+      "en": "Tiantian believed in 'our oppa' for three years—meaning she got played for three years. No way she swallows that.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "那人家杰姐姿态都放这么低了，多少总该……",
+      "en": "But Jie-jie lowered herself that far—shouldn't that count for something...",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "该什么？我就问你证据呢？一句口头道歉，谁会买账？",
+      "en": "Count for what? I ask again: where's the proof? Who'd buy a verbal apology?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎，让她想开点吧，追星嘛，开心最重要……",
+      "en": "Hey, she should just let it go—fandom's about having fun, right...",
+      "tone": "setup",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你站着说话不腰疼，三年感情说放就放？搁你你放？专门说风凉话。",
+      "en": "Easy for you to say. Three years of feelings dropped overnight? Would you? All you do is talk from the sidelines.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "行行行，我不说了……等等，她微信回我了！就俩字：等我。",
+      "en": "Fine, fine, I'll shut up... wait—she just replied to my message! Two words: wait for me.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "……等我？等她干嘛？你别猜，我也先不猜。",
+      "en": "...Wait for her? Wait for what? Don't guess—I'm not guessing either.",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "leige",
+      "text": "我这心跳有点快，懂的都懂，这种只回俩字的，一般都有大事。",
+      "en": "My heart's racing. Those who know, know—two-word replies usually mean something big.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我进来了。别问三天去哪了，我不说。",
+      "en": "I'm here. Don't ask where I've been for three days—I'm not telling.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "哎哎，不问不问，你先缓缓，喝口水都行。",
+      "en": "Okay okay, no questions. Take your time, have some water first.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不用缓。我就宣布一件事，语速慢点说给你们听——",
+      "en": "No need. I have one announcement, and I'm going to say it slowly so you both hear it—",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我决定，不当站姐了。",
+      "en": "I've decided—I'm quitting as a fan-site owner.",
+      "tone": "twist",
+      "pauseAfterMs": 1200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "……就这？就为一张照片？",
+      "en": "...That's it? Over one photo?",
+      "tone": "surprised",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zuan-niu-jiao-jian",
+      "term": "钻牛角尖",
+      "pinyin": "zuān niú jiǎo jiān",
+      "meaningEn": "to obsess over a dead-end thought; to get stuck in an mental rut",
+      "register": "spoken",
+      "example": "他考试没考好，之后一个月都在钻牛角尖，觉得自己什么都做不好。",
+      "exampleEn": "After failing the exam, he spent a month stuck in a mental rut, convinced he was bad at everything.",
+      "meaningZh": "钻进一条死胡同出不来，反复纠结一件事",
+      "usageNote": "Very common in daily talk, mildly critical but caring; often used when telling someone to stop overthinking one thing.",
+      "level": 6
+    },
+    {
+      "id": "expr:wang-xin-li-qu",
+      "term": "往心里去",
+      "pinyin": "wǎng xīn lǐ qù",
+      "meaningEn": "to take something to heart; to be genuinely hurt by it",
+      "register": "spoken",
+      "example": "他就是随口开个玩笑，你别往心里去。",
+      "exampleEn": "He was just joking—don't take it to heart.",
+      "meaningZh": "把别人的话或事当真，真的放在心上、受伤",
+      "usageNote": "Neutral, everyday; often in '别往心里去' (don't take it to heart) as comfort.",
+      "level": 5
+    },
+    {
+      "id": "expr:shi-you-ba-jiu",
+      "term": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "meaningEn": "nine times out of ten; most likely",
+      "register": "spoken",
+      "example": "他没回消息，十有八九是在开会，手机放包里了。",
+      "exampleEn": "He hasn't replied—nine times out of ten he's in a meeting with his phone in his bag.",
+      "meaningZh": "表示可能性非常大，多半是这样",
+      "usageNote": "Neutral idiom for confident guessing; lighter than '肯定', common in conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-you",
+      "term": "忽悠",
+      "pinyin": "hū you",
+      "meaningEn": "to fool, bamboozle, string someone along",
+      "register": "slang",
+      "example": "销售说这房子下个月就涨价，我看纯粹是忽悠人赶紧签合同。",
+      "exampleEn": "The salesperson said prices rise next month—looks like pure pressure talk to get us to sign.",
+      "meaningZh": "用话术骗人、糊弄人",
+      "usageNote": "Colloquial and very common; mildly negative but not rude. Perfect for marketing/PR talk.",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-zhang",
+      "term": "买账",
+      "pinyin": "mǎi zhàng",
+      "meaningEn": "to buy it; to accept or be won over (often negative: 不买账)",
+      "register": "spoken",
+      "example": "公司又是发券又是道歉，网友根本不买账。",
+      "exampleEn": "The company handed out coupons and apologized, but netizens weren't buying it at all.",
+      "meaningZh": "接受、认可某人的说法或做法，常用于否定",
+      "usageNote": "Everyday; most often '不买账' when people reject an apology, excuse, or sales pitch.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-kai-dian",
+      "term": "想开点",
+      "pinyin": "xiǎng kāi diǎn",
+      "meaningEn": "to lighten up; to stop taking it so hard",
+      "register": "spoken",
+      "example": "丢了工作也别太难受，想开点，正好休息一阵。",
+      "exampleEn": "Losing the job stings, but try to look on the bright side—take a break for a while.",
+      "meaningZh": "劝人别太纠结，放宽心",
+      "usageNote": "Standard comfort phrase; can sound dismissive if the listener is really hurt, as in this episode.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-feng-liang-hua",
+      "term": "说风凉话",
+      "pinyin": "shuō fēng liáng huà",
+      "meaningEn": "to make glib comments from the sidelines; to talk without empathy",
+      "register": "spoken",
+      "example": "你们家不愁房租，就别说风凉话了，降价也轮不到我们高兴。",
+      "exampleEn": "You don't worry about rent, so stop making glib comments—we're not the ones celebrating a price drop.",
+      "meaningZh": "在别人难受时说轻巧、不痛不痒的话",
+      "usageNote": "Clearly critical; describes someone offering easy advice while unaffected themselves.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-ling-qing",
+    "expr:duan-zhe"
+  ],
+  "mission": {
+    "question": "你站哪边？甜甜要是真不当站姐了，你觉得她是想开了，还是在钻牛角尖？如果杰姐那套道歉是忽悠，你会买账吗？",
+    "questionEn": "Whose side are you on? If Tiantian really quits as a fan-site owner, is she finally letting go or just overthinking it? And if that apology was all an act, would you buy it?",
+    "mustUse": [
+      "expr:zuan-niu-jiao-jian",
+      "expr:mai-zhang"
+    ],
+    "starter": "我觉得她是……因为",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:02:42.804Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.938953488372093,
+    "challengeShare": 0.10465116279069768,
+    "coverageByLevel": {
+      "1": 0.6511627906976745,
+      "2": 0.747093023255814,
+      "3": 0.8313953488372093,
+      "4": 0.875,
+      "5": 0.9011627906976745,
+      "6": 0.938953488372093,
+      "7": 0.9854651162790697
+    },
+    "aboveLevel": [
+      "姿态",
+      "反省",
+      "架势",
+      "全程",
+      "收买",
+      "口气",
+      "咽",
+      "口头",
+      "哎",
+      "搁",
+      "缓缓",
+      "口水",
+      "缓"
+    ],
+    "gradedAt": "2026-12-12T09:02:42.811Z"
+  }
+}

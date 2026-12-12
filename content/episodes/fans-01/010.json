@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-010",
+  "seriesId": "fans-01",
+  "episode": 10,
+  "level": 6,
+  "title": "领奖词里那句怪话",
+  "teaser": "江屿领奖说了一句话，全网猜了一晚上，小鱼越听越耳熟。",
+  "teaserEn": "Jiang Yu's acceptance speech has the whole internet guessing — and Xiao Yu swears she's heard that line before.",
+  "previously": "杰姐承认同框照片是公司安排的营销，磊哥追问他们到底要不要配合到底；甜甜连着三天没上线，突然宣布不再当站姐。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "还是没人接。我换个号再拨打一次，说不定她手机静音了。",
+      "en": "Still no answer. Let me dial again with a different number — maybe her phone's on silent.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "别打了。今晚颁奖礼直播，她十有八九在屏幕前面蹲着呢。",
+      "en": "Stop calling. The awards show is streaming tonight — nine times out of ten she's glued to the screen.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "那正好，咱仨边看边聊。跟你们透个底，我们哥哥这个奖，早就是内定的。",
+      "en": "Perfect, we can watch and chat. Let me let you in on something — our guy's award was decided long ago.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？",
+      "en": "Where's the proof?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细。反正感谢词都是团队改过八遍的，一个字都不许他自己加。",
+      "en": "I can't go into detail. Let's just say the speech was rewritten by his team eight times — not one word he could add himself.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "改八遍还念得这么自然？行了，安静，他上台了。",
+      "en": "Rewritten eight times yet he delivers it that smoothly? Fine, quiet — he's on stage.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "常规感谢，导演、平台……等一下，他停了，怎么不看稿子了？",
+      "en": "Standard thanks — director, platform... wait, he paused. Why isn't he reading the card?",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "他说……'愿此后的星光无边，照耀每一个变换的季节。'完了，热搜要炸。",
+      "en": "He said... 'May the boundless starlight from now on shine on every changing season.' That's it, the hot search is going to explode.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "leige",
+      "text": "全网都在猜什么意思！有人说他在暗戳戳回应照片那事儿，懂的都懂。",
+      "en": "The whole internet is guessing what it means! Some say he's subtly responding to the photo thing — you know how it is.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！别瞎猜，这就是句普通的话！",
+      "en": "No! Listen to me! Stop guessing — it's just an ordinary line!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "哟，三天不见，一开口还是这个音量。",
+      "en": "Oh, three days gone and she's back at full volume already.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我们哥哥就是想翻篇，让照片那事儿讲和，见好就收，别再跟他较劲了！",
+      "en": "Our guy just wants to move past it, make peace over the photo thing, quit while they're ahead — stop going at each other!",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-hao-jiu-shou",
+        "expr:fan-pian",
+        "expr:jiang-he",
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "你倒是替他想得周到。话说回来，你消失三天，全网说风凉话的活儿全落我头上了。",
+      "en": "Look at you, thinking everything through for him. By the way, you vanished for three days — the whole mocking-the-fans job fell on me.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我才没难过，我这叫想开点，懂吗？谁像你天天阴阳怪气。",
+      "en": "I wasn't upset — this is me choosing to let it go, okay? Not like you, Mr. Snarky every single day.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "行行行。可我跟你说，杰姐那边也没领情粉丝澄清的功劳，闹了半天，这波营销人家两头下注。",
+      "en": "Fine, fine. But let me tell you — Sister Jie's team never even credited the fans' clarification. Turns out, all along, they were hedging both ways with this whole PR campaign.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ling-qing",
+        "expr:nao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "两头下注……不可能吧？那澄清帖明明帮他们把热度压下去了。",
+      "en": "Hedging both ways... no way? That clarification post clearly helped them cool things down.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "压下去是压下去了，功劳记谁头上就不好说了。冬天一到，粉丝暖手，到来年开春人家该翻脸还翻脸。",
+      "en": "It cooled down, sure — but who gets the credit is another matter. Come winter the fans keep them warm, but by spring they'll turn on them all the same.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "……你们先吵，我翻个东西。",
+      "en": "...You two keep arguing. Let me check something.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "leige",
+      "text": "你翻什么呢，神神秘秘的。",
+      "en": "What are you looking for, being all mysterious?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "甜甜，把你的微博签名念一遍。",
+      "en": "Tiantian — read your Weibo signature out loud.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我的签名？就是……'愿此后的星光无边，照耀每一个变换的季节'……怎么了？",
+      "en": "My signature? It's just... 'May the boundless starlight from now on shine on every changing season'... Why?",
+      "tone": "surprised",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "一字不差。所以刚才那句文艺话，到底是公司的安排，还是有人特意念给你听的？",
+      "en": "Word for word. So that poetic line just now — was it the company's arrangement, or did someone say it specially for you?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "leige",
+      "text": "等等，这个我不能说太细——不是，这次我是真不知道细节了！",
+      "en": "Hold on, I can't say too much — no wait, this time I genuinely don't know the details!",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "甜甜？你倒是说句话啊。",
+      "en": "Tiantian? Say something.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……你们别看我，我真的，我真的什么都没干。",
+      "en": "...Don't look at me. I really — I really didn't do anything.",
+      "tone": "confiding",
+      "pauseAfterMs": 1200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "好了，甜甜，就一句：这台词你信是公司营销，还是你们哥哥自己偷偷表态？",
+      "en": "Alright, Tiantian, just one question: do you believe that line was the company's PR move, or your guy quietly making a statement?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while ahead; to stop before things turn bad",
+      "register": "spoken",
+      "example": "这波促销效果不错，老板说见好就收，别再砸钱了。",
+      "exampleEn": "The promo worked well, so the boss said let's quit while ahead and stop pouring money in.",
+      "meaningZh": "事情发展顺利时及时停下来，避免出问题",
+      "usageNote": "常用来劝人或形容做事有分寸，语气中性，略有老练感",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-pian",
+      "term": "翻篇",
+      "pinyin": "fān piān",
+      "meaningEn": "to turn the page; to let something go and move on",
+      "register": "spoken",
+      "example": "上次吵架的事就翻篇吧，谁也别再提了。",
+      "exampleEn": "Let's turn the page on that fight last time — nobody brings it up again.",
+      "meaningZh": "把过去的不愉快当没发生，不再提",
+      "usageNote": "口语高频，常用于矛盾、误会之后的和解场景，语气轻松",
+      "level": 5
+    },
+    {
+      "id": "expr:jiang-he",
+      "term": "讲和",
+      "pinyin": "jiǎng hé",
+      "meaningEn": "to make peace; to reconcile",
+      "register": "neutral",
+      "example": "吵了半年，两家公司总算讲和，又一起做项目了。",
+      "exampleEn": "After half a year of fighting, the two companies finally made peace and started a project together.",
+      "meaningZh": "停止争执，恢复友好关系",
+      "usageNote": "可用于人或组织之间，语气比'和解'更口语",
+      "level": 5
+    },
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu ge dǐ",
+      "meaningEn": "to give a hint of the inside story; to reveal a bit of the truth",
+      "register": "spoken",
+      "example": "我也不卖关子了，跟你透个底：这个价格还能再砍。",
+      "exampleEn": "I'll stop being mysterious — let me give you the inside scoop: that price can still be negotiated down.",
+      "meaningZh": "透露一些内部消息或真实情况",
+      "usageNote": "常带一点卖关子后终于说一点的意味，朋友之间很常用",
+      "level": 6
+    },
+    {
+      "id": "expr:ling-qing",
+      "term": "领情",
+      "pinyin": "lǐng qíng",
+      "meaningEn": "to accept or appreciate someone's goodwill",
+      "register": "neutral",
+      "example": "我好心帮他把文件整理好，他一句谢谢都没有，根本不领情。",
+      "exampleEn": "I kindly organized his files, and he didn't even say thanks — he just didn't appreciate it at all.",
+      "meaningZh": "接受别人的好意并感激",
+      "usageNote": "多用于否定：'不领情'，表示好心没被珍惜，语气略带委屈",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-jin",
+      "term": "较劲",
+      "pinyin": "jiào jìn",
+      "meaningEn": "to keep competing or feuding; to refuse to let go",
+      "register": "spoken",
+      "example": "都分手两年了，他还跟她较劲，朋友圈句句带刺。",
+      "exampleEn": "Two years after the breakup, he's still feuding with her — every post is a dig.",
+      "meaningZh": "不服气，跟人一直争或对着干",
+      "usageNote": "口语常用，可指竞争也可指别扭地斗气，中性偏口语",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-le-ban-tian",
+      "term": "闹了半天",
+      "pinyin": "nào le bàn tiān",
+      "meaningEn": "after all that fuss; turns out...",
+      "register": "spoken",
+      "example": "闹了半天你早买好票了，还让我查那么久？",
+      "exampleEn": "After all that fuss, you'd already bought the tickets — and you made me search for so long?",
+      "meaningZh": "折腾、争论了很久之后发现真相（常带点无奈或恍然大悟）",
+      "usageNote": "口语高频，句首使用，常接'原来''结果'，带感叹意味",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-feng-liang-hua",
+    "expr:xiang-kai-dian",
+    "expr:shi-you-ba-jiu"
+  ],
+  "mission": {
+    "question": "你觉得江屿感谢词里那句文艺话，是公司安排的营销，还是他自己想借甜甜的签名表个态？站哪边？",
+    "questionEn": "Do you think that poetic line in Jiang Yu's speech was a PR stunt by the company, or him personally nodding to Tiantian's signature line? Pick a side.",
+    "mustUse": [
+      "expr:nao-le-ban-tian",
+      "expr:jiao-jin"
+    ],
+    "starter": "我觉得闹了半天其实就是……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:03:36.042Z",
+  "focus": {
+    "words": [
+      "到来",
+      "此后",
+      "照耀",
+      "无边",
+      "变换",
+      "拨打"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9145496535796767,
+    "challengeShare": 0.1497695852534562,
+    "coverageByLevel": {
+      "1": 0.5496535796766744,
+      "2": 0.7020785219399538,
+      "3": 0.7736720554272517,
+      "4": 0.8175519630484989,
+      "5": 0.8683602771362586,
+      "6": 0.9145496535796767,
+      "7": 0.9630484988452656
+    },
+    "aboveLevel": [
+      "颁奖",
+      "戳",
+      "瞎",
+      "开口",
+      "周到",
+      "活儿",
+      "粉丝",
+      "澄清",
+      "功劳",
+      "销",
+      "注",
+      "好说",
+      "不知",
+      "别看",
+      "表态"
+    ],
+    "gradedAt": "2026-12-12T09:03:36.049Z"
+  }
+}

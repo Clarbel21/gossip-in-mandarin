@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-006",
+  "seriesId": "set-01",
+  "episode": 6,
+  "level": 6,
+  "title": "替身的眼泪",
+  "teaser": "热搜说陆铭耍大牌，可场记本上写着：此处，女主落泪——哭的却是别人。",
+  "teaserEn": "The trending post says Lu Ming threw a tantrum, but the script supervisor's notebook says: 'Here, the heroine cries' — with someone else's tears.",
+  "previously": "上一集：陆铭被拍到片场摔剧本骂人，词条是“过气偶像片场耍大牌”，可小七的本子记得清清楚楚，时间是三天前。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoqi",
+      "text": "先别急着收，还剩五分钟才开机。我本子上记着呢，下午那场国会戏，白露念“夺取政权”念了十七遍。",
+      "en": "Don't pack up yet, we've got five minutes before the next take. It's all in my notebook — in that afternoon parliament scene, Bai Lu flubbed 'seize power' seventeen times.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，我在旁边给她补妆都听会了，什么“祖国”“国旗”“政权”，跟背课文似的。",
+      "en": "OMG, standing next to her touching up her makeup, I've memorized the lines myself — 'motherland,' 'national flag,' 'regime'... like reciting a textbook.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "有一说一，这剧本台词是真难，第一句三十个字，第二句还得带哭腔。",
+      "en": "Honestly, this script's dialogue is genuinely hard — the first line is thirty characters, and the second one needs a sobbing voice.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-yi-shuo-yi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "结果胖哥急了，当场让陆铭示范一遍，人家一口气全念完，绝了。",
+      "en": "So Pang Ge got anxious and had Lu Ming demonstrate on the spot — and the guy nailed it all in one breath. Incredible.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？热搜那条视频里摔剧本的，就是这时候？",
+      "en": "No way? Is that when he slammed the script in that trending video?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "对，可那视频是把三条素材剪在一起制成的，他帮白露说戏的部分，全给剪没了。",
+      "en": "Exactly — but that video was cut from three different clips stitched together. The part where he was coaching Bai Lu? All edited out.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我就说嘛！他明明是在教戏，愣是被说成耍大牌，替人背锅了。",
+      "en": "I knew it! He was clearly teaching, but they spun it into a diva tantrum — he's taking the fall for someone.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ti-ren-bei-guo"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "再跟你说个更狠的——白露今天那场哭戏，眼泪根本不是她自己的。",
+      "en": "Let me tell you something juicier — in Bai Lu's crying scene today, those tears weren't even hers.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？我记得清清楚楚，剧本上写着“此处，女主落泪”，还一条过呢。",
+      "en": "No way? I remember it clearly — the script said 'here, the heroine sheds tears,' and it was done in one take.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "一条过是不假，可特写镜头里那张脸是替身的，正主在旁边躺着刷手机呢。",
+      "en": "One take, sure — but the face in the close-up was the stand-in's. The real star was lying nearby scrolling her phone.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，什么事都有。脸不会骗人，那道泪痕的妆，是我打着灯看着画的。",
+      "en": "On a film set, anything can happen. Faces don't lie — I watched them paint those fake tear tracks myself, under my lights.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那她自己哭不出来，就没想办法？后来呢？",
+      "en": "So if she couldn't cry herself, didn't she try anything? Then what happened?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "她跟胖哥说想再来一条，结果钱总一个电话打过来，上来就和稀泥，这事儿就算这么过去了。",
+      "en": "She told Pang Ge she wanted another take, but then Qian Zong called in and immediately smoothed it all over — and that was that.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:huo-xi-ni"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "制片人嘛，来了就一句话：能播出就行，谁哭的不重要。",
+      "en": "Producers only ever say one thing: as long as it airs, it doesn't matter whose tears those are.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "可网友现在骂得可凶了，骂完不敬业，又去扒她以前的直播，得寸进尺啊。",
+      "en": "But netizens are brutal right now — first they bash her for being unprofessional, then they start digging up her old livestreams. They just keep pushing it further.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "那词条本来就是挂羊头卖狗肉，骂都骂错了对象，陆铭在组里比谁都敬业。",
+      "en": "That trending topic was false advertising from the start — they're railing at the wrong person. Lu Ming works harder than anyone here.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gua-yang-tou-mai-gou-rou"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "这戏里女主结局是自杀，白露连假哭都费劲，后面那场可怎么拍？",
+      "en": "In this drama the heroine's ending is suicide — if Bai Lu struggles to even fake-cry, how are they shooting that scene?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "所以胖哥今天脸黑得跟锅底似的，谁劝都没用，当着全组人，他这也算下不来台了。",
+      "en": "That's why Pang Ge's face is black as a wok today — nobody can talk him down. In front of the whole crew, he's lost face.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "对了对了，还有一条：钱总下午四点亲自到片场，说要来看“出访回国”那场戏。他从来不来，这趟不简单。",
+      "en": "Oh right, one more thing: Qian Zong is personally coming to set at four, to watch the 'returning from a state visit' scene. He never shows up — something's up.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "隔墙有耳，小点声。少说话，多干活。",
+      "en": "Walls have ears — keep it down. Talk less, work more.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ge-qiang-you-er"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "哎，那你们说，要是换成你，怎么都哭不出来，你会用替身，还是硬扛着再来二十条？",
+      "en": "Hey, so tell me — if it were you and you just couldn't cry, would you use a stand-in, or grit your teeth through twenty more takes?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:you-yi-shuo-yi",
+      "term": "有一说一",
+      "pinyin": "yǒu yī shuō yī",
+      "meaningEn": "to be honest; to tell it like it is",
+      "register": "spoken",
+      "example": "有一说一，这家店的菜是贵，但真好吃。",
+      "exampleEn": "To be fair, this place is expensive, but the food really is good.",
+      "meaningZh": "实话实说，不夸张不偏袒",
+      "usageNote": "Very common online and in chat to preface a fair, honest opinion. Casual, friendly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:ti-ren-bei-guo",
+      "term": "替人背锅",
+      "pinyin": "tì rén bēi guō",
+      "meaningEn": "to take the blame for someone else",
+      "register": "slang",
+      "example": "方案是组长改的，最后却让实习生背锅了。",
+      "exampleEn": "The manager revised the plan, but in the end the intern took the blame.",
+      "meaningZh": "替别人承担过错、挨骂",
+      "usageNote": "Very common in gossip and workplace talk. “背锅” is informal but not rude; the person blamed is the “背锅侠”.",
+      "level": 6
+    },
+    {
+      "id": "expr:huo-xi-ni",
+      "term": "和稀泥",
+      "pinyin": "huò xī ní",
+      "meaningEn": "to smooth things over without settling who's right; to paper over a dispute",
+      "register": "spoken",
+      "example": "两口子吵架，他爸来了只会和稀泥，谁也不得罪。",
+      "exampleEn": "When the couple fought, his dad just played peacemaker, offending neither side.",
+      "meaningZh": "不分是非，把矛盾糊弄过去",
+      "usageNote": "Common idiom, slightly critical — implies the peacemaker avoided the real issue. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:de-cun-jin-chi",
+      "term": "得寸进尺",
+      "pinyin": "dé cùn jìn chǐ",
+      "meaningEn": "to give an inch and take a mile",
+      "register": "neutral",
+      "example": "借他一百块，他回头就借五百，真是得寸进尺。",
+      "exampleEn": "I lent him 100 yuan, and then he asked for 500 — give him an inch and he takes a mile.",
+      "meaningZh": "得到一点好处，还要得更多",
+      "usageNote": "Classic idiom, mildly critical, used for people who keep pushing after getting what they wanted.",
+      "level": 5
+    },
+    {
+      "id": "expr:gua-yang-tou-mai-gou-rou",
+      "term": "挂羊头卖狗肉",
+      "pinyin": "guà yáng tóu mài gǒu ròu",
+      "meaningEn": "to advertise one thing but deliver another; false packaging",
+      "register": "spoken",
+      "example": "说是什么读书会，进去全在推销东西，纯属挂羊头卖狗肉。",
+      "exampleEn": "They called it a book club, but it was all sales pitches inside — total bait and switch.",
+      "meaningZh": "名义和实际不符，打着好旗号干别的事",
+      "usageNote": "Colorful idiom for bait-and-switch. Blunt but common in everyday complaints.",
+      "level": 6
+    },
+    {
+      "id": "expr:xia-bu-lai-tai",
+      "term": "下不来台",
+      "pinyin": "xià bù lái tái",
+      "meaningEn": "to be unable to save face; stuck in an embarrassing position",
+      "register": "spoken",
+      "example": "他刚吹完自己酒量好，就被灌倒了，当场下不来台。",
+      "exampleEn": "Right after bragging about his tolerance, he got drunk under the table — stuck with egg on his face.",
+      "meaningZh": "处境尴尬，没法收场",
+      "usageNote": "Describes someone publicly embarrassed with no graceful way out. Neutral, often sympathetic or amused.",
+      "level": 5
+    },
+    {
+      "id": "expr:ge-qiang-you-er",
+      "term": "隔墙有耳",
+      "pinyin": "gé qiáng yǒu ěr",
+      "meaningEn": "walls have ears",
+      "register": "spoken",
+      "example": "小声点，隔墙有耳，这话别让人事听见。",
+      "exampleEn": "Keep it down — walls have ears. Don't let HR hear this.",
+      "meaningZh": "说话小心，可能有人偷听",
+      "usageNote": "A classic proverb said as a warning before gossiping. Friendly, slightly conspiratorial.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "要是你戏里怎么都哭不出来，你会像白露一样用替身，还是硬扛着一条条重来？",
+    "questionEn": "If you just couldn't cry on camera, would you use a stand-in like Bai Lu, or tough it out take after take?",
+    "mustUse": [
+      "expr:ti-ren-bei-guo",
+      "expr:huo-xi-ni"
+    ],
+    "starter": "我跟你说，要是我的话……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:09:31.131Z",
+  "focus": {
+    "words": [
+      "自杀",
+      "制成",
+      "国会",
+      "出访",
+      "祖国",
+      "政权",
+      "夺取",
+      "此处",
+      "国旗"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9376443418013857,
+    "challengeShare": 0.10623556581986143,
+    "coverageByLevel": {
+      "1": 0.5565819861431871,
+      "2": 0.7297921478060047,
+      "3": 0.7852193995381063,
+      "4": 0.812933025404157,
+      "5": 0.8960739030023095,
+      "6": 0.9376443418013857,
+      "7": 0.9884526558891455
+    },
+    "aboveLevel": [
+      "腔",
+      "素材",
+      "愣",
+      "耍",
+      "主",
+      "替身",
+      "剧组",
+      "骗人",
+      "制",
+      "敬业",
+      "扒",
+      "结局",
+      "费劲",
+      "当着",
+      "从来不",
+      "哎",
+      "换成",
+      "扛"
+    ],
+    "gradedAt": "2026-12-12T09:09:31.138Z"
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-009",
+  "seriesId": "set-01",
+  "episode": 9,
+  "level": 6,
+  "title": "剧本是她写的",
+  "teaser": "钱总来了，白露当众交底：剧本是她自己写的，笔名一听就露馅儿。",
+  "teaserEn": "Boss Qian shows up on set — and Bailu comes clean: she wrote the script herself, under a pen name that gives it away.",
+  "previously": "上一集：钱总三天没接电话突然失踪，大飞发现白露和钱总住同一家酒店，大家猜白露就是金主本人。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，看着点门口，钱总的车刚开进来了。",
+      "en": "Xiaoqi, keep an eye on the gate — Boss Qian's car just pulled in.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "真的假的？他不是三天没露面了吗，第一，怎么突然来，第二，来干嘛？",
+      "en": "Really? He hasn't shown his face in three days. First, why now? Second, what for?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "十有八九是为白露来的，你想想，他俩住同一家酒店。",
+      "en": "Nine times out of ten it's about Bailu. Think about it — same hotel.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上记着呢，那咱们别瞎猜，看他自己说什么。",
+      "en": "I've got it in my notebook. Let's not guess blindly — let's see what he says himself.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "哎哎，他把白露叫到化妆间外头去了，聊上了。",
+      "en": "Hey hey, he's pulled Bailu aside outside the makeup room. They're talking.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "离得太远听不清，但我瞄了一眼，她掏出来的不是合同，是剧本。",
+      "en": "Too far to hear, but I took a peek — what she pulled out isn't a contract, it's a script.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "剧本？我的天。那她一直是在跟钱总交底啊，聊的根本不是钱的事。",
+      "en": "A script? My god. So she's been coming clean to Boss Qian — it was never about money.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "后来呢？她俩还在说——",
+      "en": "And then? They're still talking—",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "嘘，开机了，胖哥要拍那场重头戏，别让灯光听见咱俩的动静。",
+      "en": "Shh, we're rolling. Fatty's shooting the big scene — don't let the lighting guys hear us.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "大飞，刚才那一条没过，胖哥气得把剧本往桌上一摔，嚷嚷着要骂人。",
+      "en": "Dafei, that take didn't pass. Fatty slammed the script on the table, fuming and yelling he was gonna rip into someone.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "你猜怎么着，白露突然站起来说——剧本是我写的。",
+      "en": "Guess what — Bailu suddenly stood up and said: I wrote this script.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧！全组都愣住了，我还以为她要说自己是金主呢。",
+      "en": "No way! The whole crew froze. I thought she was about to say she's the money backer.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "她还交了底，笔名叫清泉，清清白白的清，泉水的泉。她说想挑大梁，证明自己不只是个网红。",
+      "en": "And she laid it all out — her pen name is Qingquan, \"clear\" as in clean, \"quan\" as in spring water. She says she wants to carry the show and prove she's more than an internet celebrity.",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tiao-da-liang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我就说嘛，那名字一听就不像编辑部的，太文艺了。",
+      "en": "I knew it — that name never sounded like someone from the writers' room. Too artsy.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "敢情天天在片场改剧本的就是她自己，怪不得女主人设一集比一集厚，枝叶全往她身上长。",
+      "en": "So it turns out the one rewriting the script on set every day was her all along — no wonder the female lead gets richer every episode, every branch growing toward her.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那别的演员不是亏大了？戏份全浮到女主头上去了。",
+      "en": "Then the other actors really got shortchanged — all the screen time floated over to the female lead.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "胖哥当场就说风凉话：网红写剧本？糊弄事儿呢，把观众当傻子。",
+      "en": "Fatty immediately made snide remarks: an influencer writing scripts? Just messing around, treating the audience like fools.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他还问人家笔名呢，人家自己写的东西，叫清泉匹不匹配，他管得着吗。",
+      "en": "And he even questioned her pen name — it's her own work; whether \"Qingquan\" fits or not is her business, not his.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，什么事都有。人家敢当众交底，就是心里有数，你们吵什么。",
+      "en": "Every set has all kinds. She dared to come clean in front of everyone — that means she knows what she's doing. Why are you two arguing about it?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-di",
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "赵哥，我们不是吵，是好奇，她这一手谁想得到啊。",
+      "en": "Zhao-ge, we're not arguing, just curious. Who saw this move coming?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "所以少说话，多干活。别跟她较劲，她跟自己较劲就够了。保不齐剧本真是她的。",
+      "en": "So: talk less, work more. Don't compete with her — she's got enough competition with herself. The script really might be hers, you know.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:jiao-jin",
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "钱总说话了，他当场拍板，让白露接着改剧本，经费也照常批。",
+      "en": "Boss Qian just spoke — he decided on the spot to let Bailu keep revising the script, and the funding gets approved as usual.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，合着白露露馅儿，露的是笔名，不是金主的身份，咱们全猜偏了。",
+      "en": "My god — so the thing she gave away was her pen name, not her backer status. We guessed wrong on all counts.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:lou-xianr",
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第一，钱总为什么专门来听她交底；第二，他要是金主，为什么这么痛快就点头？",
+      "en": "First, why did Boss Qian come all this way to hear her out? Second, if he's the backer, why did he nod so easily?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "这个问题先记你本子上，收工再说，我听见陆铭的车在外面响喇叭了。",
+      "en": "Write that down for later — we're wrapping soon. I just heard Lu Ming's car honking outside.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，收工收拾东西的时候，陆铭突然走过来，压低声音跟我说——你的本子，能借我看看吗？",
+      "en": "Wait — while we were packing up, Lu Ming came over and said quietly: could I borrow your notebook?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "陆铭？一个过气歌手要看你的场记本？我的天，他到底想看什么？",
+      "en": "Lu Ming? A washed-up singer wants to read your script-supervisor notebook? My god — what on earth does he want to see?",
+      "tone": "hook",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他把剧组的底细摸得这么清，他想干嘛呀？下集你就知道了。",
+      "en": "He knows this crew's inside story so well — what's he really after? You'll find out next episode.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tiao-da-liang",
+      "term": "挑大梁",
+      "pinyin": "tiǎo dà liáng",
+      "meaningEn": "to carry the main responsibility; play the leading role",
+      "register": "spoken",
+      "example": "公司这个大项目最后还是老张挑大梁，别人都靠不住。",
+      "exampleEn": "In the end it was Lao Zhang who carried the company's big project — nobody else could be relied on.",
+      "meaningZh": "承担最重要的任务，当主角",
+      "usageNote": "口语常用，形容一个人扛起最关键的担子，语气偏褒义。",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-di",
+      "term": "交底",
+      "pinyin": "jiāo dǐ",
+      "meaningEn": "to lay one's cards on the table; come clean about real intentions",
+      "register": "spoken",
+      "example": "谈价钱之前，老板先跟我们交了底：预算最多二十万。",
+      "exampleEn": "Before negotiating, the boss laid his cards on the table: the budget maxed out at 200,000.",
+      "meaningZh": "把真实情况和想法告诉对方",
+      "usageNote": "常用在谈判或信任关系中，指说真话、不藏着掖着。",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-you-shu",
+      "term": "心里有数",
+      "pinyin": "xīn lǐ yǒu shù",
+      "meaningEn": "to know what one is doing; have a clear idea in mind",
+      "register": "spoken",
+      "example": "你别看他考试前不复习，人家心里有数着呢。",
+      "exampleEn": "Don't be fooled that he doesn't review before exams — he knows exactly what he's doing.",
+      "meaningZh": "对情况有清楚的了解和把握",
+      "usageNote": "中性偏褒义，说某人心里有数，是说他不慌、不糊涂。",
+      "level": 5
+    },
+    {
+      "id": "expr:gan-qing",
+      "term": "敢情",
+      "pinyin": "gǎn qing",
+      "meaningEn": "so it turns out...; as it happens",
+      "register": "spoken",
+      "example": "敢情你早就知道他要来，就瞒着我一个人？",
+      "exampleEn": "So you knew he was coming all along and just kept it from me?",
+      "meaningZh": "原来是这样，表示恍然大悟",
+      "usageNote": "北方口语，带恍然大悟或略带不满的语气，很地道。",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-you-ba-jiu",
+      "term": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "meaningEn": "nine times out of ten; most likely",
+      "register": "spoken",
+      "example": "他这个点还不回消息，十有八九是在开会。",
+      "exampleEn": "He still hasn't replied at this hour — nine times out of ten he's in a meeting.",
+      "meaningZh": "十次中有八九次，表示可能性很大",
+      "usageNote": "表示很有把握的猜测，日常口语非常常见。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-feng-liang-hua",
+      "term": "说风凉话",
+      "pinyin": "shuō fēng liáng huà",
+      "meaningEn": "to make snide, unsympathetic remarks from the sidelines",
+      "register": "spoken",
+      "example": "活儿全是我在干，他在旁边光说风凉话。",
+      "exampleEn": "I'm doing all the work while he just stands there making snide remarks.",
+      "meaningZh": "在旁边说冷嘲热讽、不负责任的话",
+      "usageNote": "贬义，批评那些只站在旁边挑刺、不出力的人。",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-jin",
+      "term": "较劲",
+      "pinyin": "jiào jìn",
+      "meaningEn": "to compete with; to lock horns with someone",
+      "register": "spoken",
+      "example": "都老同事了，还跟谁较劲呢，把事做好就行。",
+      "exampleEn": "You've been colleagues for years — who are you still competing with? Just do the job well.",
+      "meaningZh": "跟别人比高低、不服气，互相争斗",
+      "usageNote": "口语常用，可以跟人对着干，也可以跟自己较劲。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:lou-xianr",
+    "expr:he-zhe",
+    "expr:bao-bu-qi"
+  ],
+  "mission": {
+    "question": "要是你是白露，被人当成金主逼到露馅儿，你会学她一样当众交底，还是接着打掩护？大飞我第一个站她那边——敢挑大梁的人不多。",
+    "questionEn": "If you were Bailu, pushed into being exposed as the money backer, would you come clean in public like she did, or keep covering? Dafei's on her side — not many people dare to carry the whole show.",
+    "mustUse": [
+      "expr:tiao-da-liang",
+      "expr:jiao-di"
+    ],
+    "starter": "要是我的话，我肯定……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:12:28.327Z",
+  "focus": {
+    "words": [
+      "泉",
+      "匹",
+      "浮",
+      "枝"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9332023575638507,
+    "challengeShare": 0.12745098039215685,
+    "coverageByLevel": {
+      "1": 0.581532416502947,
+      "2": 0.7367387033398821,
+      "3": 0.7976424361493124,
+      "4": 0.831041257367387,
+      "5": 0.8860510805500982,
+      "6": 0.9332023575638507,
+      "7": 0.9842829076620825
+    },
+    "aboveLevel": [
+      "露面",
+      "瞎",
+      "哎",
+      "化妆",
+      "一眼",
+      "动静",
+      "嚷",
+      "愣",
+      "主",
+      "白白",
+      "怪不得",
+      "设",
+      "糊",
+      "匹配",
+      "剧组",
+      "当众",
+      "一手",
+      "拍板",
+      "照常",
+      "喇叭"
+    ],
+    "gradedAt": "2026-12-12T09:12:28.335Z"
+  }
+}
