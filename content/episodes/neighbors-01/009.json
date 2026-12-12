@@ -7,7 +7,7 @@
   "title": "孙大爷的秘密",
   "teaser": "刘阿姨住院了，老陈却差点说漏嘴：那个没署名的果篮，是孙大爷送的。俩人居然是几十年前闹掰的老同学。",
   "teaserEn": "Liu Ayi is in the hospital, and Lao Chen almost spills a secret: that unnamed fruit basket came from Grandpa Sun. The two are old classmates who fell out decades ago.",
-  "previously": "502原来是兽医研究生，收养了一窝小猫；孙大爷暗示刘阿姨和物业串通，两人明里暗里较上了劲。刘阿姨搬花盆闪了腰，住进了医院。",
+  "previously": "刘阿姨闪了腰住院。孙大爷拎着果篮在医院门口转了半天，就是不进去。",
   "cast": [
     {
       "id": "laochen",
@@ -171,13 +171,10 @@
     },
     {
       "speaker": "liuayi",
-      "text": "不用别人假好心！几十年了突然送果篮？哼，这就叫连说风凉话都懒得说了。",
-      "en": "I don't need anyone's fake kindness! After decades, suddenly a fruit basket? Hmph—he can't even be bothered with snide remarks anymore.",
+      "text": "不用别人假好心！几十年了突然送果篮？哼，黄鼠狼给鸡拜年。",
+      "en": "I don't need fake kindness! Decades later, suddenly a fruit basket? Hmph — a weasel paying New Year's respects to the hen.",
       "tone": "annoyed",
-      "pauseAfterMs": 300,
-      "targets": [
-        "expr:shuo-feng-liang-hua"
-      ]
+      "pauseAfterMs": 300
     },
     {
       "speaker": "liuayi",
@@ -188,8 +185,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "（小声）合着您也惦记呢……我就不该问。",
-      "en": "(quietly) So you do think about it too... I shouldn't have asked.",
+      "text": "合着您也一直惦记着呢……我就不该问。",
+      "en": "So you've been thinking about it all along... I shouldn't have asked.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -229,14 +226,11 @@
       "pauseAfterMs": 500
     },
     {
-      "speaker": "xiaotang",
-      "text": "你们说，孙大爷排这么大阵仗，刘阿姨这回会不会还不领情啊？",
-      "en": "So what do you think—with a setup this big, will Liu Ayi still refuse to accept it this time?",
+      "speaker": "liuayi",
+      "text": "……扶我过去。我倒要看看，他想说什么。",
+      "en": "...Help me over there. I want to see what he has to say.",
       "tone": "invite",
-      "pauseAfterMs": 0,
-      "targets": [
-        "expr:bu-ling-qing"
-      ]
+      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -315,7 +309,6 @@
   ],
   "reviewTargets": [
     "expr:jiao-jin",
-    "expr:shuo-feng-liang-hua",
     "expr:xin-li-guo-bu-qu"
   ],
   "mission": {
@@ -339,16 +332,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9038961038961039,
-    "challengeShare": 0.12886597938144329,
+    "knownCoverage": 0.9031413612565445,
+    "challengeShare": 0.125,
     "coverageByLevel": {
-      "1": 0.6363636363636364,
-      "2": 0.7662337662337663,
-      "3": 0.8077922077922078,
-      "4": 0.8623376623376623,
-      "5": 0.8883116883116883,
-      "6": 0.9038961038961039,
-      "7": 0.9558441558441558
+      "1": 0.6308900523560209,
+      "2": 0.7643979057591623,
+      "3": 0.8036649214659686,
+      "4": 0.856020942408377,
+      "5": 0.887434554973822,
+      "6": 0.9031413612565445,
+      "7": 0.9581151832460733
     },
     "aboveLevel": [
       "哎",
@@ -361,13 +354,14 @@
       "反倒",
       "好心",
       "哼",
-      "懒得",
+      "狼",
+      "拜年",
       "当面",
       "惦记",
       "橘子",
       "要不",
       "探"
     ],
-    "gradedAt": "2026-12-12T07:32:04.915Z"
+    "gradedAt": "2026-12-12T08:35:29.723Z"
   }
 }

@@ -7,7 +7,7 @@
   "title": "两边都来拉票",
   "teaser": "业委会换届，刘阿姨和孙大爷各使各招，小唐成了香饽饽，可孙大爷的筹码是502的秘密。",
   "teaserEn": "The residents' committee election heats up as Liu Ayi and Grandpa Sun fight over Xiao Tang's vote — and Grandpa Sun is bargaining with 502's secret.",
-  "previously": "502原来是兽医研究生，收养了一窝小猫。可孙大爷突然在业主群里暗示刘阿姨跟物业早就串通好了，两人明里暗里较上了劲。",
+  "previously": "402半夜的咚咚声越传越邪乎。小唐半夜上楼，门开了一条缝，里面传出一段二胡声。",
   "cast": [
     {
       "id": "laochen",
@@ -99,16 +99,16 @@
       "pauseAfterMs": 0
     },
     {
-      "speaker": "xiaotang",
-      "text": "真的假的？您这话……有证据吗？",
-      "en": "Really? Do you... have proof of that?",
+      "speaker": "laochen",
+      "text": "嗯……他刚才也来过，塞给小唐一张纸条，说\"投我一票，我告诉你502的秘密\"。",
+      "en": "Hmm... he was here just now too, slipped Xiaotang a note: \"Vote for me and I'll tell you 502's secret.\"",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
       "speaker": "liuayi",
-      "text": "好啊，他前脚刚走是吧？当着人家小姑娘的面给我下绊子，这像话吗？",
-      "en": "Oh great, he just left, didn't he? Sabotaging me right in front of this poor girl — is that acceptable?",
+      "text": "好啊，他前脚刚走是吧？当着人家小姑娘的面拉票，还给我下绊子，这像话吗？",
+      "en": "Oh, he just left, did he? Canvassing in front of the young lady and tripping me up too — is that right?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -142,8 +142,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "（小声）我才搬来三个月，两边轮着拉我站队，这包子攻势都开始得寸进尺了，跟都市传说似的，越传越邪乎。",
-      "en": "(quietly) I've only lived here three months and both sides keep taking turns trying to get me to pick a side — the dumpling offensive is getting bolder and bolder. It's like an urban legend: the more it spreads, the weirder it gets.",
+      "text": "我才搬来三个月，两边轮着拉我站队，送包子都送得得寸进尺了。",
+      "en": "I moved in three months ago and both sides keep pulling me to pick a side — even the bun deliveries are getting out of hand.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -164,29 +164,15 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "……什么叫不曾见过面的老熟人？这话本身就矛盾啊！",
-      "en": "...What does 'old acquaintances who've never met' even mean? That contradicts itself!",
-      "tone": "surprised",
-      "pauseAfterMs": 400
-    },
-    {
-      "speaker": "laochen",
-      "text": "嗯……话里有话。这就跟快递单号一样，绕来绕去，最后总能查到东西。",
-      "en": "Hmm... there's more to that than he said. It's just like a tracking number — twist it around however you like, it'll always lead somewhere.",
-      "tone": "thoughtful",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "xiaotang",
-      "text": "好家伙，一票还没投，先欠下两个秘密了。这选票比洪水猛兽还难躲。",
-      "en": "Unbelievable — before casting a single vote, I already owe two secrets. This ballot is harder to dodge than floodwaters and beasts.",
+      "text": "好家伙，一票还没投，先欠下一笼包子、一个秘密。",
+      "en": "Wow, I haven't even voted and I already owe a basket of buns and a secret.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
     {
-      "speaker": "xiaotang",
-      "text": "哎，要是换你手里这一票，刘阿姨的包子香，孙大爷的秘密诱人，你站哪边？",
-      "en": "Hey, if that vote were yours — Liu Ayi's dumplings smell great, Grandpa Sun's secret sounds tempting — which side would you pick?",
+      "speaker": "laochen",
+      "text": "所以啊，这一票，你可得想清楚。",
+      "en": "So you'd better think this vote through.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -286,23 +272,20 @@
   },
   "createdAt": "2026-12-12T07:28:37.867Z",
   "focus": {
-    "words": [
-      "不曾",
-      "都市"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.900990099009901,
-    "challengeShare": 0.12839506172839507,
+    "knownCoverage": 0.9047619047619048,
+    "challengeShare": 0.12011173184357542,
     "coverageByLevel": {
-      "1": 0.556930693069307,
-      "2": 0.6806930693069307,
-      "3": 0.7524752475247525,
-      "4": 0.8415841584158416,
-      "5": 0.8762376237623762,
-      "6": 0.900990099009901,
-      "7": 0.9826732673267327
+      "1": 0.5686274509803921,
+      "2": 0.7030812324929971,
+      "3": 0.7647058823529411,
+      "4": 0.8571428571428571,
+      "5": 0.8851540616246498,
+      "6": 0.9047619047619048,
+      "7": 0.9859943977591037
     },
     "aboveLevel": [
       "哎",
@@ -326,12 +309,9 @@
       "码",
       "稀",
       "撒",
-      "攻",
-      "邪",
       "馅儿",
-      "好家伙",
-      "诱人"
+      "好家伙"
     ],
-    "gradedAt": "2026-12-12T07:28:37.875Z"
+    "gradedAt": "2026-12-12T08:34:51.439Z"
   }
 }

@@ -7,7 +7,7 @@
   "title": "楼下年夜饭",
   "teaser": "除夕夜6号楼头一回在楼下吃年夜饭，刘阿姨和孙大爷居然坐在了一桌——饭还没吃完，老陈就放了个大招。",
   "teaserEn": "Building 6 hosts its first New Year's Eve dinner downstairs. Liu Ayi and Grandpa Sun end up at the same table—but before dinner's over, Lao Chen drops a bombshell.",
-  "previously": "502原来是兽医研究生，收养了一窝小猫；孙大爷暗示刘阿姨和物业串通，两人明里暗里较上了劲。刘阿姨搬花盆闪了腰住进医院，孙大爷又送来一个没署名的果篮。",
+  "previously": "孙大爷和刘阿姨原来是几十年前的同学，当年为一场跑步比赛闹掰。刘阿姨出院那天，楼下站满了人。",
   "cast": [
     {
       "id": "laochen",
@@ -148,8 +148,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "等会儿……陈叔，这俩人怎么就凑到一块儿了？天上掉馅饼都正好掉你们俩嘴里，还偏偏掉今天？",
-      "en": "Hold on... Uncle Chen, how did these two end up at the same table? A pie falls from the sky and it lands right in their mouths—on this exact day?",
+      "text": "等会儿……陈叔，这俩人怎么就正好今天凑到一块儿了？",
+      "en": "Wait... Uncle Chen, how did these two happen to end up together today of all days?",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -207,22 +207,22 @@
     },
     {
       "speaker": "liuayi",
-      "text": "拆……拆迁？我筷子都掉了。三十年，我这楼里教过的学生都当奶奶了，怎么说拆就拆？",
-      "en": "D-Demolished? My chopsticks just fell. Thirty years—students I taught here are grandmothers now. How can they just tear it down?",
+      "text": "拆……拆迁？我筷子都掉了。三十年，我在这楼里看着多少孩子长大，怎么说拆就拆？",
+      "en": "Demo... demolition? I dropped my chopsticks. Thirty years — I watched so many kids grow up in this building. How can it just be torn down?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaotang",
-      "text": "我月初刚交一年房租……我就不该问今晚的事。等等，那502的猫往哪儿搬？",
-      "en": "I just paid a full year's rent this month... I shouldn't have asked about tonight. Wait—where are 502's cats supposed to go?",
+      "text": "我上个月刚交了一年房租……那502的猫往哪儿搬？",
+      "en": "I just paid a year's rent last month... and where will 502's cats go?",
       "tone": "twist",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "xiaotang",
-      "text": "你说，这最后一顿楼下年夜饭，明年还吃得成吗？要是你家楼要拆了，你是趁早搬，还是想办法留住这个年？",
-      "en": "So tell me—will there even be one more downstairs New Year's dinner? If your building were coming down, would you move out early, or try to hold on to this one last celebration?",
+      "speaker": "laochen",
+      "text": "嗯……先吃饺子。明年的事，明年再说。",
+      "en": "Hmm... eat the dumplings first. Next year's business can wait till next year.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -341,16 +341,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.916015625,
-    "challengeShare": 0.13060428849902533,
+    "knownCoverage": 0.9200863930885529,
+    "challengeShare": 0.1336206896551724,
     "coverageByLevel": {
-      "1": 0.595703125,
-      "2": 0.744140625,
-      "3": 0.794921875,
-      "4": 0.849609375,
-      "5": 0.880859375,
-      "6": 0.916015625,
-      "7": 0.953125
+      "1": 0.591792656587473,
+      "2": 0.7365010799136069,
+      "3": 0.7861771058315334,
+      "4": 0.8488120950323974,
+      "5": 0.8790496760259179,
+      "6": 0.9200863930885529,
+      "7": 0.9524838012958964
     },
     "aboveLevel": [
       "热气",
@@ -364,12 +364,9 @@
       "罗",
       "哼",
       "凑",
-      "偏偏",
       "设",
-      "开发商",
-      "月初",
-      "趁早"
+      "开发商"
     ],
-    "gradedAt": "2026-12-12T07:33:15.188Z"
+    "gradedAt": "2026-12-12T08:35:29.845Z"
   }
 }

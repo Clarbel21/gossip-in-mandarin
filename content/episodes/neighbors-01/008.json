@@ -7,7 +7,7 @@
   "title": "刘阿姨住院了",
   "teaser": "刘阿姨搬花盆闪了腰住院，业主群群龙无首，孙大爷却拎着果篮堵在医院门口，就是不进去……",
   "teaserEn": "Auntie Liu throws out her back moving a flowerpot and lands in the hospital; the owners' group chat falls apart, and Grandpa Sun parks himself at the hospital door with a fruit basket—refusing to go in…",
-  "previously": "502原来是兽医研究生，收养了一窝小猫；孙大爷暗示刘阿姨和物业串通，两人明里暗里较上了劲。",
+  "previously": "有人天天把电动车停在消防通道，刘阿姨贴的告示被撕了。老陈调了监控，看完脸色就变了：这人他熟得很。",
   "cast": [
     {
       "id": "laochen",
@@ -66,15 +66,15 @@
     },
     {
       "speaker": "laochen",
-      "text": "嗯……现在那群，就跟没船长的船似的，各行驶各的。",
-      "en": "Mm… that group right now is like a ship without a captain—everyone drifting their own way.",
+      "text": "嗯……现在那群，就跟没了班主任的教室似的，乱成一锅粥。",
+      "en": "Hmm... that group's like a classroom without its teacher — total chaos.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaotang",
-      "text": "孙大爷今天还发了条公告，写得跟首相讲话似的，群里消息发出去跟扔进海洋一样，没人接。",
-      "en": "Grandpa Sun even posted an announcement today, written like a prime minister's address. Messages in the group are like stones dropped into the ocean—nobody picks them up.",
+      "text": "孙大爷今天还发了条公告，写得跟领导讲话似的，结果一个回复都没有。",
+      "en": "Old Sun posted an announcement today, written like a leader's speech — and not a single reply.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "走。嗯……医生说了，这毛病上了年纪容易得，阿姨这是替咱们先体验。",
-      "en": "Let's go. Mm… the doctor said you get this easily as you age—Auntie's just test-driving it for us.",
+      "text": "走。医生说了，上了年纪，这腰得好好养。",
+      "en": "Let's go. The doctor said at her age, that back needs proper rest.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -114,22 +114,22 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "他正跟保安嚷嚷呢，非说他的电动三轮也是机动车，能在机动车道上停。",
-      "en": "He's arguing with the security guard, insisting his electric trike counts as a motor vehicle and can park in the motor lane.",
+      "text": "他正跟保安嚷嚷呢，非要把电动三轮停在门口。",
+      "en": "He's shouting at the security guard, insisting on parking his electric tricycle at the entrance.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laochen",
-      "text": "嗯……保安说这条道只许机动车行驶，他那三轮不算。",
-      "en": "Mm… the guard says only motor vehicles may drive on that lane, and his trike doesn't qualify.",
+      "text": "嗯……保安说门口不能停，他就在那儿磨。",
+      "en": "Hmm... the guard says no parking there, and he's just stalling.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaotang",
-      "text": "真需要轮椅的残疾人看了都得皱眉，差不多得了，人家病房里还躺着人呢。",
-      "en": "People who actually need wheelchairs would frown at this. Give it a rest already—there's a patient inside.",
+      "text": "差不多得了，病房里还躺着人呢，在门口吵什么。",
+      "en": "Enough already — someone's lying in a ward in there, what's he arguing at the door for?",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -161,14 +161,6 @@
       "pauseAfterMs": 300,
       "targets": [
         "expr:xin-li-guo-bu-qu"
-      ]
-    },
-    {
-      "speaker": "xiaotang",
-      "text": "群里还有人说风凉话，说她平时管那么宽……哎，算了，不说这个了。",
-      "en": "Some people in the group even say she had it coming for being so nosy… ugh, never mind, forget it.",
-      "targets": [
-        "expr:shuo-feng-liang-hua"
       ]
     },
     {
@@ -210,8 +202,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "哎，那孙大爷的果篮，阿姨到底该不该收啊？你说是不是？",
-      "en": "Hey—so should Auntie accept Grandpa Sun's fruit basket or not? What do you think?",
+      "text": "哎，那孙大爷的果篮，阿姨到底会不会收啊？",
+      "en": "So, will Auntie actually accept Old Sun's fruit basket?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -326,48 +318,37 @@
   "createdAt": "2026-12-12T07:30:35.755Z",
   "focus": {
     "words": [
-      "行驶",
       "部位",
-      "机动车",
-      "残疾人",
-      "首相",
-      "海洋",
-      "船长",
-      "便是",
-      "残疾"
+      "便是"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.913151364764268,
-    "challengeShare": 0.12158808933002481,
+    "knownCoverage": 0.9176136363636364,
+    "challengeShare": 0.10511363636363637,
     "coverageByLevel": {
-      "1": 0.5409429280397022,
-      "2": 0.6625310173697271,
-      "3": 0.749379652605459,
-      "4": 0.8486352357320099,
-      "5": 0.8784119106699751,
-      "6": 0.913151364764268,
-      "7": 0.9652605459057072
+      "1": 0.5625,
+      "2": 0.6846590909090909,
+      "3": 0.7698863636363636,
+      "4": 0.8693181818181818,
+      "5": 0.8948863636363636,
+      "6": 0.9176136363636364,
+      "7": 0.9630681818181818
     },
     "aboveLevel": [
       "哎",
       "码",
       "业",
       "主",
+      "一锅粥",
       "惦记",
       "要不",
       "拎",
       "嚷",
-      "机动",
-      "车道",
-      "许",
-      "不算",
-      "皱",
       "不知",
       "活该",
       "橘子"
     ],
-    "gradedAt": "2026-12-12T07:30:35.760Z"
+    "gradedAt": "2026-12-12T08:35:29.583Z"
   }
 }

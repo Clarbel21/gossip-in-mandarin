@@ -7,7 +7,7 @@
   "title": "6号楼去哪儿了",
   "teaser": "拆迁名单上1到5号楼、7号楼都在，偏偏没有6号楼。全楼炸了锅：到底是谁动了手脚？",
   "teaserEn": "The demolition rumor list includes every building except Building 6. Who's behind it?",
-  "previously": "年夜饭上，老陈一句拆迁的风声，把全楼人都惊着了：刘阿姨三十年老楼要拆，小唐房租刚交一年，还惦记着502那窝猫往哪儿搬。",
+  "previously": "拆迁的风声传遍了小区。赵经理却宣布：拆迁名单上，没有6号楼。",
   "cast": [
     {
       "id": "laochen",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaotang",
-      "text": "陈叔，取个件……咦，刘阿姨您怎么把打印机都搬驿站来了？",
-      "en": "Uncle Chen, picking up a package... wait, Auntie Liu, why did you bring your printer to the station?",
+      "text": "陈叔，取个件……刘阿姨，您手里拿的是什么？",
+      "en": "Uncle Chen, picking up a parcel... Auntie Liu, what's that in your hand?",
       "tone": "curious",
       "pauseAfterMs": 200
     },
@@ -151,8 +151,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "这跟快递丢件一样，丢件不可怕，可怕的是有人故意改了地址。老陈我扫了十年件，心里有数，赵经理八成只是跑腿的。",
-      "en": "It's like a lost package: losing one isn't scary—what's scary is someone deliberately changed the address. I've scanned parcels for ten years; I have a pretty good idea. Manager Zhao is probably just an errand boy.",
+      "text": "这跟快递丢件一样，丢件不可怕，可怕的是有人故意改了地址。我扫了十年件，心里有数，赵经理八成只是跑腿的。",
+      "en": "It's like a lost parcel — losing it isn't scary; someone deliberately changing the address is. Ten years of scanning parcels — I know Manager Zhao's probably just the errand boy.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -189,8 +189,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "阿姨我下午正好去物业帮忙复印。哎，陈叔你机器卡纸了……",
-      "en": "Auntie, I'm heading to the office to help copy stuff this afternoon anyway. Oh, Uncle Chen, your machine's jammed...",
+      "text": "哎，陈叔，你这复印机卡纸了……",
+      "en": "Hey, Uncle Chen, your copier's jammed...",
       "tone": "curious",
       "pauseAfterMs": 400
     },
@@ -332,16 +332,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.935064935064935,
-    "challengeShare": 0.09656652360515021,
+    "knownCoverage": 0.9356984478935698,
+    "challengeShare": 0.0945054945054945,
     "coverageByLevel": {
-      "1": 0.5714285714285714,
-      "2": 0.7554112554112554,
-      "3": 0.8398268398268398,
-      "4": 0.8896103896103896,
-      "5": 0.922077922077922,
-      "6": 0.935064935064935,
-      "7": 0.974025974025974
+      "1": 0.5764966740576497,
+      "2": 0.7627494456762749,
+      "3": 0.8425720620842572,
+      "4": 0.893569844789357,
+      "5": 0.9246119733924612,
+      "6": 0.9356984478935698,
+      "7": 0.975609756097561
     },
     "aboveLevel": [
       "钉",
@@ -358,6 +358,6 @@
       "当面",
       "腔"
     ],
-    "gradedAt": "2026-12-12T07:35:21.795Z"
+    "gradedAt": "2026-12-12T08:36:23.868Z"
   }
 }

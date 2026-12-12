@@ -7,7 +7,7 @@
   "title": "二十年的旧窗户",
   "teaser": "王奶奶家那扇碎了二十年的窗户，终于有人要赔不是了——可这人是谁，全楼都没想到。",
   "teaserEn": "Granny Wang's window has been broken for twenty years, and now someone is finally stepping up to apologize — but who it is shocks everyone.",
-  "previously": "小唐发现卡住的文件竟是《6号楼加装电梯方案》，王奶奶那扇碎窗户的事也浮出水面，老陈却欲言又止。",
+  "previously": "6号楼原来是要加装电梯。一楼的王奶奶却说：要装可以，先把我家窗户的事说清楚。",
   "cast": [
     {
       "id": "laochen",
@@ -75,15 +75,15 @@
     },
     {
       "speaker": "laochen",
-      "text": "嗯……二十年前这楼刚盖好，502那家装空调，施工的把楼下王奶奶的窗户给砸了。",
-      "en": "Mm... twenty years ago, right after this building was finished, 502 had an AC installed and the workers smashed Granny Wang's window downstairs.",
+      "text": "嗯……二十年前这楼刚盖好，楼上有户人家装空调，把一楼王奶奶的窗户给砸了。",
+      "en": "Hmm... twenty years ago, when the building was new, someone upstairs installing an air conditioner smashed Granny Wang's ground-floor window.",
       "tone": "setup",
       "pauseAfterMs": 500
     },
     {
       "speaker": "laochen",
-      "text": "愣是没人赔不是。王奶奶信佛教，嘴上不提，心里过不去了一辈子。",
-      "en": "And no one ever apologized. Granny Wang is a Buddhist—she never brought it up, but it weighed on her her whole life.",
+      "text": "愣是没人上门赔不是。王奶奶嘴上不提，心里过不去了二十年。",
+      "en": "And nobody ever came to apologize. Granny Wang never mentions it, but it's eaten at her for twenty years.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -92,16 +92,9 @@
       ]
     },
     {
-      "speaker": "laochen",
-      "text": "她老家那个村庄讲究，破了不补的窗，福气全漏光。",
-      "en": "In the village she's from, they say an unrepaired window lets all your good fortune leak out.",
-      "tone": "thoughtful",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "xiaotang",
-      "text": "所以一直拿纸板糊着？我路过那么多次，还当是遭了什么自然灾害呢。",
-      "en": "So that's why it's been patched with cardboard? I've walked past so many times, I figured it was some natural disaster.",
+      "text": "所以一直拿纸板糊着？我路过那么多次，还以为是窗户老化了呢。",
+      "en": "So that's why it's patched with cardboard? I've walked past so many times and thought the window was just old.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -165,8 +158,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "孙大爷当过海军，九十年代还去过海湾，最爱摆资历，你别跟他硬碰。",
-      "en": "Grandpa Sun served in the navy, was in the Gulf in the nineties—loves flaunting his record. Don't go head-to-head with him.",
+      "text": "孙大爷那人最爱摆资历，你别跟他硬碰。",
+      "en": "Old Sun loves to pull rank — don't go head-to-head with him.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -335,26 +328,20 @@
   },
   "createdAt": "2026-12-12T07:38:19.052Z",
   "focus": {
-    "words": [
-      "灾害",
-      "村庄",
-      "海湾",
-      "佛教",
-      "海军"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9059633027522935,
-    "challengeShare": 0.13302752293577982,
+    "knownCoverage": 0.9077669902912622,
+    "challengeShare": 0.12378640776699029,
     "coverageByLevel": {
-      "1": 0.5321100917431193,
-      "2": 0.6903669724770642,
-      "3": 0.7614678899082569,
-      "4": 0.8325688073394495,
-      "5": 0.8761467889908257,
-      "6": 0.9059633027522935,
-      "7": 0.9747706422018348
+      "1": 0.5436893203883495,
+      "2": 0.7038834951456311,
+      "3": 0.7669902912621359,
+      "4": 0.8470873786407767,
+      "5": 0.8859223300970874,
+      "6": 0.9077669902912622,
+      "7": 0.9781553398058253
     },
     "aboveLevel": [
       "顺便",
@@ -367,8 +354,8 @@
       "催",
       "砸",
       "愣",
-      "福气",
       "糊",
+      "老化",
       "竟",
       "消",
       "可不是",
@@ -379,6 +366,6 @@
       "合影",
       "哎"
     ],
-    "gradedAt": "2026-12-12T07:38:19.061Z"
+    "gradedAt": "2026-12-12T08:36:24.168Z"
   }
 }
