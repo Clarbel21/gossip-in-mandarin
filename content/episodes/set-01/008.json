@@ -7,7 +7,7 @@
   "title": "钱总三天没接电话",
   "teaser": "钱总突然失联，全组都在传他跑了，白露却扔下一句谁也没想到的话。",
   "teaserEn": "Producer Qian has gone silent for three days. The whole crew says he's fled — until Bai Lu drops a bombshell nobody saw coming.",
-  "previously": "上一集：陆铭被拍到片场摔剧本骂“耍大牌”，可小七的本子证明那是三天前的旧料；钱总突然说要亲自来片场看戏。",
+  "previously": "胖哥在片场发了一通大火，拿灯光组开刀。老赵一句话没说，第二天就没来上班。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -45,8 +45,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "现在群里都听到风声了，说他卷款跑了。光器材就几十吨押在这儿呢。",
-      "en": "The group chat's already caught wind that he ran off with the money. Tons of gear is sitting here as deposit.",
+      "text": "现在群里都听到风声了，说他卷款跑了。器材还押在这儿呢，几十万的东西。",
+      "en": "Everyone in the group chat has heard the rumour that he ran off with the money. The equipment's still held here, hundreds of thousands' worth.",
       "tone": "excited",
       "pauseAfterMs": 500,
       "targets": [
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "转账能说明什么？这事儿化妆我也救不了，遮瑕都盖不住。现在风声越来越紧，连群演都在传。",
-      "en": "A bank transfer proves nothing. Even makeup can't cover this one. And the rumors are getting hotter — even the extras are talking.",
+      "text": "转了押金也不代表人不跑啊。现在风声越来越紧，连群演都在传。",
+      "en": "Paying a deposit doesn't mean he won't run. The rumours keep getting worse, even the extras are talking.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -76,8 +76,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "急什么。老赵我跟你说，这多半是有人故意放风，看谁先慌。",
-      "en": "Why the panic? My take: someone's deliberately leaking this, just to see who cracks first.",
+      "text": "急什么。我请了一天假，回来天就塌了？这多半是有人故意放风，看谁先慌。",
+      "en": "What's the rush? I take one day off and the sky falls? Someone's probably leaking this on purpose to see who panics first.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -110,8 +110,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "你猜怎么着，胖哥今天反常得很，一句都没骂人，说话跟抹了层膜似的，客客气气。",
-      "en": "Guess what — Pang's been weird today. Not one insult, talking all smooth, like there's a film over everything.",
+      "text": "你猜怎么着，胖哥今天反常得很，一句都没骂人，客客气气的，跟换了个人似的。",
+      "en": "Guess what, Pang is acting weird today. Didn't yell at anyone, all polite, like a different person.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -128,8 +128,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "合着咱们全组被蒙在鼓里，戏没法看，工资悬得够呛。",
-      "en": "So the whole crew's been kept in the dark — no show, and our paychecks look pretty doubtful.",
+      "text": "合着咱们全组被蒙在鼓里，工资能不能发都够呛。",
+      "en": "So the whole crew's kept in the dark, and who knows if we'll even get paid.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -163,8 +163,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "嘘——白露进来接水了！完了，咱们露馅儿了。她脸色一沉，问：谁说我带资跑路？",
-      "en": "Shh — Bai Lu just walked in for water! Great, our cover's blown. Her face went dark: 'Who says I took the money and ran?'",
+      "text": "嘘，白露进来接水了！完了，咱们露馅儿了。她脸色一沉，问：谁说钱总跑了？",
+      "en": "Shh, Bai Lu came in for water! Oh no, we've been caught. Her face darkened and she asked: who says Mr Qian ran off?",
       "tone": "surprised",
       "pauseAfterMs": 800,
       "targets": [
@@ -180,8 +180,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "剧组嘛，饮水机旁什么都能听到。这下好了，井水不犯河水变成河水犯井水了。",
-      "en": "Crews, you know — you can hear everything by the water cooler. Nice going; peaceful coexistence just went out the window.",
+      "text": "剧组嘛，什么事都有。在饮水机旁边说话，跟拿大喇叭喊没区别。",
+      "en": "That's film crews for you. Talking by the water cooler is like shouting through a megaphone.",
       "tone": "deadpan",
       "pauseAfterMs": 600
     },
@@ -222,13 +222,10 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "我本子上记着呢：白露，金主，本人。要是你是白露，被我们逼到露馅儿，下一步会怎么走？",
-      "en": "It's all in my notebook: Bai Lu — investor, in the flesh. If you were Bai Lu, forced to reveal yourself by our gossip, what would your next move be?",
+      "text": "我本子上记着呢：白露，金主，本人。",
+      "en": "It's in my notebook: Bai Lu, the investor, herself.",
       "tone": "invite",
-      "pauseAfterMs": 0,
-      "targets": [
-        "expr:lou-xianr"
-      ]
+      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -329,42 +326,37 @@
   "focus": {
     "words": [
       "乙",
-      "吨",
-      "井",
       "毁",
-      "膜",
       "矿"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9158316633266533,
-    "challengeShare": 0.144,
+    "knownCoverage": 0.9189765458422174,
+    "challengeShare": 0.11914893617021277,
     "coverageByLevel": {
-      "1": 0.6152304609218436,
-      "2": 0.7214428857715431,
-      "3": 0.7975951903807615,
-      "4": 0.8276553106212425,
-      "5": 0.87374749498998,
-      "6": 0.9158316633266533,
-      "7": 0.9739478957915831
+      "1": 0.6289978678038379,
+      "2": 0.7398720682302772,
+      "3": 0.8187633262260128,
+      "4": 0.8464818763326226,
+      "5": 0.8912579957356077,
+      "6": 0.9189765458422174,
+      "7": 0.9786780383795309
     },
     "aboveLevel": [
       "器材",
       "押",
-      "化妆",
-      "遮",
       "剧组",
       "口碑",
       "完蛋",
+      "塌",
       "砸",
       "反常",
-      "抹",
-      "塌",
       "制",
       "灵",
       "饮水",
       "盯",
+      "喇叭",
       "预算",
       "琢磨",
       "得手",
@@ -373,6 +365,6 @@
       "歪",
       "主"
     ],
-    "gradedAt": "2026-12-12T09:11:31.759Z"
+    "gradedAt": "2026-12-12T09:35:36.602Z"
   }
 }

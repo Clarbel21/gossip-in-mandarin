@@ -7,7 +7,7 @@
   "title": "磊哥被封号了",
   "teaser": "磊哥的公众号一夜被封，他说是风声紧，小鱼一问细节，事情就不简单了。",
   "teaserEn": "Lei-ge's official account got banned overnight — he blames a crackdown, but when Xiao-yu pushes for details, things get complicated.",
-  "previously": "杰姐承认同框照是公司安排的营销，磊哥追问要不要配合到底；甜甜刚宣布不当站姐，就被人翻出两年前卖图的截图，大家盯着一个注销得蹊跷的小号，等磊哥出稿。",
+  "previously": "甜甜被翻旧账，磊哥和小鱼帮她查记录，发现当年买图的人，是杰姐的小号。",
   "cast": [
     {
       "id": "tiantian",
@@ -59,8 +59,8 @@
     },
     {
       "speaker": "leige",
-      "text": "这个我不能说太细，反正稿里提到几个词，什么游行啊，毒品啊，平台一看直接判违规。",
-      "en": "I can't go into too much detail. Let's just say the piece mentioned a few words — marches, narcotics — and the platform flagged it instantly.",
+      "text": "这个我不能说太细，反正稿里提了几个敏感词，平台一看直接判违规。",
+      "en": "I can't go into detail, but the post had a few sensitive words, and the platform flagged it straight away.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -158,13 +158,12 @@
     },
     {
       "speaker": "tiantian",
-      "text": "敢情你早听出味儿了？那稿子写杰姐公司那段——是不是有人想借你的手把我们哥哥拉下水？",
-      "en": "So that's what's going on — you already smelled it? That section about Jie-jie's company — was someone trying to use you to drag our boy down with them?",
+      "text": "该不会是因为你稿子里写了杰姐那个小号吧？有人怕你把我们哥哥也拉下水？",
+      "en": "It's not because you wrote about Sister Jie's burner account, is it? Is someone afraid you'll drag our guy into it?",
       "tone": "surprised",
       "pauseAfterMs": 600,
       "targets": [
-        "expr:la-xia-shui",
-        "expr:gan-qing"
+        "expr:la-xia-shui"
       ]
     },
     {
@@ -183,15 +182,15 @@
     },
     {
       "speaker": "leige",
-      "text": "我又没傻到替人背锅！写那段是因为里面有个争议，有人把两条新闻做成一张对比图发我的，我只改了稿。",
-      "en": "I'm not dumb enough to take the fall for someone! I wrote that bit because there was a controversy — someone compiled two news items into one comparison graphic and sent it to me. I just revised the draft.",
+      "text": "我又不傻！那段是有人发了张对比图给我，我核实过才写的。",
+      "en": "I'm not stupid! Someone sent me a comparison picture for that part, and I checked it before writing.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoyu",
-      "text": "说穿了，你不细说，就是心里有数，怕说出口自己够呛能全身而退。",
-      "en": "Put it plainly: you won't spell it out because you know exactly what's up, and you figure that if you say it, your odds of walking away clean aren't great.",
+      "text": "说穿了，你心里有数，就是怕说出来，你自己也够呛。",
+      "en": "Bottom line, you know exactly what's going on, you're just afraid that if you say it, you'll be in trouble too.",
       "tone": "thoughtful",
       "pauseAfterMs": 600,
       "targets": [
@@ -209,8 +208,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "我错了我就闭嘴。你继续。",
-      "en": "Fine, I'll shut up. Your turn.",
+      "text": "行，我闭嘴，你继续。",
+      "en": "Fine, I'll shut up. Go on.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -317,7 +316,6 @@
   ],
   "reviewTargets": [
     "expr:fan-jiu-zhang",
-    "expr:gan-qing",
     "expr:shuo-chuan-le"
   ],
   "mission": {
@@ -337,35 +335,33 @@
   },
   "createdAt": "2026-12-12T09:06:44.555Z",
   "focus": {
-    "words": [
-      "毒品",
-      "游行"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9340369393139841,
-    "challengeShare": 0.12105263157894737,
+    "knownCoverage": 0.9289772727272727,
+    "challengeShare": 0.11898016997167139,
     "coverageByLevel": {
-      "1": 0.6094986807387863,
-      "2": 0.7862796833773087,
-      "3": 0.8390501319261213,
-      "4": 0.8759894459102903,
-      "5": 0.8970976253298153,
-      "6": 0.9340369393139841,
-      "7": 0.9604221635883905
+      "1": 0.6363636363636364,
+      "2": 0.7982954545454546,
+      "3": 0.8465909090909091,
+      "4": 0.875,
+      "5": 0.8948863636363636,
+      "6": 0.9289772727272727,
+      "7": 0.9602272727272727
     },
     "aboveLevel": [
       "驳回",
       "备份",
       "哎呀",
       "粉丝",
+      "核实",
       "唉",
       "兜",
       "圈子",
       "没意思",
       "注"
     ],
-    "gradedAt": "2026-12-12T09:06:44.562Z"
+    "gradedAt": "2026-12-12T09:32:26.141Z"
   }
 }

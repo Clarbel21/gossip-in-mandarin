@@ -7,7 +7,7 @@
   "title": "杀青宴，各自算账",
   "teaser": "一百集终于拍完，杀青宴上碰杯归碰杯，每个人心里都揣着一笔没算完的账。",
   "teaserEn": "The 100 episodes are finally wrapped. At the wrap party, toasts are raised—but everyone's secretly settling scores.",
-  "previously": "上一集：钱总失踪三天突然回片场，大家发现白露和钱总住同一家酒店，猜她就是金主；收工时陆铭却私下找小七借场记本。",
+  "previously": "白露当众承认剧本是她写的。收工时，陆铭找到小七：你的本子，能借我看看吗？",
   "cast": [
     {
       "id": "xiaoqi",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dafei",
-      "text": "我跟你说，二十天拍一百集，这杯我得先干为敬，我的天。",
-      "en": "Let me tell you, a hundred episodes in twenty days—I've got to down this one first, my god.",
+      "text": "我跟你说，三个月拍完一百集，这杯我得先干为敬，我的天。",
+      "en": "I'm telling you, a hundred episodes in three months. I'm drinking this one first, oh my god.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -45,8 +45,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "嗐，再骂的导演和挨骂的演员，今天不也坐一桌碰杯讲和了嘛。",
-      "en": "Well, the yeller and the yelled-at are clinking glasses at the same table today—making peace.",
+      "text": "嗐，天天骂人的导演和天天挨骂的演员，今天不也坐一桌碰杯讲和了嘛。",
+      "en": "Eh, the director who yelled every day and the actors who got yelled at are clinking glasses and making peace at one table today.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -55,13 +55,10 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "对了，上集那个谜我解开了。陆铭借我场记本，敢情是想看白露到底改了他多少戏。",
-      "en": "Oh, the mystery from last episode is solved. Lu Ming borrowed my script log—turns out he wanted to see how much Bai Lu changed his scenes.",
+      "text": "对了，陆铭借我本子那事我弄明白了。他是想看白露到底改了他多少戏。",
+      "en": "Oh, I figured out why Lu Ming borrowed my notebook. He wanted to see how many of his scenes Bai Lu cut.",
       "tone": "confiding",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:gan-qing"
-      ]
+      "pauseAfterMs": 400
     },
     {
       "speaker": "laozhao",
@@ -99,8 +96,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "漂亮话谁不会说。这二十天加了多少班，他心里没数吗。",
-      "en": "Anyone can talk pretty. Does he even know how much overtime we put in these twenty days?",
+      "text": "漂亮话谁不会说。这三个月加了多少班，他心里没数吗？",
+      "en": "Anyone can make pretty speeches. Doesn't he know how much overtime we did these three months?",
       "tone": "annoyed",
       "pauseAfterMs": 500
     },
@@ -204,8 +201,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "人家能得以翻身演男一号，已经知足了。见好就收，也是一种体面。",
-      "en": "He finally got his shot to come back as a male lead—that's enough for him. Quitting at a high is a kind of dignity.",
+      "text": "他能回来演男一号，已经知足了。见好就收，也是一种体面。",
+      "en": "He's happy just to be back as the male lead. Quitting while you're ahead is a kind of dignity too.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -249,8 +246,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "那下部戏，你们去不去？听众朋友，你说呢？",
-      "en": "So, the next show—are you two going? And what about you, listeners?",
+      "text": "那下部戏，你们去不去？",
+      "en": "So, are you two going on the next one?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -330,7 +327,6 @@
     }
   ],
   "reviewTargets": [
-    "expr:gan-qing",
     "expr:xin-li-you-shu",
     "expr:shuo-feng-liang-hua"
   ],
@@ -351,26 +347,23 @@
   },
   "createdAt": "2026-12-12T09:13:20.100Z",
   "focus": {
-    "words": [
-      "得以"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9418604651162791,
-    "challengeShare": 0.11136890951276102,
+    "knownCoverage": 0.9458823529411765,
+    "challengeShare": 0.1056338028169014,
     "coverageByLevel": {
-      "1": 0.641860465116279,
-      "2": 0.772093023255814,
-      "3": 0.8348837209302326,
-      "4": 0.8744186046511628,
-      "5": 0.9162790697674419,
-      "6": 0.9418604651162791,
-      "7": 0.9767441860465116
+      "1": 0.6541176470588236,
+      "2": 0.788235294117647,
+      "3": 0.8470588235294118,
+      "4": 0.8823529411764706,
+      "5": 0.9223529411764706,
+      "6": 0.9458823529411765,
+      "7": 0.9788235294117648
     },
     "aboveLevel": [
       "敬",
-      "谜",
       "剧组",
       "算账",
       "当真",
@@ -382,6 +375,6 @@
       "主",
       "栏"
     ],
-    "gradedAt": "2026-12-12T09:13:20.107Z"
+    "gradedAt": "2026-12-12T09:35:36.904Z"
   }
 }

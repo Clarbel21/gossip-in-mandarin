@@ -7,7 +7,7 @@
   "title": "封口费的源头",
   "teaser": "顺着五千块封口费查下去，查到的公司法人，居然是林晚晚。",
   "teaserEn": "Tracing the 5,000-yuan hush money leads the trio to a company whose legal representative is... Lin Wanwan.",
-  "previously": "磊哥承认杰姐说同框照是公司营销，甜甜刚要退圈就被翻旧账；封号前一天，有人给磊哥转了五千块，备注写着'辛苦费'。",
+  "previously": "磊哥的号被封了。他说：封号前一天，有人给他转了五千块，备注写着\"封口费\"。",
   "cast": [
     {
       "id": "tiantian",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "leige",
-      "text": "接上集，那五千块我查了，是公司账号转的，不是个人。",
-      "en": "Picking up from last time — I checked that 5,000 yuan. It was transferred from a company account, not a personal one.",
+      "text": "那五千块我查了，是公司账号转的，不是个人。",
+      "en": "I looked into that five thousand. It came from a company account, not a person.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -76,8 +76,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "公司叫晚星文化。成立时间是……上个月。果不其然，就是新剧开机前后。",
-      "en": "It's called Wanxing Culture. Registered... last month. Just as I thought — right around when the new drama started filming.",
+      "text": "公司叫晚星文化。果不其然，\"瓜田李下\"那个号也挂在它名下。",
+      "en": "The company is called Wanxing Culture. Just as I thought, that \"Guatian Lixia\" account is registered under it too.",
       "tone": "twist",
       "pauseAfterMs": 600,
       "targets": [
@@ -86,8 +86,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "上个月才成立就出手五千？谁开的公司？法人叫什么，快说！",
-      "en": "Registered last month and already paying out five grand? Who owns it? What's the legal rep's name — tell me!",
+      "text": "就是放录音的那个号？谁开的公司？法人叫什么，快说！",
+      "en": "The account that leaked the recording? Who set up the company? Who's the legal rep? Tell me!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "我先说我的判断：法人这名字摆明了是有人搅浑水，故意写上去的。",
-      "en": "Here's my read: whoever put that name down as legal rep was clearly muddying the waters on purpose.",
+      "text": "我先说我的判断：不管法人写的是谁，都可能是有人在搅浑水，故意写上去的。",
+      "en": "Here's my take first: whoever's listed as legal rep, someone could be muddying the waters and put that name there on purpose.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -110,8 +110,8 @@
     },
     {
       "speaker": "leige",
-      "text": "也可能反过来呢？人家自己给自己下套，先把自己名字放进去，回头一澄清，黑子全被打脸。",
-      "en": "Or maybe it's the opposite? She set the trap for herself — put her own name in first, then clears it up later and slaps all the haters in the face.",
+      "text": "也可能反过来呢？自己给自己下套，回头一澄清，黑子全被打脸。",
+      "en": "Or the reverse? Set a trap for yourself, then clear it up and all the haters get slapped in the face.",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
@@ -168,15 +168,15 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "没卖就对了。磊哥，五千块收你一个号，这人手笔不小。",
-      "en": "Good thing you didn't. Lei, five grand for your one account — this person isn't spending small.",
+      "text": "没卖就对了。五千块买你一个号闭嘴，这人算盘打得够精。",
+      "en": "Good thing you didn't sell. Five thousand to shut your account up, that person really did the maths.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "leige",
-      "text": "所以我才收得心安理得嘛。不过这次我打包票，稿子一个字不提拿钱的事，只摆事实。",
-      "en": "Which is why I took it with a clear conscience. But this time I guarantee: the article won't mention the money at all, just the facts.",
+      "text": "钱我一分没动。这次我打包票，稿子只摆事实，不站队。",
+      "en": "I haven't touched a cent. This time I guarantee it: the post just lays out facts, no taking sides.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -356,31 +356,29 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9080188679245284,
-    "challengeShare": 0.13176470588235295,
+    "knownCoverage": 0.9128329297820823,
+    "challengeShare": 0.12560386473429952,
     "coverageByLevel": {
-      "1": 0.5731132075471698,
-      "2": 0.7476415094339622,
-      "3": 0.8254716981132075,
-      "4": 0.8632075471698113,
-      "5": 0.8867924528301887,
-      "6": 0.9080188679245284,
-      "7": 0.964622641509434
+      "1": 0.5980629539951574,
+      "2": 0.7627118644067796,
+      "3": 0.837772397094431,
+      "4": 0.8692493946731235,
+      "5": 0.8934624697336562,
+      "6": 0.9128329297820823,
+      "7": 0.9661016949152542
     },
     "aboveLevel": [
       "账号",
       "销",
       "流水",
       "截",
-      "出手",
       "法人",
       "反过来",
       "澄清",
       "未",
       "收买",
       "路子",
-      "人手",
-      "心安理得",
+      "算盘",
       "瓜子",
       "搅",
       "蠢",
@@ -388,6 +386,6 @@
       "哎",
       "烫"
     ],
-    "gradedAt": "2026-12-12T09:07:34.968Z"
+    "gradedAt": "2026-12-12T09:32:26.274Z"
   }
 }

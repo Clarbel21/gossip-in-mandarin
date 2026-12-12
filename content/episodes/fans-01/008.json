@@ -7,7 +7,7 @@
   "title": "杰姐请我喝咖啡",
   "teaser": "经纪人杰姐突然约甜甜喝咖啡，说是想请她帮个小忙——这杯咖啡，怕是没那么好喝。",
   "teaserEn": "Jie-jie invites Tiantian out for coffee and asks a 'small favor' — this coffee is going to cost her.",
-  "previously": "瓜田李下放出了耍大牌录音，甜甜发现最早的爆料其实来自一个小号，杰姐还私信了甜甜；磊哥被逼到墙角，承认他的线人约他明天见面，杰姐最后发来消息说她也知道这个人是谁。",
+  "previously": "磊哥的线人约他在江屿新剧的片场见面。这时杰姐给甜甜发来消息：她也知道这个人是谁。",
   "cast": [
     {
       "id": "tiantian",
@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "xiaoyu",
-      "text": "磊哥，昨晚录音那事儿你讲到一半人就没了，今天必须交代清楚。",
-      "en": "Lei-ge, you disappeared halfway through the recording story last night. You owe us the rest today.",
+      "text": "磊哥，片场那个线人，你见着没有？",
+      "en": "Leige, did you meet that informant at the set?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
     {
       "speaker": "leige",
-      "text": "据我所知情况有点复杂……哎，这个我不能说太细，你们先听我说个别的。",
-      "en": "As far as I know it's complicated... I can't go into detail, but let me tell you something else first.",
+      "text": "别提了，我在门口等了俩小时，人影都没见着。先不说我了。",
+      "en": "Don't ask. I waited at the gate for two hours and didn't see a soul. Forget about me.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -140,8 +140,8 @@
     },
     {
       "speaker": "leige",
-      "text": "说正经的，要是录音真是安排好的，那真谈恋爱就是幌子，全剧组都在端着。",
-      "en": "Seriously though — if that recording was staged, the 'real romance' was a front, and the whole crew was just putting on airs.",
+      "text": "说正经的，要是连录音都是安排好的，那这出戏全是演的，所有人都在端着。",
+      "en": "Seriously, if even the recording was staged, then the whole thing is an act and everyone's putting on airs.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -157,8 +157,8 @@
     },
     {
       "speaker": "leige",
-      "text": "意思是他们一边装清高一边买热搜，堪称摆架子界的反面教材。",
-      "en": "Meaning they act all noble while buying trending topics — basically the worst-case textbook of diva behavior.",
+      "text": "意思是他们台前装清高、摆架子，台后自己买热搜。",
+      "en": "I mean in public they act aloof and put on airs, and behind the scenes they buy trending spots.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -167,26 +167,26 @@
     },
     {
       "speaker": "tiantian",
-      "text": "不许这么说！就算照片是安排的，我们哥哥也是被公司逼的，我才没难过！",
-      "en": "Take that back! Even if the photos were staged, my idol was forced by the company. And I'm not upset!",
+      "text": "不许这么说！我们哥哥才不是那种人，就算有什么，也是公司逼的！",
+      "en": "Don't say that! Our guy isn't like that. Even if something happened, the company forced him!",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoyu",
-      "text": "你这句'我才没难过'后面明明压着事儿，半句话又咽回去了。",
-      "en": "That 'I'm not upset' of yours is sitting on top of something. You swallowed half the sentence.",
+      "text": "你嘴上这么说，声音都抖了。",
+      "en": "You say that, but your voice is shaking.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "leige",
-      "text": "甜甜，磊哥劝你一句，答应之前留个心眼，别让人家得寸进尺。",
-      "en": "Tiantian, one word of advice: keep your guard up before you agree, or they'll push for more and more.",
+      "text": "甜甜，磊哥劝你一句，答应之前留个心眼。真不对劲，你就不领情，扭头就走。",
+      "en": "Tiantian, take my advice: be careful before agreeing. If anything feels off, don't accept the favour, just walk away.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
-        "expr:de-cun-jin-chi"
+        "expr:bu-ling-qing"
       ]
     },
     {
@@ -208,8 +208,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "明早三个人都去，磊哥坐隔壁桌装路人，敢跑试试。",
-      "en": "We all go tomorrow morning. Lei-ge sits at the next table pretending to be a stranger — you bolt, you're dead.",
+      "text": "明天三个人都去，磊哥坐隔壁桌装路人，敢跑试试。",
+      "en": "All three of us go tomorrow. Leige sits at the next table pretending to be a stranger. Just try running off.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -222,20 +222,17 @@
     },
     {
       "speaker": "tiantian",
-      "text": "等下……杰姐提前到了，她刚坐下就开口了：其实你拍的那张照片，是我们安排的。",
-      "en": "Wait... Jie-jie showed up early. She just sat down and said: actually, that photo you took — we arranged it.",
+      "text": "（第二天，咖啡馆）杰姐一坐下就说：其实你拍的那张照片，是我们安排的。",
+      "en": "(Next day, the café) As soon as Sister Jie sat down she said: actually, that photo you took was set up by us.",
       "tone": "twist",
       "pauseAfterMs": 700
     },
     {
       "speaker": "xiaoyu",
-      "text": "那你们说，明天这杯咖啡要是换你喝，你是配合到底，还是当场不领情扭头就走？",
-      "en": "So tell me — if that coffee were yours, would you play along, or refuse on the spot and walk out?",
+      "text": "……所以甜甜，你那张照片，是被人安排着拍的？",
+      "en": "...So Tiantian, someone set you up to take that photo?",
       "tone": "invite",
-      "pauseAfterMs": 0,
-      "targets": [
-        "expr:bu-ling-qing"
-      ]
+      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -314,7 +311,6 @@
   ],
   "reviewTargets": [
     "expr:tao-jin-hu",
-    "expr:de-cun-jin-chi",
     "expr:he-zhe"
   ],
   "mission": {
@@ -337,19 +333,19 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9148936170212766,
-    "challengeShare": 0.1320754716981132,
+    "knownCoverage": 0.9258312020460358,
+    "challengeShare": 0.11989795918367346,
     "coverageByLevel": {
-      "1": 0.5957446808510638,
-      "2": 0.7304964539007093,
-      "3": 0.8297872340425532,
-      "4": 0.8581560283687943,
-      "5": 0.8865248226950354,
-      "6": 0.9148936170212766,
-      "7": 0.9645390070921985
+      "1": 0.6214833759590793,
+      "2": 0.7570332480818415,
+      "3": 0.8516624040920716,
+      "4": 0.8772378516624041,
+      "5": 0.9002557544757033,
+      "6": 0.9258312020460358,
+      "7": 0.969309462915601
     },
     "aboveLevel": [
-      "哎",
+      "别提了",
       "经",
       "出道",
       "流程",
@@ -361,13 +357,10 @@
       "公关",
       "乖",
       "正经",
-      "堪称",
-      "反面",
-      "咽",
-      "路人",
-      "开口",
-      "扭头"
+      "抖",
+      "扭头",
+      "路人"
     ],
-    "gradedAt": "2026-12-12T09:01:56.439Z"
+    "gradedAt": "2026-12-12T09:31:38.485Z"
   }
 }

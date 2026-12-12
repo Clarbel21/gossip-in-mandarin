@@ -7,7 +7,7 @@
   "title": "晚晚开直播了",
   "teaser": "林晚晚突然开直播说要澄清一切，全网围观，结果最后一句让甜甜当场破防。",
   "teaserEn": "Lin Wanwan suddenly goes live to \"clear everything up\" — and her final line leaves Tiantian speechless.",
-  "previously": "磊哥查到那五千块是从公司账号转的，还拿到了一份疑似林晚晚策划热身的文档，把发不发稿的决定扔给了甜甜和小鱼。",
+  "previously": "五千块是晚星文化转的，\"瓜田李下\"也挂在这家公司名下。工商信息上的法人，叫林晚晚。",
   "cast": [
     {
       "id": "tiantian",
@@ -48,19 +48,15 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "等一下，你昨天不是打包票说那份文档是假的，就是她这边透风的吗？现在怎么又改口了？",
-      "en": "Wait, didn't you guarantee yesterday that the document was fake and she was the one leaking? Why are you changing your story now?",
+      "text": "杰姐也发声明？她俩不是一个公司的吗，怎么还分开澄清？",
+      "en": "Sister Jie is putting out a statement too? Aren't they at the same company? Why clarify separately?",
       "tone": "teasing",
-      "pauseAfterMs": 200,
-      "targets": [
-        "expr:tou-feng",
-        "expr:da-bao-piao"
-      ]
+      "pauseAfterMs": 200
     },
     {
       "speaker": "leige",
-      "text": "那、那个……风向变了嘛，消息多的时候我也得跟着跑，这个我不能说太细。",
-      "en": "Well... the wind changed! When there's a flood of tips I have to keep up. I can't go into detail on that.",
+      "text": "这个我不能说太细，反正两边的口径不太一样。",
+      "en": "I can't go into detail, but their two stories don't quite line up.",
       "tone": "deadpan",
       "pauseAfterMs": 100
     },
@@ -125,20 +121,13 @@
     },
     {
       "speaker": "leige",
-      "text": "你们看评论区，一半都是男性观众在刷礼物，这数据也太没谱儿了吧，平时她直播间哪有这阵仗。",
-      "en": "Look at the comments — half the gifts are from male viewers. These numbers make no sense; her livestreams are never this hyped.",
+      "text": "你们看，刷礼物的人也太多了，这数据没谱儿吧？平时她直播间哪有这阵仗。",
+      "en": "Look how many people are sending gifts. These numbers are unreal, right? Her livestreams never get this kind of crowd.",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
         "expr:mei-pur"
       ]
-    },
-    {
-      "speaker": "xiaoyu",
-      "text": "唱歌那段也别看了，她那歌唱给谁听，心里没数吗。",
-      "en": "Skip the singing part too. Who do you think that song is for? She knows exactly.",
-      "tone": "deadpan",
-      "pauseAfterMs": 200
     },
     {
       "speaker": "leige",
@@ -211,15 +200,15 @@
     },
     {
       "speaker": "tiantian",
-      "text": "接什么招啊！我明天还得上学呢！……但你先别挂，我总觉得这事跟磊哥那份文档脱不了关系。",
-      "en": "Take what bait?! I have school tomorrow!... But don't hang up yet — I can't shake the feeling this is tied to that document of Leige's.",
+      "text": "接什么招啊！我明天早上还有课呢！……但你先别挂，我总觉得这事跟那五千块脱不了关系。",
+      "en": "What move? I have class tomorrow morning! ...But don't hang up yet. I feel like this has something to do with that five thousand.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
     {
       "speaker": "xiaoyu",
-      "text": "你猜呢？要是你是甜甜，明天是删号跑路，还是大大方方回应一句？来，说说你的选择。",
-      "en": "What do you think? If you were Tiantian, would you delete your account and run tomorrow, or respond openly? Come on, tell us your pick.",
+      "text": "我也觉得没那么简单。先睡吧，明天一早，全网都会来找你。",
+      "en": "I don't think it's that simple either. Get some sleep. Tomorrow morning the whole internet will come looking for you.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -311,8 +300,6 @@
     }
   ],
   "reviewTargets": [
-    "expr:tou-feng",
-    "expr:da-bao-piao",
     "expr:xin-li-you-shu"
   ],
   "mission": {
@@ -332,28 +319,25 @@
   },
   "createdAt": "2026-12-12T09:08:31.031Z",
   "focus": {
-    "words": [
-      "男性",
-      "歌唱"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9368029739776952,
-    "challengeShare": 0.10018552875695733,
+    "knownCoverage": 0.9279835390946503,
+    "challengeShare": 0.1026694045174538,
     "coverageByLevel": {
-      "1": 0.6245353159851301,
-      "2": 0.758364312267658,
-      "3": 0.8382899628252788,
-      "4": 0.8847583643122676,
-      "5": 0.9070631970260223,
-      "6": 0.9368029739776952,
-      "7": 0.9776951672862454
+      "1": 0.6172839506172839,
+      "2": 0.7530864197530864,
+      "3": 0.8374485596707819,
+      "4": 0.8868312757201646,
+      "5": 0.9053497942386831,
+      "6": 0.9279835390946503,
+      "7": 0.9753086419753086
     },
     "aboveLevel": [
       "甩",
       "澄清",
-      "文",
+      "口径",
       "哎",
       "好家伙",
       "垫",
@@ -366,8 +350,9 @@
       "凑",
       "粉丝",
       "发呆",
-      "删"
+      "一早",
+      "都会"
     ],
-    "gradedAt": "2026-12-12T09:08:31.039Z"
+    "gradedAt": "2026-12-12T09:32:26.414Z"
   }
 }

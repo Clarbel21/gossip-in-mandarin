@@ -5,9 +5,9 @@
   "episode": 9,
   "level": 6,
   "title": "剧本是她写的",
-  "teaser": "钱总来了，白露当众交底：剧本是她自己写的，笔名一听就露馅儿。",
-  "teaserEn": "Boss Qian shows up on set — and Bailu comes clean: she wrote the script herself, under a pen name that gives it away.",
-  "previously": "上一集：钱总三天没接电话突然失踪，大飞发现白露和钱总住同一家酒店，大家猜白露就是金主本人。",
+  "teaser": "钱总来了，白露当众交底：剧本是她自己写的。",
+  "teaserEn": "Mr Qian shows up, and Bai Lu comes clean in front of everyone: she wrote the script herself.",
+  "previously": "钱总三天没接电话，全组都说他跑了。白露却说：钱总没跑，这部剧的钱，一半是我的。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -93,8 +93,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "嘘，开机了，胖哥要拍那场重头戏，别让灯光听见咱俩的动静。",
-      "en": "Shh, we're rolling. Fatty's shooting the big scene — don't let the lighting guys hear us.",
+      "text": "嘘，开机了，胖哥要拍那场重头戏，别出声。",
+      "en": "Shh, we're rolling. Pang is shooting the big scene. Not a sound.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -114,8 +114,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "不会吧！全组都愣住了，我还以为她要说自己是金主呢。",
-      "en": "No way! The whole crew froze. I thought she was about to say she's the money backer.",
+      "text": "不会吧！全组都愣住了。我只知道她改过剧本，原来整个本子都是她写的？",
+      "en": "No way! The whole crew froze. I only knew she'd revised the script. She wrote the whole thing?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
@@ -131,15 +131,15 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "我就说嘛，那名字一听就不像编辑部的，太文艺了。",
-      "en": "I knew it — that name never sounded like someone from the writers' room. Too artsy.",
+      "text": "我就说嘛，剧本上那个编剧\"清泉\"，组里谁都没见过。",
+      "en": "I knew it. Nobody on the crew had ever met this screenwriter \"Qingquan\".",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dafei",
-      "text": "敢情天天在片场改剧本的就是她自己，怪不得女主人设一集比一集厚，枝叶全往她身上长。",
-      "en": "So it turns out the one rewriting the script on set every day was her all along — no wonder the female lead gets richer every episode, every branch growing toward her.",
+      "text": "敢情天天在片场改剧本的就是她自己，怪不得女主的戏一集比一集多。",
+      "en": "So the one rewriting the script on set every day was her. No wonder the lead's part grows every episode.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -148,8 +148,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "那别的演员不是亏大了？戏份全浮到女主头上去了。",
-      "en": "Then the other actors really got shortchanged — all the screen time floated over to the female lead.",
+      "text": "那别的演员不是亏大了？",
+      "en": "Then the other actors got the short end, didn't they?",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -165,8 +165,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "他还问人家笔名呢，人家自己写的东西，叫清泉匹不匹配，他管得着吗。",
-      "en": "And he even questioned her pen name — it's her own work; whether \"Qingquan\" fits or not is her business, not his.",
+      "text": "人家写得好不好，看拍出来的戏就知道了，跟是不是网红有什么关系。",
+      "en": "Whether she writes well, you'll see from the finished show. What does being an influencer have to do with it?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -190,13 +190,12 @@
     },
     {
       "speaker": "laozhao",
-      "text": "所以少说话，多干活。别跟她较劲，她跟自己较劲就够了。保不齐剧本真是她的。",
-      "en": "So: talk less, work more. Don't compete with her — she's got enough competition with herself. The script really might be hers, you know.",
+      "text": "所以少说话，多干活。别跟她较劲，她跟自己较劲就够了。",
+      "en": "So talk less, work more. Don't fight her; she's fighting herself enough.",
       "tone": "deadpan",
       "pauseAfterMs": 600,
       "targets": [
-        "expr:jiao-jin",
-        "expr:bao-bu-qi"
+        "expr:jiao-jin"
       ]
     },
     {
@@ -208,14 +207,10 @@
     },
     {
       "speaker": "dafei",
-      "text": "我的天，合着白露露馅儿，露的是笔名，不是金主的身份，咱们全猜偏了。",
-      "en": "My god — so the thing she gave away was her pen name, not her backer status. We guessed wrong on all counts.",
+      "text": "我的天，咱们只猜到她是金主，没猜到她还是编剧。",
+      "en": "Oh my god, we only guessed she was the investor, not that she was the screenwriter too.",
       "tone": "surprised",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:lou-xianr",
-        "expr:he-zhe"
-      ]
+      "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoqi",
@@ -243,16 +238,9 @@
     },
     {
       "speaker": "dafei",
-      "text": "陆铭？一个过气歌手要看你的场记本？我的天，他到底想看什么？",
-      "en": "Lu Ming? A washed-up singer wants to read your script-supervisor notebook? My god — what on earth does he want to see?",
+      "text": "陆铭？他要看你的场记本干嘛？",
+      "en": "Lu Ming? What does he want with your script log?",
       "tone": "hook",
-      "pauseAfterMs": 0
-    },
-    {
-      "speaker": "xiaoqi",
-      "text": "他把剧组的底细摸得这么清，他想干嘛呀？下集你就知道了。",
-      "en": "He knows this crew's inside story so well — what's he really after? You'll find out next episode.",
-      "tone": "invite",
       "pauseAfterMs": 0
     }
   ],
@@ -342,14 +330,10 @@
       "level": 6
     }
   ],
-  "reviewTargets": [
-    "expr:lou-xianr",
-    "expr:he-zhe",
-    "expr:bao-bu-qi"
-  ],
+  "reviewTargets": [],
   "mission": {
-    "question": "要是你是白露，被人当成金主逼到露馅儿，你会学她一样当众交底，还是接着打掩护？大飞我第一个站她那边——敢挑大梁的人不多。",
-    "questionEn": "If you were Bailu, pushed into being exposed as the money backer, would you come clean in public like she did, or keep covering? Dafei's on her side — not many people dare to carry the whole show.",
+    "question": "白露带资进组，还偷偷写了剧本，就为了证明自己不只是网红。你觉得值不值？换你，会当众说出来吗？",
+    "questionEn": "Bai Lu brought her own money and secretly wrote the script, just to prove she's more than an influencer. Worth it? Would you say it in front of everyone?",
     "mustUse": [
       "expr:tiao-da-liang",
       "expr:jiao-di"
@@ -365,24 +349,21 @@
   "createdAt": "2026-12-12T09:12:28.327Z",
   "focus": {
     "words": [
-      "泉",
-      "匹",
-      "浮",
-      "枝"
+      "泉"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9332023575638507,
-    "challengeShare": 0.12745098039215685,
+    "knownCoverage": 0.9334811529933481,
+    "challengeShare": 0.12168141592920353,
     "coverageByLevel": {
-      "1": 0.581532416502947,
-      "2": 0.7367387033398821,
-      "3": 0.7976424361493124,
-      "4": 0.831041257367387,
-      "5": 0.8860510805500982,
-      "6": 0.9332023575638507,
-      "7": 0.9842829076620825
+      "1": 0.6031042128603105,
+      "2": 0.7494456762749445,
+      "3": 0.811529933481153,
+      "4": 0.8292682926829268,
+      "5": 0.893569844789357,
+      "6": 0.9334811529933481,
+      "7": 0.9844789356984479
     },
     "aboveLevel": [
       "露面",
@@ -390,15 +371,13 @@
       "哎",
       "化妆",
       "一眼",
-      "动静",
       "嚷",
       "愣",
-      "主",
       "白白",
+      "编剧",
       "怪不得",
-      "设",
+      "主",
       "糊",
-      "匹配",
       "剧组",
       "当众",
       "一手",
@@ -406,6 +385,6 @@
       "照常",
       "喇叭"
     ],
-    "gradedAt": "2026-12-12T09:12:28.335Z"
+    "gradedAt": "2026-12-12T09:35:36.748Z"
   }
 }
