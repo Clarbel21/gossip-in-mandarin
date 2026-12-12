@@ -7,7 +7,7 @@
   "title": "甜甜失联第三天",
   "teaser": "甜甜三天没进语音房，磊哥小鱼瞎猜她怎么了，结果她一开口就是辞职宣言。",
   "teaserEn": "Tiantian has gone silent for three days. Leige and Xiaoyu guess what happened — then she drops a bombshell.",
-  "previously": "磊哥的线人约他见面，杰姐提前到场，承认江屿和林晚晚那张同框照片是他们安排的；磊哥问：要是换你喝那杯咖啡，你配合到底还是当场不领情？",
+  "previously": "杰姐约甜甜喝咖啡，一坐下就说：你拍的那张照片，其实是我们安排的。",
   "cast": [
     {
       "id": "tiantian",
@@ -45,20 +45,19 @@
     },
     {
       "speaker": "leige",
-      "text": "据我所知，出事就在那天咖啡之后。杰姐承认照片是他们安排的，大事化小那种姿态。",
-      "en": "From what I know, it started right after that coffee. Jie-jie admitted the photo was staged—classic damage control.",
+      "text": "据我所知，出事就在那天喝完咖啡以后。杰姐当面承认照片是他们安排的。",
+      "en": "As far as I know, it happened right after that coffee. Sister Jie admitted to her face that they set up the photo.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoyu",
-      "text": "可杰姐提前给她打了预防针，人家照样不领情。说明这次不是闹脾气，是真往心里去了。",
-      "en": "But Jie-jie gave her a heads-up beforehand, and she still wouldn't accept it. This isn't a tantrum—it really cut deep.",
+      "text": "她回来就说了一句\"我没事\"，然后就下线了。说明这次是真往心里去了。",
+      "en": "When she got back she just said \"I'm fine\" and logged off. That means she really took it to heart this time.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
-        "expr:wang-xin-li-qu",
-        "expr:bu-ling-qing"
+        "expr:wang-xin-li-qu"
       ]
     },
     {
@@ -88,13 +87,10 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "你冷静分析一下：杰姐那句『照片是我们安排的』，配上那个道歉的架势，全程端着，摆明了是收买人心。",
-      "en": "Look at it coolly: that 'we staged the photo' line, plus the apology posture—totally keeping up an image, clearly buying hearts and minds.",
+      "text": "你冷静想想：杰姐当面说出来，又不是道歉，摆明了是想拉她下水。",
+      "en": "Think about it calmly: Sister Jie said it to her face, and it wasn't an apology. She's obviously trying to drag her in.",
       "tone": "thoughtful",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:duan-zhe"
-      ]
+      "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoyu",
@@ -108,8 +104,8 @@
     },
     {
       "speaker": "leige",
-      "text": "那人家杰姐姿态都放这么低了，多少总该……",
-      "en": "But Jie-jie lowered herself that far—shouldn't that count for something...",
+      "text": "那杰姐专门请她喝咖啡，多少也算给面子了……",
+      "en": "Well, Sister Jie did invite her for coffee specially, that's showing some respect...",
       "tone": "curious",
       "pauseAfterMs": 200
     },
@@ -194,8 +190,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "……就这？就为一张照片？",
-      "en": "...That's it? Over one photo?",
+      "text": "……为了一张照片？你想清楚了？",
+      "en": "...Because of one photo? Have you thought it through?",
       "tone": "surprised",
       "pauseAfterMs": 0
     }
@@ -286,10 +282,7 @@
       "level": 6
     }
   ],
-  "reviewTargets": [
-    "expr:bu-ling-qing",
-    "expr:duan-zhe"
-  ],
+  "reviewTargets": [],
   "mission": {
     "question": "你站哪边？甜甜要是真不当站姐了，你觉得她是想开了，还是在钻牛角尖？如果杰姐那套道歉是忽悠，你会买账吗？",
     "questionEn": "Whose side are you on? If Tiantian really quits as a fan-site owner, is she finally letting go or just overthinking it? And if that apology was all an act, would you buy it?",
@@ -311,23 +304,20 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.938953488372093,
-    "challengeShare": 0.10465116279069768,
+    "knownCoverage": 0.9465875370919882,
+    "challengeShare": 0.09495548961424333,
     "coverageByLevel": {
-      "1": 0.6511627906976745,
-      "2": 0.747093023255814,
-      "3": 0.8313953488372093,
-      "4": 0.875,
-      "5": 0.9011627906976745,
-      "6": 0.938953488372093,
-      "7": 0.9854651162790697
+      "1": 0.685459940652819,
+      "2": 0.7893175074183977,
+      "3": 0.8635014836795252,
+      "4": 0.8931750741839762,
+      "5": 0.9109792284866469,
+      "6": 0.9465875370919882,
+      "7": 0.9851632047477745
     },
     "aboveLevel": [
-      "姿态",
+      "当面",
       "反省",
-      "架势",
-      "全程",
-      "收买",
       "口气",
       "咽",
       "口头",
@@ -337,6 +327,6 @@
       "口水",
       "缓"
     ],
-    "gradedAt": "2026-12-12T09:02:42.811Z"
+    "gradedAt": "2026-12-12T09:31:31.734Z"
   }
 }

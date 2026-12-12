@@ -7,7 +7,7 @@
   "title": "我们真开店了？",
   "teaser": "三个人真把火锅店盘下来了，第一周就亏钱，连王先生都杀回来了。",
   "teaserEn": "They actually bought the hotpot place—and lost money in week one. Even Mr. Wang is back.",
-  "previously": "上集苏苏戳穿了王先生的\"海归\"人设，礼貌拒绝了他；Coco答应来火锅店，还捎话：老周想见小雅。",
+  "previously": "火锅店最后一晚，三人决定一起盘下来。苏苏承认心里另有其人，这时苏苏妈妈推门进来：我入股。",
   "cast": [
     {
       "id": "susu",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "acheng",
-      "text": "我跟你们说，这家店在胡同儿里位置多好，可第一周账一算，亏了一万二。",
-      "en": "I'm telling you, this spot in the alley is great, but week one we're down twelve thousand.",
+      "text": "我跟你们说，这店位置多好，可第一周账一算，亏了一万二。",
+      "en": "I'm telling you, this shop's location is great, but after the first week, we're down 12,000.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -128,8 +128,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "好好好，八次，我背锅还不行吗……其实有几次是请隔壁基督教堂唱诗班的李哥，人家上次还送了我们一箱饮料呢。",
-      "en": "Fine, fine, eight times, I'll take the blame, okay... Actually some were for Brother Li from the church choir next door—he even gave us a case of drinks.",
+      "text": "好好好，八次，我背锅还不行吗……其实有几次是请隔壁便利店的李哥，人家上次还送了我们一箱饮料呢。",
+      "en": "Okay, okay, eight times, I'll take the blame... Actually a few were for Brother Li from the convenience store next door — he gave us a case of drinks last time.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -138,8 +138,8 @@
     },
     {
       "speaker": "susu",
-      "text": "捐赠一箱饮料，换八顿火锅？这个买卖我综合评分给负三分。",
-      "en": "One case of drinks for eight hotpot dinners? My composite score for that deal: minus three.",
+      "text": "一箱饮料换八顿火锅？这个买卖，我综合评分给负三分。",
+      "en": "A case of drinks for eight hotpot meals? That deal gets minus three from me.",
       "tone": "teasing",
       "pauseAfterMs": 0
     },
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "那我不领情是不对……以前人家让了步，我还觉得丢面子。这次不一样，真的，我改。",
-      "en": "It was wrong of me not to appreciate it... Before, when people made concessions, I felt I lost face. This time it's different, really, I'll change.",
+      "text": "我以前不领情，人家让了步，我还觉得丢面子。这次不一样，真的，我改。",
+      "en": "I used to not appreciate it — even when they gave ground, I felt I'd lost face. This time's different, really, I'll change.",
       "tone": "confiding",
       "pauseAfterMs": 0,
       "targets": [
@@ -189,20 +189,17 @@
     },
     {
       "speaker": "susu",
-      "text": "妈，我们不开音乐会，店里放国歌也不能把客人唱回来……什么投资人？",
-      "en": "Mom, we're not holding a concert—even playing the national anthem won't sing customers back in... What investor?",
+      "text": "妈，生意的事你别操心……什么？投资人？",
+      "en": "Mum, don't worry about the business... What? An investor?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "susu",
-      "text": "我说了你可别拆台啊——她今晚要带一位投资人到店里，半句话没说完就把电话挂了。",
-      "en": "Don't sabotage me here—she's bringing an investor to the shop tonight, and hung up before finishing her sentence.",
+      "text": "她说今晚要带一位投资人来店里，话没说完就挂了。",
+      "en": "She says she's bringing an investor to the shop tonight — hung up before finishing.",
       "tone": "annoyed",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:chai-tai"
-      ]
+      "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoya",
@@ -234,8 +231,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "这口罩一摘——我可没说风凉话，我早说过他会回来的。",
-      "en": "Once that mask comes off—I'm not making snide remarks, I told you he'd come back.",
+      "text": "等等，门口那个人……我可不是说风凉话，这张脸怎么有点眼熟？",
+      "en": "Wait, that person at the door... I'm not being snarky, but why does that face look familiar?",
       "tone": "twist",
       "pauseAfterMs": 300,
       "targets": [
@@ -251,8 +248,8 @@
     },
     {
       "speaker": "susu",
-      "text": "好久不见。他刚说，这次换他请我们吃锅底。信吗？你们要是我，这钱收还是不收？",
-      "en": "Long time no see. He just said this time it's his treat for the broth. Would you believe him? If you were me, would you take the money?",
+      "text": "……王先生，好久不见。",
+      "en": "...Mr Wang, long time no see.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -321,7 +318,6 @@
   ],
   "reviewTargets": [
     "expr:jiao-di",
-    "expr:chai-tai",
     "expr:shuo-feng-liang-hua"
   ],
   "mission": {
@@ -341,25 +337,20 @@
   },
   "createdAt": "2026-12-12T07:10:05.477Z",
   "focus": {
-    "words": [
-      "胡同儿",
-      "基督教",
-      "国歌",
-      "捐赠"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9483471074380165,
-    "challengeShare": 0.08264462809917356,
+    "knownCoverage": 0.9395348837209302,
+    "challengeShare": 0.08837209302325581,
     "coverageByLevel": {
-      "1": 0.621900826446281,
-      "2": 0.756198347107438,
-      "3": 0.8099173553719008,
-      "4": 0.8657024793388429,
-      "5": 0.9173553719008265,
-      "6": 0.9483471074380165,
-      "7": 0.9834710743801653
+      "1": 0.6116279069767442,
+      "2": 0.7465116279069768,
+      "3": 0.8069767441860465,
+      "4": 0.8651162790697674,
+      "5": 0.9116279069767442,
+      "6": 0.9395348837209302,
+      "7": 0.9813953488372092
     },
     "aboveLevel": [
       "燃气",
@@ -368,15 +359,16 @@
       "一眼",
       "栽",
       "免",
-      "堂",
+      "便利店",
       "火锅",
       "耗",
       "钩",
       "发誓",
       "哎",
+      "操心",
       "板块",
-      "口罩"
+      "可不是"
     ],
-    "gradedAt": "2026-12-12T07:10:05.482Z"
+    "gradedAt": "2026-12-12T08:32:11.392Z"
   }
 }

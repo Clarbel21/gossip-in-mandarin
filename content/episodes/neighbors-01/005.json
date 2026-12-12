@@ -7,7 +7,7 @@
   "title": "402半夜咚咚咚",
   "teaser": "402半夜的怪声吵得全楼睡不好，健身？装修？还是……什么都不能说？",
   "teaserEn": "Strange thumping from 402 every midnight—workout? renovation? Or something nobody dares to say?",
-  "previously": "502原来是兽医研究生，收养了一窝小猫。可孙大爷突然在业主群里暗示刘阿姨跟物业早就串通好了，两人明里暗里较上了劲。",
+  "previously": "物业费涨三成，赵经理一直打太极。老陈却发现：物业这半个月收的包裹，签收人全是孙大爷。",
   "cast": [
     {
       "id": "laochen",
@@ -58,22 +58,22 @@
     },
     {
       "speaker": "liuayi",
-      "text": "我跟你讲道理啊，我分析了三种可能：健身、装修，还有——半夜偷偷办班招生！小唐啊，你说是不是？",
-      "en": "Let me reason with you. I've analyzed three possibilities: working out, renovating, or—running a secret tutoring class to recruit students at night! Xiao Tang, don't you agree?",
+      "text": "我跟你讲道理啊，我分析了三种可能：健身、装修，还有——两口子吵架！小唐啊，你说是不是？",
+      "en": "Let me reason with you: I've worked out three possibilities — exercise, renovation, or a couple fighting! Xiaotang, right?",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaotang",
-      "text": "……招生？半夜十一点？那学生家长能同意吗，阿姨。",
-      "en": "...Tutoring? At eleven at night? Would the parents even agree, Auntie?",
+      "text": "……吵架？半夜十一点，还吵得这么有节奏？",
+      "en": "...Fighting? At 11 p.m., and with such a steady rhythm?",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "liuayi",
-      "text": "特殊时期什么招儿使不出来？孙大爷那边还有人造谣呢，这像话吗？",
-      "en": "In special times, what tricks don't people try? There are even people spreading rumors on Grandpa Sun's side—is that acceptable?",
+      "text": "这有什么不可能？现在的人，什么事干不出来？",
+      "en": "Why not? People these days will do anything.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -120,26 +120,25 @@
     },
     {
       "speaker": "laochen",
-      "text": "哎，你要这么追，那我就只能说来话长了，剩下的去问物业吧。他们跟赵经理一个样，问他什么都打太极。",
-      "en": "Hey, if you keep pressing like that, all I can say is it's a long story—go ask the property office for the rest. They're just like Manager Zhao; they play tai chi with every question.",
+      "text": "哎，你要这么追问，那就说来话长了。我还得扫码呢。",
+      "en": "Well, if you keep pressing, it's a long story. I've got parcels to scan.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
-        "expr:shuo-lai-hua-chang",
-        "expr:da-tai-ji"
+        "expr:shuo-lai-hua-chang"
       ]
     },
     {
       "speaker": "xiaotang",
-      "text": "群里已经吵翻天了。真有人造谣说402吸毒，就因为收的箱子大，这锅甩得也太随便了。",
-      "en": "The group chat has already exploded. Some people are actually spreading rumors that 402 does drugs, just because the boxes are big. Talk about passing the blame carelessly.",
+      "text": "群里已经吵翻天了。有人说402在搞非法生意，就因为收的箱子大，这锅甩得也太随便了。",
+      "en": "The group's in an uproar. Someone says 402 is running something illegal just because of the big boxes — that's a careless accusation.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
       "speaker": "liuayi",
-      "text": "吸什么毒！这是往人身上泼脏水，造谣的把责任甩给谁都不行！我要在群里说清楚，你说是不是？",
-      "en": "Drugs, my foot! That's smearing mud on someone. Whoever spread it can't shift the blame onto anyone! I'm going to set things straight in the group, right?",
+      "text": "什么非法生意！这是往人身上泼脏水！我得在群里说清楚，你说是不是？",
+      "en": "Illegal business, my foot! That's smearing someone! I have to set the record straight in the group, don't I?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -157,34 +156,20 @@
     },
     {
       "speaker": "liuayi",
-      "text": "唉，我招生那阵子，隔壁办公室出了事总有人替领导打掩护，最后领导没事，底下人背锅。这世道啊……",
-      "en": "Sigh. Back when I was recruiting students, whenever something went wrong in the next office, someone would cover for the boss. In the end the boss was fine, and the underlings took the fall. This world...",
+      "text": "小唐啊，我们都是看热闹的，人家402才是当事人，将心比心嘛。",
+      "en": "Xiaotang, we're just onlookers; 402 is the one living it. Put yourself in his shoes.",
       "tone": "thoughtful",
-      "pauseAfterMs": 800,
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。阿姨，您别帮402打掩护了，我先把快递抱回去睡觉。",
+      "en": "...Fine. Auntie, no need to cover for 402 — I'll take my parcel home and sleep.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
       "targets": [
         "expr:da-yan-hu"
       ]
-    },
-    {
-      "speaker": "xiaotang",
-      "text": "阿姨您别叹气了，说一半留一半最折磨人。电视剧里演的王后都没您这么神秘。",
-      "en": "Auntie, don't sigh halfway through. Leaving things half-said is torture. Even the queens in TV dramas aren't as mysterious as you.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "liuayi",
-      "text": "小唐啊，我们都站在岸上看热闹，人家402才是当事人，将心比心嘛。",
-      "en": "Xiao Tang, we're all just standing on the riverbank watching the show—402 is the one actually in it. Put yourself in their shoes.",
-      "tone": "thoughtful",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "xiaotang",
-      "text": "……行吧，那我先把快递抱回去睡觉。",
-      "en": "...Fine, I'll take my package home and get some sleep.",
-      "tone": "deadpan",
-      "pauseAfterMs": 500
     },
     {
       "speaker": "xiaotang",
@@ -201,9 +186,9 @@
       "pauseAfterMs": 800
     },
     {
-      "speaker": "xiaotang",
-      "text": "换成是你，敲门问个明白，还是赶紧下楼装没看见？我现在心还在跳呢。",
-      "en": "If it were you, would you knock and ask what's going on, or hurry back downstairs and pretend you saw nothing? My heart's still pounding.",
+      "speaker": "laochen",
+      "text": "……一只眼睛？那你敲门了没有？",
+      "en": "...An eye? So did you knock?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -295,7 +280,6 @@
     }
   ],
   "reviewTargets": [
-    "expr:da-tai-ji",
     "expr:bu-mai-zhang"
   ],
   "mission": {
@@ -315,45 +299,40 @@
   },
   "createdAt": "2026-12-12T07:27:44.213Z",
   "focus": {
-    "words": [
-      "岸上",
-      "招生",
-      "王后",
-      "吸毒",
-      "时期"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9010989010989011,
-    "challengeShare": 0.14035087719298245,
+    "knownCoverage": 0.888283378746594,
+    "challengeShare": 0.14402173913043478,
     "coverageByLevel": {
-      "1": 0.5274725274725275,
-      "2": 0.6725274725274726,
-      "3": 0.7472527472527473,
-      "4": 0.8087912087912088,
-      "5": 0.8747252747252747,
-      "6": 0.9010989010989011,
-      "7": 0.9472527472527472
+      "1": 0.5313351498637602,
+      "2": 0.6920980926430518,
+      "3": 0.7520435967302452,
+      "4": 0.8119891008174387,
+      "5": 0.8692098092643051,
+      "6": 0.888283378746594,
+      "7": 0.9482288828337875
     },
     "aboveLevel": [
       "哎",
       "动静",
       "琢磨",
+      "两口子",
       "撕",
       "和气",
       "陌生",
       "弦",
+      "追问",
+      "码",
+      "非法",
       "甩",
-      "唉",
-      "折磨",
       "看热闹",
       "当事人",
       "缝",
       "呜咽",
-      "咽",
-      "换成"
+      "咽"
     ],
-    "gradedAt": "2026-12-12T07:27:44.221Z"
+    "gradedAt": "2026-12-12T08:34:58.389Z"
   }
 }

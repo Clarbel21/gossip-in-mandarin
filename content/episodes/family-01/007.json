@@ -7,7 +7,7 @@
   "title": "新娘进门，人人打量",
   "teaser": "小敏第一次登门吃饭，姥姥的脸色变了三回，她临走前问佳佳的那句话，才是重头戏。",
   "teaserEn": "Xiaomin visits the family for the first time. Grandma's face changes three times — but the real bombshell is the question Xiaomin asks Jiajia on her way out.",
-  "previously": "三姨查出新娘小敏是二舅公司的会计，婚事是二舅介绍的，姥姥嘴上说不同意。散会后志强还私信佳佳借五万。",
+  "previously": "浩浩被发现没去考场，而是在二舅公司的直播间卖茶叶。三姨说：其实我早就知道了。",
   "cast": [
     {
       "id": "jiajia",
@@ -31,63 +31,8 @@
   "lines": [
     {
       "speaker": "jiajia",
-      "text": "浩浩，明儿吃饭，咱俩先统一口径，别瞎问小敏，装自然点。",
-      "en": "Haohao, dinner tomorrow — let's get our story straight and stop randomly grilling Xiaomin. Just act natural.",
-      "tone": "setup",
-      "pauseAfterMs": 300,
-      "targets": [
-        "expr:tong-yi-kou-jing"
-      ]
-    },
-    {
-      "speaker": "haohao",
-      "text": "服了，全家演戏比我国考面试还认真，我压力好大。",
-      "en": "Unbelievable. The whole family's acting is more serious than my civil service interview. I'm stressed.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "jiajia",
-      "text": "你就少提游戏，昨晚打到两点，射击排位都开麦了，被我妈听见了。",
-      "en": "Just don't bring up gaming — you were ranking in a shooter till 2 a.m. with mic on, my mom heard you.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "haohao",
-      "text": "害，说到演戏，凭我经验，明天够呛能装到底，姥姥那眼神跟扫描一样。",
-      "en": "Honestly, based on experience, acting all the way through tomorrow is a long shot — Grandma's eyes are like a scanner.",
-      "tone": "deadpan",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:gou-qiang"
-      ]
-    },
-    {
-      "speaker": "sanyi",
-      "text": "我跟你们讲，明天都机灵点，人家小敏第一次上门，谁也别冷场。",
-      "en": "Listen, everyone be smart tomorrow — it's Xiaomin's first visit, nobody let things get awkward.",
-      "tone": "setup",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "haohao",
-      "text": "妈你在隔壁，我小声点——你不是说不喜欢她吗？",
-      "en": "Mom, you're next door, I'll keep it down — didn't you say you didn't like her?",
-      "tone": "curious",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "sanyi",
-      "text": "那是我的态度，饭桌上得有气氛，你们年轻人不懂。",
-      "en": "That's my personal stance. The table still needs a good vibe — you young people wouldn't get it.",
-      "tone": "annoyed",
-      "pauseAfterMs": 400
-    },
-    {
-      "speaker": "jiajia",
-      "text": "后来小敏一进门就帮姥姥拎包，还聊养生，你注意到没有？",
-      "en": "Then when Xiaomin arrived, she grabbed Grandma's bag and started chatting about health stuff — did you notice?",
+      "text": "她一进门就帮姥姥拎包，还陪她聊养生，你注意到没有？",
+      "en": "The moment she came in, she carried Grandma's bag and chatted about health with her — did you notice?",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -110,15 +55,15 @@
     },
     {
       "speaker": "jiajia",
-      "text": "姥姥嘴上仍旧不同意，可给小敏夹了三回菜，心里早就松动了。",
-      "en": "Grandma still claimed she was against it, but she served Xiaomin food three times — deep down she'd already softened.",
+      "text": "姥姥嘴上没说什么，可给小敏夹了三回菜，心里早就松动了。",
+      "en": "Grandma didn't say much, but she served Xiaomin food three times — she's already softened.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
       "speaker": "haohao",
-      "text": "她还说年轻时坐马车去赶集，跟小敏聊了半小时，俩人处得来。",
-      "en": "She even talked about riding a cart to market in her youth — chatted with Xiaomin half an hour, they really hit it off.",
+      "text": "姥姥拉着她聊了半小时老家的事，俩人挺处得来。",
+      "en": "Grandma talked with her about the old hometown for half an hour — they really get along.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -144,29 +89,22 @@
     },
     {
       "speaker": "jiajia",
-      "text": "我就随口一问——她毕业照上写的是田径队的，跟志强同一届，哪个学校我还没查。",
-      "en": "Just asking casually — her graduation photo shows she was on the track team, same year as Zhiqiang. Which school, I haven't checked yet.",
+      "text": "我刚翻了她朋友圈，她跟志强是大学同学，同一届。",
+      "en": "I just went through her WeChat Moments — she and Zhiqiang were university classmates, same year.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
       "speaker": "haohao",
-      "text": "我偷听我妈打电话了，二舅那个项目赶上股市跳水，中期汇报都开不了。",
-      "en": "I overheard Mom on the phone — Second Uncle's project got hit by the stock market plunge, they can't even hold the mid-term review.",
+      "text": "我偷听我妈打电话了，二舅那个项目最近出问题了，好多人在找他要钱。",
+      "en": "I overheard my mom on the phone — Second Uncle's project has problems lately, lots of people are asking him for their money.",
       "tone": "twist",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "sanyi",
-      "text": "那项目说是搞少儿编程，还扯什么办学，我越听越觉得悬。",
-      "en": "That project claims to be kids' coding classes, even mentions running a school — the more I hear, the fishier it sounds.",
-      "tone": "annoyed",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "haohao",
-      "text": "可大舅妈当着全桌夸二舅项目稳当，还说要给志强买电车当彩礼。",
-      "en": "But Auntie praised the project as rock solid in front of everyone, even said they'd buy Zhiqiang an electric car as a wedding gift.",
+      "text": "可大舅妈当着全桌夸二舅的项目稳当，还说彩礼钱都放在里面生利息。",
+      "en": "But Aunt-in-law praised the project in front of everyone and said the bride-price money is in it earning interest.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -201,19 +139,9 @@
       ]
     },
     {
-      "speaker": "sanyi",
-      "text": "话说满了将来没余地。在姥姥面前，这门亲事还得继续打掩护。",
-      "en": "Say too much now and there's no room left later. In front of Grandma, we still have to keep covering for the engagement.",
-      "tone": "confiding",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:da-yan-hu"
-      ]
-    },
-    {
       "speaker": "haohao",
-      "text": "行吧，你打你的掩护，我考我的公，互不耽误。",
-      "en": "Fine, you keep your cover-ups, I'll keep studying — we don't get in each other's way.",
+      "text": "行吧，你们演你们的，我卖我的茶，互不耽误。",
+      "en": "Fine, you all keep acting, I'll keep selling my tea — no conflict.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -338,11 +266,7 @@
       "level": 6
     }
   ],
-  "reviewTargets": [
-    "expr:tong-yi-kou-jing",
-    "expr:da-yan-hu",
-    "expr:gou-qiang"
-  ],
+  "reviewTargets": [],
   "mission": {
     "question": "你觉得小敏问佳佳那句话是真心想交底，还是二舅派她来打探家里人知道多少？",
     "questionEn": "Do you think Xiaomin was genuinely trying to come clean, or was she sent by Second Uncle to probe how much the family knows?",
@@ -360,42 +284,25 @@
   },
   "createdAt": "2026-12-12T07:15:40.601Z",
   "focus": {
-    "words": [
-      "仍旧",
-      "射击",
-      "田径",
-      "跳水",
-      "少儿",
-      "中期",
-      "办学",
-      "电车",
-      "马车"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9006342494714588,
-    "challengeShare": 0.14135021097046413,
+    "knownCoverage": 0.9117647058823529,
+    "challengeShare": 0.11074918566775244,
     "coverageByLevel": {
-      "1": 0.6067653276955602,
-      "2": 0.7293868921775899,
-      "3": 0.7864693446088795,
-      "4": 0.8245243128964059,
-      "5": 0.8604651162790697,
-      "6": 0.9006342494714588,
-      "7": 0.9577167019027484
+      "1": 0.6209150326797386,
+      "2": 0.7581699346405228,
+      "3": 0.8071895424836601,
+      "4": 0.8529411764705882,
+      "5": 0.8921568627450981,
+      "6": 0.9117647058823529,
+      "7": 0.9673202614379085
     },
     "aboveLevel": [
-      "瞎",
-      "演戏",
-      "眼神",
-      "扫描",
-      "机灵",
       "拎",
       "养生",
       "缓",
-      "股市",
-      "扯",
       "当着",
       "夸",
       "当面",
@@ -404,8 +311,6 @@
       "别看",
       "谱",
       "嫂子",
-      "余地",
-      "掩护",
       "耽误",
       "临",
       "拦",
@@ -413,6 +318,6 @@
       "真心",
       "探"
     ],
-    "gradedAt": "2026-12-12T07:15:40.609Z"
+    "gradedAt": "2026-12-12T08:33:07.380Z"
   }
 }

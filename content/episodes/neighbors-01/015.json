@@ -7,7 +7,7 @@
   "title": "一楼的签字",
   "teaser": "刘阿姨替丈夫上门道歉，502居然抱猫出场，二十年旧账能不能一笔翻篇？",
   "teaserEn": "Liu Ayi shows up to apologize for her husband, 502 makes a surprise appearance with his cat — can a twenty-year grudge finally be laid to rest?",
-  "previously": "小唐发现卡住的文件竟是《6号楼加装电梯方案》，王奶奶那扇碎窗户的事也浮出水面，老陈却欲言又止。",
+  "previously": "王奶奶家的窗户，二十年前被楼上装空调的人砸了。刘阿姨翻出老照片，愣住了：爬窗台的年轻人，是她丈夫。",
   "cast": [
     {
       "id": "laochen",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "liuayi",
-      "text": "老周，这句再来一遍，说好话的时候腰要弯一点，态度放低，懂吗？",
-      "en": "Lao Zhou, run that line again. When you say the nice words, bend a little, lower your attitude, got it?",
+      "text": "老孟，这句再来一遍，说好话的时候腰要弯一点，态度放低，懂吗？",
+      "en": "Lao Meng, say that line again — bend a little when you say something nice, keep your tone humble, got it?",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
@@ -48,25 +48,22 @@
     },
     {
       "speaker": "liuayi",
-      "text": "什么节目！是替这个老东西上门道歉去。他说一句'那时候我也有责任'，剩下的他自己想得美，我才不管。",
-      "en": "What show! I'm making this old man go apologize in person. He gets one line — 'I had my share of responsibility too' — beyond that he can dream on, I'm not covering for him.",
+      "text": "什么节目！我带这个老头子上门道歉去。二十年了，这个歉早该道了。",
+      "en": "What show! I'm taking this old man over to apologize. Twenty years — this apology is long overdue.",
       "tone": "annoyed",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:xiang-de-mei"
-      ]
+      "pauseAfterMs": 400
     },
     {
       "speaker": "xiaotang",
-      "text": "跟王奶奶？不是说好了不掺和这事吗，我就不该问。",
-      "en": "To Grandma Wang? Didn't we agree to stay out of this… I shouldn't have asked.",
+      "text": "去王奶奶家？……行吧，我就不该问。",
+      "en": "To Granny Wang's? ...Okay, I shouldn't have asked.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
     {
       "speaker": "laochen",
-      "text": "嗯……这事吧，跟快递一样，压得太久，箱子都变形了。我也就提一句啊——当年王奶奶老伴儿在老周手里背了锅，一直没个说法。她心里不是滋味，可不是一天两天了。",
-      "en": "Mm… it's like a package — pressed too long, the box gets warped. I'll just mention one thing: Grandma Wang's husband took the blame for something Lao Zhou did, and never got any explanation. She's been bitter about it for years.",
+      "text": "嗯……这事吧，跟快递一样，压得太久，箱子都变形了。二十年没人道歉，王奶奶心里不是滋味，可不是一天两天了。",
+      "en": "Hmm... it's like a parcel left under a pile too long — the box gets crushed. Twenty years with no apology — Granny Wang's been hurting for a long time.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -92,8 +89,8 @@
     },
     {
       "speaker": "liuayi",
-      "text": "王奶奶，我们今天是专门来赔不是的。老周他那时候年轻，考虑不周，因而让您家受了委屈，这心里头，一直过意不去。",
-      "en": "Grandma Wang, we came specially to apologize. Lao Zhou was young back then and thoughtless, and as a result your family was wronged — he's felt terrible about it ever since.",
+      "text": "王奶奶，我们今天是专门来赔不是的。老孟那时候年轻，考虑不周，因而让您家受了委屈，这心里头，一直过意不去。",
+      "en": "Granny Wang, we've come specially to apologize. Lao Meng was young then and thoughtless, and so your family suffered — it's weighed on us ever since.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
@@ -106,15 +103,15 @@
     },
     {
       "speaker": "liuayi",
-      "text": "王奶奶，您跟我们家老周当年不是一个识字班的吗，您还教过他呢，这点情分总还在吧？",
-      "en": "Grandma Wang, you and my Lao Zhou were in the same literacy class back then — you even taught him. Surely there's still some goodwill between us?",
+      "text": "王奶奶，咱们做了三十年邻居，这点情分总还在吧？",
+      "en": "Granny Wang, we've been neighbors for thirty years — surely that still counts for something?",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
       "speaker": "laochen",
-      "text": "您二位那时候还一起教过低年级的班呢，我都记得。王奶奶，话您听不听是一回事，可这页真不翻篇，楼里谁心里都堵得慌。",
-      "en": "You two even taught the younger classes together, I remember. Grandma Wang — whether you accept the words is one thing, but if this never gets turned over, the whole building feels stuck.",
+      "text": "王奶奶，话您听不听是一回事，可这页真不翻篇，楼里谁心里都堵得慌。",
+      "en": "Granny Wang, whether you listen is up to you, but if this page isn't turned, everyone in the building will feel weighed down.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -123,22 +120,22 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "咦，门口……那是502吧？他不是从来不露面吗？还抱着只猫？",
-      "en": "Huh, at the door… isn't that the guy from 502? He never shows his face — and he's holding a cat?",
+      "text": "咦，门口……502怎么也来了？还抱着只猫？",
+      "en": "Huh, at the door... 502's here too? And holding a cat?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaotang",
-      "text": "（学着502的腔调）\"我们家猫啊，是专门来帮忙劝架的。\"哈哈哈哈。",
-      "en": "(imitating the guy from 502) \"My cat here came specially to help mediate.\" Hahaha.",
+      "text": "他说：\"我们家猫是专门来帮忙劝架的。\"哈哈哈。",
+      "en": "He says, \"Our cat came specially to help make peace.\" Hahaha.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
     {
       "speaker": "laochen",
-      "text": "你们看那猫，一进门就往王奶奶腿上蹭，满屋奔跑撒欢。我压低声音跟你们说啊——他这是在跟全楼做人情呢，明摆着给电梯投票拉好感。",
-      "en": "Look at that cat — the moment it walked in it rubbed against Grandma Wang's legs, running around the room all playful. Lower your voices — he's doing the whole building a favor, clearly banking goodwill for the elevator vote.",
+      "text": "你们看那猫，一进门就往王奶奶腿上蹭。这小伙子会做人情啊，502住五楼，最盼着装电梯。",
+      "en": "Look at that cat, rubbing against Granny Wang's legs the moment it's in. That young man knows how to win favor — he's on the fifth floor, he wants the elevator most.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -146,25 +143,11 @@
       ]
     },
     {
-      "speaker": "xiaotang",
-      "text": "我说他怎么天天收猫粮大箱子呢，合着早有准备。",
-      "en": "So THAT's why he gets huge cat food boxes every day — he'd planned it all along.",
-      "tone": "surprised",
-      "pauseAfterMs": 200
-    },
-    {
       "speaker": "liuayi",
-      "text": "王奶奶，老周特意把当年的照片做成了一本相册，您看看这张，咱俩站在讲台边上，您那时候笑得多好看。他这些年一直收着这些老照片，就是不敢来见您。",
-      "en": "Grandma Wang, Lao Zhou had the old photos made into an album. Look at this one — the two of us by the podium, you looked so lovely smiling. He's kept these old photos all these years, just never dared to face you.",
+      "text": "王奶奶，这是老孟当年在楼下拍的照片，您看，那时候您家窗台上还摆着花呢。他一直收着，就是不敢来见您。",
+      "en": "Granny Wang, this is a photo Lao Meng took downstairs back then — look, there were still flowers on your windowsill. He kept it all along, he just didn't dare come see you.",
       "tone": "confiding",
       "pauseAfterMs": 500
-    },
-    {
-      "speaker": "laochen",
-      "text": "我这儿还存着另一张呢，两边的都对上了——王奶奶，您瞅瞅，人对上了，账也该对上了吧。",
-      "en": "I've kept another photo too — the two match up now. Grandma Wang, look — the faces match, so the accounts should settle too.",
-      "tone": "thoughtful",
-      "pauseAfterMs": 600
     },
     {
       "speaker": "xiaotang",
@@ -230,13 +213,10 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "老陈你可别瞎猜，想得美……她签都签了，难不成还藏着条件？",
-      "en": "Lao Chen, don't over-read it. Dream on… she already signed, there can't be a hidden condition, right?",
+      "text": "她签都签了，难不成还藏着别的条件？",
+      "en": "She's already signed — could there still be some hidden condition?",
       "tone": "curious",
-      "pauseAfterMs": 300,
-      "targets": [
-        "expr:xiang-de-mei"
-      ]
+      "pauseAfterMs": 300
     },
     {
       "speaker": "laochen",
@@ -323,18 +303,6 @@
       "meaningZh": "故意给人好处或帮忙，换取对方的好感和人情",
       "usageNote": "Slightly knowing tone — implies the favor isn't entirely selfless. Common in neighbor and workplace talk.",
       "level": 5
-    },
-    {
-      "id": "expr:xiang-de-mei",
-      "term": "想得美",
-      "pinyin": "xiǎng de měi",
-      "meaningEn": "dream on; in your dreams; you wish",
-      "register": "slang",
-      "example": "让我替你值周末的班？想得美！",
-      "exampleEn": "You want me to cover your weekend shift? Dream on!",
-      "meaningZh": "你打错了主意，事情不会像你想的那样",
-      "usageNote": "Playful or dismissive put-down between friends. Can be teasing or mildly sarcastic; not rude among equals.",
-      "level": 5
     }
   ],
   "reviewTargets": [
@@ -359,28 +327,24 @@
   "createdAt": "2026-12-12T07:39:28.178Z",
   "focus": {
     "words": [
-      "因而",
-      "奔跑",
-      "识字"
+      "因而"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9382183908045977,
-    "challengeShare": 0.09913793103448276,
+    "knownCoverage": 0.9375,
+    "challengeShare": 0.09375,
     "coverageByLevel": {
-      "1": 0.625,
-      "2": 0.7787356321839081,
-      "3": 0.8247126436781609,
-      "4": 0.8778735632183908,
-      "5": 0.9137931034482759,
-      "6": 0.9382183908045977,
-      "7": 0.9813218390804598
+      "1": 0.6341911764705882,
+      "2": 0.78125,
+      "3": 0.8235294117647058,
+      "4": 0.8823529411764706,
+      "5": 0.9154411764705882,
+      "6": 0.9375,
+      "7": 0.9761029411764706
     },
     "aboveLevel": [
       "一大早",
-      "掺",
-      "老伴儿",
       "可不是",
       "愣",
       "不肯",
@@ -388,13 +352,9 @@
       "过意不去",
       "情",
       "一回事",
-      "从来不",
-      "露面",
-      "腔",
       "蹭",
+      "盼",
       "撒",
-      "好感",
-      "瞅",
       "管用",
       "哎呀",
       "疙瘩",
@@ -402,9 +362,9 @@
       "业",
       "主",
       "搅",
-      "栏",
-      "瞎"
+      "从来不",
+      "栏"
     ],
-    "gradedAt": "2026-12-12T07:39:28.188Z"
+    "gradedAt": "2026-12-12T08:36:32.548Z"
   }
 }

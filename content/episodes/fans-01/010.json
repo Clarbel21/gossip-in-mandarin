@@ -7,7 +7,7 @@
   "title": "领奖词里那句怪话",
   "teaser": "江屿领奖说了一句话，全网猜了一晚上，小鱼越听越耳熟。",
   "teaserEn": "Jiang Yu's acceptance speech has the whole internet guessing — and Xiao Yu swears she's heard that line before.",
-  "previously": "杰姐承认同框照片是公司安排的营销，磊哥追问他们到底要不要配合到底；甜甜连着三天没上线，突然宣布不再当站姐。",
+  "previously": "甜甜三天没进语音房，回来第一句话是：我决定不当站姐了。",
   "cast": [
     {
       "id": "tiantian",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "leige",
-      "text": "还是没人接。我换个号再拨打一次，说不定她手机静音了。",
-      "en": "Still no answer. Let me dial again with a different number — maybe her phone's on silent.",
+      "text": "甜甜呢？说好一起看颁奖礼，又不见人。",
+      "en": "Where's Tiantian? We agreed to watch the awards together and she's vanished again.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -48,8 +48,8 @@
     },
     {
       "speaker": "leige",
-      "text": "那正好，咱仨边看边聊。跟你们透个底，我们哥哥这个奖，早就是内定的。",
-      "en": "Perfect, we can watch and chat. Let me let you in on something — our guy's award was decided long ago.",
+      "text": "那正好，咱俩边看边聊。跟你透个底，江屿这个奖，早就是内定的。",
+      "en": "Perfect, let's watch and chat. Between us, Jiang Yu's award was decided long ago.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -86,8 +86,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "他说……'愿此后的星光无边，照耀每一个变换的季节。'完了，热搜要炸。",
-      "en": "He said... 'May the boundless starlight from now on shine on every changing season.' That's it, the hot search is going to explode.",
+      "text": "他说……\"谢谢那个站在最远处，替我记住每一个季节的人。\"完了，热搜要炸。",
+      "en": "He said... \"Thank you to the one who stands farthest away and remembers every season for me.\" That's it, the trending list is going to explode.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -114,14 +114,13 @@
     },
     {
       "speaker": "tiantian",
-      "text": "我们哥哥就是想翻篇，让照片那事儿讲和，见好就收，别再跟他较劲了！",
-      "en": "Our guy just wants to move past it, make peace over the photo thing, quit while they're ahead — stop going at each other!",
+      "text": "我们哥哥就是想把照片那事儿翻篇。大家见好就收，别再跟他较劲了！",
+      "en": "Our guy just wants to put the photo thing behind him. Everyone should quit while they're ahead and stop picking fights with him!",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
         "expr:jian-hao-jiu-shou",
         "expr:fan-pian",
-        "expr:jiang-he",
         "expr:jiao-jin"
       ]
     },
@@ -147,8 +146,8 @@
     },
     {
       "speaker": "leige",
-      "text": "行行行。可我跟你说，杰姐那边也没领情粉丝澄清的功劳，闹了半天，这波营销人家两头下注。",
-      "en": "Fine, fine. But let me tell you — Sister Jie's team never even credited the fans' clarification. Turns out, all along, they were hedging both ways with this whole PR campaign.",
+      "text": "可我跟你说，粉丝帮着澄清，杰姐那边一点不领情。闹了半天，人家两头下注。",
+      "en": "But let me tell you, the fans helped clear things up and Sister Jie didn't appreciate it one bit. After all that, they were hedging their bets.",
       "tone": "thoughtful",
       "pauseAfterMs": 600,
       "targets": [
@@ -165,10 +164,13 @@
     },
     {
       "speaker": "leige",
-      "text": "压下去是压下去了，功劳记谁头上就不好说了。冬天一到，粉丝暖手，到来年开春人家该翻脸还翻脸。",
-      "en": "It cooled down, sure — but who gets the credit is another matter. Come winter the fans keep them warm, but by spring they'll turn on them all the same.",
+      "text": "压是压下去了，功劳算谁的就不好说了。今天跟粉丝讲和，明天该翻脸照样翻脸。",
+      "en": "It died down, sure, but who gets the credit is another matter. Make peace with fans today, turn on them tomorrow.",
       "tone": "deadpan",
-      "pauseAfterMs": 400
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiang-he"
+      ]
     },
     {
       "speaker": "xiaoyu",
@@ -193,15 +195,15 @@
     },
     {
       "speaker": "tiantian",
-      "text": "我的签名？就是……'愿此后的星光无边，照耀每一个变换的季节'……怎么了？",
-      "en": "My signature? It's just... 'May the boundless starlight from now on shine on every changing season'... Why?",
+      "text": "我的签名？就是……\"站在最远处，替你记住每一个季节\"……怎么了？",
+      "en": "My signature? It's... \"Standing farthest away, remembering every season for you\"... why?",
       "tone": "surprised",
       "pauseAfterMs": 900
     },
     {
       "speaker": "xiaoyu",
-      "text": "一字不差。所以刚才那句文艺话，到底是公司的安排，还是有人特意念给你听的？",
-      "en": "Word for word. So that poetic line just now — was it the company's arrangement, or did someone say it specially for you?",
+      "text": "就差一个字。所以刚才那句话，是公司的安排，还是有人特意说给你听的？",
+      "en": "Just one word different. So was that line a company plan, or was someone saying it especially for you?",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -342,27 +344,20 @@
   },
   "createdAt": "2026-12-12T09:03:36.042Z",
   "focus": {
-    "words": [
-      "到来",
-      "此后",
-      "照耀",
-      "无边",
-      "变换",
-      "拨打"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9145496535796767,
-    "challengeShare": 0.1497695852534562,
+    "knownCoverage": 0.9313725490196079,
+    "challengeShare": 0.12469437652811736,
     "coverageByLevel": {
-      "1": 0.5496535796766744,
-      "2": 0.7020785219399538,
-      "3": 0.7736720554272517,
-      "4": 0.8175519630484989,
-      "5": 0.8683602771362586,
-      "6": 0.9145496535796767,
-      "7": 0.9630484988452656
+      "1": 0.5808823529411765,
+      "2": 0.7377450980392157,
+      "3": 0.8014705882352942,
+      "4": 0.8504901960784313,
+      "5": 0.8946078431372549,
+      "6": 0.9313725490196079,
+      "7": 0.9803921568627451
     },
     "aboveLevel": [
       "颁奖",
@@ -373,14 +368,14 @@
       "活儿",
       "粉丝",
       "澄清",
-      "功劳",
-      "销",
       "注",
+      "功劳",
       "好说",
       "不知",
       "别看",
+      "销",
       "表态"
     ],
-    "gradedAt": "2026-12-12T09:03:36.049Z"
+    "gradedAt": "2026-12-12T09:31:31.871Z"
   }
 }

@@ -7,7 +7,7 @@
   "title": "涨的是服务还是价钱",
   "teaser": "物业费一口气涨三成，说是提升服务，电梯却三天两头罢工——钱到底花哪儿了？",
   "teaserEn": "Property fees jump 30% overnight for \"improved service\" — but the elevator keeps breaking down. Where's the money going?",
-  "previously": "502原来是兽医研究生，收养了一窝小猫。可孙大爷突然在业主群@所有人，暗示刘阿姨跟物业早就串通好了。",
+  "previously": "502原来是兽医研究生，在家救流浪猫。可孙大爷在业主群@所有人：物业费下个月涨三成，刘老师应该早就知道吧？",
   "cast": [
     {
       "id": "laochen",
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "liuayi",
-      "text": "哎哟气死我了！孙大爷暗示我跟物业串通，我跟他根本不熟，这像话吗？",
-      "en": "Oh, I'm furious! Grandpa Sun implied I'm colluding with the property office? I barely know them. Is that acceptable?",
+      "text": "哎哟气死我了！孙大爷暗示我跟物业串通，我连涨价的事都是看群才知道的，这像话吗？",
+      "en": "Oh, I'm furious! Old Sun is hinting I colluded with the property office — I only found out about the price rise from the group chat. Is that right?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -80,8 +80,8 @@
     },
     {
       "speaker": "liuayi",
-      "text": "都是一个楼里住着的，有话当面说！我问他涨的钱花哪儿了，他满嘴服务品质、优化资源配置，三句话全在打太极。",
-      "en": "We all live in the same building — speak face to face! I asked where the money's going, and he gave me a mouthful of 'service quality' and 'optimized resources.' Three sentences, all dodging.",
+      "text": "赵经理！有话当面说！……你们听听，我问他涨的钱花哪儿了，他满嘴\"服务品质\"\"优化配置\"，三句话全在打太极。",
+      "en": "Manager Zhao! Say it to my face! ...Listen to this: I asked where the extra money goes, and it's all \"service quality,\" \"optimized allocation\" — dodging in every sentence.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -125,13 +125,10 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "合着大伙儿对他的解释不买账，锅倒是甩得挺利索。",
-      "en": "So nobody buys his explanation, but he sure passes that hot potato smoothly.",
+      "text": "合着他自己说不清，锅倒是甩得挺利索。",
+      "en": "So he can't explain it himself, but he's quick to pass the blame.",
       "tone": "teasing",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:bu-mai-zhang"
-      ]
+      "pauseAfterMs": 400
     },
     {
       "speaker": "laochen",
@@ -194,8 +191,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "真的假的？这……包裹总量得有十几件了吧？",
-      "en": "For real? That... must be over a dozen packages total, right?",
+      "text": "真的假的？这半个月，得有十几件了吧？",
+      "en": "For real? That must be over a dozen in two weeks?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -208,8 +205,8 @@
     },
     {
       "speaker": "liuayi",
-      "text": "他前两天还在群里说，小区流浪猫的防治是乱花钱！他自己呢？",
-      "en": "Just two days ago he said in the group that spending money on stray cat prevention and treatment was a waste! And what about him?",
+      "text": "他前两天还在群里说，给流浪猫搭窝是乱花钱！他自己呢？",
+      "en": "Just days ago he said in the group that building shelters for stray cats is a waste of money! And what about him?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -222,15 +219,15 @@
     },
     {
       "speaker": "laochen",
-      "text": "听说他还提过什么\"零件再生利用\"，旧零件翻新接着用，难怪三天两头坏。",
-      "en": "Word is he mentioned something about 'reusing parts' — refurbishing old parts and putting them back in. No wonder it keeps breaking down.",
+      "text": "听说他还提过，电梯零件能修就修，别换新的，难怪三天两头坏。",
+      "en": "I heard he also suggested elevator parts should be repaired rather than replaced — no wonder it breaks every few days.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaotang",
-      "text": "你们说，孙大爷到底是替大家盯着物业，还是跟物业之间有什么……算了，我就不该问。你觉得呢？",
-      "en": "Tell me — is Grandpa Sun actually watching the property office for us, or does he have some kind of... deal with them? Forget it, I shouldn't have asked. What do you think?",
+      "text": "孙大爷到底是替大家盯着物业，还是跟物业之间有什么……算了，我就不该问。",
+      "en": "Is Old Sun watching the property office for everyone, or is there something between him and them... never mind, I shouldn't have asked.",
       "tone": "invite",
       "pauseAfterMs": 800
     }
@@ -331,25 +328,22 @@
   "createdAt": "2026-12-12T07:26:51.281Z",
   "focus": {
     "words": [
-      "防治",
-      "总量",
-      "再生",
       "康复",
       "测定"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9278131634819533,
-    "challengeShare": 0.11889596602972399,
+    "knownCoverage": 0.9291845493562232,
+    "challengeShare": 0.11802575107296137,
     "coverageByLevel": {
-      "1": 0.5902335456475584,
-      "2": 0.7282377919320594,
-      "3": 0.7707006369426752,
-      "4": 0.8535031847133758,
-      "5": 0.9002123142250531,
-      "6": 0.9278131634819533,
-      "7": 0.9787685774946921
+      "1": 0.592274678111588,
+      "2": 0.7339055793991416,
+      "3": 0.778969957081545,
+      "4": 0.8562231759656652,
+      "5": 0.9012875536480687,
+      "6": 0.9291845493562232,
+      "7": 0.9785407725321889
     },
     "aboveLevel": [
       "不起眼",
@@ -364,7 +358,6 @@
       "利索",
       "一回事",
       "栏",
-      "小区",
       "流浪",
       "窝",
       "争气",
@@ -372,6 +365,6 @@
       "难怪",
       "盯"
     ],
-    "gradedAt": "2026-12-12T07:26:51.288Z"
+    "gradedAt": "2026-12-12T08:34:51.162Z"
   }
 }

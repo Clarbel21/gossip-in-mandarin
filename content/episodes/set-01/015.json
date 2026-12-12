@@ -7,7 +7,7 @@
   "title": "杀青夜，老赵要走",
   "teaser": "第二部杀青，大排档庆功，老赵喝到一半突然说：这是他最后一个剧组。",
   "teaserEn": "Season wrap party at a street-food stall — halfway through, Lao Zhao suddenly announces this is the last crew he'll ever work on.",
-  "previously": "上一集：白露被顶上热搜第一，钱总突然回组；小七发现替身小姑娘的监护人一栏写着陆铭，陆铭还转发微博力挺白露。",
+  "previously": "白露的微博上了热搜，投资方要撤资。陆铭在微博转发了白露，只写了两个字：\"我挺。\"",
   "cast": [
     {
       "id": "xiaoqi",
@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "dafei",
-      "text": "来来来，举杯！第二部杀青，一整条没挨胖哥一句骂，我这手都激动了。",
-      "en": "Come on, raise your glasses! Season two is wrapped and Pango didn't yell at us once — my hands are shaking.",
+      "text": "来来来，举杯！第二部杀青，一个人都没跑，钱也没断，我这手都激动了。",
+      "en": "Come on, raise your glasses! The second show's wrapped. Nobody ran off, the money didn't dry up. My hands are shaking.",
       "tone": "excited",
       "pauseAfterMs": 200
     },
     {
       "speaker": "xiaoqi",
-      "text": "不会吧，他还给全桌加了菜？我本子上记着呢，他上一次笑是三个月前。",
-      "en": "No way, he even ordered extra dishes for the whole table? It's in my notebook — his last smile was three months ago.",
+      "text": "白露还给全桌加了菜？我本子上记着呢，她上一次笑是三个月前。",
+      "en": "Bai Lu ordered extra dishes for the table? It's in my notebook: the last time she smiled was three months ago.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -72,13 +72,12 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "第一，陆铭转发微博力挺她；第二，饭桌上一直替她帮腔。说穿了，俩人早讲和了。",
-      "en": "One, Lu Ming reposted the Weibo backing her. Two, he kept chiming in for her at dinner. Bluntly put, the two of them made peace ages ago.",
+      "text": "第一，陆铭转发微博力挺她；第二，周野今天也来了，还给她敬了杯酒。说穿了，大家早讲和了。",
+      "en": "First, Lu Ming backed her on Weibo; second, Zhou Ye came today and toasted her. Bottom line, everyone's made peace.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
-        "expr:shuo-chuan-le",
-        "expr:bang-qiang"
+        "expr:shuo-chuan-le"
       ]
     },
     {
@@ -172,8 +171,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "那后来呢？您是不是知道点什么，才走这么急？",
-      "en": "And then what? Do you know something, is that why you're leaving so suddenly?",
+      "text": "您是不是遇到什么事了，才走得这么急？",
+      "en": "Did something happen to you? Why leave in such a hurry?",
       "tone": "curious",
       "pauseAfterMs": 500
     },
@@ -193,8 +192,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "等等，赵老师——他走了？就这么走了？",
-      "en": "Wait, Zhao-laoshi— he's gone? He just left like that?",
+      "text": "等等，赵老师……他就这么走了？",
+      "en": "Wait, Mr Zhao... he just left like that?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -334,13 +333,13 @@
     "knownCoverage": 0.9171597633136095,
     "challengeShare": 0.11242603550295859,
     "coverageByLevel": {
-      "1": 0.665680473372781,
-      "2": 0.7840236686390533,
-      "3": 0.8313609467455622,
-      "4": 0.8727810650887574,
+      "1": 0.6686390532544378,
+      "2": 0.7869822485207101,
+      "3": 0.8372781065088757,
+      "4": 0.8757396449704142,
       "5": 0.8994082840236687,
       "6": 0.9171597633136095,
-      "7": 0.9792899408284024
+      "7": 0.9822485207100592
     },
     "aboveLevel": [
       "荒",
@@ -351,6 +350,7 @@
       "裂缝",
       "愣",
       "涂",
+      "敬",
       "剧组",
       "铺路",
       "当真",
@@ -361,6 +361,6 @@
       "玩意儿",
       "粉"
     ],
-    "gradedAt": "2026-12-12T09:17:22.948Z"
+    "gradedAt": "2026-12-12T09:35:37.668Z"
   }
 }

@@ -7,7 +7,7 @@
   "title": "寿宴上全摊牌了",
   "teaser": "婚礼和八十大寿合成一场办，二舅赔不是、姥姥定调子，结果最后一杯酒砸到了佳佳头上。",
   "teaserEn": "The wedding merges into Grandma's 80th birthday banquet: Second Uncle apologizes, Grandma calls the shots—and the final toast lands on Jiajia.",
-  "previously": "三姨查出新娘小敏是二舅公司的会计，婚事是二舅介绍的。散会后志强还私信佳佳借五万，二舅则在饭桌风波后突然退了群。",
+  "previously": "年夜饭三家吵翻了天。姥姥一锤定音：谁家都不去，她订了饭店——就在二舅公司楼下。",
   "cast": [
     {
       "id": "jiajia",
@@ -31,22 +31,22 @@
   "lines": [
     {
       "speaker": "haohao",
-      "text": "姐，我跟你说个事，我妈在隔壁，我小声点。",
-      "en": "Sis, gotta tell you something—Mom's in the next room, I'll keep it down.",
+      "text": "姐，你到家了吗？今天这一场，我到现在还缓不过来。",
+      "en": "Sis, are you home yet? I still haven't recovered from today.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "jiajia",
-      "text": "又怎么了，你这语气我听着就不像好事。",
-      "en": "What now? That tone already tells me it's not good news.",
+      "text": "我也是。婚礼跟寿宴合成一场办，我活这么大头一回见。",
+      "en": "Me neither. A wedding and a birthday banquet combined — first time in my life I've seen that.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
     {
       "speaker": "haohao",
-      "text": "酒店包间叫梅花厅，婚礼跟姥姥的寿宴合成一场办了，两边宾客全混着坐。",
-      "en": "The private room at the hotel is called Plum Blossom Hall—the wedding and Grandma's birthday banquet got merged into one, guests from both sides all mixed together.",
+      "text": "包间叫梅花厅，两边宾客全混着坐，我当迎宾当得腿都软了。",
+      "en": "The room was called the Plum Blossom Hall, both sides' guests all mixed together, and I was on greeting duty till my legs gave out.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -61,16 +61,9 @@
       ]
     },
     {
-      "speaker": "haohao",
-      "text": "你这不是还要当伴娘吗？我是躲不掉了，被抓去当迎宾。",
-      "en": "Aren't you supposed to be a bridesmaid? I can't escape—I got drafted as an usher.",
-      "tone": "annoyed",
-      "pauseAfterMs": 200
-    },
-    {
       "speaker": "jiajia",
-      "text": "我跟你说，二舅退群就是放风给全家人看的，现在拿大寿当台阶跟全家讲和。",
-      "en": "Let me tell you, Second Uncle quitting the group was a show for the whole family—now he's using the birthday as a step to make peace with everyone.",
+      "text": "你注意到没有？二舅今天肯来，就是想拿大寿当台阶，跟全家讲和。",
+      "en": "Did you notice? Second Uncle came today to use the birthday as a way to make peace with the family.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -79,8 +72,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "你的意思是，一场饭把婚事那摊子事连同投资项目一起翻篇？",
-      "en": "You mean one dinner clears the slate on both the wedding drama and the investment project?",
+      "text": "你的意思是，他想一顿饭就把投资那摊事翻篇？",
+      "en": "You mean he wants one meal to turn the page on the whole investment mess?",
       "tone": "curious",
       "pauseAfterMs": 300,
       "targets": [
@@ -89,39 +82,36 @@
     },
     {
       "speaker": "jiajia",
-      "text": "对，翻篇。他那个项目吹得跟军舰下水一样气派，现在提都不敢提了。",
-      "en": "Exactly, cleared. He used to boast about that project like a warship being launched—now he doesn't even dare bring it up.",
+      "text": "对。他那个项目当初吹得天花乱坠，今天提都不敢提。",
+      "en": "Right. He talked that project up to the skies, and today he didn't dare mention it.",
       "tone": "deadpan",
-      "pauseAfterMs": 300,
-      "targets": [
-        "expr:fan-pian"
-      ]
+      "pauseAfterMs": 300
     },
     {
       "speaker": "sanyi",
-      "text": "佳佳呀，我跟你们讲，昨天寿宴你俩可都来了，你姥姥八十了，这日子过一次少一次。",
-      "en": "Jiajia, listen, you both did come to the banquet yesterday. Your grandma's turning eighty—each of these days comes once and never again.",
+      "text": "佳佳呀，我跟你们讲，你姥姥八十了，今天这种日子过一次少一次，谁也不许再吵。",
+      "en": "Jiajia, listen — your grandma's eighty; days like this are precious, nobody's allowed to fight anymore.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
     {
       "speaker": "jiajia",
-      "text": "三姨，这话您上周发语音已经说了三遍了。",
-      "en": "Auntie, you've already sent that in a voice message three times last week.",
+      "text": "三姨，这话您今天已经说了三遍了。",
+      "en": "Third Aunt, you've said that three times today already.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
     {
       "speaker": "haohao",
-      "text": "服了，三姨的语音一条两分钟，我考公都没刷过这么长的材料。",
-      "en": "Unbelievable. Auntie's voice messages run two minutes each—I've never studied material that long even for the civil service exam.",
+      "text": "服了，我妈今天说的话，比我考公刷的题还多。",
+      "en": "Unbelievable — my mom said more today than all the practice questions I did for the exam.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "jiajia",
-      "text": "酒桌上二舅第一个举杯，当着姥姥的面给大舅妈赔不是，说之前全是误会。",
-      "en": "At the table Second Uncle raised his glass first and apologized to Aunt-in-law in front of Grandma, saying it was all a misunderstanding.",
+      "text": "酒桌上二舅第一个举杯，当着姥姥的面给小敏赔不是，说钱下个月一定还上。",
+      "en": "At the table Second Uncle raised his glass first and apologized to Xiaomin in front of Grandma, promising to pay back the money next month.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -154,8 +144,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "真的假的？他这是想让自己亲儿子背锅？怪不得父子俩较上劲了。",
-      "en": "No way—he tried to make his own son take the fall? No wonder father and son locked horns.",
+      "text": "真的假的？让自己侄子背锅？怪不得志强一直不搭理他。",
+      "en": "For real? Making his own nephew take the blame? No wonder Zhiqiang won't talk to him.",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -222,29 +212,22 @@
     },
     {
       "speaker": "jiajia",
-      "text": "借酒开口？他要是真觉得那钱该借，早就大大方方说了，亏他还是搞消防器材生意的，躲人倒挺专业。",
-      "en": "Bringing it up over drinks? If he really thought I should lend it, he'd say so openly. He's supposedly in fire-safety equipment—yet he's a pro at hiding.",
+      "text": "借酒开口？他要是真觉得这钱该借，早就大大方方说了。",
+      "en": "Use the drink to ask? If he really thought the loan was fair, he'd have said so openly long ago.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
-      "speaker": "sanyi",
-      "text": "哎，你们说两岸宾客都混坐了，怎么佳佳跟志强那桌隔得比海峡还宽？",
-      "en": "Say, with guests from both sides all mixed together, how come Jiajia's table and Zhiqiang's were farther apart than the two shores of a strait?",
-      "tone": "teasing",
-      "pauseAfterMs": 400
-    },
-    {
       "speaker": "jiajia",
-      "text": "三姨，您就别打趣我了。最后姥姥满面红光举杯，全场一下就静了。",
-      "en": "Auntie, stop teasing me. At the end Grandma stood glowing and raised her glass, and the whole room went silent.",
+      "text": "最后姥姥满面红光地举杯，全场一下就静了。",
+      "en": "At the end Grandma, beaming, raised her glass, and the whole room went silent.",
       "tone": "setup",
       "pauseAfterMs": 500
     },
     {
       "speaker": "sanyi",
-      "text": "可不是嘛，人家姥姥笑眯眯看着佳佳就说：姥姥明年过八十一，是不是也该喝上外孙女的喜酒了？",
-      "en": "And then Grandma looked at Jiajia all smiles and said: when I turn eighty-one next year, shouldn't I also get to drink at my granddaughter's wedding?",
+      "text": "可不是嘛，姥姥笑眯眯地看着佳佳说：\"明年，是不是该喝外孙女的喜酒了？\"",
+      "en": "Exactly — Grandma smiled at Jiajia and said, \"Next year, isn't it time we drank to my granddaughter's wedding?\"",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -264,8 +247,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "笑吧笑吧，你们说，姥姥这是随口一句，还是真要开始给我安排相亲了？",
-      "en": "Laugh all you want. So tell me—was that just an offhand remark from Grandma, or is she seriously about to set me up on blind dates?",
+      "text": "笑吧笑吧。我就怕姥姥这不是随口一说。",
+      "en": "Go ahead, laugh. I'm just afraid Grandma wasn't joking.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -378,34 +361,28 @@
   "createdAt": "2026-12-12T07:19:04.366Z",
   "focus": {
     "words": [
-      "消防",
-      "两岸",
-      "梅花",
-      "军舰"
+      "梅花"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9065255731922398,
-    "challengeShare": 0.11992945326278659,
+    "knownCoverage": 0.9164926931106472,
+    "challengeShare": 0.11064718162839249,
     "coverageByLevel": {
-      "1": 0.582010582010582,
-      "2": 0.7389770723104057,
-      "3": 0.8059964726631393,
-      "4": 0.8589065255731922,
-      "5": 0.8871252204585538,
-      "6": 0.9065255731922398,
-      "7": 0.9611992945326279
+      "1": 0.5908141962421712,
+      "2": 0.7599164926931107,
+      "3": 0.8308977035490606,
+      "4": 0.872651356993737,
+      "5": 0.8935281837160751,
+      "6": 0.9164926931106472,
+      "7": 0.9686847599164927
     },
     "aboveLevel": [
-      "语气",
-      "喜事",
-      "伴",
-      "娘",
+      "缓",
       "迎",
+      "喜事",
       "摊",
-      "连同",
-      "气派",
+      "坠",
       "当着",
       "一家人",
       "僵",
@@ -417,14 +394,11 @@
       "逗",
       "全程",
       "开口",
-      "器材",
-      "哎",
-      "海峡",
       "眯",
       "喜酒",
       "催",
       "憋"
     ],
-    "gradedAt": "2026-12-12T07:19:04.375Z"
+    "gradedAt": "2026-12-12T08:34:01.489Z"
   }
 }

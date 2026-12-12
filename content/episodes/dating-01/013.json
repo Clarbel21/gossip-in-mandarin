@@ -7,7 +7,7 @@
   "title": "Coco要去外地了",
   "teaser": "Coco收到外地的工作邀请，没见过面的网恋对象，阿诚该不该跟着走？",
   "teaserEn": "Coco gets a job offer in another city — should A-cheng follow a girlfriend he's never even video-called?",
-  "previously": "上集苏苏当场拆穿王先生的\"海归\"人设，礼貌拒绝了他；Coco答应来火锅店见面，还捎话说老周想见小雅。",
+  "previously": "王先生带着合同来投资，小雅一看：这份合同一半是抄她们律所的模板。",
   "cast": [
     {
       "id": "susu",
@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "acheng",
-      "text": "各位各位，我来了我来了，烫烫烫——先给我下筷子，出大事了。",
-      "en": "Guys, I'm here, I'm here — hot, hot! Give me chopsticks first. Something big happened.",
+      "text": "各位，我来晚了。先给我双筷子，出大事了。",
+      "en": "Sorry I'm late, everyone. Give me some chopsticks first, something big happened.",
       "tone": "hook",
       "pauseAfterMs": 400
     },
     {
       "speaker": "susu",
-      "text": "慢点吃，谁啊，锅底都熬好了才到？出什么大事，你脸色跟涮过一样。",
-      "en": "Slow down. The broth's been ready forever — what's so urgent? You look like you've been boiled.",
+      "text": "慢点，没人跟你抢。出什么大事了，你怎么这么憔悴？",
+      "en": "Slow down, nobody's fighting you for it. What happened? You look worn out.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -62,29 +62,22 @@
     },
     {
       "speaker": "susu",
-      "text": "等等，这算什么大事？异地而已。你们帮我分析分析……好，我先查个数据。",
-      "en": "Wait, how is that a disaster? It's just long-distance. Let me analyze this for you... okay, pulling up data first.",
+      "text": "等等，这算什么大事？异地而已。等我查个数据。",
+      "en": "Wait, how is that a big deal? It's just long distance. Let me look up some data.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
     {
-      "speaker": "susu",
-      "text": "异地恋成功率，见过面次数小于三次的，基本等于零。啊哈哈不行，我自己先笑了。",
-      "en": "Long-distance success rate: if you've met fewer than three times, it's basically zero. Haha, sorry, I'm laughing at myself.",
-      "tone": "teasing",
-      "pauseAfterMs": 400
-    },
-    {
       "speaker": "xiaoya",
-      "text": "苏苏这表格信不得，数据是死的，人是活的。",
-      "en": "Don't trust Susu's spreadsheets. Data's dead, people are alive.",
+      "text": "数据是死的，人是活的。阿诚，你自己怎么想？",
+      "en": "Data is fixed, people aren't. Acheng, what do you think yourself?",
       "tone": "thoughtful",
       "pauseAfterMs": 200
     },
     {
       "speaker": "susu",
-      "text": "行行行，我不分析了。但说真的，我也有点犯嘀咕——她为什么这时候提上海？",
-      "en": "Fine, fine, I'll stop. But honestly I'm a little suspicious too — why bring up Shanghai now?",
+      "text": "行，我不分析了。但说真的，我也有点犯嘀咕：她为什么偏偏这时候提上海？",
+      "en": "Fine, no analysis. But honestly, I'm a bit suspicious too: why bring up Shanghai right now of all times?",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -93,22 +86,22 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "我就问一句：工作机会，证据呢？Offer邮件、公司名字，你看过吗？",
-      "en": "Just one question: the job offer — where's the evidence? Have you seen the email or the company name?",
+      "text": "我就问一句：她是先拿到的offer，还是先想好要走的？",
+      "en": "Just one question: did she get the offer first, or decide to leave first?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "acheng",
-      "text": "她说涉及公司机密，截图不让发。你们怎么这样，一上来就审她。",
-      "en": "She said it's company confidential, couldn't send screenshots. Why are you guys like this, interrogating her right away?",
+      "text": "她说面试是求婚之前就去的，一直没好意思跟我说。你们怎么这样，一上来就审她。",
+      "en": "She says she went to the interview before I proposed and was too embarrassed to tell me. How can you be like this, interrogating her right away.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
     {
       "speaker": "xiaoya",
-      "text": "机密。连视频都没开过，现在工作还保密。这摆明了不对劲。",
-      "en": "Confidential. You've never even video-called, and now her job is a secret. That's clearly off.",
+      "text": "求婚之前在面试，求婚以后一周不回消息。这摆明了她早就在犹豫。",
+      "en": "Interviewing before the proposal, a week of silence after it. She's clearly been hesitating all along.",
       "tone": "deadpan",
       "pauseAfterMs": 500,
       "targets": [
@@ -117,18 +110,15 @@
     },
     {
       "speaker": "acheng",
-      "text": "小雅！你又来了。行，我把你的话还给你——别把我说的当耳边风，她真不是那种人。",
-      "en": "Xiaoya! There you go again. Fine, here's your line back — don't brush off what I'm saying. She's really not that kind of person.",
+      "text": "小雅！你又来了。她真不是那种人。",
+      "en": "Xiaoya! There you go again. She's really not that kind of person.",
       "tone": "annoyed",
-      "pauseAfterMs": 300,
-      "targets": [
-        "expr:er-bian-feng"
-      ]
+      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoya",
-      "text": "我没说她骗你。我只是在核对时间线，时间线对不上的案子，我见多了。",
-      "en": "I didn't say she's scamming you. I'm just checking the timeline — I've seen plenty of cases where it doesn't add up.",
+      "text": "我没说她骗你。我只是觉得时间线有点蹊跷，这种案子我见多了。",
+      "en": "I'm not saying she's lying. I just find the timeline a bit fishy; I've seen plenty of cases like this.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -141,15 +131,15 @@
     },
     {
       "speaker": "susu",
-      "text": "不会吧？她还说……这算是半个求婚吗？我跟你们说我起鸡皮疙瘩了。",
-      "en": "No way? And she said... is that a half-proposal? I'm getting goosebumps, seriously.",
+      "text": "不会吧？跟她一起去……这算是对求婚的回答吗？我起鸡皮疙瘩了。",
+      "en": "No way! Go with her... does that count as an answer to the proposal? I've got goosebumps.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "acheng",
-      "text": "她还主动提视频，说下周末就开。我跟你们说，这次真的不一样。",
-      "en": "She even offered to video-call next weekend. I'm telling you, this time it's really different.",
+      "text": "她说不急，让我想清楚再告诉她。我跟你们说，这次真的不一样。",
+      "en": "She says there's no rush, tell her when I've thought it through. I'm telling you, this time really is different.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -165,29 +155,29 @@
     },
     {
       "speaker": "acheng",
-      "text": "我也犹豫。深圳这边学员、工作，全是我一步步攒的。走了就等于清零重新开卡。",
-      "en": "I'm torn too. My clients, my work here — I built it all step by step. Leaving means hitting reset.",
+      "text": "我也纠结。深圳这边的学员、工作，还有咱们刚盘下的火锅店，全是一步步攒的。走了就等于从头再来。",
+      "en": "I am torn too. My clients and job here in Shenzhen, plus the hotpot shop we just took over, I built it all step by step. Leaving means starting from scratch.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoya",
-      "text": "那你现在像盲人开车，油门刹车都不知道在哪儿。方向盘先找到再说。",
-      "en": "Right now you're driving blind — you don't even know where the gas or brake is. Find the steering wheel first.",
+      "text": "你现在就是迷茫，像开车不看导航，油门踩了，往哪儿开都不知道。",
+      "en": "You're just lost right now, like driving without navigation: foot on the gas, no idea where you're going.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
       "speaker": "susu",
-      "text": "补充一条：真到上海，人生地不熟，她是你唯一的支点。这个风险，评分我不敢打。",
-      "en": "One more thing: in Shanghai you'd know no one, and she'd be your only anchor. I wouldn't dare score that risk.",
+      "text": "补充一条：真到了上海，人生地不熟，她就是你唯一的依靠。这个风险，我不敢打分。",
+      "en": "One more thing: in Shanghai you won't know anyone; she'll be all you have to lean on. I don't dare score that risk.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoya",
-      "text": "所以我把话挑明：这次视频就是验证。能拖一年，就能拖三年，长痛不如短痛。",
-      "en": "So let me be blunt: next weekend's video call is the test. If it can be delayed a year, it can be delayed three. Better a short sharp pain.",
+      "text": "所以我把话挑明：想去就痛快去，不想去就早点说。长痛不如短痛，别让她等。",
+      "en": "So let me be blunt: if you want to go, go; if not, say so soon. Better a short pain than a long one. Don't keep her waiting.",
       "tone": "twist",
       "pauseAfterMs": 500,
       "targets": [
@@ -196,15 +186,15 @@
     },
     {
       "speaker": "acheng",
-      "text": "视频完要是不对劲呢？",
-      "en": "And if the video call goes wrong?",
+      "text": "那要是我去了，过得不好，岂不是很尴尬？",
+      "en": "And if I go and it doesn't work out, wouldn't that be awkward?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoya",
-      "text": "那就散，别追去上海。去不去，你自己看着办。我只是不想看你再错一次。",
-      "en": "Then it ends, and you don't chase her to Shanghai. Whether you go is yours to decide. I just don't want to watch you make the same mistake again.",
+      "text": "那就回来，火锅店给你留着位置，别有顾虑。去不去，你自己看着办。",
+      "en": "Then come back; your seat at the shop is saved, so don't worry about that. Go or not, it's your call.",
       "tone": "thoughtful",
       "pauseAfterMs": 600,
       "targets": [
@@ -213,8 +203,8 @@
     },
     {
       "speaker": "susu",
-      "text": "综合评分来了：直接跟去上海，二分；先视频再说，七分。啊，怎么越算我越乱。",
-      "en": "Final score: following her to Shanghai right away, two points; video call first, seven. Ugh, the more I calculate the messier it gets.",
+      "text": "综合评分来了：跟去上海，六分；留在深圳，也是六分。啊，怎么越算越乱。",
+      "en": "Overall scores: follow her to Shanghai, six; stay in Shenzhen, also six. Ugh, the more I calculate, the more confused I get.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -227,15 +217,15 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "打住。锅都开了，菜都摆那儿没人动筷子。你先问问自己：到底想怎么办。",
-      "en": "Stop. The pot's boiling and the food's just sitting there untouched. Ask yourself first: what do you actually want to do?",
+      "text": "打住。锅都开了，菜没人动。你先问问自己：到底想怎么办。",
+      "en": "Stop. The pot's boiling and nobody's eating. First ask yourself what you actually want.",
       "tone": "thoughtful",
       "pauseAfterMs": 800
     },
     {
       "speaker": "susu",
-      "text": "散会前投票——换你，会为一个没开过视频的人离开自己熟悉的城市吗？",
-      "en": "Vote before we wrap up — would you leave a city you know for someone you've never video-called?",
+      "text": "行了，先吃。毛肚再不捞就老了。",
+      "en": "Okay, let's eat first. The tripe will be overcooked if nobody fishes it out.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -316,7 +306,7 @@
   ],
   "reviewTargets": [],
   "mission": {
-    "question": "你觉得阿诚该不该为了一个从来没视频过的Coco离开深圳？换了是你，你走不走？",
+    "question": "Coco要去上海工作，问阿诚要不要一起去。你觉得他该走还是留？换了你，会为一个人离开熟悉的城市吗？",
     "questionEn": "Do you think A-cheng should leave Shenzhen for Coco, someone he's never even video-called? Would you go?",
     "mustUse": [
       "expr:chang-tong-bu-ru-duan-tong",
@@ -332,44 +322,37 @@
   },
   "createdAt": "2026-12-12T08:32:03.944Z",
   "focus": {
-    "words": [
-      "小于",
-      "盲人"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.945054945054945,
-    "challengeShare": 0.08608058608058608,
+    "knownCoverage": 0.9334677419354839,
+    "challengeShare": 0.08064516129032258,
     "coverageByLevel": {
-      "1": 0.6410256410256411,
-      "2": 0.7783882783882784,
-      "3": 0.8553113553113553,
-      "4": 0.8772893772893773,
-      "5": 0.9157509157509157,
-      "6": 0.945054945054945,
-      "7": 0.9835164835164835
+      "1": 0.6713709677419355,
+      "2": 0.8044354838709677,
+      "3": 0.8669354838709677,
+      "4": 0.8991935483870968,
+      "5": 0.9213709677419355,
+      "6": 0.9334677419354839,
+      "7": 0.9717741935483871
     },
     "aboveLevel": [
-      "烫",
-      "熬",
-      "涮",
       "而已",
-      "率",
       "说真的",
-      "机密",
-      "截",
-      "审",
-      "核对",
+      "偏偏",
       "求婚",
+      "审",
       "疙瘩",
+      "火锅",
       "攒",
-      "刹车",
+      "从头",
+      "导航",
       "不知",
-      "方向盘",
-      "验证",
-      "火锅"
+      "尴尬",
+      "顾虑",
+      "捞"
     ],
-    "gradedAt": "2026-12-12T08:32:03.952Z"
+    "gradedAt": "2026-12-12T09:02:23.745Z"
   }
 }

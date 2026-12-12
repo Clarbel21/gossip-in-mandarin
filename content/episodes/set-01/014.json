@@ -4,10 +4,10 @@
   "seriesId": "set-01",
   "episode": 14,
   "level": 6,
-  "title": "热搜第一，钱总跑了",
+  "title": "微博炸了",
   "teaser": "白露一夜上了热搜第一，投资方要撤资，陆铭却突然发微博：我挺。",
   "teaserEn": "Bailu trends at #1 overnight, the investor threatens to pull out, and then Lu Ming posts two words: 'I've got her back.'",
-  "previously": "上一集：钱总突然回组，大家猜白露是金主；小七翻出场记本，发现当年摔伤退组的替身小姑娘，监护人一栏写的是陆铭。",
+  "previously": "白露发了一条微博，第一句是：当年那场打戏，不是我拍的。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -38,29 +38,29 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "不会吧，因为什么？我昨晚收工就睡了，一觉醒来天塌了？",
-      "en": "No way, because of what? I went straight to sleep after wrap — did the sky fall while I was out?",
+      "text": "热搜第一？就因为昨晚那条微博？",
+      "en": "Number one trending? Because of last night's post?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dafei",
-      "text": "当年替身摔伤那事，旧料全被翻出来了，配图配文，齐得跟宣传稿似的。",
-      "en": "That old stunt double injury got dug up — full photos and write-ups, polished like a press release.",
+      "text": "对，上部戏替身那事全被翻出来了，海报、视频、截图，一样不少。",
+      "en": "Yes, the whole stunt double thing from the last show got dug up: posters, videos, screenshots, all of it.",
       "tone": "hook",
       "pauseAfterMs": 500
     },
     {
       "speaker": "xiaoqi",
-      "text": "第一，时间挑在开机前，掐得刚刚好；第二，这措辞太整齐，不像路人随手爆的。",
-      "en": "First, the timing is right before we start shooting — calculated. Second, the wording is too polished for some random netizen.",
+      "text": "第一，她自己先说出来，总比被人扒出来强；第二，网友骂归骂，夸她敢说的也不少。",
+      "en": "First, saying it herself beats being exposed; second, people are cursing her, but plenty are praising her for speaking up.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dafei",
-      "text": "你的意思是有人故意往外透风？我看评论区倒是看热闹不嫌事大，一个个的。",
-      "en": "So you think someone deliberately leaked it? And the comment section is just loving the drama, every one of them.",
+      "text": "可旧视频是谁往外透风的？才一晚上全翻出来了。评论区那帮人，看热闹不嫌事大。",
+      "en": "But who leaked the old videos? It all came out in one night. The people in the comments just love a spectacle.",
       "tone": "curious",
       "pauseAfterMs": 300,
       "targets": [
@@ -70,15 +70,15 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "那到底是谁放的料？剧组内部的人，还是外面?",
-      "en": "But who leaked it? Someone inside the production, or outside?",
+      "text": "旧视频？那肯定是剧组内部的人存的。",
+      "en": "Old videos? Someone on the crew must have saved them.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dafei",
-      "text": "别急——我的天，胖哥在群里发飙了。",
-      "en": "Hold on— oh my god, Pang just exploded in the group chat.",
+      "text": "别急，我的天，制片在群里发消息了。",
+      "en": "Hold on, oh my god, the producer posted in the group.",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
@@ -133,45 +133,49 @@
     },
     {
       "speaker": "laozhao",
-      "text": "话说回来，白露这是在翻陆家的旧账，还是替谁出头，还没人知道。",
-      "en": "Then again — is Bailu digging up old Lu family scores, or standing up for someone? Nobody knows yet.",
+      "text": "话说回来，白露自己把事说出来，这一关只要熬过去，往后就没人能拿这事要挟她了。",
+      "en": "Then again, Bai Lu said it herself. If she gets through this, nobody can ever use it against her.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
+        "expr:ao-guo-qu",
         "expr:hua-shuo-hui-lai"
       ]
     },
     {
       "speaker": "dafei",
-      "text": "我跟你说，脸不会骗人。上次白露跟陆铭对戏，眼神里那点东西，可不全是为了剧情。有没有人帮腔，我看不出。",
-      "en": "I'm telling you, faces don't lie. When Bailu and Lu Ming had that scene together, there was something in her eyes that wasn't just acting. Whether anyone's backing her up, I can't tell.",
+      "text": "我跟你说，周野今天一句话没说，一直在刷手机。他妹妹当年吃哑巴亏，总算有人替她说了。",
+      "en": "I am telling you, Zhou Ye said nothing today, just scrolled his phone. His sister had to swallow it back then; finally someone spoke up.",
       "tone": "teasing",
       "pauseAfterMs": 400,
+      "targets": [
+        "expr:chi-ya-ba-kui"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那周野还要不要换导演？他要是再闹，这戏真就扛不住了。",
+      "en": "So does Zhou Ye still want a new director? If he keeps this up, the show really won't survive.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "有人在群里帮腔，说周野不该趁火打劫。我看他自己也不好意思了。",
+      "en": "Someone in the group chimed in that Zhou Ye shouldn't kick her while she's down. I think he's embarrassed himself.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
       "targets": [
         "expr:bang-qiang"
       ]
     },
     {
       "speaker": "xiaoqi",
-      "text": "难道当年陆家想让这事烂在肚子里，她就不肯吃哑巴亏？",
-      "en": "Could it be the Lu family wanted it buried forever, and she just refused to swallow the loss in silence?",
-      "tone": "curious",
-      "pauseAfterMs": 300,
-      "targets": [
-        "expr:chi-ya-ba-kui"
-      ]
-    },
-    {
-      "speaker": "dafei",
-      "text": "有戏。这么一说，她要是真憋了这么多年，现在爆出来也算撕开个口子。",
-      "en": "Interesting. Now that you put it that way — if she's kept it in all these years, coming out now does crack the door open.",
-      "tone": "excited",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "xiaoqi",
-      "text": "我本子上记着呢，替身小姑娘的名字我抄下来了，就等哪天对上。",
-      "en": "It's in my notebook — I copied down that stunt girl's name, just waiting for the day it matches something.",
+      "text": "我本子上记着呢，替身小姑娘今天给我发消息了，就三个字：谢谢她。",
+      "en": "It's in my notebook: the stunt girl messaged me today, just three words: thank her for me.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -201,15 +205,15 @@
     },
     {
       "speaker": "dafei",
-      "text": "十年了，头一回为当年那事开口……这是替她挡，还是要把水搅得更浑？",
-      "en": "Ten years, and this is the first time he's spoken up about it… Is he shielding her, or muddying the water even more?",
+      "text": "陆铭？他跟这事有什么关系？这节骨眼上站出来，就不怕被骂？",
+      "en": "Lu Ming? What's it got to do with him? Isn't he afraid of getting flamed, speaking up now?",
       "tone": "hook",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoqi",
-      "text": "你觉得呢？要是你在他那个位置，你敢在这节骨眼上发这条微博吗？",
-      "en": "What do you think? If you were in his shoes, would you dare post that at a moment like this?",
+      "text": "我想起来了，替身小姑娘说过，陆铭的歌以前都是她爸写的……",
+      "en": "I remember now. The stunt girl said Lu Ming's songs used to be written by her dad...",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -294,8 +298,8 @@
     "expr:hua-shuo-hui-lai"
   ],
   "mission": {
-    "question": "陆铭发\"我挺\"到底是真心帮白露，还是看热闹不嫌事大、想借热搜翻红？你觉得他该不该在这个节骨眼上站出来？",
-    "questionEn": "Is Lu Ming's 'I've got her back' genuine, or is he stirring the pot to ride the trending topic and revive his career? Should he have spoken up at a moment like this?",
+    "question": "白露承认当年打戏是替身拍的，投资方要撤资，陆铭却发了\"我挺\"。你觉得他为什么在这时候站出来？",
+    "questionEn": "Bai Lu admitted a double did her fight scenes, investors want out, and Lu Ming posts \"I support her\". Why do you think he spoke up now?",
     "mustUse": [
       "expr:kan-ren-ao-bu-xian-shi-da",
       "expr:bang-qiang"
@@ -314,44 +318,34 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8921568627450981,
-    "challengeShare": 0.1466992665036675,
+    "knownCoverage": 0.9256410256410257,
+    "challengeShare": 0.10997442455242967,
     "coverageByLevel": {
-      "1": 0.5857843137254902,
-      "2": 0.6887254901960784,
-      "3": 0.7647058823529411,
-      "4": 0.821078431372549,
-      "5": 0.8651960784313726,
-      "6": 0.8921568627450981,
-      "7": 0.9656862745098039
+      "1": 0.6051282051282051,
+      "2": 0.717948717948718,
+      "3": 0.8,
+      "4": 0.8461538461538461,
+      "5": 0.9025641025641026,
+      "6": 0.9256410256410257,
+      "7": 0.9794871794871794
     },
     "aboveLevel": [
       "哎",
       "粉",
-      "醒来",
-      "塌",
       "替身",
-      "文",
-      "掐",
-      "辞",
-      "路人",
+      "截",
+      "扒",
+      "夸",
       "剧组",
+      "制",
       "撤",
       "化妆",
-      "出头",
-      "骗人",
-      "眼神",
-      "剧情",
-      "不肯",
-      "憋",
-      "撕",
-      "口子",
+      "趁",
+      "劫",
       "光顾",
       "活儿",
-      "饭碗",
-      "开口",
-      "搅"
+      "饭碗"
     ],
-    "gradedAt": "2026-12-12T09:16:34.615Z"
+    "gradedAt": "2026-12-12T09:35:50.288Z"
   }
 }

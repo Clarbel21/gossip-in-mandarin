@@ -7,7 +7,7 @@
   "title": "告示被谁撕了",
   "teaser": "消防通道停了辆电动车，刘阿姨贴告示、第二天告示被撕，老陈一调监控，脸色全变了。",
   "teaserEn": "Someone keeps parking an e-bike in the fire escape. Aunt Liu posts a notice — it gets torn down by morning. Old Chen checks the footage and his face changes.",
-  "previously": "502原来是兽医研究生，收养了一窝小猫；可孙大爷暗示刘阿姨和物业串通，两人明里暗里较上了劲，小唐那票还悬着。",
+  "previously": "业委会换届，刘阿姨送包子拉票，孙大爷拿502的秘密换票，小唐被两边同时拉拢。",
   "cast": [
     {
       "id": "laochen",
@@ -59,8 +59,8 @@
     },
     {
       "speaker": "liuayi",
-      "text": "消防通道堵车，这像话吗？我跟你讲道理啊，三年前三号楼着火，前年车库进水，去年电梯困人，哪次不是通道被堵？",
-      "en": "A vehicle blocking the fire escape—is that acceptable? Let me reason with you: the fire in Building 3, the flooded garage, people trapped in the elevator—every time, a blocked passage.",
+      "text": "消防通道堵车，这像话吗？我跟你讲道理啊，三年前三号楼着火，就是因为通道堵了，消防车进不来！",
+      "en": "Blocking the fire exit — is that right? Let me reason with you: three years ago Building 3 caught fire, and the fire engines couldn't get in because the passage was blocked!",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -93,8 +93,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "第二天早上……我就不该问。告示没了，还被揉成一团扔回阿姨家门口。",
-      "en": "Next morning... I shouldn't have asked. The notice was gone—crumpled into a ball and thrown back at Auntie's door.",
+      "text": "第二天早上，告示没了，还被揉成一团，扔在阿姨家门口。",
+      "en": "The next morning the notice was gone — crumpled up and thrown at Auntie's door.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "赵经理这官腔打得，比我搁驿站门口听老陈叔打比方还圆滑。",
-      "en": "Manager Zhao's bureaucrat-speak is smoother than even Uncle Chen's analogies.",
+      "text": "赵经理这官腔，打得比谁都圆。",
+      "en": "Manager Zhao's bureaucratic talk is smoother than anyone's.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -234,8 +234,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "这人我熟得很，天天从我门口过……可他还在屋里没出来呢。",
-      "en": "I know this person very well—they walk past my door every day... and they're still inside, haven't come out.",
+      "text": "这人我熟得很，天天从我门口过……",
+      "en": "I know this person well — passes my door every day...",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -353,16 +353,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9045643153526971,
-    "challengeShare": 0.12603305785123967,
+    "knownCoverage": 0.9052863436123348,
+    "challengeShare": 0.12719298245614036,
     "coverageByLevel": {
-      "1": 0.5933609958506224,
-      "2": 0.7053941908713693,
-      "3": 0.7655601659751037,
-      "4": 0.8236514522821576,
-      "5": 0.8796680497925311,
-      "6": 0.9045643153526971,
-      "7": 0.9688796680497925
+      "1": 0.5903083700440529,
+      "2": 0.7070484581497798,
+      "3": 0.7687224669603524,
+      "4": 0.8281938325991189,
+      "5": 0.8788546255506607,
+      "6": 0.9052863436123348,
+      "7": 0.9713656387665198
     },
     "aboveLevel": [
       "哎",
@@ -385,11 +385,10 @@
       "业",
       "体谅",
       "腔",
-      "搁",
       "稀",
       "得罪",
       "监控"
     ],
-    "gradedAt": "2026-12-12T07:29:31.193Z"
+    "gradedAt": "2026-12-12T08:34:51.567Z"
   }
 }

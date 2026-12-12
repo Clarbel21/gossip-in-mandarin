@@ -7,7 +7,7 @@
   "title": "二舅发红包了",
   "teaser": "退群三个月的二舅突然杀回来，一个大红包把全家砸醒了——抢完一看备注，所有人都沉默了。",
   "teaserEn": "Second Uncle, gone from the family group for three months, storms back in with a big red packet — then everyone reads the memo and goes silent.",
-  "previously": "寿宴上查出新娘小敏是二舅公司的会计，二舅一气之下退了群，志强还找佳佳借五万。",
+  "previously": "佳佳的高中同学私下说：这次相亲，其实是二舅让他来的。",
   "cast": [
     {
       "id": "jiajia",
@@ -38,8 +38,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "晚上十一点半你说这个？他不是退群三个月了吗，走得那叫一个干脆。",
-      "en": "You're telling me this at 11:30 at night? Didn't he quit the group three months ago? Walked out all high and mighty.",
+      "text": "晚上十一点半你说这个？他不是退群好几个月了吗，走得那叫一个干脆。",
+      "en": "You're telling me this at 11:30 at night? Didn't he leave the group months ago, and pretty decisively too?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "两百块？三个月不发一言，一回来就砸钱，可真行。",
-      "en": "Two hundred yuan? Silent for three months, and the first thing he does is throw money around. Unbelievable.",
+      "text": "两百块？几个月不发一言，一回来就砸钱，可真行。",
+      "en": "Two hundred? Not a word for months, then he comes back throwing money around. Impressive.",
       "tone": "teasing",
       "pauseAfterMs": 200,
       "targets": [
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "我跟你大舅昨儿喝酒，他自己喝多了先放风，说下个月有个'大项目'要带家里人一起干。",
-      "en": "Your uncle drank with mine yesterday — my brother got tipsy and floated it himself: next month there's a 'big project' he wants the family in on.",
+      "text": "我跟你大舅昨儿喝酒，他喝多了放风说，二舅前两天找过他，下个月有个大项目，要带家里人一起干。",
+      "en": "I was drinking with your uncle yesterday. He got tipsy and let it slip: Uncle Er came to see him, and next month there's a big project he wants the family in on.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -110,8 +110,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "所以红包是开胃菜？他这算盘打得，隔壁姥姥都听见了。",
-      "en": "So the red packet is just the appetizer? His wheels are turning so loud even Grandma next door can hear.",
+      "text": "所以红包就是个开胃菜？这算盘打得也太响了。",
+      "en": "So the red envelope is just the appetiser? That's some loud scheming.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -127,15 +127,15 @@
     },
     {
       "speaker": "jiajia",
-      "text": "三姨，你注意到没有？他上次那个'健康气体养生仪'，号称混合了好几种稀有气体，能缓解疼痛。",
-      "en": "Auntie, did you notice? His last product, that 'healthy gas wellness device,' claimed to blend rare gases and relieve pain.",
+      "text": "三姨，你注意到没有？他上次那个\"养生茶\"项目，也是先请大家吃饭，再让大家投钱。",
+      "en": "Auntie, did you notice? His \"health tea\" project last time also started with treating everyone to dinner, then asking them to invest.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "jiajia",
-      "text": "买的人把自己当患者，天天吸，疼没止住，钱倒全进他腰包了。这次保准换汤不换药。",
-      "en": "Buyers treated themselves like patients, huffing it daily — the pain didn't stop, but the money went straight into his pocket. This one's guaranteed to be the same thing in a new wrapper.",
+      "text": "最后茶没卖出去几盒，钱倒全进他腰包了。这次保准换汤不换药。",
+      "en": "In the end hardly any tea sold, but the money all went into his pocket. This time will be the same old thing in new packaging.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -178,21 +178,17 @@
     },
     {
       "speaker": "jiajia",
-      "text": "在她眼里，饭碗比实话重要。红包一发，长辈抢了，就都欠他一份人情了。",
-      "en": "In her eyes, saving face beats telling the truth. Once the elders grab his red packets, they all owe him a favor.",
+      "text": "在她眼里，面子比实话重要。红包一发，长辈一抢，就都欠他一份人情了。",
+      "en": "To her, face matters more than the truth. Once he sends a red envelope and the elders grab it, they all owe him a favour.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "sanyi",
-      "text": "说到根儿上了。他这是拿红包卖人情，回头大家不好意思拦他，跟谁较劲他都不怵。",
-      "en": "Now you've hit the root of it. He's trading red packets for goodwill, so no one will feel right stopping him — he's not afraid of going head-to-head with anyone.",
+      "text": "说到根儿上了。他这是拿红包买人情，回头谁还好意思拦他？",
+      "en": "That's the heart of it. He's buying goodwill with red envelopes; later, who'll have the nerve to stop him?",
       "tone": "thoughtful",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:jiao-jin",
-        "expr:mai-ren-qing"
-      ]
+      "pauseAfterMs": 400
     },
     {
       "speaker": "jiajia",
@@ -313,9 +309,7 @@
     }
   ],
   "reviewTargets": [
-    "expr:gao-le-ban-tian",
-    "expr:jiao-jin",
-    "expr:mai-ren-qing"
+    "expr:gao-le-ban-tian"
   ],
   "mission": {
     "question": "二舅发红包那事儿你也看见了——长辈都领他的情，你要是也在群里，红包你抢不抢？抢了算不算给他的新项目开了个头？",
@@ -334,25 +328,20 @@
   },
   "createdAt": "2026-12-12T08:36:18.782Z",
   "focus": {
-    "words": [
-      "气体",
-      "混合",
-      "疼痛",
-      "患者"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9262295081967213,
-    "challengeShare": 0.10245901639344263,
+    "knownCoverage": 0.9336099585062241,
+    "challengeShare": 0.08713692946058091,
     "coverageByLevel": {
-      "1": 0.6127049180327869,
-      "2": 0.735655737704918,
-      "3": 0.7807377049180327,
-      "4": 0.8565573770491803,
-      "5": 0.9057377049180327,
-      "6": 0.9262295081967213,
-      "7": 0.9631147540983607
+      "1": 0.6307053941908713,
+      "2": 0.7531120331950207,
+      "3": 0.7966804979253111,
+      "4": 0.8734439834024896,
+      "5": 0.921161825726141,
+      "6": 0.9336099585062241,
+      "7": 0.966804979253112
     },
     "aboveLevel": [
       "砸",
@@ -361,15 +350,12 @@
       "夸",
       "算盘",
       "养生",
-      "号称",
-      "稀",
       "实话",
-      "饭碗",
       "人情",
       "拦",
       "一眼",
       "入场券"
     ],
-    "gradedAt": "2026-12-12T08:36:18.790Z"
+    "gradedAt": "2026-12-12T09:03:41.501Z"
   }
 }

@@ -7,7 +7,7 @@
   "title": "相亲对象在隔壁桌",
   "teaser": "年夜饭桌上，三姨突然宣布给佳佳介绍对象——人就在隔壁桌坐着呢。",
   "teaserEn": "At the New Year's dinner table, Aunt Three announces she's set Jiajia up on a blind date—and the guy is sitting at the next table.",
-  "previously": "寿宴上大家闹翻了天：查出新娘小敏是二舅公司的会计，二舅饭桌风波后退了群，志强还私信佳佳借五万。姥姥一句玩笑话，眼看就要变成真的了。",
+  "previously": "婚礼和寿宴合办，二舅当众给小敏赔了不是。姥姥举杯说：明年，该轮到佳佳了吧？",
   "cast": [
     {
       "id": "jiajia",
@@ -45,13 +45,10 @@
     },
     {
       "speaker": "haohao",
-      "text": "我妈最近老打听你几点到家、坐几排，还跟大舅妈打了两个电话。我总觉得跟大舅家婚礼翻篇之后有点关系。",
-      "en": "Mom keeps asking what time you arrive and where you're sitting, and she called Aunt One twice. I feel like it's connected somehow, now that the wedding drama's behind us.",
+      "text": "我妈最近老打听你几点到家、坐几排，还跟大舅妈打了两个电话。我总觉得没好事。",
+      "en": "My mom's been asking what time you arrive and where you're sitting, and called Aunt-in-law twice. I have a bad feeling.",
       "tone": "setup",
-      "pauseAfterMs": 300,
-      "targets": [
-        "expr:fan-pian"
-      ]
+      "pauseAfterMs": 300
     },
     {
       "speaker": "jiajia",
@@ -159,8 +156,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "合着我不是相亲，我是还人情债？这哪叫牵线，这叫往我头上泼脏水，回头不成了算我欠大舅妈家一个人情？",
-      "en": "So I'm not going on a date, I'm paying off a favor? That's not matchmaking, that's throwing mud on me—like I owe Aunt One's family something.",
+      "text": "合着我不是来相亲，是来还人情债的？回头不成，还得落个\"佳佳眼光高\"，这不是往我身上泼脏水吗？",
+      "en": "So I'm not here for a blind date, I'm here to repay a favor? And if it fails, I get labeled \"Jiajia's too picky\" — isn't that smearing me?",
       "tone": "annoyed",
       "pauseAfterMs": 500,
       "targets": [
@@ -189,8 +186,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "闹了半天，就因为姥姥那句玩笑话？我说过想找个会做饭的，你们还真敢当真。",
-      "en": "So after all this, it's because of Grandma's joke? I said I wanted someone who can cook—you actually took that seriously.",
+      "text": "闹了半天，就因为姥姥那句玩笑话？你们还真当真了。",
+      "en": "All this fuss, just because of Grandma's joke? You actually took it seriously.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -245,8 +242,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "……你说这顿饭，我该怎么下嘴？浩浩，你先替我挡一下，还是说，我该自己迎上去？",
-      "en": "...Tell me, how am I supposed to get through this dinner? Haohao, block for me first—or should I just face him myself?",
+      "text": "……这顿饭，我还怎么吃？",
+      "en": "...How am I supposed to eat this meal now?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -363,16 +360,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9332023575638507,
-    "challengeShare": 0.11350293542074363,
+    "knownCoverage": 0.9341825902335457,
+    "challengeShare": 0.11627906976744186,
     "coverageByLevel": {
-      "1": 0.650294695481336,
-      "2": 0.787819253438114,
-      "3": 0.8467583497053045,
-      "4": 0.8703339882121808,
-      "5": 0.9056974459724951,
-      "6": 0.9332023575638507,
-      "7": 0.9744597249508841
+      "1": 0.6560509554140127,
+      "2": 0.7919320594479831,
+      "3": 0.8471337579617835,
+      "4": 0.8683651804670913,
+      "5": 0.9044585987261147,
+      "6": 0.9341825902335457,
+      "7": 0.9745222929936306
     },
     "aboveLevel": [
       "操心",
@@ -390,9 +387,8 @@
       "好意",
       "当真",
       "记性",
-      "表白",
-      "迎"
+      "表白"
     ],
-    "gradedAt": "2026-12-12T07:20:08.000Z"
+    "gradedAt": "2026-12-12T08:34:01.621Z"
   }
 }

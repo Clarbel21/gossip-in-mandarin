@@ -7,7 +7,7 @@
   "title": "陆铭上热搜了",
   "teaser": "陆铭被拍上热搜：过气偶像片场耍大牌。视频到底是谁拍的？",
   "teaserEn": "Lu Ming hits trending: 'washed-up idol throws tantrum on set.' But who filmed the video?",
-  "previously": "上一集：剧本天天大改，陆铭当众放话不满，工资又延迟发，老赵提醒大家上一个剧组就是这样跑路的。",
+  "previously": "工资延迟发放，财务和制片互相踢皮球。老赵说：上一个这样的剧组，第二天制片就跑路了。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -96,15 +96,14 @@
     },
     {
       "speaker": "dafei",
-      "text": "打电话让所有人统一口径，还打包票说这事他能摆平。可上次打包票，结果差点卷钱跑路，我可不买账。",
-      "en": "He called telling everyone to get their story straight and guaranteed he could fix it. But last time he made that guarantee, he nearly took off with the money—count me out, I don't buy it.",
+      "text": "打电话让所有人统一口径，还打包票说这事他能摆平。工资都还拖着呢，他的包票我可不买账。",
+      "en": "He called and told everyone to stick to one story, and guaranteed he could fix this. With our pay still delayed, I'm not buying his guarantees.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
         "expr:bu-mai-zhang",
         "expr:tong-yi-kou-jing",
-        "expr:da-bao-piao",
-        "expr:pao-lu"
+        "expr:da-bao-piao"
       ]
     },
     {
@@ -123,8 +122,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "他脸好黑，坐那儿一句话不说，比疼得龇牙咧嘴的时候还难看。",
-      "en": "He looks so grim—sitting there silent, looking worse than someone gritting their teeth in pain.",
+      "text": "他脸好黑，坐那儿一句话也不说。",
+      "en": "His face is so dark — he's just sitting there without a word.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -160,8 +159,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "剧组嘛，什么事都有。报纸都不如手机快，热搜这东西，谁受益谁嫌疑最大。",
-      "en": "It's a film set—anything can happen. Even newspapers can't beat a phone these days. With hot searches, whoever benefits is the prime suspect.",
+      "text": "剧组嘛，什么事都有。热搜这东西，谁受益，谁嫌疑最大。",
+      "en": "Film crews — anything goes. With trending topics, whoever benefits is the prime suspect.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -188,8 +187,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "我也记了一笔。还有剧务那个小王，天天跟营销号套近乎，坐地铁都刷手机拍到没电。",
-      "en": "I made a note of that too. And there's Xiao Wang from production—always schmoozing gossip accounts, riding the subway scrolling till his phone dies.",
+      "text": "我也记了一笔。还有剧务小王，天天跟营销号的人套近乎。",
+      "en": "I made a note too. There's also Xiao Wang from production, always cozying up to gossip-account people.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -216,8 +215,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "全剧组只有一个位置能拍得到——化妆间。就咱们仨待的地方。",
-      "en": "There's only one spot in the whole crew it could've been filmed from—the makeup room. Where the three of us hang out.",
+      "text": "全剧组只有一个位置能拍到——化妆间。",
+      "en": "Only one spot on the whole set could film that — the makeup room.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -237,14 +236,10 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "化妆间里就大飞、白露的助理和一个实习生……你猜，到底是谁拍的？要是你被冤枉上热搜，你会当场甩锅自保，还是宁可背黑锅也别伤和气？",
-      "en": "In that room it's just Dafei, Bai Lu's assistant, and an intern... Guess—who filmed it? If you got wrongly accused online, would you shift the blame to protect yourself, or take the fall to keep the peace?",
+      "text": "可那天化妆间里，只有大飞哥、白露的助理，还有一个实习生……",
+      "en": "But that day in the makeup room, there was only Brother Dafei, Bai Lu's assistant, and an intern...",
       "tone": "invite",
-      "pauseAfterMs": 0,
-      "targets": [
-        "expr:bei-hei-guo",
-        "expr:shuai-guo"
-      ]
+      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -335,8 +330,7 @@
   ],
   "reviewTargets": [
     "expr:tong-yi-kou-jing",
-    "expr:da-bao-piao",
-    "expr:pao-lu"
+    "expr:da-bao-piao"
   ],
   "mission": {
     "question": "你猜是谁拍的？化妆间里就三个人——大飞、白露的助理、还有实习生。要是你自己被冤枉上热搜，你会当场甩锅自保，还是宁可背黑锅也别伤和气？",
@@ -359,16 +353,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.91796875,
-    "challengeShare": 0.12840466926070038,
+    "knownCoverage": 0.9225806451612903,
+    "challengeShare": 0.12660944206008584,
     "coverageByLevel": {
-      "1": 0.599609375,
-      "2": 0.73046875,
-      "3": 0.787109375,
-      "4": 0.826171875,
-      "5": 0.8984375,
-      "6": 0.91796875,
-      "7": 0.974609375
+      "1": 0.6150537634408603,
+      "2": 0.7419354838709677,
+      "3": 0.7935483870967742,
+      "4": 0.8279569892473119,
+      "5": 0.8989247311827957,
+      "6": 0.9225806451612903,
+      "7": 0.9763440860215054
     },
     "aboveLevel": [
       "耍",
@@ -378,7 +372,6 @@
       "遮",
       "摆平",
       "哎",
-      "咧嘴",
       "掐",
       "延",
       "制",
@@ -387,11 +380,8 @@
       "盯",
       "别说",
       "化妆",
-      "愣",
-      "冤枉",
-      "宁可",
-      "和气"
+      "愣"
     ],
-    "gradedAt": "2026-12-12T07:41:35.022Z"
+    "gradedAt": "2026-12-12T08:37:10.817Z"
   }
 }

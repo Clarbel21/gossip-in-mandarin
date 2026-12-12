@@ -7,7 +7,7 @@
   "title": "原来志强在还债",
   "teaser": "饭桌上新娘亲口交底：志强借的五万，全是为了帮小敏把二舅项目里的钱要回来。",
   "teaserEn": "At the family dinner, the bride comes clean: Zhiqiang borrowed money to help Xiaomin claw back what her uncle's 'investment' swallowed.",
-  "previously": "三姨查出新娘小敏是二舅公司的会计，婚事是二舅介绍的。散会后志强还私信佳佳借五万，全家在饭桌上等着看新娘到底想说什么。",
+  "previously": "小敏第一次来家里吃饭，人很靠谱，还帮姥姥修好了手机。临走她悄悄问佳佳：二舅的事，家里人知道多少？",
   "cast": [
     {
       "id": "jiajia",
@@ -66,8 +66,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "哎，小敏刚才跟我交底了。她说她不是冲着志强的钱来的，她是二舅公司的会计。",
-      "en": "Hey, Xiaomin just came clean with me. She said she's not in it for Zhiqiang's money — she's an accountant at Uncle Two's company.",
+      "text": "哎，小敏刚才跟我交底了。她是二舅公司的会计，账上有多大的窟窿，她最清楚。",
+      "en": "Hey, Xiaomin just leveled with me. She's the accountant at Second Uncle's company — she knows best how big the hole in the books is.",
       "tone": "surprised",
       "pauseAfterMs": 600,
       "targets": [
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "王浩，你别贫。我听了三条语音才听明白，这孩子不敢跟二舅撕破脸，只能打掉牙往肚子里咽。",
-      "en": "Wang Hao, quit joking. It took me three voice messages to figure it out — the poor girl can't confront Uncle Two openly, she just has to swallow it all.",
+      "text": "王浩，你别贫。这孩子不敢跟二舅撕破脸，只能打掉牙往肚子里咽。",
+      "en": "Wang Hao, enough wisecracks. The poor girl doesn't dare fall out with Second Uncle, so she's been swallowing it all.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -305,22 +305,23 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9117647058823529,
-    "challengeShare": 0.12254901960784313,
+    "knownCoverage": 0.907035175879397,
+    "challengeShare": 0.1306532663316583,
     "coverageByLevel": {
-      "1": 0.6078431372549019,
-      "2": 0.7156862745098039,
-      "3": 0.7965686274509803,
-      "4": 0.8627450980392157,
-      "5": 0.8921568627450981,
-      "6": 0.9117647058823529,
-      "7": 0.9583333333333334
+      "1": 0.6005025125628141,
+      "2": 0.7085427135678392,
+      "3": 0.7914572864321608,
+      "4": 0.8542713567839196,
+      "5": 0.8844221105527639,
+      "6": 0.907035175879397,
+      "7": 0.957286432160804
     },
     "aboveLevel": [
       "惊",
       "敬酒",
       "抖",
       "哎",
+      "窟窿",
       "积蓄",
       "撕",
       "卧",
@@ -335,6 +336,6 @@
       "虚",
       "摊"
     ],
-    "gradedAt": "2026-12-12T07:17:06.807Z"
+    "gradedAt": "2026-12-12T08:34:01.226Z"
   }
 }

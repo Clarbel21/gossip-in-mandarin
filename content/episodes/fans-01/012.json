@@ -7,7 +7,7 @@
   "title": "买图的是杰姐小号",
   "teaser": "有人翻甜甜的旧账说她卖过图，磊哥和小鱼帮忙查记录，结果查出个谁都没想到的人。",
   "teaserEn": "Someone drags up Tiantian's old \"photo sales\" — as Leige and Xiaoyu dig through chat logs, the buyer turns out to be someone nobody expected.",
-  "previously": "杰姐承认同框照片是公司安排的营销，磊哥追问要不要配合到底；甜甜突然宣布不再当站姐，结果马上有人翻出她两年前卖图的截图。",
+  "previously": "新站姐在超话里点名甜甜：\"甜甜以前也卖过图。\"",
   "cast": [
     {
       "id": "tiantian",
@@ -118,8 +118,8 @@
     },
     {
       "speaker": "leige",
-      "text": "搞了半天，当年买图的账号根本不是粉丝——是那个天天放假料的营销号的关联小号。",
-      "en": "After all that digging, the account that bought the photos back then was never a fan at all — it was a linked alt of that marketing account that posts fake leaks every day.",
+      "text": "搞了半天，当年买图的根本不是粉丝，是个小号，注册完就买了那一次。",
+      "en": "So after all that, the buyer back then wasn't a fan at all. It was a burner account that bought that one time right after signing up.",
       "tone": "twist",
       "pauseAfterMs": 600,
       "targets": [
@@ -138,8 +138,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "等一下，我把那个账号资料点开了……手都在抖。敢情这小号的注册备注，写的是'杰'。",
-      "en": "Wait, I just opened that account's profile... my hands are shaking. So this alt's registration note says 'Jie'.",
+      "text": "等一下，我把那个账号资料点开了……手都在抖。敢情这小号的昵称，就一个字：\"杰\"。",
+      "en": "Wait, I opened that account's profile... my hands are shaking. So the burner's username is just one character: \"Jie\".",
       "tone": "twist",
       "pauseAfterMs": 700,
       "targets": [
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "我才没难过，真的，就是眼睛有点酸……",
-      "en": "I'm not upset, really, my eyes just sting a little...",
+      "text": "就是她。她以前私信我，用的就是这个头像……我才没难过，就是眼睛有点酸。",
+      "en": "It's her. She used this same avatar when she messaged me before... I'm not upset, my eyes are just a bit sore.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -183,8 +183,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "那要是核实出来真是她呢？我们哥哥……她不是一直说都是为公司好吗？",
-      "en": "And what if it really is her after verification? Our guy... hasn't she always said it's all for the company?",
+      "text": "那要是核实出来真是她呢？她不是一直说，都是为我们哥哥好吗？",
+      "en": "And if it turns out it really is her? Didn't she always say it was all for our guy's good?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -211,8 +211,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "它跑什么？心虚啊！我们哥哥不是那种人，但要是杰姐真干了这事……",
-      "en": "Why would it run? Guilty conscience! Our guy isn't that kind of person — but if Jie-jie really did this...",
+      "text": "跑什么？心虚了吧！我们哥哥不是那种人，但要是杰姐真干了这事……",
+      "en": "Why run? Guilty conscience! Our guy isn't like that, but if Sister Jie really did this...",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -225,8 +225,8 @@
     },
     {
       "speaker": "leige",
-      "text": "注销时间卡在咱们开语音之后……下一集素材，又齐了。",
-      "en": "The deletion time is right after we started this voice call... Material for the next episode, all set.",
+      "text": "注销时间就在咱们开语音之后……有人在听咱们说话？",
+      "en": "It was deleted right after we started this voice chat... is someone listening to us?",
       "tone": "hook",
       "pauseAfterMs": 0
     }
@@ -343,16 +343,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8942917547568711,
-    "challengeShare": 0.14135021097046413,
+    "knownCoverage": 0.9039665970772442,
+    "challengeShare": 0.125,
     "coverageByLevel": {
-      "1": 0.5539112050739958,
-      "2": 0.6849894291754757,
-      "3": 0.7949260042283298,
-      "4": 0.8308668076109936,
-      "5": 0.8668076109936576,
-      "6": 0.8942917547568711,
-      "7": 0.9682875264270613
+      "1": 0.5657620041753654,
+      "2": 0.7014613778705637,
+      "3": 0.8121085594989561,
+      "4": 0.8475991649269311,
+      "5": 0.8830897703549061,
+      "6": 0.9039665970772442,
+      "7": 0.9686847599164927
     },
     "aboveLevel": [
       "截",
@@ -365,18 +365,17 @@
       "粉",
       "含糊",
       "账号",
-      "销",
       "抖",
-      "注",
       "澄清",
       "核对",
+      "注",
+      "销",
       "锤",
       "核实",
       "哎",
       "震",
-      "虚",
-      "素材"
+      "虚"
     ],
-    "gradedAt": "2026-12-12T09:05:50.780Z"
+    "gradedAt": "2026-12-12T09:32:25.987Z"
   }
 }
