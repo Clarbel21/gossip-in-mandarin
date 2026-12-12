@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-010",
+  "seriesId": "set-01",
+  "episode": 10,
+  "level": 6,
+  "title": "杀青宴，各自算账",
+  "teaser": "一百集终于拍完，杀青宴上碰杯归碰杯，每个人心里都揣着一笔没算完的账。",
+  "teaserEn": "The 100 episodes are finally wrapped. At the wrap party, toasts are raised—but everyone's secretly settling scores.",
+  "previously": "上一集：钱总失踪三天突然回片场，大家发现白露和钱总住同一家酒店，猜她就是金主；收工时陆铭却私下找小七借场记本。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，二十天拍一百集，这杯我得先干为敬，我的天。",
+      "en": "Let me tell you, a hundred episodes in twenty days—I've got to down this one first, my god.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你先别急着感动，我本子上记着呢：第一天胖哥骂了八遍再来一条。",
+      "en": "Don't get sentimental yet—it's all in my notebook: day one, director Pang yelled 'again' eight times.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "嗐，再骂的导演和挨骂的演员，今天不也坐一桌碰杯讲和了嘛。",
+      "en": "Well, the yeller and the yelled-at are clinking glasses at the same table today—making peace.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiang-he"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "对了，上集那个谜我解开了。陆铭借我场记本，敢情是想看白露到底改了他多少戏。",
+      "en": "Oh, the mystery from last episode is solved. Lu Ming borrowed my script log—turns out he wanted to see how much Bai Lu changed his scenes.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，心里有数就行。真要算账，杀青宴上算最合适。",
+      "en": "It's showbiz—knowing quietly is enough. If you must settle accounts, the wrap party's the right place.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "你猜怎么着——钱总过来了！端着酒，一个个敬。",
+      "en": "Guess what—here comes Mr. Qian! Glass in hand, toasting everyone one by one.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "还发红包？一人一个……他什么时候这么大方的？",
+      "en": "And he's handing out red envelopes? One each... since when is he this generous?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "他刚透个底，说下个项目工资翻倍，想把我们全留下。话说得真漂亮。",
+      "en": "He just gave us the inside scoop—double pay on the next project, he wants to keep us all. Sounded lovely.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "漂亮话谁不会说。这二十天加了多少班，他心里没数吗。",
+      "en": "Anyone can talk pretty. Does he even know how much overtime we put in these twenty days?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "红包我是收了，留不留嘛……我劝他自己见好就收。",
+      "en": "I took the envelope. As for staying... I'd advise him to quit while he's ahead.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "快看，白露端着杯子过去找陆铭了，不会是要讲和吧？",
+      "en": "Look, Bai Lu's taking her glass over to Lu Ming—is she making peace?",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:jiang-he"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "听着呢：说之前的都是误会，翻篇吧。",
+      "en": "I can hear her: it was all a misunderstanding, let's turn the page.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-pian"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "陆铭说'好，都翻篇'……可他那个笑，怎么看着不太真。",
+      "en": "Lu Ming said 'sure, page turned'... but that smile doesn't look real to me.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-pian"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "他一转身就跟我嘀咕：这话谁买账啊？改稿记录可都在小七你本子上。",
+      "en": "The second he turned away he muttered to me: who'd buy that? The revision records are all in your notebook.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我？我就是个记场记的。第一，我没记错，第二，我只是照实写。",
+      "en": "Me? I just keep the log. One, I got it all down right; two, I only wrote what actually happened.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "小七，酒桌上的话，十有八九别当真。红包收了，人走不走自己定。",
+      "en": "Xiaoqi, nine out of ten things said over drinks aren't true. Take the envelope; whether you stay is your call.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那钱总到底是收买人心，还是真想留我们？",
+      "en": "So is Mr. Qian buying loyalty, or genuinely trying to keep us?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "别被忽悠就行。谁的面子都给，但也别伤了和气。",
+      "en": "Just don't get fooled. Give everyone face, but don't spoil the harmony either.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "倒是有人在陆铭背后说风凉话，说他十年前那点热度还想翻红，绝了。",
+      "en": "Meanwhile some people were making snide remarks about Lu Ming—saying his decade-old fame can't be revived. Unbelievable.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "可陆铭今天反而挺安静，一个人在那儿坐着。",
+      "en": "But Lu Ming's been quiet today, just sitting there alone.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "人家能得以翻身演男一号，已经知足了。见好就收，也是一种体面。",
+      "en": "He finally got his shot to come back as a male lead—that's enough for him. Quitting at a high is a kind of dignity.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "这顿饭啊，碰杯归碰杯，一人心里一本账。",
+      "en": "This dinner—cheers on the surface, but everyone's tallying their own accounts inside.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "哎，等会儿——我手机响了。新剧组熟人发的。",
+      "en": "Wait—my phone's ringing. A message from a friend on a new crew.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "下部戏女主定了白露……导演那栏，写的是白露自己。",
+      "en": "The next show's female lead is Bai Lu... and in the director slot—it says Bai Lu herself.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？她要自己当导演？她第一场戏还是我给她打的板呢！",
+      "en": "No way? She's directing herself? I clapped the slate for her first scene!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，什么事都有。",
+      "en": "Showbiz—anything can happen.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那下部戏，你们去不去？听众朋友，你说呢？",
+      "en": "So, the next show—are you two going? And what about you, listeners?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while ahead; stop at a good point",
+      "register": "spoken",
+      "example": "牌桌上赢了两把就该见好就收，别越玩越大。",
+      "exampleEn": "If you've won a couple hands at cards, you should quit while ahead instead of betting bigger.",
+      "meaningZh": "情况不错时见机收手，别贪心",
+      "usageNote": "常用于劝人或自嘲，语气中性，不算冒犯，口语里很常用。",
+      "level": 6
+    },
+    {
+      "id": "expr:jiang-he",
+      "term": "讲和",
+      "pinyin": "jiǎng hé",
+      "meaningEn": "to make peace; reconcile after a quarrel",
+      "register": "spoken",
+      "example": "他俩冷战了一星期，昨天总算讲和了。",
+      "exampleEn": "After a week of the silent treatment, they finally made peace yesterday.",
+      "meaningZh": "吵架后主动和解",
+      "usageNote": "用于朋友、同事闹矛盾后和好，语气轻松，不带贬义。",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-pian",
+      "term": "翻篇",
+      "pinyin": "fān piān",
+      "meaningEn": "to turn the page; let bygones be bygones",
+      "register": "spoken",
+      "example": "那点小摩擦早翻篇了，你别再替我抱不平。",
+      "exampleEn": "That little spat is ancient history—stop standing up for me over it.",
+      "meaningZh": "把过去的事当作过去了，不再提",
+      "usageNote": "口语，表示不想再纠缠旧事，常带一点'别再计较'的意味。",
+      "level": 5
+    },
+    {
+      "id": "expr:tou-ge-di",
+      "term": "透个底",
+      "pinyin": "tòu ge dǐ",
+      "meaningEn": "to reveal the inside story; give the lowdown",
+      "register": "spoken",
+      "example": "跟你说实话吧，我透个底：这次裁员名单上真有你。",
+      "exampleEn": "Let me give you the real story: your name really is on the layoff list.",
+      "meaningZh": "把原本不说的实情透露一点",
+      "usageNote": "口语，表示透露内部消息或真实打算，语气比较随意。",
+      "level": 6
+    },
+    {
+      "id": "expr:mai-zhang",
+      "term": "买账",
+      "pinyin": "mǎi zhàng",
+      "meaningEn": "to buy it; accept or believe someone's act",
+      "register": "spoken",
+      "example": "他天天画大饼，同事早就不买账了。",
+      "exampleEn": "He makes big promises every day, but his coworkers stopped buying it long ago.",
+      "meaningZh": "认可、接受某人说的话或做法",
+      "usageNote": "多用于否定：'谁买你的账'表示不买账，语气直接但不算骂人。",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-you",
+      "term": "忽悠",
+      "pinyin": "hū you",
+      "meaningEn": "to hoodwink; sweet-talk someone into something",
+      "register": "slang",
+      "example": "销售说这车一公里油钱几分钱，我差点被忽悠了。",
+      "exampleEn": "The salesman claimed the car costs pennies per kilometer in gas—I nearly got talked into it.",
+      "meaningZh": "用花言巧语蒙人、骗人",
+      "usageNote": "口语、略带戏谑，说'被忽悠了'是自嘲上当，不算脏话。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:gan-qing",
+    "expr:xin-li-you-shu",
+    "expr:shuo-feng-liang-hua"
+  ],
+  "mission": {
+    "question": "钱总红包一塞就说想留大家，你会买账吗？要是你，是见好就收走人，还是留下来赌下一部？",
+    "questionEn": "With the boss handing out red envelopes and promising to keep everyone on for the next project, would you buy it? Would you quit while you're ahead, or stay and gamble on the next show?",
+    "mustUse": [
+      "expr:mai-zhang",
+      "expr:jian-hao-jiu-shou"
+    ],
+    "starter": "要是我的话，这红包……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:13:20.100Z",
+  "focus": {
+    "words": [
+      "得以"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9418604651162791,
+    "challengeShare": 0.11136890951276102,
+    "coverageByLevel": {
+      "1": 0.641860465116279,
+      "2": 0.772093023255814,
+      "3": 0.8348837209302326,
+      "4": 0.8744186046511628,
+      "5": 0.9162790697674419,
+      "6": 0.9418604651162791,
+      "7": 0.9767441860465116
+    },
+    "aboveLevel": [
+      "敬",
+      "谜",
+      "剧组",
+      "算账",
+      "当真",
+      "收买",
+      "和气",
+      "知足",
+      "体面",
+      "哎",
+      "主",
+      "栏"
+    ],
+    "gradedAt": "2026-12-12T09:13:20.107Z"
+  }
+}

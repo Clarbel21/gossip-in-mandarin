@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-014",
+  "seriesId": "fans-01",
+  "episode": 14,
+  "level": 6,
+  "title": "封口费的源头",
+  "teaser": "顺着五千块封口费查下去，查到的公司法人，居然是林晚晚。",
+  "teaserEn": "Tracing the 5,000-yuan hush money leads the trio to a company whose legal representative is... Lin Wanwan.",
+  "previously": "磊哥承认杰姐说同框照是公司营销，甜甜刚要退圈就被翻旧账；封号前一天，有人给磊哥转了五千块，备注写着'辛苦费'。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "接上集，那五千块我查了，是公司账号转的，不是个人。",
+      "en": "Picking up from last time — I checked that 5,000 yuan. It was transferred from a company account, not a personal one.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！公司账号？哪个公司肯给营销号透风还倒贴钱？",
+      "en": "Wait, listen to me! A company account? What company leaks tips to a gossip account and pays them on top of it?",
+      "tone": "surprised",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？口说无凭，流水截图发群里。",
+      "en": "Where's the proof? Talk is cheap — send the transaction screenshot to the group.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细，但截图嘛……可以给。",
+      "en": "I can't go into too much detail, but the screenshot... fine, you can have it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "少卖关子。发了？行，我查这公司。",
+      "en": "Stop stalling. Sent it? Okay, I'll look up the company.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "查到了吗？公司叫什么？我怎么心里发毛。",
+      "en": "Found it yet? What's the company called? I'm getting a bad feeling.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "公司叫晚星文化。成立时间是……上个月。果不其然，就是新剧开机前后。",
+      "en": "It's called Wanxing Culture. Registered... last month. Just as I thought — right around when the new drama started filming.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:guo-bu-qi-ran"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "上个月才成立就出手五千？谁开的公司？法人叫什么，快说！",
+      "en": "Registered last month and already paying out five grand? Who owns it? What's the legal rep's name — tell me!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "懂的都懂，这时候法人多半就是个挂名的。",
+      "en": "You know how it works — at this point the legal rep is usually just a name on paper.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我先说我的判断：法人这名字摆明了是有人搅浑水，故意写上去的。",
+      "en": "Here's my read: whoever put that name down as legal rep was clearly muddying the waters on purpose.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiao-hun-shui"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "也可能反过来呢？人家自己给自己下套，先把自己名字放进去，回头一澄清，黑子全被打脸。",
+      "en": "Or maybe it's the opposite? She set the trap for herself — put her own name in first, then clears it up later and slaps all the haters in the face.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xia-tao"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你又来了。这套路把自己拉下水的成本也太高了吧。",
+      "en": "Here you go again. That scheme would cost way too much for someone dragging themselves into scandal.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:la-xia-shui"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "我这是就事论事，你别跟我抬杠。",
+      "en": "I'm just sticking to the facts, don't argue with me for the sake of it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "到底谁在抬杠？",
+      "en": "Who's the one arguing for the sake of it here?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你们俩先停一下。我想起来了，上个月有人私信我，开价五千买我们哥哥的未修图。",
+      "en": "You two, hold on. I just remembered — last month someone DM'd me offering five grand for my unedited photos of our guy.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "然后呢？",
+      "en": "And then?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我没卖。现在才反应过来，那也是下套！五千块收买站姐，这路子也太低级了，气死我了。",
+      "en": "I didn't sell. Now I realize that was a trap too! Five grand to buy off a fan photographer — what a lowball move. I'm so mad.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-tao"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "没卖就对了。磊哥，五千块收你一个号，这人手笔不小。",
+      "en": "Good thing you didn't. Lei, five grand for your one account — this person isn't spending small.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "所以我才收得心安理得嘛。不过这次我打包票，稿子一个字不提拿钱的事，只摆事实。",
+      "en": "Which is why I took it with a clear conscience. But this time I guarantee: the article won't mention the money at all, just the facts.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你上次也这么说，结果呢？千万别再掉链子。",
+      "en": "You said that last time too. And then what happened? Just don't screw it up again.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:diao-lian-zi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "那次是消息来源临时变卦，能怪我吗？",
+      "en": "Last time my source changed their story at the last minute — how is that my fault?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "行了行了，你俩能不能别吵，我脑瓜子嗡嗡的。",
+      "en": "Enough, enough — can you two stop arguing? My head's spinning.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "话说回来，这水是越搅越浑了。我把工商信息调出来，你们听着——法人，林、晚、晚。",
+      "en": "Anyway, the waters are getting muddier by the minute. I pulled up the business registration, listen — legal representative: Lin. Wan. Wan.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "leige",
+      "text": "……",
+      "en": "...",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！这里面肯定有诈！我们哥哥不是那种人，晚晚姐更不可能蠢到用自己名字！",
+      "en": "Wait, listen to me! There's definitely something fishy here! Our guy isn't like that, and Wanwan would never be dumb enough to use her own name!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "我没说是她，我就是如实写。发不发这稿子，你们看着办。",
+      "en": "I never said it was her. I'd just report the facts as they are. Whether this article goes out — you two decide.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "哎，磊哥难得大方一回，把烫手山芋扔给我们了。你品，这操作。",
+      "en": "Well, for once Lei's being generous — tossing this hot potato to us. Just savor that move.",
+      "tone": "teasing",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tou-feng",
+      "term": "透风",
+      "pinyin": "tòu fēng",
+      "meaningEn": "to leak information; to tip someone off",
+      "register": "spoken",
+      "example": "这事还没定，你别往外透风。",
+      "exampleEn": "This isn't decided yet — don't leak it to anyone.",
+      "meaningZh": "泄露消息、透露风声",
+      "usageNote": "Informal, used when someone secretly passes information to others. Neutral tone, common in gossip contexts.",
+      "level": 6
+    },
+    {
+      "id": "expr:guo-bu-qi-ran",
+      "term": "果不其然",
+      "pinyin": "guǒ bù qí rán",
+      "meaningEn": "just as expected; sure enough",
+      "register": "spoken",
+      "example": "我猜他会迟到，果不其然，等了半小时。",
+      "exampleEn": "I guessed he'd be late — sure enough, I waited half an hour.",
+      "meaningZh": "果然，和预料的一样",
+      "usageNote": "Used when reality matches a prediction you made earlier. Slightly emphatic, no negative tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:xia-tao",
+      "term": "下套",
+      "pinyin": "xià tào",
+      "meaningEn": "to set a trap for someone",
+      "register": "spoken",
+      "example": "他故意问错价格，给顾客下套。",
+      "exampleEn": "He deliberately quoted the wrong price to set a trap for customers.",
+      "meaningZh": "设圈套害人",
+      "usageNote": "Informal, describes deliberately setting someone up. Often used with 给 or 被动.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-hun-shui",
+      "term": "搅浑水",
+      "pinyin": "jiǎo hún shuǐ",
+      "meaningEn": "to muddy the waters; to stir things up to hide one's own agenda",
+      "register": "spoken",
+      "example": "本来就吵不清楚，你还来搅浑水？",
+      "exampleEn": "It's already hard to sort out — and you're making it even more confusing?",
+      "meaningZh": "故意把事情弄乱，混淆视听",
+      "usageNote": "Describes someone deliberately making a situation confusing, usually for their own benefit. Mildly critical.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-bao-piao",
+      "term": "打包票",
+      "pinyin": "dǎ bāopiào",
+      "meaningEn": "to guarantee; to give one's word",
+      "register": "spoken",
+      "example": "这事谁能打包票说一定成？",
+      "exampleEn": "Who can guarantee this will definitely work out?",
+      "meaningZh": "保证、担保",
+      "usageNote": "Common in northern colloquial speech. Often used in negative or skeptical contexts: 谁能打包票？",
+      "level": 6
+    },
+    {
+      "id": "expr:diao-lian-zi",
+      "term": "掉链子",
+      "pinyin": "diào liànzi",
+      "meaningEn": "to fail at a crucial moment; to drop the ball",
+      "register": "slang",
+      "example": "比赛最后他居然掉链子了。",
+      "exampleEn": "He actually dropped the ball at the very end of the match.",
+      "meaningZh": "关键时候出问题、不靠谱",
+      "usageNote": "Very colloquial, mild criticism. Used when someone or something fails exactly when it matters.",
+      "level": 5
+    },
+    {
+      "id": "expr:kan-zhe-ban",
+      "term": "看着办",
+      "pinyin": "kàn zhe bàn",
+      "meaningEn": "to handle it as you see fit; to leave the decision to someone",
+      "register": "spoken",
+      "example": "预算就这么点，你自己看着办吧。",
+      "exampleEn": "That's all the budget there is — handle it however you see fit.",
+      "meaningZh": "你自己决定怎么处理",
+      "usageNote": "Often used to push responsibility onto someone else, sometimes with a hint of pressure or passive-aggression.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:la-xia-shui"
+  ],
+  "mission": {
+    "question": "公司法人写的是林晚晚——你觉得她是幕后主使，还是有人故意把她的名字写上去下套、想把她拉下水？",
+    "questionEn": "The company's legal representative is Lin Wanwan — do you think she's behind it, or did someone deliberately put her name there as a trap to drag her down?",
+    "mustUse": [
+      "expr:xia-tao",
+      "expr:guo-bu-qi-ran"
+    ],
+    "starter": "我觉得摆明了是……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:07:34.961Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9080188679245284,
+    "challengeShare": 0.13176470588235295,
+    "coverageByLevel": {
+      "1": 0.5731132075471698,
+      "2": 0.7476415094339622,
+      "3": 0.8254716981132075,
+      "4": 0.8632075471698113,
+      "5": 0.8867924528301887,
+      "6": 0.9080188679245284,
+      "7": 0.964622641509434
+    },
+    "aboveLevel": [
+      "账号",
+      "销",
+      "流水",
+      "截",
+      "出手",
+      "法人",
+      "反过来",
+      "澄清",
+      "未",
+      "收买",
+      "路子",
+      "人手",
+      "心安理得",
+      "瓜子",
+      "搅",
+      "蠢",
+      "如实",
+      "哎",
+      "烫"
+    ],
+    "gradedAt": "2026-12-12T09:07:34.968Z"
+  }
+}

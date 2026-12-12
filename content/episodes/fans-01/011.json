@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-011",
+  "seriesId": "fans-01",
+  "episode": 11,
+  "level": 6,
+  "title": "新站姐卖图了",
+  "teaser": "甜甜刚退坑，新站姐就乱拍还卖钱，还反咬一口？",
+  "teaserEn": "Tiantian just quit as fan-club photographer, and the new one is selling photos — then fires back at her.",
+  "previously": "杰姐承认同框照片是公司安排的营销，磊哥追问他们要不要配合到底；甜甜突然宣布不再当站姐。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "都进来没有？我刚拿到截图，你们先深呼吸一下再看。",
+      "en": "Everyone in? I just got screenshots — take a deep breath before you look.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "别卖关子，发来发来……不是！你们听我说！这拍的是什么啊，全糊了！",
+      "en": "Stop teasing, send it already… What?! What is this garbage? It's all blurry!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "机场跟拍，糊成油画，还标价三十一张？就这？",
+      "en": "Airport paparazzi shots, blurry as oil paintings, and she's charging thirty yuan each? That's it?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "对，新站姐接手不到一周，摆明把粉丝当提款机。懂的都懂。",
+      "en": "Right, new photographer took over less than a week ago and clearly treats fans as an ATM. You know how it is.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我退坑了啊，这跟我没关系，真的。就是……那构图也太差了，光都没对上！",
+      "en": "I quit, okay? This has nothing to do with me, really. It's just… that composition is terrible, the lighting isn't even right!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你语速都快成那样了，还没关系？我看你是看不惯吧。",
+      "en": "You're talking that fast and it's nothing to do with you? Sounds like you just can't stand it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kan-bu-guan"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我们哥哥被拍成那样，谁看不惯谁正常吧！但卖图和拍照水平是一码归一码，我说的是钱的事。",
+      "en": "Anyone would hate seeing our guy photographed like that! But bad photos and selling them are two different things — I'm talking about the money.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-bu-guan",
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "行，那你先划清界限。证据呢？人家明码标价，也许粉丝自愿买，违法吗？",
+      "en": "Fine, you've cut ties though. Where's the evidence? She prices openly, maybe fans buy willingly — is it illegal?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-qing-jie-xian"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细，只能说杰姐那边应该已经在处理了。",
+      "en": "I can't go into detail, but let's just say Jie-jie's side is probably already dealing with it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等等，你们先聊，我私聊她提醒一句，都是为哥哥好，不至于撕破脸吧？",
+      "en": "Wait, keep chatting — I'll DM her a heads-up. We all want the best for him, it won't turn into a fight, right?",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你猜她怎么回？",
+      "en": "Guess how she replied?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "她把聊天记录截图挂超话了！说我退了还跟她较劲，让我少管闲事！",
+      "en": "She screenshotted our chat and posted it! Said I quit but I'm still feuding with her, told me to mind my own business!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shao-guan-xian-shi",
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "得，这下算是公开撕破脸了，热搜素材这不就来了。",
+      "en": "Well, that's an open falling-out now — hot-search material right there.",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "人家好心提醒，她倒先动手？证据呢她也没有啊，就截你一句话。你这反应也太配合她了。",
+      "en": "You gave her a friendly heads-up and she struck first? She has no evidence either, just one line of yours. You're playing right into her hands.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "所以我才生气啊！我退了，图拍成什么样真不归我管，可她不能这么踩我。",
+      "en": "That's why I'm angry! I quit, her photos aren't my problem anymore — but she can't stomp on me like that.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "哎呀，都消消气。要不这样，她这个事儿我写篇稿子，客观分析一下？",
+      "en": "Hey, everyone calm down. How about I write a piece on this, analyze it objectively?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "客观？你这明显是找茬蹭流量吧。标题我都替你想好了：退坑站姐疑云。",
+      "en": "Objective? You're clearly stirring things up for clicks. I've got your headline: 'The mystery of the retired fan photographer.'",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "你说得轻巧，我不写稿谁发工资？流量也是要恰饭的嘛。",
+      "en": "Easy for you to say — who pays my salary if I don't write? Traffic puts food on the table too.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我倒想到一种可能。闹了半天，这个新站姐会不会是公司安排来接盘的？",
+      "en": "Actually, here's a thought. After all this fuss — could the new photographer have been put in place by the company?",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:nao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "我透个底吧，业内确实有这种操作，接手放热度，变相抬价。",
+      "en": "Let me give you a peek behind the curtain — this move does exist in the industry: take over, stir hype, quietly raise prices.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tou-ge-di"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……所以我把位置让出来，反倒给人铺了路？",
+      "en": "…So by stepping aside, I paved the way for this?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你现在才发现？",
+      "en": "You're only realizing that now?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……我才没难过。我就是觉得，白干一年多，有点亏。",
+      "en": "…I'm NOT upset. I just feel like working over a year for nothing was a bit of a loss.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等等，超话有新帖……她、她点名我了。",
+      "en": "Wait, there's a new post in the fan forum… she, she's named me directly.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "写的什么？快念！",
+      "en": "What does it say? Read it out!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "\"甜甜以前也卖过图。\"……不是我，那是集资返图，性质不一样啊！",
+      "en": "\"Tiantian sold photos before too.\"… That wasn't me! That was group-fund photo giveaways, totally different!",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "行，下一集素材齐了。",
+      "en": "Well, next episode's material is all set.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "甜甜，这回你还退坑不关你事吗？",
+      "en": "Tiantian, still nothing to do with you now that you've quit?",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:kan-bu-guan",
+      "term": "看不惯",
+      "pinyin": "kàn bu guàn",
+      "meaningEn": "to can't stand; to dislike (someone's behavior)",
+      "register": "spoken",
+      "example": "我就是看不惯他插队还理直气壮的样子。",
+      "exampleEn": "I just can't stand how he cuts in line and acts like it's totally justified.",
+      "meaningZh": "对某人的做法心里不舒服、不认同",
+      "usageNote": "Very common in daily talk; mildly critical but not rude. Often followed by 的行为/的样子 or used alone.",
+      "level": 5
+    },
+    {
+      "id": "expr:hua-qing-jie-xian",
+      "term": "划清界限",
+      "pinyin": "huà qīng jièxiàn",
+      "meaningEn": "to draw a clear line; to cut ties with something",
+      "register": "neutral",
+      "example": "他辞职那天就跟前同事划清界限，群都退了。",
+      "exampleEn": "The day he resigned he cut ties with his old colleagues — he even left the group chats.",
+      "meaningZh": "明确表示和某事某人不再有关系",
+      "usageNote": "Used when distancing yourself from a person, group, or past action. Slightly serious tone but everyday usage.",
+      "level": 6
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to fall out openly; to stop pretending to be friendly",
+      "register": "spoken",
+      "example": "为了分房子，亲兄弟都撕破脸了。",
+      "exampleEn": "Over splitting the house, even blood brothers stopped pretending to get along.",
+      "meaningZh": "彻底翻脸，不再维持表面和气",
+      "usageNote": "Describes relationships breaking down publicly, friends or business partners. Not rude itself, but implies serious conflict.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhao-cha",
+      "term": "找茬",
+      "pinyin": "zhǎo chá",
+      "meaningEn": "to pick a fight; to nitpick on purpose",
+      "register": "spoken",
+      "example": "他今天明显是找茬，连杯子放的位置都要说两句。",
+      "exampleEn": "He's clearly picking a fight today — he even commented on where the cup was placed.",
+      "meaningZh": "故意挑毛病、找麻烦",
+      "usageNote": "Slightly rude accusation, casual and common. Accusing someone of 找茬 can itself escalate things.",
+      "level": 5
+    },
+    {
+      "id": "expr:shao-guan-xian-shi",
+      "term": "少管闲事",
+      "pinyin": "shǎo guǎn xiánshì",
+      "meaningEn": "mind your own business",
+      "register": "spoken",
+      "example": "我们吵我们的，你少管闲事。",
+      "exampleEn": "We're arguing about our stuff — mind your own business.",
+      "meaningZh": "别管跟自己无关的事",
+      "usageNote": "Blunt and can sound rude, though between friends it can be teasing. Said directly to someone's face it's confrontational.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yī mǎ guī yī mǎ",
+      "meaningEn": "one thing at a time; separate issues should be kept separate",
+      "register": "spoken",
+      "example": "迟到是他不对，但方案不行也得改，一码归一码。",
+      "exampleEn": "Him being late was wrong, but the plan still needs fixing — those are two separate issues.",
+      "meaningZh": "不同的事情分开算，别混在一起",
+      "usageNote": "Everyday phrase for untangling mixed-up arguments. Neutral, useful for staying fair in a dispute.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-de-qing-qiao",
+      "term": "说得轻巧",
+      "pinyin": "shuō de qīngqiǎo",
+      "meaningEn": "easy for you to say",
+      "register": "spoken",
+      "example": "让我一周背两千个单词？你说得轻巧。",
+      "exampleEn": "You want me to memorize two thousand words in a week? Easy for you to say.",
+      "meaningZh": "你站着说话不腰疼，事情没那么简单",
+      "usageNote": "A mildly defensive retort when someone downplays your difficulty. Common in arguments, not rude but pointed.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tou-ge-di",
+    "expr:jiao-jin",
+    "expr:nao-le-ban-tian"
+  ],
+  "mission": {
+    "question": "甜甜已经退坑了，新站姐卖图到底跟她有没有关系？你觉得她该忍着不管，还是撕破脸刚回去？",
+    "questionEn": "Tiantian already quit — is the new photographer's photo-selling really her business? Should she stay out of it or fight back openly?",
+    "mustUse": [
+      "expr:shao-guan-xian-shi",
+      "expr:yi-ma-gui-yi-ma"
+    ],
+    "starter": "我觉得吧，退坑了就应该……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:04:24.712Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9035087719298246,
+    "challengeShare": 0.12280701754385964,
+    "coverageByLevel": {
+      "1": 0.5855263157894737,
+      "2": 0.7149122807017544,
+      "3": 0.8157894736842105,
+      "4": 0.8486842105263158,
+      "5": 0.8771929824561403,
+      "6": 0.9035087719298246,
+      "7": 0.9671052631578947
+    },
+    "aboveLevel": [
+      "截",
+      "糊",
+      "油画",
+      "标",
+      "接手",
+      "粉丝",
+      "坑",
+      "码",
+      "素材",
+      "好心",
+      "哎呀",
+      "消",
+      "要不",
+      "蹭",
+      "流量",
+      "业",
+      "反倒",
+      "集资"
+    ],
+    "gradedAt": "2026-12-12T09:04:24.718Z"
+  }
+}

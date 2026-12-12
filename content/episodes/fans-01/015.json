@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-015",
+  "seriesId": "fans-01",
+  "episode": 15,
+  "level": 6,
+  "title": "晚晚开直播了",
+  "teaser": "林晚晚突然开直播说要澄清一切，全网围观，结果最后一句让甜甜当场破防。",
+  "teaserEn": "Lin Wanwan suddenly goes live to \"clear everything up\" — and her final line leaves Tiantian speechless.",
+  "previously": "磊哥查到那五千块是从公司账号转的，还拿到了一份疑似林晚晚策划热身的文档，把发不发稿的决定扔给了甜甜和小鱼。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoyu",
+      "text": "都进来了？先别吵，我把链接甩群里了——林晚晚十一点半开直播，标题写的是'澄清一切'。",
+      "en": "Everyone here? Don't start arguing yet — I dropped the link in the group. Lin Wanwan's going live at 11:30, the title says 'Clearing Everything Up.'",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "来了来了，我下午就听到风声了，杰姐那边今天声明改了八稿，懂的都懂。",
+      "en": "Here, here. I heard about it this afternoon — Jie Jie's team has been revising their statement all day. You know what that means.",
+      "tone": "confiding",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ting-dao-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "等一下，你昨天不是打包票说那份文档是假的，就是她这边透风的吗？现在怎么又改口了？",
+      "en": "Wait, didn't you guarantee yesterday that the document was fake and she was the one leaking? Why are you changing your story now?",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:tou-feng",
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "那、那个……风向变了嘛，消息多的时候我也得跟着跑，这个我不能说太细。",
+      "en": "Well... the wind changed! When there's a flood of tips I have to keep up. I can't go into detail on that.",
+      "tone": "deadpan",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！直播还没开播呢，热搜就传开了，摆明了有人提前造势！",
+      "en": "No! Listen to me! The live hasn't even started and it's already spread everywhere — someone obviously engineered this hype in advance!",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:chuan-kai-le",
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "这不就是剧宣吗？澄清是走形式，观众真正想问的是我们哥哥到底喜不喜欢她，这怎么说得清！",
+      "en": "This is just drama promotion! The 'clarification' is just for show — what people really want to know is whether our guy actually likes her. How can that ever be cleared up?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-xing-shi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎，开播了开播了！她手里拿着纸，看来真要好好说说。",
+      "en": "Oh, it's starting! She's holding papers in her hand — looks like she's really going to talk it through.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "第一句就是'这事说来话长'，好家伙，铺垫都安排上了。",
+      "en": "Her first line is 'it's a long story.' Wow, she's got the buildup all planned out.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shuo-lai-hua-chang"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "她从进组第一天聊到凌晨两点那顿饭，说只是对戏，纯工作，你们看她眼神，稳得很。",
+      "en": "She's going from her first day on set to that 2 a.m. dinner — says they were just rehearsing lines, purely work. Look at her eyes, rock steady.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "稳什么稳！对戏对到凌晨两点？我看那顿饭才是重点吧！",
+      "en": "Steady, my foot! Rehearsing till 2 a.m.? I think that dinner is the real point!",
+      "tone": "annoyed",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我把她哭的那段截了屏，还把表情都做成表情包了，你品，这眼泪来得时机多好。",
+      "en": "I screenshotted the part where she teared up and turned the expressions into a meme set. Notice how well-timed those tears are.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "你们看评论区，一半都是男性观众在刷礼物，这数据也太没谱儿了吧，平时她直播间哪有这阵仗。",
+      "en": "Look at the comments — half the gifts are from male viewers. These numbers make no sense; her livestreams are never this hyped.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-pur"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "唱歌那段也别看了，她那歌唱给谁听，心里没数吗。",
+      "en": "Skip the singing part too. Who do you think that song is for? She knows exactly.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "等等！她刚才说'公司让我说哪句我就说哪句'——说完还愣了一下！这就是实锤啊兄弟们！",
+      "en": "Wait! She just said 'I say whatever the company tells me to say' — and then froze for a second! That's solid proof, guys!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不对，她笑了一下，说了句'哎，说多了'……这感觉不像说漏，倒像背好的台词。",
+      "en": "No, she smiled and went 'oops, said too much'... that doesn't feel like a slip. More like a rehearsed line.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你品。她是故意说给我们听的——给全网听的。配合演一场'被迫营业'，反而显得真。",
+      "en": "Think about it. She said that on purpose — for all of us to hear. Playing 'forced to do this' actually makes it look real.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我才没破防！无语，你们总把我当小孩。话说回来，人家团队见好就收，收个尾多体面。",
+      "en": "I'm not shaken! Ugh, you all treat me like a kid. Anyway, her team should quit while they're ahead — end it with some dignity.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "体面不了了你看，她放下纸了，凑近镜头，这是有准备的话——",
+      "en": "No dignity incoming — look, she put down the papers and leaned toward the camera. She's got a prepared line—",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "她说……'最后，我要感谢一个叫甜甜的女孩。'",
+      "en": "She's saying... 'Lastly, I want to thank a girl called Tiantian.'",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……她、她怎么知道我叫甜甜？我小号都没用真名！",
+      "en": "...How does she know my name is Tiantian? I don't even use my real name on my alt account!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "完了，甜甜你上热搜了，词条已经挂上了——#林晚晚感谢粉丝#，你是粉丝代表？",
+      "en": "Oh no, Tiantian, you're trending — the hashtag is up: #LinWanwanThanksAFan#. You're the fan representative now?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你还在发呆？下播了都。别想了，人家心里有数才敢点你名。问题是你现在接不接这个招。",
+      "en": "Are you still frozen? She's already ended the stream. Stop zoning out — she only dared name you because she knows exactly what she's doing. The question is whether you take the bait.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "接什么招啊！我明天还得上学呢！……但你先别挂，我总觉得这事跟磊哥那份文档脱不了关系。",
+      "en": "Take what bait?! I have school tomorrow!... But don't hang up yet — I can't shake the feeling this is tied to that document of Leige's.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你猜呢？要是你是甜甜，明天是删号跑路，还是大大方方回应一句？来，说说你的选择。",
+      "en": "What do you think? If you were Tiantian, would you delete your account and run tomorrow, or respond openly? Come on, tell us your pick.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-lai-hua-chang",
+      "term": "说来话长",
+      "pinyin": "shuō lái huà cháng",
+      "meaningEn": "it's a long story",
+      "register": "spoken",
+      "example": "你问我为什么搬回家住？说来话长，改天慢慢跟你讲。",
+      "exampleEn": "You're asking why I moved back home? It's a long story — I'll tell you another day.",
+      "meaningZh": "事情复杂，得从头讲很久",
+      "usageNote": "Used to avoid explaining something complicated right away; often signals the speaker wants to skip details. Neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:ting-dao-feng-sheng",
+      "term": "听到风声",
+      "pinyin": "tīng dào fēng shēng",
+      "meaningEn": "to catch wind of something; to hear rumors",
+      "register": "spoken",
+      "example": "我听到风声说公司年底要裁员，你也小心点。",
+      "exampleEn": "I caught wind that the company might lay people off at year-end — you should watch out too.",
+      "meaningZh": "提前听到一点消息或传闻",
+      "usageNote": "Common for hearing unofficial news before it's public. Casual, slightly gossipy flavor.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-kai-le",
+      "term": "传开了",
+      "pinyin": "chuán kāi le",
+      "meaningEn": "the news has spread",
+      "register": "spoken",
+      "example": "他俩分手的事才一天就在公司传开了。",
+      "exampleEn": "News of their breakup spread through the office in just one day.",
+      "meaningZh": "消息扩散，很多人都知道了",
+      "usageNote": "Very common for gossip or news spreading fast. Neutral.",
+      "level": 5
+    },
+    {
+      "id": "expr:bai-ming-le",
+      "term": "摆明了",
+      "pinyin": "bǎi míng le",
+      "meaningEn": "clearly; it's obvious (often negative)",
+      "register": "spoken",
+      "example": "他提前半小时到就为了抢靠窗的座，摆明了没打算让我们。",
+      "exampleEn": "He arrived half an hour early just to grab the window seat — clearly never intended to leave it for us.",
+      "meaningZh": "明摆着，很明显（常带不满）",
+      "usageNote": "States that someone's intention is obvious, usually with a critical or frustrated tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-xing-shi",
+      "term": "走形式",
+      "pinyin": "zǒu xíngshì",
+      "meaningEn": "to go through the motions; a mere formality",
+      "register": "spoken",
+      "example": "那个培训就是走形式，签个字就完事了。",
+      "exampleEn": "That training was just a formality — you sign and it's over.",
+      "meaningZh": "只做样子，不是真解决问题",
+      "usageNote": "Slightly critical, implying the process is hollow or for show.",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while you're ahead",
+      "register": "spoken",
+      "example": "你炒股已经赚了三成了，见好就收吧，别贪。",
+      "exampleEn": "Your stocks are already up thirty percent — quit while you're ahead, don't get greedy.",
+      "meaningZh": "情况正好就及时停下来",
+      "usageNote": "Advice or judgment about stopping at the right moment; often used when someone risks overreaching.",
+      "level": 6
+    },
+    {
+      "id": "expr:mei-pur",
+      "term": "没谱儿",
+      "pinyin": "méi pǔr",
+      "meaningEn": "unreliable; not credible; sketchy",
+      "register": "slang",
+      "example": "这个中介报价一天一个样，太没谱儿了。",
+      "exampleEn": "This agent gives a different price every day — so unreliable.",
+      "meaningZh": "不可靠、不靠谱",
+      "usageNote": "Very colloquial; describes people, info, or numbers that can't be trusted. Not rude, just casual.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tou-feng",
+    "expr:da-bao-piao",
+    "expr:xin-li-you-shu"
+  ],
+  "mission": {
+    "question": "你觉得林晚晚最后感谢甜甜，是真心还是套路？换你是甜甜，接下来你会怎么接招？",
+    "questionEn": "Do you think Lin Wanwan's thank-you to Tiantian was sincere or a calculated move? If you were Tiantian, what would you do next?",
+    "mustUse": [
+      "expr:bai-ming-le",
+      "expr:jian-hao-jiu-shou"
+    ],
+    "starter": "我觉得她是故意的，摆明了……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:08:31.031Z",
+  "focus": {
+    "words": [
+      "男性",
+      "歌唱"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9368029739776952,
+    "challengeShare": 0.10018552875695733,
+    "coverageByLevel": {
+      "1": 0.6245353159851301,
+      "2": 0.758364312267658,
+      "3": 0.8382899628252788,
+      "4": 0.8847583643122676,
+      "5": 0.9070631970260223,
+      "6": 0.9368029739776952,
+      "7": 0.9776951672862454
+    },
+    "aboveLevel": [
+      "甩",
+      "澄清",
+      "文",
+      "哎",
+      "好家伙",
+      "垫",
+      "凌晨",
+      "眼神",
+      "截",
+      "愣",
+      "锤",
+      "体面",
+      "凑",
+      "粉丝",
+      "发呆",
+      "删"
+    ],
+    "gradedAt": "2026-12-12T09:08:31.039Z"
+  }
+}

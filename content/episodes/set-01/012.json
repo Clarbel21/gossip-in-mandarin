@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-012",
+  "seriesId": "set-01",
+  "episode": 12,
+  "level": 6,
+  "title": "换掉导演？",
+  "teaser": "陆铭放话不换导演就撤，剧组一夜之间站好了队。",
+  "teaserEn": "Lu Ming threatens to walk unless the director's replaced, and overnight the crew picks sides.",
+  "previously": "上一集：钱总失踪三天突然回片场，大家发现白露和钱总住同一家酒店，猜她就是金主；收工时陆铭还私下找小七借了场记本。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "你俩凑过来，我跟你说个大的——陆铭昨晚放话，不换导演他一天都不驻组。",
+      "en": "Come here, you two—I've got big news. Last night Lu Ming said if they don't replace the director, he's off the set.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？撤了这剧还拍什么？",
+      "en": "No way? If he walks, what happens to the show?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "今早他当着半个组的人给胖哥甩脸色，那脸拉得，粉底都盖不住。",
+      "en": "This morning he gave the director attitude in front of half the crew—his face was so sour even foundation couldn't cover it.",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuai-lian-se"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，我本子上记着呢。白露开机前三天才顶上来，剧本天天改。",
+      "en": "Wait, I've got it written down. Bailu only stepped in three days before filming started, and the script changed every day.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "对，陆铭就憋着这口气呢，嫌一个网红瞎指挥，今天逮着机会就挑刺。",
+      "en": "Right, and Lu Ming's been holding that grudge—thinks an influencer has no business directing, and now he's nitpicking at every chance.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那后来呢？钱总没出面管管？",
+      "en": "Then what? Didn't Boss Qian step in?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "来了。刚才在片场，笑眯眯一句'大家看着办'，转身就走。",
+      "en": "He did. Just now on set, he smiled and said 'you all figure it out,' and walked off.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "明摆着嘛，他这是把刀递到大家手里，让底下人自己站队。",
+      "en": "It's obvious—he's handing everyone the knife, letting the crew pick sides on their own.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zhan-dui",
+        "expr:ming-bai-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "所以现在化妆间已经分两派了？",
+      "en": "So the makeup room's already split into two camps?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "年轻场务都随大溜站陆铭那边，毕竟人家当年红过，脸熟。",
+      "en": "The young stagehands just follow the crowd to Lu Ming's side—he was famous once, everyone knows his face.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:sui-da-liu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我呢，嘴上劝大家别伤和气，其实……有人昨晚请我吃饭来着。",
+      "en": "Me? I told everyone to keep the peace—but, well... someone took me out to dinner last night.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "谁？白露团队？你收了人家饭还两头装好人？",
+      "en": "Who? Bailu's team? You took their dinner and you're still playing peacemaker?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "劝你别掺和。陆铭白露开会全靠胖哥补台，人家俩人愣是不领情。",
+      "en": "I'd stay out of it. Every time Lu Ming and Bailu clash, the director covers for them, and neither appreciates it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-ling-qing",
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "还补台呢？我看胖哥那天被他们气得话都说不出。",
+      "en": "Cover for them? I saw the director so mad he couldn't even get a word out.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "他一发话俩人就抬杠，一句顶一句。剧组嘛，老牌明星碰上新导演，历来如此。",
+      "en": "Every time he says something, they talk back, line for line. On set, an old star versus a new director—story as old as time.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "你们再听我一句——白露其实提前给陆铭打过招呼，剧本好几场戏是照他的戏路改的。",
+      "en": "Listen to me though—Bailu actually gave Lu Ming a heads-up early on; several scenes were rewritten around his acting style.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那他干嘛还闹？",
+      "en": "Then why is he still making a fuss?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "人家偏不领这个情。这里头的事儿啊，遮瑕都盖不住，你自己品。",
+      "en": "And he just wouldn't accept the gesture. There's more going on here than makeup can cover—read between the lines.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laozhao",
+      "text": "品不出来就少说话，多干活。这条要开拍了。",
+      "en": "If you can't figure it out, keep your head down and do your work. They're about to roll.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "哎对了，场记本还回来了，我核一下记录——我的天，这儿有条十年前的。",
+      "en": "Oh right, my logbook came back, let me check the records—oh my god, there's an entry from ten years ago.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "当年有个替身小姑娘摔伤了退组……监护人那栏，写的是陆铭。",
+      "en": "Back then a young stunt double got hurt and left the show... and in the guardian column, it says Lu Ming.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "她哥？！那他这么折腾，到底是为剧本，还是为别的？",
+      "en": "Her brother?! So is all this drama about the script, or about something else?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "换你是剧组的人，你站哪边？说说看。",
+      "en": "If you were on this crew, which side would you take? Tell me.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhan-dui",
+      "term": "站队",
+      "pinyin": "zhàn duì",
+      "meaningEn": "to pick a side in a conflict",
+      "register": "spoken",
+      "example": "公司两个副总闹矛盾，我们这些小员工被迫站队。",
+      "exampleEn": "The two VPs are feuding, so us little employees are forced to pick a side.",
+      "meaningZh": "在争斗或分歧中选择支持某一方",
+      "usageNote": "职场、办公室政治里特别常用，带一点站边就被卷入的意味，中性偏口语。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuai-lian-se",
+      "term": "甩脸色",
+      "pinyin": "shuǎi liǎn sè",
+      "meaningEn": "to show displeasure on one's face; give someone attitude",
+      "register": "spoken",
+      "example": "他心情不好也不说，回家就给我甩脸色。",
+      "exampleEn": "He's in a bad mood but won't say it—he just gives me the cold shoulder at home.",
+      "meaningZh": "把不满摆在脸上，给人看冷脸",
+      "usageNote": "比\"发脾气\"轻，强调不直说、只用表情表达不满，口语常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:tiao-ci",
+      "term": "挑刺",
+      "pinyin": "tiāo cì",
+      "meaningEn": "to nitpick; deliberately find fault",
+      "register": "spoken",
+      "example": "我做菜他非要挑刺，说盐放多了。",
+      "exampleEn": "No matter what I cook, he has to nitpick—says I put in too much salt.",
+      "meaningZh": "故意找毛病、吹毛求疵",
+      "usageNote": "强调带着情绪故意找茬，比单纯\"提意见\"负面，日常口语。",
+      "level": 5
+    },
+    {
+      "id": "expr:tai-gang",
+      "term": "抬杠",
+      "pinyin": "tái gàng",
+      "meaningEn": "to bicker for the sake of arguing; talk back and contradict",
+      "register": "spoken",
+      "example": "别跟他抬杠了，他就爱唱反调。",
+      "exampleEn": "Stop arguing with him—he just loves playing devil's advocate.",
+      "meaningZh": "故意唱反调、争来争去",
+      "usageNote": "常用于熟人拌嘴或会上顶嘴，语气可轻可重，口语高频。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-ling-qing",
+      "term": "不领情",
+      "pinyin": "bù lǐng qíng",
+      "meaningEn": "to not appreciate someone's goodwill",
+      "register": "spoken",
+      "example": "我好心开车送她，她还嫌我绕路，真不领情。",
+      "exampleEn": "I kindly drove her there, and she complained I took a detour—so unappreciative.",
+      "meaningZh": "别人对你好或帮你，你却不接受、不感激",
+      "usageNote": "带埋怨语气，说话的人通常替付出的一方抱不平。",
+      "level": 5
+    },
+    {
+      "id": "expr:sui-da-liu",
+      "term": "随大溜",
+      "pinyin": "suí dà liū",
+      "meaningEn": "to go along with the crowd",
+      "register": "spoken",
+      "example": "大家报什么班我就报什么班，纯粹随大溜。",
+      "exampleEn": "I just sign up for whatever class everyone else signs up for—purely following the crowd.",
+      "meaningZh": "跟着大多数人走，自己不拿主意",
+      "usageNote": "略带贬义但不刻薄，说自己时可以是自嘲。",
+      "level": 6
+    },
+    {
+      "id": "expr:shang-he-qi",
+      "term": "伤和气",
+      "pinyin": "shāng hé qì",
+      "meaningEn": "to hurt the harmony between people",
+      "register": "spoken",
+      "example": "都是老同学，为了这点钱伤和气不值得。",
+      "exampleEn": "We're all old classmates—not worth ruining the friendship over this little money.",
+      "meaningZh": "吵架或翻脸，破坏彼此关系",
+      "usageNote": "劝架、打圆场时高频出现，常和\"别\"\"不至于\"连用。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ming-bai-zhe",
+    "expr:bu-tai"
+  ],
+  "mission": {
+    "question": "陆铭逼宫换导演，白露团队又暗中示好——你是站陆铭那边，还是站白露那边？",
+    "questionEn": "Lu Ming is pushing to replace the director while Bailu's team quietly courts the crew—which side are you on?",
+    "mustUse": [
+      "expr:zhan-dui",
+      "expr:shang-he-qi"
+    ],
+    "starter": "要我站队的话，我肯定站……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:14:56.839Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9153005464480874,
+    "challengeShare": 0.11748633879781421,
+    "coverageByLevel": {
+      "1": 0.5710382513661202,
+      "2": 0.73224043715847,
+      "3": 0.7950819672131147,
+      "4": 0.8442622950819673,
+      "5": 0.8907103825136612,
+      "6": 0.9153005464480874,
+      "7": 0.9836065573770492
+    },
+    "aboveLevel": [
+      "凑",
+      "撤",
+      "当着",
+      "粉",
+      "憋",
+      "口气",
+      "瞎",
+      "逮",
+      "眯",
+      "化妆",
+      "掺",
+      "愣",
+      "剧组",
+      "碰上",
+      "历来",
+      "情",
+      "遮",
+      "哎",
+      "核",
+      "替身",
+      "监护",
+      "栏",
+      "折腾"
+    ],
+    "gradedAt": "2026-12-12T09:14:56.845Z"
+  }
+}

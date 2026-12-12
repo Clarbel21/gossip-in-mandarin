@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-007",
+  "seriesId": "set-01",
+  "episode": 7,
+  "level": 6,
+  "title": "导演冲灯光组发飙",
+  "teaser": "胖哥片场大火，专拿灯光组开刀，老赵一句话没说。",
+  "teaserEn": "Director Pang explodes on set and takes it all out on the lighting crew. Old Zhao says not one word.",
+  "previously": "上一集：陆铭被拍到片场摔剧本骂人，词条说他是“耍大牌”，可小七的本子记得清清楚楚，时间对不上，是三天前的旧料。钱总还突然说要亲自来片场看戏。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，过来过来，我跟你说，今早胖哥炸了，一条戏拍了四十遍。",
+      "en": "Xiaoqi, come here, come here. I'm telling you, Pang exploded this morning — forty takes on one scene.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "四十遍？我本子上记着呢，最后他不冲演员，冲灯光组开刀，当着全组的面。",
+      "en": "Forty takes? It's in my notebook — at the end he didn't go after the actors, he took it out on the lighting crew, in front of everyone.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "话难听得哟，我这儿遮瑕都盖不住。你快还原一下现场。",
+      "en": "The things he said — no concealer could cover it. Come on, walk me through what happened.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第一，那场是总统乘坐专机回国，台词里有“人权”两个字，白露念得倒是挺顺。",
+      "en": "First: the scene was the president riding the presidential plane home. The line had the words 'human rights' in it, and Bai Lu actually read it smoothly.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第二，灯一直闪。胖哥脸涨得通红，说灯光组是故意的，摆明了是找茬。",
+      "en": "Second, the lights kept flickering. Pang went bright red and said the lighting crew did it on purpose — clearly picking a fight.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "你猜怎么着，胖哥上礼拜刚被钱总当众训了一顿，下不来台呢。",
+      "en": "Guess what — Pang just got publicly chewed out by Boss Qian last week. Couldn't save face at all.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "跟新官上任三把火似的，在片场立威。灯光组就是替钱总背锅的。",
+      "en": "It's like a new official lighting three fires — he's flexing on set. The lighting crew is just taking the fall for Boss Qian.",
+      "tone": "twist",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-guan-shang-ren-san-ba-huo",
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那老赵呢？",
+      "en": "What about Old Zhao?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "他就站在灯杆底下，脸上连点表情都没有。这才吓人。",
+      "en": "He just stood there under the light pole, not a hint of expression on his face. That's the scary part.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我最佩服这个。被骂那么难听还真能沉住气，一句话不说。",
+      "en": "That's what I admire most. Getting chewed out like that and still keeping his cool, not a word.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "这叫修养。换我早顶回去了——剧本都改了八遍，灯的走位全跟着换，这不就得寸进尺嘛。",
+      "en": "That's called class. I'd have talked back ages ago — the script changed eight times and all the lighting positions followed. That's just giving an inch and taking a mile.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "也是，改到最后白露手里还多了一把剑当道具，谁记得住啊。",
+      "en": "True. By the last rewrite Bai Lu was even holding a sword as a prop — who can keep track?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，什么事都有。",
+      "en": "It's a film set — anything can happen.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "哎，赵师傅，您别往心里去啊。",
+      "en": "Hey, Master Zhao, don't take it to heart.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "导演发火，不冲人，冲的是戏。下午那场总统亲自驾驶直升机、最后去墓地祭拜的戏，灯调好了就一条过。",
+      "en": "When a director blows up, it's not at the person, it's at the scene. This afternoon's scene — the president personally piloting the helicopter, then paying respects at the tomb — lights set right and it's one take.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "你们俩，少说话，多干活。",
+      "en": "You two — talk less, work more.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "听见没，赵师傅这是在帮胖哥打圆场呢。",
+      "en": "Hear that? Master Zhao's smoothing things over for Pang.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yuan-chang"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "要么就是真没往心里去。不过咱小点声，隔墙有耳。",
+      "en": "Or he genuinely didn't take it to heart. Either way, keep it down — walls have ears.",
+      "tone": "hook",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ge-qiang-you-er"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第二天早上，我一对场记表，不对啊，灯光组就仨人，老赵没来。",
+      "en": "The next morning, checking the call sheet — something's off. The lighting crew is only three people. Old Zhao didn't show up.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "电话呢？",
+      "en": "Did you call him?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "打了两遍，不接。不会吧，他这是给谁甩脸色？",
+      "en": "Called twice, no answer. No way — who is he giving the silent treatment to?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuai-lian-se"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，他要是真走了，咱们这剧够呛能拍完。",
+      "en": "Oh my god — if he's really gone, this production is unlikely to ever finish shooting.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "胖哥今早脸色更难看，没提老赵一个字，就说了俩字：开机。",
+      "en": "Pang's face looked even worse this morning. Didn't mention Old Zhao once. Just said two words: 'Roll camera.'",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "所以他要真是憋着什么，下一集咱们就知道了。",
+      "en": "So if he really is holding something back, we'll find out next episode.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "换成有人当着大家的面给你甩脸色，你是当场顶回去，还是先沉住气？评论区说说呗。",
+      "en": "If someone gave you attitude right in front of everyone, would you talk back on the spot or keep your cool first? Tell us in the comments.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:shuai-lian-se",
+        "expr:chen-zhu-qi"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xin-guan-shang-ren-san-ba-huo",
+      "term": "新官上任三把火",
+      "pinyin": "xīn guān shàng rèn sān bǎ huǒ",
+      "meaningEn": "a new official lights three fires — newcomers make a show of energy at first",
+      "register": "spoken",
+      "example": "他刚当上组长就改了一堆规矩，真是新官上任三把火。",
+      "exampleEn": "He changed a bunch of rules as soon as he became team lead — classic new-broom behavior.",
+      "meaningZh": "新上任的人一开始总是干劲十足、大刀阔斧",
+      "usageNote": "A fixed saying used to explain why someone new is acting intense. Neutral, slightly knowing tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuai-lian-se",
+      "term": "甩脸色",
+      "pinyin": "shuǎi liǎn sè",
+      "meaningEn": "to show displeasure on one's face; to give someone the cold shoulder",
+      "register": "spoken",
+      "example": "他不同意也不直说，成天给人甩脸色。",
+      "exampleEn": "He won't say he disagrees outright — he just walks around pulling faces at people.",
+      "meaningZh": "用难看的表情表示不满，让对方看",
+      "usageNote": "Everyday spoken phrase, mildly critical of the person doing it.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhao-cha",
+      "term": "找茬",
+      "pinyin": "zhǎo chá",
+      "meaningEn": "to pick a fight; to nitpick on purpose",
+      "register": "spoken",
+      "example": "老板今天连我的标点都改，是不是故意找茬？",
+      "exampleEn": "The boss is even correcting my punctuation today — is he picking on me on purpose?",
+      "meaningZh": "故意挑毛病，找麻烦",
+      "usageNote": "Very common spoken word; accusing someone of 找茬 is a direct accusation, so mind the context.",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-guo",
+      "term": "背锅",
+      "pinyin": "bēi guō",
+      "meaningEn": "to take the blame for something you didn't do; to be the scapegoat",
+      "register": "slang",
+      "example": "项目黄了，最后是我们实习生背锅。",
+      "exampleEn": "The project flopped and in the end the intern took the blame.",
+      "meaningZh": "替别人承担过错，当替罪羊",
+      "usageNote": "Casual slang, extremely common online and at work. Sympathetic tone toward the person blamed.",
+      "level": 6
+    },
+    {
+      "id": "expr:chen-zhu-qi",
+      "term": "沉住气",
+      "pinyin": "chén zhù qì",
+      "meaningEn": "to keep calm; to hold one's composure under pressure",
+      "register": "spoken",
+      "example": "面试时不管对方问什么，先沉住气再回答。",
+      "exampleEn": "In an interview, whatever they ask, stay calm before you answer.",
+      "meaningZh": "遇到事情保持冷静，不慌不急",
+      "usageNote": "Encouraging phrase, often used as advice. The negative form is 沉不住气.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-yuan-chang",
+      "term": "打圆场",
+      "pinyin": "dǎ yuán chǎng",
+      "meaningEn": "to smooth things over; to defuse an awkward situation",
+      "register": "spoken",
+      "example": "俩人吵起来了，还是服务员过来打了个圆场。",
+      "exampleEn": "The two of them started arguing, and in the end the waiter stepped in to smooth things over.",
+      "meaningZh": "调解尴尬或冲突，让场面缓和下来",
+      "usageNote": "Neutral, positive connotation — the person doing it is helping, not taking sides.",
+      "level": 6
+    },
+    {
+      "id": "expr:gou-qiang",
+      "term": "够呛",
+      "pinyin": "gòu qiàng",
+      "meaningEn": "unlikely; things look bad; a tall order",
+      "register": "spoken",
+      "example": "半小时内赶到机场？够呛。",
+      "exampleEn": "Get to the airport in half an hour? Not gonna happen.",
+      "meaningZh": "表示很难办成、情况不妙",
+      "usageNote": "Very common northern colloquialism, standard in Mandarin speech. Casual, honest assessment.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ge-qiang-you-er",
+    "expr:xia-bu-lai-tai",
+    "expr:de-cun-jin-chi"
+  ],
+  "mission": {
+    "question": "你要是老赵，被导演当着全组的面甩脸色，你会当场顶回去，还是先沉住气？老赵一句话不说，你觉得是真大度，还是心里憋着更大的事？",
+    "questionEn": "If you were Old Zhao, publicly chewed out by the director, would you talk back on the spot or keep your cool? Do you think Zhao's silence is real class — or is he holding something bigger back?",
+    "mustUse": [
+      "expr:chen-zhu-qi"
+    ],
+    "starter": "要我说，老赵这次真得沉住气，毕竟导演是拿灯光组开刀……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:10:30.572Z",
+  "focus": {
+    "words": [
+      "驾驶",
+      "乘坐",
+      "杆",
+      "剑",
+      "墓",
+      "人权"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9234828496042217,
+    "challengeShare": 0.14659685863874344,
+    "coverageByLevel": {
+      "1": 0.5488126649076517,
+      "2": 0.7282321899736148,
+      "3": 0.783641160949868,
+      "4": 0.8390501319261213,
+      "5": 0.8918205804749341,
+      "6": 0.9234828496042217,
+      "7": 0.9656992084432717
+    },
+    "aboveLevel": [
+      "当着",
+      "遮",
+      "还原",
+      "当众",
+      "训",
+      "吓人",
+      "佩服",
+      "道具",
+      "剧组",
+      "哎",
+      "发火",
+      "墓地",
+      "祭",
+      "憋",
+      "换成"
+    ],
+    "gradedAt": "2026-12-12T09:10:30.579Z"
+  }
+}

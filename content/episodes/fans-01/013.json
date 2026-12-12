@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-013",
+  "seriesId": "fans-01",
+  "episode": 13,
+  "level": 6,
+  "title": "磊哥被封号了",
+  "teaser": "磊哥的公众号一夜被封，他说是风声紧，小鱼一问细节，事情就不简单了。",
+  "teaserEn": "Lei-ge's official account got banned overnight — he blames a crackdown, but when Xiao-yu pushes for details, things get complicated.",
+  "previously": "杰姐承认同框照是公司安排的营销，磊哥追问要不要配合到底；甜甜刚宣布不当站姐，就被人翻出两年前卖图的截图，大家盯着一个注销得蹊跷的小号，等磊哥出稿。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "来了来了。别问，先听我说——我的号，没了。",
+      "en": "I'm here, I'm here. Don't ask, just listen — my account, it's gone.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "什么意思？封了？昨晚那篇不是发得好好的吗？",
+      "en": "What do you mean? Banned? Wasn't yesterday's post up and running fine?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "发出去两小时就没的。我申诉了三回，全驳回，复盘稿只能发到备份号上，好不容易才弄出来。",
+      "en": "It got taken down two hours after posting. I appealed three times, all rejected — I could only put the recap on my backup account, took forever to get it out.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说，该不会是写到我们哥哥了吧？谁又放假料了？",
+      "en": "No no, listen to me! Don't tell me it was about our boy again? Who's spreading fake leaks this time?",
+      "tone": "curious",
+      "pauseAfterMs": 150
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细，反正稿里提到几个词，什么游行啊，毒品啊，平台一看直接判违规。",
+      "en": "I can't go into too much detail. Let's just say the piece mentioned a few words — marches, narcotics — and the platform flagged it instantly.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "就因为几个词？连个理由都不给你？这也太……无语了！",
+      "en": "Just because of a few words? They won't even give you a reason? That's just... unbelievable!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "我能怎么办，吃哑巴亏呗。",
+      "en": "What can I do? Suffer in silence, I guess.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chi-ya-ba-kui"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "等一下。申诉三回，回回驳回，回回秒回——系统走过场都不带这么齐的。",
+      "en": "Hold on. Three appeals, three rejections, each instant — even a rubber-stamp system isn't this efficient.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zou-guo-chang"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "摆明了有人打过招呼。证据呢？",
+      "en": "Someone clearly made a call. Where's the proof?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "哎呀，最近风声紧，懂的都懂，你让我细说我也说不了。",
+      "en": "Come on, the climate's tense right now. You know how it is. Even if you push me, I can't elaborate.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:feng-sheng-jin"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你品，每次问到关键处你就打哈哈。",
+      "en": "Think about it — every time we hit the key point, you deflect.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "小鱼你少翻旧账了行不行？磊哥号都没了你还踩。",
+      "en": "Xiao-yu, quit digging up old grievances, okay? Lei-ge just lost his account and you're still piling on.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "这样，我在新平台帮你拉个新号，粉丝我来导流，算我给你补台。",
+      "en": "Look, I'll set you up a new account on another platform, funnel my followers over — consider it me having your back.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "……谢谢。说实话，被你们这么一弄，我还挺不好意思的。",
+      "en": "...Thanks. Honestly, having you two do all this, I feel a bit embarrassed.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先别感动。我就一个问题：封号前一天那篇稿，料是谁给你的？",
+      "en": "Save the gratitude. One question first: the piece the day before the ban — who fed you that material?",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "啊？这个……行业里来料很正常嘛，哪能什么都交代。",
+      "en": "Huh? That... sources come in all the time in this business, can't account for everything.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "敢情你早听出味儿了？那稿子写杰姐公司那段——是不是有人想借你的手把我们哥哥拉下水？",
+      "en": "So that's what's going on — you already smelled it? That section about Jie-jie's company — was someone trying to use you to drag our boy down with them?",
+      "tone": "surprised",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:la-xia-shui",
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "……",
+      "en": "...",
+      "tone": "deadpan",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你说话啊！磊哥！",
+      "en": "Say something! Lei-ge!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "我又没傻到替人背锅！写那段是因为里面有个争议，有人把两条新闻做成一张对比图发我的，我只改了稿。",
+      "en": "I'm not dumb enough to take the fall for someone! I wrote that bit because there was a controversy — someone compiled two news items into one comparison graphic and sent it to me. I just revised the draft.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "说穿了，你不细说，就是心里有数，怕说出口自己够呛能全身而退。",
+      "en": "Put it plainly: you won't spell it out because you know exactly what's up, and you figure that if you say it, your odds of walking away clean aren't great.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:gou-qiang",
+        "expr:xin-li-you-shu",
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "小鱼——",
+      "en": "Xiao-yu—",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我错了我就闭嘴。你继续。",
+      "en": "Fine, I'll shut up. Your turn.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "唉。行吧，跟你们兜圈子也没意思。",
+      "en": "Ugh. Fine, there's no point dodging with you two anyway.",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "leige",
+      "text": "封号前一天，有人给我转了五千块，备注写着——封口费。",
+      "en": "The day before the ban, someone transferred me five thousand yuan, with a note that read — hush money.",
+      "tone": "twist",
+      "pauseAfterMs": 900
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chi-ya-ba-kui",
+      "term": "吃哑巴亏",
+      "pinyin": "chī yǎba kuī",
+      "meaningEn": "to suffer a loss without being able to complain or explain",
+      "register": "spoken",
+      "example": "手机被多扣了钱，客服踢皮球，我只能吃哑巴亏。",
+      "exampleEn": "My phone bill overcharged me and customer service kept passing me around — I just had to swallow the loss.",
+      "meaningZh": "吃了亏却说不出来，只能忍着",
+      "usageNote": "Very common in daily complaints. Neutral in tone, often with a sigh of resignation. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:la-xia-shui",
+      "term": "拉下水",
+      "pinyin": "lā xià shuǐ",
+      "meaningEn": "to drag someone into something bad or shady",
+      "register": "spoken",
+      "example": "他自己不想辞职，同事非拉下水让他一起跳槽。",
+      "exampleEn": "He didn't want to quit, but his coworkers dragged him into job-hopping with them.",
+      "meaningZh": "把别人拖进坏事或麻烦里",
+      "usageNote": "Used when someone implicates another person in wrongdoing. Slightly negative, but common and not offensive.",
+      "level": 6
+    },
+    {
+      "id": "expr:feng-sheng-jin",
+      "term": "风声紧",
+      "pinyin": "fēngshēng jǐn",
+      "meaningEn": "the climate is tense; authorities or oversight are cracking down right now",
+      "register": "spoken",
+      "example": "最近查酒驾查得严，风声紧，你别开车来喝酒。",
+      "exampleEn": "They're cracking down hard on drunk driving lately — it's a tense time, don't drive here to drink.",
+      "meaningZh": "最近查得严、管得严，行事要小心",
+      "usageNote": "Common when warning friends to lay low. Casual, neutral, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-tai",
+      "term": "补台",
+      "pinyin": "bǔ tái",
+      "meaningEn": "to help patch things up; to support someone or fix their mess",
+      "register": "spoken",
+      "example": "开会他讲漏了数据，同事赶紧补台救场。",
+      "exampleEn": "He missed a data point during the meeting, and his colleague quickly stepped in to save it.",
+      "meaningZh": "帮忙弥补、支持，使事情不塌",
+      "usageNote": "Often used in teamwork contexts, opposite of 拆台. Friendly, positive tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-guo-chang",
+      "term": "走过场",
+      "pinyin": "zǒu guòchǎng",
+      "meaningEn": "to go through the motions; a formality without real substance",
+      "register": "spoken",
+      "example": "那个培训就是走过场，签个到就散了。",
+      "exampleEn": "That training was just going through the motions — sign the sheet and everyone left.",
+      "meaningZh": "敷衍地做样子，不认真办",
+      "usageNote": "Criticizes procedures that are done for show. Neutral-negative, everyday use.",
+      "level": 6
+    },
+    {
+      "id": "expr:gou-qiang",
+      "term": "够呛",
+      "pinyin": "gòuqiàng",
+      "meaningEn": "unlikely; things look bad; a tall order",
+      "register": "spoken",
+      "example": "这个月想攒下钱？够呛，我工资周三就花完了。",
+      "exampleEn": "Save money this month? Fat chance — my salary's gone by Wednesday.",
+      "meaningZh": "可能性很小、很难办到，或情况很糟",
+      "usageNote": "Very colloquial. Used to say something probably won't happen or is very tough. Casual, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-you-shu",
+      "term": "心里有数",
+      "pinyin": "xīnli yǒu shù",
+      "meaningEn": "to know what's really going on; to have a clear idea in one's head",
+      "register": "spoken",
+      "example": "老板没点名批评，但谁迟到谁心里有数。",
+      "exampleEn": "The boss didn't name names, but whoever was late knows exactly who they are.",
+      "meaningZh": "心里清楚，明白情况，只是不说",
+      "usageNote": "Neutral, very common. Implies someone understands but doesn't necessarily say it out loud.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:fan-jiu-zhang",
+    "expr:gan-qing",
+    "expr:shuo-chuan-le"
+  ],
+  "mission": {
+    "question": "磊哥收了那五千块'封口费'，你觉得他是被人拉下水的受害者，还是早就心里有数、跟人做交易的共谋？",
+    "questionEn": "Lei-ge accepted that 5000 yuan 'hush money' — do you think he's a victim who got dragged into this, or someone who knew exactly what was going on and made a deal?",
+    "mustUse": [
+      "expr:la-xia-shui",
+      "expr:xin-li-you-shu"
+    ],
+    "starter": "我觉得磊哥是……因为",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:06:44.555Z",
+  "focus": {
+    "words": [
+      "毒品",
+      "游行"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9340369393139841,
+    "challengeShare": 0.12105263157894737,
+    "coverageByLevel": {
+      "1": 0.6094986807387863,
+      "2": 0.7862796833773087,
+      "3": 0.8390501319261213,
+      "4": 0.8759894459102903,
+      "5": 0.8970976253298153,
+      "6": 0.9340369393139841,
+      "7": 0.9604221635883905
+    },
+    "aboveLevel": [
+      "驳回",
+      "备份",
+      "哎呀",
+      "粉丝",
+      "唉",
+      "兜",
+      "圈子",
+      "没意思",
+      "注"
+    ],
+    "gradedAt": "2026-12-12T09:06:44.562Z"
+  }
+}

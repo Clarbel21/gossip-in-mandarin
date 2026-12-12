@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-008",
+  "seriesId": "set-01",
+  "episode": 8,
+  "level": 6,
+  "title": "钱总三天没接电话",
+  "teaser": "钱总突然失联，全组都在传他跑了，白露却扔下一句谁也没想到的话。",
+  "teaserEn": "Producer Qian has gone silent for three days. The whole crew says he's fled — until Bai Lu drops a bombshell nobody saw coming.",
+  "previously": "上一集：陆铭被拍到片场摔剧本骂“耍大牌”，可小七的本子证明那是三天前的旧料；钱总突然说要亲自来片场看戏。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，把门关上。我跟你说个大事，钱总三天没接电话了。",
+      "en": "Xiaoqi, close the door. Big news — Producer Qian hasn't answered his phone in three days.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，他上周不是还打电话说这周来片场看戏吗？",
+      "en": "No way? Didn't he call last week saying he'd come watch the shoot this week?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "现在群里都听到风声了，说他卷款跑了。光器材就几十吨押在这儿呢。",
+      "en": "The group chat's already caught wind that he ran off with the money. Tons of gear is sitting here as deposit.",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ting-dao-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等一下，我本子上记着呢。第一，钱总上周刚打了器材押金；第二，他亲口说要来片场。",
+      "en": "Wait, I have it in my notebook. One, he just wired the equipment deposit last week. Two, he said himself he'd come to set.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "转账能说明什么？这事儿化妆我也救不了，遮瑕都盖不住。现在风声越来越紧，连群演都在传。",
+      "en": "A bank transfer proves nothing. Even makeup can't cover this one. And the rumors are getting hotter — even the extras are talking.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "要是真跑了，剧组口碑就全毁了，白露第一部戏直接完蛋。",
+      "en": "If he really ran, the show's reputation would be ruined, and Bai Lu's first drama would be dead on arrival.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "急什么。老赵我跟你说，这多半是有人故意放风，看谁先慌。",
+      "en": "Why the panic? My take: someone's deliberately leaking this, just to see who cracks first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "赵哥，你这话什么意思？人都联系不上了，还能是假的？",
+      "en": "Zhao, what do you mean? The man's unreachable — how could it be fake?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，什么事都有。保不齐是投资方在试水，看这剧值不值得继续砸钱。",
+      "en": "Crews, you know — anything can happen. Could well be the investors testing the waters to see if this show's worth more money.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "胖哥知道这事儿吗？他什么反应？",
+      "en": "Does Pang know about this? How did he react?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "你猜怎么着，胖哥今天反常得很，一句都没骂人，说话跟抹了层膜似的，客客气气。",
+      "en": "Guess what — Pang's been weird today. Not one insult, talking all smooth, like there's a film over everything.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我就说嘛。他是在给钱总打掩护，账最后全得他自己背锅。",
+      "en": "I knew it. He's covering for Qian — and when it blows up, he's the one who takes the blame.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yan-hu",
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "合着咱们全组被蒙在鼓里，戏没法看，工资悬得够呛。",
+      "en": "So the whole crew's been kept in the dark — no show, and our paychecks look pretty doubtful.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:he-zhe",
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "少说话，多干活。合同上白纸黑字，咱们是乙方，天塌了也是先砸制片人。",
+      "en": "Talk less, work more. It's all in the contract — we're Party B. If the sky falls, it lands on the producer first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你们俩都沉住气，别在群里乱传，被断章取义就麻烦了。",
+      "en": "Both of you, stay calm and don't spread it in the group chat — one quote out of context and we're in trouble.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chen-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我十六岁就进这行了，鼻子比谁都灵，回头你问我就——",
+      "en": "I've been in this business since sixteen, my nose is sharper than anyone's. Later just ask me and—",
+      "tone": "teasing",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "嘘——白露进来接水了！完了，咱们露馅儿了。她脸色一沉，问：谁说我带资跑路？",
+      "en": "Shh — Bai Lu just walked in for water! Great, our cover's blown. Her face went dark: 'Who says I took the money and ran?'",
+      "tone": "surprised",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，我一根汗毛都不敢动。她刚才就站在饮水机旁边盯着咱们仨。",
+      "en": "Oh my god, I didn't dare breathe. She was standing right by the water cooler, staring at the three of us.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，饮水机旁什么都能听到。这下好了，井水不犯河水变成河水犯井水了。",
+      "en": "Crews, you know — you can hear everything by the water cooler. Nice going; peaceful coexistence just went out the window.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "然后她一字一句地说：钱总没跑，这部剧的钱，一半是我的。",
+      "en": "And then, word by word, she said: Qian didn't run. Half the money in this show is mine.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "等等，网红哪来这么多钱？除非她家里有矿，还是金矿那种。",
+      "en": "Hold on — where would an influencer get that kind of money? Unless her family owns a mine. A gold mine.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "她走之前补了一句：从明天起，预算怎么花，我亲自盯着。说完把杯子一放就走了。",
+      "en": "Before leaving she added: starting tomorrow, I'll personally watch how the budget gets spent. Then she set down her cup and walked out.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laozhao",
+      "text": "她住的那酒店，钱总也住那儿，你们琢磨琢磨。",
+      "en": "She's staying at that hotel — and Qian's staying there too. Think about it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "收工铃响了都没人动。我干了十几年，第一次被投资方吓得手抖，粉都刷歪了。",
+      "en": "The wrap bell rang and nobody moved. In all my years, first time an investor's scared me so much my hand shook and I streaked the foundation.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上记着呢：白露，金主，本人。要是你是白露，被我们逼到露馅儿，下一步会怎么走？",
+      "en": "It's all in my notebook: Bai Lu — investor, in the flesh. If you were Bai Lu, forced to reveal yourself by our gossip, what would your next move be?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:lou-xianr"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ting-dao-feng-sheng",
+      "term": "听到风声",
+      "pinyin": "tīng dào fēng shēng",
+      "meaningEn": "to hear rumors; to catch wind of something",
+      "register": "spoken",
+      "example": "公司要搬办公室？我也是刚听到风声，还没人正式通知。",
+      "exampleEn": "The company's moving offices? I only just caught wind — nobody's officially announced it.",
+      "meaningZh": "听到消息或传言（多半还没被证实）",
+      "usageNote": "Casual, very common. Used when you've heard unofficial news and aren't sure it's true.",
+      "level": 6
+    },
+    {
+      "id": "expr:fang-feng",
+      "term": "放风",
+      "pinyin": "fàng fēng",
+      "meaningEn": "to deliberately leak information; to plant rumors",
+      "register": "spoken",
+      "example": "这消息八成是公司自己放风的，想看看员工什么反应。",
+      "exampleEn": "The company probably leaked this itself, to see how employees react.",
+      "meaningZh": "故意放出消息，试探或引导舆论",
+      "usageNote": "Implies the leak is intentional and strategic. Common in gossip about companies and entertainment news.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yan-hu",
+      "term": "打掩护",
+      "pinyin": "dǎ yǎn hù",
+      "meaningEn": "to cover for someone; to provide cover",
+      "register": "spoken",
+      "example": "他迟到了，我在群里帮他打掩护，说是堵车了。",
+      "exampleEn": "He was late, so I covered for him in the group chat and said it was traffic.",
+      "meaningZh": "替别人遮掩、掩护，挡住别人的注意",
+      "usageNote": "Neutral to slightly conspiratorial. Often used when someone shields another person from criticism.",
+      "level": 6
+    },
+    {
+      "id": "expr:bao-bu-qi",
+      "term": "保不齐",
+      "pinyin": "bǎo bu qí",
+      "meaningEn": "it's quite possible; you never know",
+      "register": "spoken",
+      "example": "他今天没回消息，保不齐又在开会，手机静音了。",
+      "exampleEn": "He hasn't replied today — quite possibly he's in a meeting with his phone on silent.",
+      "meaningZh": "说不定，有可能",
+      "usageNote": "Very colloquial and mild. Used to hedge a guess, similar to 说不定.",
+      "level": 6
+    },
+    {
+      "id": "expr:he-zhe",
+      "term": "合着",
+      "pinyin": "hé zhe",
+      "meaningEn": "so it turns out...; you mean to say... (realizing you've been fooled or kept in the dark)",
+      "register": "slang",
+      "example": "合着你们早就订好票了，就瞒着我一个人？",
+      "exampleEn": "So you guys booked the tickets ages ago and kept it from just me?",
+      "meaningZh": "表示恍然大悟，常带不满：原来是这样",
+      "usageNote": "Very colloquial, slightly resentful. Used when you suddenly realize the real situation and feel you were misled.",
+      "level": 6
+    },
+    {
+      "id": "expr:lou-xianr",
+      "term": "露馅儿",
+      "pinyin": "lòu xiànr",
+      "meaningEn": "to give oneself away; to have the truth leak out",
+      "register": "spoken",
+      "example": "他谎称会做饭，结果一进厨房就露馅儿了。",
+      "exampleEn": "He claimed he could cook, but one step into the kitchen and the truth came out.",
+      "meaningZh": "隐藏的事暴露了，穿了帮",
+      "usageNote": "Playful to neutral. Used when a secret or a lie accidentally becomes visible.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bei-guo",
+    "expr:chen-zhu-qi",
+    "expr:gou-qiang"
+  ],
+  "mission": {
+    "question": "白露说她才是真正的金主，你觉得她是本来就想好了最后才摊牌，还是被我们的八卦逼到不得不露馅儿？你要是白露，会怎么处理？",
+    "questionEn": "Bai Lu claims half the show's money is hers. Do you think she planned to reveal it at the right moment, or our gossip forced her hand? If you were her, what would you do?",
+    "mustUse": [
+      "expr:lou-xianr",
+      "expr:da-yan-hu"
+    ],
+    "starter": "我觉得白露是……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:11:31.749Z",
+  "focus": {
+    "words": [
+      "乙",
+      "吨",
+      "井",
+      "毁",
+      "膜",
+      "矿"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9158316633266533,
+    "challengeShare": 0.144,
+    "coverageByLevel": {
+      "1": 0.6152304609218436,
+      "2": 0.7214428857715431,
+      "3": 0.7975951903807615,
+      "4": 0.8276553106212425,
+      "5": 0.87374749498998,
+      "6": 0.9158316633266533,
+      "7": 0.9739478957915831
+    },
+    "aboveLevel": [
+      "器材",
+      "押",
+      "化妆",
+      "遮",
+      "剧组",
+      "口碑",
+      "完蛋",
+      "砸",
+      "反常",
+      "抹",
+      "塌",
+      "制",
+      "灵",
+      "饮水",
+      "盯",
+      "预算",
+      "琢磨",
+      "得手",
+      "抖",
+      "粉",
+      "歪",
+      "主"
+    ],
+    "gradedAt": "2026-12-12T09:11:31.759Z"
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-012",
+  "seriesId": "fans-01",
+  "episode": 12,
+  "level": 6,
+  "title": "买图的是杰姐小号",
+  "teaser": "有人翻甜甜的旧账说她卖过图，磊哥和小鱼帮忙查记录，结果查出个谁都没想到的人。",
+  "teaserEn": "Someone drags up Tiantian's old \"photo sales\" — as Leige and Xiaoyu dig through chat logs, the buyer turns out to be someone nobody expected.",
+  "previously": "杰姐承认同框照片是公司安排的营销，磊哥追问要不要配合到底；甜甜突然宣布不再当站姐，结果马上有人翻出她两年前卖图的截图。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "人都到齐了吧？我今天不说别的，就一张截图——有人扒出甜甜两年前卖过图。",
+      "en": "Everyone's here? Today I'm not talking about anything else, just one screenshot — someone dug up that Tiantian sold photos two years ago.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！那明明是集资返图，粉丝出钱拍物料，图本来就是大家的，怎么成我卖了？",
+      "en": "No! Listen to me! That was clearly a fan-fund photo drop — fans paid for the material, the photos belong to everyone. How did that become me selling them?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "我懂，但网友分不清啊，截图一发出去，评论区已经吵起来了。",
+      "en": "I get it, but netizens can't tell the difference. Once the screenshot went out, the comments were already fighting.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那也不能这么翻旧账吧！我退坑都退了，还揪着两年前的事不放。",
+      "en": "But that doesn't mean they can drag up old history like this! I already quit fan activities, and they're still hanging onto something from two years ago.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先别急着炸。谁翻的旧账，图从哪儿流出去的，证据呢？",
+      "en": "Don't explode yet. Who dug this up, and where did the photos leak from? Where's the evidence?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "说得轻巧……你们又不用半夜被私信骂。我就是心里不是滋味，明明都退了还被人找茬。",
+      "en": "Easy for you to say... you're not the one getting hate mail at midnight. I just feel awful — I already quit, and people are still picking on me.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei",
+        "expr:zhao-cha",
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "委屈归委屈，一码归一码，咱先把事情查清楚。",
+      "en": "Feeling wronged is one thing, but one thing at a time — let's first get the facts straight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细，但据我所知，最早发截图的号，背后像是职业黑粉。",
+      "en": "I can't go into too much detail, but as far as I know, the account that first posted the screenshot looks like it belongs to a professional anti-fan.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "又来了。行，那你别含糊，时间线呢？注册地呢？别睁眼说瞎话，你根本没查。",
+      "en": "Here we go again. Fine, then don't be vague — what's the timeline? Where's the account registered? Don't talk nonsense with your eyes open; you haven't even checked.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:zheng-yan-shuo-xia-hua"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "谁说没查！小鱼你别刨根问底，容我翻翻记录……等等。",
+      "en": "Who says I haven't checked! Xiaoyu, stop drilling into every detail, let me look through the records... wait.",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "搞了半天，当年买图的账号根本不是粉丝——是那个天天放假料的营销号的关联小号。",
+      "en": "After all that digging, the account that bought the photos back then was never a fan at all — it was a linked alt of that marketing account that posts fake leaks every day.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我早说过有套路。说穿了，先把站姐搞臭，再把大家的注意力从收视水分上引开。",
+      "en": "I said there was a trick involved. To put it plainly: first ruin the fan photographer's reputation, then pull everyone's attention away from the inflated ratings.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等一下，我把那个账号资料点开了……手都在抖。敢情这小号的注册备注，写的是'杰'。",
+      "en": "Wait, I just opened that account's profile... my hands are shaking. So this alt's registration note says 'Jie'.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "杰？杰姐那个杰？",
+      "en": "Jie? As in Jie-jie's Jie?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我才没难过，真的，就是眼睛有点酸……",
+      "en": "I'm not upset, really, my eyes just sting a little...",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "行了，别撑着。你给江屿拍了这么多年图，这次我帮你澄清，发稿之前一个字一个字核对。",
+      "en": "Come on, stop holding it in. You've shot photos of Jiang Yu for years — this time I'll help you clear your name, checking every word before publishing.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我先泼个冷水。小号能注销能转手，就算查到杰姐头上，也未必是实锤。证据呢？",
+      "en": "Let me pour some cold water first. Alts can be deleted or sold on. Even if it traces back to Jie-jie, it's not necessarily solid proof. Where's the evidence?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "这话在理，我心里有数。明天发稿之前，我一定把每个环节都核实一遍。",
+      "en": "Fair point — I know what I'm doing. Before publishing tomorrow, I'll verify every step.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那要是核实出来真是她呢？我们哥哥……她不是一直说都是为公司好吗？",
+      "en": "And what if it really is her after verification? Our guy... hasn't she always said it's all for the company?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "那就更精彩了。为公司好，不代表手段干净，你品。",
+      "en": "Then it gets even more interesting. Doing it for the company doesn't mean the methods are clean. Think about it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "哎哎哎，先别下结论，我手机刚才一直在震……",
+      "en": "Hey hey, let's not jump to conclusions yet — my phone's been buzzing this whole time...",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "……那个小号，刚刚注销了。",
+      "en": "...That alt account just got deleted.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "它跑什么？心虚啊！我们哥哥不是那种人，但要是杰姐真干了这事……",
+      "en": "Why would it run? Guilty conscience! Our guy isn't that kind of person — but if Jie-jie really did this...",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "跑得越快，越说明有事，也可能有人在替她收拾尾巴。都别吵，等磊哥的稿。",
+      "en": "The faster it runs, the more it suggests something's up — or someone's cleaning up after her. Everyone quiet down and wait for Leige's article.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "注销时间卡在咱们开语音之后……下一集素材，又齐了。",
+      "en": "The deletion time is right after we started this voice call... Material for the next episode, all set.",
+      "tone": "hook",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fan-jiu-zhang",
+      "term": "翻旧账",
+      "pinyin": "fān jiù zhàng",
+      "meaningEn": "to dig up old grievances; to bring up past issues",
+      "register": "spoken",
+      "example": "我们俩明明和好了，你又翻旧账，多没意思。",
+      "exampleEn": "We already made up, and you're digging up old grievances again — what's the point?",
+      "meaningZh": "把过去的事情重新拿出来说",
+      "usageNote": "Used when someone reopens an old dispute, often with mild annoyance. Neutral in politeness.",
+      "level": 6
+    },
+    {
+      "id": "expr:zheng-yan-shuo-xia-hua",
+      "term": "睁眼说瞎话",
+      "pinyin": "zhēng yǎn shuō xiā huà",
+      "meaningEn": "to tell an obvious lie; to lie through one's teeth",
+      "register": "spoken",
+      "example": "_score明明是他打碎的杯子，他睁眼说瞎话说是猫干的。",
+      "exampleEn": "He clearly broke the cup himself, yet he lies through his teeth and says the cat did it.",
+      "meaningZh": "明明知道事实还故意撒谎",
+      "usageNote": "Blunt and a bit rude; use with friends or when you're annoyed, not to elders or bosses.",
+      "level": 6
+    },
+    {
+      "id": "expr:pao-gen-wen-di",
+      "term": "刨根问底",
+      "pinyin": "páo gēn wèn dǐ",
+      "meaningEn": "to probe into every detail; to get to the bottom of things",
+      "register": "spoken",
+      "example": "我妈对我相亲对象刨根问底，连他工资都问出来了。",
+      "exampleEn": "My mom probed into every detail about my blind date — she even found out his salary.",
+      "meaningZh": "追问细节，一定要查清楚",
+      "usageNote": "Neutral; can be a compliment (thorough) or a complaint (asking too much).",
+      "level": 6
+    },
+    {
+      "id": "expr:gao-le-ban-tian",
+      "term": "搞了半天",
+      "pinyin": "gǎo le bàn tiān",
+      "meaningEn": "after all that; so it turns out after all this time",
+      "register": "spoken",
+      "example": "搞了半天，遥控器就在你自己兜里。",
+      "exampleEn": "After all that, the remote was in your own pocket the whole time.",
+      "meaningZh": "折腾了很久之后发现结果（常带无奈）",
+      "usageNote": "Very colloquial; shows mild frustration or surprise at the result after much effort.",
+      "level": 5
+    },
+    {
+      "id": "expr:gan-qing",
+      "term": "敢情",
+      "pinyin": "gǎn qíng",
+      "meaningEn": "so it turns out; as it happens",
+      "register": "spoken",
+      "example": "敢情你早就知道票卖完了，还让我白跑一趟。",
+      "exampleEn": "So you knew the tickets were sold out all along, and you still had me go for nothing.",
+      "meaningZh": "原来如此，表示恍然大悟",
+      "usageNote": "Northern colloquial; expresses sudden realization, often slightly sarcastic.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-chuan-le",
+      "term": "说穿了",
+      "pinyin": "shuō chuān le",
+      "meaningEn": "to put it plainly; when you strip it down",
+      "register": "spoken",
+      "example": "他说得再好听，说穿了就是想让你免费加班。",
+      "exampleEn": "No matter how nicely he puts it, when you strip it down, he just wants you to work overtime for free.",
+      "meaningZh": "把事情的本质直接说出来",
+      "usageNote": "Used before revealing the plain truth behind something complicated.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-bu-shi-zi-wei",
+      "term": "心里不是滋味",
+      "pinyin": "xīn lǐ bù shì zī wèi",
+      "meaningEn": "to feel bad or upset inside",
+      "register": "spoken",
+      "example": "看老同事一个个升职，我心里真不是滋味。",
+      "exampleEn": "Watching my old colleagues get promoted one after another really made me feel bad inside.",
+      "meaningZh": "心里难过、不舒服",
+      "usageNote": "Mild, common way to describe being hurt or unsettled; not dramatic.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhao-cha",
+    "expr:yi-ma-gui-yi-ma",
+    "expr:shuo-de-qing-qiao"
+  ],
+  "mission": {
+    "question": "你觉得是杰姐故意买图搞臭甜甜，还是有人想借她转移视线？说说你的判断。",
+    "questionEn": "Do you think Jie-jie deliberately bought the photos to smear Tiantian, or is someone using this to distract from the ratings scandal? Make your case.",
+    "mustUse": [
+      "expr:shuo-chuan-le",
+      "expr:gao-le-ban-tian"
+    ],
+    "starter": "我觉得这事说穿了……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:05:50.777Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8942917547568711,
+    "challengeShare": 0.14135021097046413,
+    "coverageByLevel": {
+      "1": 0.5539112050739958,
+      "2": 0.6849894291754757,
+      "3": 0.7949260042283298,
+      "4": 0.8308668076109936,
+      "5": 0.8668076109936576,
+      "6": 0.8942917547568711,
+      "7": 0.9682875264270613
+    },
+    "aboveLevel": [
+      "截",
+      "扒",
+      "集资",
+      "粉丝",
+      "坑",
+      "揪",
+      "委屈",
+      "粉",
+      "含糊",
+      "账号",
+      "销",
+      "抖",
+      "注",
+      "澄清",
+      "核对",
+      "锤",
+      "核实",
+      "哎",
+      "震",
+      "虚",
+      "素材"
+    ],
+    "gradedAt": "2026-12-12T09:05:50.780Z"
+  }
+}

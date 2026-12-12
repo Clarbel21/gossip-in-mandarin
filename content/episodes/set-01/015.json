@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-015",
+  "seriesId": "set-01",
+  "episode": 15,
+  "level": 6,
+  "title": "杀青夜，老赵要走",
+  "teaser": "第二部杀青，大排档庆功，老赵喝到一半突然说：这是他最后一个剧组。",
+  "teaserEn": "Season wrap party at a street-food stall — halfway through, Lao Zhao suddenly announces this is the last crew he'll ever work on.",
+  "previously": "上一集：白露被顶上热搜第一，钱总突然回组；小七发现替身小姑娘的监护人一栏写着陆铭，陆铭还转发微博力挺白露。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "来来来，举杯！第二部杀青，一整条没挨胖哥一句骂，我这手都激动了。",
+      "en": "Come on, raise your glasses! Season two is wrapped and Pango didn't yell at us once — my hands are shaking.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，他还给全桌加了菜？我本子上记着呢，他上一次笑是三个月前。",
+      "en": "No way, he even ordered extra dishes for the whole table? It's in my notebook — his last smile was three months ago.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，钱总今天破天荒来敬酒了，还主动跟白露套近乎。",
+      "en": "Let me tell you, Mr. Qian actually came over for toasts today, all chummy with Bai Lu.",
+      "tone": "hook",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我全程盯着呢。白露客客气气，笑得那叫一个标准，摆明了走过场。",
+      "en": "I watched the whole thing. Bai Lu was polite the entire time, smile on point — clearly just going through the motions.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-guo-chang"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "这戏做得也太漂亮了吧，遮瑕都盖不住的裂缝，愣是给涂平了。",
+      "en": "What a performance — a crack even concealer couldn't hide, and they painted right over it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第一，陆铭转发微博力挺她；第二，饭桌上一直替她帮腔。说穿了，俩人早讲和了。",
+      "en": "One, Lu Ming reposted the Weibo backing her. Two, he kept chiming in for her at dinner. Bluntly put, the two of them made peace ages ago.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-chuan-le",
+        "expr:bang-qiang"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，陆铭也是给自己铺路。说好话谁不会，别太当真。",
+      "en": "It's a film set — Lu Ming's just paving his own road too. Anyone can sweet-talk; don't take it too seriously.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-hao-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那帮腔也是假的？",
+      "en": "Even the backing her up was fake?",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bang-qiang"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "一码归一码。他挺她是真，想翻红也是真。",
+      "en": "One thing is one thing. His support was real, and so is his comeback plan.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "哎老赵，今天怎么喝这么慢——",
+      "en": "Hey Lao Zhao, why are you drinking so slowly today—",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "跟你们说个事。这个剧组，是我跑的最后一个。",
+      "en": "Let me tell you something. This crew is the last one I'll ever work on.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，筷子都掉了。谁气着你了？钱总又说什么了？",
+      "en": "Oh my god, I just dropped my chopsticks. Who upset you? What did Mr. Qian say?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "没人气我。回去带孙子。干这行二十多年，见好就收吧。",
+      "en": "Nobody upset me. I'm going home to mind my grandson. Twenty-some years in this business — time to quit while I'm ahead.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "你那灯一关，我这心里就空落落的，跟缺了一块似的。",
+      "en": "Once your lights go off, my heart just feels empty, like a piece of me is missing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "赵老师，我心里不是滋味。您再带带我这种新人不行吗？",
+      "en": "Zhao-laoshi, this doesn't sit right with me. Can't you mentor a rookie like me a bit longer?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "话说回来，你也别怕。剧组嘛，走一步看一步，少说话，多干活。",
+      "en": "Having said that, don't be scared. On a set, you take it one step at a time — talk less, work more.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu",
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那后来呢？您是不是知道点什么，才走这么急？",
+      "en": "And then what? Do you know something, is that why you're leaving so suddenly?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laozhao",
+      "text": "这种问题，我懒得答。少瞎猜，睡觉。",
+      "en": "That kind of question, I can't be bothered to answer. Stop guessing. Go sleep.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "拿着。二十年的事，都在里面。",
+      "en": "Take this. Twenty years of stories, all in there.",
+      "tone": "confiding",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，赵老师——他走了？就这么走了？",
+      "en": "Wait, Zhao-laoshi— he's gone? He just left like that?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "一个旧本子？他从不让人碰那玩意儿，比我粉底还保密。",
+      "en": "An old notebook? He never let anyone touch that thing — more secret than my foundation formulas.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我翻开第一页就……愣住了。第一行写着一个名字。",
+      "en": "I opened the first page and... froze. The very first line has a name on it.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "谁的？快念！哎你倒是说啊，急死我了！",
+      "en": "Whose name? Read it! Come on, say it, you're killing me!",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while you're ahead, stop when things are still good",
+      "register": "spoken",
+      "example": "股市涨了就赶紧卖，见好就收，别等它跌回去。",
+      "exampleEn": "If the stock's up, sell now and quit while you're ahead — don't wait for it to drop back.",
+      "meaningZh": "情况刚好就停下来，不贪心",
+      "usageNote": "常用于劝人别贪、别冒险继续，中性偏口语，无贬义。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-hao-hua",
+      "term": "说好话",
+      "pinyin": "shuō hǎo huà",
+      "meaningEn": "to say nice things, sweet-talk someone",
+      "register": "spoken",
+      "example": "他迟到半小时，进门就开始跟我妈说好话。",
+      "exampleEn": "He was half an hour late, and the moment he walked in he started sweet-talking my mom.",
+      "meaningZh": "说讨人喜欢的话，往往是带着目的",
+      "usageNote": "日常口语，常带一点'有目的'的意味，但不粗鲁。",
+      "level": 5
+    },
+    {
+      "id": "expr:tao-jin-hu",
+      "term": "套近乎",
+      "pinyin": "tào jìnhu",
+      "meaningEn": "to cozy up to someone, try to get close with an agenda",
+      "register": "spoken",
+      "example": "他刚调来就跟领导套近乎，大家都看在眼里。",
+      "exampleEn": "Right after transferring in, he started cozying up to the boss — everyone noticed.",
+      "meaningZh": "故意装亲近，想拉近关系",
+      "usageNote": "常含一点讽刺，暗示对方动机不纯，但不算骂人。",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-guo-chang",
+      "term": "走过场",
+      "pinyin": "zǒu guòchǎng",
+      "meaningEn": "to go through the motions, do something as a formality",
+      "register": "spoken",
+      "example": "那个培训就是走过场，签个到就算完成了。",
+      "exampleEn": "That training was just a formality — sign your name and you're done.",
+      "meaningZh": "做事只做样子，不走心",
+      "usageNote": "带批评意味，说某事是形式主义，但语气不算重。",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yī mǎ guī yī mǎ",
+      "meaningEn": "one thing is one thing; keep separate matters separate",
+      "register": "spoken",
+      "example": "我请你吃饭是一码归一码，报销的事另说。",
+      "exampleEn": "Me treating you to dinner is one thing; the reimbursement is a separate matter.",
+      "meaningZh": "两件事分开算，不混在一起",
+      "usageNote": "口语常用，表示'这是这个理，那是那个理'，语气干脆。",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-bu-shi-zi-wei",
+      "term": "心里不是滋味",
+      "pinyin": "xīnli bù shì zīwèi",
+      "meaningEn": "to feel bad, have a bitter feeling inside",
+      "register": "spoken",
+      "example": "看同事一个个被裁，我心里真不是滋味。",
+      "exampleEn": "Watching my coworkers get laid off one by one really made me feel awful inside.",
+      "meaningZh": "心里难受、不是滋味",
+      "usageNote": "表达轻微的难过或失落，很常用，不算太重。",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-yi-bu-kan-yi-bu",
+      "term": "走一步看一步",
+      "pinyin": "zǒu yī bù kàn yī bù",
+      "meaningEn": "to take it one step at a time, figure things out as you go",
+      "register": "spoken",
+      "example": "毕业后去哪儿工作还没想好，走一步看一步吧。",
+      "exampleEn": "I haven't figured out where to work after graduation — I'll just take it one step at a time.",
+      "meaningZh": "不计划太远，走一步再说",
+      "usageNote": "面对不确定情况时的常用回答，语气务实、随遇而安。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-chuan-le",
+    "expr:hua-shuo-hui-lai",
+    "expr:bang-qiang"
+  ],
+  "mission": {
+    "question": "老赵说'见好就收'就走了，笔记却留给了小七——你觉得老赵是真的想退休回家带孙子，还是他知道什么危险的事，提前抽身了？",
+    "questionEn": "Lao Zhao says he's quitting while he's ahead and left, but gave Xiao Qi his old notebook — do you think he's really retiring, or does he know something dangerous and is getting out early?",
+    "mustUse": [
+      "expr:jian-hao-jiu-shou"
+    ],
+    "starter": "我觉得老赵……",
+    "partnerRole": "xiaoqi"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:17:22.942Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9171597633136095,
+    "challengeShare": 0.11242603550295859,
+    "coverageByLevel": {
+      "1": 0.665680473372781,
+      "2": 0.7840236686390533,
+      "3": 0.8313609467455622,
+      "4": 0.8727810650887574,
+      "5": 0.8994082840236687,
+      "6": 0.9171597633136095,
+      "7": 0.9792899408284024
+    },
+    "aboveLevel": [
+      "荒",
+      "敬酒",
+      "全程",
+      "盯",
+      "遮",
+      "裂缝",
+      "愣",
+      "涂",
+      "剧组",
+      "铺路",
+      "当真",
+      "哎",
+      "人气",
+      "懒得",
+      "瞎",
+      "玩意儿",
+      "粉"
+    ],
+    "gradedAt": "2026-12-12T09:17:22.948Z"
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-008",
+  "seriesId": "fans-01",
+  "episode": 8,
+  "level": 6,
+  "title": "杰姐请我喝咖啡",
+  "teaser": "经纪人杰姐突然约甜甜喝咖啡，说是想请她帮个小忙——这杯咖啡，怕是没那么好喝。",
+  "teaserEn": "Jie-jie invites Tiantian out for coffee and asks a 'small favor' — this coffee is going to cost her.",
+  "previously": "瓜田李下放出了耍大牌录音，甜甜发现最早的爆料其实来自一个小号，杰姐还私信了甜甜；磊哥被逼到墙角，承认他的线人约他明天见面，杰姐最后发来消息说她也知道这个人是谁。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoyu",
+      "text": "磊哥，昨晚录音那事儿你讲到一半人就没了，今天必须交代清楚。",
+      "en": "Lei-ge, you disappeared halfway through the recording story last night. You owe us the rest today.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "据我所知情况有点复杂……哎，这个我不能说太细，你们先听我说个别的。",
+      "en": "As far as I know it's complicated... I can't go into detail, but let me tell you something else first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！杰姐约我明天下午喝咖啡！",
+      "en": "No! Listen to me! Jie-jie asked me out for coffee tomorrow afternoon!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你品。",
+      "en": "Think about that for a second.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我们哥哥的经纪人诶！之前私信我，现在又主动约咖啡，我是不是要出道了？",
+      "en": "My idol's own manager! She DM'd me before, now coffee — am I about to become famous?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先线上套近乎，再线下收网，摆明了有事相求，人家这是提前给你打预防针。",
+      "en": "First she gets chummy online, then closes the deal in person. She clearly wants something — consider that your warning shot.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yu-fang-zhen",
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "什么预防针？我没听懂，你说清楚点。",
+      "en": "What warning shot? I don't get it, spell it out.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "凡是说'帮个小忙'的，都是在告诉你：别抱幻想，条件不会好到哪儿去。",
+      "en": "Anyone who says 'a small favor' is telling you: don't get your hopes up, the terms won't be pretty.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "懂的都懂。经纪公司约人见面都是有目的的，先聊剧本，再亮牌。",
+      "en": "You know how it is. Agencies never meet anyone without an agenda — first they talk scripts, then show their cards.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你怎么对这套流程这么熟？",
+      "en": "Funny how familiar you are with this whole process.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "哎呀我们聊回来聊回来！甜甜，杰姐私信的原文呢，拿出来。",
+      "en": "Anyway, back on topic! Tiantian, where's the original DM? Show us.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "她说，公司怀疑录音是剧组内部有人故意放出来黑林晚晚的……想找我帮个小忙。",
+      "en": "She said the company suspects someone inside the crew leaked that recording on purpose to smear Lin Wanwan... and wants my help with something small.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "合着让你帮忙是假，收买你是真，还得让你觉得是她卖你人情。",
+      "en": "So the 'favor' is a cover — she's buying you off, and making you feel like she's doing you a favor.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "这是公关三连：先打预防针，再统一口径，最后你就乖乖配合了。",
+      "en": "It's a PR triple combo: warning shot, get everyone's story straight, then you fall in line.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-yi-kou-jing",
+        "expr:da-yu-fang-zhen"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "说正经的，要是录音真是安排好的，那真谈恋爱就是幌子，全剧组都在端着。",
+      "en": "Seriously though — if that recording was staged, the 'real romance' was a front, and the whole crew was just putting on airs.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duan-zhe"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "什么意思？你把话说完。",
+      "en": "What do you mean? Finish the sentence.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "意思是他们一边装清高一边买热搜，堪称摆架子界的反面教材。",
+      "en": "Meaning they act all noble while buying trending topics — basically the worst-case textbook of diva behavior.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bai-jia-zi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不许这么说！就算照片是安排的，我们哥哥也是被公司逼的，我才没难过！",
+      "en": "Take that back! Even if the photos were staged, my idol was forced by the company. And I'm not upset!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你这句'我才没难过'后面明明压着事儿，半句话又咽回去了。",
+      "en": "That 'I'm not upset' of yours is sitting on top of something. You swallowed half the sentence.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "甜甜，磊哥劝你一句，答应之前留个心眼，别让人家得寸进尺。",
+      "en": "Tiantian, one word of advice: keep your guard up before you agree, or they'll push for more and more.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你少来，我又不是三岁小孩。",
+      "en": "Spare me, I'm not a little kid.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "好好好，我打圆场还不行吗，明天下午我陪着去总行了吧。",
+      "en": "Okay okay, let me smooth things over — I'll come along tomorrow afternoon, deal?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-yuan-chang"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "明早三个人都去，磊哥坐隔壁桌装路人，敢跑试试。",
+      "en": "We all go tomorrow morning. Lei-ge sits at the next table pretending to be a stranger — you bolt, you're dead.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "行行行，我去还不行吗，谁让我欠你们的呢。",
+      "en": "Fine, fine, I'll go. I owe you guys that much.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等下……杰姐提前到了，她刚坐下就开口了：其实你拍的那张照片，是我们安排的。",
+      "en": "Wait... Jie-jie showed up early. She just sat down and said: actually, that photo you took — we arranged it.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "那你们说，明天这杯咖啡要是换你喝，你是配合到底，还是当场不领情扭头就走？",
+      "en": "So tell me — if that coffee were yours, would you play along, or refuse on the spot and walk out?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:bu-ling-qing"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bai-jia-zi",
+      "term": "摆架子",
+      "pinyin": "bǎi jià zi",
+      "meaningEn": "to put on airs; to act like a diva",
+      "register": "spoken",
+      "example": "他一当上主管就开始摆架子，老同事都不爱理他了。",
+      "exampleEn": "As soon as he became a manager he started putting on airs, and the old colleagues stopped talking to him.",
+      "meaningZh": "摆出高高在上的架子，对人傲慢",
+      "usageNote": "Slightly critical, used for celebrities, bosses or anyone acting superior. Not very harsh.",
+      "level": 6
+    },
+    {
+      "id": "expr:duan-zhe",
+      "term": "端着",
+      "pinyin": "duān zhe",
+      "meaningEn": "to keep up an image; to refuse to relax or be genuine",
+      "register": "spoken",
+      "example": "相亲对象全程端着，问一句答一句，特别累。",
+      "exampleEn": "My blind date kept up an image the whole time — one-word answers, totally exhausting.",
+      "meaningZh": "刻意维持某种形象，不放松、不真实",
+      "usageNote": "Very colloquial. Often about celebrities or people who won't 'let their hair down'. Mildly mocking.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yuan-chang",
+      "term": "打圆场",
+      "pinyin": "dǎ yuán chǎng",
+      "meaningEn": "to smooth things over; to defuse an awkward situation",
+      "register": "spoken",
+      "example": "眼看两人要吵起来，服务员笑着过来打圆场。",
+      "exampleEn": "Just as the two were about to argue, the waiter came over smiling to smooth things over.",
+      "meaningZh": "在尴尬或冲突时说和，缓和气氛",
+      "usageNote": "Neutral, positive. Used when someone steps in to calm an argument or awkward silence.",
+      "level": 6
+    },
+    {
+      "id": "expr:tong-yi-kou-jing",
+      "term": "统一口径",
+      "pinyin": "tǒng yī kǒu jìng",
+      "meaningEn": "to get everyone's story straight; to coordinate what everyone says",
+      "register": "neutral",
+      "example": "开会前老板让大家统一口径，谁也不许多说一句。",
+      "exampleEn": "Before the meeting the boss made everyone get their story straight — nobody was allowed to say more than necessary.",
+      "meaningZh": "让所有人对外的说法保持一致",
+      "usageNote": "Often used for companies or officials coordinating a public statement; slightly suspicious tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yu-fang-zhen",
+      "term": "打预防针",
+      "pinyin": "dǎ yù fáng zhēn",
+      "meaningEn": "to give someone a heads-up; to prepare someone for bad news",
+      "register": "spoken",
+      "example": "妈，先给你打个预防针，这次考试我可能没考好。",
+      "exampleEn": "Mom, let me give you a heads-up first — I might not have done well on this exam.",
+      "meaningZh": "提前打招呼，让对方有个心理准备",
+      "usageNote": "Metaphorical, everyday use. Means preparing someone psychologically before delivering something unpleasant.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-ling-qing",
+      "term": "不领情",
+      "pinyin": "bù lǐng qíng",
+      "meaningEn": "to not appreciate someone's kindness or gesture",
+      "register": "spoken",
+      "example": "我特意绕路送她回家，她还嫌我开得慢，真不领情。",
+      "exampleEn": "I took a detour to drive her home and she complained I was slow — talk about not appreciating it.",
+      "meaningZh": "不接受别人的好意，不给面子",
+      "usageNote": "Common and mild. Often in the pattern 好心被不领情 — kindness rejected.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tao-jin-hu",
+    "expr:de-cun-jin-chi",
+    "expr:he-zhe"
+  ],
+  "mission": {
+    "question": "如果你是甜甜，杰姐请你'帮个小忙'，你会去赴约吗？你会答应她的条件换内部消息，还是当场不领情扭头就走？",
+    "questionEn": "If you were Tiantian and the manager asked you for a 'small favor', would you go? Would you trade cooperation for insider info, or refuse flat out?",
+    "mustUse": [
+      "expr:bu-ling-qing"
+    ],
+    "starter": "要是我，我肯定……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T09:01:56.432Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9148936170212766,
+    "challengeShare": 0.1320754716981132,
+    "coverageByLevel": {
+      "1": 0.5957446808510638,
+      "2": 0.7304964539007093,
+      "3": 0.8297872340425532,
+      "4": 0.8581560283687943,
+      "5": 0.8865248226950354,
+      "6": 0.9148936170212766,
+      "7": 0.9645390070921985
+    },
+    "aboveLevel": [
+      "哎",
+      "经",
+      "出道",
+      "流程",
+      "哎呀",
+      "文",
+      "剧组",
+      "收买",
+      "人情",
+      "公关",
+      "乖",
+      "正经",
+      "堪称",
+      "反面",
+      "咽",
+      "路人",
+      "开口",
+      "扭头"
+    ],
+    "gradedAt": "2026-12-12T09:01:56.439Z"
+  }
+}
