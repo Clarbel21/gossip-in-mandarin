@@ -7,7 +7,7 @@
   "title": "照片是我拍的",
   "teaser": "甜甜坦白热搜照片是她拍的，可图是被谁偷走的？杰姐的私信说来就来。",
   "teaserEn": "Tiantian confesses she took the viral photo—but who leaked it? And just like that, the manager slides into her DMs.",
-  "previously": "江屿工作室发声明说两人\"只是邻居\"，磊哥发现最早爆料的照片来自一个不到一百粉的小号。正纳闷时，甜甜突然承认：那张照片是她拍的。",
+  "previously": "工作室说两人\"只是邻居\"，磊哥拿到原图：照片里的人其实是江屿的助理。这时甜甜突然承认：那张照片是她拍的。",
   "cast": [
     {
       "id": "tiantian",
@@ -86,8 +86,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "又是懂的都懂。行，我不问了，不知道就不知道。",
-      "en": "\"Those who know, know\" again. Fine, I'll stop asking—if you don't know, you don't know.",
+      "text": "又是\"不能说太细\"。行，我看你是根本不知道。",
+      "en": "\"Can't go into detail\" again. Fine, I think you just don't know.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -143,13 +143,12 @@
     },
     {
       "speaker": "leige",
-      "text": "都沉住气。你可拉倒吧，杰姐的公关手段一流，人家昨晚就把话题导向理顺了。",
-      "en": "Everyone calm down. Oh come on—Jie jie's PR skills are top-notch; she'd already steered the narrative by last night.",
+      "text": "都沉住气。杰姐的公关手段一流，人家昨晚就把话题带偏了。",
+      "en": "Everyone stay calm. Jie-jie's PR is top-notch — she steered the conversation away last night.",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
-        "expr:chen-zhu-qi",
-        "expr:ni-ke-la-dao-ba"
+        "expr:chen-zhu-qi"
       ]
     },
     {
@@ -181,29 +180,29 @@
     },
     {
       "speaker": "tiantian",
-      "text": "你就损我呗。照你这哲学，我拍图就是免费供给工作室、面向全网宣传的？",
-      "en": "You just love mocking me, don't you? By your philosophy, my photo was free supply for the agency's whole-internet PR?",
+      "text": "你就损我呗。照你这么说，我拍的图，等于免费给工作室做宣传了？",
+      "en": "Go ahead, mock me. So by your logic, my photo was free publicity for the studio?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "leige",
-      "text": "嘿，还真别说，白嫖的图最香。选站长你俩都能投票了，跟选政党似的。",
-      "en": "Hey, honestly, free photos are the best. At this rate the fandom could vote for a new fan-club head, like picking a political party.",
+      "text": "嘿，还真别说，免费的图最香。",
+      "en": "Hey, you're not wrong — free photos are the best kind.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoyu",
-      "text": "离谱。人家甜甜是拿无人机在空中拍的吗？不就是蹲点拍的吗，功劳先分清。",
-      "en": "Ridiculous. Did she shoot it with a drone in the sky? She staked it out on the ground—let's get the credit straight first.",
+      "text": "离谱。功劳先分清，人家甜甜是蹲了一整夜才拍到的。",
+      "en": "Ridiculous. Give credit where it's due — Tiantian camped out all night for that shot.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tiantian",
-      "text": "论蹲点谁比得过我？我上辈子怕不是个飞行员，不然怎么可能盯那么久不眨眼。",
-      "en": "Who could out-stakeout me? I must've been a pilot in a past life—how else could I stare that long without blinking?",
+      "text": "论蹲点谁比得过我？我一晚上眼睛都不敢眨。",
+      "en": "Who can out-wait me? I didn't dare blink all night.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -349,7 +348,6 @@
     }
   ],
   "reviewTargets": [
-    "expr:ni-ke-la-dao-ba",
     "expr:bu-ti-ye-ba"
   ],
   "mission": {
@@ -370,28 +368,22 @@
   "createdAt": "2026-12-12T07:23:16.662Z",
   "focus": {
     "words": [
-      "空中",
-      "供给",
-      "飞行员",
       "地名",
-      "占据",
-      "面向",
-      "哲学",
-      "政党"
+      "占据"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9132841328413284,
-    "challengeShare": 0.143646408839779,
+    "knownCoverage": 0.9174852652259332,
+    "challengeShare": 0.12941176470588237,
     "coverageByLevel": {
-      "1": 0.5811808118081181,
-      "2": 0.6937269372693727,
-      "3": 0.7988929889298892,
-      "4": 0.8357933579335793,
-      "5": 0.8671586715867159,
-      "6": 0.9132841328413284,
-      "7": 0.977859778597786
+      "1": 0.5972495088408645,
+      "2": 0.7072691552062869,
+      "3": 0.8172888015717092,
+      "4": 0.8526522593320236,
+      "5": 0.8821218074656189,
+      "6": 0.9174852652259332,
+      "7": 0.9783889980353635
     },
     "aboveLevel": [
       "从头",
@@ -411,17 +403,14 @@
       "粉丝",
       "掺",
       "公关",
-      "导向",
       "损",
       "嘿",
       "别说",
       "谱",
       "功劳",
-      "盯",
-      "眨眼",
       "震",
       "瞒"
     ],
-    "gradedAt": "2026-12-12T07:23:16.672Z"
+    "gradedAt": "2026-12-12T08:37:10.401Z"
   }
 }
