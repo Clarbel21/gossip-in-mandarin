@@ -23,6 +23,16 @@ on:
         type: choice
         options: ['1', '2', '3', '5']
         default: '1'
+      upto:
+        description: Or fill each series up to this many episodes (overrides count; series already there get none)
+        type: choice
+        options: ['-', '10', '15', '20']
+        default: '-'
+      endpoint:
+        description: Zhipu endpoint (coding-plan = GLM Coding Plan quota, standard = normal API)
+        type: choice
+        options: [standard, coding-plan]
+        default: standard
 
 permissions:
   contents: write
@@ -35,7 +45,8 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    # A fill run (upto) can write dozens of episodes, about 2 minutes each.
+    timeout-minutes: 300
     steps:
       # Latest main, not the commit the run was queued on: a queued run must see the
       # episodes the run before it just added, or it rewrites the same numbers.
@@ -63,9 +74,11 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY || secrets.API_KEY }}
           LLM_PROVIDER: ${{ secrets.LLM_PROVIDER || 'zhipu' }}
           LLM_MODEL: ${{ secrets.LLM_MODEL || 'glm-5.3-flash' }}
+          LLM_BASE_URL: ${{ inputs.endpoint == 'coding-plan' && 'https://open.bigmodel.cn/api/coding/paas/v4' || secrets.LLM_BASE_URL || '' }}
           LLM_EXTRA_BODY: ${{ secrets.LLM_EXTRA_BODY || '{"thinking":{"type":"disabled"}}' }}
           SERIES: ${{ inputs.series || 'all' }}
           COUNT: ${{ inputs.count || '1' }}
+          UPTO: ${{ inputs.upto || '-' }}
           NIGHTLY: ${{ github.event_name == 'schedule' && '5' || '' }}
         run: |
           # Accept a secret that holds just the key, or several .env lines (LLM_API_KEY=...).
@@ -88,6 +101,12 @@ jobs:
             order=$(for s in $list; do echo "$(ls content/episodes/$s 2>/dev/null | wc -l) $s"; done | sort -n | awk '{print $2}')
             while [ $(echo $jobs | wc -w) -lt "$NIGHTLY" ]; do
               for s in $order; do [ $(echo $jobs | wc -w) -lt "$NIGHTLY" ] && jobs="$jobs $s"; done
+            done
+          elif [ "$UPTO" != "-" ]; then
+            # Fill: each series gets as many episodes as it needs to reach $UPTO.
+            for s in $list; do
+              have=$(ls content/episodes/$s 2>/dev/null | wc -l)
+              for i in $(seq $((have + 1)) "$UPTO"); do jobs="$jobs $s"; done
             done
           else
             for s in $list; do for i in $(seq 1 "$COUNT"); do jobs="$jobs $s"; done; done
