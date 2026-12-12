@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-015",
+  "seriesId": "family-01",
+  "episode": 15,
+  "level": 6,
+  "title": "姥姥拉小群了",
+  "teaser": "姥姥突然建了个只有三人的新群，说要交代一件天大的事——结果比所有人的猜测都劲爆。",
+  "teaserEn": "Grandma suddenly creates a tiny new chat group with just the two of them — and what she has to say blows every guess out of the water.",
+  "previously": "寿宴上查出新娘小敏是二舅公司的会计，二舅一气之下退了群，全家抢的红包还变成了唢呐表情包。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，睡了没？大事，姥姥拉了个新群，就咱俩，群名叫'相亲相爱一家人2'。",
+      "en": "Sis, you up? Big news — Grandma made a new chat group, just us two. It's called 'Happy Loving Family 2'.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有？她连原群都没退，直接建第二个，这不是摆明了有大事吗。",
+      "en": "Did you notice? She didn't even leave the old group, just made a second one. That clearly means something big.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我第一反应也是这样。你说她一辈子都没干过这种事，这次到底想干嘛？",
+      "en": "That was my first thought too. She's never done anything like this her whole life — what does she want?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我随口一猜啊——是不是志强结婚的彩礼出了问题？大舅妈那么爱面子。",
+      "en": "Just guessing — maybe there's a problem with Zhiqiang's wedding money? Aunt knows how much she cares about face.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "也可能跟二舅那个'投资项目'有关。我跟你讲，我编的版本都快有鼻子有眼了。",
+      "en": "Could be about Uncle 2's 'investment project' too. Honestly, my version of the story is getting pretty convincing.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你这就是典型的添油加醋，半点证据没有，剧情已经编到第十集了。",
+      "en": "This is you spicing things up for no reason — zero evidence and the story's already on episode ten.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，王浩，都在吧？我刚打语音怎么没人接。这事只告诉你们俩，可得嘴严。",
+      "en": "Jiajia, Wang Hao, you both there? I just voice-called and nobody picked up. I'm only telling you two — you must keep this quiet.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姥姥您说，我手机拿手里呢，谁也不告诉。",
+      "en": "Go ahead, Grandma, phone's in my hand. I won't tell a soul.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "前几天有人跟我提老房子的事，说得有鼻子有眼的。我心里有数，但一直没吭声。",
+      "en": "A few days ago someone brought up the old house, and it all sounded very credible. I had a pretty good idea, but I kept quiet.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-you-shu",
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "等一下，老房子？姥姥您别卖关子，是不是跟志强结婚要用的钱有关？",
+      "en": "Wait, the old house? Grandma, don't keep us hanging — is this about the money for Zhiqiang's wedding?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，这里面水深着呢，先听我说完。",
+      "en": "You young people wouldn't get it — it's complicated. Let me finish first.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我知道！是不是要拆迁，然后给志强买房？",
+      "en": "I know! Is it getting demolished, and then you're buying Zhiqiang a place?",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哎哟王浩，你这嘴也太快了。话还没落实就传出去，走漏风声了怎么办？",
+      "en": "Oh, Wang Hao, your mouth is way too quick. Nothing's confirmed yet — what if word leaks out?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-lou-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我错了我错了，我这不是憋不住嘛。您接着说，我闭嘴。",
+      "en": "My bad, my bad — I just couldn't hold it in. Keep going, I'll shut up.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "对，是要拆迁了，补偿款不少。但这个事，千万不能让你三姨知道，不然全家都得炸。",
+      "en": "Yes, it's being demolished, and the compensation is substantial. But this must not reach Aunt 3, or the whole family will explode.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……不告诉三姨？姥姥，她是消息中心啊，天下没有她挖不出来的事。",
+      "en": "...Not tell Aunt 3? Grandma, she's the family news hub — there's nothing she can't dig up.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "所以才交给你们俩。姥姥信得过你们，这事你说了算，我上了年纪管不动了，就靠你们了。",
+      "en": "That's why I'm leaving it to you two. Grandma trusts you. It's up to you now — I'm too old to handle this stuff, so it's on you.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-shuo-le-suan"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "行，就说到这儿，怎么跟别人解释，你们走一步看一步吧。",
+      "en": "Alright, that's all. As for how to explain things to others, take it one step at a time.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "挂了挂了。服了，姥姥居然拿咱俩当自己人，我有点心虚，我连我妈都瞒着呢。",
+      "en": "Okay she hung up. Unreal — Grandma actually treats us as her own people. I feel a bit guilty; I'm even hiding stuff from my mom.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我才懒得管，家产的事跟我一个画图的有什么关系。",
+      "en": "I couldn't care less — what does family money have to do with me, a designer?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "行行行，你嘴上懒得管，你脑子是不是已经在算那笔钱了？",
+      "en": "Sure, sure, you 'don't care' — but is your brain already calculating that money?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就想，有这笔钱，志强婚事里二舅那边是不是就硬气了……哎，不对，我妈打过来了。",
+      "en": "I was just thinking — with this money, won't Uncle 2's side have more leverage in Zhiqiang's wedding... wait, my mom's calling.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，睡了吗？我跟你们讲，我怎么听说群里有个新群没拉我呀？",
+      "en": "Jiajia, are you asleep? Let me tell you — how come I heard there's a new group I wasn't added to?",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zui-yan",
+      "term": "嘴严",
+      "pinyin": "zuǐ yán",
+      "meaningEn": "tight-lipped; able to keep secrets",
+      "register": "spoken",
+      "example": "这个方案还没公布，你嘴严一点，别到处说。",
+      "exampleEn": "This plan hasn't been announced yet — keep it to yourself and don't spread it around.",
+      "meaningZh": "嘴巴严实，不乱说秘密",
+      "usageNote": "Very common in family or workplace contexts; neutral, often used when entrusting someone with a secret.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-lou-feng-sheng",
+      "term": "走漏风声",
+      "pinyin": "zòu lòu fēng shēng",
+      "meaningEn": "for news of a secret to leak out",
+      "register": "neutral",
+      "example": "公司要裁人的消息走漏了风声，大家都在传。",
+      "exampleEn": "Word leaked that the company is planning layoffs, and everyone's talking about it.",
+      "meaningZh": "秘密的消息被泄露出去",
+      "usageNote": "Used when a secret gets out, usually before it should; slightly formal but common in speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-you-shu",
+      "term": "心里有数",
+      "pinyin": "xīn lǐ yǒu shù",
+      "meaningEn": "to know what's going on in one's mind; to have a clear idea",
+      "register": "spoken",
+      "example": "他没说破，但老板那点小心思他心里有数。",
+      "exampleEn": "He didn't call it out, but he knew exactly what the boss was up to.",
+      "meaningZh": "心里清楚，明白情况但不一定说出来",
+      "usageNote": "Neutral and common; implies you understand the situation but may keep quiet about it.",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-bu-zhu",
+      "term": "憋不住",
+      "pinyin": "biē bù zhù",
+      "meaningEn": "unable to hold something in; can't keep it to oneself",
+      "register": "spoken",
+      "example": "这笑话太逗了，我实在憋不住笑出了声。",
+      "exampleEn": "The joke was so funny I just burst out laughing.",
+      "meaningZh": "忍不住，藏不住话或情绪",
+      "usageNote": "Very colloquial; used for words, laughter, or even bodily needs.",
+      "level": 5
+    },
+    {
+      "id": "expr:tian-you-jia-cu",
+      "term": "添油加醋",
+      "pinyin": "tiān yóu jiā cù",
+      "meaningEn": "to embellish a story; to exaggerate when retelling",
+      "register": "spoken",
+      "example": "这事本来很简单，传到他嘴里就添油加醋变了样。",
+      "exampleEn": "It was simple at first, but by the time he retold it, it had been wildly embellished.",
+      "meaningZh": "叙述时夸大渲染，加入原本没有的细节",
+      "usageNote": "Common idiom; implies the story has been distorted, mildly critical.",
+      "level": 6
+    },
+    {
+      "id": "expr:you-bi-zi-you-yan",
+      "term": "有鼻子有眼",
+      "pinyin": "yǒu bí zi yǒu yǎn",
+      "meaningEn": "described in vivid detail, as if it were true",
+      "register": "spoken",
+      "example": "他没去过上海，却把外滩描述得有鼻子有眼。",
+      "exampleEn": "He's never been to Shanghai, yet he described the Bund in vivid, convincing detail.",
+      "meaningZh": "说得活灵活现，像真的一样",
+      "usageNote": "Often implies the story sounds convincing but may not be true; slightly skeptical tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ni-shuo-le-suan",
+    "expr:zou-yi-bu-kan-yi-bu"
+  ],
+  "mission": {
+    "question": "姥姥偏偏只告诉你们俩，不告诉三姨——你觉得这是信得过你们，还是埋了个更大的雷？如果你是佳佳，这秘密你能嘴严到什么时候？",
+    "questionEn": "Grandma told only the two of you and specifically not Aunt 3 — do you think it's trust, or a bigger landmine? If you were Jiajia, how long could you keep your mouth shut?",
+    "mustUse": [
+      "expr:zui-yan",
+      "expr:xin-li-you-shu"
+    ],
+    "starter": "我觉得姥姥这是……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T08:38:35.677Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9513888888888888,
+    "challengeShare": 0.08796296296296297,
+    "coverageByLevel": {
+      "1": 0.6388888888888888,
+      "2": 0.7731481481481481,
+      "3": 0.8449074074074074,
+      "4": 0.8888888888888888,
+      "5": 0.9166666666666666,
+      "6": 0.9513888888888888,
+      "7": 0.9745370370370371
+    },
+    "aboveLevel": [
+      "一家人",
+      "爱面子",
+      "剧情",
+      "哎",
+      "虚",
+      "瞒",
+      "懒得",
+      "产"
+    ],
+    "gradedAt": "2026-12-12T08:38:35.684Z"
+  }
+}

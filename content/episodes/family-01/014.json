@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-014",
+  "seriesId": "family-01",
+  "episode": 14,
+  "level": 6,
+  "title": "浩浩上岸了？",
+  "teaser": "浩浩笔试考了第一，全家吵翻了：铁饭碗还是直播梦，他到底选哪个？",
+  "teaserEn": "Haohao scored first place in the civil service exam—but the family is at war over whether he should ditch livestreaming.",
+  "previously": "寿宴上查出新娘小敏是二舅公司的会计，二舅一气之下退了群，全家抢的红包还变成了",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，醒着没？我小声点，我妈睡了——我刚刷新了一下系统，笔试成绩出来了。",
+      "en": "Sis, are you awake? I'll whisper, my mom's asleep—I just refreshed the system, and the written exam results are out.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "半夜十二点蹲官网刷新，你可真行。快说，第几名？",
+      "en": "Refreshing the official site at midnight—well, aren't you something. Come on, what place?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ke-zhen-xing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "全市第一。真的假的你自己上系统查，我不骗你。",
+      "en": "First in the whole city. Check the system yourself if you don't believe me, I'm not making it up.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不会吧……那你还纠结什么？这不天大的好事吗？",
+      "en": "No way… then what's there to agonize over? Isn't this great news?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "问题是我直播刚有点起色，粉丝涨得没边，昨晚还接到第一单广告。我现在真拿不准选哪边。",
+      "en": "The thing is, my streaming just took off—followers are blowing up, and I got my first ad deal last night. I genuinely can't decide which way to go.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:na-bu-zhun"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我才懒得管你选哪边。",
+      "en": "I honestly couldn't care less which one you pick.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不过你要真问我：直播这行今天火明天凉，当年满街的音像店，现在还剩几家？说实话我心里也没底。",
+      "en": "But if you really ask me—streaming is hot today, cold tomorrow. Remember when audio-video shops lined every street? How many are left? Honestly, I don't feel sure about it either.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "你这不叫懒得管，你这叫分析得头头是道。",
+      "en": "That's not 'couldn't care less,' that's a full-blown analysis.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，你听我语音！王浩！你给我说清楚！不好好考公偷偷搞直播，那种东西能当饭吃吗？",
+      "en": "Jiajia, listen to my voice message! Wang Hao! Explain yourself! Sneaking around doing livestreams instead of studying—can that put food on the table?",
+      "tone": "annoyed",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "完了，连我妈都知道了。我就说嘛，天下没有不透风的墙，这话还是她教我的。",
+      "en": "It's over—even my mom knows. I said it myself: no wall is completely airtight. And she's the one who taught me that.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "……等等，你说笔试全市第一？哎呀我的天！这可是光宗耀祖啊！妈妈刚才话说重了，你别往心里去。",
+      "en": "…Wait, first in the whole city?! Oh my goodness! That brings honor to the whole family! I spoke too harshly just now, don't take it to heart.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了。这变脸变得也太快了，上一句还骂我不务正业呢。",
+      "en": "Unbelievable. The turnaround was way too fast—one line ago I was wasting my life.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "可不是嘛，\"考上了\"这四个字，比什么安慰都好使。",
+      "en": "Right? Those four words 'passed the exam' work better than any pep talk.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "咱们全家就差你一个了，你一考上，妈妈这块石头才落地，这个家总算圆满了。",
+      "en": "You're the last one in the family—if you pass, I can finally relax, and the whole family will be complete.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "面试千万别掉链子啊！我给你报了个班，两千八，今天交定金！",
+      "en": "Don't drop the ball at the interview! I signed you up for a prep class, 2,800 yuan, paying the deposit today!",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:diao-lian-zi"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，这事儿到底是不是你说了算？路都让人定好了，我说了算个啥呀。",
+      "en": "Mom, isn't it supposed to be you who gets the final say? You've already paved the whole road—what's left for me to decide?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-shuo-le-suan"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这孩子怎么说话呢！妈妈还不是为你好！别人都考公你就随大溜不行吗？直播那是忽悠人的行当！",
+      "en": "What kind of way is that to talk! I'm doing this for you! Everyone else took the exam—can't you just follow along? Streaming is a business built on conning people!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:sui-da-liu",
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，他人还没答应呢，定金先别交呀。再说了，直播多\"稳定\"啊——钱从天上掉，粉丝连夜排队。",
+      "en": "Sanyi, he hasn't agreed yet, hold the deposit. Besides, streaming is so 'stable'—money falls from the sky, fans queue up overnight.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，你这是替我拆台还是替我说话呢？",
+      "en": "Sis, are you throwing me under the bus or backing me up?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-tai"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我是说两边都不是绝路，你先别自己吓自己。想开点，又没人逼你今晚就赌上一辈子。",
+      "en": "I'm saying neither path is a dead end, so stop scaring yourself. Look on the bright side—nobody's forcing you to bet your whole life tonight.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "面试去试试，直播也不断更，走一步看一步嘛。稳定和喜欢这两样，在你心里的分量未必相等，哪个重选哪个。",
+      "en": "Go try the interview, don't stop streaming either—take it one step at a time. Stability and passion don't necessarily weigh the same in your heart; pick the heavier one.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "真考上了，你进了单位，全家消停；接着播，大不了我帮你瞒着三姨。",
+      "en": "If you really pass, you get into the job and the family settles down; if you keep streaming, worst case I'll help you hide it from Sanyi.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "行吧。反正考公又不是进了衙门，下班偷偷播两小时，没人查我岗。那数学题也简单，都是基础题，白给的分。",
+      "en": "Fine. It's not like civil service makes me a government official—nobody checks if I stream two hours after work. The math section was easy anyway, just basic stuff, free points.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐……我想好了。",
+      "en": "Sis… I've made up my mind.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "jiajia",
+      "text": "想好哪个了？喂？浩浩？",
+      "en": "Decided which one? Hello? Haohao?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "电话直接挂了，群里就发了四个字：\"我想好了\"，然后人就没了。",
+      "en": "He hung up on me, then posted four words in the group—'I've decided'—and went completely silent.",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你们说，他这句\"我想好了\"，到底是选了哪边啊？",
+      "en": "So tell me—when he said 'I've decided,' which side did he actually pick?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:na-bu-zhun",
+      "term": "拿不准",
+      "pinyin": "ná bu zhǔn",
+      "meaningEn": "can't decide; not sure about something",
+      "register": "spoken",
+      "example": "这件外套买灰色还是黑色？我拿不准，你帮我看看。",
+      "exampleEn": "Should I get this coat in grey or black? I can't decide—help me look.",
+      "meaningZh": "不能确定，犹豫",
+      "usageNote": "Very common in daily speech when someone is torn between options. Neutral, casual.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-shuo-le-suan",
+      "term": "你说了算",
+      "pinyin": "nǐ shuō le suàn",
+      "meaningEn": "it's up to you; you have the final say",
+      "register": "spoken",
+      "example": "周末去哪儿玩？行，你说了算，我无所谓。",
+      "exampleEn": "Where should we go this weekend? Fine, it's your call, I don't mind.",
+      "meaningZh": "由你决定，你做主",
+      "usageNote": "Can be genuinely supportive or, in arguments, slightly bitter. Very common between family and friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:xiang-kai-dian",
+      "term": "想开点",
+      "pinyin": "xiǎng kāi diǎn",
+      "meaningEn": "don't take it too hard; look on the bright side",
+      "register": "spoken",
+      "example": "工作丢了再找呗，想开点，你还年轻。",
+      "exampleEn": "Lost jobs can be found again—cheer up, you're still young.",
+      "meaningZh": "别钻牛角尖，往好处想",
+      "usageNote": "Gentle comfort phrase, used when someone is stressed or upset. Warm, not preachy if said to friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-yi-bu-kan-yi-bu",
+      "term": "走一步看一步",
+      "pinyin": "zǒu yī bù kàn yī bù",
+      "meaningEn": "take it one step at a time; figure it out as you go",
+      "register": "spoken",
+      "example": "房子买不买先不定，走一步看一步吧。",
+      "exampleEn": "Let's not decide on buying an apartment yet—we'll figure it out as we go.",
+      "meaningZh": "不提前做长远打算，边走边看情况",
+      "usageNote": "Used when the future is uncertain and detailed planning feels pointless. Neutral, slightly resigned but practical.",
+      "level": 5
+    },
+    {
+      "id": "expr:diao-lian-zi",
+      "term": "掉链子",
+      "pinyin": "diào liànzi",
+      "meaningEn": "to drop the ball; to fail at a critical moment",
+      "register": "slang",
+      "example": "决赛你可千万别掉链子，全队就指望你了。",
+      "exampleEn": "Don't choke in the final—the whole team is counting on you.",
+      "meaningZh": "关键时候出问题、掉队伍",
+      "usageNote": "Vivid slang from bicycle chains falling off. Slightly critical but common and playful among family.",
+      "level": 5
+    },
+    {
+      "id": "expr:sui-da-liu",
+      "term": "随大溜",
+      "pinyin": "suí dà liū",
+      "meaningEn": "to follow the crowd; to go with whatever everyone else does",
+      "register": "spoken",
+      "example": "别人考研他也考研，纯粹随大溜，自己都没想清楚。",
+      "exampleEn": "He's taking the grad school exam just because everyone else is—purely following the crowd.",
+      "meaningZh": "跟着大多数人走，没有自己的主见",
+      "usageNote": "Often mildly critical—suggests someone lacks their own opinion. Common in northern speech but understood everywhere.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:hu-you",
+    "expr:chai-tai",
+    "expr:ke-zhen-xing"
+  ],
+  "mission": {
+    "question": "浩浩笔试第一，但直播也在上升期。你觉得他该去面试铁饭碗，还是继续做主播？如果身边的朋友站在这个岔路口，你会劝他怎么选？",
+    "questionEn": "Haohao got first place on the written exam, but his livestream career is taking off too. Should he go for the stable government job or keep streaming? What would you tell a friend at this crossroads?",
+    "mustUse": [
+      "expr:zou-yi-bu-kan-yi-bu"
+    ],
+    "starter": "要是我朋友遇到这种事，我可能劝他……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T08:37:38.255Z",
+  "focus": {
+    "words": [
+      "相等",
+      "音像"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9430147058823529,
+    "challengeShare": 0.10458715596330276,
+    "coverageByLevel": {
+      "1": 0.6323529411764706,
+      "2": 0.7867647058823529,
+      "3": 0.8345588235294118,
+      "4": 0.8786764705882353,
+      "5": 0.90625,
+      "6": 0.9430147058823529,
+      "7": 0.9797794117647058
+    },
+    "aboveLevel": [
+      "刷新",
+      "粉丝",
+      "懒得",
+      "头头是道",
+      "哎呀",
+      "宗",
+      "业",
+      "可不是",
+      "落地",
+      "定金",
+      "他人",
+      "连夜",
+      "分量",
+      "消",
+      "大不了",
+      "瞒"
+    ],
+    "gradedAt": "2026-12-12T08:37:38.263Z"
+  }
+}

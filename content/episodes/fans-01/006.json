@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-006",
+  "seriesId": "fans-01",
+  "episode": 6,
+  "level": 6,
+  "title": "录音锤了？先别急",
+  "teaser": "营销号放录音说林晚晚耍大牌，磊哥却越来越不对劲……",
+  "teaserEn": "A marketing account leaks audio of Lin Wanwan being a diva—but Leige is starting to act weird.",
+  "previously": "甜甜承认同框照片是自己拍的，磊哥发现最早的爆料来自一个小号。散伙前杰姐私信甜甜，说想聊聊。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "都别睡了，十一点整，瓜田李下这个号放了一段录音，说林晚晚在新剧组耍大牌，说得有鼻子有眼，连现场工作人员的原话都有。",
+      "en": "Everybody wake up—at exactly eleven, the account 'Guatian Lixia' dropped an audio clip claiming Lin Wanwan is a diva on set. It sounds totally convincing, even has a crew member's exact words.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "影迷群已经吵疯了，我新开的栏目今晚就跟进这个料。",
+      "en": "The fan groups are in chaos. My new column is covering this tonight.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！肯定是有人故意泼脏水，试图抹黑林晚晚，从而抬我们哥哥的CP热度！",
+      "en": "No! Listen to me! Someone's obviously slinging mud at Lin Wanwan on purpose, trying to smear her so they can hype up Jiang Yu's CP.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:po-zang-shui"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？一段录音本身就当锤子使？",
+      "en": "Where's the evidence? Since when is an audio clip a smoking gun?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你怎么不急啊！现在各个群里都在传闲话，还有人天天在那儿嚼舌根，越传越邪乎！",
+      "en": "How are you so calm? Everyone's gossiping in the group chats, running their mouths until it gets more and more outrageous!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我听了录音，只有半句话，前因后果全没了。这就是典型的打太极式爆料：看起来什么都说了，其实什么都没说。",
+      "en": "I listened. It's only half a sentence with all the context cut out. Classic tai-chi style leak: sounds like it says everything, but says nothing.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "另外那个号上一集就在放风，口径跟今天这段很像，懂的都懂。",
+      "en": "And that other account was floating rumors last episode, with a very similar tone. You know what I mean.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "具体哪家在给谁打掩护，目前我母鸡，但两个号的节奏太齐了。",
+      "en": "Which account is covering for whom, I honestly don't know—but their timing is suspiciously synced.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "最气的是，真查起来八成是林晚晚背锅，公司统一口径，最后让她一个人下不来台。",
+      "en": "The worst part? If it blows up, Lin Wanwan takes the fall. The company syncs their story and she's the one left humiliated.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-guo",
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "观众现在不买账这种低级套路了，一剪就没原声，一找就没下文。",
+      "en": "Audiences don't buy these cheap tricks anymore—cut off the original audio and the trail goes cold.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-mai-zhang"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "而且我认真挑刺挑出来了：背景音里有明显杂音，像剪辑过的！我要发到群里！",
+      "en": "And I've picked out a real flaw: there's obvious noise in the background—it sounds edited! I'm posting this in the group!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "磊哥，你消息那么灵通，给我们透个底，这录音到底哪来的？",
+      "en": "Leige, you're so well-connected. Give it to us straight—where did this recording come from?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细，只能说来源渠道比较……特殊。",
+      "en": "I can't go into too much detail. Let's just say the source channel is rather... special.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "特殊？你这句话像在写标题，不像在回答问题。",
+      "en": "Special? That sounds like a headline, not an answer.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你别打哈哈！我别的能等，这个不能等，你到底认识里面的人吗？",
+      "en": "Don't dodge! I can wait on other stuff, but not this. Do you actually know someone involved?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "leige",
+      "text": "我最近是有个新栏目专门跟这类料，为了流量，跟几个营销号都……走得比较近。",
+      "en": "I do have a new column chasing this kind of scoop, so for traffic, I've gotten... pretty close to several marketing accounts.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我就说嘛，你今天节奏太快了，录音刚出你就接住，熟得不像第一次合作。",
+      "en": "I knew it. You were too fast tonight—you caught the clip the second it dropped. Too smooth for a first collaboration.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "……其实那个号，瓜田李下，是我朋友的。",
+      "en": "...Actually, that account—Guatian Lixia—belongs to a friend of mine.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "……",
+      "en": "...",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……你别闭麦啊，你倒是说话啊！",
+      "en": "...Don't you dare mute yourself—say something!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "朋友？他给录音，你抢头条，这算不算一鱼两吃？",
+      "en": "A friend? He leaks the audio, you grab the headline—isn't that killing two birds with one stone?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "我真不知道他今晚要发这个！我就问过一句最近有没有料，谁知道他手这么快。",
+      "en": "I really didn't know he'd post this tonight! I only asked if there was any gossip lately—who knew he'd move this fast.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那你敢让他出来对质吗？就在咱们语音房，当着我们三个的面说清楚。",
+      "en": "Then would you dare have him face us? Right here in the voice chat, in front of all three of us.",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先别急着让他对质。甜甜，你把录音发出去之前，先想清楚：你是为了澄清，还是为了他那点流量？磊哥，你先把话说清楚，我们再决定信不信你这一套。",
+      "en": "Let's not rush the confrontation. Tiantian, before you post the recording, ask yourself: is it to clear things up, or for his traffic? Leige, explain yourself first—then we'll decide whether to take your word for it.",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:you-bi-zi-you-yan",
+      "term": "有鼻子有眼",
+      "pinyin": "yǒu bízi yǒu yǎn",
+      "meaningEn": "described in vivid, convincing detail",
+      "register": "spoken",
+      "example": "他说得有鼻子有眼，我差点就信了他见过外星人。",
+      "exampleEn": "He described it in such convincing detail I almost believed he'd seen an alien.",
+      "meaningZh": "形容讲述得非常具体、像真的一样",
+      "usageNote": "Used about rumors or stories that sound very real and detailed, often implying they might still be made up. Neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:po-zang-shui",
+      "term": "泼脏水",
+      "pinyin": "pō zāngshuǐ",
+      "meaningEn": "to sling mud; to smear someone",
+      "register": "spoken",
+      "example": "竞争对手在网上散布谣言，明摆着是在给他泼脏水。",
+      "exampleEn": "A competitor spread rumors online—it was obviously mudslinging.",
+      "meaningZh": "故意造谣诋毁别人",
+      "usageNote": "Strongly negative; used when someone unfairly attacks another person's reputation.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-she-gen",
+      "term": "嚼舌根",
+      "pinyin": "jiáo shégēn",
+      "meaningEn": "to gossip; to run one's mouth about others",
+      "register": "spoken",
+      "example": "办公室里总有人爱嚼舌根，说谁跟谁关系不一般。",
+      "exampleEn": "There's always someone in the office who loves gossiping about who's close to whom.",
+      "meaningZh": "背后议论、说别人闲话",
+      "usageNote": "Disapproving but common; describes idle gossip behind people's backs.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-tai-ji",
+      "term": "打太极",
+      "pinyin": "dǎ tàijí",
+      "meaningEn": "to dodge and evade; to give vague non-answers",
+      "register": "spoken",
+      "example": "问他钱去哪了，他一直打太极，就是不说实话。",
+      "exampleEn": "Ask him where the money went and he keeps dodging, never giving a straight answer.",
+      "meaningZh": "说话绕圈子，不正面回答",
+      "usageNote": "Used when someone evades questions with vague answers. Mildly critical, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-guo",
+      "term": "背锅",
+      "pinyin": "bēi guō",
+      "meaningEn": "to take the blame for someone else's mistake",
+      "register": "slang",
+      "example": "项目出了问题，最后是实习生背锅，领导一句道歉都没有。",
+      "exampleEn": "When the project failed, the intern took the fall, and the boss never even apologized.",
+      "meaningZh": "替别人承担过错",
+      "usageNote": "Very common casual slang, often for someone unfairly blamed. Negative situation, not impolite itself.",
+      "level": 5
+    },
+    {
+      "id": "expr:xia-bu-lai-tai",
+      "term": "下不来台",
+      "pinyin": "xià bù lái tái",
+      "meaningEn": "to be left embarrassed; unable to save face",
+      "register": "spoken",
+      "example": "他当众夸海口说能吃完十碗面，结果第五碗就放弃了，一下子下不来台。",
+      "exampleEn": "He bragged he could finish ten bowls of noodles in public, gave up at the fifth, and was left totally embarrassed.",
+      "meaningZh": "处境尴尬，没法收场",
+      "usageNote": "Describes someone publicly embarrassed with no graceful way out.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ci",
+      "term": "挑刺",
+      "pinyin": "tiāo cì",
+      "meaningEn": "to nitpick; to find fault deliberately",
+      "register": "spoken",
+      "example": "这份方案他已经改了五遍了，你能不能别再挑刺了？",
+      "exampleEn": "He's revised this proposal five times already—can you stop nitpicking?",
+      "meaningZh": "故意找毛病、挑剔",
+      "usageNote": "Usually disapproving, describing someone who always finds faults. Can be used lightheartedly.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-mai-zhang",
+    "expr:fang-feng",
+    "expr:da-yan-hu"
+  ],
+  "mission": {
+    "question": "磊哥说他朋友的号放假料，你觉得磊哥早知道还是也是刚发现？该给他机会解释，还是先让他说清楚再决定？",
+    "questionEn": "Leige says the marketing account belongs to his friend—do you think he knew all along, or just found out tonight? Give him a chance to explain, or make him come clean first?",
+    "mustUse": [
+      "expr:po-zang-shui",
+      "expr:da-tai-ji"
+    ],
+    "starter": "我觉得磊哥……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T08:39:24.479Z",
+  "focus": {
+    "words": [
+      "试图",
+      "从而",
+      "母鸡",
+      "栏目",
+      "影迷"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9365750528541226,
+    "challengeShare": 0.13417190775681342,
+    "coverageByLevel": {
+      "1": 0.5919661733615222,
+      "2": 0.7293868921775899,
+      "3": 0.8393234672304439,
+      "4": 0.86892177589852,
+      "5": 0.8921775898520085,
+      "6": 0.9365750528541226,
+      "7": 0.9767441860465116
+    },
+    "aboveLevel": [
+      "剧组",
+      "耍",
+      "抹",
+      "锤子",
+      "闲话",
+      "邪",
+      "口径",
+      "文",
+      "灵通",
+      "流量",
+      "销",
+      "头条",
+      "不算",
+      "不知",
+      "谁知道",
+      "当着",
+      "澄清"
+    ],
+    "gradedAt": "2026-12-12T08:39:24.486Z"
+  }
+}

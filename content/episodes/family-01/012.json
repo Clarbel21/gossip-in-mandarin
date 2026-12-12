@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-012",
+  "seriesId": "family-01",
+  "episode": 12,
+  "level": 6,
+  "title": "高中同学撞上饭桌",
+  "teaser": "佳佳尴尬重逢当年拒绝的表白对象，三姨全程直播，饭还没吃，瓜先爆了。",
+  "teaserEn": "Jiajia awkwardly reunites with the guy she rejected in high school—while Third Aunt live-broadcasts the whole dinner to the family group chat.",
+  "previously": "寿宴上查出新娘小敏是二舅公司的会计，二舅退了群，志强还找佳佳借五万。今晚相亲饭局上，佳佳撞见高中时被她拒绝过表白的同学。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，我坐地铁过来的路上就瞧见他了，真的是你高中那个同学，坐八号桌。",
+      "en": "Sis, on the subway over I spotted him—it's really your high school classmate, at table eight.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你少来，别吓我，我看错人了吧？",
+      "en": "Oh come off it, don't scare me—did I see it wrong?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-shao-lai"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的你自己过去看不就知道了。现在跑还来得及。",
+      "en": "Go look for yourself if you don't believe me. You can still run.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "躲什么躲，都是大人了。我迎上去——诶，他旁边坐的怎么是大舅妈？",
+      "en": "Hide? We're adults. Let me go say hi—wait, why is Big Aunt sitting next to him?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，这座位是大舅妈排的吧，明摆着给你俩凑一块儿。",
+      "en": "Unbelievable—Big Aunt arranged the seating, obviously to put you two together.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他在一家做报刊发行的公司上班，说自己混得还行。我嘴上陪着笑，心里那点别扭全回来了。",
+      "en": "He works at a company doing newspaper distribution, says he's doing fine. I kept smiling, but all that old awkwardness came back.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "哦——就是当年唱歌比赛上，当着全班跟你表白那个？",
+      "en": "Oh—the one who confessed to you in front of the whole class at the singing contest?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我不是爱管闲事的人啊，可你们敢相信吗，你和那位同学坐一桌，群里都传开了。",
+      "en": "Jiajia, I'm not one to meddle, but can you believe it—you're at the same table as that classmate, the whole group chat's buzzing.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，您六十秒语音一发，姥姥都开始问我要照片了。",
+      "en": "Auntie, the second you sent that sixty-second voice message, even Grandma started asking me for photos.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我就想问，当年你怎么拒绝得那么干脆？",
+      "en": "I gotta ask—how were you so decisive back then when you turned him down?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他敢于当着全班表白，我就敢当场拒绝，这叫一对一，谁也别想赢。",
+      "en": "He dared to confess in front of everyone, so I dared to refuse on the spot. Call it one-on-one—neither of us was going to lose.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-yu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "你们俩这都过去十年了还较劲呢？我算是见识了。",
+      "en": "You two are still competing after ten years? Unbelievable.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有？他一晚上都在给志强和小敏说好话，说什么俩人感情多稳定。",
+      "en": "Did you notice? He spent the whole night putting in a good word for Zhiqiang and Xiaomin, saying how solid their relationship is.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-hao-hua"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "然后呢？",
+      "en": "And then?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "闹了半天他也是来劝婚的，这场饭十有八九就是走个形式。",
+      "en": "So after all that, he's here to push the wedding too—this dinner was nine times out of ten just for show.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:nao-le-ban-tian",
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐你要不愿意，我帮你跟他直说呗。",
+      "en": "Sis, if you're not into it, I can just tell him straight for you.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你少管闲事，不用你替我卖人情。",
+      "en": "Stay out of it—no need for you to trade favors on my behalf.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "行行行，我还想着你请我喝杯奶茶呢，得，想得美，梦里啥都有。",
+      "en": "Fine, fine—I was hoping you'd buy me bubble tea. Yeah right, dream on—everything comes true in dreams.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩你别起哄。佳佳呀，大舅妈就惦记儿媳妇这点事，连内衣都提前买好了，你就当陪个场。",
+      "en": "Haohao, stop stirring things up. Jiajia, Big Aunt only has getting a daughter-in-law on her mind—she's even bought underwear in advance. Just play along tonight.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就随口一问，至于连内衣都扯上吗。",
+      "en": "I just asked casually—did she have to bring underwear into it?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "散场了，诶姐，他把你拉到门口了，看样子有话要单独跟你说。",
+      "en": "Dinner's over—hey sis, he pulled you aside by the door. Looks like he wants to talk to you alone.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他压低声音说，今天这场饭是二舅安排他来的，让我摸摸咱家对这桩婚事的态度。搞了半天，我才是被摸的那个。",
+      "en": "He lowered his voice and said Second Uncle arranged for him to come tonight, to feel out our family's attitude toward the wedding. After all this, I'm the one being probed.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "那二舅到底想让婚事成，还是给自己留后路啊？",
+      "en": "So does Second Uncle want the wedding to happen, or is he covering his own back?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "这顿饭吃得，比考试还累。你们说，二舅打的什么算盘？",
+      "en": "This dinner was more exhausting than an exam. So tell me—what's Second Uncle really playing at?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ni-shao-lai",
+      "term": "你少来",
+      "pinyin": "nǐ shǎo lái",
+      "meaningEn": "oh, cut it out; don't give me that",
+      "register": "spoken",
+      "example": "又夸我会做饭？你少来，上次糊的那锅粥可是你吃的。",
+      "exampleEn": "Complimenting my cooking again? Cut it out—you're the one who ate the porridge I burned last time.",
+      "meaningZh": "别胡说、别来这套，带点嗔怪或反驳",
+      "usageNote": "Used between people close to you when they tease or flatter you and you push back. Playful, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-hao-hua",
+      "term": "说好话",
+      "pinyin": "shuō hǎo huà",
+      "meaningEn": "to put in a good word; to speak well of someone",
+      "register": "spoken",
+      "example": "面试前我妈专门给推荐人打电话，求人家帮我多说好话。",
+      "exampleEn": "Before the interview, my mom called the referrer specifically to ask him to put in a good word for me.",
+      "meaningZh": "替某人美言几句、夸对方好",
+      "usageNote": "Neutral. Often used when someone is trying to persuade or smooth things over on another person's behalf.",
+      "level": 5
+    },
+    {
+      "id": "expr:gao-le-ban-tian",
+      "term": "搞了半天",
+      "pinyin": "gǎo le bàn tiān",
+      "meaningEn": "so it turns out, after all that…",
+      "register": "spoken",
+      "example": "搞了半天你早知道聚会改时间了，就我一个人在老地方等。",
+      "exampleEn": "So after all that, you knew about the time change all along—I was the only one waiting at the old spot.",
+      "meaningZh": "折腾、忙乱或疑惑许久之后才弄明白，带点无奈",
+      "usageNote": "Said when the real situation is finally revealed after a long confusion. Slightly exasperated tone, very colloquial.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-jin",
+      "term": "较劲",
+      "pinyin": "jiào jìn",
+      "meaningEn": "to compete stubbornly; to refuse to give in to each other",
+      "register": "spoken",
+      "example": "他俩为了谁家孩子先会走路，暗暗较劲了半年。",
+      "exampleEn": "Those two quietly competed for half a year over whose kid would walk first.",
+      "meaningZh": "互相不服气、暗中比着、抬杠",
+      "usageNote": "Can describe two people locking horns, or one person refusing to let something go. Slightly negative but often playful.",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-ren-qing",
+      "term": "卖人情",
+      "pinyin": "mài rénqíng",
+      "meaningEn": "to trade on a favor; to do someone a favor for credit",
+      "register": "spoken",
+      "example": "他帮我抢到票，回头就老提这事，明显是想卖人情。",
+      "exampleEn": "He snagged tickets for me but keeps bringing it up afterward—he's clearly cashing in the favor.",
+      "meaningZh": "故意帮别人忙，让对方欠自己人情",
+      "usageNote": "Slightly critical. Implies the help isn't free—you're banking the favor. Often said teasingly between friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:gan-yu",
+      "term": "敢于",
+      "pinyin": "gǎn yú",
+      "meaningEn": "to dare to; to have the courage to",
+      "register": "neutral",
+      "example": "他敢于在会上指出老板方案里的漏洞，我们都服了。",
+      "exampleEn": "He had the nerve to point out the flaws in the boss's plan at the meeting—we were impressed.",
+      "meaningZh": "有勇气去做某事，比\"敢\"更书面一点",
+      "usageNote": "A bit more formal than plain 敢, common in speeches and writing, but people do use it half-jokingly in speech for emphasis.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:nao-le-ban-tian",
+    "expr:shi-you-ba-jiu",
+    "expr:xiang-de-mei"
+  ],
+  "mission": {
+    "question": "你二舅让一个高中同学来摸家里的态度，这说明他想让这桩婚事成，还是想在给自己留后路？你觉得二舅到底打的什么算盘？",
+    "questionEn": "Second Uncle sent an old classmate to feel out the family's attitude—does that mean he wants the wedding to happen, or he's covering his own back? What's his real game?",
+    "mustUse": [
+      "expr:mai-ren-qing",
+      "expr:gao-le-ban-tian"
+    ],
+    "starter": "我觉得二舅就是想……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T08:35:20.792Z",
+  "focus": {
+    "words": [
+      "发行",
+      "内衣",
+      "报刊",
+      "敢于"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9271844660194175,
+    "challengeShare": 0.11165048543689321,
+    "coverageByLevel": {
+      "1": 0.6480582524271845,
+      "2": 0.7597087378640777,
+      "3": 0.8252427184466019,
+      "4": 0.866504854368932,
+      "5": 0.9101941747572816,
+      "6": 0.9271844660194175,
+      "7": 0.9684466019417476
+    },
+    "aboveLevel": [
+      "迎",
+      "凑",
+      "别扭",
+      "哦",
+      "当着",
+      "表白",
+      "见识",
+      "要不",
+      "起哄",
+      "惦记",
+      "媳妇",
+      "扯",
+      "看样子",
+      "桩",
+      "算盘"
+    ],
+    "gradedAt": "2026-12-12T08:35:20.798Z"
+  }
+}
