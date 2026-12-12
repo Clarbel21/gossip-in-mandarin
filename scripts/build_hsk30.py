@@ -203,13 +203,18 @@ def main():
             stats["pinyin_missing"] += 1
         if not en:
             stats["en_still_missing"] += 1
-        merged.append({
+        record = {
             "word": word,
             "pinyin": pinyin,
             "level": level,
             "pos": pos,
             "en": en,
-        })
+        }
+        if not (i or d):
+            # Only in the later "newest" revision: not on the official list.
+            # Coverage targets skip these (server/coverage.js).
+            record["official"] = False
+        merged.append(record)
 
     merged.sort(key=lambda e: (e["level"], e["word"]))
     with open(args.out, "w", encoding="utf-8") as handle:

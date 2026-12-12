@@ -14,7 +14,7 @@ The official standard referenced by both HSK lists is 《国际中文教育中�
 
 ## What is in `hsk30.json`
 
-11,332 objects with exactly the fields `word`, `pinyin`, `level`, `pos`, `en`.
+11,332 objects with the fields `word`, `pinyin`, `level`, `pos`, `en`, plus `"official": false` on the 359 words that come only from the later revision (rule 5 below; 301 of them at level 7). Coverage targets (`server/coverage.js`) count only official words, so the HSK 7–9 target is **5,599** words.
 
 - `level`: 1–6, plus `7` for the HSK 7–9 band.
 - Level distribution: 1→507, 2→751, 3→956, 4→979, 5→1078, 6→1154, 7→5907.

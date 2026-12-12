@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 'use strict';
-// How much of HSK 5 and 6 (official words + our grammar list) the committed episodes cover.
-// Usage: node scripts/coverage.js [--missing 5|6]   (--missing lists words not in any story)
-const { buildCoverage, appCoverage, formatReport, loadVocab, loadGrammar, loadDrills } = require('../server/coverage');
+// How much of HSK 5, 6 and 7–9 (7 = the 7–9 band) (official words + our grammar list) the committed episodes cover.
+// Usage: node scripts/coverage.js [--missing 5|6|7]   (--missing lists words not in any story)
+const { buildCoverage, appCoverage, formatReport, loadVocab, loadGrammar, loadDrills, loadGrammarDrills, levelName } = require('../server/coverage');
 const { listEpisodes } = require('../server/episodeLibrary');
 
 (async () => {
@@ -13,10 +13,13 @@ const { listEpisodes } = require('../server/episodeLibrary');
   });
   console.log('In stories:');
   console.log(formatReport(coverage));
-  const app = appCoverage(coverage, loadDrills());
+  const app = appCoverage(coverage, loadDrills(), loadGrammarDrills());
   const pct = (a, b) => `${((100 * a) / b).toFixed(1)}%`;
-  console.log('In the app overall (stories + HSK word drills):');
-  for (const lvl of Object.keys(app)) console.log(`HSK ${lvl}: words ${app[lvl].covered}/${app[lvl].total} (${pct(app[lvl].covered, app[lvl].total)})`);
+  console.log('In the app overall (stories + HSK drills):');
+  for (const lvl of Object.keys(app)) {
+    const g = app[lvl].grammar;
+    console.log(`HSK ${levelName(lvl)}: words ${app[lvl].covered}/${app[lvl].total} (${pct(app[lvl].covered, app[lvl].total)}), grammar ${g.covered}/${g.total} (${pct(g.covered, g.total)})`);
+  }
   const i = process.argv.indexOf('--missing');
   if (i > 0) {
     const level = process.argv[i + 1];

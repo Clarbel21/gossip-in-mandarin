@@ -1,37 +1,60 @@
 'use strict';
-// HSK 5–6 coverage: which official words and which grammar points the committed
+// HSK 5, 6 and 7–9 coverage: which official words and which grammar points the committed
 // episodes already use, and which to put into the next episode (docs/contracts.md §1b).
 
 const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
-const LEVELS = [5, 6];
+// 7 = the HSK 7–9 band (one combined official list).
+const LEVELS = [5, 6, 7];
 
 function loadVocab(file = path.join(ROOT, 'data', 'vocab', 'hsk30.json')) {
   const data = JSON.parse(fs.readFileSync(file, 'utf8'));
   return Array.isArray(data) ? data : data.words;
 }
 
+/** Words on the official HSK 3.0 list (hsk30.json marks the rest `official: false`). */
+const isOfficial = (w) => w.official !== false;
+
 function loadGrammar(file = path.join(ROOT, 'data', 'curriculum', 'grammar.json')) {
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : [];
 }
 
-function loadDrills(file = path.join(ROOT, 'content', 'drills', 'hsk-words.json')) {
-  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).words : [];
+const DRILLS_DIR = path.join(ROOT, 'content', 'drills');
+const readDrillFile = (name) => {
+  const file = path.join(DRILLS_DIR, name);
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null;
+};
+
+/** Word drills (contracts §9): HSK 5–6 in hsk-words.json, HSK 7–9 in hsk79-words.json. */
+function loadDrills(file) {
+  if (file) return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')).words : [];
+  return ['hsk-words.json', 'hsk79-words.json'].flatMap((name) => (readDrillFile(name) || { words: [] }).words);
+}
+
+/** Grammar drills (contracts §9): `{ grammarId, ... }` items for points the stories don't demonstrate. */
+function loadGrammarDrills() {
+  return (readDrillFile('hsk79-grammar.json') || { points: [] }).points;
 }
 
 /**
  * Coverage in the app overall: a word counts if a story uses it (as in buildCoverage)
  * or it has an HSK word drill (content/drills/hsk-words.json, contracts §9).
  */
-function appCoverage(storyCoverage, drills = []) {
+function appCoverage(storyCoverage, drills = [], grammarDrills = []) {
   const drilled = new Set(drills.map((d) => d.term));
+  const drilledGrammar = new Set(grammarDrills.map((d) => d.grammarId));
   const out = {};
   for (const level of Object.keys(storyCoverage.words)) {
     const w = storyCoverage.words[level];
     const uncovered = w.uncovered.filter((x) => !drilled.has(x.word));
     out[level] = { total: w.total, covered: w.total - uncovered.length, uncovered };
+    const g = storyCoverage.grammar[level];
+    if (g) {
+      const left = g.uncovered.filter((x) => !drilledGrammar.has(x.id));
+      out[level].grammar = { total: g.total, covered: g.total - left.length, uncovered: left };
+    }
   }
   return out;
 }
@@ -56,7 +79,7 @@ function buildCoverage({ episodes = [], vocab = [], grammar = [], levels = LEVEL
     const seen = new Set();
     const words = [];
     for (const w of vocab) {
-      if (w.level !== level || seen.has(w.word)) continue;
+      if (w.level !== level || !isOfficial(w) || seen.has(w.word)) continue;
       seen.add(w.word);
       words.push(w);
     }
@@ -143,15 +166,18 @@ function pickFocus(coverage, { level = 5, seed = '', words, grammar = 2 } = {}) 
   return { words: focusWords, grammar: focusGrammar };
 }
 
+/** '7' is the HSK 7–9 band. */
+const levelName = (lvl) => (String(lvl) === '7' ? '7–9' : String(lvl));
+
 function formatReport(coverage) {
   const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(1)}%` : '—');
   return Object.keys(coverage.words)
     .map((lvl) => {
       const w = coverage.words[lvl];
       const g = coverage.grammar[lvl];
-      return `HSK ${lvl}: words ${w.covered}/${w.total} (${pct(w.covered, w.total)}), grammar ${g.covered}/${g.total} (${pct(g.covered, g.total)})`;
+      return `HSK ${levelName(lvl)}: words ${w.covered}/${w.total} (${pct(w.covered, w.total)}), grammar ${g.covered}/${g.total} (${pct(g.covered, g.total)})`;
     })
     .join('\n');
 }
 
-module.exports = { buildCoverage, appCoverage, loadDrills, pickFocus, focusLevel, PHASE_BAR, formatReport, loadVocab, loadGrammar, episodeText, LEVELS };
+module.exports = { buildCoverage, appCoverage, loadDrills, loadGrammarDrills, isOfficial, levelName, pickFocus, focusLevel, PHASE_BAR, formatReport, loadVocab, loadGrammar, episodeText, LEVELS };
