@@ -6,12 +6,15 @@ const grammar = require('../data/curriculum/grammar.json');
 
 const countByLevel = (level) => grammar.filter((point) => point.level === level);
 
-test('grammar.json contains the complete official HSK 5 and HSK 6 lists', () => {
+test('grammar.json contains the complete official HSK 5, HSK 6 and HSK 7–9 lists', () => {
   assert.equal(countByLevel(5).length, 71);
   assert.equal(countByLevel(6).length, 67);
   assert.equal(countByLevel(4).length, 24);
-  assert.equal(countByLevel(7).length, 14);
-  assert.equal(grammar.length, 176);
+  assert.equal(countByLevel(7).length, 148);
+  assert.equal(grammar.length, 310);
+  // HSK 7–9 rows keep their official row number (426–573), one entry each.
+  const nos = countByLevel(7).map((point) => point.officialNo);
+  assert.deepEqual(nos, Array.from({ length: 148 }, (_, i) => 426 + i));
 });
 
 test('every grammar point has a unique, level-prefixed id and a unique name', () => {
