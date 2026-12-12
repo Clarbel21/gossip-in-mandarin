@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-012",
+  "seriesId": "dating-01",
+  "episode": 12,
+  "level": 6,
+  "title": "王先生带着合同来了",
+  "teaser": "王先生回来了，说这次真出了国，还要投资火锅店——小雅看完合同，脸都变了。",
+  "teaserEn": "Mr. Wang is back, claiming he really went abroad this time—and he wants to invest in the hotpot shop. Then Xiaoya reads the contract.",
+  "previously": "上集苏苏当场拆穿王先生的\"海归\"人设，礼貌拒绝了他；Coco答应来火锅店见面，还捎话说老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "都别动筷子啊，这锅底是王先生买单的，咱们得对得起人家这份心意。",
+      "en": "Nobody touch the food yet—Mr. Wang is paying for the hotpot base. We should honor his generosity.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "等等，他怎么进来的？咱们订的不是包间吗？",
+      "en": "Wait, how did he even get in? Didn't we book a private room?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "吃人锅底，嘴短。让他先说，说得越细越好。",
+      "en": "Once you eat someone's hotpot, your mouth goes soft. Let him talk—and the more detail, the better.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "问题是上次我当面拆穿他的\"海归\"人设，他居然还有脸回来，这心理素质我是真服。",
+      "en": "The thing is, I exposed his \"overseas returnee\" act to his face last time, and he still had the nerve to come back. That mental toughness, I genuinely respect it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-chuan"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，他这次真出国考察了，说什么看好了中华餐饮的市场，还带了份合同要投咱们的火锅店！",
+      "en": "I'm telling you guys, he really did go abroad this time. He says he saw huge potential in Chinese food overseas, and he brought a contract to invest in our hotpot shop!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "公司名字里带\"中华\"俩字就精英了？按我的评分模型，这一项直接把总分砍到三分。",
+      "en": "Having \"Zhonghua\" in the company name makes him elite now? By my scoring model, that item alone slashes his total down to three points.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "这次真的不一样，人家好歹是带着诚意来的……",
+      "en": "This time really is different. At least he came with sincerity...",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "诚意？我就问他注册资本多少，他开始跟我打太极，问东答西，一句正经话没有。",
+      "en": "Sincerity? I asked him about the registered capital, and he started playing tai chi with me—dodging every question, not one straight answer.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "闹了半天，他就给我发了一张名片？别的材料呢？",
+      "en": "After all that, all he sent me was a business card? Where's the rest of the material?",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:nao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样？人家好意请客，你们板着脸多不给面子。",
+      "en": "Why are you two like this? He kindly treated us—scowling like that is a real slap in the face.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "他要觉得我不领情，那随他。可吃他一顿饭跟签他一份合同，根本不是一回事。",
+      "en": "If he thinks I'm ungrateful, fine. But eating one meal from him and signing his contract are two completely different things.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-ling-qing"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "一码归一码。锅底可以吃，合同我来审。打住，拿来。",
+      "en": "One thing at a time. We can eat the hotpot; I'll review the contract. Stop—hand it over.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "明摆着人家是想合作嘛，你们别一上来就把人往坏处想。再说了，真亏了钱也是他背锅，又轮不到咱们。",
+      "en": "It's obvious he wants to partner up. Don't assume the worst right away. Besides, if we lose money, he takes the blame—not us.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ming-bai-zhe",
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？钱从哪来、公司什么底细，一个字都没写。",
+      "en": "Where's the evidence? Where the money comes from, what the company actually is—not a single word about it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "嗯……第四条：\"船只及建造设备的产权归属……\"",
+      "en": "Hmm... Clause four: \"Ownership of vessels and construction equipment...\"",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "船只？我们是火锅店，哪来的船？他到底想投什么啊？",
+      "en": "Vessels? We're a hotpot shop—since when do we have ships? What is he actually investing in?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧，难道是模板忘了删……哎你们看他表情，怎么比我们还紧张。",
+      "en": "No way—did he forget to delete it from the template? Hey, look at his face—why is he more nervous than we are?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "第九条更精彩：\"保障妇女同胞的宗教信仰自由。\"火锅店需要这个？",
+      "en": "Clause nine is even better: \"Safeguard the freedom of religion of women and compatriots.\" Since when does a hotpot shop need that?",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "噗——我笑得眼泪都出来了，这不就是他从头到尾在忽悠咱们吗？",
+      "en": "Pfft—I'm laughing till I cry. So he's been conning us from start to finish, hasn't he?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那……那万一他真有钱呢？你们就不能给人家一次机会？",
+      "en": "But... but what if he really does have money? Can't you just give the guy one chance?",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这份合同，一半是抄我们律所的模板，连页码都懒得改。",
+      "en": "This contract—half of it is copied from my law firm's template. He didn't even bother changing the page numbers.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "\"中华\"俩字唬唬外行可以，想让我买账？先把他欠的模板费结了再说。",
+      "en": "The word \"Zhonghua\" can fool outsiders, but me? He can settle the template fees he owes my firm first.",
+      "tone": "teasing",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我就说嘛，上次的牛皮还没吹完呢。这顿锅底吃得我胃疼。",
+      "en": "I knew it—he wasn't done bragging from last time. This free hotpot is giving me a stomachache.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "换成是你们，这顿锅底，你收还是不收？评论区告诉我。",
+      "en": "If it were you—would you accept this free hotpot or not? Tell me in the comments.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chai-chuan",
+      "term": "拆穿",
+      "pinyin": "chāi chuān",
+      "meaningEn": "to expose; to see through and call out (a lie or act)",
+      "register": "spoken",
+      "example": "他谎称加班，结果朋友圈发了张烧烤照片，当场被女朋友拆穿。",
+      "exampleEn": "He claimed he was working late, then posted a BBQ photo on his feed—his girlfriend exposed him on the spot.",
+      "meaningZh": "把谎言或伪装当面揭开来",
+      "usageNote": "Very common in daily life when someone's lie or pretense gets exposed. Neutral in tone, can be serious or playful depending on context.",
+      "level": 5
+    },
+    {
+      "id": "expr:hu-you",
+      "term": "忽悠",
+      "pinyin": "hū you",
+      "meaningEn": "to deceive; to sweet-talk someone into something",
+      "register": "spoken",
+      "example": "销售小哥把我忽悠得晕头转向，最后买了一堆根本用不上的课程。",
+      "exampleEn": "The salesman sweet-talked me into a daze, and I ended up buying a pile of courses I never use.",
+      "meaningZh": "用花言巧语骗人、糊弄人",
+      "usageNote": "Very colloquial, popularized by northern comedy sketches but used everywhere now. Often implies being talked into something through charm rather than outright lies.",
+      "level": 5
+    },
+    {
+      "id": "expr:nao-le-ban-tian",
+      "term": "闹了半天",
+      "pinyin": "nào le bàn tiān",
+      "meaningEn": "after all that; turns out (expressing that all the fuss led to something underwhelming)",
+      "register": "spoken",
+      "example": "闹了半天，你请我吃饭是想让我帮你搬家？",
+      "exampleEn": "After all that, you're treating me to dinner because you want help moving?",
+      "meaningZh": "折腾、忙了半天，结果发现是这样，带点失望或恍然大悟",
+      "usageNote": "Used when a long process or big build-up turns out to be much less than expected. Often starts the sentence with a disappointed or sarcastic tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:ming-bai-zhe",
+      "term": "明摆着",
+      "pinyin": "míng bǎi zhe",
+      "meaningEn": "obviously; it's plain to see",
+      "register": "spoken",
+      "example": "他明摆着不想去，你看他连日期都懒得问。",
+      "exampleEn": "He obviously doesn't want to go—look, he can't even be bothered to ask the date.",
+      "meaningZh": "非常明显，一眼就能看出来",
+      "usageNote": "Common and slightly assertive—implies the listener should have seen it too. Fine in any casual conversation.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yī mǎ guī yī mǎ",
+      "meaningEn": "one thing is one thing; keep separate matters separate",
+      "register": "spoken",
+      "example": "我请你吃饭归我请你吃饭，但房租你该交还是得交，一码归一码。",
+      "exampleEn": "Me treating you to dinner is one thing, but you still have to pay your rent—one thing is one thing.",
+      "meaningZh": "两件事不能混在一起谈，各算各的",
+      "usageNote": "Used to draw a clear line between two issues people are mixing up. Firm but fair tone, very common in everyday arguments and negotiations.",
+      "level": 6
+    },
+    {
+      "id": "expr:mai-zhang",
+      "term": "买账",
+      "pinyin": "mǎi zhàng",
+      "meaningEn": "to buy it; to be convinced or accept (someone's act, excuse, offer)",
+      "register": "spoken",
+      "example": "他编了一堆理由，可老板根本不买账，还是扣了他奖金。",
+      "exampleEn": "He made up a pile of excuses, but the boss wasn't buying any of it—he docked his bonus anyway.",
+      "meaningZh": "接受、认可对方的说法或做法",
+      "usageNote": "Usually in the negative: 不买账. Describes refusing to accept someone's excuse, act, or sales pitch. Casual, common, not rude.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-tai-ji",
+    "expr:bu-ling-qing",
+    "expr:bei-guo"
+  ],
+  "mission": {
+    "question": "王先生上次吹牛皮被拆穿，这次又回来请客还带合同，你要是苏苏，这锅底收不收？合同看不看？",
+    "questionEn": "Mr. Wang was exposed for bragging last time, yet he's back offering free hotpot and a contract. If you were Susu, would you accept the treat? Would you look at the contract?",
+    "mustUse": [
+      "expr:yi-ma-gui-yi-ma"
+    ],
+    "starter": "这锅底我肯定不收，因为上次他吹牛皮的时候……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T08:31:02.015Z",
+  "focus": {
+    "words": [
+      "建造",
+      "船只",
+      "妇女",
+      "中华",
+      "同胞",
+      "宗教"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9213483146067416,
+    "challengeShare": 0.11910112359550562,
+    "coverageByLevel": {
+      "1": 0.5550561797752809,
+      "2": 0.6831460674157304,
+      "3": 0.7595505617977528,
+      "4": 0.8404494382022472,
+      "5": 0.8808988764044944,
+      "6": 0.9213483146067416,
+      "7": 0.9820224719101124
+    },
+    "aboveLevel": [
+      "对得起",
+      "心意",
+      "当面",
+      "设",
+      "火锅",
+      "精英",
+      "砍",
+      "好歹",
+      "诚意",
+      "正经",
+      "好意",
+      "一回事",
+      "审",
+      "及",
+      "产",
+      "归属",
+      "删",
+      "哎",
+      "保障",
+      "从头",
+      "码",
+      "懒得",
+      "外行",
+      "换成"
+    ],
+    "gradedAt": "2026-12-12T08:31:02.021Z"
+  }
+}

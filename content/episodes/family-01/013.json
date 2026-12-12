@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-013",
+  "seriesId": "family-01",
+  "episode": 13,
+  "level": 6,
+  "title": "二舅发红包了",
+  "teaser": "退群三个月的二舅突然杀回来，一个大红包把全家砸醒了——抢完一看备注，所有人都沉默了。",
+  "teaserEn": "Second Uncle, gone from the family group for three months, storms back in with a big red packet — then everyone reads the memo and goes silent.",
+  "previously": "寿宴上查出新娘小敏是二舅公司的会计，二舅一气之下退了群，志强还找佳佳借五万。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐！睡了吗？没睡吧？我跟你说个大事，二舅回群里了！",
+      "en": "Sis! Asleep? You're not, right? Big news — Second Uncle's back in the family group!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "晚上十一点半你说这个？他不是退群三个月了吗，走得那叫一个干脆。",
+      "en": "You're telling me this at 11:30 at night? Didn't he quit the group three months ago? Walked out all high and mighty.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "对啊，今晚突然回来了，还发了个两百块的红包。我妈在隔壁，我小声点。",
+      "en": "Yeah, and tonight he suddenly came back and dropped a 200-yuan red packet. My mom's next door, I'll keep my voice down.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "两百块？三个月不发一言，一回来就砸钱，可真行。",
+      "en": "Two hundred yuan? Silent for three months, and the first thing he does is throw money around. Unbelievable.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ke-zhen-xing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "重点不是钱，是备注。你猜他写的什么？'重新做人'。",
+      "en": "The point isn't the money, it's the memo. Guess what he wrote? 'Starting over as a new man.'",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "重新做人？当初全家劝他收手，他全当耳边风，现在倒会挑半夜发红包。",
+      "en": "A new man? When the whole family begged him to stop, it went in one ear and out the other. Now he picks midnight to send red packets.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "摆明了就是想堵大家的嘴，这点小钱就想让所有人闭嘴？别糊弄我。",
+      "en": "This is clearly about shutting everyone up. A little money and he expects silence from all of us? Don't insult me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-hu-nong-wo"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "害，反正群里几个长辈抢完都在夸他'想开了'，热闹得跟过年似的。",
+      "en": "Ugh, several elders grabbed it and started praising him for 'turning over a new leaf.' Livelier than New Year in there.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，王浩，我跟你们讲，我不是爱管闲事的人啊，但这个红包，你们俩先别急着夸。",
+      "en": "Jiajia, Wang Hao, listen to me — I'm not one to meddle, but about that red packet, you two shouldn't rush to praise him.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你大舅昨儿喝酒，他自己喝多了先放风，说下个月有个'大项目'要带家里人一起干。",
+      "en": "Your uncle drank with mine yesterday — my brother got tipsy and floated it himself: next month there's a 'big project' he wants the family in on.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "所以红包是开胃菜？他这算盘打得，隔壁姥姥都听见了。",
+      "en": "So the red packet is just the appetizer? His wheels are turning so loud even Grandma next door can hear.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "去年我就劝他见好就收，他不听，非说上回亏是运气不好。你们年轻人不懂，这里头有讲究。",
+      "en": "Last year I told him to quit while he was ahead — he wouldn't listen, insisted the loss was just bad luck. You young folks don't get it, there's more going on here.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，你注意到没有？他上次那个'健康气体养生仪'，号称混合了好几种稀有气体，能缓解疼痛。",
+      "en": "Auntie, did you notice? His last product, that 'healthy gas wellness device,' claimed to blend rare gases and relieve pain.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "买的人把自己当患者，天天吸，疼没止住，钱倒全进他腰包了。这次保准换汤不换药。",
+      "en": "Buyers treated themselves like patients, huffing it daily — the pain didn't stop, but the money went straight into his pocket. This one's guaranteed to be the same thing in a new wrapper.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:huan-tang-bu-huan-yao"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "可不嘛，他都开始忽悠姥姥了，姥姥今儿还问我，那个项目要不要投两万。",
+      "en": "Exactly — he's already sweet-talking Grandma. She asked me today whether she should put twenty thousand into his project.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "姥姥都要投了？大舅妈还在群里给他撑场面，说他'终于想通了'，一家子齐上阵。",
+      "en": "Even Grandma's ready to invest? And Big Aunt is backing him in the group, saying he's 'finally seen the light.' The whole family's on stage for him.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了。我还在群里回了句'舅，红包我收了，项目就算了'，结果呢？",
+      "en": "I'm done. I even replied in the group: 'Uncle, I'll take the red packet, but the project, no thanks.' And what happened?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "大舅妈秒私聊我，说小孩子别在群里拆台。我小声说句实话，怎么就成拆台了？",
+      "en": "Big Aunt instantly DMed me: kids shouldn't undercut people in the group. I quietly told the truth — how is that undercutting?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chai-tai"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "在她眼里，饭碗比实话重要。红包一发，长辈抢了，就都欠他一份人情了。",
+      "en": "In her eyes, saving face beats telling the truth. Once the elders grab his red packets, they all owe him a favor.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "说到根儿上了。他这是拿红包卖人情，回头大家不好意思拦他，跟谁较劲他都不怵。",
+      "en": "Now you've hit the root of it. He's trading red packets for goodwill, so no one will feel right stopping him — he's not afraid of going head-to-head with anyone.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-jin",
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "搞了半天，两百块买全家的沉默，这买卖他亏不了。",
+      "en": "So after all that — two hundred yuan buys the family's silence. He can't lose on this deal.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "等等，红包还在，我再看一眼备注……'感谢大家参与新项目'？",
+      "en": "Wait, the red packet's still there, let me check the memo again… 'Thank you all for participating in the new project'?",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "sanyi",
+      "text": "什么？参与？王浩，你念清楚，一个字都别错。",
+      "en": "What? Participating? Wang Hao, read it out clearly — don't get a single character wrong.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……我们这是抢了个红包，还是抢了张入场券啊？",
+      "en": "…Did we just grab a red packet, or grab ourselves an entry ticket?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:huan-tang-bu-huan-yao",
+      "term": "换汤不换药",
+      "pinyin": "huàn tāng bù huàn yào",
+      "meaningEn": "same medicine, different soup — a superficial change, same old thing underneath",
+      "register": "spoken",
+      "example": "这家店改了个名字重新开业，菜单都一样，换汤不换药。",
+      "exampleEn": "This shop reopened under a new name, but the menu's identical — new soup, same medicine.",
+      "meaningZh": "表面上换了形式，实质内容还是老一套",
+      "usageNote": "常用来批评换包装不换本质的做法，带一点讽刺但不粗鲁。",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while you're ahead; stop when things are still going well",
+      "register": "spoken",
+      "example": "股票涨了百分之二十你就卖了吧，见好就收。",
+      "exampleEn": "The stock is up twenty percent — sell it. Quit while you're ahead.",
+      "meaningZh": "情况还不错的时候就适可而止，别贪心",
+      "usageNote": "劝人或评价别人不贪心时用，中性偏褒义，长辈特别爱说。",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-you",
+      "term": "忽悠",
+      "pinyin": "hū you",
+      "meaningEn": "to bamboozle, to sweet-talk someone into something",
+      "register": "spoken",
+      "example": "他嘴太能说了，把忽悠得我差点报名健身年卡。",
+      "exampleEn": "He's such a smooth talker, he almost sweet-talked me into a gym annual membership.",
+      "meaningZh": "用花言巧语骗人、哄人",
+      "usageNote": "口语，带调侃味儿，说被人忽悠时通常有点无奈。",
+      "level": 5
+    },
+    {
+      "id": "expr:fang-feng",
+      "term": "放风",
+      "pinyin": "fàng fēng",
+      "meaningEn": "to leak a piece of news on purpose, to float information",
+      "register": "spoken",
+      "example": "公司还没官宣，但有人先放风说要裁员。",
+      "exampleEn": "The company hasn't announced anything, but someone floated the news about layoffs first.",
+      "meaningZh": "故意放出消息，试探或造舆论",
+      "usageNote": "指有意把消息透出去，常带'先试探反应'的意思。",
+      "level": 6
+    },
+    {
+      "id": "expr:chai-tai",
+      "term": "拆台",
+      "pinyin": "chāi tái",
+      "meaningEn": "to undercut someone, to sabotage their act, to pull the rug out",
+      "register": "spoken",
+      "example": "他刚吹完自己会做饭，他老婆马上拆台说泡面都是她煮的。",
+      "exampleEn": "He'd just bragged about his cooking when his wife undercut him: she boils all the instant noodles.",
+      "meaningZh": "当场让人下不来台，破坏别人的计划或面子",
+      "usageNote": "常用于当众不配合、说破别人想圆的事，语气可轻可重。",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-hu-nong-wo",
+      "term": "别糊弄我",
+      "pinyin": "bié hu nong wǒ",
+      "meaningEn": "don't fob me off, don't feed me nonsense",
+      "register": "spoken",
+      "example": "这个月工资到底发不发？别糊弄我，我自己会查账。",
+      "exampleEn": "Is this month's salary coming or not? Don't fob me off — I can check the books myself.",
+      "meaningZh": "别拿假话或敷衍的话骗我",
+      "usageNote": "要求对方说实话时用，比'你骗我'轻一点，带点不耐烦。",
+      "level": 5
+    },
+    {
+      "id": "expr:ke-zhen-xing",
+      "term": "可真行",
+      "pinyin": "kě zhēn xíng",
+      "meaningEn": "well, aren't you something (sarcastic)",
+      "register": "slang",
+      "example": "约好六点他八点才到，可真行。",
+      "exampleEn": "We agreed on six and he showed up at eight — well, aren't you something.",
+      "meaningZh": "反话，表示对某人行为的无语或讽刺",
+      "usageNote": "纯属反讽，朋友间吐槽用，对长辈说会显得没礼貌。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:gao-le-ban-tian",
+    "expr:jiao-jin",
+    "expr:mai-ren-qing"
+  ],
+  "mission": {
+    "question": "二舅发红包那事儿你也看见了——长辈都领他的情，你要是也在群里，红包你抢不抢？抢了算不算给他的新项目开了个头？",
+    "questionEn": "About Second Uncle's red packet: the elders all took his goodwill at face value. If you were in the group, would you grab the red packet — or does grabbing one count as a green light for his new scheme?",
+    "mustUse": [
+      "expr:huan-tang-bu-huan-yao",
+      "expr:jian-hao-jiu-shou"
+    ],
+    "starter": "我觉得这红包……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T08:36:18.782Z",
+  "focus": {
+    "words": [
+      "气体",
+      "混合",
+      "疼痛",
+      "患者"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9262295081967213,
+    "challengeShare": 0.10245901639344263,
+    "coverageByLevel": {
+      "1": 0.6127049180327869,
+      "2": 0.735655737704918,
+      "3": 0.7807377049180327,
+      "4": 0.8565573770491803,
+      "5": 0.9057377049180327,
+      "6": 0.9262295081967213,
+      "7": 0.9631147540983607
+    },
+    "aboveLevel": [
+      "砸",
+      "注",
+      "长辈",
+      "夸",
+      "算盘",
+      "养生",
+      "号称",
+      "稀",
+      "实话",
+      "饭碗",
+      "人情",
+      "拦",
+      "一眼",
+      "入场券"
+    ],
+    "gradedAt": "2026-12-12T08:36:18.790Z"
+  }
+}

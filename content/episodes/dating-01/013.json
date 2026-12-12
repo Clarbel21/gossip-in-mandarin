@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-013",
+  "seriesId": "dating-01",
+  "episode": 13,
+  "level": 6,
+  "title": "Coco要去外地了",
+  "teaser": "Coco收到外地的工作邀请，没见过面的网恋对象，阿诚该不该跟着走？",
+  "teaserEn": "Coco gets a job offer in another city — should A-cheng follow a girlfriend he's never even video-called?",
+  "previously": "上集苏苏当场拆穿王先生的\"海归\"人设，礼貌拒绝了他；Coco答应来火锅店见面，还捎话说老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "各位各位，我来了我来了，烫烫烫——先给我下筷子，出大事了。",
+      "en": "Guys, I'm here, I'm here — hot, hot! Give me chopsticks first. Something big happened.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "慢点吃，谁啊，锅底都熬好了才到？出什么大事，你脸色跟涮过一样。",
+      "en": "Slow down. The broth's been ready forever — what's so urgent? You look like you've been boiled.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住，先说事。我看你那表情，不是分手就是失业，坐直了讲。",
+      "en": "Stop. Talk first. That face of yours says breakup or firing. Sit up and spit it out.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "Coco昨天跟我说，她在上海拿到一个特别好的工作机会，问我的意见。我跟你们说，我到现在心里没底。",
+      "en": "Coco told me yesterday she got a great job offer in Shanghai and asked my opinion. Honestly, I still have no idea how I feel.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-mei-di"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "等等，这算什么大事？异地而已。你们帮我分析分析……好，我先查个数据。",
+      "en": "Wait, how is that a disaster? It's just long-distance. Let me analyze this for you... okay, pulling up data first.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "异地恋成功率，见过面次数小于三次的，基本等于零。啊哈哈不行，我自己先笑了。",
+      "en": "Long-distance success rate: if you've met fewer than three times, it's basically zero. Haha, sorry, I'm laughing at myself.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "苏苏这表格信不得，数据是死的，人是活的。",
+      "en": "Don't trust Susu's spreadsheets. Data's dead, people are alive.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "行行行，我不分析了。但说真的，我也有点犯嘀咕——她为什么这时候提上海？",
+      "en": "Fine, fine, I'll stop. But honestly I'm a little suspicious too — why bring up Shanghai now?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句：工作机会，证据呢？Offer邮件、公司名字，你看过吗？",
+      "en": "Just one question: the job offer — where's the evidence? Have you seen the email or the company name?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "她说涉及公司机密，截图不让发。你们怎么这样，一上来就审她。",
+      "en": "She said it's company confidential, couldn't send screenshots. Why are you guys like this, interrogating her right away?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "机密。连视频都没开过，现在工作还保密。这摆明了不对劲。",
+      "en": "Confidential. You've never even video-called, and now her job is a secret. That's clearly off.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "小雅！你又来了。行，我把你的话还给你——别把我说的当耳边风，她真不是那种人。",
+      "en": "Xiaoya! There you go again. Fine, here's your line back — don't brush off what I'm saying. She's really not that kind of person.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:er-bian-feng"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我没说她骗你。我只是在核对时间线，时间线对不上的案子，我见多了。",
+      "en": "I didn't say she's scamming you. I'm just checking the timeline — I've seen plenty of cases where it doesn't add up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "算了算了，跟你们说个更重要的。Coco说，我要是愿意，可以跟她一起去上海。",
+      "en": "Forget it. Let me tell you something bigger: Coco said if I'm willing, I could go to Shanghai with her.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "不会吧？她还说……这算是半个求婚吗？我跟你们说我起鸡皮疙瘩了。",
+      "en": "No way? And she said... is that a half-proposal? I'm getting goosebumps, seriously.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "她还主动提视频，说下周末就开。我跟你们说，这次真的不一样。",
+      "en": "She even offered to video-call next weekend. I'm telling you, this time it's really different.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "上次你也说不一样，上上次也是。我们仨月月给你分析，全被你当耳边风。",
+      "en": "You said that last time too, and the time before. We analyze for you every month and you ignore all of it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:er-bian-feng"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我也犹豫。深圳这边学员、工作，全是我一步步攒的。走了就等于清零重新开卡。",
+      "en": "I'm torn too. My clients, my work here — I built it all step by step. Leaving means hitting reset.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "那你现在像盲人开车，油门刹车都不知道在哪儿。方向盘先找到再说。",
+      "en": "Right now you're driving blind — you don't even know where the gas or brake is. Find the steering wheel first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "补充一条：真到上海，人生地不熟，她是你唯一的支点。这个风险，评分我不敢打。",
+      "en": "One more thing: in Shanghai you'd know no one, and she'd be your only anchor. I wouldn't dare score that risk.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "所以我把话挑明：这次视频就是验证。能拖一年，就能拖三年，长痛不如短痛。",
+      "en": "So let me be blunt: next weekend's video call is the test. If it can be delayed a year, it can be delayed three. Better a short sharp pain.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chang-tong-bu-ru-duan-tong"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "视频完要是不对劲呢？",
+      "en": "And if the video call goes wrong?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "那就散，别追去上海。去不去，你自己看着办。我只是不想看你再错一次。",
+      "en": "Then it ends, and you don't chase her to Shanghai. Whether you go is yours to decide. I just don't want to watch you make the same mistake again.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "综合评分来了：直接跟去上海，二分；先视频再说，七分。啊，怎么越算我越乱。",
+      "en": "Final score: following her to Shanghai right away, two points; video call first, seven. Ugh, the more I calculate the messier it gets.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们说的都对……可我要是走了，火锅店怎么办？周五谁占座？",
+      "en": "You're both right... but if I leave, what about our hotpot Fridays? Who saves the seats?",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。锅都开了，菜都摆那儿没人动筷子。你先问问自己：到底想怎么办。",
+      "en": "Stop. The pot's boiling and the food's just sitting there untouched. Ask yourself first: what do you actually want to do?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "susu",
+      "text": "散会前投票——换你，会为一个没开过视频的人离开自己熟悉的城市吗？",
+      "en": "Vote before we wrap up — would you leave a city you know for someone you've never video-called?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xin-li-mei-di",
+      "term": "心里没底",
+      "pinyin": "xīn li méi dǐ",
+      "meaningEn": "to feel unsure; to have no confidence about something",
+      "register": "spoken",
+      "example": "面试前我一整晚都没睡，心里没底。",
+      "exampleEn": "I couldn't sleep all night before the interview — I had no idea how it would go.",
+      "meaningZh": "心里没有把握，不知道该怎么办",
+      "usageNote": "Very common spoken phrase for feeling unprepared or anxious about an outcome. Neutral, polite in any setting.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-di-gu",
+      "term": "犯嘀咕",
+      "pinyin": "fàn dígu",
+      "meaningEn": "to feel suspicious or secretly worried; to wonder about something",
+      "register": "spoken",
+      "example": "他答应得那么爽快，我反倒犯嘀咕了。",
+      "exampleEn": "He agreed so readily that it actually made me suspicious.",
+      "meaningZh": "心里偷偷怀疑、不踏实",
+      "usageNote": "Casual, describes quiet inner doubt rather than open complaint. Common among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-ming-le",
+      "term": "摆明了",
+      "pinyin": "bǎi míng le",
+      "meaningEn": "clearly, obviously (often negative)",
+      "register": "spoken",
+      "example": "他连电话都不回，摆明了不想去。",
+      "exampleEn": "He won't even return calls — clearly he doesn't want to go.",
+      "meaningZh": "明摆着、一看就知道，常带不满",
+      "usageNote": "Spoken, slightly blunt. Used when the conclusion is obvious and you're a bit annoyed about it.",
+      "level": 5
+    },
+    {
+      "id": "expr:er-bian-feng",
+      "term": "耳边风",
+      "pinyin": "ěr biān fēng",
+      "meaningEn": "words that go in one ear and out the other; ignored advice",
+      "register": "spoken",
+      "example": "医生说他少熬夜，他把这话全当耳边风。",
+      "exampleEn": "The doctor told him to stay up less, and he treated it all as empty wind.",
+      "meaningZh": "听不进去的话，左耳进右耳出",
+      "usageNote": "Almost always used with 当/当…: 当耳边风 means to ignore advice. Mildly reproachful, common among friends and family.",
+      "level": 6
+    },
+    {
+      "id": "expr:chang-tong-bu-ru-duan-tong",
+      "term": "长痛不如短痛",
+      "pinyin": "cháng tòng bùrú duǎn tòng",
+      "meaningEn": "better a short sharp pain than a long drawn-out one",
+      "register": "spoken",
+      "example": "这份工作让你天天失眠，长痛不如短痛，辞了吧。",
+      "exampleEn": "This job keeps you up every night — better to cut it off cleanly and just quit.",
+      "meaningZh": "与其拖拖拉拉痛苦很久，不如干脆一次解决",
+      "usageNote": "Common idiom for ending something (a job, a relationship) decisively. Serious but not rude; often said when giving tough advice.",
+      "level": 6
+    },
+    {
+      "id": "expr:kan-zhe-ban",
+      "term": "看着办",
+      "pinyin": "kàn zhe bàn",
+      "meaningEn": "to handle it as you see fit; it's up to you",
+      "register": "spoken",
+      "example": "预算就这么多了，剩下的你看着办吧。",
+      "exampleEn": "That's all the budget we have — the rest is up to you.",
+      "meaningZh": "你自己决定怎么处理",
+      "usageNote": "Very common when handing a decision back to someone. Can sound supportive or, with a cold tone, like 'deal with it yourself.'",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "你觉得阿诚该不该为了一个从来没视频过的Coco离开深圳？换了是你，你走不走？",
+    "questionEn": "Do you think A-cheng should leave Shenzhen for Coco, someone he's never even video-called? Would you go?",
+    "mustUse": [
+      "expr:chang-tong-bu-ru-duan-tong",
+      "expr:xin-li-mei-di"
+    ],
+    "starter": "要我说，这种情况……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T08:32:03.944Z",
+  "focus": {
+    "words": [
+      "小于",
+      "盲人"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.945054945054945,
+    "challengeShare": 0.08608058608058608,
+    "coverageByLevel": {
+      "1": 0.6410256410256411,
+      "2": 0.7783882783882784,
+      "3": 0.8553113553113553,
+      "4": 0.8772893772893773,
+      "5": 0.9157509157509157,
+      "6": 0.945054945054945,
+      "7": 0.9835164835164835
+    },
+    "aboveLevel": [
+      "烫",
+      "熬",
+      "涮",
+      "而已",
+      "率",
+      "说真的",
+      "机密",
+      "截",
+      "审",
+      "核对",
+      "求婚",
+      "疙瘩",
+      "攒",
+      "刹车",
+      "不知",
+      "方向盘",
+      "验证",
+      "火锅"
+    ],
+    "gradedAt": "2026-12-12T08:32:03.952Z"
+  }
+}

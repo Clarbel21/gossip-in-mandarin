@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-014",
+  "seriesId": "dating-01",
+  "episode": 14,
+  "level": 6,
+  "title": "苏苏的表白",
+  "teaser": "苏苏憋了三年的心事，被小雅一句挑明，电话那头的回答让全场僵住。",
+  "teaserEn": "Susu's three-year-old secret gets called out by Xiaoya — and the answer on the other end of the phone freezes the whole table.",
+  "previously": "上集苏苏当场拆穿王先生的\"海归\"人设，礼貌拒绝了他；Coco答应来火锅店见面，还捎话说老周想见小雅。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "先声明，今晚谁也别提相亲，我心里正窝火呢。",
+      "en": "First things first: nobody mentions blind dates tonight, I'm already fuming inside.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "哟，这架势，跟打了败仗撤退的军队似的。说吧，又是我妈……不是，你妈安排了谁？",
+      "en": "Whoa, you look like an army retreating after a lost battle. Come on, who did your mom line up this time?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。你没拒绝那个王先生吗？时间线对不上啊。",
+      "en": "Hold it. Didn't you turn down that Mr. Wang? The timeline doesn't add up.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "拒了，拒得干干净净。我妈又来了，说人才库里还有个富人可以介绍。",
+      "en": "I did, clean break. And now my mom's back, saying there's a rich guy left in her little talent pool.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "那你还窝什么火啊，这好事啊——等等，我怎么感觉你藏着别的事？",
+      "en": "Then what are you fuming about, that's good news—wait, why do I feel like you're hiding something else?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "没有的事。我帮你们打掩护了吗？没有吧。喝汤喝汤，毛肚老了。",
+      "en": "Nothing of the sort. Have I ever run cover for you two? Exactly. Drink your soup, the tripe's overcooking.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yan-hu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "她这反应不对劲，我心里直犯嘀咕。苏苏，是不是王先生回头找你了？",
+      "en": "Something's off here, I'm getting suspicious. Susu, did Mr. Wang come back asking for another shot?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你少来，他那种人回头我也懒得理。",
+      "en": "Oh give it a rest. Even if a guy like that came crawling back, I couldn't be bothered.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-shao-lai"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句。那这周想明白的事，跟每周五给咱们留座的这位，有关系吗？",
+      "en": "Just one question. The thing you figured out this week—does it have to do with the guy who saves our table every Friday?",
+      "tone": "setup",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "susu",
+      "text": "……你、你怎么知道我在想老板？",
+      "en": "...How—how did you know I was thinking about the owner?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？不用证据。你每次进门先看收银台，这三年周五雷打不动。早就藏不住了。",
+      "en": "Evidence? Don't need any. You look at the cash register every time you walk in, and you've shown up every Friday for three years without fail. It stopped being hideable a long time ago.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "等等等等，我怎么完全不知道啊！三年？我天天来都没看出来！",
+      "en": "Wait wait wait, I had no idea, none! Three years? I come here every day and never noticed!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "唉，就是抹不开面子。人家老板看着咱们，我总不能张嘴就说吧，万一呢。",
+      "en": "Sigh, I just couldn't get past the awkwardness. He's watching our table—I can't exactly open my mouth and say it. What if it goes wrong?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "万一什么？你分析相亲对象那套表格呢？拿来，我们综合评分一下老板。",
+      "en": "What if what? Where's that scoring spreadsheet you use on your dates? Hand it over, let's rate the owner properly.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "别闹，我这心口都开始疼了，是真疼，不是打比方。",
+      "en": "Stop it, my chest is starting to hurt—actual pain, not a figure of speech.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，我懂，我也闷过三年。长痛不如短痛，憋在心底最深处才最折磨人。",
+      "en": "Listen, I get it, I bottled things up for three years once. A short sharp pain beats a long one—keeping it buried in the deepest corner of your heart is the real torture.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chang-tong-bu-ru-duan-tong"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "对，跟久坐不拉伸一个道理，越拖越僵。苏苏，你敢不敢今天就打个电话？",
+      "en": "Right, like sitting all day without stretching—the longer you wait, the stiffer it gets. Susu, do you dare to just call him today?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "不开玩笑，万一被拒了，我以后哪有脸每周五来吃火锅？",
+      "en": "No jokes here—if he turns me down, how am I supposed to show my face at Friday hotpot ever again?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-kai-wan-xiao"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，别吓她啊！苏苏你听我说，他每次多给你一碟牛肉，这信号还不够明显？",
+      "en": "Come on, you two, don't scare her! Susu, listen—he gives you an extra plate of beef every time. How much clearer can a signal get?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你这分析角度听着挺中立，其实一样荒谬——多一碟牛肉也许是全体客人的待遇。不过这回我站阿诚。",
+      "en": "Your analysis sounds fair enough, but it's just as absurd—maybe everyone gets the extra beef. But this time I'm on Acheng's side.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "看着办，但今晚就打。拖到下周，你又给自己找一万个理由。",
+      "en": "It's your call, but you call tonight. Wait till next week and you'll find yourself ten thousand excuses.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "对，打完咱们走一步看一步，天塌下来还有我和小雅呢。",
+      "en": "Yeah, make the call and take it one step at a time—if the sky falls, you've still got me and Xiaoya.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "行……你们帮我分析分析都到这份上了。我去了，帮我看着锅。",
+      "en": "Fine... since you've both analyzed me this thoroughly. I'm going—keep an eye on the pot.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "她真去了！你个小雅，刚才跟审犯人似的连环追问，把人逼上梁山了。",
+      "en": "She's actually going! Xiaoya, your interrogation-style questioning just pushed her right off the cliff.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我要不推一把，她能憋到退休。看，她开口了。",
+      "en": "If I didn't push, she'd keep it bottled up till retirement. Look—she's saying it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "老板，那什么……这三年，我不是光为了火锅来的。（远处，听不太清）",
+      "en": "Boss, um... these three years, I wasn't really coming just for the hotpot. (from a distance, hard to hear)",
+      "tone": "confiding",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "acheng",
+      "text": "他说什么了？锅太响了我听不见——哎他怎么不说话，这么久？",
+      "en": "What did he say? The pot's too loud—I can't hear. Why isn't he saying anything, it's been forever?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "（走回来，僵住）他说……这句话，他等了三年。",
+      "en": "(walking back, frozen) He said... he's been waiting three years to hear those words.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "acheng",
+      "text": "（哐当）我筷子掉锅里了——等等，那你俩这是……成了？！",
+      "en": "(clang) My chopsticks fell in the pot—wait, so you two are... a thing now?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "完了。以后周五的座，怕是要变成二人桌了。",
+      "en": "It's over. Our Friday table's about to become a table for two.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "所以苏苏，你打算马上答应，还是先走一步看一步？换你，你敢跟认识三年的人挑明吗？",
+      "en": "So Susu, are you going to say yes right away, or take it one step at a time? Would you dare to spell out your feelings to someone you've known three years?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:tiao-ming"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wo-huo",
+      "term": "窝火",
+      "pinyin": "wō huǒ",
+      "meaningEn": "to be secretly frustrated; to have anger bottled up inside",
+      "register": "spoken",
+      "example": "被同事抢了功劳，他窝火了整整一个星期。",
+      "exampleEn": "After a coworker took credit for his work, he stewed about it for a whole week.",
+      "meaningZh": "心里憋着气，有委屈或怒气说不出来",
+      "usageNote": "Very common in casual speech; describes suppressed anger. Neutral in tone, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yan-hu",
+      "term": "打掩护",
+      "pinyin": "dǎ yǎn hù",
+      "meaningEn": "to cover for someone; to create a diversion to protect somebody",
+      "register": "spoken",
+      "example": "你帮我打个掩护，就说我去开会了，其实我在补觉。",
+      "exampleEn": "Cover for me—tell them I'm in a meeting, when actually I'm napping.",
+      "meaningZh": "替别人遮掩、挡着，不让人发现真相",
+      "usageNote": "Everyday spoken phrase, often playful. Can be literal (military origin) or figurative; not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ming",
+      "term": "挑明",
+      "pinyin": "tiǎo míng",
+      "meaningEn": "to put something out in the open; to say plainly what's been implied",
+      "register": "spoken",
+      "example": "两人冷战半个月，最后还是他把话挑明了。",
+      "exampleEn": "After two weeks of cold war, he was the one who finally put everything out in the open.",
+      "meaningZh": "把原本没说破的话公开说出来",
+      "usageNote": "Used when hidden feelings or issues finally get said out loud. Neutral, common in talk about relationships or conflicts.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-shao-lai",
+      "term": "你少来",
+      "pinyin": "nǐ shǎo lái",
+      "meaningEn": "oh, cut it out; don't give me that",
+      "register": "spoken",
+      "example": "\"我是为你好才说你的。\"\"你少来，你就是嘴痒。\"",
+      "exampleEn": "\"I only said it for your own good.\" \"Cut it out, you just felt like running your mouth.\"",
+      "meaningZh": "别耍这套，我不信/不要你这样说",
+      "usageNote": "Playful-dismissive retort between friends. Light and teasing, not truly rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:mo-bu-kai-mian-zi",
+      "term": "抹不开面子",
+      "pinyin": "mǒ bu kāi miàn zi",
+      "meaningEn": "to be too embarrassed to do something for fear of losing face",
+      "register": "spoken",
+      "example": "他明知道价格虚高，可抹不开面子，还是在那家店买了。",
+      "exampleEn": "He knew the price was inflated, but too embarrassed to say no, he still bought it at that shop.",
+      "meaningZh": "碍于情面，不好意思拒绝或开口",
+      "usageNote": "Very common spoken phrase about social awkwardness. Neutral, slightly self-deprecating.",
+      "level": 6
+    },
+    {
+      "id": "expr:chang-tong-bu-ru-duan-tong",
+      "term": "长痛不如短痛",
+      "pinyin": "cháng tòng bù rú duǎn tòng",
+      "meaningEn": "better a short sharp pain than a long drawn-out one; rip off the band-aid",
+      "register": "spoken",
+      "example": "这份工作让你天天失眠，长痛不如短痛，辞了吧。",
+      "exampleEn": "This job keeps you up at night—better to rip off the band-aid and quit.",
+      "meaningZh": "与其长期受折磨，不如一下子解决",
+      "usageNote": "Common idiom when advising someone to end a situation quickly. Encouraging, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-kai-wan-xiao",
+      "term": "不开玩笑",
+      "pinyin": "bù kāi wán xiào",
+      "meaningEn": "no joke; seriously; I mean it",
+      "register": "spoken",
+      "example": "不开玩笑，你最近真的该去体检了。",
+      "exampleEn": "No joke—you really should get a check-up soon.",
+      "meaningZh": "我说的是认真的，不是逗你",
+      "usageNote": "Used to signal you've switched from teasing to sincere. Often follows a joke to stress seriousness.",
+      "level": 5
+    },
+    {
+      "id": "expr:kan-zhe-ban",
+      "term": "看着办",
+      "pinyin": "kàn zhe bàn",
+      "meaningEn": "to handle it as you see fit; your call",
+      "register": "spoken",
+      "example": "预算就这些了，剩下的事你自己看着办。",
+      "exampleEn": "That's the whole budget—handle the rest as you see fit.",
+      "meaningZh": "你自己看着决定怎么处理",
+      "usageNote": "Hands the decision to someone else. Tone can be trusting or slightly stern depending on context.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:fan-di-gu"
+  ],
+  "mission": {
+    "question": "苏苏表白的对象居然是火锅店老板——你觉得她该马上答应，还是先走一步看一步？换你，你敢对认识三年的人挑明吗？",
+    "questionEn": "Susu confessed to the hotpot restaurant owner — should she say yes right away, or take it one step at a time? Would you dare to spell out your feelings to someone you've known for three years?",
+    "mustUse": [
+      "expr:tiao-ming"
+    ],
+    "starter": "我觉得她应该……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T08:33:13.445Z",
+  "focus": {
+    "words": [
+      "深处",
+      "军队",
+      "富人"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9343696027633851,
+    "challengeShare": 0.11053540587219343,
+    "coverageByLevel": {
+      "1": 0.6321243523316062,
+      "2": 0.7633851468048359,
+      "3": 0.8601036269430051,
+      "4": 0.8808290155440415,
+      "5": 0.9101899827288429,
+      "6": 0.9343696027633851,
+      "7": 0.9723661485319517
+    },
+    "aboveLevel": [
+      "架势",
+      "撤退",
+      "窝",
+      "懒得",
+      "不知",
+      "唉",
+      "闷",
+      "憋",
+      "折磨",
+      "僵",
+      "火锅",
+      "中立",
+      "荒谬",
+      "塌",
+      "审",
+      "追问",
+      "要不",
+      "开口",
+      "哎"
+    ],
+    "gradedAt": "2026-12-12T08:33:13.454Z"
+  }
+}

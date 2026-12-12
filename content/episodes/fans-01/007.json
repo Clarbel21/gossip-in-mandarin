@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-007",
+  "seriesId": "fans-01",
+  "episode": 7,
+  "level": 6,
+  "title": "线人约我在片场",
+  "teaser": "磊哥终于交底了：他的内部消息全来自一个神秘小号，今晚对方约他见面——地点居然是江屿新剧的片场。",
+  "teaserEn": "Leige finally reveals his \"insider info\" all comes from one mysterious account—who just invited him to meet... on Jiang Yu's film set.",
+  "previously": "瓜田李下放出耍大牌录音，甜甜发现最早的爆料来自小号，杰姐还私信了甜甜，大家逼磊哥说清楚他的消息来源。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoyu",
+      "text": "磊哥，昨晚你话说一半就跑了，今晚不交底，谁也别想下播。",
+      "en": "Leige, you ran off mid-sentence last night. Until you come clean tonight, nobody's leaving this call.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-di"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎，这事儿吧……据我所知，情况有点复杂，我得从头说。",
+      "en": "Ah well, this matter... as far as I know it's a bit complicated, I need to start from the beginning.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "别打太极了，直接说，那个圈里人到底是谁？",
+      "en": "Stop dodging. Just say it—who exactly is this insider?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！我们哥哥都被黑成这样了，你还想绕到几点？",
+      "en": "No! Listen to me! Our guy is already getting trashed—how long are you going to keep circling around?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "行行行……其实，所谓圈里人，就一个人。半年前加我的网友，天天找我套近乎。",
+      "en": "Fine, fine... actually, this 'insider' is just one person. A netizen who added me six months ago, always trying to butter me up.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "聊得多了，人家懂的东西是真多，我就……当真了。从那以后他给什么我发什么。",
+      "en": "We talked a lot, and he really knew a lot, so I... took it seriously. From then on, whatever he sent me, I posted.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "合着你那些内部消息，全是从一个人嘴里来的？一个人？",
+      "en": "So all your exclusive scoop came from one single person? One person?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？他说什么你发什么，这跟营销号有什么区别？",
+      "en": "Where's your evidence? You just post whatever he says—how is that any different from a gossip account?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "小鱼，你这属于当众拆台啊，我这不直接下不来台了吗？",
+      "en": "Xiaoyu, that's publicly calling me out—now I can't save face at all.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-tai",
+        "expr:xia-bu-lai-tai"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "甜甜，你帮我打个圆场呗，说两句好话。",
+      "en": "Tiantian, help me smooth things over, say something nice.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "想得美。你自己惹的事自己背锅，我才不给你补。",
+      "en": "Dream on. You made this mess, you take the blame—I'm not patching it up for you.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎……可他也帮我澄清过几次假料啊，没他帮忙，我那些乌龙根本澄清不了，早塌房了。",
+      "en": "Hey... but he did help me debunk a few fake rumors too. Without his help those mix-ups would never have been cleared up—I'd have crashed and burned long ago.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "没想到他后来越来越得寸进尺，昨晚那个录音，我事先根本不知情！",
+      "en": "I never expected him to get more and more pushy later—I knew nothing about that recording yesterday!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "说得轻巧。你吃了人家的料，就别想全身而退。",
+      "en": "Easily said. Once you've taken his material, don't expect to walk away clean.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "等等，手机响了，我看看……是那个线人，我回拨过去，接通了。",
+      "en": "Wait, my phone's ringing, let me see... it's the informant. I called back and it connected.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "他说可以当面把一切说清楚，地点定在……江屿新剧的片场，明天下午。",
+      "en": "He says he can explain everything in person. The location is... Jiang Yu's new drama set, tomorrow afternoon.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不会吧！他为什么偏偏选我们哥哥的片场？",
+      "en": "No way! Why would he pick our guy's film set of all places?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你品。保不齐是个局，故意把你引过去，拍张照发出去，又是一条热搜。",
+      "en": "Think about it. It might well be a trap—lure you over, snap a photo, post it, and boom, another trending topic.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "到时候你站在片场门口，就是现成的背锅侠。",
+      "en": "And then you standing at the set gate would be the perfect scapegoat.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "可是……万一他真知道内情呢？说不定能把录音的来源查出来。",
+      "en": "But... what if he really does know something? He might be able to trace where that recording came from.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "就这？上次你也是这么说的，然后呢？",
+      "en": "That's it? You said the same thing last time, and how did that turn out?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "这样，明天我真去。但一个人去太悬了，你俩……陪我一起呗？",
+      "en": "Okay, here's the thing: I'm really going tomorrow. But going alone is too risky—will you two... come with me?",
+      "tone": "confiding",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等等，别吵，杰姐刚给我发消息了……她说，她也知道这个人是谁。",
+      "en": "Wait, quiet—Jie jie just messaged me... She says she knows who this person is too.",
+      "tone": "twist",
+      "pauseAfterMs": 900
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jiao-di",
+      "term": "交底",
+      "pinyin": "jiāo dǐ",
+      "meaningEn": "to come clean; to reveal the whole truth",
+      "register": "spoken",
+      "example": "合作之前你总得跟我们交个底，这项目到底能不能赚钱？",
+      "exampleEn": "Before we partner up, you have to level with us—can this project actually make money?",
+      "meaningZh": "把底细、真相全部说出来",
+      "usageNote": "Common in casual talk when someone finally reveals the real story or their true intentions. Neutral tone, no rudeness.",
+      "level": 6
+    },
+    {
+      "id": "expr:tao-jin-hu",
+      "term": "套近乎",
+      "pinyin": "tào jìnhū",
+      "meaningEn": "to try to get chummy with someone, often with an ulterior motive",
+      "register": "spoken",
+      "example": "他突然给我带了杯咖啡，八成是想套近乎，让我帮他排班。",
+      "exampleEn": "He suddenly brought me coffee—he's probably buttering me up so I'll swap shifts with him.",
+      "meaningZh": "故意拉近关系，多半另有目的",
+      "usageNote": "Slightly wary tone—implies the friendliness isn't genuine. Not rude, just suspicious.",
+      "level": 6
+    },
+    {
+      "id": "expr:chai-tai",
+      "term": "拆台",
+      "pinyin": "chāi tái",
+      "meaningEn": "to undercut someone publicly; to sabotage another's face or plan",
+      "register": "spoken",
+      "example": "我在台上讲方案，他当场指出三个漏洞，这不明摆着拆台吗？",
+      "exampleEn": "I was presenting the plan on stage and he pointed out three flaws right there—wasn't that obviously undermining me?",
+      "meaningZh": "当众揭短，让人下不来台",
+      "usageNote": "Used when someone ruins another person's performance or plan, often in front of others. Playful or critical depending on tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:de-cun-jin-chi",
+      "term": "得寸进尺",
+      "pinyin": "dé cùn jìn chǐ",
+      "meaningEn": "to give an inch and take a mile",
+      "register": "neutral",
+      "example": "我答应周末帮她加班，她反倒得寸进尺，连下周的班都要我顶。",
+      "exampleEn": "I agreed to cover her weekend shift, but she took a mile—even wants me to cover next week too.",
+      "meaningZh": "得到一点好处后还想索取更多",
+      "usageNote": "A common idiom for someone who keeps pushing for more after you've already conceded. Critical but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:he-zhe",
+      "term": "合着",
+      "pinyin": "hézhe",
+      "meaningEn": "so basically; so it turns out (realizing something with annoyance)",
+      "register": "slang",
+      "example": "合着你早就知道票价涨了，就是不说？",
+      "exampleEn": "So you knew the ticket prices went up all along and just didn't tell me?",
+      "meaningZh": "原来如此，带点恍然大悟或不满",
+      "usageNote": "Northern colloquial filler for a sudden annoyed realization: 'so THAT's what was going on.' Very natural in speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:bao-bu-qi",
+      "term": "保不齐",
+      "pinyin": "bǎobuqí",
+      "meaningEn": "you can't rule it out; there's no guarantee",
+      "register": "spoken",
+      "example": "这天气保不齐下午就下雨，你还是带把伞吧。",
+      "exampleEn": "It might well rain this afternoon—better take an umbrella.",
+      "meaningZh": "说不定，有可能",
+      "usageNote": "Casual way to say something might happen. Neutral, very common in Beijing-flavored speech.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-tai-ji",
+    "expr:bei-guo",
+    "expr:xia-bu-lai-tai"
+  ],
+  "mission": {
+    "question": "你觉得磊哥该不该去片场见这个线人？要是你，你去还是拉个朋友一起去，还是干脆不去？",
+    "questionEn": "Do you think Leige should go meet the informant at the film set? Would you go, bring someone, or just refuse?",
+    "mustUse": [
+      "expr:bao-bu-qi",
+      "expr:chai-tai"
+    ],
+    "starter": "要我说，他保不齐是……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T08:40:44.965Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9226804123711341,
+    "challengeShare": 0.12307692307692308,
+    "coverageByLevel": {
+      "1": 0.6237113402061856,
+      "2": 0.7577319587628866,
+      "3": 0.8505154639175257,
+      "4": 0.8917525773195877,
+      "5": 0.904639175257732,
+      "6": 0.9226804123711341,
+      "7": 0.9716494845360825
+    },
+    "aboveLevel": [
+      "哎",
+      "从头",
+      "所谓",
+      "当真",
+      "销",
+      "当众",
+      "惹",
+      "澄清",
+      "塌",
+      "不知",
+      "情",
+      "拨",
+      "接通",
+      "当面",
+      "偏偏",
+      "现成"
+    ],
+    "gradedAt": "2026-12-12T08:40:44.968Z"
+  }
+}
