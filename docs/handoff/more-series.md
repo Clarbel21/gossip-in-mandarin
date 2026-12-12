@@ -15,3 +15,6 @@ Clarine: "why only 3 story types? add more, in the gossip format."
 - Episodes 1–3 of each are hand-written at level 6 (inside the 8–15% gate), built through `writeEpisode` with a stub LLM so tagging, focus, grading and validation are the pipeline's own. Targets are 105 spoken expressions from `data/curriculum/spoken.json` that no earlier episode used.
 - Nightly generation now takes every bible in `content/series/` (no hard-coded list). Fewest-episodes-first means the new shows get the nightly slots until they catch up with the old three (~3 weeks at 5/night).
 - Home screen: new show colours orange, yellow (ink text), grape; placeholder avatars in `LOOKS`; portrait prompts in `docs/design/characters.md`.
+
+## Fill to 15 (2026-12-12, later)
+Clarine: "make sure each story has at least 15 episodes." Bibles of the five new shows now plan episodes 11–15 too. `generate episodes` has two new manual inputs: `upto` (fill each chosen series up to N episodes; series already at N get none) and `endpoint` (`coding-plan` = GLM Coding Plan quota, like `revise`). Run: series `all`, upto `15`, endpoint `coding-plan`. Claude reviews every generated line afterwards.
