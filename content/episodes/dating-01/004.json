@@ -7,7 +7,7 @@
   "title": "小雅要见前夫",
   "teaser": "嘴上说不见老周的小雅，三天没睡好——最后她决定去，还带上了两个",
   "teaserEn": "Xiaoya claims she won't see her ex-husband, then can't sleep for three days. She decides to go — and drags her friends along as backup.",
-  "previously": "苏苏发现王先生的\"海归\"是假的，决定礼貌拒绝。阿诚的网恋对象Coco答应下周五来火锅店见面，临走却带来一句话：老周想见小雅。",
+  "previously": "Coco终于来火锅店见了面，人很真实，可她还替表哥带来一句话：老周想见小雅。",
   "cast": [
     {
       "id": "susu",
@@ -59,22 +59,22 @@
     },
     {
       "speaker": "acheng",
-      "text": "我跟你们说，证据来了啊——你手机三天搜了八次\"南山咖啡\"，昨天帮你拿外卖的时候我瞅见的，我掐着表数的。",
-      "en": "I gotta tell you guys, evidence: your phone searched \"Nanshan Cafe\" eight times in three days. I saw it yesterday when I grabbed your delivery—I counted.",
+      "text": "证据来了啊——昨天帮你拿外卖，我瞅见你手机在搜\"南山安静的咖啡馆\"。",
+      "en": "Here's the evidence — yesterday when I got your takeout, I saw your phone searching \"quiet cafés in Nanshan.\"",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoya",
-      "text": "打住。你怎么知道我搜了什么？",
-      "en": "Stop. How do you know what I searched?",
+      "text": "打住。你偷看我手机？",
+      "en": "Hold it. You looked at my phone?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "acheng",
-      "text": "你半夜十一点给老周回消息，截图自己发到群里了……我这是给你打预防针，怕你到时候措手不及。",
-      "en": "You replied to Lao Zhou at 11 pm and screenshotted it into the group chat yourself... I'm just giving you a heads-up so you're not caught off guard.",
+      "text": "屏幕自己亮的！我这是给你打预防针：你嘴上说不见，心里早就在挑地方了。",
+      "en": "The screen lit up by itself! I'm just preparing you: you say you won't see him, but you're already picking a place.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -83,15 +83,15 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "那叫手滑。你们怎么这样，帮拿个外卖还偷看人家手机。",
-      "en": "That was a slip of the finger. How can you two be like this—helping grab a delivery and peeking at my phone.",
+      "text": "那叫随手一搜。帮拿个外卖还偷看人家屏幕，你像话吗？",
+      "en": "That was a random search. Getting someone's takeout and peeking at their screen — is that okay?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
       "speaker": "acheng",
-      "text": "你们怎么这样！我好心当驴肝肺……",
-      "en": "Why are you like this! I'm being kind and treated like a fool...",
+      "text": "你们怎么这样！我好心当成驴肝肺……",
+      "en": "How can you be like this! My kindness taken for spite...",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -124,15 +124,15 @@
     },
     {
       "speaker": "acheng",
-      "text": "那就去！咱们仨一起，我帮你把场子撑住，我最近练出了八块腹肌，气势上先赢一半。",
-      "en": "Then go! All three of us—I'll back you up. I've got an eight-pack now, we win half the battle on presence alone.",
+      "text": "那就去！咱们仨一起，我帮你把场子撑住。",
+      "en": "Then go! The three of us together — I'll hold the fort for you.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "susu",
-      "text": "我当打圆场专员，预案我都排了三版了，Excel都做好了，哪句话冷场我就上。",
-      "en": "I'll be the tension-defusing specialist. I've got three contingency plans in an Excel already—I jump in whenever it gets awkward.",
+      "text": "我负责打圆场，哪句话冷场了我就上。",
+      "en": "I'll smooth things over — whenever it gets awkward, I jump in.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -325,35 +325,31 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9178082191780822,
-    "challengeShare": 0.136986301369863,
+    "knownCoverage": 0.9272151898734177,
+    "challengeShare": 0.14873417721518986,
     "coverageByLevel": {
-      "1": 0.6383561643835617,
-      "2": 0.7561643835616438,
-      "3": 0.8164383561643835,
-      "4": 0.8438356164383561,
-      "5": 0.8794520547945206,
-      "6": 0.9178082191780822,
-      "7": 0.9698630136986301
+      "1": 0.620253164556962,
+      "2": 0.740506329113924,
+      "3": 0.7974683544303798,
+      "4": 0.8354430379746836,
+      "5": 0.870253164556962,
+      "6": 0.9272151898734177,
+      "7": 0.9778481012658228
     },
     "aboveLevel": [
       "涮",
       "哎",
       "卸",
       "瞅",
-      "掐",
-      "截",
-      "措手不及",
       "偷看",
       "好心",
       "失眠",
       "厌恶",
       "屁股",
-      "气势",
       "火锅",
       "扛",
       "纯粹"
     ],
-    "gradedAt": "2026-12-12T07:03:27.401Z"
+    "gradedAt": "2026-12-12T08:31:08.977Z"
   }
 }

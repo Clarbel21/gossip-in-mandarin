@@ -7,7 +7,7 @@
   "title": "老周的喜帖",
   "teaser": "前夫的喜帖寄到律所，小雅笑得比谁都平静——然后说要带个男朋友去。",
   "teaserEn": "Her ex-husband's wedding invitation lands at her law firm. Xiaoya smiles—then announces she'll bring a 'boyfriend.'",
-  "previously": "上集苏苏发现王先生的\"海归\"人设穿帮，礼貌拒绝了他；Coco答应下周五来火锅店，还捎来一句话：老周想见小雅。",
+  "previously": "苏苏被小雅一步步问出来：她心里早就有人了。可答案刚到嘴边，老板端来了一盘毛肚。",
   "cast": [
     {
       "id": "susu",
@@ -118,8 +118,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "这也太有心机了吧！你们怎么这样，我听着都替小雅难受了。",
-      "en": "That's so calculating! Come on guys, even I feel bad for Xiaoya just hearing this.",
+      "text": "这也太有心机了吧！我听着都替小雅难受。",
+      "en": "That's so calculating! Just hearing it makes me feel bad for Xiaoya.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -166,8 +166,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "打住。你去了只会给人家添喜气，礼金还得你自己掏。",
-      "en": "Stop. You'd just add to their festive mood—and pay for the gift out of your own pocket.",
+      "text": "打住。你去了只会让人家看笑话，礼金还得你自己掏。",
+      "en": "Stop. If you go, you'll just be a joke to them, and you'd pay the gift money yourself.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -180,8 +180,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "对，他赌的是我不买账。我不去，剧本就按他写的演了。",
-      "en": "Exactly—he's betting I won't play along. If I don't go, his script plays out as written.",
+      "text": "对，他赌我不买账，赌气不去。我要是不去，剧本就按他写的演了。",
+      "en": "Right, he's betting I'll sulk and refuse to go. If I don't go, it plays out exactly like his script.",
       "pauseAfterMs": 400,
       "targets": [
         "expr:bu-mai-zhang"
@@ -212,8 +212,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "这操作我给满分……等等，他毛肚——不是，我毛肚掉了！",
-      "en": "Ten out of ten move... wait—the tripe—no, MY tripe dropped!",
+      "text": "这操作我给满分！……哎呀，我毛肚掉锅里了。",
+      "en": "Full marks for that move! ...Oops, my tripe fell into the pot.",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
@@ -233,29 +233,22 @@
     },
     {
       "speaker": "susu",
-      "text": "证据呢？姓名、职业、认识时间，一条一条说清楚。",
-      "en": "Where's the evidence? Name, job, how long you've known him—lay it out point by point.",
+      "text": "谁？姓名、职业、认识多久，一条一条说清楚。",
+      "en": "Who? Name, job, how long you've known him — one by one.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoya",
-      "text": "你们再转移话题我也不会说的。到时候，你们就知道了。",
-      "en": "Change the subject all you want—I'm not telling. When the time comes, you'll find out.",
+      "text": "你们再问我也不说。到时候就知道了。",
+      "en": "Ask all you want, I'm not telling. You'll find out then.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "acheng",
-      "text": "那我现在就给你打电话问，你接不接？",
-      "en": "Then I'm calling you right now to ask—will you pick up?",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "susu",
-      "text": "行了行了，先吃先吃。你们觉得小雅这个\"男朋友\"是真的，还是雇来撑场面的？",
-      "en": "Okay okay, eat first. So do you all think Xiaoya's 'boyfriend' is real, or hired for the occasion?",
+      "text": "行了行了，先吃。反正下个月，婚礼上见分晓。",
+      "en": "Okay, okay, eat first. Next month at the wedding, we'll find out.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -371,16 +364,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9043478260869565,
-    "challengeShare": 0.11739130434782609,
+    "knownCoverage": 0.8997668997668997,
+    "challengeShare": 0.12121212121212122,
     "coverageByLevel": {
-      "1": 0.6326086956521739,
-      "2": 0.7304347826086957,
-      "3": 0.7978260869565217,
-      "4": 0.8478260869565217,
-      "5": 0.8826086956521739,
-      "6": 0.9043478260869565,
-      "7": 0.9434782608695652
+      "1": 0.6083916083916084,
+      "2": 0.7132867132867133,
+      "3": 0.7855477855477856,
+      "4": 0.8414918414918415,
+      "5": 0.8787878787878788,
+      "6": 0.8997668997668997,
+      "7": 0.9417249417249417
     },
     "aboveLevel": [
       "涮",
@@ -399,8 +392,8 @@
       "尴尬",
       "撕",
       "敬酒",
-      "雇"
+      "哎呀"
     ],
-    "gradedAt": "2026-12-12T07:07:14.335Z"
+    "gradedAt": "2026-12-12T08:32:10.991Z"
   }
 }

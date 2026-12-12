@@ -7,7 +7,7 @@
   "title": "火锅店要关了",
   "teaser": "房租一涨，老火锅店下个月关门，三人眼看要没地方过周五了。",
   "teaserEn": "Rent spikes, the hotpot place announces it's closing, and the trio's Friday tradition is about to lose its home.",
-  "previously": "上集苏苏发现王先生的\"海归\"人设说穿了，礼貌拒绝了他；Coco答应下周五来火锅店，还捎来一句话：老周想见小雅。",
+  "previously": "老周要再婚，喜帖寄到了小雅的律所。小雅说要去婚礼，还要带一个\"男朋友\"。",
   "cast": [
     {
       "id": "susu",
@@ -58,9 +58,9 @@
       "pauseAfterMs": 400
     },
     {
-      "speaker": "xiaoya",
-      "text": "我就问一句，到底为什么？",
-      "en": "I'll just ask one thing: why exactly?",
+      "speaker": "acheng",
+      "text": "老板说什么了？我刚去拿饮料，没听见。",
+      "en": "What did the boss say? I was getting drinks and missed it.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -96,8 +96,8 @@
     },
     {
       "speaker": "susu",
-      "text": "……我心里不是滋味。这条街的老板从我上班第一天就在，突然说没就没。",
-      "en": "...I feel awful about this. He's been on this street since my first day at work, and suddenly he's just gone.",
+      "text": "……我心里不是滋味。这家店从我上班第一年就在，突然说没就没了。",
+      "en": "...I feel awful. This place has been here since my first year at work, and suddenly it's just gone.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -116,8 +116,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "你说得轻巧，锅底费谁付的？",
-      "en": "Easy for you to say — who's been paying for the soup base?",
+      "text": "说得轻巧，以前每周五买单的可都是苏苏。",
+      "en": "Easy for you to say — Susu's the one who paid every Friday.",
       "tone": "teasing",
       "pauseAfterMs": 200,
       "targets": [
@@ -185,8 +185,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "……证据呢？",
-      "en": "...Where's your evidence?",
+      "text": "……你认真的？钱呢？",
+      "en": "...Are you serious? What about money?",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -213,8 +213,8 @@
     },
     {
       "speaker": "susu",
-      "text": "这附近晚上冷清得像沙漠，新租客估计也是这个想法——要敢接的人不少，敢亏的没几个。",
-      "en": "This area gets so deserted at night it's like a desert. Prospective tenants probably think the same — plenty dare to take it on, few dare to lose money.",
+      "text": "现在这行情，敢接的人不少，敢亏的没几个。",
+      "en": "In this market, plenty dare to take it over, few dare to lose money.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -248,8 +248,8 @@
     },
     {
       "speaker": "susu",
-      "text": "那我问问大家：要是你们的老店要关，你会咬牙盘下来，还是换个新地方从头来？",
-      "en": "So let me ask everyone: if your old spot were closing, would you grit your teeth and take it over, or start fresh somewhere new?",
+      "text": "行，那我回去把账算清楚。今晚这锅，涮慢点。",
+      "en": "Fine, I'll go home and work out the numbers. Tonight, let's take our time with this pot.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -345,8 +345,8 @@
     "expr:xin-li-bu-shi-zi-wei"
   ],
   "mission": {
-    "question": "如果你们的老店要关门，你会咬牙盘下来，还是找个新地方从头开始？",
-    "questionEn": "If your old hangout was closing, would you grit your teeth and take it over, or start fresh somewhere new?",
+    "question": "如果你常去的老店要关门，你会咬牙把它盘下来，还是换个新地方从头开始？",
+    "questionEn": "If a favorite old place of yours was closing, would you grit your teeth and take it over, or start fresh somewhere new?",
     "mustUse": [
       "expr:gou-qiang",
       "expr:ao-guo-qu"
@@ -362,23 +362,22 @@
   "createdAt": "2026-12-12T07:08:11.809Z",
   "focus": {
     "words": [
-      "沙漠",
       "因素",
       "一道"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9377777777777778,
-    "challengeShare": 0.08,
+    "knownCoverage": 0.9331797235023042,
+    "challengeShare": 0.08525345622119816,
     "coverageByLevel": {
-      "1": 0.5911111111111111,
-      "2": 0.7288888888888889,
-      "3": 0.8488888888888889,
-      "4": 0.8888888888888888,
-      "5": 0.9244444444444444,
-      "6": 0.9377777777777778,
-      "7": 0.98
+      "1": 0.6036866359447005,
+      "2": 0.7350230414746544,
+      "3": 0.8502304147465438,
+      "4": 0.8847926267281107,
+      "5": 0.9193548387096774,
+      "6": 0.9331797235023042,
+      "7": 0.9792626728110599
     },
     "aboveLevel": [
       "哎",
@@ -396,9 +395,8 @@
       "凑",
       "摊",
       "扛",
-      "涮",
-      "从头"
+      "涮"
     ],
-    "gradedAt": "2026-12-12T07:08:11.817Z"
+    "gradedAt": "2026-12-12T08:32:11.126Z"
   }
 }

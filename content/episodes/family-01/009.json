@@ -7,7 +7,7 @@
   "title": "年夜饭之争",
   "teaser": "为了年夜饭在谁家办，三家群里直接吵翻，旧账全被翻出来了。",
   "teaserEn": "The three families blow up the group chat fighting over who hosts New Year's dinner — and every old grudge gets dragged out.",
-  "previously": "三姨查出新娘小敏是二舅公司的会计，婚事是二舅介绍的。散会后志强还私信佳佳借五万，二舅则在饭桌风波后突然退了群。",
+  "previously": "真相大白：志强借钱，是为了帮小敏把投进二舅项目的钱要回来。二舅退出了家族群。",
   "cast": [
     {
       "id": "jiajia",
@@ -45,8 +45,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "去年在我家，前年在你家，按规矩今年该轮到大舅家了，加上志强下个月结婚，大舅妈更是觉得理所当然。",
-      "en": "Last year it was mine, the year before yours — by rotation it's Big Uncle's family this year, and with Zhigiang marrying next month, Big Aunt thinks it's only natural.",
+      "text": "去年在我家，前年在你家，按规矩今年该轮到大舅家了，大舅妈更觉得理所当然。",
+      "en": "Last year at mine, the year before at yours — by the rules it's Big Uncle's turn this year, and Aunt-in-law thinks it's only natural.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -92,16 +92,9 @@
       ]
     },
     {
-      "speaker": "jiajia",
-      "text": "你注意到没有，投票里大舅妈那票是她自己投的，投完还写了一行字。",
-      "en": "Did you notice? Big Aunt voted for her own place and even added a line of text.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "haohao",
-      "text": "服了，先到六十秒长语音了，三姨上线。",
-      "en": "Unbelievable — here comes a sixty-second voice message. Sanyi's online.",
+      "text": "服了，六十秒长语音来了，我妈上线了。",
+      "en": "Unbelievable, here come the sixty-second voice messages — my mom's online.",
       "tone": "deadpan",
       "pauseAfterMs": 500
     },
@@ -114,8 +107,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "大舅妈去年就说咱们家饺子不如她家那只公鸡炖得香，今年又提，这不是翻旧账吗？",
-      "en": "Last year Big Aunt already said our dumplings weren't as good as her stewed rooster, and now she brings it up again — that's dredging up old grudges.",
+      "text": "大舅妈去年就嫌我们家年夜饭的菜太咸，今年又提，这不是翻旧账吗？",
+      "en": "Last year Aunt-in-law complained our New Year's Eve dishes were too salty, and she's bringing it up again — isn't that digging up old grudges?",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -171,13 +164,10 @@
     },
     {
       "speaker": "jiajia",
-      "text": "你们两家不买账对方，可不就在群里你一句我一句吗，饭还没吃呢。",
-      "en": "Neither family accepts the other's story — no wonder you're going back and forth in the group, and dinner's not even here yet.",
+      "text": "两家谁也不服谁，饭还没吃，群里先吵上了。",
+      "en": "Neither family will back down — before anyone's eaten, the group's already fighting.",
       "tone": "thoughtful",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:bu-mai-zhang"
-      ]
+      "pauseAfterMs": 400
     },
     {
       "speaker": "haohao",
@@ -250,8 +240,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "我先站姥姥，谁让她订饭钱都不用我们掏。你说呢？",
-      "en": "I'm with Grandma first — she's not even making us pay. What about you?",
+      "text": "我先站姥姥，谁让人家请客呢。你呢？",
+      "en": "I'm with Grandma — she's paying, after all. You?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -344,7 +334,6 @@
   ],
   "reviewTargets": [
     "expr:bei-hei-guo",
-    "expr:bu-mai-zhang",
     "expr:shuo-feng-liang-hua"
   ],
   "mission": {
@@ -365,22 +354,21 @@
   "createdAt": "2026-12-12T07:18:01.853Z",
   "focus": {
     "words": [
-      "公鸡",
       "父子"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9497307001795332,
-    "challengeShare": 0.08602150537634409,
+    "knownCoverage": 0.9441233140655106,
+    "challengeShare": 0.08653846153846154,
     "coverageByLevel": {
-      "1": 0.6140035906642729,
-      "2": 0.7737881508078994,
-      "3": 0.8438061041292639,
-      "4": 0.8850987432675045,
-      "5": 0.9245960502692998,
-      "6": 0.9497307001795332,
-      "7": 0.9820466786355476
+      "1": 0.6184971098265896,
+      "2": 0.7764932562620424,
+      "3": 0.8439306358381503,
+      "4": 0.8863198458574181,
+      "5": 0.9248554913294798,
+      "6": 0.9441233140655106,
+      "7": 0.9807321772639692
     },
     "aboveLevel": [
       "年夜饭",
@@ -388,12 +376,12 @@
       "规矩",
       "理所当然",
       "瞎",
-      "炖",
       "点评",
       "人情",
       "中立",
       "看得出",
       "糊",
+      "不服",
       "和气",
       "感叹",
       "人为",
@@ -401,6 +389,6 @@
       "不愧",
       "懒得"
     ],
-    "gradedAt": "2026-12-12T07:18:01.862Z"
+    "gradedAt": "2026-12-12T08:34:01.361Z"
   }
 }

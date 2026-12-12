@@ -7,7 +7,7 @@
   "title": "五万块，借不借",
   "teaser": "志强开口借五万还让保密，佳佳还在纠结，三姨的电话就来了。",
   "teaserEn": "Zhiqiang asks Jiajia for 50,000 yuan and swears her to secrecy — before she can decide, Third Aunt's call comes in.",
-  "previously": "三姨套话得知新娘小敏是二舅公司的会计，婚事是二舅介绍的，姥姥却在群里发语音说这个婚她不同意。散会后志强私信佳佳：借我五万，别告诉我妈。",
+  "previously": "姥姥反对，原来只是因为婚礼撞上了她的八十大寿，虚惊一场。可志强为什么非要那天？这时他私信佳佳：借我五万，别告诉我妈。",
   "cast": [
     {
       "id": "jiajia",
@@ -66,22 +66,22 @@
     },
     {
       "speaker": "haohao",
-      "text": "可大舅妈朋友圈晒新公寓呢，两侧都是落地窗，亮堂得跟样板间似的。",
-      "en": "But Auntie One's been posting their new apartment — floor-to-ceiling windows on both sides, bright as a showroom.",
+      "text": "可大舅妈刚在朋友圈晒了新房，落地窗，亮堂得跟样板间似的。",
+      "en": "But Aunt-in-law just showed off the new flat on WeChat — floor-to-ceiling windows, bright as a show home.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "jiajia",
-      "text": "对，婚礼主题还叫什么\"星空飞船\"，光布置就得小二十万吧。",
-      "en": "Right, and the wedding theme is apparently \"starry spaceship\" — the decorations alone must cost close to two hundred thousand.",
+      "text": "对，婚礼还订在五星级酒店，光布置就得小二十万吧。",
+      "en": "Right, and the wedding's at a five-star hotel — the decorations alone must cost nearly 200,000.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
     {
       "speaker": "jiajia",
-      "text": "请帖上还写着放华语老歌怀旧专场呢。人家大老板，怎么会手头紧呢？",
-      "en": "The invitation even promises a nostalgic Chinese classics playlist. Such a big boss — how could he possibly be short on cash?",
+      "text": "这么大的排场，他怎么会手头紧呢？",
+      "en": "With such a big show, how could he be short of cash?",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -90,20 +90,13 @@
     },
     {
       "speaker": "haohao",
-      "text": "那还用说，大老板缺的从来都是\"小钱\"。",
-      "en": "Of course — big bosses are only ever short on \"small money.\"",
+      "text": "那还用说？排场越大，手头越紧。",
+      "en": "Isn't it obvious? The bigger the show, the tighter the wallet.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
         "expr:na-hai-yong-shuo"
       ]
-    },
-    {
-      "speaker": "haohao",
-      "text": "我看他朋友圈，蜜月都定好了，直飞高原，这架势不像缺钱的样子。",
-      "en": "His posts show the honeymoon's all set — direct flight to the plateau. Doesn't exactly look like someone short on money.",
-      "tone": "thoughtful",
-      "pauseAfterMs": 400
     },
     {
       "speaker": "haohao",
@@ -114,8 +107,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "我说呢！怪不得放着家里人不借，跑来找我这个八百年不联系的表妹。",
-      "en": "That explains it! No wonder he skips his own family and comes to a cousin he hasn't talked to in ages.",
+      "text": "我说呢！怪不得放着家里人不借，跑来找我这个一年才见一次的表姐。",
+      "en": "That explains it! No wonder he skips the family and comes to me, a cousin he sees once a year.",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -161,8 +154,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "佳佳呀，我跟你们讲——天下没有不透风的墙，志强的事，我早听说风声了。",
-      "en": "Jiajia, let me tell you — no wall is airtight. I heard about Zhiqiang's situation ages ago.",
+      "text": "佳佳呀，我跟你们讲——天下没有不透风的墙，志强最近不对劲，我早听到风声了。",
+      "en": "Jiajia, let me tell you — no wall keeps out the wind. Zhiqiang's been off lately; I've caught wind of it.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -179,8 +172,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "亲戚之间互相给予帮助没错，但不能不明不白。哎说到不明不白，你们二舅那个投资……哎呀，跑题了，回来回来。",
-      "en": "Relatives helping each other is fine, but not blindly. Oh, speaking of blind — your Second Uncle's investment... oops, I'm off track, back to the point.",
+      "text": "亲戚之间帮个忙没错，但不能不明不白。哎说到不明不白，你们二舅那个投资……哎呀，跑题了，回来回来。",
+      "en": "Helping relatives is fine, but not without clarity. Speaking of unclear, your Second Uncle's investment... oh, off topic, back to it.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -193,15 +186,15 @@
     },
     {
       "speaker": "haohao",
-      "text": "二舅那个我听过，在隔壁城镇搞什么养老基地，说是要引进德国仪器。",
-      "en": "I've heard about Second Uncle's thing — some elder-care complex in the next town over, supposedly importing German equipment.",
+      "text": "二舅那个我听过，说是在郊区搞什么养老基地，到处拉人投钱。",
+      "en": "I've heard about Second Uncle's thing — some retirement-home project in the suburbs, pulling in investors everywhere.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "jiajia",
-      "text": "我还听说他名片上印着\"秘书长\"，自己封的，乐死我了。",
-      "en": "I heard his business card says \"Secretary-General\" — a title he gave himself. Kills me.",
+      "text": "我还听说他名片上印着\"董事长\"，公司一共就三个人，乐死我了。",
+      "en": "I also heard his business card says \"Chairman\" — and the company has three people. Hilarious.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -356,50 +349,41 @@
   "createdAt": "2026-12-12T07:13:01.067Z",
   "focus": {
     "words": [
-      "高原",
-      "华语",
-      "飞船",
-      "两侧",
-      "秘书长",
-      "给予",
-      "仪器",
-      "城镇",
       "深深"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9356060606060606,
-    "challengeShare": 0.12075471698113208,
+    "knownCoverage": 0.937246963562753,
+    "challengeShare": 0.11871227364185111,
     "coverageByLevel": {
-      "1": 0.6401515151515151,
-      "2": 0.7670454545454546,
-      "3": 0.8200757575757576,
-      "4": 0.8693181818181818,
-      "5": 0.8882575757575758,
-      "6": 0.9356060606060606,
-      "7": 0.9734848484848485
+      "1": 0.6417004048582996,
+      "2": 0.7935222672064778,
+      "3": 0.8380566801619433,
+      "4": 0.8825910931174089,
+      "5": 0.8987854251012146,
+      "6": 0.937246963562753,
+      "7": 0.9736842105263158
     },
     "aboveLevel": [
       "开口",
       "震撼",
       "反常",
       "请帖",
-      "公寓",
+      "新房",
       "落地",
       "堂",
-      "怀旧",
-      "蜜月",
-      "架势",
+      "五星级",
+      "手头",
       "怪不得",
       "漂",
       "亲戚",
       "哎",
       "哎呀",
-      "德",
+      "董事长",
       "口径",
       "盯"
     ],
-    "gradedAt": "2026-12-12T07:13:01.077Z"
+    "gradedAt": "2026-12-12T08:33:06.962Z"
   }
 }

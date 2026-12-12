@@ -7,7 +7,7 @@
   "title": "苏苏的心动",
   "teaser": "苏苏相亲一整年，最想汇报八卦的对象，居然不是我妈？",
   "teaserEn": "Susu realizes the person she most wants to share gossip with... isn't her mom?",
-  "previously": "上周苏苏发现王先生的\"海归\"是假的，决定礼貌拒绝；Coco答应下周五来火锅店见面，还带来一句话——老周想见小雅。",
+  "previously": "阿诚不听劝，在健身房天台向Coco求婚。Coco说需要时间想一想，然后一周没回消息。",
   "cast": [
     {
       "id": "susu",
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "打住。真人照片呢？视频呢？证据呢？",
-      "en": "Stop. Real photos? Video calls? Where's the evidence?",
+      "text": "打住。见哪儿？什么时候？她想清楚了吗？",
+      "en": "Hold on. Where? When? Has she thought it through?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -94,8 +94,8 @@
     },
     {
       "speaker": "susu",
-      "text": "还有一个在老家县城开连锁超市的，还有个自称搞金融的，业绩我没核实，别人给的评价倒是先存了一堆。",
-      "en": "One runs a supermarket chain back in his hometown, another claims he's \"in finance\" — I didn't check his numbers, but I've already saved up a pile of comments about him.",
+      "text": "还有一个在老家县城开连锁超市的，还有一个说自己搞金融，开口就问我年终奖多少。",
+      "en": "Another runs a supermarket chain in his home county, and one says he's in finance — first thing he asked was my year-end bonus.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -125,8 +125,8 @@
     },
     {
       "speaker": "susu",
-      "text": "打了，打完我自己都笑了——这几天我满脑子想的是周日怎么帮你把关求婚计划。",
-      "en": "I did, and then I cracked up — all week my mind's been on helping you vet your proposal plan.",
+      "text": "打了，打完我自己都笑了——这几天我满脑子想的，都是你们俩的事。",
+      "en": "I did, and laughed at myself afterward — all these days my head's been full of you two.",
       "tone": "confiding",
       "pauseAfterMs": 600
     },
@@ -160,8 +160,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "敢情你每次相亲回来，复盘对象都是我们俩啊！",
-      "en": "So that's it! Every time you come back from a date, the ones you debrief are the two of us!",
+      "text": "敢情你每次相亲回来，第一个找的都是我们俩啊！",
+      "en": "So every time you get back from a blind date, the first people you look for are us!",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -170,8 +170,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "十条消息九条先发群里，十有八九，你喜欢的不是相亲对象，是这两个听众。",
-      "en": "Nine out of ten messages go to the group first. I'd say it's very likely the person you like isn't any of your dates — it's these two listeners.",
+      "text": "十条消息九条先发给同一个人。十有八九，你心里早就有人了。",
+      "en": "Nine messages out of ten go to the same person first. Chances are, there's already someone in your heart.",
       "tone": "twist",
       "pauseAfterMs": 500,
       "targets": [
@@ -191,10 +191,13 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "那心跳加速、想秒回消息的那位呢？综合评分不到六分的，你见一个躲一个，这数据怎么解释？",
-      "en": "Then what about the one who makes your heart race, the one you reply to instantly? The ones scoring under six, you dodge — how do you explain that data?",
+      "text": "抹不开面子是一回事，心里有没有人，是另一回事。",
+      "en": "Being too polite to refuse is one thing; whether there's someone in your heart is another.",
       "tone": "teasing",
-      "pauseAfterMs": 500
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi"
+      ]
     },
     {
       "speaker": "acheng",
@@ -243,15 +246,15 @@
     },
     {
       "speaker": "acheng",
-      "text": "老板端着冰盘过来了，白雾糊了一桌子，三双筷子全停在半空。",
-      "en": "The boss arrives with the ice platter — the mist clouds the whole table, and three pairs of chopsticks freeze midair.",
+      "text": "诶诶，老板端毛肚来了！冰盘还冒着白气……",
+      "en": "Hey, hey, the boss is bringing the tripe! The ice plate's still steaming...",
       "tone": "hook",
       "pauseAfterMs": 800
     },
     {
       "speaker": "xiaoya",
-      "text": "毛肚可以先吃，答案逃不掉。你说，她心里那个人到底是谁？",
-      "en": "The tripe can wait, but the answer can't escape. So — who do you think she actually likes?",
+      "text": "毛肚可以先吃，答案逃不掉。",
+      "en": "You can eat the tripe first — the answer isn't going anywhere.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -368,35 +371,32 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9457700650759219,
-    "challengeShare": 0.08026030368763558,
+    "knownCoverage": 0.9439024390243902,
+    "challengeShare": 0.08780487804878048,
     "coverageByLevel": {
-      "1": 0.6550976138828634,
-      "2": 0.7722342733188721,
-      "3": 0.8568329718004338,
-      "4": 0.8915401301518439,
-      "5": 0.9262472885032538,
-      "6": 0.9457700650759219,
-      "7": 0.9848156182212582
+      "1": 0.6682926829268293,
+      "2": 0.7951219512195122,
+      "3": 0.8560975609756097,
+      "4": 0.8902439024390244,
+      "5": 0.9170731707317074,
+      "6": 0.9439024390243902,
+      "7": 0.9804878048780488
     },
     "aboveLevel": [
       "唉",
       "自称",
       "舱",
       "连锁",
-      "业绩",
-      "核实",
-      "把关",
-      "求婚",
+      "开口",
+      "年终",
       "而已",
+      "一回事",
       "憋",
       "人选",
       "眼神",
       "飘",
-      "涮",
-      "雾",
-      "糊"
+      "涮"
     ],
-    "gradedAt": "2026-12-12T07:06:16.517Z"
+    "gradedAt": "2026-12-12T08:30:58.096Z"
   }
 }

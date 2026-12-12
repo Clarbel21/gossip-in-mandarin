@@ -7,7 +7,7 @@
   "title": "浩浩在直播间卖茶？",
   "teaser": "考试日全家人在考场外等消息，浩浩却出现在一个卖茶叶的直播间里。",
   "teaserEn": "While the whole family waits outside the exam hall for news, Haohao shows up in a tea-selling livestream.",
-  "previously": "三姨打听到新娘小敏是二舅公司的会计，婚事是二舅介绍的，姥姥却在群里说不同意。散会后志强私信佳佳借五万，三姨的消息快得吓人。",
+  "previously": "二舅在家族群推销养老项目，三姨差点投进二十万。佳佳和浩浩发现，宣传册上的联系人写的是小敏。",
   "cast": [
     {
       "id": "jiajia",
@@ -76,23 +76,16 @@
     },
     {
       "speaker": "jiajia",
-      "text": "考试日上午直播卖茶，你脑子里的信号是怎么传输的？",
-      "en": "Livestreaming tea on exam morning — how exactly does your brain transmit signals?",
+      "text": "考试那天上午，你在直播间卖茶？你脑子是怎么想的？",
+      "en": "On exam morning, you were selling tea on a livestream? What were you thinking?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "haohao",
-      "text": "我上个月就不打算考了。跟着二舅公司做直播，茶叶是苏北平原那边茶场直采的。",
-      "en": "I decided last month not to take it. I've been doing livestreams with Second Uncle's company — the tea comes straight from farms on the Subei plain.",
+      "text": "我上个月就不打算考了。跟着二舅公司做直播，茶叶是茶场直采的。",
+      "en": "I decided last month not to take it. I do livestreams with Second Uncle's company — tea straight from the farm.",
       "tone": "confiding",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "haohao",
-      "text": "低温烘的，不是那种大火炒的，口感真的不一样。",
-      "en": "It's roasted at low temperature, not flash-fried — the taste really is different.",
-      "tone": "excited",
       "pauseAfterMs": 300
     },
     {
@@ -107,8 +100,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "我可什么都没说，我就随口一问，你倒是稳啊，《好茶福利专场》。",
-      "en": "I never said a thing — just asking casually. And you're so calm, 'Great Tea福利 Special'.",
+      "text": "我可什么都没说。你倒是挺稳，还\"好茶福利专场\"。",
+      "en": "I didn't say anything. You're pretty calm, huh — \"Great Tea Bonus Special.\"",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -124,8 +117,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "我怀疑三姨。这个数据量，不像普通人查得到的。",
-      "en": "I suspect Third Aunt. This level of intel isn't something a normal person could dig up.",
+      "text": "我怀疑三姨，她最近天天刷直播。",
+      "en": "I suspect Third Aunt — she's been watching livestreams every day lately.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -138,8 +131,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "你注意到没有？直播间挂着二舅公司的名字，还让观众跟随主播领优惠券。",
-      "en": "Did you notice? The stream has Second Uncle's company name on it, and tells viewers to follow the host for coupons.",
+      "text": "你注意到没有？直播间挂着二舅公司的名字，还让观众加群领优惠券。",
+      "en": "Did you notice? The stream displays Second Uncle's company name and has viewers join a group for coupons.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -158,16 +151,9 @@
       "pauseAfterMs": 300
     },
     {
-      "speaker": "haohao",
-      "text": "真不行我就去当船员，跟着货船跑茶，多浪漫。",
-      "en": "Worst case I'll become a sailor, ferrying tea on cargo ships. How romantic.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "jiajia",
-      "text": "浪漫什么呀，你是给二舅背锅还不自知。",
-      "en": "Romantic my foot — you're taking the fall for Second Uncle and you don't even realize it.",
+      "text": "你别傻了，真出了事，你就是给二舅背锅的。",
+      "en": "Don't be silly — if anything goes wrong, you'll be the one taking the fall for Second Uncle.",
       "tone": "annoyed",
       "pauseAfterMs": 600
     },
@@ -190,8 +176,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "你让大舅妈在群里打掩护，越描越黑，那才要露馅儿。",
-      "en": "If you let Auntie One run cover in the group chat, it'll just make things worse — that's how you really get exposed.",
+      "text": "千万别让大舅妈在群里帮着打掩护，她越描越黑，那才要露馅儿。",
+      "en": "And don't let Aunt-in-law cover for him in the group — she makes things worse, and then it'll all come out.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -234,9 +220,9 @@
       ]
     },
     {
-      "speaker": "jiajia",
-      "text": "完了，收听本期节目的人，猜猜三姨到底知道多少？评论区见。",
-      "en": "It's over. Everyone listening — guess how much Third Aunt actually knows. See you in the comments.",
+      "speaker": "haohao",
+      "text": "……您早就知道？那您怎么一句都没说？",
+      "en": "...You knew all along? Then why didn't you say a word?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -336,34 +322,26 @@
   "createdAt": "2026-12-12T07:14:45.285Z",
   "focus": {
     "words": [
-      "跟随",
-      "平原",
-      "船员",
-      "收取",
-      "传输",
-      "低温"
+      "收取"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9264705882352942,
-    "challengeShare": 0.13447432762836187,
+    "knownCoverage": 0.9347826086956522,
+    "challengeShare": 0.11653116531165311,
     "coverageByLevel": {
-      "1": 0.5857843137254902,
-      "2": 0.7058823529411765,
-      "3": 0.7892156862745098,
-      "4": 0.8357843137254902,
-      "5": 0.8848039215686274,
-      "6": 0.9264705882352942,
-      "7": 0.9656862745098039
+      "1": 0.6168478260869565,
+      "2": 0.7418478260869565,
+      "3": 0.8288043478260869,
+      "4": 0.8695652173913043,
+      "5": 0.904891304347826,
+      "6": 0.9347826086956522,
+      "7": 0.967391304347826
     },
     "aboveLevel": [
       "截",
       "主",
       "采",
-      "烘",
-      "口感",
-      "普通人",
       "掺",
       "憋",
       "谱",
@@ -371,6 +349,6 @@
       "缓",
       "撒谎"
     ],
-    "gradedAt": "2026-12-12T07:14:45.292Z"
+    "gradedAt": "2026-12-12T08:33:07.247Z"
   }
 }

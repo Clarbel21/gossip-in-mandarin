@@ -7,7 +7,7 @@
   "title": "最后一锅，说真话",
   "teaser": "火锅店最后一晚，三个人边涮边把憋了十集的实话全说了。",
   "teaserEn": "On the hotpot shop's last night, the three of them finally say everything they've been holding in.",
-  "previously": "上集苏苏戳穿了王先生的\"海归\"人设，礼貌拒绝了他；Coco答应这周五来火锅店，还捎来一句话：老周想见小雅。",
+  "previously": "火锅店房租要涨，老板说月底关门。阿诚突然提议：我们三个把它盘下来。",
   "cast": [
     {
       "id": "susu",
@@ -38,8 +38,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "扣的零点五呢？你别是抠在老板上次没收你锅底钱上吧。",
-      "en": "Where'd the half point go? Don't tell me it's because the boss didn't charge you for the broth last time.",
+      "text": "扣的零点五呢？不会是上次毛肚少了两片吧？",
+      "en": "Where did the half point go? Don't tell me it's because the tripe was two slices short last time?",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -52,15 +52,15 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "打住。今天不许提相亲，先说正事——这店到底怎么回事？",
-      "en": "Stop. No blind-date talk today. First, the real question — what's actually happening with this shop?",
+      "text": "打住。今天不许提相亲。说正事：盘店的账，算清楚了没有？",
+      "en": "Stop. No blind-date talk today. Business first: are the numbers for taking over the shop worked out?",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "acheng",
-      "text": "老板刚才跟我交底了：房租翻倍，谈不拢，月底真关。",
-      "en": "The boss just leveled with me: the rent's doubling, they couldn't reach a deal, he's really closing at the end of the month.",
+      "text": "老板刚才跟我交底了：新房东同意签三年，房租只涨两成，就看我们接不接。",
+      "en": "The boss just leveled with me: the new landlord agrees to a three-year lease, rent up only 20% — it's up to us.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -69,29 +69,22 @@
     },
     {
       "speaker": "susu",
-      "text": "翻倍？这数字一出来，任何模型都救不了。",
-      "en": "Doubled? The moment that number shows up, no model can save this place.",
+      "text": "两成的话……我的模型说，勉强能活。",
+      "en": "At 20%... my model says we can barely survive.",
       "tone": "thoughtful",
       "pauseAfterMs": 200
     },
     {
       "speaker": "acheng",
-      "text": "他说要回老家种农产品，电商直播那种。可我在这吃了三年啊……",
-      "en": "He says he's going back to his hometown to grow farm produce, sell it through livestreams. But I've eaten here for three years…",
+      "text": "老板说他要回老家做农产品直播。店要是关了，我们这三年的周五怎么办？",
+      "en": "The boss says he's going home to livestream farm products. If the shop closes, what about our three years of Fridays?",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "xiaoya",
-      "text": "三个月。我认识你才三个月零六天，别蹭时长。",
-      "en": "Three months. I've known you for three months and six days — don't pad your numbers.",
-      "tone": "teasing",
-      "pauseAfterMs": 200
-    },
-    {
       "speaker": "acheng",
-      "text": "那就……正好，我宣布个事：我攒了三年钱，一直想盘下这个店。",
-      "en": "Well then… perfect timing. I have an announcement: I've been saving for three years, and I've always wanted to take over this shop.",
+      "text": "我宣布个事：我把攒了三年的钱拿出来了，十五万，算我那一份。",
+      "en": "Announcement: I'm putting in the savings from three years — 150,000. That's my share.",
       "tone": "twist",
       "pauseAfterMs": 700
     },
@@ -139,8 +132,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "你们怎么这样！有小雅说风凉话，还有苏苏当着面拆台……",
-      "en": "Why are you two like this! Xiaoyas making snide remarks, Susu tearing my plan apart to my face…",
+      "text": "你们怎么这样！一个说风凉话，一个当面拆台……",
+      "en": "How can you be like this! One of you mocks me, the other tears me down to my face...",
       "tone": "annoyed",
       "pauseAfterMs": 200,
       "targets": [
@@ -175,42 +168,29 @@
     },
     {
       "speaker": "susu",
-      "text": "小雅，说正事——老周约你，见了没？",
-      "en": "Xiaoya, real talk — Lao Zhou asked to meet you. Did you go?",
+      "text": "小雅，说正事——老周的婚礼，你真要去？",
+      "en": "Xiaoya, seriously — Lao Zhou's wedding, are you really going?",
       "tone": "curious",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoya",
-      "text": "见了。见之前我疼得睡不着，不是身上疼那种，是心口那种。",
-      "en": "I did. Before the meeting I couldn't sleep from the ache — not the body kind, the kind in your chest.",
+      "text": "去，下周六。说实话，喜帖到的那天晚上，我一宿没睡，心口堵得慌。",
+      "en": "Yes, next Saturday. Honestly, the night the invite came, I didn't sleep at all — my chest felt tight.",
       "tone": "confiding",
       "pauseAfterMs": 600
     },
     {
       "speaker": "xiaoya",
-      "text": "结果他约我，是想让我在公司人事调整里替他甩锅。医药行业那次事故，他想算我头上。",
-      "en": "Turns out he wanted me to take the blame in the company restructuring — for that incident in pharma, he wanted it pinned on me.",
+      "text": "后来想通了：我去不是为了他，是为了跟那几年好好告个别。",
+      "en": "Then I figured it out: I'm not going for him, but to properly say goodbye to those years.",
       "tone": "deadpan",
-      "pauseAfterMs": 500,
-      "targets": [
-        "expr:shuai-guo"
-      ]
-    },
-    {
-      "speaker": "susu",
-      "text": "合着这顿\"叙旧\"就是个局？",
-      "en": "So this whole \"catching up\" was a setup?",
-      "tone": "surprised",
-      "pauseAfterMs": 300,
-      "targets": [
-        "expr:he-zhe"
-      ]
+      "pauseAfterMs": 500
     },
     {
       "speaker": "xiaoya",
-      "text": "当场拒了，连桥都替他搭好了他不上。这次，翻篇。",
-      "en": "I refused on the spot. I'd even built him a bridge and he wouldn't cross it. This time, I'm done — moving on.",
+      "text": "去完这一趟，就翻篇。",
+      "en": "After this trip, I'll turn the page.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -230,8 +210,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "三个月零六天。想开点这事，跟健身一样，得练。",
-      "en": "Three months and six days. Learning to let go is like working out — you have to train for it.",
+      "text": "两年。想开点这事，跟健身一样，得练。",
+      "en": "Two years. Letting go is like working out — it takes practice.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -240,22 +220,22 @@
     },
     {
       "speaker": "acheng",
-      "text": "那我也交个底：Coco前天视频了，真人，没修图。这次真的不一样。",
-      "en": "Then here's my confession too: Coco video-called me two days ago. Real person, no filters. This time really is different.",
+      "text": "那我也交个底：Coco前天约我见面了，她说求婚的事，等她想好了，亲口告诉我。",
+      "en": "Then I'll be honest too: Coco met me the day before yesterday — she said she'll tell me about the proposal herself once she's decided.",
       "tone": "excited",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoya",
-      "text": "证据呢？截图呢？",
-      "en": "Proof? Screenshots?",
+      "text": "嗯，这才像个大人说的话。",
+      "en": "Hm, now that sounds like an adult talking.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "susu",
-      "text": "行了行了，该我了……王先生那条线，我不是见好就收，是心里……算了，反正另有其人。",
-      "en": "Okay okay, my turn… I didn't walk away from Mr. Wang because things were going well — it's that in my heart… never mind, there's someone else, that's all.",
+      "text": "该我了……我拒绝王先生，不只是见好就收，是因为……我心里另有其人。",
+      "en": "My turn... I turned Mr Wang down not just to quit while ahead, but because... there's someone else in my heart.",
       "tone": "confiding",
       "pauseAfterMs": 600,
       "targets": [
@@ -285,22 +265,22 @@
     },
     {
       "speaker": "susu",
-      "text": "我妈！她怎么……",
-      "en": "That's my mom! How did she…",
+      "text": "我妈！她怎么来了？",
+      "en": "My mum! What's she doing here?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
     {
       "speaker": "acheng",
-      "text": "她说……\"听说你们要开火锅店？我入股。人才库里正好有个司长儿子——\"",
-      "en": "She said… \"I hear you're opening a hotpot shop? I want in. My talent bank happens to have a bureau chief's son—\"",
+      "text": "阿姨说……\"听说你们要开火锅店？算我一份，我入股！\"",
+      "en": "Auntie says... \"I hear you're opening a hotpot shop? Count me in — I'm investing!\"",
       "tone": "twist",
       "pauseAfterMs": 800
     },
     {
       "speaker": "xiaoya",
-      "text": "所以各位股东，最后一个问题：苏苏那份没填完的表格，咱们查，还是不查？",
-      "en": "So, fellow shareholders, one last question: Susu's unfinished spreadsheet — do we audit it or not?",
+      "text": "好，第四个股东到了。苏苏，你那张表，看来是填不完了。",
+      "en": "Well, our fourth shareholder has arrived. Susu, looks like that spreadsheet of yours will never be finished.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -392,8 +372,6 @@
     }
   ],
   "reviewTargets": [
-    "expr:he-zhe",
-    "expr:shuai-guo",
     "expr:shuo-de-qing-qiao"
   ],
   "mission": {
@@ -415,44 +393,41 @@
   "focus": {
     "words": [
       "农产品",
-      "原理",
-      "司长",
-      "医药"
+      "原理"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9481481481481482,
-    "challengeShare": 0.08687615526802218,
+    "knownCoverage": 0.9463220675944334,
+    "challengeShare": 0.0873015873015873,
     "coverageByLevel": {
-      "1": 0.6240740740740741,
-      "2": 0.7444444444444445,
-      "3": 0.8407407407407408,
-      "4": 0.8925925925925926,
-      "5": 0.9148148148148149,
-      "6": 0.9481481481481482,
-      "7": 0.9851851851851852
+      "1": 0.6361829025844931,
+      "2": 0.7713717693836978,
+      "3": 0.8449304174950298,
+      "4": 0.8906560636182903,
+      "5": 0.9145129224652088,
+      "6": 0.9463220675944334,
+      "7": 0.9840954274353877
     },
     "aboveLevel": [
-      "抠",
       "别提了",
       "唉",
-      "蹭",
+      "勉强",
       "攒",
       "率",
       "删",
       "业",
       "火锅",
       "够呛",
-      "当着",
+      "当面",
       "顺便",
       "盯",
       "饶",
-      "人事",
-      "截",
+      "告",
+      "求婚",
       "哎呀",
       "催"
     ],
-    "gradedAt": "2026-12-12T07:09:15.196Z"
+    "gradedAt": "2026-12-12T08:32:11.258Z"
   }
 }

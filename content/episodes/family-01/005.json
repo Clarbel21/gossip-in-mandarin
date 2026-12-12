@@ -7,7 +7,7 @@
   "title": "二舅的养老项目",
   "teaser": "二舅深夜在家族群里推销年化收益18%的养老项目，三姨已经把二十万定期取出来了，而宣传册上的联系人写的居然是小敏。",
   "teaserEn": "Second Uncle is pushing a retirement project promising 18% returns in the family group chat, San-yi has already pulled out 200k from her savings — and the contact on the brochure turns out to be Xiao-min.",
-  "previously": "三姨打听到新娘小敏是二舅公司的会计，婚事是二舅介绍的，姥姥却在群里说不同意。散会后志强私信佳佳借五万，三姨的消息快得吓人。",
+  "previously": "志强找佳佳借五万，还不让告诉他妈。佳佳还在犹豫，三姨就来问：志强是不是找你借钱了？",
   "cast": [
     {
       "id": "jiajia",
@@ -65,8 +65,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "你注意到没有，她上午刚把定期存款取了？我听你妈说，二十万，明天就转。",
-      "en": "Did you notice she pulled out her fixed deposit this morning? I heard from your mom — 200k, transferring tomorrow.",
+      "text": "你注意到没有，三姨今天问我，定期存款提前取出来，利息亏不亏。",
+      "en": "Did you notice? Third Aunt asked me today whether withdrawing a fixed deposit early loses interest.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -164,8 +164,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "三姨，志强那五万的事还没理清呢，家里这个节骨眼上，万一老人有个长短，二十万就更要攥在手里了。",
-      "en": "San-yi, the 50k from Zhiqiang isn't even sorted out yet. At a time like this, if anything happens to the elders, we really need to keep that 200k on hand.",
+      "text": "妈，志强那五万的事还没理清呢，这节骨眼上，二十万你得攥在自己手里。",
+      "en": "Mom, Zhiqiang's 50,000 thing isn't sorted yet — at a time like this, you need to keep your 200,000 in your own hands.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -328,22 +328,20 @@
   },
   "createdAt": "2026-12-12T07:13:47.144Z",
   "focus": {
-    "words": [
-      "长短"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9348268839103869,
-    "challengeShare": 0.09979633401221996,
+    "knownCoverage": 0.9329140461215933,
+    "challengeShare": 0.10062893081761007,
     "coverageByLevel": {
-      "1": 0.604887983706721,
-      "2": 0.725050916496945,
-      "3": 0.8126272912423625,
-      "4": 0.8839103869653768,
-      "5": 0.9083503054989817,
-      "6": 0.9348268839103869,
-      "7": 0.9755600814663951
+      "1": 0.5953878406708596,
+      "2": 0.7169811320754716,
+      "3": 0.8050314465408805,
+      "4": 0.8784067085953878,
+      "5": 0.9077568134171907,
+      "6": 0.9329140461215933,
+      "7": 0.9748427672955975
     },
     "aboveLevel": [
       "谱",
@@ -364,6 +362,6 @@
       "媳妇",
       "业绩"
     ],
-    "gradedAt": "2026-12-12T07:13:47.152Z"
+    "gradedAt": "2026-12-12T08:33:07.094Z"
   }
 }
