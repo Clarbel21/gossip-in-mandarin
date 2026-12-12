@@ -14,8 +14,12 @@ interface Props {
   drillWords: { id: string }[]
 }
 
-// Show colours (docs/design/README.md): office coral, dorm sky, flat-share green.
-const SHOW_COLOR: Record<string, 'coral' | 'sky' | 'green'> = { 'office-01': 'coral', 'uni-01': 'sky', 'flat-01': 'green' }
+// Show colours (docs/design/README.md). Neighbours in the alphabetical show row never share a colour.
+type ShowColor = 'coral' | 'sky' | 'green' | 'yellow' | 'orange' | 'grape'
+const SHOW_COLOR: Record<string, ShowColor> = {
+  'dating-01': 'grape', 'family-01': 'orange', 'fans-01': 'coral', 'flat-01': 'green',
+  'neighbors-01': 'yellow', 'office-01': 'coral', 'set-01': 'green', 'uni-01': 'sky',
+}
 // Horizontal offsets that make the episode list wind like a path.
 const ZIGZAG = [0, 46, 70, 46, 0, -46, -70, -46]
 

@@ -22,8 +22,11 @@ Feel: **game-like, cheerful, motivating** (think Duolingo energy), with drawn ch
 | `--sky` | `#4FB3F6` | secondary buttons, tips, 阿晴; text `#2B8ED4` |
 | `--sky-soft` | `#E6F5FE` | tip cards |
 | `--orange` | `#FF9F43` | streak flame |
+| `--grape` | `#9B7BEA` | show colour only (心动观察室); text `#6445C2` |
 
 Each main character owns a colour: **大雨 coral, 阿晴 sky, 小周 yellow** (other shows: pick one each from the same palette).
+
+Show colours (home path, `SHOW_COLOR` in `Feed.tsx`): 心动观察室 grape, 相亲相爱一家人 orange, 热搜预定 coral, 合租 green, 楼里楼外 yellow (ink text on yellow), 办公室 coral, 片场风云 green, 302宿舍 sky. Shows next to each other in the row never share a colour.
 
 ## Type
 - Latin + numbers: **Nunito** 800–900. Chinese: **Noto Sans SC** 700–900 (500 for long English glosses).

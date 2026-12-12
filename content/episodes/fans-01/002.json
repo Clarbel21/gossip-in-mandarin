@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-002",
+  "seriesId": "fans-01",
+  "episode": 2,
+  "level": 6,
+  "title": "热搜没了",
+  "teaser": "热搜被撤了。是公司压的，还是对家买的？甜甜连夜去超话控评，磊哥神神秘秘：杰姐今晚在开会。",
+  "teaserEn": "The trend has been pulled. Was it the studio suppressing it, or a rival's paid move? Tiantian spends the night policing the fan forum, and Leige hints darkly: Jie-jie is in a meeting tonight.",
+  "previously": "江屿和林晚晚凌晨两点同框上了热搜第一，小鱼说是剧宣，磊哥说他早就知道。半小时后，热搜突然被撤了。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "我从昨晚到现在一分钟都没睡！超话里吵翻了，我控评控到手指都抽筋了。",
+      "en": "I haven't slept a minute since last night! The fan forum is in uproar — I've been policing comments till my fingers cramped.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "控评？就是把好评顶上去，把骂的压下去？",
+      "en": "Policing comments? You mean pushing praise to the top and burying the criticism?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那叫保护！现在一堆路人跑进来骂，说我们哥哥人设崩了。",
+      "en": "That's called protecting! A bunch of randoms are flooding in to trash him, saying his image has collapsed.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "昨晚圈里风声紧得很，好几个营销号都接到电话，说这事别碰。",
+      "en": "The industry was on high alert last night — several gossip accounts got calls telling them not to touch this.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:feng-sheng-jin"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "谁打的电话？江屿的公司？",
+      "en": "Who called? Jiang Yu's agency?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "这个嘛……不好说。也有可能是对家。热搜一撤，大家第一反应就是\"心虚了\"，对家正好浑水摸鱼。",
+      "en": "Well... hard to say. Could be a rival. Once a trend is pulled, everyone's first thought is \"guilty conscience,\" and rivals can fish in troubled waters.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "对家？你是说……有人故意下套？",
+      "en": "A rival? You mean... someone's deliberately setting a trap?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xia-tao"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "有可能。你想啊，先放照片，再花钱撤热搜，让大家以为是江屿那边撤的。一招下来，两边都脏了。",
+      "en": "Possibly. Think about it: leak the photo, then pay to pull the trend so everyone assumes Jiang Yu's side did it. One move, and both sides look dirty.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你忽悠谁呢？你们这些号，前天还在发\"江屿林晚晚甜度超标\"，现在又说是对家搅浑水？",
+      "en": "Who are you kidding? Your accounts were posting \"Jiang Yu and Lin Wanwan off-the-charts sweet\" two days ago, and now you say rivals are muddying the waters?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-hun-shui",
+        "expr:ni-hu-you-shui-ne"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "那是两码事！前天是业务，今天是分析。",
+      "en": "That's different! Two days ago was business; today is analysis.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不管是谁，我们粉丝已经在整理证据了。有姐妹说，照片里那个人的手表，我们哥哥根本没有！",
+      "en": "Whoever it is, we fans are already gathering evidence. One girl says the watch on the guy in the photo — Jiang Yu doesn't even own one like it!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你们粉丝的眼睛比警察还尖。",
+      "en": "You fans have sharper eyes than the police.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那当然，我们可是专业的。上回有人造谣，说他早期在酒吧唱过歌，第二天就被我们拆穿了。",
+      "en": "Of course, we're pros. Last time someone spread a rumor that he sang in bars early in his career — we debunked it the next day.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-chuan"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "说到证据，我刚收到一条爆料：杰姐今晚在公司开会，开到现在还没结束。",
+      "en": "Speaking of evidence, I just got a scoop: Jie-jie has been in a meeting at the agency all night and it's still going.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "杰姐是谁？",
+      "en": "Who's Jie-jie?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "江屿的经纪人。她特别厉害，以前好几次大危机都是她摆平的。",
+      "en": "Jiang Yu's manager. She's amazing — she smoothed over several big crises before.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "开这么久，八成是在对口径。明天的声明怎么写，谁先发，谁后发，都得算好。",
+      "en": "A meeting this long — they're probably getting their stories straight. How tomorrow's statement is worded, who posts first, who posts second, all has to be worked out.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:dui-kou-jing"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "磊哥，你连人家开会都知道，你在他们公司装了监控啊？",
+      "en": "Leige, you even know when they're in meetings — did you install a camera in their office?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "我有线人，懂吗？不过这事你们千万别外传，走漏风声，我朋友饭碗就没了。",
+      "en": "I have a source, okay? But don't spread this — if word gets out, my friend loses their job.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-lou-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你一个发公众号的，让我们别外传？",
+      "en": "You, someone who runs a public account, are telling us not to spread things?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我不管什么线人。我就想知道，他们明天会不会睁眼说瞎话，说照片里的人不是江屿。",
+      "en": "I don't care about sources. I just want to know if tomorrow they'll lie with a straight face and say the guy in the photo isn't Jiang Yu.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zheng-yan-shuo-xia-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "甜甜，你刚才不是还说那人戴的手表不对，可能不是他吗？怎么又怕人家说不是了？",
+      "en": "Tiantian, weren't you just saying the watch was wrong and it might not be him? Why are you now afraid they'll say it isn't?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……我也不知道。我希望不是他，可如果公司硬说不是，我又觉得是在骗我们。",
+      "en": "...I don't know either. I hope it's not him, but if the agency insists it isn't, I'll feel they're lying to us.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "这就是粉丝的心态，又想听真话，又怕听真话。",
+      "en": "That's the fan mindset — you want the truth, and you're scared of the truth.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "等等，工作室发微博了！",
+      "en": "Wait, the studio just posted on Weibo!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "快念快念！",
+      "en": "Read it, read it!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "\"近日网传照片中，两人只是邻居。请勿造谣。\"……邻居？",
+      "en": "\"In the photos circulating recently, the two are merely neighbours. Please do not spread rumours.\" ...Neighbours?",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jiao-hun-shui",
+      "term": "搅浑水",
+      "pinyin": "jiǎo hún shuǐ",
+      "meaningEn": "to deliberately muddy the waters",
+      "register": "spoken",
+      "example": "本来很清楚的事，让他一搅浑水就更乱了。",
+      "exampleEn": "It was clear until he came along and muddied the waters.",
+      "meaningZh": "把事情搅乱",
+      "usageNote": "Casual and accusatory about someone who creates confusion.",
+      "level": 7
+    },
+    {
+      "id": "expr:xia-tao",
+      "term": "下套",
+      "pinyin": "xià tào",
+      "meaningEn": "to set a trap for someone",
+      "register": "slang",
+      "example": "他问那些问题就是下套，别顺着答。",
+      "exampleEn": "Those questions are a trap — don't just answer along.",
+      "meaningZh": "设圈套",
+      "usageNote": "Casual and accusatory; strongly negative about the trap-setter.",
+      "level": 7
+    },
+    {
+      "id": "expr:dui-kou-jing",
+      "term": "对口径",
+      "pinyin": "duì kǒu jìng",
+      "meaningEn": "to align what everyone will say",
+      "register": "spoken",
+      "example": "我们先对好口径，别在会上说岔了。",
+      "exampleEn": "Let's align our story first so nobody contradicts it in the meeting.",
+      "meaningZh": "对好说法",
+      "usageNote": "Casual, strategic; used when stories must match.",
+      "level": 7
+    },
+    {
+      "id": "expr:feng-sheng-jin",
+      "term": "风声紧",
+      "pinyin": "fēng shēng jǐn",
+      "meaningEn": "things are getting hot; a crackdown is on",
+      "register": "spoken",
+      "example": "最近风声紧，这事先别在群里说。",
+      "exampleEn": "Things are tense right now, don't mention this in the group chat for now.",
+      "meaningZh": "形势变严，检查变多",
+      "usageNote": "Short, colloquial. Common when talking about rules or audits.",
+      "level": 6
+    },
+    {
+      "id": "expr:zheng-yan-shuo-xia-hua",
+      "term": "睁眼说瞎话",
+      "pinyin": "zhēng yǎn shuō xiā huà",
+      "meaningEn": "to tell an obvious lie with a straight face",
+      "register": "spoken",
+      "example": "东西就在桌上，他还睁眼说瞎话。",
+      "exampleEn": "The thing is right on the table and he still says he hasn't seen it.",
+      "meaningZh": "明明是假的还说",
+      "usageNote": "Blunt and accusatory, but very colloquial.",
+      "level": 7
+    },
+    {
+      "id": "expr:ni-hu-you-shui-ne",
+      "term": "你忽悠谁呢",
+      "pinyin": "nǐ hū you shuí ne",
+      "meaningEn": "who do you think you're kidding?",
+      "register": "slang",
+      "example": "你忽悠谁呢？这数字我查过。",
+      "exampleEn": "Who do you think you're kidding? I checked the numbers.",
+      "meaningZh": "你在骗谁",
+      "usageNote": "Confrontational slang; rude if aimed at the listener, casual about a third party.",
+      "level": 7
+    },
+    {
+      "id": "expr:zou-lou-feng-sheng",
+      "term": "走漏风声",
+      "pinyin": "zǒu lòu fēng shēng",
+      "meaningEn": "to leak news",
+      "register": "spoken",
+      "example": "本来是秘密，不知道谁走漏了风声，全办公室都知道了。",
+      "exampleEn": "It was meant to be a secret, but someone leaked it and now the whole office knows.",
+      "meaningZh": "消息不小心传出去",
+      "usageNote": "Used for secrets. Similar to 透风 but accidental.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bao-liao",
+    "expr:chai-chuan"
+  ],
+  "mission": {
+    "question": "热搜被撤，大家开始猜是谁干的。你觉得网上这种\"撤热搜\"\"发声明\"，是让真相更清楚，还是更模糊？为什么？",
+    "questionEn": "When a trend gets pulled, everyone starts guessing who did it. Do you think pulled trends and official statements make the truth clearer or murkier? Why?",
+    "mustUse": [
+      "expr:dui-kou-jing",
+      "expr:feng-sheng-jin"
+    ],
+    "starter": "我觉得这种声明往往……",
+    "partnerRole": "leige"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:23:20.216Z",
+  "focus": {
+    "words": [
+      "早期"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9261744966442953,
+    "challengeShare": 0.09843400447427293,
+    "coverageByLevel": {
+      "1": 0.6129753914988815,
+      "2": 0.7516778523489933,
+      "3": 0.8411633109619687,
+      "4": 0.8702460850111857,
+      "5": 0.9060402684563759,
+      "6": 0.9261744966442953,
+      "7": 0.9731543624161074
+    },
+    "aboveLevel": [
+      "筋",
+      "好评",
+      "路人",
+      "设",
+      "销",
+      "好说",
+      "撤",
+      "虚",
+      "超标",
+      "码",
+      "粉丝",
+      "经",
+      "摆平",
+      "监控",
+      "饭碗",
+      "不知",
+      "勿"
+    ],
+    "gradedAt": "2026-12-12T06:23:20.228Z"
+  }
+}

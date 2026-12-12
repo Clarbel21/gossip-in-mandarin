@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-003",
+  "seriesId": "family-01",
+  "episode": 3,
+  "level": 6,
+  "title": "姥姥不同意",
+  "teaser": "姥姥一句\"我不同意\"，全家炸了锅。浩浩被派去姥姥家打探，结果原因谁都没想到。",
+  "teaserEn": "Grandma's \"I don't approve\" sets the whole family off. Haohao is sent to her place to investigate — and the reason is one nobody saw coming.",
+  "previously": "三姨去大舅妈家套话，得知新娘小敏是二舅公司的会计，婚事是二舅介绍的。这时姥姥在群里发语音：这个婚，我不同意。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，你到姥姥家了没？群里从昨晚到现在，消息已经九十九加了。",
+      "en": "Haohao, are you at Grandma's yet? The group's been at 99+ messages since last night.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "刚到，在楼道里呢。我妈给我的任务是\"送药，顺便套话\"，跟特务接头似的。",
+      "en": "Just got here, I'm in the stairwell. My mom's mission for me: \"deliver medicine, and fish for info on the side.\" Like a spy meeting a contact.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tao-hua"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你倒好，复习不用复习了，直接改行当侦探了。",
+      "en": "Look at you — no more studying, you've switched careers to detective.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-dao-hao"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "你以为我想啊？昨晚大舅妈哭着给我妈打电话，说姥姥要是不点头，这婚就没法结了。",
+      "en": "You think I want to? Last night Aunt-in-law called my mom in tears, saying if Grandma won't agree, the wedding can't happen.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我昨晚也一宿没睡好。姥姥平时什么都好说，这次突然发话，肯定是知道了什么。",
+      "en": "I barely slept either. Grandma's usually easygoing about everything — speaking up out of nowhere means she must know something.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "我也这么想。会不会是知道了二舅那个投资的事？",
+      "en": "That's what I think too. Could she have found out about Second Uncle's investment thing?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "别瞎猜了，你进去吧，记得开着视频，别让姥姥发现。",
+      "en": "Stop guessing and go in. Keep the video on, and don't let Grandma notice.",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，这是我亲姥姥，不是犯罪嫌疑人。",
+      "en": "Sis, this is my own grandma, not a criminal suspect.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "……好了，我出来了。姐，你绝对想不到。",
+      "en": "...Okay, I'm out. Sis, you'll never guess.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "快说！是不是新娘有什么问题？",
+      "en": "Tell me! Is something wrong with the bride?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "新娘一点问题都没有。姥姥说，婚礼那天，是她八十大寿。",
+      "en": "Nothing's wrong with the bride at all. Grandma said the wedding day is her 80th birthday.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "jiajia",
+      "text": "啊？就因为这个？",
+      "en": "What? Just because of that?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "就因为这个。姥姥原话是：\"我八十岁就过这一回，他倒好，把我的日子占了。\"",
+      "en": "Just that. Grandma's exact words: \"I only turn eighty once, and he goes and takes my day.\"",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我说呢！大舅妈那么爱面子，哪能真跟姥姥对着干。闹了半天，是撞日子了。",
+      "en": "That explains it! Aunt-in-law cares so much about face, she'd never really go against Grandma. All this fuss, and it's a date clash.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，王浩跟我说了。我就说嘛，咱们家老太太，心里有数着呢。",
+      "en": "Jiajia, Wang Hao told me. Didn't I say so? Our old lady knows exactly what she's doing.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，昨晚您可不是这么说的。您说\"这里头肯定有大事\"。",
+      "en": "Third Aunt, that's not what you said last night. You said \"something big must be going on.\"",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我那是担心！不过说实话，也算虚惊一场。得亏没在群里乱说，不然大舅妈得记我一辈子。",
+      "en": "I was worried! But honestly, it was a false alarm. Good thing I didn't say anything rash in the group, or Aunt-in-law would hold it against me forever.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xu-jing-yi-chang",
+        "expr:dei-kui"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，您昨晚在群里发了三条六十秒的语音。",
+      "en": "Mom, you sent three sixty-second voice messages to the group last night.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "……我撤回了！撤回了就不算。",
+      "en": "...I recalled them! Recalled doesn't count.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "那姥姥是不是有点小题大做了？改个寿宴的日子，也不是什么大事吧。",
+      "en": "So is Grandma overreacting a bit? Moving the birthday banquet isn't a big deal, is it?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:xiao-ti-da-zuo"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "那还用说？当然不是小题大做！八十大寿，饭店半年前就订好了，亲戚都通知了。",
+      "en": "Need you ask? Of course she's not overreacting! For an 80th, the restaurant was booked six months ago and all the relatives were told.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-ti-da-zuo",
+        "expr:na-hai-yong-shuo"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姥姥嘴上说不在乎，其实心里挺难受的。她说\"你们年轻人的事要紧\"，可说完就去阳台待了半天。",
+      "en": "Grandma says she doesn't mind, but she's actually pretty upset. She said \"you young people's business matters more,\" then stood out on the balcony for ages.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "唉，姥姥肯定往心里去了。可我不明白，志强哥为什么非要选那天？早一周晚一周不行吗？",
+      "en": "Sigh, Grandma definitely took it to heart. But I don't get it — why does Zhiqiang have to pick that day? Couldn't he go a week earlier or later?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:wang-xin-li-qu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "对啊，我问姥姥，她说志强讲\"那天日子好，改不了\"。可他以前从来不信这些。",
+      "en": "Right? I asked Grandma, and she said Zhiqiang claimed \"it's an auspicious day, can't be changed.\" But he never believed in that stuff.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这事儿……没那么简单。我再去找你大舅妈问问。",
+      "en": "This... isn't that simple. I'll go ask your aunt-in-law again.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "等一下，我手机响了……是志强哥，私信我。",
+      "en": "Wait, my phone just buzzed... It's Zhiqiang, messaging me privately.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "他说什么？",
+      "en": "What did he say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他说：\"姐，能借我五万吗？别告诉我妈。\"",
+      "en": "He says: \"Sis, can you lend me fifty thousand? Don't tell my mom.\"",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xu-jing-yi-chang",
+      "term": "虚惊一场",
+      "pinyin": "xū jīng yī chǎng",
+      "meaningEn": "a false alarm; a scare that turned out fine",
+      "register": "spoken",
+      "example": "检查结果是虚惊一场，大家都松了口气。",
+      "exampleEn": "The result was a false alarm — everyone breathed a sigh of relief.",
+      "meaningZh": "虚惊一场，结果没事",
+      "usageNote": "Used after a worrying moment ends harmlessly. Very common in speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-ti-da-zuo",
+      "term": "小题大做",
+      "pinyin": "xiǎo tí dà zuò",
+      "meaningEn": "making a big deal out of nothing",
+      "register": "spoken",
+      "example": "不就是迟到五分钟吗，至于这么小题大做？",
+      "exampleEn": "It's only five minutes late, is this much fuss necessary?",
+      "meaningZh": "把小事搞得很严重",
+      "usageNote": "Very common idiom in casual talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:wo-shuo-ne",
+      "term": "我说呢",
+      "pinyin": "wǒ shuō ne",
+      "meaningEn": "that explains it; I was wondering",
+      "register": "spoken",
+      "example": "我说呢，今天怎么这么安静，原来大家都出去吃饭了。",
+      "exampleEn": "That explains it — it is so quiet because everyone went out for lunch.",
+      "meaningZh": "刚明白原因，表示恍然大悟",
+      "usageNote": "Said after finding the reason. Very casual; often opens a reply.",
+      "level": 6
+    },
+    {
+      "id": "expr:wang-xin-li-qu",
+      "term": "往心里去",
+      "pinyin": "wǎng xīnli qù",
+      "meaningEn": "to take it to heart",
+      "register": "spoken",
+      "example": "他就是嘴上说说，你别往心里去。",
+      "exampleEn": "He's just talking, don't take it to heart.",
+      "meaningZh": "当真，难过",
+      "usageNote": "Mostly 别往心里去.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-dao-hao",
+      "term": "你倒好",
+      "pinyin": "nǐ dào hǎo",
+      "meaningEn": "that's easy for you; look at you",
+      "register": "spoken",
+      "example": "你倒好，出去玩了一个星期。",
+      "exampleEn": "Nice for you — you got a week off to travel.",
+      "meaningZh": "你倒是",
+      "usageNote": "Mildly sarcastic contrast between your situation and theirs. Casual.",
+      "level": 6
+    },
+    {
+      "id": "expr:dei-kui",
+      "term": "得亏",
+      "pinyin": "děi kuī",
+      "meaningEn": "luckily; thanks to",
+      "register": "spoken",
+      "example": "得亏你提醒我，不然我今天真就迟到了。",
+      "exampleEn": "Luckily you reminded me, or I would really have been late.",
+      "meaningZh": "表示幸好有某个条件",
+      "usageNote": "Spoken counterpart of 幸亏. Often followed by a clause with 不然.",
+      "level": 6
+    },
+    {
+      "id": "expr:na-hai-yong-shuo",
+      "term": "那还用说",
+      "pinyin": "nà hái yòng shuō",
+      "meaningEn": "of course; needless to say",
+      "register": "spoken",
+      "example": "他要是知道了，那还用说，肯定第一个报名。",
+      "exampleEn": "If he finds out? Of course — he will be the first to sign up.",
+      "meaningZh": "表示理所当然",
+      "usageNote": "Rhetorical. Confident, a bit emphatic.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tao-hua",
+    "expr:xin-li-you-shu"
+  ],
+  "mission": {
+    "question": "姥姥反对，只是因为婚礼和她的寿宴撞了日子。你觉得是姥姥小题大做，还是志强考虑不周？换你会怎么办？",
+    "questionEn": "Grandma objected only because the wedding clashes with her birthday banquet. Is Grandma overreacting, or was Zhiqiang inconsiderate? What would you do?",
+    "mustUse": [
+      "expr:xu-jing-yi-chang",
+      "expr:xiao-ti-da-zuo"
+    ],
+    "starter": "我觉得这事儿说到底……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:19:54.496Z",
+  "grading": {
+    "knownCoverage": 0.9356321839080459,
+    "challengeShare": 0.0871559633027523,
+    "coverageByLevel": {
+      "1": 0.6666666666666666,
+      "2": 0.8137931034482758,
+      "3": 0.8528735632183908,
+      "4": 0.8896551724137931,
+      "5": 0.9218390804597701,
+      "6": 0.9356321839080459,
+      "7": 0.9655172413793104
+    },
+    "aboveLevel": [
+      "顺便",
+      "侦探",
+      "好说",
+      "瞎",
+      "嫌疑",
+      "爱面子",
+      "可不是",
+      "撤",
+      "不算",
+      "亲戚",
+      "要紧",
+      "唉"
+    ],
+    "gradedAt": "2026-12-12T06:19:54.507Z"
+  }
+}

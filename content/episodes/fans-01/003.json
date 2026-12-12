@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-003",
+  "seriesId": "fans-01",
+  "episode": 3,
+  "level": 6,
+  "title": "只是邻居",
+  "teaser": "一句\"只是邻居\"越描越黑。磊哥拿到了原图：照片里的男人，根本不是江屿。",
+  "teaserEn": "\"Just neighbours\" only makes things worse. Then Leige gets the original photo: the man in it isn't Jiang Yu at all.",
+  "previously": "热搜被撤，磊哥说杰姐连夜开会对口径。第二天，江屿工作室发声明：两人只是邻居。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoyu",
+      "text": "\"只是邻居\"，我笑了一晚上。这四个字，是我今年见过最好笑的公关文案。",
+      "en": "\"Just neighbours\" — I laughed all night. Those words are the funniest PR copy I've seen all year.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "有什么好笑的？人家本来就是邻居！林晚晚上个月刚买的房，磊哥不是说了吗？",
+      "en": "What's funny? They really are neighbours! Lin Wanwan bought her place last month — didn't Leige say so?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "邻居凌晨两点一起出门，去倒垃圾吗？",
+      "en": "Neighbours heading out together at 2 a.m. — to take out the trash?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "你们先别吵，我这儿有个大的。我朋友拿到了那张照片的原图，没压缩过的，高清的。",
+      "en": "Hold on, stop arguing — I've got something big. My friend got the original photo, uncompressed, high-res.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "快发群里！",
+      "en": "Send it to the group!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "不能发，只能说。原图一放大，那个男的耳朵后面有一颗痣，江屿没有。",
+      "en": "Can't send it, only describe it. Zoom in on the original and the guy has a mole behind his ear. Jiang Yu doesn't.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我就说吧！我就说那不是他！我拍了他三年，他耳朵后面干干净净的！",
+      "en": "I told you! I said it wasn't him! I've photographed him for three years — nothing behind his ears!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "那这个人是谁？",
+      "en": "Then who is this guy?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "说来话长。据说是江屿的私人助理，叫小徐，身高身材跟他差不多，平时还帮他挡镜头。",
+      "en": "Long story. Supposedly it's Jiang Yu's personal assistant, Xiao Xu — same height and build, and he usually blocks cameras for him.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-lai-hua-chang"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "小徐？我见过他！每次机场都是他推行李。",
+      "en": "Xiao Xu? I've seen him! He's always the one pushing the luggage at the airport.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "这下好了，问题更大了。既然不是江屿，工作室为什么不直接说\"照片里不是他\"？偏偏要说\"只是邻居\"？",
+      "en": "Well, great — now the problem's bigger. If it's not Jiang Yu, why didn't the studio just say \"that's not him\"? Why \"just neighbours\"?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zhe-xia-hao-le"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "因为助理和林晚晚，才是真的在谈恋爱。",
+      "en": "Because the assistant and Lin Wanwan are the ones actually dating.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "啊？！",
+      "en": "What?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "果不其然。说\"不是江屿\"，大家就会问\"那是谁\"。说\"邻居\"，就把所有人都挡在门外了。杰姐开一晚上会对口径，就对出这四个字。",
+      "en": "Just as I thought. Say \"not Jiang Yu,\" and everyone asks \"then who?\" Say \"neighbours,\" and you shut everyone out. Jie-jie spent all night aligning stories and came up with just that.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:guo-bu-qi-ran",
+        "expr:dui-kou-jing"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "对。一个顶流女演员和助理谈恋爱，传出去对林晚晚影响更大。工作室宁可让江屿背锅，也要护着这件事。你们千万别外传，走漏风声我朋友就完了。",
+      "en": "Right. A top actress dating an assistant — if that got out, it'd hurt Lin Wanwan more. The studio would rather let Jiang Yu take the blame than expose it. Don't spread this — if it leaks, my friend is done for.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zou-lou-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "凭什么让我们哥哥背锅？他昨天被骂了一整天！",
+      "en": "Why should our Jiang Yu take the blame? He got trashed all day yesterday!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你昨天不是还说\"江屿和谁谈恋爱都是他的自由\"吗？",
+      "en": "Didn't you say yesterday \"who Jiang Yu dates is his own business\"?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我说的是\"如果\"！谁让你们揪着不放的？",
+      "en": "I said \"if\"! Who told you to latch onto it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "那甜甜昨晚在语音房哭得稀里哗啦的，是谁啊？",
+      "en": "Then who was crying her eyes out in the voice room last night?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你可拉倒吧！我那是熬夜熬的……好吧好吧，我当真了，行了吧？",
+      "en": "Oh, give me a break! That was from staying up... okay, fine, I took it seriously. Happy now?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-ke-la-dao-ba",
+        "expr:wo-dang-zhen-le"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "不过磊哥，你上次还说江屿和林晚晚吃宵夜，\"剧组都看在眼里\"，现在又说是助理，亏你说得出口。",
+      "en": "But Leige, last time you said Jiang Yu and Lin Wanwan had late-night snacks and \"the whole crew noticed,\" and now you say it's the assistant? The nerve.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:kui-ni-shuo-de-chu-kou"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "那时候我也是听别人说的嘛……这行就是这样，今天的爆料，明天就打脸。往事不提也罢。",
+      "en": "I heard it from someone else back then... That's this business — today's scoop is tomorrow's faceplant. Let's not dwell on the past.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-ti-ye-ba"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "\"往事\"？那是前天的事。",
+      "en": "\"The past\"? That was two days ago.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "算了，只要不是我们哥哥就好。可是……原图是怎么流出去的？",
+      "en": "Forget it, as long as it's not him. But... how did the original get out?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我也纳闷。照片最早是一个小号发的，粉丝还不到一百个。说明拍照的人，一开始根本没想火。",
+      "en": "That puzzles me too. It was first posted by a tiny alt account with under a hundred followers. Means whoever took it never meant for it to blow up.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "甜甜，你怎么不说话了？",
+      "en": "Tiantian, why've you gone quiet?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……其实，那张照片，是我拍的。",
+      "en": "...Actually, I took that photo.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:guo-bu-qi-ran",
+      "term": "果不其然",
+      "pinyin": "guǒ bù qí rán",
+      "meaningEn": "sure enough",
+      "register": "spoken",
+      "example": "我就说他会迟到，果不其然。",
+      "exampleEn": "I said he'd be late, and sure enough.",
+      "meaningZh": "果然如此",
+      "usageNote": "For predictions that came true.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-xia-hao-le",
+      "term": "这下好了",
+      "pinyin": "zhè xià hǎo le",
+      "meaningEn": "great, now look what happened",
+      "register": "spoken",
+      "example": "这下好了，全公司都知道了。",
+      "exampleEn": "Great, now the whole company knows.",
+      "meaningZh": "这回麻烦了（反话）",
+      "usageNote": "Usually sarcastic after something goes wrong.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-ke-la-dao-ba",
+      "term": "你可拉倒吧",
+      "pinyin": "nǐ kě lā dǎo ba",
+      "meaningEn": "oh, pull the other one",
+      "register": "slang",
+      "example": "你可拉倒吧，他哪有那么大方。",
+      "exampleEn": "Oh, pull the other one — he's not that generous.",
+      "meaningZh": "别胡说了",
+      "usageNote": "Blunt, dismissive pushback. Rude to a superior; fine venting with friends.",
+      "level": 7
+    },
+    {
+      "id": "expr:kui-ni-shuo-de-chu-kou",
+      "term": "亏你说得出口",
+      "pinyin": "kuī nǐ shuō de chū kǒu",
+      "meaningEn": "how you can say that is beyond me",
+      "register": "spoken",
+      "example": "亏你说得出口，那钱是你借的。",
+      "exampleEn": "How can you say that? You're the one who borrowed the money.",
+      "meaningZh": "亏你说得出来",
+      "usageNote": "Sharp, scolding reaction to a shameless remark. Casual but rude.",
+      "level": 7
+    },
+    {
+      "id": "expr:wo-dang-zhen-le",
+      "term": "我当真了",
+      "pinyin": "wǒ dàng zhēn le",
+      "meaningEn": "I took it seriously",
+      "register": "spoken",
+      "example": "我当真了，结果你只是随口一说？",
+      "exampleEn": "I took it seriously — and you were just saying it casually?",
+      "meaningZh": "把别人的话当成真的",
+      "usageNote": "Can sound hurt or playful.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-lai-hua-chang",
+      "term": "说来话长",
+      "pinyin": "shuō lái huà cháng",
+      "meaningEn": "it's a long story",
+      "register": "spoken",
+      "example": "你们怎么分手了？——唉，说来话长。",
+      "exampleEn": "Why did you break up? Sigh, it's a long story.",
+      "meaningZh": "要说清楚很麻烦",
+      "usageNote": "Classic opener before a juicy story, or to avoid one.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-ti-ye-ba",
+      "term": "不提也罢",
+      "pinyin": "bù tí yě bà",
+      "meaningEn": "better left unsaid",
+      "register": "spoken",
+      "example": "那段感情，不提也罢。",
+      "exampleEn": "That relationship is better left unmentioned.",
+      "meaningZh": "不说也好",
+      "usageNote": "Shuts down a painful topic.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:dui-kou-jing",
+    "expr:zou-lou-feng-sheng"
+  ],
+  "mission": {
+    "question": "工作室明明可以直接说\"照片里不是江屿\"，却只说\"邻居\"。你觉得他们为什么这么做？如果你是公关，你会怎么写这份声明？",
+    "questionEn": "The studio could have just said \"that's not Jiang Yu,\" but only said \"neighbours.\" Why do you think they did that? If you were in PR, how would you write the statement?",
+    "mustUse": [
+      "expr:guo-bu-qi-ran",
+      "expr:wo-dang-zhen-le"
+    ],
+    "starter": "如果我是公关，我会……",
+    "partnerRole": "tiantian"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:23:34.501Z",
+  "grading": {
+    "knownCoverage": 0.9395973154362416,
+    "challengeShare": 0.09619686800894854,
+    "coverageByLevel": {
+      "1": 0.6465324384787472,
+      "2": 0.756152125279642,
+      "3": 0.8322147651006712,
+      "4": 0.8568232662192393,
+      "5": 0.912751677852349,
+      "6": 0.9395973154362416,
+      "7": 0.9753914988814317
+    },
+    "aboveLevel": [
+      "公关",
+      "文",
+      "好笑",
+      "凌晨",
+      "压缩",
+      "偏偏",
+      "宁可",
+      "揪",
+      "稀",
+      "熬夜",
+      "熬",
+      "剧组",
+      "往事",
+      "闷",
+      "粉丝"
+    ],
+    "gradedAt": "2026-12-12T06:23:34.508Z"
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-003",
+  "seriesId": "dating-01",
+  "episode": 3,
+  "level": 6,
+  "title": "Coco来了",
+  "teaser": "网恋三个月，Coco终于要来火锅店见面了。小雅准备好了一肚子问题，可Coco一见到她，就愣住了。",
+  "teaserEn": "After three months online, Coco is finally coming to the hotpot place. Xiaoya has a list of questions ready — but the moment Coco sees her, she freezes.",
+  "previously": "苏苏发现王先生的\"海归\"是假的，决定礼貌拒绝。阿诚的网恋对象Coco三次推掉视频，最后答应下周五来火锅店见面。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "几点了？七点零五了……她说七点到的。我心里忐忑得要命，她不会放鸽子吧？",
+      "en": "What time is it? Five past seven... She said seven. I'm so jittery — she won't stand me up, will she?",
+      "tone": "hook",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fang-ge-zi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "才晚了五分钟，你已经问了八遍了。晚高峰的地铁挤得跟沙丁鱼罐头似的，晚点很正常。",
+      "en": "She's only five minutes late and you've asked eight times. Rush-hour metro is packed like a sardine tin — being late is normal.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我准备了十个问题，专门摸摸她的底细。第一个：为什么三个月不肯视频。",
+      "en": "I've prepared ten questions to check her background. Number one: why she refused to video-call for three months.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "小雅，求你了，今天别审人。她要是被你吓跑了，我这辈子都找不到对象了。",
+      "en": "Xiaoya, please, no interrogation today. If you scare her off, I'll never find anyone in my life.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "行，那我只问五个。",
+      "en": "Fine, I'll only ask five.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "诶，门口那个穿白外套的，是不是她？一直在往我们这边看。",
+      "en": "Hey, that girl at the door in the white coat — is that her? She keeps looking over here.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "是她！跟照片一模一样！……不对，比照片还好看，一点美颜都没开。",
+      "en": "It's her! Exactly like her photos! ...No, prettier than her photos — no beauty filter at all.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "好了好了，口水擦一擦，人家过来了。",
+      "en": "Okay, okay, wipe the drool, she's coming over.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "Coco，这边！这是苏苏，这是小雅，我最好的两个朋友。",
+      "en": "Coco, over here! This is Susu, and this is Xiaoya — my two best friends.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你好。我就问一句，你和阿诚聊了三个月，为什么一直不肯视频？",
+      "en": "Hi. Just one question — you and Acheng have chatted for three months, so why wouldn't you video-call?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "小雅！说好的不审人呢！你这也太敏感了！",
+      "en": "Xiaoya! We agreed no interrogating! You're way too touchy!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "Coco，你别介意，她是律师，见谁都提防着，职业病。",
+      "en": "Coco, don't mind her — she's a lawyer, wary of everyone — it's an occupational hazard.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "她比较腼腆，我替她说吧。其实是……她上个月刚戴了牙套，一说话就漏风，不好意思视频。",
+      "en": "She's a bit shy, let me say it for her. Actually... she got braces last month, and she lisps when she talks, so she was too shy to video.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "就因为这个？",
+      "en": "Just because of that?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "牙套……好吧，这个理由还差不多。我还以为是杀猪盘呢。",
+      "en": "Braces... okay, that reason's acceptable. I thought it was a romance scam.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:hai-cha-bu-duo"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你看你看，我早说了，她不是那种人！",
+      "en": "See, see? I told you she's not like that!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "说真的，我看你们俩挺处得来的，气场特别合。她说话的样子，跟你一样，笑起来眼睛都没了。",
+      "en": "Honestly, you two seem to get along really well — your vibes match. The way she talks is just like you — her eyes vanish when she laughs.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:chu-de-lai"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "嗯，第一印象，及格。网恋这东西，一半靠缘分，一半碰运气，你这次运气不错。",
+      "en": "Hmm, first impression: pass. Online dating is half fate, half luck, and you got lucky this time.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:peng-yun-qi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "小雅都说及格了！这可是最高评价！",
+      "en": "Xiaoya said pass! That's her highest rating!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "诶，Coco怎么一直在打量小雅？",
+      "en": "Hey, why does Coco keep staring at Xiaoya?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "她刚才问我……小雅以前是不是住在莲花山那边？老公是不是姓周？",
+      "en": "She just asked me... whether Xiaoya used to live near Lianhua Mountain, and whether her husband's surname was Zhou?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……她怎么知道？",
+      "en": "...How does she know that?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "她说她也拿不准，是看了我发的火锅照片，才觉得眼熟。你先听我说完——她说，她表哥叫周明。",
+      "en": "She says she's not sure either — she thought you looked familiar from my hotpot photos. Hear me out — she says her cousin is Zhou Ming.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:na-bu-zhun",
+        "expr:ni-xian-ting-wo-shuo-wan"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "周明？那不是……小雅的前夫老周吗？",
+      "en": "Zhou Ming? Isn't that... Xiaoya's ex-husband, Lao Zhou?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "不开玩笑，深圳一千多万人，这也太赶巧了，巧得有点蹊跷。",
+      "en": "Seriously, there are over ten million people in Shenzhen. That's too much of a coincidence — suspiciously so.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qiao",
+        "expr:bu-kai-wan-xiao"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "是赶巧，还是……人家早就知道你是谁，动机没那么单纯？",
+      "en": "Is it a coincidence, or... did she know who you were all along, with less innocent motives?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:gan-qiao"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "网恋是阿诚的事，我前夫是我的事，这是两码事。阿诚，你问她，到底想说什么。",
+      "en": "Online dating is Acheng's business, my ex is mine — two separate things. Acheng, ask her what she actually wants to say.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-ma-shi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "她说……她今天来，除了见我，还有一件事。",
+      "en": "She says... besides meeting me, she came for one more thing today.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "什么事？",
+      "en": "What?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "她表哥让她带句话：老周想见你。",
+      "en": "Her cousin asked her to pass on a message: Lao Zhou wants to see you.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:gan-qiao",
+      "term": "赶巧",
+      "pinyin": "gǎn qiǎo",
+      "meaningEn": "by chance; happen to",
+      "register": "spoken",
+      "example": "赶巧了，我正要给你打电话。",
+      "exampleEn": "What a coincidence — I was just about to call you.",
+      "meaningZh": "时间上正好赶上",
+      "usageNote": "Very colloquial openers.",
+      "level": 6
+    },
+    {
+      "id": "expr:na-bu-zhun",
+      "term": "拿不准",
+      "pinyin": "ná bù zhǔn",
+      "meaningEn": "not sure; cannot say for sure",
+      "register": "spoken",
+      "example": "他到底什么意思，我还真拿不准。",
+      "exampleEn": "I really cannot tell what he means.",
+      "meaningZh": "心里不确定",
+      "usageNote": "Everyday hedge. Also 拿不准主意.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-xian-ting-wo-shuo-wan",
+      "term": "你先听我说完",
+      "pinyin": "nǐ xiān tīng wǒ shuō wán",
+      "meaningEn": "let me finish first",
+      "register": "spoken",
+      "example": "你先听我说完再反驳，别急着下结论。",
+      "exampleEn": "Let me finish before you object — do not jump to conclusions.",
+      "meaningZh": "要求对方别打断",
+      "usageNote": "Useful in disagreements; firmer than 等一下.",
+      "level": 6
+    },
+    {
+      "id": "expr:hai-cha-bu-duo",
+      "term": "还差不多",
+      "pinyin": "hái chà bù duō",
+      "meaningEn": "that is more like it",
+      "register": "spoken",
+      "example": "这还差不多，刚才那个价钱太离谱了。",
+      "exampleEn": "That is more like it — the earlier price was ridiculous.",
+      "meaningZh": "表示这次比之前好或接近满意",
+      "usageNote": "Often compares with an earlier, worse option.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-kai-wan-xiao",
+      "term": "不开玩笑",
+      "pinyin": "bù kāi wán xiào",
+      "meaningEn": "I am not kidding",
+      "register": "spoken",
+      "example": "不开玩笑，这事是真发生了。",
+      "exampleEn": "I am not kidding — it really happened.",
+      "meaningZh": "强调说的是真的",
+      "usageNote": "Use when the listener might doubt you.",
+      "level": 6
+    },
+    {
+      "id": "expr:chu-de-lai",
+      "term": "处得来",
+      "pinyin": "chǔ de lái",
+      "meaningEn": "get along with someone",
+      "register": "spoken",
+      "example": "她跟谁都处得来，人缘特别好。",
+      "exampleEn": "She gets along with everyone — she is very popular.",
+      "meaningZh": "跟某人合得来",
+      "usageNote": "Positive, everyday.",
+      "level": 6
+    },
+    {
+      "id": "expr:peng-yun-qi",
+      "term": "碰运气",
+      "pinyin": "pèng yùn qi",
+      "meaningEn": "try one’s luck",
+      "register": "spoken",
+      "example": "简历投出去就是碰运气，别指望太多。",
+      "exampleEn": "Sending out the résumé is just trying our luck — do not expect much.",
+      "meaningZh": "怀着碰碰看的心态尝试",
+      "usageNote": "Low commitment, casual.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:fang-ge-zi",
+    "expr:liang-ma-shi"
+  ],
+  "mission": {
+    "question": "网上聊了很久的人，第一次见面前，你最想先弄清楚哪三件事？你觉得网恋靠谱吗？",
+    "questionEn": "Before meeting someone you've chatted with online for a long time, what three things would you most want to find out first? Do you think online dating is reliable?",
+    "mustUse": [
+      "expr:na-bu-zhun",
+      "expr:chu-de-lai"
+    ],
+    "starter": "网恋靠不靠谱，我觉得要看……",
+    "partnerRole": "acheng"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:26:23.247Z",
+  "grading": {
+    "knownCoverage": 0.9255079006772009,
+    "challengeShare": 0.08126410835214447,
+    "coverageByLevel": {
+      "1": 0.6613995485327314,
+      "2": 0.801354401805869,
+      "3": 0.8397291196388262,
+      "4": 0.8961625282167043,
+      "5": 0.9187358916478555,
+      "6": 0.9255079006772009,
+      "7": 0.9593679458239278
+    },
+    "aboveLevel": [
+      "要命",
+      "丁",
+      "罐头",
+      "不肯",
+      "审",
+      "口水",
+      "介意",
+      "提防",
+      "职业病",
+      "说真的",
+      "缘分",
+      "打量",
+      "火锅"
+    ],
+    "gradedAt": "2026-12-12T06:26:23.254Z"
+  }
+}

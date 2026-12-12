@@ -30,6 +30,46 @@ Expressions for everyone: **neutral-happy, annoyed, shocked, smug/laughing**.
 | ajie | 阿杰, 29 | front-end developer, undercut hair, thin silver glasses, black tee under a grey overshirt, deadpan look | sky |
 | zhoujie | 周姐, 37 | senior marketing manager, short elegant bob, pearl stud earrings, camel blazer, warm but knowing smile | yellow |
 
+## New shows (2026-12-12): portraits still to make
+Until Clarine makes portraits, these 15 use the SVG placeholder (`LOOKS` in `CharacterAvatar.tsx`). Same recipe as the first nine: realistic 短剧定妆照, head and shoulders, plain light beige-grey background, 1:1, then `web/src/assets/characters/<id>/neutral.webp` at 512 px.
+
+Prompt start for every one: *Realistic Chinese short-drama character portrait, head and shoulders, soft studio light, plain light beige-grey background, looking slightly to the side, natural skin, no text, no watermark,* then the look below.
+
+### 相亲相爱一家人 (family-01)
+| id | Name | Look |
+|---|---|---|
+| jiajia | 佳佳, 28 ♀ | UI designer in Hangzhou, long dark-brown hair worn low, small gold hoops, orange tee, sharp amused eyes |
+| haohao | 浩浩, 23 ♂ | fresh graduate studying for the civil-service exam, messy fringe, green hoodie, cheeky grin |
+| sanyi | 三姨, 52 ♀ | retired accountant, neat short permed bob, pearl studs, dark-red cardigan, warm but nosy smile |
+
+### 楼里楼外 (neighbors-01)
+| id | Name | Look |
+|---|---|---|
+| laochen | 老陈, 46 ♂ | parcel-station owner, short neat hair going grey, olive work shirt, kind tired face |
+| liuayi | 刘阿姨, 63 ♀ | retired primary-school teacher, short grey bob, thin reading glasses, mauve cardigan, upright posture |
+| xiaotang | 小唐, 27 ♀ | freelance illustrator, black bob with bangs, round glasses, mustard hoodie, shy curious look |
+
+### 热搜预定 (fans-01)
+| id | Name | Look |
+|---|---|---|
+| tiantian | 甜甜, 20 ♀ | university student and fan photographer, high ponytail, pink hoodie, camera strap on shoulder, bright eyes |
+| leige | 磊哥, 27 ♂ | entertainment blogger, undercut, black-framed glasses, black shirt, knowing half-smile |
+| xiaoyu | 小鱼, 25 ♀ | ad-agency planner, long wavy black hair, sky-blue blazer, calm skeptical look |
+
+### 心动观察室 (dating-01)
+| id | Name | Look |
+|---|---|---|
+| susu | 苏苏, 29 ♀ | bank wealth manager, soft brown waves, pearl earrings, cream blazer, polished but tired of blind dates |
+| acheng | 阿诚, 31 ♂ | fitness coach, short spiky hair, athletic build, red tee, big sincere smile |
+| xiaoya | 小雅, 32 ♀ | lawyer, sleek short bob, gold hoops, black blazer, cool level gaze |
+
+### 片场风云 (set-01)
+| id | Name | Look |
+|---|---|---|
+| xiaoqi | 小七, 24 ♀ | script supervisor, long straight black hair, thin glasses, lavender shirt, notebook in hand |
+| dafei | 大飞, 33 ♂ | makeup artist, styled hair with a pink tint, small hoop earring, pink blazer, dramatic expression |
+| laozhao | 老赵, 50 ♂ | lighting veteran, short greying hair, dark tee, weathered calm face |
+
 ## Off-screen characters
 No portraits. They are only talked about.
 

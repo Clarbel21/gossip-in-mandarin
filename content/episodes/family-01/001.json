@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-001",
+  "seriesId": "family-01",
+  "episode": 1,
+  "level": 6,
+  "title": "群里突然发了请帖",
+  "teaser": "家族群里一向只有早安表情包，表哥志强却突然甩出一张请帖：下个月结婚，新娘只有一个背影。",
+  "teaserEn": "The family group chat is normally just good-morning stickers — until cousin Zhiqiang drops a wedding invite: married next month, and the bride is only shown from behind.",
+  "previously": "",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，你看群了没？志强哥发请帖了！下个月结婚！",
+      "en": "Haohao, did you see the group chat? Zhiqiang sent a wedding invite! He's getting married next month!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？我妈在隔壁，我小声点……下个月？他上个月还跟我说不想结婚呢。",
+      "en": "For real? My mom's next door, let me keep it down... Next month? Last month he told me he didn't want to get married.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有，请帖上新娘只有一个背影，名字都没写全，就一个\"敏\"字。",
+      "en": "Did you notice? The bride on the invite is only shown from behind, and her name isn't even written in full — just the character \"Min\".",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了。别人发请帖恨不得把婚纱照贴满，他倒好，搞得跟寻人启事似的。",
+      "en": "Unbelievable. Other people plaster their invites with wedding photos, and he makes it look like a missing-person notice.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我越看越犯嘀咕。这不就是闪婚吗？谈了多久？哪里人？之前一点动静都没有，太蹊跷了。",
+      "en": "The more I look, the more suspicious I get. Isn't this a flash marriage? How long have they been together? Where's she from? Not a peep before — it's too fishy.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "害，你也知道志强哥那个人，嘴严得很，问他工资他都能跟你聊天气。",
+      "en": "Ugh, you know what Zhiqiang's like — tight-lipped. Ask about his salary and he'll talk to you about the weather.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "那三姨呢？她可是咱们家的情报中心，这事她能不知道？",
+      "en": "What about Third Aunt? She's our family's intelligence center — no way she doesn't know.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "你猜怎么着？我妈早上九点就听到风声了，比请帖还早半小时。",
+      "en": "Guess what? My mom caught wind of it at 9 this morning — half an hour before the invite.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ting-dao-feng-sheng",
+        "expr:ni-cai-zen-me-zhe"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "半小时？她怎么知道的？",
+      "en": "Half an hour? How did she know?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "大舅妈在楼下买菜，跟卖菜的阿姨说漏嘴了，卖菜阿姨又跟我妈是广场舞队的。",
+      "en": "Aunt-in-law let it slip to the vegetable lady while shopping downstairs, and the vegetable lady is on my mom's square-dance team.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行，这条小道消息的来龙去脉，比快递物流还清楚。",
+      "en": "Okay, the ins and outs of this rumor are clearer than a parcel tracking log.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-dao-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩！你跟谁打电话呢？是不是佳佳？正好，我跟你们讲个事。",
+      "en": "Wang Hao! Who are you on the phone with? Is it Jiajia? Perfect, let me tell you both something.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "……完了，被我妈抓到了。妈，我在复习呢。",
+      "en": "...Busted, my mom caught me. Mom, I'm studying.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "复习什么复习，我都听见了。佳佳呀，我不是爱管闲事的人啊，可这事儿明摆着不对劲。",
+      "en": "Studying, my foot, I heard everything. Jiajia, I'm not one to stick my nose in, but this is obviously off.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ming-bai-zhe"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，您知道新娘是谁吗？",
+      "en": "Third Aunt, do you know who the bride is?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我只知道她是外地的，跟志强认识还不到半年。你大舅妈一提这个就含糊其辞，说\"孩子自己喜欢就好\"。",
+      "en": "All I know is she's from out of town, and she's known Zhiqiang less than half a year. Whenever your aunt-in-law brings it up, she gets vague and just says \"as long as the kids like each other.\"",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "这话一听就是在打马虎眼。大舅妈平时连志强哥穿什么都要管。",
+      "en": "That totally sounds like dodging. Aunt-in-law usually controls even what Zhiqiang wears.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，越是这么说，越说明里面有事。天下没有不透风的墙。",
+      "en": "You young people don't get it. The more she says that, the more it means something's up. There's no wall the wind can't get through.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "那您直接问志强哥呗，问清楚不就完了？",
+      "en": "Then just ask Zhiqiang directly — wouldn't that settle it?",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我问了呀！他就回了个\"三姨放心\"，加一个笑脸。我一个当长辈的，总不能刨根问底吧？",
+      "en": "I did ask! He just replied \"Don't worry, Auntie\" with a smiley. As an elder, I can't exactly interrogate him, can I?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，您刨根问底的时候少吗？上次我同学来家里，您连人家祖父是干什么的都问了。",
+      "en": "Mom, as if you don't interrogate people? Last time my classmate came over, you even asked what his grandfather did for a living.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "那叫关心！亲属之间嘘寒问暖，怎么了？",
+      "en": "That's called caring! What's wrong with relatives checking in on each other?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "好好好。可我总觉得这个背影有点眼熟，那件外套……我好像在哪儿见过。",
+      "en": "Okay, okay. But I can't shake the feeling that silhouette looks familiar — that coat... I feel like I've seen it somewhere.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "等一下，你把图放大一点……左边那个牌子，是不是有个\"投资\"两个字？",
+      "en": "Wait, zoom in a bit... that sign on the left — doesn't it say \"investment\"?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "投资？我们家谁搞投资……",
+      "en": "Investment? Who in our family does investment...",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，这个背影我见过。上礼拜，在二舅公司门口。",
+      "en": "Sis, I've seen that silhouette. Last week, outside Second Uncle's company.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ting-dao-feng-sheng",
+      "term": "听到风声",
+      "pinyin": "tīngdào fēngshēng",
+      "meaningEn": "to catch wind of something",
+      "register": "spoken",
+      "example": "我早就听到风声了，只是没敢说。",
+      "exampleEn": "I caught wind of it long ago, I just didn't dare say.",
+      "meaningZh": "听说了一点消息",
+      "usageNote": "For rumours before they're official.",
+      "level": 6
+    },
+    {
+      "id": "expr:pao-gen-wen-di",
+      "term": "刨根问底",
+      "pinyin": "páo gēn wèn dǐ",
+      "meaningEn": "to dig for every detail",
+      "register": "spoken",
+      "example": "你别刨根问底了，我真不能说。",
+      "exampleEn": "Stop digging, I really can't say.",
+      "meaningZh": "追问到底",
+      "usageNote": "Can be nosy or thorough depending on context.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-yan",
+      "term": "嘴严",
+      "pinyin": "zuǐ yán",
+      "meaningEn": "tight-lipped; good at keeping secrets",
+      "register": "spoken",
+      "example": "放心告诉我吧，我嘴可严了。",
+      "exampleEn": "You can tell me, I'm very tight-lipped.",
+      "meaningZh": "不乱说话",
+      "usageNote": "Compliment; opposite of 嘴快.",
+      "level": 6
+    },
+    {
+      "id": "expr:ming-bai-zhe",
+      "term": "明摆着",
+      "pinyin": "míngbǎizhe",
+      "meaningEn": "plain as day",
+      "register": "spoken",
+      "example": "这事儿明摆着是她的错，还用说吗？",
+      "exampleEn": "This is plainly her fault, need I say more?",
+      "meaningZh": "很明显地摆在那儿",
+      "usageNote": "Used as an adjective or adverb: 这不是明摆着的吗？ Slightly impatient.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-di-gu",
+      "term": "犯嘀咕",
+      "pinyin": "fàn dígu",
+      "meaningEn": "to have doubts; to feel suspicious",
+      "register": "spoken",
+      "example": "他最近老加班到很晚，他老婆都犯嘀咕了。",
+      "exampleEn": "He's been working late a lot; even his wife is getting suspicious.",
+      "meaningZh": "心里怀疑",
+      "usageNote": "You notice something off but say nothing yet.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-dao-xiao-xi",
+      "term": "小道消息",
+      "pinyin": "xiǎo dào xiāo xi",
+      "meaningEn": "rumor; grapevine news",
+      "register": "spoken",
+      "example": "这也就是小道消息，你别当真。",
+      "exampleEn": "This is just grapevine news — do not take it seriously.",
+      "meaningZh": "非官方渠道传来的消息",
+      "usageNote": "Often used with a warning that it may not be reliable.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-cai-zen-me-zhe",
+      "term": "你猜怎么着",
+      "pinyin": "nǐ cāi zěnme zhe",
+      "meaningEn": "guess what",
+      "register": "spoken",
+      "example": "你猜怎么着，他居然自己先承认了。",
+      "exampleEn": "Guess what — he actually confessed first.",
+      "meaningZh": "卖关子，让对方猜结果",
+      "usageNote": "Rhetorical question; the speaker usually answers immediately.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "志强突然要结婚，全家没人见过新娘。换你是佳佳，你会直接去问志强，还是先私下打听？为什么？",
+    "questionEn": "Zhiqiang is suddenly getting married and nobody in the family has met the bride. If you were Jiajia, would you ask him directly or dig around quietly first? Why?",
+    "mustUse": [
+      "expr:ting-dao-feng-sheng",
+      "expr:fan-di-gu"
+    ],
+    "starter": "要是我的话，我会先……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:19:13.399Z",
+  "focus": {
+    "words": [
+      "亲属",
+      "祖父"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9336384439359268,
+    "challengeShare": 0.08695652173913043,
+    "coverageByLevel": {
+      "1": 0.6384439359267735,
+      "2": 0.7734553775743707,
+      "3": 0.8306636155606407,
+      "4": 0.8810068649885584,
+      "5": 0.9176201372997712,
+      "6": 0.9336384439359268,
+      "7": 0.9702517162471396
+    },
+    "aboveLevel": [
+      "请帖",
+      "恨不得",
+      "婚纱",
+      "寻",
+      "动静",
+      "情报",
+      "不知",
+      "来龙去脉",
+      "物流",
+      "含糊",
+      "辞",
+      "马虎",
+      "长辈"
+    ],
+    "gradedAt": "2026-12-12T06:19:13.412Z"
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-001",
+  "seriesId": "fans-01",
+  "episode": 1,
+  "level": 6,
+  "title": "凌晨两点的同框",
+  "teaser": "顶流江屿和女演员林晚晚凌晨两点从同一个小区出来，热搜第一。甜甜破防，磊哥说他早就知道。",
+  "teaserEn": "A-lister Jiang Yu and actress Lin Wanwan are spotted leaving the same compound at 2 a.m. — the top trend. Tiantian is crushed, and Leige says he knew all along.",
+  "previously": "",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "你们看热搜了没？第一！\"江屿林晚晚凌晨同框\"！我真的破防了！",
+      "en": "Have you seen the trending list? Number one! \"Jiang Yu and Lin Wanwan together at dawn\"! I'm literally devastated!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "看了。照片糊得跟马赛克似的，你确定那是江屿？",
+      "en": "I saw. The photo's blurry as a mosaic. You sure that's Jiang Yu?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那个帽子，那个走路姿势，我拍了他三年，化成灰我都认识！",
+      "en": "That cap, that walk — I've photographed him for three years. I'd recognize him even as ashes!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "淡定淡定。这事吧，我上个礼拜就收到内部消息了。",
+      "en": "Easy, easy. Honestly, I got inside info on this last week.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nei-bu-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "上个礼拜？那你怎么不发？你们号不是最爱抢头条吗？",
+      "en": "Last week? Then why didn't you post it? Doesn't your account love grabbing headlines?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细。圈里有些事，懂的都懂，时机没到，发了要出事。",
+      "en": "I can't go into detail. Some things in the industry — those who know, know. Timing wasn't right; posting would've caused trouble.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我信你个鬼。热搜出来了你才说早就知道，这不就是事后诸葛亮吗？",
+      "en": "Yeah, right. You only say you knew after it trends — that's just hindsight wisdom.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-hou-zhu-ge-liang",
+        "expr:wo-xin-ni-ge-gui"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "小鱼，你可以质疑我的人品，但不能质疑我的人脉。",
+      "en": "Xiaoyu, you can question my character, but not my connections.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你们先别吵！磊哥，那你说，他们俩到底是不是真的？",
+      "en": "Stop arguing! Leige, so tell us — are they actually together?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "据我所知，两个人拍新剧的时候就走得很近，下了戏还一起吃宵夜，剧组的人都看在眼里。",
+      "en": "As far as I know, they got close while filming the new drama — late-night snacks together after work, and the crew all noticed.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "一起吃宵夜怎么了？拍戏辛苦，吃个饭不行吗？我们哥哥不是那种人！",
+      "en": "So what if they had late-night snacks? Filming is exhausting — can't they eat? Our Jiang Yu isn't that kind of person!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我说句实话，你们别生气。新剧下周开播，这时候突然爆料同框，你们品，你们细品。",
+      "en": "Let me be honest, don't get mad. The new drama premieres next week, and suddenly there's a scoop about them together — think about it. Really think.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你的意思是……这是剧宣？",
+      "en": "You mean... it's drama promo?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "不然呢？我做广告的，这套路我闭着眼睛都能写出来。先放糊图，再撤热搜，最后发个声明，热度就有了。",
+      "en": "What else? I work in advertising — I could write this playbook with my eyes closed. Leak a blurry photo, pull the trend, then issue a statement, and boom, buzz.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "绝了，小鱼，你不来我们号当主编真是屈才了。",
+      "en": "Brilliant. Xiaoyu, it's a waste of talent that you're not our editor-in-chief.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jue-le"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "可是……如果是剧宣，为什么要选凌晨两点？这种时间拍出来，对两个人的形象都不好啊。",
+      "en": "But... if it's promo, why pick 2 a.m.? Being photographed at that hour is bad for both their images.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "嗯，这个确实有点奇怪。正常剧宣会挑个体面的场合，比如一起逛街、吃饭。",
+      "en": "Hmm, that is a bit odd. Normal promo would pick a respectable setting, like shopping or dinner together.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "所以我说嘛，没那么简单。我朋友说，那个小区，林晚晚上个月刚买了房。",
+      "en": "That's what I'm saying — it's not that simple. My friend says Lin Wanwan just bought a place in that compound last month.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那又怎么样？说不定我们哥哥只是去谈工作的！",
+      "en": "So what? Maybe Jiang Yu was just there to talk about work!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "凌晨两点谈工作？甜甜，你这个理由，连你自己都骗不了。",
+      "en": "Talking work at 2 a.m.? Tiantian, that excuse can't even fool you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我……我就是不信！你们等着，我去超话看看，肯定有人能拆穿这张图是P的。",
+      "en": "I... I just don't believe it! Wait and see — I'm going to the fan forum, someone's bound to expose this photo as photoshopped.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-chuan"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "差不多得了。照片是真的，我敢拿我们号的名声担保。",
+      "en": "That's enough. The photo is real — I'd stake my account's reputation on it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cha-bu-duo-de-le"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你们号还有名声啊？",
+      "en": "Your account has a reputation?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "小鱼，今天能不能放我一马？",
+      "en": "Xiaoyu, can you give me a break today?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "诶？等一下……热搜呢？刚才还在第一，现在怎么找不到了？",
+      "en": "Huh? Wait... where's the trend? It was number one a second ago — why can't I find it now?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我刷新一下……真没了，连\"江屿\"两个字都搜不出来了。",
+      "en": "Let me refresh... It's really gone. Even searching \"Jiang Yu\" turns up nothing.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "你们知道吗？撤热搜，比上热搜还说明问题。",
+      "en": "You know what? Pulling a trend says more than making one.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bao-liao",
+      "term": "爆料",
+      "pinyin": "bàoliào",
+      "meaningEn": "to leak; spill insider info",
+      "register": "spoken",
+      "example": "有人在群里爆料，说公司要裁员。",
+      "exampleEn": "Someone leaked in the group chat that the company's laying people off.",
+      "meaningZh": "公开内部消息",
+      "usageNote": "For revealing news or secrets.",
+      "level": 6
+    },
+    {
+      "id": "expr:nei-bu-xiao-xi",
+      "term": "内部消息",
+      "pinyin": "nèi bù xiāo xi",
+      "meaningEn": "inside information",
+      "register": "spoken",
+      "example": "他好像有内部消息，不然不会这么早买。",
+      "exampleEn": "He seems to have inside information, otherwise he would not have bought so early.",
+      "meaningZh": "从内部得到的消息",
+      "usageNote": "Sounds official; use when someone seems well informed.",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-hou-zhu-ge-liang",
+      "term": "事后诸葛亮",
+      "pinyin": "shì hòu zhū gě liàng",
+      "meaningEn": "someone who's clever only after the fact",
+      "register": "spoken",
+      "example": "别当事后诸葛亮了，当时谁都没想到。",
+      "exampleEn": "Don't be a Monday-morning quarterback — nobody saw it coming.",
+      "meaningZh": "事后才显得聪明的人",
+      "usageNote": "Casual and teasing, mildly rude about the person's hindsight.",
+      "level": 7
+    },
+    {
+      "id": "expr:wo-xin-ni-ge-gui",
+      "term": "我信你个鬼",
+      "pinyin": "wǒ xìn nǐ gè guǐ",
+      "meaningEn": "I believe you, as if",
+      "register": "slang",
+      "example": "我信你个鬼，你昨天还说没钱。",
+      "exampleEn": "As if I believe you — you said you had no money yesterday.",
+      "meaningZh": "才不信你",
+      "usageNote": "Very casual and openly disbelieving; rude about the claim, joking with friends.",
+      "level": 7
+    },
+    {
+      "id": "expr:chai-chuan",
+      "term": "拆穿",
+      "pinyin": "chāi chuān",
+      "meaningEn": "see through; expose",
+      "register": "spoken",
+      "example": "她一眼就拆穿了我的借口。",
+      "exampleEn": "She saw through my excuse immediately.",
+      "meaningZh": "揭穿别人的谎话或借口",
+      "usageNote": "Direct. Can sound harsh, so watch the context.",
+      "level": 6
+    },
+    {
+      "id": "expr:jue-le",
+      "term": "绝了",
+      "pinyin": "jué le",
+      "meaningEn": "incredible (good or bad)",
+      "register": "slang",
+      "example": "这操作真是绝了，我服。",
+      "exampleEn": "That move was unbelievable, I give up.",
+      "meaningZh": "好到/差到极点",
+      "usageNote": "Works for praise or disbelief.",
+      "level": 6
+    },
+    {
+      "id": "expr:cha-bu-duo-de-le",
+      "term": "差不多得了",
+      "pinyin": "chàbuduō dé le",
+      "meaningEn": "that's enough already",
+      "register": "spoken",
+      "example": "你差不多得了，别没完没了。",
+      "exampleEn": "That's enough already, don't keep going.",
+      "meaningZh": "别太过分",
+      "usageNote": "Tells someone to stop pushing; a bit sharp.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "明星被拍到同框，你更相信是真恋爱，还是剧组在炒作？你平时怎么判断一条娱乐爆料靠不靠谱？",
+    "questionEn": "When two stars are photographed together, do you believe it's real romance or studio hype? How do you usually judge whether an entertainment scoop is reliable?",
+    "mustUse": [
+      "expr:bao-liao",
+      "expr:chai-chuan"
+    ],
+    "starter": "我一般会先看……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:22:50.857Z",
+  "grading": {
+    "knownCoverage": 0.9266666666666666,
+    "challengeShare": 0.10444444444444445,
+    "coverageByLevel": {
+      "1": 0.6222222222222222,
+      "2": 0.7355555555555555,
+      "3": 0.8155555555555556,
+      "4": 0.8577777777777778,
+      "5": 0.8955555555555555,
+      "6": 0.9266666666666666,
+      "7": 0.9777777777777777
+    },
+    "aboveLevel": [
+      "凌晨",
+      "框",
+      "糊",
+      "姿势",
+      "灰",
+      "头条",
+      "质疑",
+      "人品",
+      "剧组",
+      "拍戏",
+      "实话",
+      "撤",
+      "主编",
+      "小区",
+      "名声",
+      "刷新"
+    ],
+    "gradedAt": "2026-12-12T06:22:50.866Z"
+  }
+}

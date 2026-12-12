@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-002",
+  "seriesId": "neighbors-01",
+  "episode": 2,
+  "level": 6,
+  "title": "箱子里有东西在动",
+  "teaser": "小唐说502的箱子里有东西在动，刘阿姨当场决定：组织大家上门\"了解情况\"。",
+  "teaserEn": "Xiaotang says something was moving in 502's box, and Auntie Liu decides on the spot: she'll organize a home visit to \"find out what's going on\".",
+  "previously": "502每天收一堆又大又轻的箱子，刘阿姨怀疑他搞传销。半夜，小唐在电梯里撞见502抱着一个大纸箱，箱子里有东西在动。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "liuayi",
+      "text": "小唐！你昨晚在群里说的是真的？箱子里有东西在动？",
+      "en": "Xiaotang! Is what you said in the group last night true? Something was moving in the box?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，我没在群里说啊……我只跟老陈说了。",
+      "en": "Auntie Liu, I didn't say it in the group... I only told Lao Chen.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "我也没说。我就跟我老婆提了一句。",
+      "en": "I didn't either. I only mentioned it to my wife.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你老婆跟我一个舞蹈队的，今天早上练操之前，全队都知道了。",
+      "en": "Your wife is on my dance team. Before practice this morning, the whole team knew.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……老陈，你还说你嘴严。",
+      "en": "...Lao Chen, and you claim to be tight-lipped.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "我嘴是严，我老婆嘴快，这能怪我吗？",
+      "en": "My lips are sealed — my wife's are the loose ones. Is that my fault?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-kuai"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "别打岔！小唐，你说清楚，动得厉害吗？是不是还有声音？",
+      "en": "Stop changing the subject! Xiaotang, tell me clearly — was it moving a lot? Was there a sound?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-da-cha"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "就……箱子侧面鼓了一下，然后窸窸窣窣的，像有爪子在挠。我当时吓得大气都不敢出。",
+      "en": "Well... the side of the box bulged, and then there was a sort of scratching, like claws. I was so scared I didn't dare breathe.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我就知道！这事必须弄清楚。我已经给物业赵经理打电话了，下午三点，我们一起去502了解情况。",
+      "en": "I knew it! We have to get to the bottom of this. I've already called Manager Zhao at the property office — at three this afternoon, we're all going to 502 to find out.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "一起去？至于吗？人家又没犯什么事。",
+      "en": "All of us? Is that really necessary? He hasn't done anything.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，我跟你讲道理啊。万一里面养的是蛇呢？跑出来了怎么办？这栋楼里还住着小孩呢！",
+      "en": "Xiaotang, let me reason with you. What if he's keeping snakes in there? What if they get out? There are kids living in this building!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "刘阿姨，赵经理怎么说？",
+      "en": "Auntie Liu, what did Manager Zhao say?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他打官腔，说什么\"我们会高度重视，进一步核实\"，绕了半天，一句干货都没有。",
+      "en": "He went full bureaucrat, saying something like \"we will take this very seriously and verify further.\" Went round in circles with zero substance.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "这话我都会背了，物业的万能模板。",
+      "en": "I could recite that — the property office's all-purpose template.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……其实，我昨天帮他收件的时候，看了一眼面单。我可什么都没说啊。",
+      "en": "Well... actually, when I signed for his parcel yesterday, I glanced at the shipping label. I didn't say anything, okay?",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你少来这套！看见什么了，快说！",
+      "en": "Don't give me that! What did you see? Tell me!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-shao-lai"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "上面写着四个字：\"活体，勿压\"。",
+      "en": "It said: \"Live animal. Do not crush.\"",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "活体？真的是活的东西啊？",
+      "en": "Live animal? So it really was something alive?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你看！我早就说了！这么多箱子，养了多少？是不是在家里非法繁殖什么动物？",
+      "en": "See! I said so all along! With this many boxes, how many does he have? Is he illegally breeding animals at home?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "您先别急。活体可能是鱼，可能是乌龟，也可能是一盆花。这就跟快递一样，标签上写的，不一定是你想的。",
+      "en": "Hold on. \"Live\" could be fish, turtles, or even a potted plant. It's like parcels — what the label says isn't always what you think.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那你敢打包票，他养的不是蛇？",
+      "en": "Then can you guarantee it's not snakes?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "我不敢打包票。可您也不敢拍胸脯说就是蛇吧？",
+      "en": "I can't guarantee it. But you can't swear it is snakes either, can you?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-bao-piao",
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "……那倒也是。",
+      "en": "...Well, that's true.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "话说回来，我们一群人兴师动众去敲门，他要是清清白白的，多尴尬啊。",
+      "en": "Then again, if a whole group of us makes a big show of knocking on his door and he's totally innocent, how awkward would that be?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐，你别老觉得我多管闲事。我是怕出事，出了事谁负责？",
+      "en": "Xiaotang, stop thinking I'm meddling. I'm afraid something will happen — and if it does, who's responsible?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "要不这样，我把您的担心当回事，明天他来取件，我当面问问他。行不行？",
+      "en": "How about this: I'll take your worry seriously, and when he comes for his parcels tomorrow, I'll ask him in person. Okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "……行，那我等你一天。就一天。",
+      "en": "...Fine, I'll give you one day. Just one.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，老陈，你们快看群！502说话了！",
+      "en": "Auntie Liu, Lao Chen, check the group! 502 posted!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他说什么？",
+      "en": "What did he say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他说：\"请问，谁家丢了一只猫？\"",
+      "en": "He wrote: \"Excuse me — has anyone lost a cat?\"",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhi-yu-ma",
+      "term": "至于吗",
+      "pinyin": "zhìyú ma",
+      "meaningEn": "is that really necessary?",
+      "register": "spoken",
+      "example": "就因为这个删我好友？至于吗？",
+      "exampleEn": "Unfriending me over this? Is that really necessary?",
+      "meaningZh": "有必要这样吗",
+      "usageNote": "Pushes back on an overreaction; can sound annoyed.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-da-cha",
+      "term": "别打岔",
+      "pinyin": "bié dǎ chà",
+      "meaningEn": "do not interrupt",
+      "register": "spoken",
+      "example": "别打岔，我正说到关键的地方。",
+      "exampleEn": "Do not interrupt — I am getting to the important part.",
+      "meaningZh": "让对方不要插话",
+      "usageNote": "Short and direct.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-bao-piao",
+      "term": "打包票",
+      "pinyin": "dǎ bāopiào",
+      "meaningEn": "to guarantee; to vouch for it",
+      "register": "spoken",
+      "example": "这事我不敢打包票，只能说试试。",
+      "exampleEn": "I can't guarantee it; all I can say is I'll try.",
+      "meaningZh": "保证",
+      "usageNote": "Often negated: 我可不敢打包票.",
+      "level": 6
+    },
+    {
+      "id": "expr:pai-xiong-pu",
+      "term": "拍胸脯",
+      "pinyin": "pāi xiōngpú",
+      "meaningEn": "to vouch confidently; to promise",
+      "register": "spoken",
+      "example": "他当时拍胸脯说没问题，结果呢？",
+      "exampleEn": "He swore it was no problem back then, and what happened?",
+      "meaningZh": "拍着胸口保证",
+      "usageNote": "Used about someone who promised big (often before failing).",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-shao-lai",
+      "term": "你少来",
+      "pinyin": "nǐ shǎo lái",
+      "meaningEn": "oh, come on; don't give me that",
+      "register": "spoken",
+      "example": "你少来，你明明知道我没空。",
+      "exampleEn": "Oh, come on — you know I'm not free.",
+      "meaningZh": "别来这套",
+      "usageNote": "Casual pushback, friendly with a smile and rude without one.",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-shuo-hui-lai",
+      "term": "话说回来",
+      "pinyin": "huà shuō huílai",
+      "meaningEn": "that said; then again",
+      "register": "spoken",
+      "example": "他是挺烦人的，话说回来，活儿干得还真不错。",
+      "exampleEn": "He's pretty annoying; that said, he does good work.",
+      "meaningZh": "不过反过来说",
+      "usageNote": "Turns the conversation after a complaint or a point; very common in casual chat.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-kuai",
+      "term": "嘴快",
+      "pinyin": "zuǐ kuài",
+      "meaningEn": "can't keep their mouth shut",
+      "register": "spoken",
+      "example": "怪我嘴快，把惊喜说漏了。",
+      "exampleEn": "My fault for blurting it out and spoiling the surprise.",
+      "meaningZh": "话说得太快，藏不住事",
+      "usageNote": "Mild criticism, often self-directed: 怪我嘴快.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:dang-hui-shi",
+    "expr:duo-guan-xian-shi"
+  ],
+  "mission": {
+    "question": "刘阿姨想带人去敲502的门，老陈和小唐觉得不妥。你觉得怀疑邻居的时候，最好的做法是什么？",
+    "questionEn": "Auntie Liu wants to lead a group to knock on 502's door; Lao Chen and Xiaotang think it's a bad idea. When you suspect a neighbour, what's the best thing to do?",
+    "mustUse": [
+      "expr:da-bao-piao",
+      "expr:hua-shuo-hui-lai"
+    ],
+    "starter": "话说回来，要是我遇到这种事……",
+    "partnerRole": "laochen"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:21:38.641Z",
+  "focus": {
+    "words": [
+      "繁殖",
+      "舞蹈"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9197080291970803,
+    "challengeShare": 0.10462287104622871,
+    "coverageByLevel": {
+      "1": 0.6277372262773723,
+      "2": 0.7664233576642335,
+      "3": 0.8223844282238443,
+      "4": 0.8686131386861314,
+      "5": 0.9051094890510949,
+      "6": 0.9197080291970803,
+      "7": 0.9635036496350365
+    },
+    "aboveLevel": [
+      "侧面",
+      "爪子",
+      "挠",
+      "大气",
+      "栋",
+      "腔",
+      "核实",
+      "都会",
+      "万能",
+      "一眼",
+      "勿",
+      "非法",
+      "龟",
+      "标签",
+      "白白",
+      "尴尬",
+      "要不",
+      "当面"
+    ],
+    "gradedAt": "2026-12-12T06:21:38.653Z"
+  }
+}

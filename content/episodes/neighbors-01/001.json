@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-001",
+  "seriesId": "neighbors-01",
+  "episode": 1,
+  "level": 6,
+  "title": "502的箱子",
+  "teaser": "502搬来一个月，没人见过他长什么样，只知道他每天收五六个大箱子，半夜还在拖东西。",
+  "teaserEn": "The guy in 502 moved in a month ago. Nobody has seen his face — only the five or six big boxes he gets every day, and the dragging noises at midnight.",
+  "previously": "",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "liuayi",
+      "text": "老陈，你来，我问你个事。502那个小伙子，今天又是五个箱子吧？",
+      "en": "Lao Chen, come here, I want to ask you something. That young man in 502 — five boxes again today, right?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……刘阿姨，客户的包裹信息，我可不能随便说。",
+      "en": "Well... Auntie Liu, I really can't just give out customers' parcel info.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我又没让你说！我自己数的，一、二、三、四、五，就堆在你门口。这像话吗？",
+      "en": "I didn't ask you to tell me! I counted myself — one, two, three, four, five — piled right at your door. Is that normal?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，老陈，早……我来拿个快递。",
+      "en": "Morning, Auntie Liu, Lao Chen... I'm just here to pick up a parcel.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，你来得正好。你住302，502就在你楼上两层，你晚上有没有听见什么动静？",
+      "en": "Xiaotang, perfect timing. You live in 302, and 502 is two floors up — have you heard anything at night?",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "动静……好像有。半夜一两点，有拖东西的声音，咕噜咕噜的，像拖行李箱。",
+      "en": "Noises... I think so. Around one or two a.m., there's a dragging sound, rumbling, like a suitcase being pulled.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你听你听！我就纳闷了，一个年轻人，白天不出门，晚上拖箱子，他到底在干什么？",
+      "en": "You hear that? That's what puzzles me — a young man who never goes out in the day and drags boxes at night. What on earth is he doing?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-jiu-na-men-le"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "刘阿姨，人家晚上加班，也不犯法吧。",
+      "en": "Auntie Liu, working late at night isn't against the law.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "加班？他来了一个月，我一次都没见过他的脸！业主群里都传开了，有人说他是搞传销的。",
+      "en": "Working late? He's been here a month and I haven't seen his face once! It's all over the owners' group — someone says he's running a pyramid scheme.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-kai-le"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "传销？不至于吧……",
+      "en": "A pyramid scheme? Surely not...",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "怎么不至于？咱们这是老住宅区，住的大多是老人，最容易被骗。我当了三十年老师，见得多了。",
+      "en": "Why not? This is an old residential area, mostly elderly people — the easiest targets. I was a teacher for thirty years, I've seen plenty.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "这就跟快递一样，外面包得再严实，你也不知道里面是什么。光看箱子，什么也说明不了。",
+      "en": "It's like parcels — however well it's wrapped, you can't tell what's inside. Just looking at boxes proves nothing.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那老陈，箱子重不重？",
+      "en": "So, Lao Chen, are the boxes heavy?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这个嘛，体积挺大的，可拿起来很轻。我可什么都没说啊。",
+      "en": "Hmm... well, they're pretty big, but they're very light. I didn't say anything, okay?",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "轻？那更悬乎了！又大又轻，里面装的是什么？空气啊？",
+      "en": "Light? That's even more suspicious! Big and light — what's in them, air?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xuan-hu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……也可能是枕头？被子？",
+      "en": "...Could be pillows? Duvets?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "谁一天买五个枕头？小唐啊，你们年轻人就是什么都不当回事。",
+      "en": "Who buys five pillows a day? Xiaotang, you young people never take anything seriously.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。",
+      "en": "I shouldn't have asked.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "刘阿姨，我劝您一句，别在群里说了。万一冤枉了人家，以后见面多尴尬。",
+      "en": "Auntie Liu, take my advice — stop posting in the group. If you've wronged him, it'll be awkward whenever you meet.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我这不叫多管闲事，我这叫对全楼负责！再说了，群里也不是我一个人在说。",
+      "en": "This isn't meddling, it's being responsible for the whole building! Besides, I'm not the only one talking in the group.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "是谁先发的那条\"502很可疑\"？",
+      "en": "Who posted \"502 is very suspicious\" first?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "……那是孙大爷先起的头！他才是大嘴巴，什么事到他嘴里都能变三个版本。",
+      "en": "...Old Sun started it! He's the real blabbermouth — anything that reaches him turns into three versions.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-zui-ba"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "您俩谁也别说谁。",
+      "en": "Neither of you should talk.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "行，我先不说。等这事儿有眉目了，再让大家评评理。小唐，你晚上帮我留意着点。",
+      "en": "Fine, I'll hold off. Once I've figured something out, I'll let everyone judge. Xiaotang, keep an ear out for me at night.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:you-mei-mu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。",
+      "en": "...Fine.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "老陈，你还没睡吧？我刚才在电梯里，碰见502了。",
+      "en": "Lao Chen, you still up? I just ran into 502 in the elevator.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "真的？长什么样？",
+      "en": "Really? What does he look like?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "没看清脸……他抱着一个一人高的纸箱。可是，箱子里有东西在动。",
+      "en": "Didn't see his face... He was holding a cardboard box as tall as a person. But something inside the box was moving.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wo-jiu-na-men-le",
+      "term": "我就纳闷了",
+      "pinyin": "wǒ jiù nàmèn le",
+      "meaningEn": "I just don't get it",
+      "register": "spoken",
+      "example": "我就纳闷了，她怎么每次都知道得比我们早？",
+      "exampleEn": "I just don't get it: how does she always know before us?",
+      "meaningZh": "我真想不明白",
+      "usageNote": "Sets up a puzzled or annoyed question; friendly or mildly sarcastic.",
+      "level": 6
+    },
+    {
+      "id": "expr:duo-guan-xian-shi",
+      "term": "多管闲事",
+      "pinyin": "duō guǎn xián shì",
+      "meaningEn": "to mind other people's business",
+      "register": "spoken",
+      "example": "这事跟你没关系，别多管闲事。",
+      "exampleEn": "This has nothing to do with you — don't stick your nose in.",
+      "meaningZh": "管不该管的事",
+      "usageNote": "Casual criticism; rude if said directly to the person.",
+      "level": 6
+    },
+    {
+      "id": "expr:xuan-hu",
+      "term": "悬乎",
+      "pinyin": "xuán hu",
+      "meaningEn": "dicey; uncertain",
+      "register": "spoken",
+      "example": "这事悬乎，别抱太大希望。",
+      "exampleEn": "This is dicey — don't get your hopes up.",
+      "meaningZh": "悬、没把握",
+      "usageNote": "Casual and doubtful, slightly stronger than 不好说.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-kai-le",
+      "term": "传开了",
+      "pinyin": "chuán kāi le",
+      "meaningEn": "it's spread around; everyone knows",
+      "register": "spoken",
+      "example": "你们分手的事，楼里都传开了。",
+      "exampleEn": "Your breakup is all over the building.",
+      "meaningZh": "消息已经到处传",
+      "usageNote": "For news or gossip spreading fast.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-zui-ba",
+      "term": "大嘴巴",
+      "pinyin": "dà zuǐba",
+      "meaningEn": "a blabbermouth",
+      "register": "slang",
+      "example": "千万别告诉小周，他是个大嘴巴。",
+      "exampleEn": "Whatever you do, don't tell Xiao Zhou, he's a blabbermouth.",
+      "meaningZh": "爱传话的人",
+      "usageNote": "Teasing or critical label for a person.",
+      "level": 6
+    },
+    {
+      "id": "expr:you-mei-mu",
+      "term": "有眉目",
+      "pinyin": "yǒu méi mù",
+      "meaningEn": "there is a lead; making headway",
+      "register": "spoken",
+      "example": "这事总算有眉目了，下周应该能定下来。",
+      "exampleEn": "There is finally some headway — we should be able to settle it next week.",
+      "meaningZh": "事情有了头绪或进展",
+      "usageNote": "Positive. Use for plans, cases, negotiations.",
+      "level": 6
+    },
+    {
+      "id": "expr:dang-hui-shi",
+      "term": "当回事",
+      "pinyin": "dàng huí shì",
+      "meaningEn": "to take something seriously",
+      "register": "spoken",
+      "example": "我说了好几次，他根本不当回事。",
+      "exampleEn": "I've told him several times, he doesn't take it seriously at all.",
+      "meaningZh": "认真对待",
+      "usageNote": "Often negated: 不把他当回事.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "刘阿姨怀疑502在干坏事，老陈觉得不该乱猜。你站谁那边？邻居的事，你觉得该管到什么程度？",
+    "questionEn": "Auntie Liu suspects 502 is up to no good; Lao Chen thinks they shouldn't guess. Whose side are you on? How far should you get involved in a neighbour's business?",
+    "mustUse": [
+      "expr:duo-guan-xian-shi",
+      "expr:dang-hui-shi"
+    ],
+    "starter": "我觉得邻居之间……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:20:29.618Z",
+  "focus": {
+    "words": [
+      "体积",
+      "住宅"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9519230769230769,
+    "challengeShare": 0.08413461538461539,
+    "coverageByLevel": {
+      "1": 0.6490384615384616,
+      "2": 0.7932692307692307,
+      "3": 0.8365384615384616,
+      "4": 0.8942307692307693,
+      "5": 0.9158653846153846,
+      "6": 0.9519230769230769,
+      "7": 0.9855769230769231
+    },
+    "aboveLevel": [
+      "动静",
+      "业",
+      "主",
+      "销",
+      "不知",
+      "枕头",
+      "冤枉",
+      "尴尬",
+      "可疑",
+      "别说",
+      "留意"
+    ],
+    "gradedAt": "2026-12-12T06:20:29.624Z"
+  }
+}

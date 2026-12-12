@@ -7,7 +7,8 @@
   --yellow: #ffc93c; --yellow-dark: #e8a21c; --yellow-text: #8a5a00; --yellow-soft: #fff8e1; --highlight: #ffe48a;
   --coral: #ff6b6b; --coral-text: #d63f47; --coral-soft: #fff1f1; --coral-line: #ffcfcf;
   --sky: #4fb3f6; --sky-text: #1f78b8; --sky-soft: #e6f5fe;
-  --orange: #ff9f43; --orange-text: #c45a14;
+  --orange: #ff9f43; --orange-dark: #e07f22; --orange-text: #c45a14; --orange-soft: #fff0e0;
+  --grape: #9b7bea; --grape-dark: #7656d1; --grape-text: #6445c2; --grape-soft: #f1e9fa;
   --font: 'Nunito', 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
   --zh: 'Noto Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
 }
@@ -92,6 +93,9 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .show-card.coral { background: #ffe9e9; box-shadow: 0 4px 0 #ffcfcf; }
 .show-card.sky { background: var(--sky-soft); box-shadow: 0 4px 0 #c8e7fc; }
 .show-card.green { background: var(--green-soft); box-shadow: 0 4px 0 #c9efd8; }
+.show-card.yellow { background: var(--yellow-soft); box-shadow: 0 4px 0 #ffe7a3; }
+.show-card.orange { background: var(--orange-soft); box-shadow: 0 4px 0 #ffd9b3; }
+.show-card.grape { background: var(--grape-soft); box-shadow: 0 4px 0 #ddd0f7; }
 .show-card.on { outline: 3px solid var(--ink); outline-offset: 2px; }
 .ep-list { display: flex; flex-direction: column; gap: 10px; }
 .ep-row { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 10px 12px; box-shadow: 0 4px 0 var(--line); }
@@ -376,6 +380,11 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .unit.green { background: var(--green); box-shadow: 0 4px 0 var(--green-dark); }
 .unit.sky { background: var(--sky); box-shadow: 0 4px 0 #2b8ed4; }
 .unit.coral { background: var(--coral); box-shadow: 0 4px 0 #e0484f; }
+.unit.orange { background: var(--orange); box-shadow: 0 4px 0 var(--orange-dark); }
+.unit.grape { background: var(--grape); box-shadow: 0 4px 0 var(--grape-dark); }
+/* Yellow is too light for white text: ink on yellow. */
+.unit.yellow { background: var(--yellow); box-shadow: 0 4px 0 var(--yellow-dark); color: var(--ink); }
+.unit.yellow .unit-go { color: var(--ink); border-color: rgba(45, 42, 50, .35); background: rgba(255, 255, 255, .35); }
 .unit-text { flex: 1; display: flex; flex-direction: column; gap: 2px; }
 .unit-text b { font-size: 19px; font-weight: 900; }
 .unit-text span { font-size: 13px; opacity: .92; }
@@ -388,6 +397,9 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .node.green { background: var(--green); box-shadow: 0 7px 0 var(--green-dark); }
 .node.sky { background: var(--sky); box-shadow: 0 7px 0 #2b8ed4; }
 .node.coral { background: var(--coral); box-shadow: 0 7px 0 #e0484f; }
+.node.yellow { background: var(--yellow); box-shadow: 0 7px 0 var(--yellow-dark); }
+.node.orange { background: var(--orange); box-shadow: 0 7px 0 var(--orange-dark); }
+.node.grape { background: var(--grape); box-shadow: 0 7px 0 var(--grape-dark); }
 .node.done { opacity: .92; }
 .node.locked { background: #e5e5ec; box-shadow: 0 7px 0 #c9c9d3; }
 .node.current { outline: 6px solid var(--soft); outline-offset: 5px; animation: bob 2.4s ease-in-out infinite; }
@@ -400,6 +412,9 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .node-pop.green { background: var(--green); } .node-pop.green .btn { color: var(--green-text); }
 .node-pop.sky { background: var(--sky); } .node-pop.sky .btn { color: var(--sky-text); }
 .node-pop.coral { background: var(--coral); } .node-pop.coral .btn { color: var(--coral-text); }
+.node-pop.yellow { background: var(--yellow); color: var(--ink); } .node-pop.yellow .btn { color: var(--yellow-text); }
+.node-pop.orange { background: var(--orange); } .node-pop.orange .btn { color: var(--orange-text); }
+.node-pop.grape { background: var(--grape); } .node-pop.grape .btn { color: var(--grape-text); }
 .node-pop.locked { background: #fff; color: var(--ink); border: 2px solid var(--line); }
 .node-pop.locked span { color: var(--muted); }
 .node-pop-hint { font-weight: 800; }
