@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-002",
+  "seriesId": "set-01",
+  "episode": 2,
+  "level": 6,
+  "title": "钱总的车",
+  "teaser": "钱总的车半夜停在白露酒店门口，第二天剧本就改了：女主戏份翻倍，男主陆铭的戏被砍了一半。",
+  "teaserEn": "Mr Qian's car was outside Bai Lu's hotel at midnight, and the next day the script changed: the lead actress's scenes doubled, and Lu Ming's were cut in half.",
+  "previously": "网红白露开机前一天空降当女主，第一天NG了二十七次，片场闲话满天飞。收工后，小七看见制片人钱总的车停在白露的酒店门口。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，你昨晚说的那事，我一宿没睡着。钱总的车，真停在白露酒店门口？",
+      "en": "Xiaoqi, what you told me last night kept me up all night. Mr Qian's car was really outside Bai Lu's hotel?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "真的，我拍了照片，车牌号我本子上都记着呢。不过大飞哥，你千万别拿去传闲话。",
+      "en": "Really. I took a photo, and the plate number's in my notebook. But Brother Dafei, please don't turn it into gossip.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:chuan-xian-hua"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我是那种人吗？",
+      "en": "Am I that kind of person?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "你是。",
+      "en": "You are.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵！我嘴上是爱说，可分寸我还是有的。",
+      "en": "Lao Zhao! I may love to talk, but I still know where to draw the line.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "诶，副导演发新剧本了……我看看。第三十场到第五十场，全改了。",
+      "en": "Oh, the assistant director sent out a new script... let me see. Scenes thirty to fifty — all rewritten.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "改成什么样了？",
+      "en": "Changed how?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "女主的戏多了一倍，还加了一场雨夜哭戏。陆铭老师的戏……砍了快一半。他那场在天台唱歌的戏，直接删了。",
+      "en": "The lead's scenes doubled, plus a new crying-in-the-rain scene. Mr Lu Ming's scenes... nearly half cut. His rooftop singing scene is deleted entirely.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，昨晚钱总的车刚去，今天剧本就改了。这事儿遮瑕都盖不住啊。",
+      "en": "My god, Mr Qian's car shows up last night and the script changes today. No concealer can cover this.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "大飞，你又在嚼舌根了。这种话传出去，会出事的。",
+      "en": "Dafei, gossiping again. If talk like that gets out, there'll be trouble.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我又没说什么！我就是把两件事放在一起，让大家自己品。",
+      "en": "I didn't say anything! I'm just putting two things side by side and letting people draw their own conclusions.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "陆铭老师那场天台戏，他准备了一个月，每天收工都在练那首歌。删了，他肯定特别窝火。",
+      "en": "Mr Lu Ming prepared a month for that rooftop scene — practiced the song every day after wrap. Deleting it must make him furious.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "岂止窝火。刚才化妆的时候，他一句话没说，一直盯着手机。我给他打粉，他还躲了一下，脸色难看极了。",
+      "en": "Way beyond furious. During makeup just now he didn't say a word, just stared at his phone. When I powdered him he flinched — his face looked awful.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "十年前，他是开演唱会的人。现在演个短剧，戏还被一个新人抢了，换谁都闹心。",
+      "en": "Ten years ago he was giving concerts. Now he's in a short drama and a newcomer is taking his scenes — anyone would be upset.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "赵叔，那白露姐知道吗？她会不会也很尴尬？",
+      "en": "Uncle Zhao, does Sister Bai Lu know? Is she embarrassed too?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "她尴尬什么？戏多了，她偷着乐还来不及呢。",
+      "en": "Embarrassed about what? More scenes — she's probably secretly thrilled.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "可我今天看她一个人在角落吃盒饭，没人跟她说话。她好像有点不合群。",
+      "en": "But today I saw her eating a boxed lunch alone in the corner — nobody talked to her. She seems a bit isolated.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bu-he-qun"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "不是她不合群，是大家都在站队。跟她走得近，就等于得罪陆铭。剧组嘛，人情世故比拍戏还复杂。",
+      "en": "It's not that she's isolated — everyone's picking sides. Getting close to her means offending Lu Ming. On a crew, people politics is more complicated than the filming.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zhan-dui",
+        "expr:bu-he-qun"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "那我站陆铭！人家好歹是老前辈。",
+      "en": "Then I'm on Lu Ming's side! He's a veteran, at least.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "大飞哥，你昨天还说陆铭老师脾气大，难伺候。",
+      "en": "Brother Dafei, yesterday you said Mr Lu Ming has a temper and is hard to please.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "此一时彼一时嘛。",
+      "en": "Times change.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "你们俩别跟着瞎掺和。我干了二十多年，最怕的就是有人拉偏架，越拉越乱。",
+      "en": "You two stay out of it. In twenty-plus years, what I fear most is people taking sides in a fight — it only makes it messier.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:la-pian-jia"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "嗯……我总觉得，白露姐自己也不知道剧本为什么改。她刚才拿到剧本的时候，脸都白了。",
+      "en": "Hmm... I feel like Sister Bai Lu doesn't know why the script changed either. When she got it just now, she went pale.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "小七，你本子上记她，记得比记台词还认真。",
+      "en": "Xiaoqi, you take notes on her more carefully than on the lines.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不好了！陆铭老师在片场跟胖哥吵起来了！",
+      "en": "Uh-oh! Mr Lu Ming is arguing with Fat Brother on set!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "怎么回事？",
+      "en": "What's going on?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他当着所有人的面甩脸色，把剧本往桌上一扔，说：\"这戏我没法拍。\"",
+      "en": "He threw a fit in front of everyone, tossed the script on the table, and said: \"I can't shoot this.\"",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuai-lian-se"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "他不会真的撂挑子吧？他的合同还没拍完呢！",
+      "en": "He's not actually going to walk out, is he? His contract isn't finished!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liao-tiao-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他还说：\"明天她要是再NG，我就不拍了。\"",
+      "en": "He also said: \"If she needs another retake tomorrow, I'm done.\"",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuai-lian-se",
+      "term": "甩脸色",
+      "pinyin": "shuǎi liǎn sè",
+      "meaningEn": "to give someone a dirty look",
+      "register": "spoken",
+      "example": "我有事迟到十分钟，她当场就甩脸色。",
+      "exampleEn": "I was ten minutes late and she immediately gave me a dirty look.",
+      "meaningZh": "用表情表示不满",
+      "usageNote": "Describes a visible cold reaction, often in conflict.",
+      "level": 6
+    },
+    {
+      "id": "expr:liao-tiao-zi",
+      "term": "撂挑子",
+      "pinyin": "liào tiāo zi",
+      "meaningEn": "walk off the job; quit on the spot",
+      "register": "spoken",
+      "example": "关键时候他撂挑子，我们全乱了。",
+      "exampleEn": "He walked off the job at the crucial moment and everything fell apart.",
+      "meaningZh": "突然扔下工作不管",
+      "usageNote": "Negative. Implies frustration, not a planned resignation.",
+      "level": 6
+    },
+    {
+      "id": "expr:wo-huo",
+      "term": "窝火",
+      "pinyin": "wōhuǒ",
+      "meaningEn": "to be fuming inside",
+      "register": "spoken",
+      "example": "这事越想越窝火。",
+      "exampleEn": "The more I think about it, the more it makes me fume.",
+      "meaningZh": "心里有火发不出来",
+      "usageNote": "Pent-up anger you can't release; casual.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-xin",
+      "term": "闹心",
+      "pinyin": "nàoxīn",
+      "meaningEn": "upsetting; gets on your nerves",
+      "register": "spoken",
+      "example": "天天跟室友吵，真闹心。",
+      "exampleEn": "Fighting with my flatmate every day really gets to me.",
+      "meaningZh": "让人心烦",
+      "usageNote": "Northern origin, widely used. For ongoing annoyances.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhan-dui",
+      "term": "站队",
+      "pinyin": "zhàn duì",
+      "meaningEn": "pick a side",
+      "register": "spoken",
+      "example": "这事儿我不站队，你们自己商量吧。",
+      "exampleEn": "I am not picking a side — you two work it out.",
+      "meaningZh": "在争论中选择支持一方",
+      "usageNote": "Common in office and online arguments.",
+      "level": 6
+    },
+    {
+      "id": "expr:la-pian-jia",
+      "term": "拉偏架",
+      "pinyin": "lā piān jià",
+      "meaningEn": "take sides while pretending to mediate",
+      "register": "spoken",
+      "example": "你别拉偏架了，明明是他先动的手。",
+      "exampleEn": "Stop taking sides — he clearly started it.",
+      "meaningZh": "劝架时偏向一方",
+      "usageNote": "Negative. Implies unfair mediation.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-he-qun",
+      "term": "不合群",
+      "pinyin": "bù hé qún",
+      "meaningEn": "does not fit in; unsociable",
+      "register": "spoken",
+      "example": "他不是不合群，就是不喜欢凑热闹。",
+      "exampleEn": "He is not unsociable — he just does not like crowds.",
+      "meaningZh": "跟大家不太合得来",
+      "usageNote": "Can be neutral or mildly critical.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:jiao-she-gen",
+    "expr:chuan-xian-hua"
+  ],
+  "mission": {
+    "question": "工作中两个同事闹矛盾，大家都在站队，你会选一边，还是保持中立？为什么？",
+    "questionEn": "When two colleagues clash at work and everyone is picking sides, would you choose one or stay neutral? Why?",
+    "mustUse": [
+      "expr:zhan-dui",
+      "expr:liao-tiao-zi"
+    ],
+    "starter": "碰到这种事，我一般会……",
+    "partnerRole": "laozhao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:27:35.855Z",
+  "grading": {
+    "knownCoverage": 0.9222462203023758,
+    "challengeShare": 0.09935205183585313,
+    "coverageByLevel": {
+      "1": 0.6263498920086393,
+      "2": 0.7580993520518359,
+      "3": 0.816414686825054,
+      "4": 0.8444924406047516,
+      "5": 0.9006479481641468,
+      "6": 0.9222462203023758,
+      "7": 0.9740820734341252
+    },
+    "aboveLevel": [
+      "分寸",
+      "主",
+      "砍",
+      "删",
+      "遮",
+      "化妆",
+      "盯",
+      "粉",
+      "尴尬",
+      "角落",
+      "得罪",
+      "剧组",
+      "人情",
+      "世故",
+      "拍戏",
+      "好歹",
+      "前辈",
+      "伺候",
+      "瞎",
+      "掺",
+      "不知",
+      "当着"
+    ],
+    "gradedAt": "2026-12-12T06:27:35.861Z"
+  }
+}

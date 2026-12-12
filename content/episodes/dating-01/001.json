@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-001",
+  "seriesId": "dating-01",
+  "episode": 1,
+  "level": 6,
+  "title": "海归王先生",
+  "teaser": "苏苏妈妈介绍的\"海归金融精英\"王先生，一顿饭说了二十个英文单词，最后还要AA到小数点。",
+  "teaserEn": "Susu's mum set her up with Mr Wang, a \"returnee finance elite\" who used twenty English words in one dinner and split the bill to the decimal point.",
+  "previously": "",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "来来来，毛肚先下。今天必须让我先说，我这周的相亲，能拍一部电影。",
+      "en": "Come on, drop the tripe in first. I'm going first today — this week's blind date could be a movie.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "别别别，我先说！我有个大新闻！",
+      "en": "No, no, no, me first! I've got big news!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "阿诚，你每次的大新闻都是\"我恋爱了\"，三个月以后变成\"我失恋了\"。苏苏先说。",
+      "en": "Acheng, your big news is always \"I'm in love,\" and three months later it's \"I got dumped.\" Susu goes first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样……",
+      "en": "How can you two be like this...",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我妈给我介绍对象，说是她老同学的儿子，海归，在前海做金融，年薪百万。",
+      "en": "My mum set me up with her old classmate's son — returnee, works in finance in Qianhai, earns a million a year.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jie-shao-dui-xiang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "听起来是个钻石王老五啊。然后呢？",
+      "en": "Sounds like a diamond bachelor. And then?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "然后他一坐下就说：\"Sorry，我今天的schedule比较tight，我们efficient一点。\"",
+      "en": "Then the moment he sat down he said: \"Sorry, my schedule today is a bit tight, let's be efficient.\"",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "啊？第一次见面就催你？这也太敷衍了。",
+      "en": "What? Rushing you on the first date? That's so half-hearted.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "还没完呢。点菜的时候，他说\"你们国内的牛排不行\"，菜单上最贵的那个，他看都没看就点了。",
+      "en": "That's not all. When ordering, he said \"steak in China is no good,\" and then ordered the most expensive dish without even looking.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "\"你们国内\"？他自己是哪儿人？",
+      "en": "\"Steak in China\"? Where's he from himself?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "湖南的。说是在英国读了一年硕士，回来就变成\"你们国内\"了。",
+      "en": "Hunan. Supposedly did a one-year master's in the UK, came back, and now it's \"you people in China.\"",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "这就是端着呗。我健身房也有这种人，练了俩月就到处指点江山。",
+      "en": "That's just putting on airs. We have people like that at my gym — two months in and they're lecturing everyone.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duan-zhe"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "全程都在摆架子，优越感都快溢出来了。说老板多器重他，下个月要去华尔街开会。我一句话都插不上。",
+      "en": "He was showing off the whole time, oozing superiority. How much his boss values him, his Wall Street meeting next month. I couldn't get a word in.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bai-jia-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "吹牛皮还要别人捧场，自恋到这份上，跟他吃饭最累。",
+      "en": "Bragging and needing applause — that narcissistic, dinner with him must be exhausting.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chui-niu-pi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "最离谱的是结账。他说：\"我们AA吧，这样比较modern。\"我说行。结果他掏出手机，一本正经地一项一项算。",
+      "en": "The craziest part was the bill. He said: \"Let's go Dutch, it's more modern.\" I said fine. Then he took out his phone and solemnly calculated item by item.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "一项一项？",
+      "en": "Item by item?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "他说牛排是他点的，可我尝了一口，所以要分摊五分之一。最后算出来，我付三百二十七块五毛。",
+      "en": "He said the steak was his order, but I'd tasted a bite, so I should cover a fifth. In the end, I owed 327.5 yuan.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fen-tan"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "五毛都算？",
+      "en": "Even the fifty cents?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "这也太抠门了吧！斤斤计较到这份上，我请人吃饭，连一块钱的零头都不好意思提。",
+      "en": "That's way too stingy! Penny-pinching to that degree — when I treat someone, I'd be embarrassed to even mention one yuan of change.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kou-men"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我倒不在乎那点钱，我在乎的是，他点那么贵的菜，又让我付钱，我这不是花冤枉钱吗？",
+      "en": "I don't care about the money itself. What I care about is: he orders expensive stuff and makes me pay — isn't that money down the drain?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:hua-yuan-wang-qian"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你妈怎么说？",
+      "en": "What did your mum say?",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我妈说：\"人家会过日子，精打细算，这是优点。\"我服了。",
+      "en": "My mum said: \"He's thrifty and careful with money — that's a virtue.\" I give up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "好了好了，该我了吧？我恋爱了！是我在网上认识的，叫Coco！",
+      "en": "Okay, okay, my turn now? I'm in love! I met her online, she's called Coco!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "见过面吗？",
+      "en": "Have you met?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "……还没有。不过我们每天聊到半夜，她特别懂我。这次真的不一样。",
+      "en": "...Not yet. But we chat till midnight every day, and she really gets me. This time is really different.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "好，阿诚的事下周再审。苏苏，把王先生的朋友圈给我看看。",
+      "en": "Fine, Acheng's case goes on trial next week. Susu, show me Mr Wang's WeChat Moments.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "干嘛？你又要当侦探了？",
+      "en": "Why? Playing detective again?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，你看他这张\"伦敦\"的照片，路牌上写的是什么字？",
+      "en": "Just one question — look at this \"London\" photo of his. What's written on the street sign?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "……中文？还写着\"世界之窗\"！",
+      "en": "...Chinese? And it says \"Window of the World\"!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这里不是伦敦，是深圳。他的\"海归\"，可能就是坐地铁去了一趟南山。",
+      "en": "This isn't London, it's Shenzhen. His \"overseas return\" might just be a metro ride to Nanshan.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jie-shao-dui-xiang",
+      "term": "介绍对象",
+      "pinyin": "jiè shào duì xiàng",
+      "meaningEn": "set someone up romantically",
+      "register": "spoken",
+      "example": "我妈又要给我介绍对象了，我都不想去。",
+      "exampleEn": "My mum wants to set me up again — I do not even want to go.",
+      "meaningZh": "给别人介绍恋爱对象",
+      "usageNote": "Very common family gossip topic.",
+      "level": 6
+    },
+    {
+      "id": "expr:kou-men",
+      "term": "抠门",
+      "pinyin": "kōu mén",
+      "meaningEn": "stingy; tight-fisted",
+      "register": "spoken",
+      "example": "他请客从来只点最便宜的，太抠门了。",
+      "exampleEn": "When he treats people he only orders the cheapest — so stingy.",
+      "meaningZh": "花钱很小气",
+      "usageNote": "Negative and casual.",
+      "level": 6
+    },
+    {
+      "id": "expr:fen-tan",
+      "term": "分摊",
+      "pinyin": "fēn tān",
+      "meaningEn": "split the cost",
+      "register": "spoken",
+      "example": "房租三个人分摊，一人一千。",
+      "exampleEn": "We split the rent three ways — one thousand each.",
+      "meaningZh": "大家分担费用",
+      "usageNote": "Practical and neutral.",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-jia-zi",
+      "term": "摆架子",
+      "pinyin": "bǎi jià zi",
+      "meaningEn": "to put on airs",
+      "register": "spoken",
+      "example": "他不过是个组长，摆什么架子啊。",
+      "exampleEn": "He is only a team leader — why the airs?",
+      "meaningZh": "故意显出高人一等的样子",
+      "usageNote": "Negative judgment of someone in power.",
+      "level": 6
+    },
+    {
+      "id": "expr:chui-niu-pi",
+      "term": "吹牛皮",
+      "pinyin": "chuī niú pí",
+      "meaningEn": "to boast outrageously",
+      "register": "spoken",
+      "example": "他又在吹牛皮，说一个人能做完整个项目。",
+      "exampleEn": "He's boasting again — says he can finish the whole project alone.",
+      "meaningZh": "说大话",
+      "usageNote": "Very colloquial, playful when about yourself, critical about others.",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-yuan-wang-qian",
+      "term": "花冤枉钱",
+      "pinyin": "huā yuān wǎng qián",
+      "meaningEn": "waste money on something not worth it",
+      "register": "spoken",
+      "example": "别在网上花冤枉钱了，这东西楼下便宜一半。",
+      "exampleEn": "Stop wasting money online — this is half the price downstairs.",
+      "meaningZh": "花了不该花的钱",
+      "usageNote": "Complaining tone, very spoken.",
+      "level": 6
+    },
+    {
+      "id": "expr:duan-zhe",
+      "term": "端着",
+      "pinyin": "duān zhe",
+      "meaningEn": "aloof; holding back",
+      "register": "spoken",
+      "example": "你别端着了，有话就直说。",
+      "exampleEn": "Stop being so aloof — just say what you mean.",
+      "meaningZh": "放不下架子或故意保持距离",
+      "usageNote": "Very colloquial. Works for people and for manner.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "第一次约会，你觉得AA制合理吗？像王先生这样精确到小数点，你能接受吗？",
+    "questionEn": "On a first date, do you think splitting the bill is fair? Could you accept someone like Mr Wang who splits it to the decimal point?",
+    "mustUse": [
+      "expr:kou-men",
+      "expr:chui-niu-pi"
+    ],
+    "starter": "第一次约会的话，我觉得……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:24:27.158Z",
+  "grading": {
+    "knownCoverage": 0.9322381930184805,
+    "challengeShare": 0.08213552361396304,
+    "coverageByLevel": {
+      "1": 0.6960985626283368,
+      "2": 0.8172484599589322,
+      "3": 0.86652977412731,
+      "4": 0.9055441478439425,
+      "5": 0.919917864476386,
+      "6": 0.9322381930184805,
+      "7": 0.971252566735113
+    },
+    "aboveLevel": [
+      "失恋",
+      "年薪",
+      "钻石",
+      "催",
+      "敷衍",
+      "指点",
+      "全程",
+      "优越",
+      "感",
+      "溢",
+      "捧场",
+      "谱",
+      "正经",
+      "计较",
+      "过日子",
+      "精打细算",
+      "审",
+      "侦探",
+      "之"
+    ],
+    "gradedAt": "2026-12-12T06:24:27.165Z"
+  }
+}

@@ -16,7 +16,7 @@ on:
       series:
         description: Which series
         type: choice
-        options: [all, flat-01, uni-01, office-01]
+        options: [all, flat-01, uni-01, office-01, family-01, neighbors-01, fans-01, dating-01, set-01]
         default: all
       count:
         description: New episodes per series
@@ -79,7 +79,8 @@ jobs:
             echo "::error::Add the API_KEY secret first (Settings → Secrets and variables → Actions)."
             exit 1
           fi
-          if [ "$SERIES" = all ]; then list="flat-01 uni-01 office-01"; else list="$SERIES"; fi
+          # "all" = every series bible in content/series, so a new show joins the nightly run by itself.
+          if [ "$SERIES" = all ]; then list=$(ls content/series/*.json | xargs -n1 basename | sed 's/\.json$//'); else list="$SERIES"; fi
           # The plan: one entry per episode to write.
           jobs=""
           if [ -n "$NIGHTLY" ]; then

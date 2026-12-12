@@ -45,6 +45,26 @@ export const LOOKS: Record<string, Look> = {
   xiaolin: { female: true, skin: SKIN, hair: 'wavy', hairColor: '#4A3328', top: 'shirt', topColor: '#FF8A80', bg: '#FFE9E9' },
   ajie: { female: false, skin: SKIN_WARM, hair: 'undercut', hairColor: '#2D2A32', top: 'tee', topColor: '#4A4752', bg: '#E6F5FE', glasses: 'rect', glassesColor: '#9AA0A8' },
   zhoujie: { female: true, skin: SKIN, hair: 'short-bob', hairColor: '#2D2A32', top: 'blazer', topColor: '#C49A6C', bg: '#FFF4D1', earring: 'pearl' },
+  // 相亲相爱一家人 (family-01)
+  jiajia: { female: true, skin: SKIN, hair: 'long-low', hairColor: '#3A2A24', top: 'tee', topColor: '#FF9F43', bg: '#FFF0E0', earring: 'hoop' },
+  haohao: { female: false, skin: SKIN_WARM, hair: 'messy', hairColor: '#2D2A32', top: 'hoodie', topColor: '#3DBE6B', bg: '#E9F8EF' },
+  sanyi: { female: true, skin: SKIN_WARM, hair: 'short-bob', hairColor: '#4A3F45', top: 'cardigan', topColor: '#C0504D', bg: '#FFE9E9', earring: 'pearl' },
+  // 楼里楼外 (neighbors-01)
+  laochen: { female: false, skin: '#E9B98F', hair: 'neat', hairColor: '#4A4752', top: 'shirt', topColor: '#6B8E5A', bg: '#FFF4D1' },
+  liuayi: { female: true, skin: SKIN, hair: 'short-bob', hairColor: '#8E8A93', top: 'cardigan', topColor: '#B5739D', bg: '#F1E9FA', glasses: 'thin', glassesColor: '#8A5A00' },
+  xiaotang: { female: true, skin: SKIN, hair: 'bob-bangs', hairColor: '#231F26', top: 'hoodie', topColor: '#FFC93C', bg: '#FFF8E1', glasses: 'round', glassesColor: '#2D2A32' },
+  // 热搜预定 (fans-01)
+  tiantian: { female: true, skin: SKIN, hair: 'high-pony', hairColor: '#5B3A2E', top: 'hoodie', topColor: '#FF8FB1', bg: '#FFE9F1' },
+  leige: { female: false, skin: SKIN_WARM, hair: 'undercut', hairColor: '#2D2A32', top: 'shirt', topColor: '#2D2A32', bg: '#F1E9FA', glasses: 'rect', glassesColor: '#2D2A32' },
+  xiaoyu: { female: true, skin: SKIN, hair: 'wavy', hairColor: '#231F26', top: 'blazer', topColor: '#4FB3F6', bg: '#E6F5FE' },
+  // 心动观察室 (dating-01)
+  susu: { female: true, skin: SKIN, hair: 'wavy', hairColor: '#6B4434', top: 'blazer', topColor: '#F3E2BF', bg: '#FFF4D1', earring: 'pearl' },
+  acheng: { female: false, skin: '#E9B98F', hair: 'spiky', hairColor: '#231F26', top: 'tee', topColor: '#FF6B6B', bg: '#FFE9E9' },
+  xiaoya: { female: true, skin: SKIN, hair: 'short-bob', hairColor: '#231F26', top: 'blazer', topColor: '#2D2A32', bg: '#F1E9FA', earring: 'hoop' },
+  // 片场风云 (set-01)
+  xiaoqi: { female: true, skin: SKIN, hair: 'long-low', hairColor: '#231F26', top: 'shirt', topColor: '#9B7BEA', bg: '#F1E9FA', glasses: 'thin', glassesColor: '#2D2A32' },
+  dafei: { female: false, skin: SKIN_WARM, hair: 'spiky', hairColor: '#B5739D', top: 'blazer', topColor: '#FF8FB1', bg: '#FFE9F1', earring: 'hoop' },
+  laozhao: { female: false, skin: '#E9B98F', hair: 'neat', hairColor: '#8E8A93', top: 'tee', topColor: '#4A4752', bg: '#E6F5FE' },
 }
 
 const FACE = 'M31 47 C31 33 40 27 50 27 C60 27 69 33 69 47 C69 61 61 73 50 74 C39 73 31 61 31 47 Z'

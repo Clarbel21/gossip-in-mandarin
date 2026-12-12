@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-003",
+  "seriesId": "neighbors-01",
+  "episode": 3,
+  "level": 6,
+  "title": "502是救猫的",
+  "teaser": "真相大白：502是兽医专业的学生，在家救流浪猫。刘阿姨下不来台，孙大爷却趁机在群里发难。",
+  "teaserEn": "The truth comes out: 502 is a vet student rescuing stray cats at home. Auntie Liu is mortified — and Old Sun seizes the chance to go after her in the group.",
+  "previously": "刘阿姨要带人去502\"了解情况\"，老陈看见面单上写着\"活体，勿压\"。这时502终于在业主群发了第一条消息：谁家丢了一只猫？",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "老陈，502今天来取件了吗？我在群里看见他发的照片了，一窝小猫，太可爱了吧！",
+      "en": "Lao Chen, did 502 come for his parcels today? I saw the photos he posted — a whole litter of kittens. So cute!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "来了，刚走。小伙子姓林，是农大兽医专业的研究生，人挺客气的，还给我带了杯奶茶。",
+      "en": "He came, just left. His name's Lin, a vet master's student at the agricultural university. Very polite — even brought me a milk tea.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那那些箱子到底是什么？",
+      "en": "So what were all those boxes?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "猫粮、猫砂、猫笼子，体积大，分量轻。半夜拖东西，是把病猫送到学校的动物医院去。",
+      "en": "Cat food, cat litter, cages — big but light. Dragging stuff at midnight was him taking sick cats to the university's animal hospital.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那箱子里在动的，就是小猫啊……我还以为是蛇，吓了半天。",
+      "en": "So what was moving in the box was a kitten... I thought it was a snake — scared myself silly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "你那是被刘阿姨传染了。",
+      "en": "You caught that from Auntie Liu.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈！你们在说我什么？",
+      "en": "Lao Chen! What are you saying about me?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "没说什么，夸您警惕性高。",
+      "en": "Nothing — just praising how vigilant you are.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你少在这儿拆台。我知道，现在全楼都在看我笑话，我这张老脸都丢尽了。",
+      "en": "Don't you undermine me. I know — the whole building is laughing at me. I've completely lost face.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-tai"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，也没那么严重。您也是担心大家的安全嘛。",
+      "en": "Auntie Liu, it's not that serious. You were worried about everyone's safety.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，你不用安慰我。我当了一辈子老师，天天教学生\"不要冤枉别人\"，结果自己……唉。",
+      "en": "Xiaotang, you don't need to comfort me. I was a teacher all my life, telling students every day \"don't wrong others,\" and then I myself... sigh.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "那您去给小林赔不是呗，人家小伙子脾气好，不会记仇的。",
+      "en": "Then go apologize to young Lin. He's good-natured, he won't hold a grudge.",
+      "tone": "invite",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pei-bu-shi",
+        "expr:ji-chou"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我一个六十多岁的人，跑去跟一个小年轻低头？我……我抹不开面子。",
+      "en": "Someone in her sixties, going to bow her head to a youngster? I... I just can't bring myself to.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那您在群里说他搞传销的时候，怎么就抹得开了？",
+      "en": "But when you said in the group he was running a pyramid scheme, you managed fine?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐！你怎么也帮着老陈说话！",
+      "en": "Xiaotang! How can you side with Lao Chen too!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "刘阿姨，话说回来，道歉也不一定要当面说。这就跟寄快递一样，东西到了就行，不一定要亲手送。",
+      "en": "Auntie Liu, then again, an apology doesn't have to be face-to-face. It's like sending a parcel — what matters is that it arrives, not that you hand-deliver it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那你说怎么办？",
+      "en": "So what do you suggest?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我听说小林缺猫粮，一个人养十几只，生活费都搭进去了，手头捉襟见肘。您要是在群里组织大家捐一点……",
+      "en": "I heard Lin's short on cat food — he's caring for a dozen-plus cats alone and he's sunk his living money into it and he's stretched thin. If you organized everyone in the group to donate a bit...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "这个好！我最会组织了！我们舞蹈队二十多个人，一人一袋，就是二十多袋！",
+      "en": "Great idea! Organizing is my specialty! Our dance team has twenty-some people — one bag each makes twenty-some bags!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "您看，想开点就对了。昨天还要兴师动众上门查人家，今天就张罗着给人家捐粮了。",
+      "en": "See, it's better once you let it go. Yesterday you wanted a big raid on his flat, today you're rallying donations for him.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈，你嘴快的毛病能不能改改？",
+      "en": "Lao Chen, can you fix that loose mouth of yours?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-kuai"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "诶，群里又有新消息……是孙大爷。",
+      "en": "Hey, new message in the group... it's Old Sun.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他又说什么了？上次就是他起的头，现在倒装起好人来了。",
+      "en": "What's he saying now? He started all this last time, and now he's playing the good guy.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他说：\"502是好人，有些人冤枉好人，是不是该出来说两句？\"",
+      "en": "He wrote: \"502 is a good guy. Shouldn't certain people who wronged him come out and say something?\"",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你看看！他这不就是挑明了冲我来吗？当初明明是他先说的！",
+      "en": "Look at that! Isn't he openly coming after me? He was the one who said it first!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-ming"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "您别急，群里也有人帮腔您，说您是为大家好。",
+      "en": "Don't get worked up — some people in the group are backing you, saying you meant well.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bang-qiang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "等等，孙大爷又发了一条……他@了所有人。",
+      "en": "Wait, Old Sun posted again... He tagged everyone.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "念！",
+      "en": "Read it!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "\"物业费下个月涨三成。刘老师跟物业那么熟，应该早就知道了吧？\"",
+      "en": "\"Property fees go up 30% next month. Teacher Liu is so close with the property office — she must have known already, right?\"",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:mo-bu-kai-mian-zi",
+      "term": "抹不开面子",
+      "pinyin": "mǒ bu kāi miànzi",
+      "meaningEn": "too embarrassed to say no / to ask",
+      "register": "spoken",
+      "example": "他抹不开面子，只好借钱给亲戚。",
+      "exampleEn": "He couldn't say no without losing face, so he lent his relative the money.",
+      "meaningZh": "因为面子不好意思",
+      "usageNote": "Explains why someone agreed to something they didn't want.",
+      "level": 6
+    },
+    {
+      "id": "expr:chai-tai",
+      "term": "拆台",
+      "pinyin": "chāi tái",
+      "meaningEn": "to undercut someone publicly",
+      "register": "spoken",
+      "example": "开会别拆台，有意见私下说。",
+      "exampleEn": "Don't undercut me in the meeting — save it for afterwards.",
+      "meaningZh": "故意让人难堪",
+      "usageNote": "Casual, clearly negative about the person who does it.",
+      "level": 6
+    },
+    {
+      "id": "expr:bang-qiang",
+      "term": "帮腔",
+      "pinyin": "bāng qiāng",
+      "meaningEn": "back someone up verbally",
+      "register": "spoken",
+      "example": "他一抱怨，旁边几个人马上帮腔。",
+      "exampleEn": "As soon as he complained, a few people nearby backed him up.",
+      "meaningZh": "跟着别人一起说话支持",
+      "usageNote": "Everyday word; slightly literary but still spoken.",
+      "level": 6
+    },
+    {
+      "id": "expr:pei-bu-shi",
+      "term": "赔不是",
+      "pinyin": "péi bù shì",
+      "meaningEn": "apologize; make amends",
+      "register": "spoken",
+      "example": "你赶紧去赔个不是，别等她来找你。",
+      "exampleEn": "Go and apologize — do not wait for her to come to you.",
+      "meaningZh": "主动向人道歉",
+      "usageNote": "Spoken. Also 赔个不是.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ming",
+      "term": "挑明",
+      "pinyin": "tiǎomíng",
+      "meaningEn": "to spell it out; make explicit",
+      "register": "spoken",
+      "example": "既然你挑明了，那我也直说吧。",
+      "exampleEn": "Since you've spelled it out, I'll be direct too.",
+      "meaningZh": "把话说清楚",
+      "usageNote": "Often 把话挑明了.",
+      "level": 6
+    },
+    {
+      "id": "expr:ji-chou",
+      "term": "记仇",
+      "pinyin": "jì chóu",
+      "meaningEn": "hold a grudge",
+      "register": "spoken",
+      "example": "她不记仇，昨天吵完今天就跟你说话了。",
+      "exampleEn": "She does not hold grudges — she argued yesterday and is talking to you today.",
+      "meaningZh": "把别人的冒犯一直记着",
+      "usageNote": "Usually negative, but 不记仇 is complimentary.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-kai-dian",
+      "term": "想开点",
+      "pinyin": "xiǎng kāi diǎn",
+      "meaningEn": "don't dwell on it; look on the bright side",
+      "register": "spoken",
+      "example": "分就分了，想开点，下一个更好。",
+      "exampleEn": "It's over, try not to dwell on it; the next one will be better.",
+      "meaningZh": "别太难过",
+      "usageNote": "Comforting a friend.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:hua-shuo-hui-lai",
+    "expr:zui-kuai"
+  ],
+  "mission": {
+    "question": "刘阿姨冤枉了502，却抹不开面子去道歉。你觉得长辈做错了事，应该怎么赔不是才不尴尬？",
+    "questionEn": "Auntie Liu wronged 502 but is too embarrassed to apologise. When an elder gets something wrong, how can they apologise without it being awkward?",
+    "mustUse": [
+      "expr:pei-bu-shi",
+      "expr:mo-bu-kai-mian-zi"
+    ],
+    "starter": "要我说，赔不是其实……",
+    "partnerRole": "liuayi"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:21:48.209Z",
+  "grading": {
+    "knownCoverage": 0.9256756756756757,
+    "challengeShare": 0.0990990990990991,
+    "coverageByLevel": {
+      "1": 0.6081081081081081,
+      "2": 0.7680180180180181,
+      "3": 0.8288288288288288,
+      "4": 0.8671171171171171,
+      "5": 0.9009009009009009,
+      "6": 0.9256756756756757,
+      "7": 0.9594594594594594
+    },
+    "aboveLevel": [
+      "窝",
+      "笼子",
+      "分量",
+      "传染",
+      "夸",
+      "警惕",
+      "冤枉",
+      "唉",
+      "销",
+      "抹",
+      "当面",
+      "亲手",
+      "手头",
+      "罗"
+    ],
+    "gradedAt": "2026-12-12T06:21:48.215Z"
+  }
+}

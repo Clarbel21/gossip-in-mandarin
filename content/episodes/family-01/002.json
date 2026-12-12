@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-002",
+  "seriesId": "family-01",
+  "episode": 2,
+  "level": 6,
+  "title": "背影是谁",
+  "teaser": "三姨亲自出马去大舅妈家\"串门\"，回来带了两个消息：新娘叫小敏，是二舅介绍的。",
+  "teaserEn": "Third Aunt pays Aunt-in-law a \"casual visit\" and comes back with two pieces of news: the bride is called Xiaomin, and Second Uncle set them up.",
+  "previously": "志强突然在家族群发了请帖，新娘只有背影。浩浩说，这个背影他上礼拜在二舅公司门口见过。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，重大进展！我妈今天下午去大舅妈家了，说是送点自己包的粽子。",
+      "en": "Sis, big update! My mom went to Aunt-in-law's this afternoon — supposedly to drop off some homemade zongzi.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "送粽子？现在又不是端午。说穿了，就是去套话的吧。",
+      "en": "Zongzi? It's not even Dragon Boat Festival. Let's be honest, she went to fish for info.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-hua",
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "那还用问。她出门前还专门换了身新衣服，跟去面试似的。",
+      "en": "Obviously. She even changed into a new outfit before leaving, like she was going to a job interview.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，你别在背后编排我。佳佳呀，我跟你们讲，今天收获不小。",
+      "en": "Wang Hao, stop talking about me behind my back. Jiajia, let me tell you, I got quite a lot today.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，快说快说，套出什么来了？",
+      "en": "Third Aunt, quick, tell us — what did you get out of her?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "一开始你大舅妈跟我打哈哈，一会儿说天气，一会儿说她新买的电饭锅，就是不接我的话。",
+      "en": "At first your aunt-in-law kept dodging — talking about the weather, then her new rice cooker, anything but my questions.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-ha-ha"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "那您怎么突破的？",
+      "en": "So how did you break through?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我就说：\"小区里都传开了，说新娘是二婚。\"她一着急，脱口而出：\"胡说！人家小敏是正经会计！\"",
+      "en": "I said, \"Everyone in the compound is saying the bride's been married before.\" She panicked and blurted out, \"Nonsense! Xiaomin is a proper accountant!\"",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，您这招也太狠了！",
+      "en": "Third Aunt, that move is ruthless!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这叫策略。她碍于面子，什么都想捂着，可一听有人说闲话，就忍不住要替人家说话。",
+      "en": "That's called strategy. She wants to keep everything under wraps to save face, but the moment she hears gossip, she can't help defending the girl.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ai-yu-mian-zi"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "所以新娘叫小敏，是个会计。那和二舅有什么关系？",
+      "en": "So the bride is Xiaomin, an accountant. What's that got to do with Second Uncle?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "关系大了。她说这门亲事，是你二舅牵的线。小敏就在你二舅那个公司上班。",
+      "en": "A big one. She said this match was arranged by your Second Uncle. Xiaomin works at his company.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "jiajia",
+      "text": "这就对上了。浩浩看见的背影，就是在二舅公司门口。可二舅什么时候这么热心了？",
+      "en": "That fits. The silhouette Haohao saw was right outside Second Uncle's company. But since when is Second Uncle so helpful?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "就是。他去年连我考公的报名费都没随，现在突然当起红娘来了。",
+      "en": "Exactly. Last year he didn't even chip in for my exam fee, and now he's suddenly playing matchmaker.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，一码归一码。你二舅那人是小气，可介绍对象是好事，你别什么都往坏处想。",
+      "en": "Wang Hao, one thing at a time. Your Second Uncle is stingy, sure, but setting people up is a good thing. Don't always assume the worst.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "可我还是犯嘀咕。二舅最近不是在搞什么投资项目吗？到处拉人，神神秘秘的。",
+      "en": "But I'm still suspicious. Isn't Second Uncle running some investment project lately? Recruiting people everywhere, all secretive.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这个……我也听说了。他上个月还问我手里有没有闲钱，我没理他。",
+      "en": "Well... I've heard about that too. Last month he even asked if I had spare cash. I ignored him.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "等等，那新娘是公司会计，管的不就是钱吗？这事有点意思了。",
+      "en": "Wait — if the bride is the company accountant, isn't she in charge of the money? Now this is getting interesting.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，您能不能再去打听一下，二舅那个公司到底是做什么的？",
+      "en": "Third Aunt, could you ask around some more about what Second Uncle's company actually does?",
+      "tone": "invite",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-ting-yi-xia"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这个你放心，我心里有数。不过你二舅比志强还嘴严，得找个合适的机会。",
+      "en": "Don't worry about that, I've got it handled. But your Second Uncle is even more tight-lipped than Zhiqiang — I'll need the right moment.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-you-shu",
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，下次您带两盒粽子去，一盒套大舅妈，一盒套二舅。",
+      "en": "Mom, next time take two boxes of zongzi — one for Aunt-in-law, one for Second Uncle.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你少贫嘴！有这工夫，多做两套题。",
+      "en": "Enough of your cheek! If you have time for that, do two more practice tests.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "诶，等一下，群里有新消息……是姥姥。她发了条语音。",
+      "en": "Hey, wait, there's a new message in the group... It's Grandma. She sent a voice message.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "姥姥？她不是上个月才学会发语音吗？说什么了？",
+      "en": "Grandma? Didn't she only learn to send voice messages last month? What did she say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "快放出来！声音开大点！",
+      "en": "Play it! Turn it up!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "姥姥说……\"这个婚，我不同意。\"",
+      "en": "Grandma says... \"This marriage — I don't approve.\"",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tao-hua",
+      "term": "套话",
+      "pinyin": "tào huà",
+      "meaningEn": "to trick someone into talking",
+      "register": "spoken",
+      "example": "你别套我话，我什么都不知道。",
+      "exampleEn": "Don't try to get it out of me, I don't know anything.",
+      "meaningZh": "用技巧让人说出实情",
+      "usageNote": "Gossip-adjacent; 套我的话 = trying to get it out of me.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ha-ha",
+      "term": "打哈哈",
+      "pinyin": "dǎ hāha",
+      "meaningEn": "to laugh it off; to dodge with jokes",
+      "register": "spoken",
+      "example": "我问他工资多少，他就跟我打哈哈。",
+      "exampleEn": "When I asked his salary he just laughed it off.",
+      "meaningZh": "开玩笑应付过去",
+      "usageNote": "For evasive answers.",
+      "level": 6
+    },
+    {
+      "id": "expr:ai-yu-mian-zi",
+      "term": "碍于面子",
+      "pinyin": "ài yú miànzi",
+      "meaningEn": "out of concern for face",
+      "register": "neutral",
+      "example": "碍于面子，她没当场拒绝。",
+      "exampleEn": "To save face, she didn't turn it down on the spot.",
+      "meaningZh": "因为顾及面子",
+      "usageNote": "A bit more formal than 抹不开面子; works in any register.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-chuan-le",
+      "term": "说穿了",
+      "pinyin": "shuō chuān le",
+      "meaningEn": "when you get right down to it",
+      "register": "spoken",
+      "example": "说穿了，他就是怕丢面子。",
+      "exampleEn": "When you get right down to it, he's just scared of losing face.",
+      "meaningZh": "把真相说出来",
+      "usageNote": "Strips away excuses to name the real motive; a bit sharper than 说白了.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-you-shu",
+      "term": "心里有数",
+      "pinyin": "xīnli yǒu shù",
+      "meaningEn": "to know what's what; have a good idea",
+      "register": "spoken",
+      "example": "你放心，这事我心里有数。",
+      "exampleEn": "Don't worry, I know what I'm doing here.",
+      "meaningZh": "心里清楚",
+      "usageNote": "Reassures that someone understands the situation without saying it all.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ting-yi-xia",
+      "term": "打听一下",
+      "pinyin": "dǎ tīng yī xià",
+      "meaningEn": "ask around; make inquiries",
+      "register": "spoken",
+      "example": "你帮我打听一下，那边还招不招人。",
+      "exampleEn": "Could you ask around whether they are still hiring?",
+      "meaningZh": "向别人询问情况",
+      "usageNote": "Soft and polite. 一下 makes it sound like a small favor.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yì mǎ guī yì mǎ",
+      "meaningEn": "that's a separate issue; one thing at a time",
+      "register": "spoken",
+      "example": "一码归一码，他帮过我，但这次确实是他不对。",
+      "exampleEn": "That's a separate matter: he's helped me, but this time he's in the wrong.",
+      "meaningZh": "两件事要分开说",
+      "usageNote": "Used to stop someone mixing two issues. Firm but not rude.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:fan-di-gu",
+    "expr:zui-yan"
+  ],
+  "mission": {
+    "question": "三姨为了打听消息去大舅妈家\"套话\"。你觉得亲戚之间这样打听，算关心还是多管闲事？你家里有没有这样的人？",
+    "questionEn": "Third Aunt went to Aunt-in-law's place to fish for information. Is digging like this between relatives caring or meddling? Is there someone like that in your family?",
+    "mustUse": [
+      "expr:tao-hua",
+      "expr:ai-yu-mian-zi"
+    ],
+    "starter": "说穿了，我觉得这是……",
+    "partnerRole": "sanyi"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:19:21.162Z",
+  "grading": {
+    "knownCoverage": 0.9370277078085643,
+    "challengeShare": 0.10275689223057644,
+    "coverageByLevel": {
+      "1": 0.6423173803526449,
+      "2": 0.7506297229219143,
+      "3": 0.818639798488665,
+      "4": 0.8816120906801007,
+      "5": 0.9143576826196473,
+      "6": 0.9370277078085643,
+      "7": 0.9672544080604534
+    },
+    "aboveLevel": [
+      "粽子",
+      "编排",
+      "小区",
+      "脱口而出",
+      "胡说",
+      "正经",
+      "捂",
+      "说闲话",
+      "娘",
+      "小气"
+    ],
+    "gradedAt": "2026-12-12T06:19:21.168Z"
+  }
+}

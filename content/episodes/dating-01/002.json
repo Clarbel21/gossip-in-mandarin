@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-002",
+  "seriesId": "dating-01",
+  "episode": 2,
+  "level": 6,
+  "title": "世界之窗",
+  "teaser": "王先生的\"伦敦\"原来是深圳世界之窗，可苏苏妈妈还在夸他。另一边，Coco又一次推掉了视频。",
+  "teaserEn": "Mr Wang's \"London\" turns out to be Shenzhen's Window of the World, yet Susu's mum is still singing his praises. Meanwhile, Coco cancels another video call.",
+  "previously": "苏苏和\"海归\"王先生相亲，对方中英夹杂，AA到五毛。小雅发现他朋友圈的\"伦敦\"照片，其实是在深圳世界之窗拍的。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoya",
+      "text": "苏苏，王先生的事，你后来查了没有？",
+      "en": "Susu, did you look further into Mr Wang?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "查了。我翻了他三年的朋友圈，\"纽约\"\"巴黎\"\"东京\"，全是世界之窗。他连埃菲尔铁塔都是在南山拍的。",
+      "en": "I did. I went through three years of his Moments — \"New York,\" \"Paris,\" \"Tokyo,\" all Window of the World. Even his Eiffel Tower was shot in Nanshan.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "那他到底出没出过国？",
+      "en": "So has he ever even been abroad?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "出过，去泰国旅游过一次。至于\"英国硕士\"，我托朋友查了，是一个网课，四个月，线上的。",
+      "en": "Once — a holiday in Thailand. As for the \"UK master's,\" I had a friend check: a four-month online course.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "吹牛皮吹到这份上，也算一种才华。",
+      "en": "Bragging to that extent is a kind of talent.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chui-niu-pi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "太过分了！苏苏，你直接在微信上问他，让他说清楚！",
+      "en": "That's too much! Susu, message him directly and make him explain!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我也想啊，可我妈跟他妈是三十年的老同学。我要是跟他撕破脸，我妈以后在同学群里还怎么待？",
+      "en": "I want to, but my mum and his mum have been classmates for thirty years. If I have it out with him, how will my mum face her classmate group?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这是两码事。你妈的友谊是你妈的，你的终身大事是你的，别混在一起。",
+      "en": "Those are two separate things. Your mum's friendship is hers; your life partner is yours. Don't mix them up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:liang-ma-shi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "道理我都懂，可我妈不这么想。她昨天还说：\"他就是爱面子一点，男人嘛，好面子正常。\"",
+      "en": "I get the logic, but my mum doesn't see it that way. Yesterday she said: \"He just cares about face a bit. Men like face, that's normal.\"",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "好面子和造假也是两码事啊。",
+      "en": "Liking face and faking things are two different things too.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-ma-shi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "最憋屈的是，他昨天又约我，说要请我看话剧，还说\"这次我买单\"。",
+      "en": "The most frustrating part — he asked me out again yesterday, to a play, and said \"this time it's on me.\"",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bie-qu"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "哟，这么抠门的人肯买单了，说明他是真看上你了。",
+      "en": "Ooh, someone that stingy offering to pay — he must really like you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kou-men"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "看上我有什么用？我跟他根本就没看对眼。一想到他算那五毛钱的样子，我就浑身难受。",
+      "en": "What good is that? We just don't click. Thinking about him calculating that fifty cents makes my skin crawl.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kan-dui-yan"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那你就放鸽子呗。答应了，到时候不去。",
+      "en": "Then just stand him up. Say yes, then don't show.",
+      "tone": "invite",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fang-ge-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "阿诚，你这是什么馊主意。放鸽子这招，最后理亏的是苏苏。",
+      "en": "Acheng, what a terrible idea. Stand him up and Susu's the one in the wrong.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fang-ge-zi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样……我就是随口一说嘛。",
+      "en": "How can you two be like this... I was just saying.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我倒觉得，最简单的办法，就是礼貌地拒绝。不用拆穿，就说\"我们不太合适\"，他心里有数。",
+      "en": "I actually think the simplest way is to decline politely. No need to expose him — just say \"we're not a good fit,\" and he'll get it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:wo-dao-jue-de"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "嗯……往好处想，至少他让我知道，我妈的\"人才库\"里，水分有多大。",
+      "en": "Hmm... looking on the bright side, at least he showed me how much padding there is in my mum's \"talent pool.\"",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:wang-hao-chu-xiang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "好了，王先生结案！该说Coco了吧？",
+      "en": "Okay, Mr Wang's case closed! Can we talk about Coco now?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "行，你说。这周视频了吗？",
+      "en": "Fine, go ahead. Did you video-call this week?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "……又没成。周一她说网不好，周三说在加班，周五说刚洗完头，不好看。",
+      "en": "...Didn't happen again. Monday she said her internet was bad, Wednesday she was working late, Friday she'd just washed her hair and didn't look good.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "三次。按我的经验，第四次就该说手机摔坏了。",
+      "en": "Three times. In my experience, the fourth will be \"I dropped my phone.\"",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "她不是那种人！她每天给我发早安，还记得我膝盖有伤，提醒我别练太猛。",
+      "en": "She's not like that! She sends me good morning every day and remembers my knee injury, telling me not to train too hard.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "阿诚，你别生气。可聊了三个月，一次视频都没有，换谁都会犯嘀咕吧？",
+      "en": "Acheng, don't be mad. But three months of chatting and not one video call — anyone would be suspicious, right?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "……我知道。所以我昨天跟她说，再不见面，我就当她不存在了。",
+      "en": "...I know. So yesterday I told her if we don't meet, I'll assume she doesn't exist.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "她怎么说？",
+      "en": "What did she say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "她刚回了。你们猜。",
+      "en": "She just replied. Guess.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "快说！",
+      "en": "Tell us!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "她说：\"好，下周五，就在你们常去的那家火锅店。\"",
+      "en": "She said: \"Okay. Next Friday, at that hotpot place you always go to.\"",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fang-ge-zi",
+      "term": "放鸽子",
+      "pinyin": "fàng gēzi",
+      "meaningEn": "to stand someone up",
+      "register": "slang",
+      "example": "说好七点见，他又放我鸽子。",
+      "exampleEn": "We said seven, and he stood me up again.",
+      "meaningZh": "答应了却不来",
+      "usageNote": "Very common among friends; 被放鸽子 = got stood up.",
+      "level": 6
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to have an open falling-out",
+      "register": "spoken",
+      "example": "都是邻居，没必要撕破脸。",
+      "exampleEn": "We're neighbours, no need to make it an open feud.",
+      "meaningZh": "公开闹翻",
+      "usageNote": "The point of no return in a conflict.",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-ma-shi",
+      "term": "两码事",
+      "pinyin": "liǎng mǎ shì",
+      "meaningEn": "two different things",
+      "register": "spoken",
+      "example": "会做题和会说出来是两码事。",
+      "exampleEn": "Being able to solve a problem and saying it out loud are two different things.",
+      "meaningZh": "两件性质不同的事",
+      "usageNote": "Used to correct a comparison.",
+      "level": 6
+    },
+    {
+      "id": "expr:wo-dao-jue-de",
+      "term": "我倒觉得",
+      "pinyin": "wǒ dào jué de",
+      "meaningEn": "personally I would say",
+      "register": "spoken",
+      "example": "我倒觉得这事没那么严重，先别急着吵。",
+      "exampleEn": "I would say it is not that serious — let us not argue yet.",
+      "meaningZh": "委婉提出跟别人不同的看法",
+      "usageNote": "Soft disagreement without confronting. 倒 carries the contrast.",
+      "level": 6
+    },
+    {
+      "id": "expr:wang-hao-chu-xiang",
+      "term": "往好处想",
+      "pinyin": "wǎng hǎo chù xiǎng",
+      "meaningEn": "look on the bright side",
+      "register": "spoken",
+      "example": "往好处想，至少我们还有时间准备。",
+      "exampleEn": "Look on the bright side — at least we still have time to prepare.",
+      "meaningZh": "从好的方面去想",
+      "usageNote": "Advice tone, gentle.",
+      "level": 6
+    },
+    {
+      "id": "expr:kan-dui-yan",
+      "term": "看对眼",
+      "pinyin": "kàn duì yǎn",
+      "meaningEn": "take a liking to each other; click",
+      "register": "spoken",
+      "example": "他俩一眼就看对眼了，进展特别快。",
+      "exampleEn": "They took a liking to each other immediately and things moved fast.",
+      "meaningZh": "一眼就看上、彼此合眼缘",
+      "usageNote": "Very spoken; about romantic or social chemistry.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-qu",
+      "term": "憋屈",
+      "pinyin": "biēqu",
+      "meaningEn": "to feel wronged and stifled",
+      "register": "spoken",
+      "example": "被领导当众批评，还不能解释，太憋屈了。",
+      "exampleEn": "Getting told off by the boss in public and not being able to explain is so frustrating.",
+      "meaningZh": "有委屈说不出来",
+      "usageNote": "For situations where you can't fight back, e.g. at work. Very common.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:chui-niu-pi",
+    "expr:kou-men"
+  ],
+  "mission": {
+    "question": "发现相亲对象在背景上说了谎，你会直接拆穿，还是不撕破脸、慢慢淡掉？为什么？",
+    "questionEn": "If you found out a blind date lied about their background, would you call them out directly, or avoid a confrontation and let it fade? Why?",
+    "mustUse": [
+      "expr:si-po-lian",
+      "expr:liang-ma-shi"
+    ],
+    "starter": "要是我，我不会撕破脸，因为……",
+    "partnerRole": "susu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-12T06:25:04.872Z",
+  "focus": {
+    "words": [
+      "塔"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9486081370449678,
+    "challengeShare": 0.08974358974358974,
+    "coverageByLevel": {
+      "1": 0.6809421841541756,
+      "2": 0.7987152034261242,
+      "3": 0.8565310492505354,
+      "4": 0.880085653104925,
+      "5": 0.9229122055674518,
+      "6": 0.9486081370449678,
+      "7": 0.9657387580299786
+    },
+    "aboveLevel": [
+      "之",
+      "才华",
+      "爱面子",
+      "造假",
+      "浑身",
+      "膝盖",
+      "都会",
+      "火锅"
+    ],
+    "gradedAt": "2026-12-12T06:25:04.880Z"
+  }
+}
