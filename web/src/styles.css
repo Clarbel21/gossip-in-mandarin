@@ -423,3 +423,7 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .drill-blurb { margin: 0; font-size: 14px; color: var(--muted); }
 .drill-next { margin: 0; font-size: 15px; color: var(--ink); }
 .drill-done { margin: 0; display: flex; align-items: center; gap: 6px; color: var(--green-text); font-size: 15px; }
+.drill-card.yellow { border-color: #ffe7a3; box-shadow: 0 4px 0 #ffe7a3; }
+.drill-card.yellow .progress > span { background: var(--yellow); }
+.drill-card.coral { border-color: var(--coral-line); box-shadow: 0 4px 0 var(--coral-line); }
+.drill-card.coral .progress > span { background: var(--coral); }

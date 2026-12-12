@@ -29,8 +29,20 @@ export const EXPRESSION_INDEX: Record<string, Expression & { episodeId: string }
   return out
 })()
 
-// HSK word drills (contracts §9): HSK 5–6 words the stories don't use, each with
-// an original example sentence. Ids are `hsk:<word>`, kept apart from `expr:` ids.
-const drillModules = import.meta.glob('../../content/drills/hsk-words.json', { eager: true, import: 'default' }) as Record<string, { words: (Expression & { level: number })[] }>
-export const DRILL_WORDS: (Expression & { level: number })[] = Object.values(drillModules).flatMap((d) => d.words ?? [])
+// HSK word drills (contracts §9): HSK words the stories don't use, each with
+// an original example sentence. Ids are `hsk:<word>` (and `gram:<grammarId>` for
+// HSK 7–9 grammar), kept apart from `expr:` ids.
+export type DrillWord = Expression & { level: number; grammarId?: string }
+const drillModules = import.meta.glob('../../content/drills/hsk-words.json', { eager: true, import: 'default' }) as Record<string, { words: DrillWord[] }>
+export const DRILL_WORDS: DrillWord[] = Object.values(drillModules).flatMap((d) => d.words ?? [])
 export const DRILL_INDEX: Record<string, Expression> = Object.fromEntries(DRILL_WORDS.map((w) => [w.id, w]))
+
+// HSK 7–9 drills are big (~5,000 items), so they load in their own chunk after
+// the first screen instead of sitting in the main bundle.
+export async function loadAdvancedDrills(): Promise<{ words: DrillWord[]; grammar: DrillWord[] }> {
+  const [w, g] = await Promise.all([
+    import('../../content/drills/hsk79-words.json'),
+    import('../../content/drills/hsk79-grammar.json'),
+  ])
+  return { words: (w.default as { words: DrillWord[] }).words, grammar: (g.default as { points: DrillWord[] }).points }
+}

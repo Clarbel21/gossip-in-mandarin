@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { EpisodeV2 } from './types'
-import { EPISODES, SERIES, EXPRESSION_INDEX, DRILL_WORDS, DRILL_INDEX } from './content'
+import { EPISODES, SERIES, EXPRESSION_INDEX, DRILL_WORDS, DRILL_INDEX, loadAdvancedDrills } from './content'
+import type { DrillWord } from './content'
 import { addExpressions, addXp, completeEpisode, dueToday, gradeExpression, loadState, markUsedInSpeech, saveState } from './state/learner'
 import { buildLesson } from './lesson/build.mjs'
 import type { Exercise } from './lesson/build.mjs'
@@ -93,7 +94,11 @@ export default function App() {
 
   const pool = useMemo(() => Object.values(EXPRESSION_INDEX), [])
   // Daily review covers story expressions and learned HSK drill words alike.
-  const reviewIndex = useMemo(() => ({ ...EXPRESSION_INDEX, ...DRILL_INDEX }), [])
+  // HSK 7–9 drills arrive a moment after start (own chunk); until then only 5–6 show.
+  const [advanced, setAdvanced] = useState<DrillWord[]>([])
+  useEffect(() => { loadAdvancedDrills().then((d) => setAdvanced([...d.words, ...d.grammar])).catch(() => {}) }, [])
+  const drillWords = useMemo(() => [...DRILL_WORDS, ...advanced], [advanced])
+  const reviewIndex = useMemo(() => ({ ...EXPRESSION_INDEX, ...DRILL_INDEX, ...Object.fromEntries(advanced.map((w) => [w.id, w])) }), [advanced])
   const [drillActive, setDrillActive] = useState(false)
   // A review quiz hides the tab bar like a lesson; the empty state keeps it.
   const [reviewActive, setReviewActive] = useState(false)
@@ -155,7 +160,7 @@ export default function App() {
         <div className="app-banner" role="status">离线中 · 剧集和复盘照样能用</div>
       )}
       <main className="app-main" ref={mainRef}>
-        {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} onDrills={() => setTab('drills')} drillWords={DRILL_WORDS} />}
+        {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} onDrills={() => setTab('drills')} drillWords={drillWords} />}
         {tab === 'player' && openEp && (
           <Player episode={openEp} onBack={() => setTab('feed')} onFinished={finishedListening} />
         )}
@@ -195,7 +200,7 @@ export default function App() {
           </>
         )}
         {tab === 'drills' && (
-          <Drills words={DRILL_WORDS} learner={learner} onFinish={finishedDrill} onHome={() => setTab('feed')} onActive={setDrillActive} />
+          <Drills words={drillWords} learner={learner} onFinish={finishedDrill} onHome={() => setTab('feed')} onActive={setDrillActive} />
         )}
         {tab === 'progress' && <Progress learner={learner} onBack={() => setTab('profile')} />}
       </main>
