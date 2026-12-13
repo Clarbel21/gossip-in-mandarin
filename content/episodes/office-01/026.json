@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-026",
+  "seriesId": "office-01",
+  "episode": 26,
+  "level": 6,
+  "title": "小林说实话了",
+  "teaser": "小林照实说了一切，结果丽丽最后那句话，让周姐的脸一下就变了。",
+  "teaserEn": "Xiaolin decides to tell HR the truth — but Lili's last line makes Zhou Jie's face change instantly.",
+  "previously": "裁员名单流出，周姐名字排第一，可丽丽说大家看到的不是真正的名单。王总居然亲自插手新项目，丽丽约小林今天再谈一次。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，你们俩都在呢？正好。我今天去找丽丽，照实说了，一句没瞒。",
+      "en": "Hey, you're both here? Perfect. I went to see Lili today and told her the truth — didn't hold anything back.",
+      "tone": "hook",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zhao-shi-shuo"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "……全说了？连小美跟你说的那句都说了？",
+      "en": "...Everything? Even what Xiaomei told you?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你先听我说完。我进她办公室之前，以为又是走形式，问两句就打发我走。",
+      "en": "No, hear me out first. Before I went in, I figured it'd just be a formality — a couple of questions and she'd send me off.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-xing-shi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "结果她第一个问题就问：名单到底是谁传出去的。我当时心里没底，手心全是汗。",
+      "en": "But her first question was: who leaked the list? I had no idea what to expect — palms sweating like crazy.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-mei-di"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "那你怎么答的？该不会把小美也搭进去了吧。",
+      "en": "So what did you say? Don't tell me you dragged Xiaomei into it.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我只说小美走之前劝过我一句，让我别信那份名单。别的真没提。",
+      "en": "I only said Xiaomei warned me before she left — told me not to trust that list. Nothing else, honestly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "然后呢？丽丽什么反应。",
+      "en": "And then? How did Lili react?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "这才是离谱的地方——她一点不惊讶，就说：搞了半天，HR早就知道那份名单是假的。",
+      "en": "Here's the crazy part — she wasn't surprised at all. She just said: turns out HR already knew the list was fake.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "等会儿，假的？那外面传的算什么，表演吗？",
+      "en": "Wait, fake? Then what's been going around outside — a performance?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "她说真的名单在王总手里，是为了一个新项目。剩下的，她就笑，不说了。",
+      "en": "She said the real list is in the boss's hands, for some new project. The rest, she just smiled and wouldn't say.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "新项目我知道。要收购一家做招生的教育公司，往下面的城镇扩张。",
+      "en": "I know about the new project. They're acquiring an education company that does student recruitment, expanding into smaller towns.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "收购？这明摆着是要放弃我们现在这块业务啊。你品，你细品。",
+      "en": "Acquisition? This is clearly them abandoning our current business. Think about it. Think hard.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ming-bai-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "别吧，那名单是假的，可我总觉得丽丽找我谈，不是关心我。",
+      "en": "Come on, don't say that. The list was fake, but I still feel like Lili talking to me wasn't out of concern.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不然呢？她在找背锅的人。你把实话交出去，她未必买账。",
+      "en": "What else? She's looking for a scapegoat. You handed her the truth — she may not even appreciate it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "就是说啊……我掏心掏肺，结果感觉自己反而更悬乎了。",
+      "en": "Exactly... I poured my heart out, and now I feel like I'm in an even more precarious spot.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xuan-hu"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。这一码归一码，丽丽递台阶，你接住了，算是帮她补台，不是拆自己的台。",
+      "en": "Listen to me. These are two separate things. Lili offered you an opening, you took it — that's backing her up, not undermining yourself.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-tai",
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "补台？我怎么听着像是给她递刀。",
+      "en": "Backing her up? Sounds more like handing her a knife to me.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "说穿了，这事儿没那么简单。王总那个人……算了，不说了。小林，接下来你自己看着办。",
+      "en": "To put it plainly, this isn't that simple. The boss, he... never mind. Xiaolin, from here on, play it by ear.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-chuan-le",
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "看着办……行吧。反正我现在说什么都像错的。",
+      "en": "Play it by ear... fine. Either way, everything I say now sounds wrong.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "对了，随口问一句——丽丽还问什么了？",
+      "en": "Oh, just casually asking — did Lili ask you anything else?",
+      "tone": "curious",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "ajie",
+      "text": "周姐，你这一问的语气，怎么跟审犯人似的。",
+      "en": "Zhou Jie, the way you asked that — sounds like you're interrogating a suspect.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "其实……还有最后一句。我犹豫了很久要不要说。",
+      "en": "Actually... there was one last thing. I hesitated a long time over whether to say it.",
+      "tone": "confiding",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "说。",
+      "en": "Say it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "丽丽说，往外递消息的那个人，用的是……周姐的电脑。",
+      "en": "Lili said the person who leaked the message used... Zhou Jie's computer.",
+      "tone": "twist",
+      "pauseAfterMs": 1000
+    },
+    {
+      "speaker": "ajie",
+      "text": "……不会吧。茶水间怎么突然这么安静。",
+      "en": "...No way. Why did the pantry suddenly go this quiet?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小林，听清楚。我昨天，压根没开过那台电脑。",
+      "en": "Xiaolin, hear me clearly. Yesterday, I never even turned on that computer.",
+      "tone": "deadpan",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那要是有人想栽赃周姐……这事咱们报不报？你们说，报给谁？",
+      "en": "Then if someone's trying to frame Zhou Jie... do we report this? Tell me — report to whom?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhao-shi-shuo",
+      "term": "照实说",
+      "pinyin": "zhào shí shuō",
+      "meaningEn": "to tell it exactly as it is; to stick to the facts",
+      "register": "spoken",
+      "example": "警察问什么，你就照实说，别自己编。",
+      "exampleEn": "Answer the police exactly as it happened — don't make things up.",
+      "meaningZh": "按照事实说，不加隐瞒",
+      "usageNote": "Common in everyday talk, especially when deciding whether to be honest with a boss or authority. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-mei-di",
+      "term": "心里没底",
+      "pinyin": "xīn li méi dǐ",
+      "meaningEn": "to feel unsure; to have no confidence about the outcome",
+      "register": "spoken",
+      "example": "面试前一晚我翻来覆去睡不着，心里一点底都没有。",
+      "exampleEn": "The night before the interview I couldn't sleep — I had zero confidence.",
+      "meaningZh": "心里不确定、不踏实",
+      "usageNote": "Very common spoken phrase for anxiety before something uncertain. Casual, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-xing-shi",
+      "term": "走形式",
+      "pinyin": "zǒu xíngshì",
+      "meaningEn": "to go through the motions; a mere formality",
+      "register": "spoken",
+      "example": "那个投票就是走形式，结果早就定好了。",
+      "exampleEn": "That vote was just a formality — the result was decided long ago.",
+      "meaningZh": "只做样子，不是真的",
+      "usageNote": "Often slightly critical — implies the process doesn't really matter. Safe in most contexts.",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-zhang",
+      "term": "买账",
+      "pinyin": "mǎi zhàng",
+      "meaningEn": "to buy it; to accept or appreciate (someone's effort/excuse)",
+      "register": "spoken",
+      "example": "他道了三次歉，客户还是不买账。",
+      "exampleEn": "He apologized three times, but the client still wouldn't have it.",
+      "meaningZh": "承认、接受对方的做法或说法",
+      "usageNote": "Usually used in the negative: 不买账. Casual, common in workplace gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-tai",
+      "term": "补台",
+      "pinyin": "bǔ tái",
+      "meaningEn": "to back someone up; to help save a situation",
+      "register": "spoken",
+      "example": "开会他卡壳的时候，多亏同事帮他补台。",
+      "exampleEn": "When he got stuck in the meeting, luckily a colleague stepped in to save him.",
+      "meaningZh": "帮人把场面圆回来，不让事情砸了",
+      "usageNote": "Workplace-flavored, opposite of 拆台. Neutral, often used with 帮他/给她.",
+      "level": 6
+    },
+    {
+      "id": "expr:gao-le-ban-tian",
+      "term": "搞了半天",
+      "pinyin": "gǎo le bàn tiān",
+      "meaningEn": "turns out, after all this time...; so all along...",
+      "register": "spoken",
+      "example": "搞了半天，遥控器一直在你兜里？",
+      "exampleEn": "So the remote was in your pocket the whole time?",
+      "meaningZh": "表示弄了半天才发现真相，带点无奈或惊讶",
+      "usageNote": "Very colloquial, slightly exasperated. Often starts the reveal: 搞了半天，原来是这样.",
+      "level": 5
+    },
+    {
+      "id": "expr:ming-bai-zhe",
+      "term": "明摆着",
+      "pinyin": "míng bǎi zhe",
+      "meaningEn": "obviously; plainly evident",
+      "register": "spoken",
+      "example": "他每次都躲着她走，明摆着不想跟她说话。",
+      "exampleEn": "He always walks the other way when he sees her — obviously he doesn't want to talk.",
+      "meaningZh": "很明显、不用说都能看出来",
+      "usageNote": "Strong but everyday. Often starts a clause: 这明摆着是……",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yī mǎ guī yī mǎ",
+      "meaningEn": "one thing is one thing; let's keep the two matters separate",
+      "register": "spoken",
+      "example": "他帮过我是真的，可这次做错了也得罚，一码归一码。",
+      "exampleEn": "It's true he helped me before, but if he messes up this time he still gets punished — these are two separate things.",
+      "meaningZh": "两件事分开算，不能混在一起",
+      "usageNote": "Used to stop someone from mixing two issues. Firm but not rude, common in arguments and advice.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-chuan-le",
+    "expr:kan-zhe-ban",
+    "expr:xuan-hu"
+  ],
+  "mission": {
+    "question": "丽丽说递消息的人用的是周姐的电脑，这明摆着有人想栽给周姐——你会去找丽丽当面对质，还是先装不知道、自己悄悄查？",
+    "questionEn": "Lili says the leak came from Zhou Jie's computer — clearly someone's framing her. Would you confront Lili directly, or play dumb and investigate quietly?",
+    "mustUse": [
+      "expr:ming-bai-zhe",
+      "expr:xin-li-mei-di"
+    ],
+    "starter": "要是我，我肯定……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:42:25.881Z",
+  "focus": {
+    "words": [
+      "招生",
+      "城镇"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9644670050761421,
+    "challengeShare": 0.08629441624365482,
+    "coverageByLevel": {
+      "1": 0.6192893401015228,
+      "2": 0.7791878172588832,
+      "3": 0.8578680203045685,
+      "4": 0.8908629441624365,
+      "5": 0.9365482233502538,
+      "6": 0.9644670050761421,
+      "7": 0.9873096446700508
+    },
+    "aboveLevel": [
+      "瞒",
+      "谱",
+      "惊讶",
+      "说真的",
+      "扩张",
+      "实话",
+      "语气",
+      "审",
+      "栽"
+    ],
+    "gradedAt": "2026-12-13T02:42:25.887Z"
+  }
+}
