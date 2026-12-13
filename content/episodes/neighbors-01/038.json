@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-038",
+  "seriesId": "neighbors-01",
+  "episode": 38,
+  "level": 6,
+  "title": "小舅子提前来了",
+  "teaser": "王奶奶的弟弟提前两天到了杭州，还托人给孙大爷带了句话，全楼都炸了。",
+  "teaserEn": "Wang's brother shows up two days early and sends Old Sun a message — the whole building explodes.",
+  "previously": "邮局送来一封一九八六年从西藏寄给王奶奶的信，刘阿姨念完后，王奶奶的弟弟在视频里说下个月要亲自来，见见那个姓孙的。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "刘姨！老陈叔！出大事了，王奶奶的弟弟根本没等下个月，今天上午人就到杭州了！",
+      "en": "Ayi! Uncle Chen! Huge news — Granny Wang's brother didn't wait for next month. He arrived in Hangzhou this morning!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "不可能吧，群里说得有鼻子有眼的？他视频里明明说下个月才来。",
+      "en": "No way. People in the group chat make it sound so convincing, but he clearly said next month in the video call.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "有人拍到他在对面宾馆办入住，截图都发群里了，你自己看！",
+      "en": "Someone photographed him checking into the hotel across the street. The screenshot's in the group — see for yourself!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎哟，好家伙，还真是他！这不提前了整整两天吗？这像话吗？",
+      "en": "Oh wow, good grief, it really is him! A whole two days early? What is he thinking?",
+      "tone": "surprised",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:hao-jia-huo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "现在群里都传疯了，有人说他这次回来是要翻四十年的旧账，绝了。",
+      "en": "The group chat is going crazy. Some say he came back to dig up forty-year-old grudges. Incredible.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jue-le"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这跟快递一样，寄件人不着急，收件人急了也没用。人家这是提前签收了。",
+      "en": "Hmm... it's just like a package. If the sender isn't in a hurry, the recipient being impatient doesn't help. He's just signing for it early.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈你别打比方了。我跟你讲道理啊，当年就是孙大爷和王奶奶的事，闹得她弟弟远走西藏，四十年没回来。",
+      "en": "Chen, spare me the analogies. Let me tell you how it is — it was the business between Old Sun and Granny Wang that drove her brother off to Tibet for forty years.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "等等，那他这次回来，是不是冲着孙大爷来的？",
+      "en": "Wait — so is he back because of Old Sun?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那可不。这人来者不善，你等着瞧吧。",
+      "en": "Of course. That man comes with bad intentions, just you wait.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lai-zhe-bu-shan"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "最吓人的是，他托广场舞的人给孙大爷带了句话，说“来杭州之前，先来看看老朋友”。",
+      "en": "The scariest part — he asked someone from the dance group to pass a message to Old Sun: 'Before coming to Hangzhou, I want to see an old friend first.'",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "听着客气，其实话里有话，明摆着来者不善。孙大爷又死要面子，摆了四十年架子，这下骑虎难下了。",
+      "en": "It sounds polite, but there's a hidden barb — clearly trouble coming. And Old Sun is so proud, having put on airs for forty years. Now he can't back down.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lai-zhe-bu-shan"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……姓孙的这些年谁的话都不听，在业委会里说一不二，挺吃得开的，就是有点不合群，遛弯都一个人。",
+      "en": "Hmm... Old Sun never listens to anyone, calls all the shots in the owners' committee — pretty influential there. Bit of a loner too — even takes his walks alone.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chi-de-kai",
+        "expr:bu-he-qun"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那正好，我去两头传话！我跟王奶奶几十年的交情，把她和孙大爷约到花园里谈，也算卖个人情。",
+      "en": "Perfect, I'll relay messages between the two! Granny Wang and I go back decades — I'll set up a garden meeting and do them both a favor.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，您这不是调解，是拉横幅……全楼都得围观。",
+      "en": "Ayi, that's not mediation, that's putting up a banner... the whole building will come watch.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你打什么岔？我这是给两家立规矩，把话说开，像话吗？",
+      "en": "Don't butt in! I'm setting ground rules for both sides and getting everything out in the open. Isn't that how it should be?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:li-gui-ju"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，我支持，我支持还不行吗。",
+      "en": "...Fine, I support you, happy now?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "不瞒你说，孙大爷这四十年，其实每年都往西藏寄东西。收件人不是王奶奶的弟弟，是另外一个人——",
+      "en": "Not gonna lie to you — for the past forty years, Old Sun has been sending things to Tibet every year. But the recipient wasn't Granny Wang's brother. It was someone else—",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "谁？！老陈叔你别停啊，另外一个人是谁？",
+      "en": "Who?! Uncle Chen, don't stop there — who was it?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "嘘——孙大爷遛弯过来了。我可什么都没说啊。",
+      "en": "Shh — Old Sun's walking by. I never said a thing.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎呀你个老陈，卖什么关子！老孙走远了，快接着说！",
+      "en": "Oh Chen, stop keeping us in suspense! He's gone now, keep talking!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "你先听我说完——话到嘴边我先扫个件。嗯……回头再说，回头再说。",
+      "en": "Let me finish first— actually, let me just scan this package. Hmm... I'll tell you later, later.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧，都说到这份上了？行，多谢提醒，我知道我永远别想从你嘴里听到结尾。",
+      "en": "Seriously? You got this far? Fine, thanks a lot for the heads-up — I now know I'll never hear the ending from you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-xie-ti-xing"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "上回我约王奶奶谈信的事，老孙就放过一次鸽子，这回再放，这事儿就没下文了！",
+      "en": "Last time I set up a talk with Granny Wang about the letter, Old Sun stood us up. If he does it again, this whole thing will go nowhere!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……不过我琢磨着，这回他不敢放鸽子。快递都送到家门口了，还能不收？",
+      "en": "Hmm... but I have a feeling he won't dare stand her up this time. When the package is at your door, how can you not accept it?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fang-ge-zi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "哎，门口那位是干吗的？搬了一箱东西进来，看着不像我们小区的。",
+      "en": "Hey, who's that at the door? He's carrying a big box — doesn't look like he's from our complex.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "不知道，五十多岁，晒得挺黑，这箱子……上面写的是西藏特产？",
+      "en": "No idea. Fifties, quite tanned, and that box... does the label say it's from Tibet?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他说什么？“请问，孙建国是住这栋楼吗？”——完了完了，孙大爷不就叫孙建国吗！",
+      "en": "What did he say? 'Excuse me, does Sun Jianguo live in this building?' — Oh no, that IS Old Sun's name!",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他提前两天上门了！这可怎么收场……",
+      "en": "He showed up two days early! How is this going to end...",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "都别说话，低头扫件。嗯……小伙子，你也扫你的件，别抬头。",
+      "en": "Everyone quiet, look down, keep scanning. Hmm... Xiao Tang, you keep scanning too — don't look up.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fang-ge-zi",
+      "term": "放鸽子",
+      "pinyin": "fàng gē zi",
+      "meaningEn": "to stand someone up",
+      "register": "slang",
+      "example": "我等了半个小时，他又放我鸽子，下次再也不约他了。",
+      "exampleEn": "I waited half an hour and he stood me up again. I'm never making plans with him.",
+      "meaningZh": "约好了却不来，失约",
+      "usageNote": "非常常用的口语，带埋怨语气，朋友之间用完全没问题。",
+      "level": 5
+    },
+    {
+      "id": "expr:jue-le",
+      "term": "绝了",
+      "pinyin": "jué le",
+      "meaningEn": "amazing / unbelievable / too much (can be praise or disbelief)",
+      "register": "slang",
+      "example": "这家店的奶茶排队两个小时？绝了，我还是在家泡茶吧。",
+      "exampleEn": "A two-hour line at that bubble tea shop? Unbelievable — I'll just make tea at home.",
+      "meaningZh": "表示惊叹，可以说好得不得了，也可以说离谱",
+      "usageNote": "年轻人常用，语气可以正可以反，根据上下文判断是夸还是吐槽。",
+      "level": 5
+    },
+    {
+      "id": "expr:chi-de-kai",
+      "term": "吃得开",
+      "pinyin": "chī de kāi",
+      "meaningEn": "to be popular / well-connected and get things done easily in a certain circle",
+      "register": "spoken",
+      "example": "他人缘好，在哪儿都吃得开，刚来公司一个月就认识所有人了。",
+      "exampleEn": "He's got great people skills — he gets along everywhere. One month at the new company and he already knows everyone.",
+      "meaningZh": "在某个人群或地方很受欢迎、混得好",
+      "usageNote": "中性偏口语，常用来描述某人在某个圈子里混得好，可带羡慕也可带讽刺。",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-he-qun",
+      "term": "不合群",
+      "pinyin": "bù hé qún",
+      "meaningEn": "to not fit in; antisocial; a loner",
+      "register": "spoken",
+      "example": "部门聚餐他从来不去，时间长了大家觉得他有点不合群。",
+      "exampleEn": "He never comes to team dinners, so over time people think he doesn't fit in.",
+      "meaningZh": "不爱跟大家来往，融不进集体",
+      "usageNote": "日常口语，常用来背后评价人，语气不算恶毒但带点批评。",
+      "level": 5
+    },
+    {
+      "id": "expr:lai-zhe-bu-shan",
+      "term": "来者不善",
+      "pinyin": "lái zhě bú shàn",
+      "meaningEn": "the visitor comes with bad intentions; trouble is coming",
+      "register": "spoken",
+      "example": "他突然主动上门道歉，还带了礼物，我看是来者不善，肯定有别的目的。",
+      "exampleEn": "He suddenly showed up to apologize with a gift — I smell an agenda. Trouble never comes alone.",
+      "meaningZh": "来的人带着敌意或目的，不是善茬",
+      "usageNote": "常跟“善者不来”连用，用来提醒别人小心某个来意不明的人。",
+      "level": 6
+    },
+    {
+      "id": "expr:duo-xie-ti-xing",
+      "term": "多谢提醒",
+      "pinyin": "duō xiè tí xǐng",
+      "meaningEn": "thanks for the heads-up (sometimes said sarcastically)",
+      "register": "spoken",
+      "example": "“你迟到了。”“多谢提醒，我今天就是故意晚来的。”",
+      "exampleEn": "\"You're late.\" \"Oh, thanks for the heads-up — I came late on purpose today.\"",
+      "meaningZh": "感谢别人提醒，有时是反话，表达不满",
+      "usageNote": "本义是客气话，但重读时是讽刺，相当于“你不说我也知道”。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:hao-jia-huo",
+    "expr:li-gui-ju"
+  ],
+  "mission": {
+    "question": "刘阿姨想主动约王奶奶和孙大爷见面，你觉得她是真热心还是在卖人情？要是你是小唐，你拦还是不拦？",
+    "questionEn": "Liu Ayi wants to arrange a meeting between Granny Wang and Old Sun. Do you think she's genuinely helping or trading favors? If you were Xiao Tang, would you stop her?",
+    "mustUse": [
+      "expr:lai-zhe-bu-shan"
+    ],
+    "starter": "我觉得刘阿姨这是在……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T07:41:57.412Z",
+  "grading": {
+    "knownCoverage": 0.9318181818181818,
+    "challengeShare": 0.11518324607329843,
+    "coverageByLevel": {
+      "1": 0.6241258741258742,
+      "2": 0.7447552447552448,
+      "3": 0.8164335664335665,
+      "4": 0.8688811188811189,
+      "5": 0.9108391608391608,
+      "6": 0.9318181818181818,
+      "7": 0.972027972027972
+    },
+    "aboveLevel": [
+      "姨",
+      "截",
+      "哎",
+      "吓人",
+      "架子",
+      "业",
+      "遛",
+      "交情",
+      "情",
+      "岔",
+      "瞒",
+      "哎呀",
+      "结尾",
+      "放过",
+      "鸽子",
+      "文",
+      "琢磨",
+      "小区",
+      "不知",
+      "特产",
+      "栋"
+    ],
+    "gradedAt": "2026-12-13T07:41:57.422Z"
+  }
+}

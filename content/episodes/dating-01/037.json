@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-037",
+  "seriesId": "dating-01",
+  "episode": 37,
+  "level": 6,
+  "title": "论文导师来了",
+  "teaser": "小雅要带的相亲对象，居然是Coco大学的论文导师，这下火锅桌要炸了。",
+  "teaserEn": "The blind date Xiaoya wants to bring turns out to be Coco's thesis advisor from college — this hotpot table is about to explode.",
+  "previously": "三人约好每月最后一个周五必须回这家火锅店，小雅说下次她也带一个人来。结果照片一发过去，Coco回了句：这不是我大学的论文导师吗？",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，这事儿有内幕！我把小雅发来的照片放大看了三遍，越看越不对劲。",
+      "en": "I'm telling you guys, there's a backstory here! I zoomed in on the photo Xiaoya sent three times, and the more I looked, the more something felt off.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "什么内幕，你先让我涮个毛肚。照片我都看了，挺斯文的啊，像老师。",
+      "en": "What backstory? Let me at least cook my tripe first. I've seen the photo — he looks decent, like a teacher.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "问题是Coco刚才回了句话，直接把我看懵了。她说：这不就是我大学的论文导师吗？",
+      "en": "The problem is Coco just replied with something that blew my mind. She said: isn't this my thesis advisor from college?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。我就问一句，论文导师怎么了？介绍人只说是大学老师，没说教过谁。",
+      "en": "Stop. I'll ask just one thing — so what if he's a thesis advisor? The matchmaker only said he's a university teacher, never said who he taught.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "小雅你这冷静的样子，特别像我那报表复核出问题的客户。先声明啊，我就是看热闹的。",
+      "en": "Xiaoya, you look as calm as my clients do when a report has a problem in review. Just so we're clear, I'm only here for the drama.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "哎呀不行，我装不下去了，我笑场了。这剧情也太巧了吧，概率得往百分之五以下算。",
+      "en": "Okay no, I can't keep a straight face, I'm cracking up. What are the odds of this plot? I'd have to calculate it below five percent.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-chang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们别笑了，Coco那句话后面还跟着三个感叹号，肯定有事。我现在就视频她，当面对质！",
+      "en": "Stop laughing, you two — Coco's message had three exclamation marks after it. Something's definitely up. I'm video-calling her right now, face to face!",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？先别激动，等等她怎么说。",
+      "en": "Where's the evidence? Calm down, let's hear what she says first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "接通了接通了……Coco你听好，我朋友相亲的对象，是不是你论文导师？……真的是？！",
+      "en": "It's connecting, it's connecting... Coco, listen — the guy my friend is set up with, is he your thesis advisor? ...It really IS him?!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "电话开免提，凑近点。……他说什么？评她论文打回来三次？",
+      "en": "Put it on speaker, closer.... What's he saying? He sent her thesis back three times for revisions?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "不止，她答辩前他还老给她下绊子，故意不给材料。Coco你慢点说，我记不过来了。",
+      "en": "Not only that — before her defense he kept setting traps for her, withholding materials on purpose. Coco, slow down, I can't keep up.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-ban-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "他还好意思说我朋友毛病多？小雅这种人一句重话都懒得说的。",
+      "en": "And he still has the nerve to say my friend is difficult? Xiaoya is the type who can't even be bothered to say a harsh word.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hai-hao-yi-si-shuo"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "她说这老师当面一套背后一套，她跟他处不来，答辩差点被他卡掉……你们怎么这样看我，我说的是实话。",
+      "en": "She says this teacher is two-faced, that she and he just couldn't get along, and he almost failed her at the defense... Why are you all looking at me like that? I'm just quoting her.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chu-bu-lai"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "别糊弄我。当面一套背后一套，具体是哪一套？时间线给我捋清楚。",
+      "en": "Don't fob me off. Two-faced — which face exactly? Lay out the timeline for me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-hu-nong-wo"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "她说面上夸你论文选题好，转头在组会上说你数据靠不住。行了先别说了，Coco气得直接挂了。",
+      "en": "She says he praised her thesis topic to her face, then told the seminar her data was unreliable. Okay, enough — Coco got so mad she hung up right away.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "你们帮我分析分析：同一个人，我给这种前后矛盾的打分，综合评分顶多四分半。越算我越闹心。",
+      "en": "Help me analyze: scoring someone this inconsistent, I'd give him four and a half at most. The more I calculate, the more it stresses me out.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "这才不是小事！Coco受了多大委屈，下周我得冲上去让那位老师当着大家的面赔不是！",
+      "en": "This is not a small thing! Coco suffered so much — next week I'll charge in and make that teacher apologize to her in front of everyone!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pei-bu-shi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "用不着你冲上去，人家是Coco的仇人，不是你教练课上的杠铃，说举就举。",
+      "en": "Nobody needs you charging in. He's Coco's enemy, not a barbell in your class — you can't just pick him up whenever you feel like it.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "实话告诉你们，我跟这老师吃过一次饭。句句要赢，我说东他说西，我其实也跟他处不来。",
+      "en": "Truth is, I've already had a meal with this teacher. He has to win every single exchange — I say east, he says west. Honestly, I can't get along with him either.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chu-bu-lai"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "那你还打算去？介绍人可是我妈，你这是硬撑吧。",
+      "en": "And you were still planning to go? My mom's the matchmaker — weren't you just toughing it out?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ying-cheng"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "本来想再试一次，算给面子。现在不用了，下周我直接走人，不带他，也不赴这个约。",
+      "en": "I was going to give it one more try, out of courtesy. Not anymore — next week I'm simply walking away. I'm not bringing him, and I'm not keeping the date.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:zou-ren"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "放宽心，我妈那边我去说，就说你出差——哎，等下，我妈电话打进来了。",
+      "en": "Relax, I'll handle my mom — I'll just say you're on a business trip. Wait, hold on, my mom's calling.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fang-kuan-xin"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "妈……什么？老师主动联系你了？还说他下周想带一位特别的学生一起来吃火锅？",
+      "en": "Mom... What? The teacher reached out to you? And he wants to bring a special student to hotpot next week?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "把手机给我。……学生？叫什么名字？",
+      "en": "Give me the phone.... A student? What's the student's name?",
+      "tone": "twist",
+      "pauseAfterMs": 1000
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bie-hu-nong-wo",
+      "term": "别糊弄我",
+      "pinyin": "bié hù nong wǒ",
+      "meaningEn": "don't fob me off / don't feed me nonsense",
+      "register": "spoken",
+      "example": "你说他没看见你消息？别糊弄我，他朋友圈十分钟前还更新了。",
+      "exampleEn": "You're saying he didn't see your message? Don't fob me off — he updated his Moments ten minutes ago.",
+      "meaningZh": "别骗我、别敷衍我",
+      "usageNote": "Used when you suspect someone is giving you a watered-down or dodgy version of the truth. Firm but not rude; common between friends pressing for details.",
+      "level": 5
+    },
+    {
+      "id": "expr:hai-hao-yi-si-shuo",
+      "term": "还好意思说",
+      "pinyin": "hái hǎo yìsi shuō",
+      "meaningEn": "how dare you still say that / you have the nerve",
+      "register": "spoken",
+      "example": "你天天迟到，还好意思说我们效率低？",
+      "exampleEn": "You're late every day, and you still have the nerve to call us inefficient?",
+      "meaningZh": "指责对方做了亏心或矛盾的事还敢开口",
+      "usageNote": "Mildly accusatory but everyday; used when someone criticizes others despite being at fault themselves.",
+      "level": 5
+    },
+    {
+      "id": "expr:xia-ban-zi",
+      "term": "下绊子",
+      "pinyin": "xià bànzi",
+      "meaningEn": "to sabotage someone, secretly trip them up",
+      "register": "spoken",
+      "example": "他表面上跟你称兄道弟，背地里净给你下绊子。",
+      "exampleEn": "He acts like your best friend to your face, but he's constantly sabotaging you behind your back.",
+      "meaningZh": "暗中使坏、给人设置障碍",
+      "usageNote": "Describes sneaky behind-the-scenes sabotage, often at work or school. Strongly negative toward the saboteur.",
+      "level": 6
+    },
+    {
+      "id": "expr:chu-bu-lai",
+      "term": "处不来",
+      "pinyin": "chǔ bu lái",
+      "meaningEn": "can't get along with someone",
+      "register": "spoken",
+      "example": "他人不坏，就是太较真，我们俩处不来。",
+      "exampleEn": "He's not a bad guy, just too nitpicky — the two of us just can't get along.",
+      "meaningZh": "性格不合，相处不融洽",
+      "usageNote": "Neutral, very common way to say two people simply don't click; not necessarily anyone's fault.",
+      "level": 5
+    },
+    {
+      "id": "expr:pei-bu-shi",
+      "term": "赔不是",
+      "pinyin": "péi bu shi",
+      "meaningEn": "to apologize, make amends",
+      "register": "spoken",
+      "example": "他把人惹生气了，今天非得当面赔不是不可。",
+      "exampleEn": "He made her mad, so today he has no choice but to apologize to her face.",
+      "meaningZh": "道歉、认错",
+      "usageNote": "Colloquial and slightly old-fashioned-flavored way to say apologize, often someone else demanding it on behalf of a wronged party.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-xin",
+      "term": "闹心",
+      "pinyin": "nào xīn",
+      "meaningEn": "to feel vexed, annoyed, stressed out",
+      "register": "spoken",
+      "example": "房租又涨了，一想到搬家的事我就闹心。",
+      "exampleEn": "The rent went up again — just thinking about moving stresses me out.",
+      "meaningZh": "心里烦、别扭",
+      "usageNote": "Northern-flavored but widely understood; describes a low-grade nagging frustration, lighter than angry.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-ren",
+      "term": "走人",
+      "pinyin": "zǒu rén",
+      "meaningEn": "to leave, walk out",
+      "register": "spoken",
+      "example": "加班还不给加班费？干完这个月我就走人。",
+      "exampleEn": "Overtime with no extra pay? I'm walking out after this month.",
+      "meaningZh": "离开、不干了",
+      "usageNote": "Decisive, slightly dramatic way of announcing you're leaving or quitting; can be about a job or just a situation.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:fang-kuan-xin",
+    "expr:xiao-chang",
+    "expr:ying-cheng"
+  ],
+  "mission": {
+    "question": "如果你是小雅，知道他给Coco下绊子之后，还愿不愿意再见这位大学老师一次？为什么？",
+    "questionEn": "If you were Xiaoya, would you still give this advisor another chance after hearing he sabotaged Coco's thesis? Why or why not?",
+    "mustUse": [
+      "expr:xia-ban-zi",
+      "expr:chu-bu-lai"
+    ],
+    "starter": "要是我，我肯定……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T07:37:46.335Z",
+  "grading": {
+    "knownCoverage": 0.9163424124513618,
+    "challengeShare": 0.09514563106796116,
+    "coverageByLevel": {
+      "1": 0.642023346303502,
+      "2": 0.791828793774319,
+      "3": 0.8599221789883269,
+      "4": 0.8871595330739299,
+      "5": 0.9085603112840467,
+      "6": 0.9163424124513618,
+      "7": 0.9824902723735408
+    },
+    "aboveLevel": [
+      "内幕",
+      "涮",
+      "文",
+      "导师",
+      "核",
+      "看热闹",
+      "哎呀",
+      "剧情",
+      "概率",
+      "感叹",
+      "接通",
+      "免",
+      "凑",
+      "答辩",
+      "懒得",
+      "当面",
+      "实话",
+      "夸",
+      "别说",
+      "顶多",
+      "委屈",
+      "当着",
+      "仇人",
+      "杠铃",
+      "赴",
+      "哎",
+      "火锅"
+    ],
+    "gradedAt": "2026-12-13T07:37:46.344Z"
+  }
+}

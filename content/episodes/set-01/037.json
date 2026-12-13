@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-037",
+  "seriesId": "set-01",
+  "episode": 37,
+  "level": 6,
+  "title": "周野请喝奶茶",
+  "teaser": "小七当导演第一天，周野就单独请她喝奶茶，大飞断定两人看对眼，结果人家是来打听的。",
+  "teaserEn": "On Xiaoqi's first day as director, Zhou Ye invites her for bubble tea. Dafei insists they've hit it off — but he's actually there to ask about something.",
+  "previously": "剧组提前杀青，老赵宣布这是他最后一部戏，把写满人情的笔记本交给了小七。第二部古装戏开机，小七第一次当导演，周野散戏后看了她一眼，被大飞逮个正着。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七你老实交代，周野是不是单独给你递了杯奶茶？",
+      "en": "Xiaoqi, be honest with me — did Zhou Ye hand you a bubble tea all by himself?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "消息传得比我腿还快。对，一杯奶茶而已，你至于吗？",
+      "en": "News travels faster than my legs do. Yes, one bubble tea — do you have to make such a fuss?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我说呢，今天他化妆的时候一直照镜子，原来是有约会！",
+      "en": "No wonder he kept checking the mirror in my chair today — turns out he had a date!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "什么约会，人家就是问明天那场戏的走位。我本子上记着呢，问得挺认真的。",
+      "en": "What date? He just asked about tomorrow's blocking. It's all in my notebook — he was pretty serious about it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，脸不会骗人。他看你的眼神，绝了，一看就是看对眼了。",
+      "en": "I'm telling you, faces don't lie. The way he looked at you — that's two people hitting it off, hands down.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-dui-yan"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你那是化妆师职业病，看谁都像有戏。再说剧组下血本请他来，他对工作人员客气点不正常吗？",
+      "en": "That's just your makeup-artist occupational habit — you see romance in everyone. Besides, the production spent big money to get him here; isn't it normal for him to be polite to the crew?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xia-xue-ben"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "行行行，那咱们打个赌。收工大排档见，他要真来了，你请我。",
+      "en": "Fine, let's bet. See you at the food stall after wrap — if he really shows up, you're paying.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "……赶巧了，他真来了。我赌输了。",
+      "en": "...Funny enough, he really did show up. I lost the bet.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qiao"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，坐你对面？然后呢然后呢？",
+      "en": "Oh my god, sitting right across from you? And then? And then?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "人家开门见山，第一，不是来看对眼的；第二，是想跟我打听一下老赵那本笔记。",
+      "en": "He got straight to the point. One, he wasn't there because we'd hit it off; two, he wanted to ask me about Lao Zhao's notebook.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-dui-yan",
+        "expr:da-ting-yi-xia"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "打听笔记？他打听那个干嘛？",
+      "en": "The notebook? What does he want with that?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他想知道里面有没有记他妹妹当年做替身那笔人情。还说，喝茶和打听是两码事，别误会他。",
+      "en": "He wanted to know if it recorded the favor from when his sister worked as a stand-in. And he said the tea and the asking were two separate things — don't get the wrong idea.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liang-ma-shi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "这话说的，此地无银三百两啊。那你给他看了吗？",
+      "en": "Saying that just gives him away. So did you show it to him?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "当然没有。笔记是老赵交给我的，我得替他守着。他急了，半句话咽回去，说了句不提也罢就走了。",
+      "en": "Of course not. Lao Zhao handed the notebook to me, so I have to keep it safe for him. He got upset, swallowed half a sentence, said 'let's not bring it up,' and left.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-ti-ye-ba"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "坏了……那杯奶茶的事，是我嘴快，昨天顺嘴说给白露了。",
+      "en": "Uh oh... about that bubble tea — I couldn't keep my mouth shut and mentioned it to Bai Lu yesterday.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-kuai"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，大飞！所以白露现在正跟周野闹别扭？今天拍对手戏她都不接，我还纳闷呢。",
+      "en": "You've got to be kidding, Dafei! So that's why Bai Lu is sulking at Zhou Ye? She wouldn't even shoot their scene together today — I was wondering what that was about.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-bie-niu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "全组都看出来了，就胖哥还蒙在鼓里，一天骂八百遍再来一条。这事儿遮瑕都盖不住。",
+      "en": "The whole crew can see it — only Fatty the director's still in the dark, yelling 'one more take' eight hundred times a day. Even concealer can't cover this one.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "要不……我打个电话问问老赵？他妹妹那事，说不定他知道点什么。",
+      "en": "Maybe... I should call Lao Zhao? He might know something about his sister's story.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）笔记别给人看，看完你就欠人家了。剧组嘛，账欠了就是欠了，说放就放，哪有那么容易。",
+      "en": "(On the phone) Don't show the notebook to anyone — once you do, you owe them. In this business, a debt is a debt; it's never that easy to just drop it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-fang-jiu-fang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那……那他妹妹那笔人情，您也记在本子上了吗？",
+      "en": "So... did you also write his sister's favor down in the notebook?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）记没记不重要。有些账，在人心上，不在纸上。早点睡。",
+      "en": "(On the phone) Whether it's written down doesn't matter. Some debts live in people's hearts, not on paper. Sleep early.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "挂了电话我就把笔记翻出来，一页一页对。结果翻到最后一页，居然写着我自己的名字。",
+      "en": "After hanging up I pulled out the notebook and checked it page by page. And the very last page had my own name on it.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dafei",
+      "text": "你的名字？！旁边还写了什么？",
+      "en": "Your name?! What did it say next to it?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "旁边有一行字，被水渍晕开了，看不清。你说，老赵到底在我身上记了笔什么账？",
+      "en": "There was a line next to it, blurred by a water stain, unreadable. Tell me — what kind of debt did Lao Zhao write down on me?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:kan-dui-yan",
+      "term": "看对眼",
+      "pinyin": "kàn duì yǎn",
+      "meaningEn": "to hit it off romantically; two people taking a liking to each other",
+      "register": "spoken",
+      "example": "他俩才认识三天就看对眼了，朋友圈都晒合照了。",
+      "exampleEn": "They hit it off after only three days of knowing each other — they've already posted photos together.",
+      "meaningZh": "两个人互相看上了，有好感",
+      "usageNote": "Casual, used when gossiping about whether two people are interested in each other. Light and playful.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ting-yi-xia",
+      "term": "打听一下",
+      "pinyin": "dǎting yíxià",
+      "meaningEn": "to ask around; to inquire about something",
+      "register": "spoken",
+      "example": "我想跟你打听一下，这附近哪家健身房靠谱？",
+      "exampleEn": "Can I ask you something — which gym around here is any good?",
+      "meaningZh": "向别人询问、了解某件事",
+      "usageNote": "Neutral. Often softens the ask, but can hint the person is digging for information they weren't directly told.",
+      "level": 5
+    },
+    {
+      "id": "expr:nao-bie-niu",
+      "term": "闹别扭",
+      "pinyin": "nào bièniu",
+      "meaningEn": "to sulk; to be at odds with someone (often a couple or close friends)",
+      "register": "spoken",
+      "example": "他忘了她生日，俩人闹了一个星期的别扭。",
+      "exampleEn": "He forgot her birthday, and the two of them sulked at each other for a whole week.",
+      "meaningZh": "闹矛盾、赌气不说话，多指情侣或亲近的人",
+      "usageNote": "Very common in daily talk, usually about small conflicts, often with a slightly amused tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-shuo-ne",
+      "term": "我说呢",
+      "pinyin": "wǒ shuō ne",
+      "meaningEn": "no wonder; so that explains it",
+      "register": "spoken",
+      "example": "我说呢，他今天怎么这么高兴，原来是涨工资了。",
+      "exampleEn": "No wonder he's so happy today — turns out he got a raise.",
+      "meaningZh": "怪不得，原来如此",
+      "usageNote": "Used when something suddenly makes sense. Casual and conversational, often at the start of a sentence.",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-ma-shi",
+      "term": "两码事",
+      "pinyin": "liǎng mǎ shì",
+      "meaningEn": "two different things; not the same matter",
+      "register": "spoken",
+      "example": "帮你是帮你，替你背锅是另一回事，这是两码事。",
+      "exampleEn": "Helping you is one thing; taking the blame for you is another — those are two different matters.",
+      "meaningZh": "完全是两回事，不能混在一起",
+      "usageNote": "Used to firmly separate two things people might confuse. Firm but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-kuai",
+      "term": "嘴快",
+      "pinyin": "zuǐ kuài",
+      "meaningEn": "to talk too fast / blurt things out; unable to keep a secret",
+      "register": "spoken",
+      "example": "都怪我嘴快，把惊喜派对的事提前说出去了。",
+      "exampleEn": "My fault for blurting it out — I let the surprise party slip early.",
+      "meaningZh": "说话不留神，把不该说的说出去了",
+      "usageNote": "Self-deprecating or mildly blaming. Softer than calling someone a gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-ti-ye-ba",
+      "term": "不提也罢",
+      "pinyin": "bù tí yě bà",
+      "meaningEn": "let's not bring it up; better left unsaid",
+      "register": "spoken",
+      "example": "那段糟心的实习经历，不提也罢。",
+      "exampleEn": "That miserable internship — better left unmentioned.",
+      "meaningZh": "这事就别再说了，说了也没意思",
+      "usageNote": "Slightly resigned tone, often when a topic is unpleasant or embarrassing. Polite way to shut a topic down.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:xia-xue-ben",
+    "expr:gan-qiao",
+    "expr:shuo-fang-jiu-fang"
+  ],
+  "mission": {
+    "question": "你觉得周野接近小七，是真看对眼了，还是纯粹为了他妹妹那笔人情？",
+    "questionEn": "Do you think Zhou Ye is genuinely into Xiaoqi, or is he only after information about his sister's favor?",
+    "mustUse": [
+      "expr:kan-dui-yan",
+      "expr:liang-ma-shi"
+    ],
+    "starter": "我倒觉得……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T07:39:31.428Z",
+  "grading": {
+    "knownCoverage": 0.9530201342281879,
+    "challengeShare": 0.10714285714285714,
+    "coverageByLevel": {
+      "1": 0.6957494407158836,
+      "2": 0.7919463087248322,
+      "3": 0.8478747203579419,
+      "4": 0.8859060402684564,
+      "5": 0.9149888143176734,
+      "6": 0.9530201342281879,
+      "7": 0.9865771812080537
+    },
+    "aboveLevel": [
+      "而已",
+      "化妆",
+      "骗人",
+      "眼神",
+      "职业病",
+      "剧组",
+      "替身",
+      "人情",
+      "咽",
+      "闷",
+      "遮",
+      "要不"
+    ],
+    "gradedAt": "2026-12-13T07:39:31.436Z"
+  }
+}

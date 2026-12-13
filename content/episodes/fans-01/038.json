@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-038",
+  "seriesId": "fans-01",
+  "episode": 38,
+  "level": 6,
+  "title": "独家素材泄露了",
+  "teaser": "访谈还没发，网上先流出剪辑版，素材只有三个人有——内鬼是谁？",
+  "teaserEn": "The exclusive interview leaks before it airs — and only the three of them had the footage. Who's the mole?",
+  "previously": "三人给江屿做了第一期播客访谈，约法三章不聊恋爱不帮宣传。录完当晚，网上流出一段断章取义的剪辑版——可素材只有他们三个有。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "你们先听我说完，别急！那剪辑版今天已经传遍了，我们哥哥的粉丝群里全在骂我，说我坑哥哥。",
+      "en": "Wait, let me finish first! The edited clip has spread everywhere today — the fans in his fan group are all blaming me, saying I set him up.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我破防了？我才没有！就是有点闹心，你看那个评论区，我能忍吗？",
+      "en": "Me, upset? No way! I'm just a bit annoyed. Look at those comments — how am I supposed to take that?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎，据我所知，这事儿的角度其实很值得分析——",
+      "en": "Hey, as far as I know, the angle on this is actually worth analyzing—",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你插什么嘴？先说清楚，是不是你那边漏的！",
+      "en": "Why are you cutting in? First make it clear — did it leak from your side?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "我就说一句！今天公司领导给我甩脸色，话里话外，好像素材是从我这儿漏的。",
+      "en": "Let me say one thing! My boss was giving me the cold shoulder today, hinting that the footage leaked from me.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuai-lian-se"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你们俩都停一下。我看过了，剪辑版把约法三章那一段全掐了，只留半句暧昧的话。",
+      "en": "Both of you, stop. I've watched it — they cut out the whole ground-rules part and kept only a suggestive half-sentence.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yue-fa-san-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "这不是乌龙，是有人故意立人设、带节奏。证据呢？谁手上有原始素材？",
+      "en": "This isn't a mix-up — someone's deliberately building a persona and stirring things up. Where's the evidence? Who has the original footage?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:li-ren-she"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "其实……我早就觉得有点不对劲。",
+      "en": "Actually... I felt something was off a while ago.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那你倒是说啊！别打岔，快讲！",
+      "en": "Then say it! Stop stalling, come on!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-da-cha"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "上周有个陌生账号私信我，出高价收访谈的原始音频。我当时把它当成耳边风，直接没理。",
+      "en": "Last week some unknown account messaged me offering big money for the original audio. I just brushed it off and ignored it.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:er-bian-feng"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "现在想想，对方赶巧在录完第二天就来找，时间也太巧了吧。",
+      "en": "Now that I think about it, they happened to contact me the day right after we recorded — that timing is too coincidental.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-qiao"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "私信截图呢？拿出来！",
+      "en": "Where are the message screenshots? Show us!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "这个……截图我手滑删了，这个我不能说太细，反正内容是有的。",
+      "en": "Uh... I deleted the screenshots by accident. I can't go into too much detail, but the messages were real.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "把话说太满的人，一般是心里有鬼。你自己信吗？",
+      "en": "People who talk too confidently usually have something to hide. Do you even believe yourself?",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ba-hua-shuo-tai-man"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎哎，打住打住。领导逼我发洗白稿，我没肯，折腾半天，我两头不是人。",
+      "en": "Okay okay, stop. My boss pushed me to post a whitewash piece and I refused. After all that hassle, I'm stuck in the middle.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-teng-ban-tian"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等等！我刚刷到，瓜田李下又发新帖了，那音频里还有录音现场才有的背景音！",
+      "en": "Wait! I just saw Gua Tian Li Xia posted again — the audio has background noise that only exists at the recording studio!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你是说，他们拿到的不是剪辑版，是原始录音？",
+      "en": "You're saying what they got wasn't the edited clip, but the raw recording?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "杰姐刚发消息说，工作室要查音源……第一个约谈的，是我。",
+      "en": "Jie-jie just messaged: the studio is tracing the audio source... and the first person they're summoning is me.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你先别慌，想想录音文件在谁那儿存过。",
+      "en": "Don't panic yet. Think about who has had copies of the audio files.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我才不怕约谈！……好吧，有点怕，行了吧？",
+      "en": "I'm not scared of being summoned! ...Okay, maybe a little. Happy now?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "等等……那个收音频的账号，头像我好像在哪儿见过。",
+      "en": "Hold on... that account buying the audio — I think I've seen that avatar somewhere.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:er-bian-feng",
+      "term": "耳边风",
+      "pinyin": "ěr biān fēng",
+      "meaningEn": "words treated as passing wind; to ignore advice or warnings",
+      "register": "spoken",
+      "example": "医生让他少熬夜，他却当耳边风，天天两点才睡。",
+      "exampleEn": "The doctor told him to stay up less, but he treated it like passing wind and still goes to bed at 2 a.m. every day.",
+      "meaningZh": "把别人的话当作耳边吹过的风，完全没往心里去",
+      "usageNote": "常和'当''当'搭配，'把……当耳边风'。语气偏批评，说别人时略带责怪，说自己时带点自嘲。",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-xin",
+      "term": "闹心",
+      "pinyin": "nào xīn",
+      "meaningEn": "to feel upset or bothered",
+      "register": "spoken",
+      "example": "装修拖了三个月还没完，我每天一进门就闹心。",
+      "exampleEn": "The renovation has dragged on for three months; every time I walk in I feel annoyed.",
+      "meaningZh": "心里烦躁、不痛快",
+      "usageNote": "北方口语常用，程度比'生气'轻，就是心里堵得慌。朋友之间抱怨很自然。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuai-lian-se",
+      "term": "甩脸色",
+      "pinyin": "shuǎi liǎn sè",
+      "meaningEn": "to show displeasure on one's face; to give someone the cold shoulder",
+      "register": "spoken",
+      "example": "方案改了三遍他还不满意，天天给我们甩脸色。",
+      "exampleEn": "Even after three revisions he's still unhappy and gives us the cold shoulder every day.",
+      "meaningZh": "用表情和态度表示不满，让对方不舒服",
+      "usageNote": "不说破，只用态度表达不满。常用于上司对下属、家人之间的冷战式表达。",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-da-cha",
+      "term": "别打岔",
+      "pinyin": "bié dǎ chà",
+      "meaningEn": "don't interrupt; don't change the subject",
+      "register": "spoken",
+      "example": "别打岔，我正问你昨晚到底去哪儿了呢。",
+      "exampleEn": "Don't dodge the question — I'm asking where you actually went last night.",
+      "meaningZh": "别插嘴或岔开话题",
+      "usageNote": "语气直接，熟人之间用没问题，对长辈或上级要委婉一点，比如'咱们先说回正事'。",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-teng-ban-tian",
+      "term": "折腾半天",
+      "pinyin": "zhē teng bàn tiān",
+      "meaningEn": "after all that hassle and effort",
+      "register": "spoken",
+      "example": "折腾半天排队买到的奶茶，一口下去发现点错了。",
+      "exampleEn": "After all that hassle queuing for bubble tea, one sip and I realized I'd ordered the wrong thing.",
+      "meaningZh": "忙活或纠缠了很久，常带白费劲的无奈",
+      "usageNote": "强调过程累人、结果往往不理想。'半天'不是真指半天时间。",
+      "level": 5
+    },
+    {
+      "id": "expr:gan-qiao",
+      "term": "赶巧",
+      "pinyin": "gǎn qiǎo",
+      "meaningEn": "by coincidence; happening to be just right",
+      "register": "spoken",
+      "example": "你来得真赶巧，菜刚做好，一起吃吧。",
+      "exampleEn": "You arrived at just the right moment — the food's ready, come eat with us.",
+      "meaningZh": "碰巧，时间或机会刚好赶上",
+      "usageNote": "中性词，说'来得赶巧'是真巧，说'太巧了吧'往往暗示可疑。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ba-hua-shuo-tai-man",
+    "expr:yue-fa-san-zhang",
+    "expr:li-ren-she"
+  ],
+  "mission": {
+    "question": "素材只有三个人有，你说内鬼最可能是谁？甜甜、磊哥，还是根本有第四个人拿到了录音？",
+    "questionEn": "Only the three of them had the footage — who's the most likely mole: Tiantian, Leige, or is there a fourth person with the recording?",
+    "mustUse": [
+      "expr:er-bian-feng",
+      "expr:zhe-teng-ban-tian"
+    ],
+    "starter": "我觉得最可疑的是……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T07:40:53.549Z",
+  "grading": {
+    "knownCoverage": 0.8994413407821229,
+    "challengeShare": 0.1309192200557103,
+    "coverageByLevel": {
+      "1": 0.5614525139664804,
+      "2": 0.7150837988826816,
+      "3": 0.8128491620111732,
+      "4": 0.8268156424581006,
+      "5": 0.88268156424581,
+      "6": 0.8994413407821229,
+      "7": 0.9441340782122905
+    },
+    "aboveLevel": [
+      "粉丝",
+      "坑",
+      "哎",
+      "素材",
+      "掐",
+      "暧昧",
+      "陌生",
+      "账号",
+      "访谈",
+      "截",
+      "删"
+    ],
+    "gradedAt": "2026-12-13T07:40:53.552Z"
+  }
+}

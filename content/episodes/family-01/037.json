@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-037",
+  "seriesId": "family-01",
+  "episode": 37,
+  "level": 6,
+  "title": "后山那座姓陈的坟",
+  "teaser": "五十年没回来的姨姥姥，居然和陈之远家有关？",
+  "teaserEn": "The great-aunt who vanished for fifty years turns out to be connected to Chen Zhiyuan's family?",
+  "previously": "清明全家回老家扫墓，佳佳决定搬回常州。二舅突然发长文，提到后山墓地和一个姓陈的人，三姨惊呼：别是陈之远家！",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，王浩，我把你们俩拉这个群，是因为这事不得了，你们别外传。",
+      "en": "Jiajia, Wang Hao, I pulled you two into this group because this is huge—don't tell anyone outside.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我托老家人一打听，后山那座姓陈的坟，是姨姥姥当年嫁过去那家的公婆。",
+      "en": "I had someone back in our hometown ask around—the grave on the back hill belongs to the in-laws of Great-Aunt's husband's family.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？那姨姥姥是不是……是不是人已经没了？我们该不会一直不知道吧？",
+      "en": "Seriously? Then is Great-Aunt… is she already gone? And we never even knew?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，你插什么嘴！你先听我说完。",
+      "en": "Wang Hao, don't jump in! Let me finish first.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-xian-ting-wo-shuo-wan"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "行行行，你讲，我打住。",
+      "en": "Fine, fine, go ahead, I'll shut up.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-zhu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "当年她不听家里的话，非要嫁去陈家，跟你姥姥吵翻了，一走就是五十年，从此没下文。",
+      "en": "Back then she ignored the family and insisted on marrying into the Chen family, had a huge fight with your grandma, and left—fifty years, and then nothing, no word ever again.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:mei-xia-wen"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "家里提她都跟踩雷似的，你姥姥一听这名字脸就沉下来，这你们就不知道了吧。",
+      "en": "Mentioning her at home was like stepping on a landmine—your grandma's face would go dark just hearing the name. You two didn't know that, did you?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "所以清明她突然托人回来问后山的事，肯定是有目的的，不会平白无故打听一座坟。",
+      "en": "So when she suddenly had someone ask about the back hill during Qingming, she definitely had a reason—nobody asks about a grave for no reason.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我跟你们说，你们注意到没有？二舅那个投资项目，说要在老宅那边搞开发，时间点跟姨姥姥托人打听太巧了。",
+      "en": "Listen, did you notice? Second Uncle's 'investment project' that's supposedly developing the old house area—the timing matches Great-Aunt's inquiries way too well.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我怀疑他是想借着拆迁和认亲两头捞钱，左手进右手出，拆东墙补西墙。",
+      "en": "I suspect he wants to cash in on both the demolition compensation and the family reunion, moving money around from one pocket to cover the other.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chai-dong-qiang-bu-xi-qiang"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哎，你俩别瞎猜，我不是爱管闲事的人啊。不过……你们说我要不要去问问你姥姥？",
+      "en": "Hey, don't jump to conclusions—I'm not the nosy type. But… do you think I should go ask your grandma?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，你可别去。姥姥一把年纪了，你们俩一碰面，当年那笔账肯定当场翻出来，饭都别想好好吃。",
+      "en": "Mom, don't. Grandma's at that age where one meeting means the old scores get dug up on the spot—we wouldn't even get to eat in peace.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yi-ba-nian-ji"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我哪是找茬？我这是关心！关心懂不懂？",
+      "en": "How am I picking a fight? I'm showing concern! Concern, you hear me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "对对对，多谢三姨提醒，咱们家从来就没有八卦这一说。",
+      "en": "Right, right, thanks for the reminder, Auntie—our family has never been into gossip at all.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，你这话杀伤力有点大，我看妈脸都绿了。",
+      "en": "Sis, that one stung—I think Mom's face just turned green.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "再往深里想一层：说不准陈之远就是姨姥姥那边的孙子，不然姓陈的怎么偏偏这时候冒出来？",
+      "en": "Think one layer deeper: maybe Chen Zhiyuan is Great-Aunt's grandson. Why else would a Chen pop up exactly now?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-bu-zhun"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "而且跟志强的婚事前后脚，我妈和大舅妈肯定知道点什么，互相瞒着还不留情面，谁都不肯先开口。",
+      "en": "And it lines up with Zhiqiang's engagement. My mom and Eldest Uncle's wife definitely know something—they're hiding it from each other with zero courtesy, neither willing to speak first.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-liu-qing-mian"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "那咱们要不要直接去问姥姥？趁她高兴的时候问，说不定一口气全说了。",
+      "en": "Then should we just ask Grandma directly? Catch her in a good mood and she might spill everything at once.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "问可以问，但得我带头，你们俩在旁边帮腔就行。",
+      "en": "We can ask, but I lead—you two just back me up.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你要带头，那我们更得先偷偷查陈之远那边了，这话我能说吗？",
+      "en": "If you're leading, we'd better quietly investigate Chen Zhiyuan's side first—am I even allowed to say that out loud?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "等一下，群里怎么有新消息……是相亲相爱一家人那个群，是姥姥发的语音！",
+      "en": "Wait, new message in the group… it's from the 'Happy Family' group—a voice message from Grandma!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "她说：'你们仨聊得挺热闹啊。还差不多，我等这一天等了五十年。这周末都过来，我亲口跟你们讲。'",
+      "en": "She says: 'You three are having quite the lively chat. About time—I've waited fifty years for this day. Come over this weekend, all of you, and I'll tell you myself.'",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:hai-cha-bu-duo"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "完了，她在群里潜了多久？我们说的她全听见了？王浩，你最后那句删……删不掉是吧。",
+      "en": "Oh no, how long was she lurking in the group? She heard everything we said? Wang Hao, that last line of yours… can't be deleted, huh.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，老太太刚学会发语音就先抓我们的包，这学习效率比我妈逼我考公高多了。",
+      "en": "Unbelievable—she learns voice messages and immediately catches us red-handed. More efficient than Mom nagging me about the civil service exam.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行，周末反正得去。但去之前，二舅那边谁来盯着？",
+      "en": "Fine, we're going this weekend anyway. But before that—who's keeping an eye on Second Uncle?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你觉得是乖乖听姥姥的话全家聚齐，还是先瞒着二舅偷偷去查陈之远那边？",
+      "en": "What do you think—obey Grandma and show up as a whole family, or keep Second Uncle in the dark and quietly dig into Chen Zhiyuan first?",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ni-xian-ting-wo-shuo-wan",
+      "term": "你先听我说完",
+      "pinyin": "nǐ xiān tīng wǒ shuō wán",
+      "meaningEn": "let me finish first / hear me out first",
+      "register": "spoken",
+      "example": "你先听我说完，这个方案不是我拍脑袋想出来的。",
+      "exampleEn": "Hear me out first—this plan didn't come from nowhere.",
+      "meaningZh": "先让对方把话说完，打断别人时用",
+      "usageNote": "Common when someone interrupts you; mildly assertive but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-xia-wen",
+      "term": "没下文",
+      "pinyin": "méi xiàwén",
+      "meaningEn": "no follow-up; nothing ever came of it",
+      "register": "spoken",
+      "example": "他之前说要请我吃饭，后来就没下文了。",
+      "exampleEn": "He said he'd treat me to dinner, but nothing ever came of it.",
+      "meaningZh": "事情之后没有任何消息或结果",
+      "usageNote": "Used for things that quietly disappear without a conclusion; neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:chai-dong-qiang-bu-xi-qiang",
+      "term": "拆东墙补西墙",
+      "pinyin": "chāi dōng qiáng bǔ xī qiáng",
+      "meaningEn": "to rob Peter to pay Paul; patch one hole by creating another",
+      "register": "spoken",
+      "example": "他这个月工资一到账就拿去还信用卡，全靠拆东墙补西墙。",
+      "exampleEn": "He pays off his credit card the moment his salary lands—purely robbing Peter to pay Paul.",
+      "meaningZh": "用一种办法弥补亏空，结果缺口还在",
+      "usageNote": "Describes financial juggling or desperate patching; slightly negative, not offensive.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhao-cha",
+      "term": "找茬",
+      "pinyin": "zhǎo chá",
+      "meaningEn": "to pick a fight; to nitpick deliberately",
+      "register": "spoken",
+      "example": "服务员明明没错，他非要投诉，就是找茬。",
+      "exampleEn": "The waiter did nothing wrong—he's just picking a fight with that complaint.",
+      "meaningZh": "故意挑毛病、故意闹事",
+      "usageNote": "Casual but pointed; accusing someone of找茬 is confrontational.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-bu-zhun",
+      "term": "说不准",
+      "pinyin": "shuō bu zhǔn",
+      "meaningEn": "can't say for sure; maybe; hard to predict",
+      "register": "spoken",
+      "example": "他说几点到？说不准，堵车的话得晚上八点。",
+      "exampleEn": "What time did he say he'd arrive? Hard to say—with traffic it could be eight.",
+      "meaningZh": "不确定，有可能",
+      "usageNote": "Very common hedging phrase; softens a guess.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-liu-qing-mian",
+      "term": "不留情面",
+      "pinyin": "bù liú qíngmiàn",
+      "meaningEn": "to spare no one's feelings; merciless",
+      "register": "neutral",
+      "example": "评审的时候他一点不留情面，把方案批得一无是处。",
+      "exampleEn": "During the review he spared no one's feelings, tearing the proposal to shreds.",
+      "meaningZh": "说话做事不给对方留面子",
+      "usageNote": "Describes blunt behavior; can be critical or admiring depending on context.",
+      "level": 6
+    },
+    {
+      "id": "expr:hai-cha-bu-duo",
+      "term": "还差不多",
+      "pinyin": "hái chàbuduō",
+      "meaningEn": "now that's more like it; about time",
+      "register": "spoken",
+      "example": "你终于主动洗碗了？还差不多。",
+      "exampleEn": "You finally washed the dishes yourself? Now that's more like it.",
+      "meaningZh": "表示这才达到期望，勉强满意",
+      "usageNote": "Expresses grudging satisfaction; casual, slightly smug tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-zhu",
+    "expr:yi-ba-nian-ji"
+  ],
+  "mission": {
+    "question": "周末要不要听姥姥的话全家聚齐听她说五十年前的事？还是先瞒着二舅、私下去查陈之远那边？站哪边？",
+    "questionEn": "Should the family show up this weekend as grandma demanded, or quietly investigate Chen Zhiyuan's side first without telling Second Uncle? Which side are you on?",
+    "mustUse": [
+      "expr:chai-dong-qiang-bu-xi-qiang",
+      "expr:shuo-bu-zhun"
+    ],
+    "starter": "要我说，还是先……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T07:38:41.242Z",
+  "grading": {
+    "knownCoverage": 0.9111531190926276,
+    "challengeShare": 0.12452830188679245,
+    "coverageByLevel": {
+      "1": 0.6030245746691871,
+      "2": 0.7353497164461248,
+      "3": 0.7958412098298677,
+      "4": 0.8487712665406427,
+      "5": 0.8865784499054821,
+      "6": 0.9111531190926276,
+      "7": 0.9678638941398866
+    },
+    "aboveLevel": [
+      "坟",
+      "嫁",
+      "不知",
+      "清明",
+      "无故",
+      "捞",
+      "哎",
+      "瞎",
+      "八卦",
+      "之",
+      "偏偏",
+      "瞒",
+      "不肯",
+      "开口",
+      "趁",
+      "带头",
+      "腔",
+      "一家人",
+      "删",
+      "盯",
+      "乖"
+    ],
+    "gradedAt": "2026-12-13T07:38:41.250Z"
+  }
+}
