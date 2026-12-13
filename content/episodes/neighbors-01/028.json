@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-028",
+  "seriesId": "neighbors-01",
+  "episode": 28,
+  "level": 6,
+  "title": "刘阿姨要办食堂",
+  "teaser": "电梯的事刚完，刘阿姨又要张罗邻里食堂，全楼立刻分成两派——赵经理一句话，把402也拖下了水。",
+  "teaserEn": "The elevator saga just ended, but Liu Ayi is already rallying everyone to open a community canteen—until word from the property manager drops a bombshell about 402.",
+  "previously": "王奶奶寄来的神秘包裹藏着一段四十年的心事，她刚开口说到",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "我就下楼买张卡纸……刘阿姨，您怎么又在驿站门口等着我？",
+      "en": "I just came down to buy some cardstock... Liu Ayi, why are you waiting for me at the delivery station again?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，电梯的事刚完，新事就来了。楼里老人吃饭，你说这是小事吗？",
+      "en": "Let me tell you something, the elevator was barely settled and a new matter came up. Food for the elderly in this building—is that a small thing?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这话就跟快递一样，看着就一个箱子，里头件件都得签收。",
+      "en": "Hmm... it's just like packages—looks like one box, but every single item needs a signature.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我要在楼下那间空房张罗一个邻里食堂，一顿十块。水电菜钱大家凑一点，独居老人就有热饭了。",
+      "en": "I want to set up a community canteen in that empty room downstairs, ten yuan a meal. Everyone chips in a bit for utilities and groceries, and seniors living alone get hot food.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhang-luo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，您是真心闲不住啊，上礼拜修电梯，这礼拜就开食堂？",
+      "en": "Liu Ayi, you really can't sit still, huh—fixed the elevator last week, opening a canteen this week?",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:xian-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我这叫发挥余热！小唐啊，你今天没看群吧，消息一发，好嘛，全楼分成两派。",
+      "en": "This is me making use of my remaining energy! Xiao Tang, you haven't checked the group today—soon as I posted, the whole building split into two camps.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fen-cheng-liang-pai"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？两条消息我就看见楼道两侧全贴上您的通知了。",
+      "en": "Really? All I saw was your notices posted on both sides of the hallway.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "一派嫌我多管鸡毛蒜皮，一派拥护我。孙大爷还唱对台戏，气得我膝盖旧伤都犯了，这像话吗？",
+      "en": "One side says I meddle in trivial matters, the other backs me. And Sun Daye sings a different tune against me—got me so mad my old knee injury flared up again. Is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ji-mao-suan-pi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "您嗓门比公鸡还亮，群里谁看不见……哎，我爆个料啊，王奶奶私下说过，那空房租不出去，放着可惜。",
+      "en": "Your voice is louder than a rooster's—nobody in the group could miss it... Oh, let me spill some tea: Grandma Wang said privately that room can't be rented out and it's a waste sitting empty.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……502那小伙子团购生意早做起来了。倒是有的人，就他端着，不肯坐下来商量。",
+      "en": "Hmm... that kid in 502 already built up his group-buying business. Meanwhile someone—just him—puts on airs and won't sit down to talk.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duan-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "小声点啊……说白了，您跟孙大爷处不来几十年，现在两边劝架的，全是拉偏架。",
+      "en": "Keep it down... honestly, you and Sun Daye haven't gotten along for decades, and everyone playing peacemaker now is secretly taking sides.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:la-pian-jia",
+        "expr:chu-bu-lai"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我早跟孙大爷划清界限了！……不过小唐啊，你去帮我跟他说说，他听你的。",
+      "en": "I drew a clear line with Sun Daye ages ago!... But Xiao Tang, you go talk to him for me—he listens to you.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-qing-jie-xian"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "孙大爷每天六点还放国歌当闹钟呢，我上哪说理去……行吧。我就不该问。",
+      "en": "Sun Daye plays the national anthem at six a.m. as his alarm—where am I supposed to take that complaint... Fine. I shouldn't have asked.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "对了，赵经理下午刚来扫码，说要办可以，程序不能走形式，得写申请。",
+      "en": "Oh right, Manager Zhao came by to scan packages this afternoon—said it can be done, but the process can't just be a formality, an application is needed.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "他还慢悠悠补了一句，你猜怎么着——那间空房，得房主点头才行。",
+      "en": "And he added one thing, all leisurely—guess what—that empty room needs the owner's approval.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "房主不就是王奶奶吗？她自己都同意了呀。",
+      "en": "Isn't the owner Grandma Wang? She already agreed herself.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "房主是402周先生的哥哥。后来人就没露过面，可这房一直没过户。",
+      "en": "The owner is Mr. Zhou from 402's older brother. He hasn't shown up since, but the property was never transferred.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧！他们哥俩不是十几年没来往了吗？",
+      "en": "No way! Haven't the two brothers not spoken to each other for over a decade?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……人心这东西，比变天还快。我扫个码啊，我可什么都没说。",
+      "en": "Hmm... people's hearts change faster than the weather. Let me scan these—I said nothing, okay?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "怪不得半夜402老有动静……深更半夜楼道里那种搬东西的声音，我一直没敢细想。",
+      "en": "No wonder there's always noise from 402 at night... that sound of moving stuff in the hallway in the middle of the night—I never dared think too hard about it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎哟，这不比我跟孙大爷那点事复杂多了？你说，这食堂还办不办？",
+      "en": "Oh my, isn't this way more complicated than my little spat with Sun Daye? Tell me—do we still open this canteen or not?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "办啊，饭还没吃上，房子先打起来了。哎，要是你，你敢去找那位十几年没联系的哥哥开口吗？",
+      "en": "Of course—food hasn't even started and the property fight broke out first. Hey, if it were you, would you dare go ask that brother nobody's talked to in years?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xian-bu-zhu",
+      "term": "闲不住",
+      "pinyin": "xián bu zhù",
+      "meaningEn": "can't stay idle; restless, always needing something to do",
+      "register": "spoken",
+      "example": "我爸退休以后闲不住，把家里阳台全种上菜了。",
+      "exampleEn": "Ever since my dad retired he can't sit still—he planted vegetables all over the balcony.",
+      "meaningZh": "闲下来就难受，总想找事做",
+      "usageNote": "Often used affectionately or slightly teasingly about energetic people, especially retirees. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhang-luo",
+      "term": "张罗",
+      "pinyin": "zhāngluo",
+      "meaningEn": "to organize, arrange, take care of the details of something",
+      "register": "spoken",
+      "example": "她一个人把同学的聚会全张罗好了。",
+      "exampleEn": "She single-handedly organized the whole class reunion.",
+      "meaningZh": "操办、筹备某件事",
+      "usageNote": "Very common for organizing meals, events, weddings. Warm, practical tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:fen-cheng-liang-pai",
+      "term": "分成两派",
+      "pinyin": "fēnchéng liǎng pài",
+      "meaningEn": "to split into two factions or camps",
+      "register": "neutral",
+      "example": "关于婚礼办在哪儿，我们全家已经分成两派了。",
+      "exampleEn": "Over where to hold the wedding, our whole family has split into two camps.",
+      "meaningZh": "分成对立的两拨人",
+      "usageNote": "Used for any disagreement where people take sides, from family debates to office politics. Neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:la-pian-jia",
+      "term": "拉偏架",
+      "pinyin": "lā piān jià",
+      "meaningEn": "to pretend to mediate while actually taking one side",
+      "register": "spoken",
+      "example": "他俩吵架你去劝，结果光帮着一个说，这不就是拉偏架吗？",
+      "exampleEn": "You went to mediate their argument but only defended one side—isn't that just taking sides?",
+      "meaningZh": "表面上劝架，实际偏向一方",
+      "usageNote": "Slightly critical; implies the 'peacemaker' isn't neutral. Use among friends complaining about unfair mediation.",
+      "level": 6
+    },
+    {
+      "id": "expr:duan-zhe",
+      "term": "端着",
+      "pinyin": "duān zhe",
+      "meaningEn": "to put on airs; to act aloof and refuse to come down to earth",
+      "register": "spoken",
+      "example": "他都失业半年了，还端着不肯去小公司面试。",
+      "exampleEn": "He's been unemployed for six months but still puts on airs and won't interview at small companies.",
+      "meaningZh": "放不下架子，故意端着姿态",
+      "usageNote": "Critical but casual; describes someone who could participate but insists on keeping distance out of pride.",
+      "level": 6
+    },
+    {
+      "id": "expr:chu-bu-lai",
+      "term": "处不来",
+      "pinyin": "chǔ bu lái",
+      "meaningEn": "unable to get along with someone",
+      "register": "spoken",
+      "example": "我不是讨厌他，就是俩人处不来，见面没话说。",
+      "exampleEn": "It's not that I dislike him—we just can't get along; we have nothing to say when we meet.",
+      "meaningZh": "性格不合，没办法相处",
+      "usageNote": "Neutral, matter-of-fact way to explain a bad relationship; doesn't blame either side strongly.",
+      "level": 5
+    },
+    {
+      "id": "expr:hua-qing-jie-xian",
+      "term": "划清界限",
+      "pinyin": "huàqīng jièxiàn",
+      "meaningEn": "to draw a clear line; to cut ties and make clear one is not involved",
+      "register": "neutral",
+      "example": "公司一出事，他第一时间跟那个部门划清界限。",
+      "exampleEn": "As soon as the company got in trouble, he immediately distanced himself from that department.",
+      "meaningZh": "明确表示和某人某事没有关系",
+      "usageNote": "Often used when distancing yourself from trouble or a person. Can sound serious or slightly dramatic.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ji-mao-suan-pi"
+  ],
+  "mission": {
+    "question": "你觉得刘阿姨这个邻里食堂是真心为老人好，还是闲不住又要刷存在感？如果你在群里，你站哪一派？",
+    "questionEn": "Do you think Liu Ayi's community canteen is genuinely for the elderly, or just her restless need to be in charge? Which side would you take in the group chat?",
+    "mustUse": [
+      "expr:xian-bu-zhu",
+      "expr:fen-cheng-liang-pai"
+    ],
+    "starter": "我倒觉得她……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:00:53.991Z",
+  "focus": {
+    "words": [
+      "公鸡",
+      "国歌",
+      "两侧"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9265658747300216,
+    "challengeShare": 0.11827956989247312,
+    "coverageByLevel": {
+      "1": 0.6220302375809935,
+      "2": 0.7516198704103672,
+      "3": 0.8250539956803455,
+      "4": 0.8768898488120951,
+      "5": 0.8984881209503239,
+      "6": 0.9265658747300216,
+      "7": 0.9719222462203023
+    },
+    "aboveLevel": [
+      "凑",
+      "独",
+      "真心",
+      "余",
+      "拥护",
+      "膝盖",
+      "哎",
+      "私下",
+      "购",
+      "不肯",
+      "说白了",
+      "码",
+      "主",
+      "怪不得",
+      "动静",
+      "开口"
+    ],
+    "gradedAt": "2026-12-13T03:00:53.996Z"
+  }
+}

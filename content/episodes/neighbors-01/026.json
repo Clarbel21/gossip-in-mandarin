@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-026",
+  "seriesId": "neighbors-01",
+  "episode": 26,
+  "level": 6,
+  "title": "电梯里聊了啥",
+  "teaser": "被困几分钟出来就有说有笑，孙大爷还偷偷给王奶奶寄了个包裹？",
+  "teaserEn": "Two feuding neighbors get stuck in the elevator, come out laughing — and the old man immediately mails a package addressed to her?",
+  "previously": "新电梯验收当天突然亮红灯，全楼炸了锅；402周先生自曝告他的是亲哥，老陈还暗示验收另有隐情。",
+  "cast": [
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，我就下楼倒个垃圾，您拉着我干嘛？",
+      "en": "Auntie Liu, I just came down to take out the trash — why are you dragging me along?",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈回老家了，驿站就你会扫码，这摊子你先帮我挑大梁。",
+      "en": "Lao Chen went back to his hometown. You're the only one here who can scan packages — hold down the fort for me.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-da-liang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。那电梯到底怎么回事？那个红灯。",
+      "en": "...Fine. So what actually happened with the elevator? That red light.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "虚惊一场！物业说里头那个气体报警器太灵了，一响，全场脸都白了。",
+      "en": "A false alarm! The property office said the gas alarm inside was just too sensitive — when it went off, everyone went pale.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xu-jing-yi-chang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我说呢。他们还检修了电路，从而排除了人为破坏，是这么说的吧？",
+      "en": "I see. And they checked the wiring too, which ruled out sabotage — that's how they put it, right?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "对。可你想啊，王奶奶和孙大爷被困几分钟，出来居然有说有笑！",
+      "en": "Right. But think about it — Grandma Wang and Grandpa Sun got stuck for a few minutes and came out laughing together!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "四十年不说话的人啊。我刚才试着套话，假装帮她取快递，绕半天问她膝盖的老毛病好点没。",
+      "en": "Forty years of not talking. I tried to fish for info just now — pretended to pick up her package and circled around to asking if her bad knee was any better.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-hua"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "然后呢？她说了没？",
+      "en": "And? Did she say anything?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "她就笑，多一个字没有，守口如瓶啊。",
+      "en": "She just smiled — not one extra word. Sealed up tight.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shou-kou-ru-ping"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "这像话吗？我直接去问孙大爷——",
+      "en": "Is that any way to behave? I went straight to Grandpa Sun —",
+      "tone": "annoyed",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "liuayi",
+      "text": "人家一句",
+      "en": "He came back with one line —",
+      "tone": "annoyed",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "liuayi",
+      "text": "'少管闲事'——",
+      "en": "'mind your own business' —",
+      "tone": "annoyed",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "liuayi",
+      "text": "就把我顶回来了。你请个安、道个好，人家眼皮都不抬。这像话吗？",
+      "en": "— and that shut me right down. I greeted him nicely and he wouldn't even look up. Is that any way to behave?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，您别急，您这哪是关心，这是光明正大地打听啊。",
+      "en": "Auntie, no offense, but that's not concern — that's digging for gossip out in the open.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我这是关心群众！四十年前那个时期，他俩到底闹了多大的别扭啊？",
+      "en": "I AM looking out for the residents! What kind of falling-out did they have back in that era forty years ago?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我听人说，他俩年轻时是在教堂认识的；也有人说王奶奶家里信佛教，两家不对付。",
+      "en": "I heard they met at a church when they were young. Others say Grandma Wang's family were Buddhists, and the two families clashed.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "反正宗教的事儿传得最邪乎。还有人说孙大爷当年当过司长呢。",
+      "en": "Religion rumors are always the wildest. Some even say Grandpa Sun was a bureau chief back in the day.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "越传越玄。就这点事儿，业主群里五百口子被您指挥得团团转。",
+      "en": "The rumors keep growing. Over this one thing, five hundred people in the group chat are being run in circles by you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tuan-tuan-zhuan"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我一个人管群、管舞、管这事儿，可不就团团转嘛。",
+      "en": "I run the group chat, the dance team, AND this affair — of course I'm spinning in circles.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tuan-tuan-zhuan"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "对了，刚才有人当面问孙大爷，电梯亮红灯是不是他安排的，想拖验收。",
+      "en": "Oh, and someone asked Grandpa Sun to his face just now — whether he'd arranged for the elevator to flash the red light to stall the inspection.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-hong-deng"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他怎么说？",
+      "en": "What did he say?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他说'我可没走漏风声，也没那本事'，话说一半就走了。",
+      "en": "He said, 'I never leaked a word, and I wouldn't have the ability anyway' — then walked off mid-sentence.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zou-lou-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "没走漏风声？那意思是有人走漏了呗，他知道风声从哪来的？",
+      "en": "He never leaked anything? So someone did leak it — and he knows where the leak came from?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-lou-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。还有更悬的——孙大爷今儿出门头一件事，来驿站寄了个包裹。",
+      "en": "I shouldn't have asked. And here's the weirder part — the very first thing Grandpa Sun did today was come to the station to mail a package.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "寄给谁？",
+      "en": "To whom?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "收件人，王秀兰。单子还在我手里，我都不敢往下扫。",
+      "en": "The recipient: Wang Xiulan. The form's still in my hand — I don't dare scan it through.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "箱子上写的什么？",
+      "en": "What does the box say?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "'少儿图书'。给老邻居寄少儿图书，这包裹比电梯悬案还难懂。",
+      "en": "'Children's books.' Mailing children's books to an old neighbor — this package is even more of a mystery than the elevator case.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，要不你去按一下王奶奶的门铃，顺便再打听一下？",
+      "en": "Xiao Tang, how about you ring Grandma Wang's doorbell and, well, ask around a little more?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-ting-yi-xia"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我去？挑大梁可以，这事不行。你说，他俩是真聊开了，还是就互相给个台阶？换你，肯让人去打听一下吗？",
+      "en": "Me? I'll hold down the fort, but not this. Tell me — did they really make up in there, or are they just saving face? If it were you, would you let anyone go digging?",
+      "tone": "invite",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:tiao-da-liang",
+        "expr:da-ting-yi-xia"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tiao-da-liang",
+      "term": "挑大梁",
+      "pinyin": "tiǎo dà liáng",
+      "meaningEn": "to take on the leading role / carry the main responsibility",
+      "register": "spoken",
+      "example": "导演病了，副手只好临时挑大梁，把整台晚会撑了下来。",
+      "exampleEn": "The director fell ill, so his assistant had to step up and carry the whole show.",
+      "meaningZh": "承担最重要的任务，当主力",
+      "usageNote": "口语常用，形容某人在团队里顶起最关键的活儿，语气略带佩服。",
+      "level": 6
+    },
+    {
+      "id": "expr:tao-hua",
+      "term": "套话",
+      "pinyin": "tào huà",
+      "meaningEn": "to lead someone into revealing information indirectly",
+      "register": "spoken",
+      "example": "我装作随口一问，其实是想套话，看他周末到底去哪儿了。",
+      "exampleEn": "I asked casually, but I was really fishing to find out where he went last weekend.",
+      "meaningZh": "用绕弯子的方式让别人不知不觉说出实情",
+      "usageNote": "指不动声色地引导对方说出消息，带点小聪明的味道，不算贬义。",
+      "level": 6
+    },
+    {
+      "id": "expr:shou-kou-ru-ping",
+      "term": "守口如瓶",
+      "pinyin": "shǒu kǒu rú píng",
+      "meaningEn": "to keep one's mouth shut; tight-lipped",
+      "register": "neutral",
+      "example": "婚礼的地点全家人都守口如瓶，就想给妈妈一个惊喜。",
+      "exampleEn": "The whole family kept the wedding venue secret, wanting to surprise Mom.",
+      "meaningZh": "对秘密守得非常严，一个字都不往外说",
+      "usageNote": "四字惯用语，形容保密到位，多带一点佩服或无奈的语气。",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ting-yi-xia",
+      "term": "打听一下",
+      "pinyin": "dǎting yíxià",
+      "meaningEn": "to ask around; to make inquiries",
+      "register": "spoken",
+      "example": "搬新小区之前，我先上网打听一下那儿的物业怎么样。",
+      "exampleEn": "Before moving to the new complex, I asked around online about the property management there.",
+      "meaningZh": "向别人打听消息、了解情况",
+      "usageNote": "很日常的说法，比'调查'轻，常带一点想了解八卦或内情的意味。",
+      "level": 5
+    },
+    {
+      "id": "expr:tuan-tuan-zhuan",
+      "term": "团团转",
+      "pinyin": "tuán tuán zhuàn",
+      "meaningEn": "to run around in circles; to be rushed off one's feet",
+      "register": "spoken",
+      "example": "孩子一生病，全家围着医院和药盒团团转。",
+      "exampleEn": "Once the kid got sick, the whole family was run ragged between the hospital and the pharmacy.",
+      "meaningZh": "忙得晕头转向，或被某件事弄得团团乱",
+      "usageNote": "口语形象说法，形容忙乱或不知所措，常和'忙得''被弄得'搭配。",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-lou-feng-sheng",
+      "term": "走漏风声",
+      "pinyin": "zǒulòu fēngshēng",
+      "meaningEn": "to let a secret slip out; to leak word of something",
+      "register": "spoken",
+      "example": "搬家日子还没定死，千万别走漏风声，不然一堆人要来帮忙。",
+      "exampleEn": "The moving date isn't set yet — don't let it slip, or a whole crowd will show up to help.",
+      "meaningZh": "秘密被人不小心传出去了",
+      "usageNote": "指计划或内幕消息被泄露，多用于意外的泄密，带点紧张感。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:liang-hong-deng",
+    "expr:xu-jing-yi-chang"
+  ],
+  "mission": {
+    "question": "你觉得王奶奶和孙大爷这几分钟里到底聊开了，还是只是互相给个台阶？四十年前的事儿，该有人去打听一下吗？",
+    "questionEn": "Do you think the two really made up during those few minutes, or are they just saving face? Should someone dig into what happened forty years ago?",
+    "mustUse": [
+      "expr:shou-kou-ru-ping",
+      "expr:da-ting-yi-xia"
+    ],
+    "starter": "我倒觉得……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:56:34.611Z",
+  "focus": {
+    "words": [
+      "气体",
+      "从而",
+      "教堂",
+      "佛教",
+      "少儿",
+      "时期",
+      "宗教",
+      "司长"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9229024943310657,
+    "challengeShare": 0.1292517006802721,
+    "coverageByLevel": {
+      "1": 0.6009070294784581,
+      "2": 0.7142857142857143,
+      "3": 0.780045351473923,
+      "4": 0.8458049886621315,
+      "5": 0.8866213151927438,
+      "6": 0.9229024943310657,
+      "7": 0.9682539682539683
+    },
+    "aboveLevel": [
+      "码",
+      "摊",
+      "红灯",
+      "灵",
+      "人为",
+      "假装",
+      "膝盖",
+      "大地",
+      "别扭",
+      "邪",
+      "玄",
+      "业",
+      "主",
+      "口子",
+      "当面",
+      "验收",
+      "走漏",
+      "要不",
+      "门铃",
+      "顺便"
+    ],
+    "gradedAt": "2026-12-13T02:56:34.624Z"
+  }
+}

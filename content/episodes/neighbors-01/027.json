@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-027",
+  "seriesId": "neighbors-01",
+  "episode": 27,
+  "level": 6,
+  "title": "王奶奶拆包裹",
+  "teaser": "包裹压在驿站三天没人拆，刘阿姨猜疯了，结果王奶奶一来，当场就哭了。",
+  "teaserEn": "The mystery package sits unopened for three days; Aunt Liu guesses herself crazy — until Grandma Wang opens it and bursts into tears.",
+  "previously": "王奶奶寄了个只写'少儿图书'的神秘包裹，老陈回老家，小唐临时看驿站，包裹一直压着没人动。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "这包裹在我手边压三天了，我的手都伸出去半截又缩回来……我真忍不住啊，可我是看驿站的，不是拆驿站的。",
+      "en": "This package has been sitting next to me for three days. My hand went halfway out and came back... I really can't help wanting to open it — but I'm watching the station, not unwrapping it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ren-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，帮我扫个码。哎对了，那个包裹，寄件地址是哪儿啊？顺口问问。",
+      "en": "Xiao Tang, scan this for me. Oh, by the way — that package, where was it sent from? Just asking in passing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，您这是第三回了。您这不叫顺口，这叫套话，我在电视剧里都见过。",
+      "en": "Auntie, this is your third time. That's not 'asking in passing,' that's fishing for info — I've seen it in TV dramas.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:tao-hua"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "行行行，被你看穿了。我跟你讲道理啊，我这不是管闲事，我就是来凑个热闹，行吗？",
+      "en": "Fine, fine, you saw through me. Let me be honest — I'm not being nosy, I'm just here for the excitement, okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。反正我也拿不准里头是什么，俩人一起瞎猜，总比我一个人瞎猜热闹。",
+      "en": "...Fine. I can't tell what's inside anyway — two of us guessing blindly is more fun than one.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:na-bu-zhun"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "喂？小唐，视频接一下。嗯……我跟你爆料个事儿，你先坐稳了。",
+      "en": "Hello? Xiao Tang, pick up the video call. Um... I've got some juicy news, so brace yourself.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔您不是说嘴最严吗？怎么还有您能爆料的事儿？",
+      "en": "Uncle Chen, didn't you say you're the tightest-lipped guy around? How come you've got juicy news too?",
+      "tone": "surprised",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊，就是系统里查了下：收件人王秀兰，寄件地址是孙大爷老家那个村子，四十年都没变过。",
+      "en": "I said nothing, okay — I just checked the system: recipient Wang Xiulan, sender address is Grandpa Sun's home village. It hasn't changed in forty years.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "孙大爷？！哎哟，我说呢，他上礼拜还在群里说驿站服务态度有问题，原来是心虚！",
+      "en": "Grandpa Sun?! Oh, that explains it — last week he was still complaining in the group about the station's attitude. He felt guilty!",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "这就跟快递一样，有的包裹早晚会到。四十年里地址换了多少回，只有寄的人知道。",
+      "en": "It's just like packages — some arrive sooner or later no matter what. In forty years, how many times the address changed, only the sender knows.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "四十年前啊……那年发大水，村里遭了灾，村小学就是大家凑钱盖起来的，孙大爷还当过空军，后来才转业回来。",
+      "en": "Forty years ago... that was the year of the big flood — the village was hit hard, and everyone chipped in to build the village school. Grandpa Sun had been in the air force before he came back.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "停停停，阿姨，我这工资是看驿站的，不是破悬案的。再说您上回猜502囤的是内衣，结果人家开网店的。",
+      "en": "Stop, stop — Auntie, my salary is for watching a package station, not solving cold cases. Besides, last time you guessed 502 was hoarding underwear, and he turned out to run an online shop.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那能一样吗？我跟你讲道理啊，这可不是鸡毛蒜皮的小事，这是四十年的旧账——",
+      "en": "That's hardly the same! Let me tell you — this is no trivial matter, it's a forty-year-old grudge—",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ji-mao-suan-pi"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……小声点，门口，有人。",
+      "en": "Um... quiet — at the door. Someone's there.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "王奶奶，您……您真要现在拆？要不咱进屋说？",
+      "en": "Grandma Wang, you... you're really opening it now? Shouldn't we go inside?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎哟王姐，您哭什么呀，快坐下说，到底是怎么回事？",
+      "en": "Oh, Sister Wang, why are you crying? Sit down and tell us — what happened?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "没敢开口？开口说什么呀？奶奶，您倒是说完啊——",
+      "en": "Didn't dare say what? Say what, exactly? Grandma, you have to finish—",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "行吧。各位听众，你们说我这半句话憋得难受不难受？换你们，你们猜她当年到底没敢说什么？",
+      "en": "Fine. Listeners — doesn't that half-sentence drive you crazy? If it were you, what do you think she never dared to say back then?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ren-bu-zhu",
+      "term": "忍不住",
+      "pinyin": "rěn bu zhù",
+      "meaningEn": "can't help doing something; unable to hold back",
+      "register": "spoken",
+      "example": "看到她剪的那个发型，我实在忍不住笑出了声。",
+      "exampleEn": "When I saw her new haircut, I honestly couldn't help laughing out loud.",
+      "meaningZh": "控制不住自己，很想做某事",
+      "usageNote": "Everyday and neutral; often used for curiosity, laughter, or emotions you fail to suppress.",
+      "level": 5
+    },
+    {
+      "id": "expr:na-bu-zhun",
+      "term": "拿不准",
+      "pinyin": "ná bu zhǔn",
+      "meaningEn": "not sure; can't decide or judge",
+      "register": "spoken",
+      "example": "这道菜到底放没放盐，我尝了半天还是拿不准。",
+      "exampleEn": "I tasted it for ages and still couldn't tell whether the dish had salt in it.",
+      "meaningZh": "不能确定、判断不了",
+      "usageNote": "Very common in daily speech; softer and more casual than 不确定, shows honest hesitation.",
+      "level": 5
+    },
+    {
+      "id": "expr:ji-mao-suan-pi",
+      "term": "鸡毛蒜皮",
+      "pinyin": "jī máo suàn pí",
+      "meaningEn": "trivial matters; chicken feathers and garlic skins",
+      "register": "spoken",
+      "example": "两口子为了谁洗碗吵了半小时，全是鸡毛蒜皮的事。",
+      "exampleEn": "The couple argued for half an hour over who washes the dishes — totally trivial stuff.",
+      "meaningZh": "无关紧要的小事",
+      "usageNote": "Common idiom, slightly dismissive; often used in '不是……的小事' or disputes over petty things.",
+      "level": 6
+    },
+    {
+      "id": "expr:bao-liao",
+      "term": "爆料",
+      "pinyin": "bào liào",
+      "meaningEn": "to leak juicy information; to spill the tea",
+      "register": "slang",
+      "example": "他一开口就爆料，说公司年底要搬到郊区去。",
+      "exampleEn": "He spilled the tea right away, saying the company is moving to the suburbs at the end of the year.",
+      "meaningZh": "披露内幕消息或惊人信息",
+      "usageNote": "Casual, media-flavored word; used excitedly, often before revealing gossip. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:wo-shuo-ne",
+      "term": "我说呢",
+      "pinyin": "wǒ shuō ne",
+      "meaningEn": "so that explains it! no wonder!",
+      "register": "spoken",
+      "example": "我说呢，今天超市怎么这么挤，原来是搞大促销。",
+      "exampleEn": "No wonder the supermarket was so packed today — turns out there was a big sale.",
+      "meaningZh": "表示突然明白原因：怪不得、原来如此",
+      "usageNote": "Spoken exclamation used when a puzzling thing suddenly makes sense; light and natural.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tao-hua"
+  ],
+  "mission": {
+    "question": "王奶奶哭着说'自作自受'，可她到底当年没敢说什么？你觉得这包裹是孙大爷的道歉，还是另有隐情？换你，四十年前的旧账，你敢不敢当着大家的面拆开？",
+    "questionEn": "Grandma Wang cried and said '自作自受' — what do you think she never dared to say back then? Is the package Grandpa Sun's apology, or something else? Would you dare open a forty-year-old grudge in front of everyone?",
+    "mustUse": [
+      "expr:na-bu-zhun"
+    ],
+    "starter": "我拿不准，但我觉得……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:59:13.102Z",
+  "focus": {
+    "words": [
+      "内衣",
+      "空军"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9207920792079208,
+    "challengeShare": 0.09900990099009901,
+    "coverageByLevel": {
+      "1": 0.599009900990099,
+      "2": 0.7252475247524752,
+      "3": 0.7896039603960396,
+      "4": 0.8589108910891089,
+      "5": 0.900990099009901,
+      "6": 0.9207920792079208,
+      "7": 0.9628712871287128
+    },
+    "aboveLevel": [
+      "截",
+      "缩",
+      "码",
+      "哎",
+      "凑",
+      "瞎",
+      "虚",
+      "业",
+      "可不是",
+      "要不",
+      "开口",
+      "憋"
+    ],
+    "gradedAt": "2026-12-13T02:59:13.109Z"
+  }
+}
