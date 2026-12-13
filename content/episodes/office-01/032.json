@@ -7,7 +7,7 @@
   "title": "阿杰为啥不走",
   "teaser": "王总亲自留人，别家offer在手，阿杰却说：我留下是有原因的。",
   "teaserEn": "The boss personally asked Ajie to stay, and he has another offer on the table — so why is he staying? His answer surprises everyone.",
-  "previously": "泄密账号查到周姐工号，她却说没碰过那台电脑。散会时王总突然把阿杰单独叫住了。",
+  "previously": "王总请阿杰查公司系统的漏洞。阿杰手里攥着别家的offer，最后却说：我把那个offer推了。",
   "cast": [
     {
       "id": "xiaolin",
@@ -38,15 +38,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶对了，Kevin上午又开会，开口就是“我上次出访的时候”，弄得自己跟首相向国会汇报似的。",
-      "en": "Oh right, Kevin ran another meeting this morning — kept saying 'when I was on my official visit,' like he's a prime minister reporting to Congress.",
+      "text": "诶对了，Kevin上午又开会，开口就是\"我在国外的时候\"，弄得跟领导视察似的。",
+      "en": "Oh, and Kevin had another meeting this morning, opening with \"when I was abroad\", like some VIP inspection.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
     {
       "speaker": "xiaolin",
-      "text": "你中午吃的啥？水产品窗口是不是又排长队？……不是，你听我说完，重点是王总！",
-      "en": "What did you have for lunch? Was the seafood window queueing again? — no wait, let me finish. The point is the boss!",
+      "text": "你中午吃的啥？食堂是不是又排长队？……不是，你听我说完，重点是王总！",
+      "en": "What did you have for lunch? Was the canteen queue long again? ...No, let me finish — the point is Mr Wang!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "不过话说回来，你们俩传话的速度，真比自然灾害还快，收着点儿。",
-      "en": "Then again, you two spread news faster than a natural disaster. Dial it back a little.",
+      "text": "不过话说回来，你们俩传话的速度，真比公司广播还快，收着点儿。",
+      "en": "Mind you, you two spread news faster than the office PA. Tone it down.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -90,22 +90,22 @@
     },
     {
       "speaker": "ajie",
-      "text": "那边把我放了鸽子，约好的面谈直接取消，一个字都没解释。",
-      "en": "They stood me up. The interview they'd scheduled got cancelled, without a single word of explanation.",
+      "text": "那个offer我推了，昨天就回了人家。",
+      "en": "I turned down that offer. Told them yesterday.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaolin",
-      "text": "离谱……那你不就全泡汤了？手里的offer一张都没了？",
-      "en": "Insane… so it all fell through? Not a single offer left?",
+      "text": "你真推了？那你不就一张牌都不剩了？",
+      "en": "You really did? So you've got no cards left?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
       "speaker": "ajie",
-      "text": "对，一张牌都不剩。这事儿挺微妙的——前脚谈崩，后脚王总留人。",
-      "en": "Right, not a single card left. Pretty suspicious timing — the deal collapses, and the very next moment the boss asks me to stay.",
+      "text": "对，一张牌都不剩。我自己选的。",
+      "en": "Right, none left. My own choice.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -149,8 +149,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "母鸡啊……不是，你到底留不留？快说，我心里跟猫抓似的。",
-      "en": "Dunno, dunno… no wait — are you staying or not? Hurry up and tell me, it's driving me crazy.",
+      "text": "哎呀……不是，你到底为什么留？快说，我心里跟猫抓似的。",
+      "en": "Argh... seriously, why are you staying? Tell me, it's killing me.",
       "tone": "curious",
       "pauseAfterMs": 400,
       "targets": [
@@ -204,8 +204,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我就说嘛，难怪丽丽什么都不敢讲，那张嘴比教堂还严。",
-      "en": "I knew it — no wonder Lili never says anything. Her lips are sealed tighter than a church.",
+      "text": "我就说嘛，难怪丽丽什么都不敢讲，那张嘴严得跟保险柜似的。",
+      "en": "I knew it — no wonder Lili won't say anything. Her lips are sealed like a safe.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -243,13 +243,6 @@
       "en": "I told you — this isn't simple. The water runs deeper than we thought.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
-    },
-    {
-      "speaker": "xiaolin",
-      "text": "你们说，阿杰现在该把记录捅出去，还是先自己捂着？换你，你敢不敢接着查？",
-      "en": "So what do you think — should Ajie take the log to the boss, or keep it quiet for now? Would you dare keep digging if it were you?",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -360,43 +353,34 @@
   },
   "createdAt": "2026-12-13T02:56:54.619Z",
   "focus": {
-    "words": [
-      "水产品",
-      "灾害",
-      "出访",
-      "国会",
-      "母鸡",
-      "首相",
-      "教堂"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9149425287356322,
-    "challengeShare": 0.11899313501144165,
+    "knownCoverage": 0.9147286821705426,
+    "challengeShare": 0.10282776349614396,
     "coverageByLevel": {
-      "1": 0.5977011494252874,
-      "2": 0.7540229885057471,
-      "3": 0.8390804597701149,
-      "4": 0.8689655172413793,
-      "5": 0.8942528735632184,
-      "6": 0.9149425287356322,
-      "7": 0.9724137931034482
+      "1": 0.627906976744186,
+      "2": 0.7751937984496124,
+      "3": 0.8501291989664083,
+      "4": 0.8837209302325582,
+      "5": 0.9095607235142119,
+      "6": 0.9147286821705426,
+      "7": 0.9715762273901809
     },
     "aboveLevel": [
       "开口",
+      "视察",
       "一连串",
       "喘",
       "口气",
       "瞒",
       "带队",
       "谈到",
-      "鸽子",
-      "谱",
-      "微妙",
       "跳槽",
       "嘿",
       "好心",
+      "哎呀",
       "泄密",
       "凌晨",
       "摊",
@@ -404,10 +388,8 @@
       "指向",
       "难怪",
       "后台",
-      "账号",
-      "捅",
-      "捂"
+      "账号"
     ],
-    "gradedAt": "2026-12-13T02:56:54.629Z"
+    "gradedAt": "2026-12-13T03:09:19.438Z"
   }
 }

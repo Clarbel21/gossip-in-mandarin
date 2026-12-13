@@ -7,7 +7,7 @@
   "title": "小美居然是卧底",
   "teaser": "小美把电话打给小林，说出了自己的身份——证据已经交给丽丽，明天见分晓。",
   "teaserEn": "Xiaomei calls Xiaolin and reveals who she really is — the evidence is with HR, and everything comes to light tomorrow.",
-  "previously": "泄密账号查到周姐工号，她却说没碰过那台电脑。散会时王总突然把阿杰单独叫住了，而小林鼓起勇气给小美打了电话。",
+  "previously": "离职的小美居然还能登录公司系统。小林忍不住给她打了电话，小美接起来第一句就说：我等你们这个电话，等了很久了。",
   "cast": [
     {
       "id": "xiaolin",
@@ -100,15 +100,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "所以Kevin天天在会上挑刺，都是演的？小林的脑子已经开始自己脑补了。",
-      "en": "So Kevin nitpicking in every meeting was all an act? Xiaolin's brain is already filling in the blanks on its own.",
+      "text": "所以小美天天跟着Kevin跑前跑后，都是演的？",
+      "en": "So Xiaomei running around after Kevin every day was all an act?",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
     {
       "speaker": "xiaolin",
-      "text": "对啊！那他翻脸不认人就不是针对周姐，是任务！那我们以后是不是也得小心点说话？",
-      "en": "Exactly! So him turning on people wasn't aimed at Zhou-jie — it was his mission! Should we also watch what we say from now on?",
+      "text": "对啊！那她以前对周姐爱答不理，也不是真的，是任务！那我们以后是不是也得小心点说话？",
+      "en": "Right! So her ignoring Sister Zhou wasn't real either, it was the mission! Should we be careful what we say from now on?",
       "tone": "excited",
       "pauseAfterMs": 200
     },
@@ -317,20 +317,21 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.946524064171123,
-    "challengeShare": 0.12566844919786097,
+    "knownCoverage": 0.9455040871934605,
+    "challengeShare": 0.11716621253405994,
     "coverageByLevel": {
-      "1": 0.6283422459893048,
-      "2": 0.7647058823529411,
-      "3": 0.8475935828877005,
-      "4": 0.8850267379679144,
-      "5": 0.9224598930481284,
-      "6": 0.946524064171123,
-      "7": 0.9786096256684492
+      "1": 0.6457765667574932,
+      "2": 0.779291553133515,
+      "3": 0.8583106267029973,
+      "4": 0.885558583106267,
+      "5": 0.9209809264305178,
+      "6": 0.9455040871934605,
+      "7": 0.9809264305177112
     },
     "aboveLevel": [
       "耍",
       "唉",
+      "不理",
       "筛",
       "捂",
       "谱",
@@ -342,6 +343,6 @@
       "供",
       "震"
     ],
-    "gradedAt": "2026-12-13T02:58:28.619Z"
+    "gradedAt": "2026-12-13T03:09:35.906Z"
   }
 }
