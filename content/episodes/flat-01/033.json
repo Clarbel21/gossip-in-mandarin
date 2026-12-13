@@ -7,7 +7,7 @@
   "title": "饭前风暴",
   "teaser": "见家长的饭还没吃，阿豪就率领爸妈杀到了家门口。",
   "teaserEn": "Before the 'meet the parents' dinner even starts, Ahao shows up at the door with his parents in tow.",
-  "previously": "上集刘阿姨催大家月底前决定买不买房，阿豪说钱他出、房本写阿晴名字，还约她周末见爸妈，大雨怀疑他没安好心。",
+  "previously": "上集阿豪突然把见家长提前到当晚，还说刘阿姨也来。大雨发现，买家原来是阿豪的舅舅。",
   "cast": [
     {
       "id": "dayu",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "我跟你说个猛的——中介小哥那边，买家注册的公司，法人跟阿豪他爸的公司信息全对上了！",
-      "en": "I've got something big — the agent told me the buyer's registered company matches Ahao's dad's company info exactly!",
+      "text": "我跟你说个猛的——中介小哥说，他舅舅买房的钱，是阿豪他爸出的！",
+      "en": "Here's a big one — the agent says the money for his uncle to buy the flat comes from Ahao's dad!",
       "tone": "hook",
       "pauseAfterMs": 500
     },
@@ -48,8 +48,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……也可能只是巧合吧，法人同名的人多了去了……",
-      "en": "Um... maybe it's just a coincidence? Plenty of people share the same name...",
+      "text": "那个……也可能就是亲戚之间借钱吧……",
+      "en": "Um... maybe it's just relatives lending each other money...",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -97,8 +97,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "你什么意思？我查证是查证，跟外人透风？一个字我都没说过！",
-      "en": "What's that supposed to mean? Checking facts is one thing, leaking to outsiders? I haven't breathed a word!",
+      "text": "你什么意思？我是去中介那儿问了，可跟外人透风？一个字我都没说过！",
+      "en": "What do you mean? I did ask at the agency, but leak it to outsiders? I never said a word!",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -131,15 +131,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "只是……算了，我猫还在洗澡呢，我说什么呢……",
-      "en": "Just... never mind, my cat's still in the bath, what am I even saying...",
+      "text": "只是……想先弄清楚嘛。算了，我去给猫加点粮。",
+      "en": "Just... wants to get things clear first. Never mind, I'll go top up the cat food.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
       "speaker": "dayu",
-      "text": "谁替你洗澡？你那猫我三天没见了！行了行了，阿晴你收拾东西没？",
-      "en": "Who bathes it for you? I haven't seen your cat in three days! Fine, fine — Aqing, finished packing?",
+      "text": "行了行了，阿晴你收拾好没？",
+      "en": "Alright, alright. Aqing, are you ready?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -152,8 +152,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "她连……连内衣都往包里塞了，看来是打算待挺久。",
-      "en": "She's even stuffing her underwear into the bag — looks like she plans to stay a while.",
+      "text": "她带了一大包东西，看着不像只去吃顿饭。",
+      "en": "She's packed a big bag. Doesn't look like she's just going for dinner.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -190,8 +190,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "（阿豪在玄关换鞋，忽然回过头，声音放得很轻）",
-      "en": "(Ahao's changing shoes at the door; he suddenly looks back, voice lowered)",
+      "text": "我刚给他打了电话，他说他已经在路上了，还说……有个惊喜。",
+      "en": "I just called him. He says he's on his way, and... that there's a surprise.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -211,15 +211,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "完了完了，他一进门就笑着说不用等周末了——连网签合同都带来了，这不明摆着冲房子来的吗？",
-      "en": "Uh oh, uh oh — he walked in smiling, saying no need to wait for the weekend. He even brought the contract to sign! Isn't it obvious he's here for the apartment?",
+      "text": "完了完了，他说不用去饭馆了，爸妈直接来家里吃——他爸手里还拿着购房合同，这不明摆着冲房子来的吗？",
+      "en": "Oh no, he says no need to go to the restaurant, his parents will eat here — and his dad's holding the purchase contract. Isn't it obvious they're here for the flat?",
       "tone": "twist",
       "pauseAfterMs": 500
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧，这顿饭……阿晴是当场把话说开，还是先陪笑吃完？我要是夹在中间，该帮谁套话、给谁补台啊？",
-      "en": "So, this dinner... should Aqing lay it out right now, or smile through it first? If I'm stuck in the middle, whose side do I take?",
+      "text": "阿晴，这顿饭……你是当场把话说开，还是先陪笑吃完？",
+      "en": "Aqing, this dinner... are you going to have it out on the spot, or smile through it first?",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -336,36 +336,33 @@
   },
   "createdAt": "2026-12-13T01:32:38.243Z",
   "focus": {
-    "words": [
-      "内衣"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9411764705882353,
-    "challengeShare": 0.10352941176470588,
+    "knownCoverage": 0.935,
+    "challengeShare": 0.11,
     "coverageByLevel": {
-      "1": 0.6517647058823529,
-      "2": 0.7929411764705883,
-      "3": 0.8541176470588235,
-      "4": 0.8870588235294118,
-      "5": 0.9152941176470588,
-      "6": 0.9411764705882353,
-      "7": 0.971764705882353
+      "1": 0.6825,
+      "2": 0.8,
+      "3": 0.85,
+      "4": 0.8875,
+      "5": 0.91,
+      "6": 0.935,
+      "7": 0.9625
     },
     "aboveLevel": [
-      "法人",
-      "巧合",
+      "舅舅",
+      "亲戚",
       "拎",
       "嚼",
       "惯",
       "要不",
       "消",
       "像样",
-      "玄",
-      "过头",
-      "门铃"
+      "门铃",
+      "购"
     ],
-    "gradedAt": "2026-12-13T01:32:38.251Z"
+    "gradedAt": "2026-12-13T01:50:45.642Z"
   }
 }

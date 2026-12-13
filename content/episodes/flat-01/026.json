@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "都几点了，人怎么还不来？我跟你说，我紧张得跟等射击比赛报成绩似的。",
-      "en": "What time is it, why isn't she here? I'm telling you, I'm as tense as if I were waiting for shooting match results.",
+      "text": "都几点了，人怎么还不来？我跟你说，我紧张得跟等高考查分似的。",
+      "en": "What time is it, why isn't she here yet? I'm telling you, I'm as nervous as waiting for exam results.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -59,15 +59,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "她说她是那个……妇女儿童公益基金会的秘书长。",
-      "en": "She says she's the secretary-general of a women and children's charity foundation.",
+      "text": "她说她是一个什么公益基金会的秘书长。",
+      "en": "She says she's the secretary-general of some charity foundation.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
-      "text": "秘书长？还说自己平时办学呢，基金会捐赠了两所教堂办的学校……你们懂的，听着就特别有实力嘛。",
-      "en": "A secretary-general? And she runs schools — the foundation donated to two church-run schools... you know, sounds really impressive.",
+      "text": "秘书长？还说她们基金会捐了好几所学校……你们懂的，听着就特别有实力嘛。",
+      "en": "Secretary-general? She also said her foundation has funded several schools... you know, sounds really impressive.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -87,8 +87,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我就随口问了一句她是干嘛的，你猜她说什么？她说刘阿姨讲了，这房子租给你们，租金钱数跟原来相等，等于给你们打折扣！",
-      "en": "I casually asked what she does, guess what she said? Auntie Liu told her renting to us is the same money as before — basically a discount for us!",
+      "text": "我就随口问了一句她是干嘛的，你猜她说什么？她说刘阿姨讲了，等她把房子买下来，还接着租给我们，租金一分不涨，就当给我们打折了！",
+      "en": "I casually asked what she does, and guess what? She said Auntie Liu told her that once she buys the place, she'll keep renting to us at the same rent, like a discount for us!",
       "tone": "twist",
       "pauseAfterMs": 600,
       "targets": [
@@ -97,8 +97,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "等等，合着这折扣不是给我们的，是提前给下家报好的价？",
-      "en": "Wait, so the discount isn't for us — she was already quoting the next tenant?",
+      "text": "等等，合着房子还没卖，买家都替我们把租金定好了？",
+      "en": "Wait, so the flat isn't even sold and the buyer has already set our rent?",
       "tone": "surprised",
       "pauseAfterMs": 500,
       "targets": [
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "话都传到房东耳朵里了，你这些话我都得打折扣听！这也太没眼力见儿了吧！",
-      "en": "It's all reached the landlord's ears — I'd take everything you say with a grain of salt now! How clueless can you be!",
+      "text": "话都传到房东耳朵里了！阿晴，你是不是跟谁说漏嘴了？",
+      "en": "It's all got back to the landlady! Aqing, did you let something slip to someone?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -191,8 +191,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "够了！这锅是谁甩的谁捡回去！合着最后背锅的是我们三个？我这暴脾气，跟吃了枪药似的有火没处发！",
-      "en": "Enough! Whoever threw this blame picks it back up! So in the end the three of us take the fall? I'm fuming with nowhere to vent it!",
+      "text": "够了！合着最后背锅的是我们三个？我这火都快憋不住了！",
+      "en": "Enough! So in the end the three of us take the blame? I can barely hold my temper!",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -216,15 +216,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "完了完了……刘阿姨在群里发语音了，六十秒，开头就喊你全名，阿晴……还提到了猫。",
-      "en": "Oh no... Auntie Liu sent a voice message in the group, sixty seconds, she starts by calling your full name, Aqing... and the cat came up too.",
+      "text": "完了完了……刘阿姨在群里发语音了，六十秒，开头就喊阿晴的全名……还提到了猫。",
+      "en": "Oh no... Auntie Liu sent a sixty-second voice message to the group. It opens with Aqing's full name... and mentions the cat.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
     {
       "speaker": "dayu",
-      "text": "连猫都知道了？这话里话外的，不就是想撵我们走嘛！你猜，她下一步会出什么招？",
-      "en": "She even knows about the cat? Reading between the lines, she just wants us out! Guess what her next move will be?",
+      "text": "连猫都知道了？这话里话外的，不就是想撵我们走嘛！",
+      "en": "She knows about the cat too? Reading between the lines, she just wants us out!",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -301,27 +301,21 @@
   "createdAt": "2026-12-13T01:24:35.185Z",
   "focus": {
     "words": [
-      "相等",
-      "射击",
-      "妇女",
-      "办学",
-      "教堂",
-      "秘书长",
-      "捐赠"
+      "秘书长"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9422718808193669,
-    "challengeShare": 0.09683426443202979,
+    "knownCoverage": 0.9428007889546351,
+    "challengeShare": 0.09664694280078895,
     "coverageByLevel": {
-      "1": 0.638733705772812,
-      "2": 0.7579143389199255,
-      "3": 0.8379888268156425,
-      "4": 0.8528864059590316,
-      "5": 0.9031657355679702,
-      "6": 0.9422718808193669,
-      "7": 0.9702048417132216
+      "1": 0.650887573964497,
+      "2": 0.7672583826429981,
+      "3": 0.8481262327416174,
+      "4": 0.863905325443787,
+      "5": 0.9072978303747534,
+      "6": 0.9428007889546351,
+      "7": 0.9704142011834319
     },
     "aboveLevel": [
       "岔",
@@ -329,16 +323,15 @@
       "公益",
       "夸",
       "采",
-      "折扣",
       "温馨",
       "哎呀",
       "分寸",
       "违约",
       "要不",
-      "甩",
+      "憋",
       "惯",
       "当面"
     ],
-    "gradedAt": "2026-12-13T01:24:35.191Z"
+    "gradedAt": "2026-12-13T01:49:40.937Z"
   }
 }

@@ -7,7 +7,7 @@
   "title": "定金的名字",
   "teaser": "中介带人看房，小周偷听到的买家名字，把三个人都吓了一跳。",
   "teaserEn": "The agent brings someone to view the flat — and the name Xiaozhou overhears shocks everyone.",
-  "previously": "上集刘阿姨的六十秒语音点名月底前给答复，阿豪突然主动说钱他出、房要空、阿晴得搬走，大雨怀疑他没安好心。",
+  "previously": "上集大家复盘才知道，中介李哥是阿豪的表弟，阿豪一直想自己把房子买下来。",
   "cast": [
     {
       "id": "dayu",
@@ -38,8 +38,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "大雨你小点声，你嗓门跟公鸡打鸣似的，走廊两侧邻居都得听见。",
-      "en": "Dayu, keep it down — your voice is like a rooster crowing, the neighbors on both sides can hear every word.",
+      "text": "大雨你小点声，整个楼道都听见了。",
+      "en": "Dayu, keep it down, the whole stairwell can hear you.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -52,15 +52,15 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……他这周带看了四次了，跟染上毒品似的，想戒都戒不掉。",
-      "en": "Um... he's done four viewings this week. Like he's hooked on something he can't quit.",
+      "text": "那个……他这周已经带人看了四次了。",
+      "en": "Um... he's already shown the flat four times this week.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
-      "text": "重点是刘阿姨。我在群里发了条温馨提示让她月底前给准信，结果她跟术后患者复查似的，天天来电话。",
-      "en": "The real issue is Aunt Liu. I posted a polite reminder in the group asking for an answer before month's end, and now she calls every day like a post-op patient coming in for checkups.",
+      "text": "重点是刘阿姨。我在群里问她到底卖不卖，结果她天天打电话来催我们答复。",
+      "en": "The point is Auntie Liu. I asked in the group whether she's selling or not, and now she calls every day pushing us for an answer.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -142,8 +142,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "惊喜？咱们租约才到中期，他一声不吭把房买了，这叫惊吓。他口气还大得跟司长批文件似的。",
-      "en": "A surprise? Our lease isn't even halfway through and he buys the place without a word — that's a shock. And he talks like a bureau chief signing off on papers.",
+      "text": "惊喜？咱们租约还没到期，他一声不吭把房买了，这叫惊吓！",
+      "en": "A surprise? Our lease isn't even up and he buys the flat without a word. That's a shock!",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -180,8 +180,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "说穿了，他就是先斩后奏——先把钱付了，从而让你不好意思拒绝，再落个卖人情的好名声。",
-      "en": "Put plainly, he acted first and reported later — pay the money first so you'd feel too awkward to refuse, and come out looking like he did you a favor.",
+      "text": "说穿了，他就是先斩后奏——先把钱付了，让你不好意思拒绝，再落个卖人情的好名声。",
+      "en": "Bottom line, he acted first and told us later — pay the money so you can't refuse, and get credit for doing you a favour.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -218,15 +218,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "你俩什么时候到见家长这一步了？我听得跟上了高原似的，脑子嗡嗡的。",
-      "en": "Since when are you two at the meet-the-parents stage? My head's buzzing like I'm up on a plateau.",
+      "text": "你俩什么时候到见家长这一步了？我脑子都嗡嗡的。",
+      "en": "Since when are you two at the meet-the-parents stage? My head's spinning.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
     {
       "speaker": "aqing",
-      "text": "所以你们说，他是真心的，还是拿人情压我？换你们，这个情领不领，这个周末去不去？",
-      "en": "So tell me — is this genuine, or is he pressuring me with a 'favor'? If it were you, would you accept it? Would you go this weekend?",
+      "text": "所以你们说，他是真心的，还是拿人情压我？这个周末，我到底去不去？",
+      "en": "So tell me, is he sincere, or is he using a favour to pressure me? Do I go this weekend or not?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -338,35 +338,24 @@
   },
   "createdAt": "2026-12-13T01:29:26.164Z",
   "focus": {
-    "words": [
-      "高原",
-      "从而",
-      "司长",
-      "患者",
-      "两侧",
-      "公鸡",
-      "毒品",
-      "中期"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9071729957805907,
-    "challengeShare": 0.14135021097046413,
+    "knownCoverage": 0.9152941176470588,
+    "challengeShare": 0.12941176470588237,
     "coverageByLevel": {
-      "1": 0.5864978902953587,
-      "2": 0.7172995780590717,
-      "3": 0.7763713080168776,
-      "4": 0.8270042194092827,
-      "5": 0.8734177215189873,
-      "6": 0.9071729957805907,
-      "7": 0.9641350210970464
+      "1": 0.6164705882352941,
+      "2": 0.7458823529411764,
+      "3": 0.8094117647058824,
+      "4": 0.8494117647058823,
+      "5": 0.8870588235294118,
+      "6": 0.9152941176470588,
+      "7": 0.9670588235294117
     },
     "aboveLevel": [
       "诚意",
-      "走廊",
-      "温馨",
-      "复查",
+      "催",
       "文",
       "惯",
       "要不",
@@ -374,17 +363,14 @@
       "耍",
       "一声不吭",
       "惊",
-      "口气",
       "憋",
       "码",
       "要紧",
       "斩",
       "名声",
-      "跟上",
       "真心",
-      "人情",
-      "情"
+      "人情"
     ],
-    "gradedAt": "2026-12-13T01:29:26.171Z"
+    "gradedAt": "2026-12-13T01:50:20.744Z"
   }
 }

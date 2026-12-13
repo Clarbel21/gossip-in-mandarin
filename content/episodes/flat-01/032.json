@@ -7,7 +7,7 @@
   "title": "买家是自家人？",
   "teaser": "阿豪拍着胸脯说要买房娶阿晴，大雨越想越悬乎——买家怎么越看越像阿豪家的人？",
   "teaserEn": "A-Hao swears he's buying the apartment for A-Qing, but Da-Yu smells a rat — the buyer looks more and more like A-Hao's own family.",
-  "previously": "上集刘阿姨发语音催大家月底前给答复，阿豪突然说钱他出、让阿晴搬走，还发消息说定金交了、房本写阿晴的名字，约她周末见爸妈。大雨怀疑他没安好心。",
+  "previously": "上集中介小哥透底：合同上买家的姓，跟阿豪一个姓。阿晴还是想先去见他爸妈再说。",
   "cast": [
     {
       "id": "dayu",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "我跟你说，我刚从中介小哥那儿挖到个大爆料——买家的叔叔是搞工程的，注册地跟阿豪老家那个城镇一模一样。",
-      "en": "Listen, I just dug up a bombshell from the agent — the buyer's uncle's in construction, and his company's registered in the exact same town as A-Hao's hometown.",
+      "text": "我跟你说，我刚从中介小哥那儿挖到个大爆料——那个买家是阿豪老家的，搞工程的。",
+      "en": "I'm telling you, I just dug up a big scoop from the agent — the buyer is from Ahao's hometown, and he's in construction.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -41,31 +41,10 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……纯属巧合吧？同名的地方多了去了。你小点声，我电视还开着呢。",
-      "en": "Uh… probably just a coincidence? Tons of places share names. Keep it down, my TV's still on.",
+      "text": "那个……纯属巧合吧？他老家的人多了去了。",
+      "en": "Um... pure coincidence? There are loads of people from his hometown.",
       "tone": "setup",
       "pauseAfterMs": 200
-    },
-    {
-      "speaker": "dayu",
-      "text": "电视比这事儿还重要？它搁那儿播什么呢？",
-      "en": "The TV matters more than this? What's it even playing?",
-      "tone": "annoyed",
-      "pauseAfterMs": 100
-    },
-    {
-      "speaker": "xiaozhou",
-      "text": "新闻。说国会又在辩论，空军要在沙漠里建太阳能基地，给附近的村庄和城镇供给电。反正听着挺大的一个工程。",
-      "en": "The news. Congress is debating again — the air force wants to build a solar base in the desert to supply power to nearby villages and towns. Sounds like a huge project anyway.",
-      "tone": "deadpan",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "dayu",
-      "text": "行了行了，连山谷里都要装太阳能了，咱这儿一间小房子还扯不清呢。重点不是这个！",
-      "en": "Okay okay, they're putting solar panels even in mountain valleys, and we still can't sort out one tiny apartment here. That's not the point!",
-      "tone": "annoyed",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaozhou",
@@ -191,8 +170,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "'见爸妈提前到今晚，地点定在买家舅舅自己开的饭馆，刘阿姨也来，你们仨都得到。'……这、这邀请得也太急了吧？",
-      "en": "'Meeting the parents moved up to tonight. It's at the buyer-uncle's own restaurant. Aunt Liu is coming too, all three of you must be there.'… Th-that's awfully rushed, isn't it?",
+      "text": "\"见爸妈提前到今晚，就在我舅舅开的饭馆，刘阿姨也来，你们仨都得到。\"……这、这邀请得也太急了吧？",
+      "en": "\"Meeting my parents is moved up to tonight, at my uncle's restaurant. Auntie Liu's coming too, all three of you have to be there.\" ...Isn't this invitation a bit sudden?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -347,34 +326,23 @@
   },
   "createdAt": "2026-12-13T01:31:40.053Z",
   "focus": {
-    "words": [
-      "沙漠",
-      "国会",
-      "城镇",
-      "村庄",
-      "太阳能",
-      "供给",
-      "山谷",
-      "空军"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9198473282442748,
-    "challengeShare": 0.14638783269961977,
+    "knownCoverage": 0.9099307159353349,
+    "challengeShare": 0.14022988505747128,
     "coverageByLevel": {
-      "1": 0.6469465648854962,
-      "2": 0.7461832061068703,
-      "3": 0.8034351145038168,
-      "4": 0.8530534351145038,
-      "5": 0.8778625954198473,
-      "6": 0.9198473282442748,
-      "7": 0.9580152671755725
+      "1": 0.6558891454965358,
+      "2": 0.7551963048498845,
+      "3": 0.8175519630484989,
+      "4": 0.8683602771362586,
+      "5": 0.8891454965357968,
+      "6": 0.9099307159353349,
+      "7": 0.9515011547344111
     },
     "aboveLevel": [
       "巧合",
-      "搁",
-      "扯",
       "坦白",
       "舅舅",
       "心得",
@@ -388,6 +356,6 @@
       "当面",
       "哎"
     ],
-    "gradedAt": "2026-12-13T01:31:40.063Z"
+    "gradedAt": "2026-12-13T01:50:45.626Z"
   }
 }

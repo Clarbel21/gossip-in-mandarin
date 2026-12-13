@@ -7,7 +7,7 @@
   "title": "看房的人不简单",
   "teaser": "大雨蹲守神秘买家，结果一开口，这事比想象的大多了。",
   "teaserEn": "Dayu stakes out the mystery buyer—and the first sentence out of their mouth changes everything.",
-  "previously": "上集刘阿姨催大家月底前决定买不买房，阿豪说钱他出、房本写阿晴名字，大雨查出神秘买家跟阿豪家有关系。刚说完，阿豪就领着他爸妈带着合同上门了，而中介又约了神秘买家明天上午看房。",
+  "previously": "上集阿豪他爸当场把合同抽回去，说房子不买了。中介却发来消息：真正的买家明天上午来看房。",
   "cast": [
     {
       "id": "dayu",
@@ -92,8 +92,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我问了两句，这大嘴巴自己全招了：内定的是阿豪家！",
-      "en": "I asked two questions and this blabbermouth spilled everything: the insider buyer is A-hao's family!",
+      "text": "我问了两句，这大嘴巴自己全招了：内定的买家，是刘阿姨的亲戚！",
+      "en": "I asked a couple of questions and the blabbermouth spilled everything: the buyer lined up is Auntie Liu's relative!",
       "tone": "twist",
       "pauseAfterMs": 600,
       "targets": [
@@ -109,8 +109,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "刘阿姨收定金都半个月了，还让阿豪给咱们打小报告，盯我们搬没搬。",
-      "en": "Liu ayi took the deposit half a month ago, and had A-hao report back on us—whether we'd moved out yet.",
+      "text": "刘阿姨收定金都半个月了，还让中介给她打小报告，盯着咱们搬没搬。",
+      "en": "Auntie Liu took the deposit two weeks ago, and she has the agent snitching to her about whether we have moved out.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -257,8 +257,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "那个……你们打算开门摊牌，还是先让她把话说完？",
-      "en": "Um... are you going to confront her right at the door, or let her finish first?",
+      "text": "那个……先请她进来吧，听听这个新房东到底是谁。",
+      "en": "Um... let's invite her in first and hear who this new landlord is.",
       "tone": "invite",
       "pauseAfterMs": 400
     }
@@ -375,16 +375,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9215686274509803,
-    "challengeShare": 0.11328976034858387,
+    "knownCoverage": 0.9224137931034483,
+    "challengeShare": 0.10991379310344827,
     "coverageByLevel": {
-      "1": 0.6318082788671024,
-      "2": 0.7538126361655774,
-      "3": 0.8061002178649237,
-      "4": 0.8518518518518519,
-      "5": 0.8954248366013072,
-      "6": 0.9215686274509803,
-      "7": 0.9825708061002179
+      "1": 0.6400862068965517,
+      "2": 0.7543103448275862,
+      "3": 0.8081896551724138,
+      "4": 0.853448275862069,
+      "5": 0.896551724137931,
+      "6": 0.9224137931034483,
+      "7": 0.9827586206896551
     },
     "aboveLevel": [
       "竖",
@@ -395,6 +395,7 @@
       "老远",
       "需",
       "骗人",
+      "亲戚",
       "叮嘱",
       "定金",
       "盯",
@@ -410,9 +411,8 @@
       "当面",
       "门铃",
       "拎",
-      "眯",
-      "摊"
+      "眯"
     ],
-    "gradedAt": "2026-12-13T01:34:26.731Z"
+    "gradedAt": "2026-12-13T01:51:07.981Z"
   }
 }

@@ -7,7 +7,7 @@
   "title": "买家的姓",
   "teaser": "阿豪刚说交了定金，大雨就发现中介说的买家，好像就是阿豪他爸。",
   "teaserEn": "Right after Ahao says he's paid the deposit, Dayu realizes the mystery buyer the agent mentioned might be Ahao's own dad.",
-  "previously": "上集刘阿姨的六十秒语音点名月底前给答复，阿豪突然主动说钱他出、房要空、阿晴得搬走，大雨怀疑他没安好心。结尾阿豪发消息说定金交了、房本写阿晴的名字，要她周末陪他见爸妈。",
+  "previously": "上集小周偷听到定金已经交了，阿豪发消息说房本写阿晴的名字，还要她周末陪他见爸妈。",
   "cast": [
     {
       "id": "dayu",
@@ -113,8 +113,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这就对了！摆明了他爸先买房、再卖人情。你耳朵比检测仪器还准，自己都听出来了。",
-      "en": "Exactly! It's obvious his dad buys the place first, then sells the favor. Your ears are sharper than lab equipment — you heard it yourself.",
+      "text": "这就对了！摆明了是他爸先买房、再卖人情。你自己都听出来了。",
+      "en": "Exactly! Clearly his dad buys the flat first and then calls it a favour. You can hear it yourself.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -131,8 +131,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "为你好三个字，里头全是算计。把他家当再生父母供着，人家还觉得理所应当呢。",
-      "en": "Those words 'for your own good' — underneath it all, it's scheming. You worship them like second parents and they'll still take it for granted.",
+      "text": "\"为你好\"三个字，里头全是算计。你要真领了这个情，以后在他家还抬得起头吗？",
+      "en": "\"For your own good\" — it's all calculation. If you accept this favour, will you ever hold your head up in his family?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -158,8 +158,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "哟，小周你这算盘打得比计算器还利索啊，接着说！",
-      "en": "Whoa, Zhou, your abacus clicks faster than a calculator. Keep going!",
+      "text": "哟，小周你今天脑子挺清楚啊，接着说！",
+      "en": "Oh, Xiaozhou, you're sharp today. Go on!",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -172,15 +172,15 @@
     },
     {
       "speaker": "dayu",
-      "text": "听错了？他老家那片全是平原，搞得就是工程！这还用问？",
-      "en": "Misheard? His hometown is all flat plains — where he does construction! Is there even a question?",
+      "text": "听错了？搞工程、五十多岁，再加上\"咱家小区\"，这还用问？",
+      "en": "Heard wrong? Engineering, in his fifties, plus \"our estate\" — need I say more?",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "aqing",
-      "text": "你们别拿我当少儿频道的观众糊弄，我心里有数的。",
-      "en": "Don't treat me like a kids' TV audience, I know what's going on.",
+      "text": "你们别把我当小孩糊弄，我心里有数的。",
+      "en": "Don't treat me like a kid, I know what's going on.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -213,8 +213,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "探路？这是饭局吗？这是套儿！你管这叫哲学，我管这叫被人牵着走。",
-      "en": "Scouting? Is that a dinner or a trap? You call that philosophy, I call it being led by the nose.",
+      "text": "探路？这哪是饭局，这是套儿！",
+      "en": "Scout it out? That's not a dinner, that's a trap!",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -252,13 +252,6 @@
       "en": "Keep it down! Uncle Zhang downstairs has sharp ears… also, Auntie Liu just sent another sixty-second voice message in the group.",
       "tone": "surprised",
       "pauseAfterMs": 700
-    },
-    {
-      "speaker": "dayu",
-      "text": "换个说法，要是你是阿晴，这周末的饭局，你去还是不去？群里说开？",
-      "en": "Put it this way — if you were Aqing, that dinner this weekend: go or not? Call it out in the group?",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -368,26 +361,20 @@
   },
   "createdAt": "2026-12-13T01:30:44.845Z",
   "focus": {
-    "words": [
-      "平原",
-      "少儿",
-      "仪器",
-      "再生",
-      "哲学"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9247706422018349,
-    "challengeShare": 0.1316270566727605,
+    "knownCoverage": 0.9203187250996016,
+    "challengeShare": 0.12896825396825398,
     "coverageByLevel": {
-      "1": 0.6110091743119266,
-      "2": 0.7394495412844037,
-      "3": 0.8036697247706422,
-      "4": 0.8587155963302753,
-      "5": 0.8880733944954129,
-      "6": 0.9247706422018349,
-      "7": 0.9724770642201835
+      "1": 0.6254980079681275,
+      "2": 0.7629482071713147,
+      "3": 0.8107569721115537,
+      "4": 0.8625498007968128,
+      "5": 0.8924302788844621,
+      "6": 0.9203187250996016,
+      "7": 0.9701195219123506
     },
     "aboveLevel": [
       "巧合",
@@ -398,10 +385,8 @@
       "唉",
       "人情",
       "算计",
-      "供",
+      "情",
       "捆",
-      "算盘",
-      "利索",
       "糊",
       "要不",
       "一面",
@@ -411,6 +396,6 @@
       "栏",
       "趁早"
     ],
-    "gradedAt": "2026-12-13T01:30:44.855Z"
+    "gradedAt": "2026-12-13T01:50:20.753Z"
   }
 }

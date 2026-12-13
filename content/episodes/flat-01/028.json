@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "我跟你说，今儿我坐电车回来，一抬头，中介小哥又带人看房，还约晚上七点！",
-      "en": "Let me tell you—on the trolleybus home I looked up and there was the agent showing people around again, at seven in the evening!",
+      "text": "我跟你说，今儿我坐地铁回来，一抬头，中介小哥又带人看房，还约了晚上七点！",
+      "en": "I'm telling you, coming back on the subway today, I look up and the agent's showing the flat again, with another viewing at seven tonight!",
       "tone": "hook",
       "pauseAfterMs": 300
     },
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "他家里空调连低温都不开，怕我冻着。我觉得……他是为我好吧。",
-      "en": "He won't even set the AC low because he's scared I'll get cold. I feel like... it's for my own good.",
+      "text": "他说他家暖气足，冬天不用受冻。我觉得……他是为我好吧。",
+      "en": "He says his place has good heating, so I won't be cold this winter. I think... he means well.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -90,8 +90,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这还用问？他在挖墙脚！串通中介和房东，把咱们仨玩得团团转，这简直是场灾害。",
-      "en": "Is that even a question? He's poaching—colluding with the agent and landlord, playing all three of us. It's a total disaster.",
+      "text": "这还用问？他这是在挖墙脚！跟中介串通好了，想把阿晴从咱们这儿撬走。",
+      "en": "Isn't it obvious? He's poaching from us! He's in cahoots with the agent to pry Aqing away from us.",
       "tone": "annoyed",
       "pauseAfterMs": 200,
       "targets": [
@@ -107,8 +107,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "小周你别拆我台了行不行——不对，是我在拆台：普通朋友会搂着腰拍合影？",
-      "en": "Xiao Zhou, don't undercut me—actually, I'm the one bursting bubbles here: do regular friends pose arm around waist?",
+      "text": "小周，你别老拆台行不行？普通朋友会搂着腰拍合影？",
+      "en": "Xiaozhou, can you stop undercutting me? Do ordinary friends pose with arms around each other's waists?",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "惊喜？惊喜能惊喜出一套卖房局？你那些时装袋子都收拾好放他车上了，惊喜放后备箱啊？",
-      "en": "A surprise? A surprise that turns into a whole house-selling scheme? Your fashion shopping bags are already packed in his car—is the surprise in the trunk?",
+      "text": "惊喜？惊喜能惊喜出一套卖房局？你那几箱衣服都收拾好放他车上了，惊喜放后备箱啊？",
+      "en": "A surprise? A surprise that turns into a house-selling scheme? Your boxes of clothes are already packed in his car. A surprise in the boot?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -172,8 +172,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "我觉得吧，猫的事没弄清之前，谁搬走谁都清净不了。弄不清，搬了也够呛。",
-      "en": "I think until we sort out the cat situation, nobody who moves out will actually get any peace. Without answers, moving won't help much.",
+      "text": "我觉得吧，这事没弄清之前，谁搬都不踏实。真搬了，以后也够呛。",
+      "en": "I think until this is cleared up, nobody can move with peace of mind. Even if you move, it'll be rough later.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -228,13 +228,6 @@
       "en": "Or maybe... never mind, I'd better get the cat inside first—this could get messy...",
       "tone": "deadpan",
       "pauseAfterMs": 500
-    },
-    {
-      "speaker": "dayu",
-      "text": "要是你男朋友被人当场抓包，你打算先听他解释，还是先问他为什么骗你？",
-      "en": "If your boyfriend got caught red-handed, would you listen to his explanation first, or ask him why he lied?",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -319,29 +312,25 @@
   },
   "createdAt": "2026-12-13T01:27:06.903Z",
   "focus": {
-    "words": [
-      "灾害",
-      "时装",
-      "电车",
-      "低温"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9623352165725048,
-    "challengeShare": 0.08286252354048965,
+    "knownCoverage": 0.9594320486815415,
+    "challengeShare": 0.08113590263691683,
     "coverageByLevel": {
-      "1": 0.6440677966101694,
-      "2": 0.768361581920904,
-      "3": 0.8380414312617702,
-      "4": 0.8851224105461394,
-      "5": 0.9246704331450094,
-      "6": 0.9623352165725048,
-      "7": 0.9887005649717514
+      "1": 0.6612576064908722,
+      "2": 0.7870182555780934,
+      "3": 0.8417849898580122,
+      "4": 0.8924949290060852,
+      "5": 0.9269776876267748,
+      "6": 0.9594320486815415,
+      "7": 0.9898580121703854
     },
     "aboveLevel": [
       "哎呀",
       "勾",
+      "撬",
       "搂",
       "合影",
       "腾",
@@ -353,6 +342,6 @@
       "呛",
       "要不"
     ],
-    "gradedAt": "2026-12-13T01:27:06.911Z"
+    "gradedAt": "2026-12-13T01:49:45.774Z"
   }
 }

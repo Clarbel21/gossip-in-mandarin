@@ -7,7 +7,7 @@
   "title": "阿豪的底牌",
   "teaser": "阿豪被堵在客厅那天到底发生了什么？大雨和阿晴、小周复盘全程，越扒越离谱……",
   "teaserEn": "What really happened when A-hao got cornered in the living room? Da-yu, A-qing and Xiao-zhou replay the whole scene — and it gets wilder and wilder.",
-  "previously": "上集刘阿姨的六十秒语音点名月底前给答复，阿豪突然主动说钱他出、房要空、阿晴得搬走，大雨怀疑他没安好心。",
+  "previously": "上集阿豪被大家堵在门口，他说：\"我知道你们都听说了。我们谈谈吧。\"",
   "cast": [
     {
       "id": "dayu",
@@ -48,8 +48,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我直接问：你跟中介到底什么关系？他就开始踢皮球，'见过几面''你问她'，球踢得比足球场还远。",
-      "en": "I asked straight up: what's your deal with the agent? He started passing the buck — 'just met a few times,' 'ask her' — passing that ball further than a soccer field.",
+      "text": "我直接问：你跟中介到底什么关系？他就开始踢皮球，\"见过几面\"\"你问她\"，就是不正面回答。",
+      "en": "I asked straight out: what's your relationship with the agent? He started passing the buck, \"met a few times\", \"ask her\", never a straight answer.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -58,8 +58,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "然后我就出手了是吧？我就随口一说，你那句真是绝。",
-      "en": "So then I made my move, right? I just dropped it casually — and your comeback was brutal.",
+      "text": "然后我就忍不住插了一句是吧？",
+      "en": "And then I couldn't help jumping in, right?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -72,8 +72,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "一句话把他拆台拆得底儿掉！我还补了一句：小周早提醒过你，你全当耳边风了？",
-      "en": "One sentence and his cover was blown to pieces! I added: Xiao-zhou warned you ages ago — did it all go in one ear and out the other?",
+      "text": "你那一句，直接把他的台拆了！我还补了一句：我们说的话，你全当耳边风了？",
+      "en": "That one line of yours knocked the ground out from under him! And I added: did everything we said go in one ear and out the other?",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -134,8 +134,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "这不就是想趁乱把房子私下拿下嘛，瞒着全屋人，拿我们当垫脚的，这还用问？",
-      "en": "He was clearly trying to grab the place privately while everyone was distracted — hiding it from the whole household, using us as stepping stones. Is that even a question?",
+      "text": "这不就是想趁乱把房子私下拿下嘛，瞒着全屋人，拿我们当垫脚石，这还用问？",
+      "en": "He just wants to grab the flat on the quiet while things are messy, hiding it from all of us and using us as stepping stones. Isn't it obvious?",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -213,8 +213,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "行行行，你嗓门最大。不过话说回来……要是你们对象这样瞒着你们，你们还买他的账吗？",
-      "en": "Fine, fine, you're the loudest. But back to you guys — if your partner hid something like this, would you still buy their story?",
+      "text": "行行行，你嗓门最大。可他走的时候跟我说，周末有件事，要当面告诉我……",
+      "en": "Fine, fine, you're the loudest. But when he left he told me there's something he wants to tell me in person this weekend...",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -331,20 +331,20 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9385171790235082,
-    "challengeShare": 0.09386281588447654,
+    "knownCoverage": 0.937037037037037,
+    "challengeShare": 0.08333333333333333,
     "coverageByLevel": {
-      "1": 0.6419529837251357,
-      "2": 0.7811934900542495,
-      "3": 0.8481012658227848,
-      "4": 0.8860759493670886,
-      "5": 0.9168173598553345,
-      "6": 0.9385171790235082,
-      "7": 0.972875226039783
+      "1": 0.6444444444444445,
+      "2": 0.7851851851851852,
+      "3": 0.85,
+      "4": 0.8851851851851852,
+      "5": 0.9203703703703704,
+      "6": 0.937037037037037,
+      "7": 0.9722222222222222
     },
     "aboveLevel": [
       "喘",
-      "出手",
+      "正面",
       "扯",
       "截",
       "好家伙",
@@ -360,8 +360,9 @@
       "免",
       "妥",
       "眼神",
-      "唉"
+      "唉",
+      "当面"
     ],
-    "gradedAt": "2026-12-13T01:28:10.798Z"
+    "gradedAt": "2026-12-13T01:51:15.110Z"
   }
 }
