@@ -7,7 +7,7 @@
   "title": "有人在背后说老王",
   "teaser": "竞选前夜，有人放话老王当证人就是为了出风头，老王想忍，婷婷不同意。",
   "teaserEn": "On the eve of the election, word gets out that Lao Wang testified just to show off. He wants to let it go—Tingting doesn't.",
-  "previously": "上次老王硬着头皮接下竞选学生会委员的事，主席却突然私下约他见面，问得老王心里直打鼓。",
+  "previously": "老王被推去竞选，天天对着镜子练演讲，婷婷当军师，阿凯帮他拉票。结果对手公布了：是学生会副主席的室友。",
   "cast": [
     {
       "id": "laowang",
@@ -102,8 +102,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "所以……果然是主席那边的人？在背后说的？",
-      "en": "So... it really is someone from the chairman's side? Saying it behind my back?",
+      "text": "所以……是对手那边的人在背后说的？",
+      "en": "So… it's people on the other candidate's side saying it behind my back?",
       "tone": "curious",
       "pauseAfterMs": 400,
       "targets": [
@@ -112,8 +112,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "果不其然。你上周当完证人，他那边就一直没动静，今天才放出来，不像巧合。",
-      "en": "Just as expected. Nothing from their side all week after you testified, and now it comes out today—that's no coincidence.",
+      "text": "果不其然。副主席上次被你一作证搞得灰头土脸，今天才放出来，不像巧合。",
+      "en": "As expected. Your testimony humiliated the vice-president last time, and this comes out today. Not a coincidence.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -188,8 +188,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "你站着说话不腰疼！我那不是抹不开陈老师的面子嘛，怎么还成我想抢风头了？",
-      "en": "Easy for you to talk! I only said yes because I couldn't refuse Teacher Chen—and now that makes ME a spotlight-chaser?",
+      "text": "你站着说话不腰疼！我那不是抹不开主席的面子嘛，怎么还成我想抢风头了？",
+      "en": "Easy for you to say! I just couldn't say no to the president. How does that make me a spotlight-grabber?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -237,8 +237,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "好了，最后问问屏幕前的你：要是有人背后说你坏话，你会像老王一样想开点装没听见，还是像我一样把话挑明？",
-      "en": "Alright, one last question for you listeners: if someone badmouths you behind your back, would you brush it off like Lao Wang, or confront it head-on like me?",
+      "text": "阿凯，你倒是说句话啊。",
+      "en": "Akai, say something!",
       "tone": "invite",
       "pauseAfterMs": 300,
       "targets": [
@@ -348,16 +348,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.925754060324826,
-    "challengeShare": 0.10208816705336426,
+    "knownCoverage": 0.9249394673123487,
+    "challengeShare": 0.10653753026634383,
     "coverageByLevel": {
-      "1": 0.6310904872389791,
-      "2": 0.7749419953596288,
-      "3": 0.8491879350348028,
-      "4": 0.877030162412993,
-      "5": 0.9025522041763341,
-      "6": 0.925754060324826,
-      "7": 0.9721577726218097
+      "1": 0.612590799031477,
+      "2": 0.7554479418886199,
+      "3": 0.8353510895883777,
+      "4": 0.8668280871670703,
+      "5": 0.8983050847457628,
+      "6": 0.9249394673123487,
+      "7": 0.9709443099273608
     },
     "aboveLevel": [
       "证人",
@@ -365,7 +365,7 @@
       "顺便",
       "编排",
       "搁",
-      "动静",
+      "灰",
       "巧合",
       "砸",
       "要不",
@@ -379,6 +379,6 @@
       "文",
       "冤枉"
     ],
-    "gradedAt": "2026-12-13T03:59:42.028Z"
+    "gradedAt": "2026-12-13T04:05:30.261Z"
   }
 }

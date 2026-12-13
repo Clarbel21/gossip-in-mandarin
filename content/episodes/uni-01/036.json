@@ -7,7 +7,7 @@
   "title": "这顿饭吃得有点悬",
   "teaser": "大刘请客了，可全学校都在传：主席让名额是作秀？",
   "teaserEn": "Daliu treats everyone to dinner — but the whole school is saying the student council president gave up his spot just for show.",
-  "previously": "上次三人找大刘谈心，想出了两全的办法，结果陈老师突击查宿舍，一眼看见了桌上的举报材料。",
+  "previously": "陈老师按规定重新评选。公示名单出来了：大刘和那个队友都在上面，因为主席把自己的名额让了出来。",
   "cast": [
     {
       "id": "laowang",
@@ -69,8 +69,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，走，听说今天水产品窗口新出了个大龙虾拌饭，让他点。",
-      "en": "Whatever. Let's go — heard the seafood counter has a new lobster rice bowl. Make him order it.",
+      "text": "无所谓啦，走，听说今天小炒窗口出了个新菜，让他点。",
+      "en": "Whatever, let's go. I hear the stir-fry counter has a new dish today — let him order it.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -132,8 +132,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "省事儿是省事儿，可传到最后连人家宿舍摆没摆内衣都编出来了，离谱不离谱？",
-      "en": "Easy, sure — but by the end of the rumor mill, people were even making up stuff about the underwear on his desk. How absurd is that?",
+      "text": "省事儿是省事儿，可传到最后，连人家宿舍几点熄灯都编出来了，离谱不离谱？",
+      "en": "Sure it's easy, but by the end they're even making up what time his dorm turns the lights off. Ridiculous, right?",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -153,8 +153,8 @@
     },
     {
       "speaker": "akai",
-      "text": "要我说，人家就是想得开，佛系嘛，跟信了佛教似的，得失心不重。",
-      "en": "Honestly, the guy's just chill about things — zen, like he's taken up Buddhism or something. Doesn't care much about gains and losses.",
+      "text": "要我说，人家就是想得开，佛系嘛，得失心不重。",
+      "en": "If you ask me, he's just easygoing — very zen, doesn't care much about winning or losing.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -167,8 +167,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "想得美，学生会主席又不是司长，一个连任值得让出奖学金？你剧本写多了。",
-      "en": "Dream on. He's a student council president, not some bureau chief. Is a re-election really worth giving up a scholarship? You've written too many scripts.",
+      "text": "想得美，学生会主席又不是什么大官，一个连任值得让出奖学金？你剧本写多了。",
+      "en": "Dream on. Student-union president isn't some big official. Worth giving up a scholarship for re-election? You've written too many scripts.",
       "tone": "deadpan",
       "pauseAfterMs": 300,
       "targets": [
@@ -194,8 +194,8 @@
     },
     {
       "speaker": "akai",
-      "text": "你们别说，他昨天坐电车来训练，一路都在刷奖学金的帖子，我看见了。",
-      "en": "Don't laugh — yesterday he was on the trolleybus to practice, scrolling scholarship posts the whole way. I saw it.",
+      "text": "你们别说，他昨天来训练，一路都在刷奖学金的帖子，我看见了。",
+      "en": "Actually, yesterday on his way to practice he was scrolling scholarship posts the whole time. I saw it.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -257,8 +257,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "所以家人们，如果是你，看到别人背后嚼舌根，会当面挑刺，还是装不知道？",
-      "en": "So everyone — if it were you, seeing people gossip behind someone's back, would you call it out to their face, or pretend you didn't notice?",
+      "text": "所以这帖子到底是谁发的？我今晚非得查出来不可。",
+      "en": "So who posted it? I'm finding out tonight, no matter what.",
       "tone": "invite",
       "pauseAfterMs": 600,
       "targets": [
@@ -375,32 +375,24 @@
   },
   "createdAt": "2026-12-13T03:55:16.793Z",
   "focus": {
-    "words": [
-      "水产品",
-      "司长",
-      "佛教",
-      "电车",
-      "内衣"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9094412331406551,
-    "challengeShare": 0.14395393474088292,
+    "knownCoverage": 0.908203125,
+    "challengeShare": 0.14007782101167315,
     "coverageByLevel": {
-      "1": 0.5549132947976878,
-      "2": 0.7186897880539499,
-      "3": 0.7822736030828517,
-      "4": 0.8497109826589595,
-      "5": 0.8786127167630058,
-      "6": 0.9094412331406551,
-      "7": 0.9595375722543352
+      "1": 0.564453125,
+      "2": 0.7265625,
+      "3": 0.7890625,
+      "4": 0.853515625,
+      "5": 0.8828125,
+      "6": 0.908203125,
+      "7": 0.955078125
     },
     "aboveLevel": [
       "一头",
       "侦探",
-      "虾",
-      "拌",
       "好家伙",
       "丰盛",
       "说真的",
@@ -417,9 +409,8 @@
       "质问",
       "偏偏",
       "打岔",
-      "当面",
-      "不知"
+      "非得"
     ],
-    "gradedAt": "2026-12-13T03:55:16.803Z"
+    "gradedAt": "2026-12-13T04:05:04.900Z"
   }
 }

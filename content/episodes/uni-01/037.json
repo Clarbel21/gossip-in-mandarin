@@ -7,7 +7,7 @@
   "title": "主席要让名额？",
   "teaser": "主席突然要拱手让出奖学金名额，婷婷打听到原因，老王却嗅到了别的味道。",
   "teaserEn": "The student council president suddenly offers to give up his scholarship slot — Tingting finds out why, but Laowang smells something fishy.",
-  "previously": "上次三人找大刘谈心想出两全办法，结果陈老师突击查宿舍，一眼看见桌上的举报材料，还发现有人背后发帖嚼舌根。",
+  "previously": "大刘请客，可学校里都在传主席让名额是作秀。表白墙上出现一条：谢谢主席，可你为什么要让？",
   "cast": [
     {
       "id": "laowang",
@@ -31,22 +31,22 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "我说个事儿，主席刚在群里放话，奖学金名额他不要了，让出来。",
-      "en": "Quick heads-up: the president just announced in the group chat he's giving up his scholarship slot.",
+      "text": "我说个事儿，主席让名额那事，表白墙底下吵翻了，都在问他到底图啥。",
+      "en": "Here's the thing: under that confession-wall post about the president giving up his spot, people are fighting, all asking what he's after.",
       "tone": "hook",
       "pauseAfterMs": 500
     },
     {
       "speaker": "akai",
-      "text": "让就让他让呗，无所谓啦，反正也轮不到我。",
-      "en": "Let him, who cares. It's not like it'd be mine anyway.",
+      "text": "让都让了，无所谓啦，反正也轮不到我。",
+      "en": "It's done, whatever. It was never going to be me anyway.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "不会吧你一点不好奇？我觉得没那么简单，名单都没正式公布呢。",
-      "en": "You're not even curious? I think there's more to it — the list isn't even official yet.",
+      "text": "不会吧你一点不好奇？我觉得没那么简单。",
+      "en": "Seriously, you're not curious at all? I don't think it's that simple.",
       "tone": "surprised",
       "pauseAfterMs": 400,
       "targets": [
@@ -100,22 +100,22 @@
     },
     {
       "speaker": "tingting",
-      "text": "主席下学期要出国交换，去海湾那边一个村庄，帮当地人办学。",
-      "en": "The president is going on exchange next semester — to a village near the Gulf, helping locals run a school.",
+      "text": "主席下学期要出国交换一年，家里条件也好，不缺这笔钱。",
+      "en": "The president is going abroad on exchange for a year next semester, and his family's well off. He doesn't need the money.",
       "tone": "twist",
       "pauseAfterMs": 400
     },
     {
       "speaker": "akai",
-      "text": "笑死，坐军舰过去吗？他还管饭不？",
-      "en": "Ha, is he taking a warship over? Do they feed him?",
+      "text": "笑死，人家出国，咱们吃食堂。",
+      "en": "LOL. He goes abroad, we eat in the canteen.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
-      "text": "人家是去做公益，教少儿英语，主要照顾残疾人和残疾儿童，别挑刺。",
-      "en": "He's doing volunteer work — teaching kids' English, mostly helping disabled adults and children. Stop nitpicking.",
+      "text": "别挑刺，人家让出来是好事。",
+      "en": "Don't nitpick. Him giving it up is a good thing.",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -124,15 +124,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "那村子好像信基督教，我去，这也太有故事了吧。",
-      "en": "I heard that village is Christian — wow, that's quite a story.",
+      "text": "好事是好事，可我总觉得还有别的原因。",
+      "en": "It's good, sure, but I still feel there's another reason.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
-      "text": "那这挺好啊，他一让，名额空出来，我队友就有机会了。",
-      "en": "That's great then — once he gives it up, my teammate has a shot.",
+      "text": "这挺好啊，他一让，我队友就上了名单。",
+      "en": "That's great though. He gave it up and my teammate got on the list.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -175,15 +175,15 @@
     },
     {
       "speaker": "akai",
-      "text": "就是说，人家下周都抵达那边了，你还搁这儿分析呢。",
-      "en": "Exactly — the guy will have arrived over there by next week while you're still analyzing.",
+      "text": "就是说，人家下学期都出国了，你还搁这儿分析呢。",
+      "en": "Exactly. He's going abroad next semester and you're still sitting here analyzing.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "我这不是关心集体吗，咱们班谁不想等着好运的到来……哎，等下。",
-      "en": "I'm just looking out for the class — everyone's waiting for good luck to arrive... wait, hold on.",
+      "text": "我这不是关心集体吗……哎，等下。",
+      "en": "I'm just caring about the group… hey, wait.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -365,34 +365,23 @@
   },
   "createdAt": "2026-12-13T03:56:07.231Z",
   "focus": {
-    "words": [
-      "到来",
-      "村庄",
-      "残疾人",
-      "军舰",
-      "抵达",
-      "海湾",
-      "基督教",
-      "办学",
-      "残疾",
-      "少儿"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9377880184331797,
-    "challengeShare": 0.13043478260869565,
+    "knownCoverage": 0.9321608040201005,
+    "challengeShare": 0.1172069825436409,
     "coverageByLevel": {
-      "1": 0.5944700460829493,
-      "2": 0.7534562211981567,
-      "3": 0.8087557603686636,
-      "4": 0.8571428571428571,
-      "5": 0.8870967741935484,
-      "6": 0.9377880184331797,
-      "7": 0.9723502304147466
+      "1": 0.585427135678392,
+      "2": 0.7562814070351759,
+      "3": 0.8140703517587939,
+      "4": 0.8693467336683417,
+      "5": 0.9020100502512562,
+      "6": 0.9321608040201005,
+      "7": 0.9698492462311558
     },
     "aboveLevel": [
-      "公益",
+      "表白",
       "名声",
       "双赢",
       "谁知道",
@@ -407,6 +396,6 @@
       "摊",
       "坑"
     ],
-    "gradedAt": "2026-12-13T03:56:07.239Z"
+    "gradedAt": "2026-12-13T04:05:05.074Z"
   }
 }

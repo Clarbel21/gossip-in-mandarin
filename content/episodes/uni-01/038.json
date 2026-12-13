@@ -7,7 +7,7 @@
   "title": "老王硬着头皮上",
   "teaser": "老王被架上去竞选，婷婷当军师阿凯拉票，结果对手一公布，三个人都傻了。",
   "teaserEn": "Lao Wang gets pushed into a student council race; Tingting strategizes, Akai campaigns — then the rival is announced and all three freeze.",
-  "previously": "上次主席放话要让出奖学金名额，老王纠结接不接，婷婷提醒他学生会那潭水更深。",
+  "previously": "主席下学期要出国交换，让名额顺理成章。可他转头找到老王：下届学生会主席，你来竞选吧。",
   "cast": [
     {
       "id": "laowang",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "家人们，救命，陈老师非让我代表学院去竞选学生会委员，我这人一辈子没出过头，你们说怎么办吧。",
-      "en": "Guys, help! Teacher Chen insists I run for student council for our college. I've never put myself out there in my life — what do I do?",
+      "text": "救命，主席非让我去竞选下届主席，我这人一辈子没出过头，你们说怎么办吧。",
+      "en": "Help, the president insists I run for next president. I've never put myself forward in my life. What do I do?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -55,29 +55,29 @@
     },
     {
       "speaker": "laowang",
-      "text": "我就是当面拒绝不了老师，现在天天对着镜子练演讲，练得我妈以为我中邪了。",
-      "en": "I just couldn't say no to her face. Now I practice my speech in the mirror every day — my mom thinks I'm possessed.",
+      "text": "我就是当面拒绝不了主席，现在天天对着镜子练演讲，练得我妈以为我中邪了。",
+      "en": "I just couldn't turn him down to his face. Now I practice speeches in the mirror every day; my mom thinks I'm possessed.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
-      "text": "行，那我当军师。第一，搞清楚委员是干嘛的；第二，稿子自己写；第三，形象得稳。",
-      "en": "Fine, I'll be your strategist. One: find out what the role actually does. Two: write your own speech. Three: keep your image steady.",
+      "text": "行，那我当军师。第一，搞清楚主席是干嘛的；第二，稿子自己写；第三，形象得稳。",
+      "en": "OK, I'll be your strategist. One, figure out what a president actually does; two, write your own speech; three, keep your image steady.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laowang",
-      "text": "我稿子都写好了，你们听听——我愿化作一座桥梁，照耀全体同学，给予大家前进的力量。",
-      "en": "My speech is done, listen — \"I shall become a bridge, shining upon all students, granting everyone the strength to move forward.\"",
+      "text": "我稿子都写好了，你们听听——我愿做大家的一盏明灯，照亮每一位同学前进的路。",
+      "en": "I've written it, listen: \"I wish to be a lamp for everyone, lighting the road ahead for every classmate.\"",
       "tone": "excited",
       "pauseAfterMs": 500
     },
     {
       "speaker": "akai",
-      "text": "等会儿，照耀？给予？你这是竞选学生会还是去国会演讲啊？下一个是不是要代表政党发言了？",
-      "en": "Wait — \"shining upon\"? \"Granting\"? Are you running for student council or addressing Congress? Are you about to speak on behalf of a political party next?",
+      "text": "等会儿，明灯？你这是竞选学生会，还是写作文啊？",
+      "en": "Hold on, a lamp? Are you running for student union or writing a school essay?",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -172,8 +172,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，都答应陈老师了，现在退出多丢人，硬着头皮干一场呗，输了也不亏。",
-      "en": "Whatever. You already said yes to Teacher Chen — quitting now would be embarrassing. Just grit your teeth and go for it; even a loss isn't a total loss.",
+      "text": "无所谓啦，都答应主席了，现在退出多丢人，硬着头皮干一场呗，输了也不亏。",
+      "en": "Whatever. You already said yes to the president. Quitting now would be embarrassing. Just grit your teeth and do it — losing costs nothing.",
       "tone": "confiding",
       "pauseAfterMs": 300,
       "targets": [
@@ -217,8 +217,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "家人们，这事越想越不对劲——要是你，这面你去还是不去？",
-      "en": "Guys, this is feeling more and more off. If it were you, would you take that meeting or not?",
+      "text": "这事越想越不对劲——这面，到底见还是不见？",
+      "en": "The more I think, the weirder it gets. Do I meet him or not?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -293,36 +293,31 @@
   },
   "createdAt": "2026-12-13T03:57:01.235Z",
   "focus": {
-    "words": [
-      "照耀",
-      "国会",
-      "桥梁",
-      "政党",
-      "给予"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9224652087475149,
-    "challengeShare": 0.13320079522862824,
+    "knownCoverage": 0.9161554192229039,
+    "challengeShare": 0.12678936605316973,
     "coverageByLevel": {
-      "1": 0.5825049701789264,
-      "2": 0.7296222664015904,
-      "3": 0.7992047713717694,
-      "4": 0.8429423459244533,
-      "5": 0.8667992047713717,
-      "6": 0.9224652087475149,
-      "7": 0.9701789264413518
+      "1": 0.5746421267893661,
+      "2": 0.7259713701431493,
+      "3": 0.7934560327198364,
+      "4": 0.8466257668711656,
+      "5": 0.8732106339468303,
+      "6": 0.9161554192229039,
+      "7": 0.9652351738241309
     },
     "aboveLevel": [
       "竞选",
-      "委员",
       "过头",
       "头衔",
       "体面",
       "换成",
       "当面",
       "邪",
+      "盏",
+      "文",
       "删",
       "脱口而出",
       "半信半疑",
@@ -338,6 +333,6 @@
       "私下",
       "一面"
     ],
-    "gradedAt": "2026-12-13T03:57:01.241Z"
+    "gradedAt": "2026-12-13T04:05:05.227Z"
   }
 }

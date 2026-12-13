@@ -7,7 +7,7 @@
   "title": "投票那天",
   "teaser": "结果没出，阿凯先给小雨打电话了？",
   "teaserEn": "While everyone waits for the vote results, Akai finally calls Xiaoyu.",
-  "previously": "上次老王硬着头皮接下竞选学生会委员的事，主席却突然私下约他见面，问得老王心里直打鼓。",
+  "previously": "竞选前夜，有人在背后说老王当证人是为了出风头。小雨在表白墙上发了一条长文，替老王说话。",
   "cast": [
     {
       "id": "laowang",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "家人们，投票刚结束，群里就有人背后说我拉票，说得有鼻子有眼的。",
-      "en": "Guys, the vote just ended and people in the group chat are already badmouthing me for canvassing votes, going into all sorts of detail.",
+      "text": "我跟你们说，投票刚结束，群里就有人背后说我拉票，说得有鼻子有眼的。",
+      "en": "Listen, voting just ended and someone in the group is already saying I bought votes, with all kinds of convincing details.",
       "tone": "setup",
       "pauseAfterMs": 300,
       "targets": [
@@ -58,22 +58,22 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死，选个委员搞得跟打仗似的。诶，我以后想买辆车，周末开着兜风。",
-      "en": "Hilarious, picking a committee member like it's a war. Hey, by the way, I'm gonna buy a car someday and cruise around on weekends.",
+      "text": "笑死，选个主席搞得跟打仗似的。",
+      "en": "LOL, electing a president like it's a war.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "tingting",
-      "text": "你先把驾驶理论题刷了行吗？科目一约了三回都没去。",
-      "en": "How about you actually do your driving theory practice first? You've booked the written test three times and skipped every one.",
+      "text": "你少说两句，老王这会儿心里正打鼓呢。",
+      "en": "Say less. Lao Wang is nervous enough right now.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，我就是想在宽敞的马路上吹吹风。再说我射击那么准，手稳得很。",
-      "en": "Whatever, I just want some fresh air on a nice wide road. Besides, my aim's so good—my hands are super steady.",
+      "text": "无所谓啦，等结果呗。我手心倒是比他还湿。",
+      "en": "Whatever, we wait for the result. My palms are sweatier than his, though.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -110,8 +110,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "不好说。大刘跟主席是一个镇上出来的，关系摆在那儿，说来一言难尽。",
-      "en": "Hard to say. Dalin and the chair are both from the same town—the connection's there, but it's a long, complicated story.",
+      "text": "不好说，说来一言难尽。",
+      "en": "Hard to say. It's a long story.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -162,8 +162,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我去，来真的？小雨可是表白墙上的王后，追她的人能排到楼下。",
-      "en": "Whoa, for real? Xiaoyu is the queen of the confession wall—her admirers could line up down the block.",
+      "text": "我去，来真的？小雨现在可是表白墙上的红人，追她的人能排到楼下。",
+      "en": "Whoa, for real? Xiaoyu is the star of the confession wall now; her admirers line up down the stairs.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -179,8 +179,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "接了接了！接了就说话啊，你怎么支支吾吾的，往前推进啊。",
-      "en": "She picked up! Say something already, why are you mumbling? Get to the point!",
+      "text": "接了接了！接了就说话啊，你怎么支支吾吾的。",
+      "en": "She picked up! Say something! Why are you stammering?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -193,15 +193,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "等等，她主动提表白墙那篇写你的文章了？你脸怎么红到脖子根了。",
-      "en": "Wait, she brought up that post about you on the confession wall herself? Why is your face red all the way down your neck?",
+      "text": "等等，她提表白墙那篇长文了？你脸怎么红到脖子根了。",
+      "en": "Wait, she brought up that long post on the confession wall? Your face is red down to your neck.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
-      "text": "她说每周升国旗的时候总看见我……行了行了，回头再说，我先挂了。",
-      "en": "She said she always notices me at the flag-raising every week... Okay okay, I'll tell you later, hanging up now.",
+      "text": "她说……她写那篇长文，一半是因为我。行了行了，回头再说，我先挂了。",
+      "en": "She said… half the reason she wrote that post was me. OK, OK, more later, I'm hanging up.",
       "tone": "excited",
       "pauseAfterMs": 400
     },
@@ -252,8 +252,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "你们来评评理：我是真想开了，还是早被打过预防针、只能嘴硬？换你落选，你能这么淡定吗？",
-      "en": "You be the judge: am I genuinely over it, or was I tipped off in advance and just saving face? If you'd lost, could you stay this calm?",
+      "text": "我是真想开了。真的。……好吧，也有那么一点点难受。",
+      "en": "I really am over it. Really. …OK, maybe a tiny bit sad.",
       "tone": "invite",
       "pauseAfterMs": 800
     }
@@ -353,32 +353,24 @@
   },
   "createdAt": "2026-12-13T04:01:08.933Z",
   "focus": {
-    "words": [
-      "射击",
-      "驾驶",
-      "国旗",
-      "王后"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9461883408071748,
-    "challengeShare": 0.12751677852348994,
+    "knownCoverage": 0.9402597402597402,
+    "challengeShare": 0.12694300518134716,
     "coverageByLevel": {
-      "1": 0.5762331838565022,
-      "2": 0.7354260089686099,
-      "3": 0.8071748878923767,
-      "4": 0.8587443946188341,
-      "5": 0.8901345291479821,
-      "6": 0.9461883408071748,
-      "7": 0.9820627802690582
+      "1": 0.5974025974025974,
+      "2": 0.7662337662337663,
+      "3": 0.8155844155844156,
+      "4": 0.8597402597402597,
+      "5": 0.8935064935064935,
+      "6": 0.9402597402597402,
+      "7": 0.9792207792207792
     },
     "aboveLevel": [
-      "委员",
       "打仗",
-      "兜",
-      "科目",
-      "宽敞",
+      "这会儿",
       "私下",
       "打招呼",
       "好说",
@@ -386,10 +378,10 @@
       "瞎",
       "表白",
       "拨",
+      "文",
       "脖子",
-      "哎",
-      "这会儿"
+      "哎"
     ],
-    "gradedAt": "2026-12-13T04:01:08.942Z"
+    "gradedAt": "2026-12-13T04:05:30.432Z"
   }
 }
