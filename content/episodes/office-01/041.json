@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-041",
+  "seriesId": "office-01",
+  "episode": 41,
+  "level": 6,
+  "title": "周姐的第一个决定",
+  "teaser": "周姐上任第一件事不是开会，是带部门去西北团建。小林和阿杰研究行程，越聊越想走，名单上却多了一个熟悉的名字。",
+  "teaserEn": "Zhou Jie's first move as boss isn't a meeting—it's a team trip to the Northwest. Xiaolin and Ajie pore over the itinerary, and a familiar name shows up on the list.",
+  "previously": "王总当众夸了小林和阿杰的方案。周姐告诉他们，她拒绝了旧老板，因为这里有她想带的人。丽丽说：王总下个月调走，接任的人是周姐。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，阿杰，你看群了吗？周姐上任第一件事，不是开会，是团建！",
+      "en": "Hey hey, Ajie, did you see the group chat? Zhou Jie's first move as boss isn't a meeting, it's a team trip!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别吧。去哪儿？又是郊区农家乐？",
+      "en": "Oh no. Where to? Another countryside farm-stay?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "西北！敦煌加青海湖，五天，公司出钱。绝了！",
+      "en": "The Northwest! Dunhuang plus Qinghai Lake, five days, company pays. Amazing!",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩在茶水间嘀咕什么呢？行程我发群里了，先看完再激动。",
+      "en": "What are you two muttering about in the pantry? I posted the itinerary—read it before you get excited.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "周姐，先飞兰州，再乘坐高铁去张掖？为什么不直飞敦煌？",
+      "en": "Zhou Jie, fly to Lanzhou first, then take the high-speed train to Zhangye? Why not fly straight to Dunhuang?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，这段高铁值得坐。列车行驶在河西走廊上，一边是雪山，一边是沙漠，比在飞机上看云强多了。",
+      "en": "Take it from me, that train ride is worth it. The train runs along the Hexi Corridor—snow mountains on one side, desert on the other. Way better than looking at clouds from a plane.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我长这么大还没见过沙漠呢，只在电视上看过。",
+      "en": "I've never seen a desert in my life, only on TV.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "在大都市待久了，看见一棵树都激动。我每天就是地铁、工位、出租屋，三点一线。",
+      "en": "Live in a big city long enough and a single tree gets you excited. My life is subway, desk, rented room—on repeat.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:san-dian-yi-xian"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "所以才要出去走走。第二天包车去丹霞，路又直又宽阔，司机说开起来特别舒服。",
+      "en": "That's why we're getting out. Day two we charter a car to the Danxia landforms—the road's straight and wide, the driver says it's a joy to drive.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那谁开？总不能让我们自己驾驶吧，我驾照拿了三年还没上过路。",
+      "en": "So who's driving? Not us, I hope—I've had my license three years and never driven on a real road.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "放心，请了当地师傅。让你开？我可不敢把整个部门交给你。",
+      "en": "Relax, I hired a local driver. Let you drive? I'm not trusting the whole department to you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "第三天青海湖，然后去茶卡盐湖。听说盐湖里人能浮在水上，真的假的？",
+      "en": "Day three is Qinghai Lake, then Chaka Salt Lake. I heard people can float on the water there—true?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那是运城的盐湖，号称\"中国死海\"。茶卡的水很浅，只能在上面走，拍出来像踩在镜子上。",
+      "en": "That's the salt lake in Yuncheng, the \"Dead Sea of China.\" Chaka's water is shallow, you just walk on it—photos look like you're standing on a mirror.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那我得带条红裙子，网上大家都这么拍。",
+      "en": "Then I have to bring a red dress, that's how everyone shoots it online.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "部门团建，变成你个人写真了。你品，你细品。",
+      "en": "A department trip turns into your personal photo shoot. Think about that.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "还有一段路要穿过山谷，中间有座老桥，司机说五十年代修的，到现在还在用。",
+      "en": "There's also a stretch through a valley with an old bridge in the middle. The driver says it was built in the fifties and is still in use.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "这种老桥梁我爱看，比城里那些网红桥有意思。我家门口新开了一条有轨电车，天天有人去打卡。",
+      "en": "I love old bridges like that—more interesting than the city's viral bridges. A new tram line opened by my place and people go there for photos every day.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-ka"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐，你怎么对西北这么熟？",
+      "en": "Zhou Jie, how do you know the Northwest so well?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我刚工作那几年，跟着老板跑西北的项目，一年去七八趟。那时候还是绿皮火车，一坐二十多个小时。",
+      "en": "My first few years working, I followed my boss on Northwest projects, seven or eight trips a year. It was still the old green trains then—twenty-plus hours a ride.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "二十多个小时？行吧，那现在高铁是真方便。",
+      "en": "Twenty-plus hours? OK, high-speed rail really is convenient now.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "是啊。说起来，那时候我跟你们俩一样，坐在工位上什么都不敢说。",
+      "en": "Yeah. Come to think of it, back then I was just like you two—sitting at my desk, afraid to say anything.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐你以前也会怕？我还以为你天生就这么厉害。",
+      "en": "You used to be scared too? I thought you were born this capable.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "谁天生厉害啊。有一回方案出了错，王总当着全公司发怒，我躲在厕所哭了半小时。",
+      "en": "Who's born capable? Once my proposal had a mistake, Mr. Wang blew up in front of the whole company, and I hid in the bathroom crying for half an hour.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "王总还会发怒？他在我们面前一直笑眯眯的。",
+      "en": "Mr. Wang loses his temper? He's always all smiles with us.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那是他年纪大了，脾气好了。……行了，别八卦我了，说正事。",
+      "en": "That's because he's older and mellower now... OK, enough gossip about me. Down to business.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "团建期间有个规矩：不许在群里发工作消息，谁发谁请全组喝奶茶。",
+      "en": "One rule for the trip: no work messages in the group chat. Whoever sends one buys milk tea for everyone.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "这个规矩我举双手赞成！",
+      "en": "I'm all for that rule!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ju-shuang-shou-zan-cheng"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "周姐，你确定你自己做得到？你可是半夜十二点还在回邮件的人。",
+      "en": "Zhou Jie, are you sure you can manage? You're the one answering emails at midnight.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "所以我把自己也算进去了。我要是破了规矩，请你们吃烤全羊。",
+      "en": "That's why I included myself. If I break the rule, I'm treating you to a whole roast lamb.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶，等一下……名单上怎么多了一个人？小美？她不是离职了吗？",
+      "en": "Hey, wait... why is there an extra name on the list? Xiaomei? Didn't she quit?",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "而且她名字旁边还写着：周总特邀。",
+      "en": "And next to her name it says: personally invited by Director Zhou.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:san-dian-yi-xian",
+      "term": "三点一线",
+      "pinyin": "sān diǎn yí xiàn",
+      "meaningEn": "a routine shuttling between the same three places",
+      "register": "spoken",
+      "example": "工作以后，我每天就是家、公司、健身房三点一线。",
+      "exampleEn": "Since starting work, my life is just home, office, gym, on repeat.",
+      "meaningZh": "生活只在固定的三个地方来回，很单调",
+      "usageNote": "Used to complain about a dull routine.",
+      "level": 6
+    },
+    {
+      "id": "expr:ju-shuang-shou-zan-cheng",
+      "term": "举双手赞成",
+      "pinyin": "jǔ shuāng shǒu zàn chéng",
+      "meaningEn": "to be all for it; wholeheartedly agree",
+      "register": "spoken",
+      "example": "周五提前下班？我举双手赞成！",
+      "exampleEn": "Leave early on Friday? I'm all for it!",
+      "meaningZh": "非常赞成，完全同意",
+      "usageNote": "Enthusiastic, casual.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ka",
+      "term": "打卡",
+      "pinyin": "dǎ kǎ",
+      "meaningEn": "to visit a popular spot (and post proof); check in",
+      "register": "slang",
+      "example": "这家咖啡馆最近特别火，好多人来打卡。",
+      "exampleEn": "This café is super popular lately—lots of people come to snap photos.",
+      "meaningZh": "去网红地点拍照留念，或上下班签到",
+      "usageNote": "Originally \"clock in\" at work; now mostly \"visit and post photos.\"",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "如果公司组织团建，你最想去哪儿？为什么？",
+    "questionEn": "If your company organized a team trip, where would you most like to go? Why?",
+    "mustUse": [
+      "expr:san-dian-yi-xian",
+      "expr:ju-shuang-shou-zan-cheng"
+    ],
+    "starter": "要是团建的话，我最想去……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T05:01:05.807Z",
+  "grading": {
+    "knownCoverage": 0.9380530973451328,
+    "challengeShare": 0.08672566371681416,
+    "coverageByLevel": {
+      "1": 0.5805309734513274,
+      "2": 0.7522123893805309,
+      "3": 0.8424778761061947,
+      "4": 0.8743362831858407,
+      "5": 0.9150442477876106,
+      "6": 0.9380530973451328,
+      "7": 0.9699115044247788
+    },
+    "aboveLevel": [
+      "上任",
+      "走廊",
+      "雪山",
+      "号称",
+      "穿过",
+      "说起来",
+      "天生",
+      "当着",
+      "眯",
+      "八卦",
+      "规矩",
+      "烤",
+      "离职",
+      "特邀"
+    ],
+    "gradedAt": "2026-12-13T05:01:05.825Z"
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-037",
+  "seriesId": "neighbors-01",
+  "episode": 37,
+  "level": 6,
+  "title": "四十年前的信",
+  "teaser": "刘阿姨替王奶奶念弟弟一九八六年从高原寄来的信，念到一半，信里提到了\"姓孙的同学\"。",
+  "teaserEn": "Auntie Liu reads aloud the letter Grandma Wang's brother sent from the plateau in 1986—and halfway through, it mentions \"that classmate named Sun.\"",
+  "previously": "小唐第一次一个人管驿站，在老陈和刘阿姨的帮助下立了新规矩。邮局清理老仓库，送来一封一九八六年从西藏寄给王奶奶的信。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "刘姨，信我拿来了。王奶奶说她眼睛花，让你念。",
+      "en": "Auntie Liu, I brought the letter. Grandma Wang says her eyes are blurry and wants you to read it.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "让我念？哎哟，四十年前的信，我这手都有点抖。",
+      "en": "Me? Oh my, a letter from forty years ago, my hands are shaking a little.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）视频别关啊，我也听听。邮局这回总算干了件好事。",
+      "en": "(On video) Don't hang up, I want to listen too. The post office finally did something good.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "王奶奶看了一眼信封就说，是她弟弟的字。她弟弟那时候当兵，部队驻在西藏。",
+      "en": "Grandma Wang glanced at the envelope and said it's her younger brother's handwriting. He was a soldier then, his unit stationed in Tibet.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "好，我念了啊。\"姐：见字如面。我在高原一切都好，你不用挂念。\"",
+      "en": "OK, here goes. \"Sis: reading this is like seeing me. Everything's fine for me on the plateau, don't worry.\"",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）\"见字如面\"，现在谁还这么写，都是发个表情包完事。",
+      "en": "(On video) \"Like seeing me\"—who writes that anymore? Now it's just send a sticker and done.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "\"这里的天特别蓝，太阳照耀着雪山，晚上的星星多得好似撒了一地的米。\"",
+      "en": "\"The sky here is so blue, the sun shines on the snowy mountains, and at night the stars are as thick as rice scattered on the ground.\"",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧，她弟弟这文笔，能去当作家了。",
+      "en": "No way, her brother writes well enough to be an author.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那个时期的人都这样，一封信要打好几遍草稿。我年轻时候给我们家老头写信，也是改了又改。",
+      "en": "People back then were all like that—several drafts for one letter. When I was young and wrote to my husband, I revised over and over too.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "\"我们连队前面是一条江，江两岸都是青稞地，跟老家的平原一点也不像。\"",
+      "en": "\"In front of our company is a river, with barley fields on both banks, nothing like the plains back home.\"",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "老家是平原？王奶奶是哪儿人啊？",
+      "en": "Home was the plains? Where's Grandma Wang from?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）河南的，我听她说过。小时候家里养了只大公鸡，比闹钟还准。",
+      "en": "(On video) Henan, I've heard her say. Her family had a big rooster that was more reliable than an alarm clock.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你别打岔，后面还有：\"姐，我想家了。想村口的马车，想那只天不亮就叫的公鸡。\"",
+      "en": "Don't interrupt, there's more: \"Sis, I miss home. I miss the horse carts at the village entrance, and that rooster that crowed before dawn.\"",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-cha"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，你跟她弟弟心有灵犀啊，公鸡都说到一块儿去了。",
+      "en": "Uncle Chen, you and her brother are on the same wavelength—you both brought up the rooster.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-you-ling-xi"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "\"在这儿我才觉得，军队真是一个大家庭，各个民族的同胞，一个锅里吃饭。\"",
+      "en": "\"Only here do I feel the army really is one big family—compatriots of every ethnic group eating from one pot.\"",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "\"站岗的时候，草原一眼望不到头，天和地无边无际，人就觉得自己特别小。\"",
+      "en": "\"On guard duty, the grassland stretches past where the eye can see, sky and earth without end, and you feel very small.\"",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "这段写得我都想去西藏了。",
+      "en": "This part makes me want to go to Tibet.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "等一下，下面这段……\"姐，那个姓孙的同学，上回来送我，人挺实在的。你要是觉得他好，就别等了。\"",
+      "en": "Wait, this next part... \"Sis, that classmate named Sun who saw me off last time seemed really decent. If you think he's good, don't wait.\"",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）姓孙的？！孙大爷？",
+      "en": "(On video) Named Sun?! Uncle Sun?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧！四十年前，人家弟弟就在信里帮孙大爷说话了？",
+      "en": "No way! Forty years ago her brother was already putting in a word for Uncle Sun?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "难怪……王姐说过，那年她一直等弟弟的信，等不到，还以为他不同意。",
+      "en": "No wonder... Sister Wang once said that year she kept waiting for her brother's letter, it never came, and she thought he disapproved.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）所以她跟孙大爷，此后就一直客客气气的，谁也不曾往前走一步。",
+      "en": "(On video) So after that she and Uncle Sun stayed politely distant, and neither ever took a step forward.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "一封信没到，耽误了四十年。这快递延误得也太离谱了。",
+      "en": "One letter didn't arrive and it held things up forty years. That's a ridiculous delivery delay.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "信封里还夹着一枝干花，颜色都褪了，可仍旧看得出是朵小花。",
+      "en": "There's a dried flower tucked in the envelope. The color's faded, but you can still tell it's a little flower.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）格桑花吧，高原上到处都是。王奶奶看了怎么说？",
+      "en": "(On video) A galsang flower, probably—they're everywhere on the plateau. What did Grandma Wang say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "她什么也没说，就坐那儿看了好久，看着看着笑了，笑着笑着又哭了。",
+      "en": "She didn't say anything, just sat looking at it for a long time—smiling, and then crying as she smiled.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "她弟弟现在呢？还在吗？",
+      "en": "And her brother now? Is he still with us?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "在！退休了，住在成都。王奶奶刚才让我帮她打了视频电话。",
+      "en": "Yes! Retired, living in Chengdu. Grandma Wang just had me help her make a video call.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）那她弟弟说什么了？",
+      "en": "(On video) And what did her brother say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他听完愣了半天，说：信到了就好。下个月我坐飞机过来，看看那个姓孙的。",
+      "en": "He was stunned for a long while, then said: as long as the letter got there. Next month I'll fly over and take a look at that Sun fellow.",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）好家伙，四十年后，小舅子上门了。我可什么都没说啊。",
+      "en": "(On video) Good grief, forty years later the brother-in-law shows up. I didn't say anything, okay?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hao-jia-huo"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-cha",
+      "term": "打岔",
+      "pinyin": "dǎ chà",
+      "meaningEn": "to interrupt; cut in and change the subject",
+      "register": "spoken",
+      "example": "我正说正事呢，你别老打岔。",
+      "exampleEn": "I'm talking about something serious—stop interrupting.",
+      "meaningZh": "打断别人说话或做事",
+      "usageNote": "Common between friends and family: 别打岔.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-you-ling-xi",
+      "term": "心有灵犀",
+      "pinyin": "xīn yǒu líng xī",
+      "meaningEn": "to be on the same wavelength; think alike without words",
+      "register": "neutral",
+      "example": "我们俩心有灵犀，点了一模一样的菜。",
+      "exampleEn": "We're on the same wavelength—we ordered exactly the same dish.",
+      "meaningZh": "彼此心意相通",
+      "usageNote": "Often teasing for friends or couples who say the same thing.",
+      "level": 6
+    },
+    {
+      "id": "expr:hao-jia-huo",
+      "term": "好家伙",
+      "pinyin": "hǎo jiā huo",
+      "meaningEn": "wow; good grief (surprise or amazement)",
+      "register": "spoken",
+      "example": "好家伙，这么多快递，你把商场搬回家了？",
+      "exampleEn": "Good grief, this many packages—did you move the mall home?",
+      "meaningZh": "表示惊讶或赞叹",
+      "usageNote": "Northern-flavored exclamation, very casual.",
+      "level": 5
+    },
+    {
+      "id": "expr:li-pu",
+      "term": "离谱",
+      "pinyin": "lí pǔ",
+      "meaningEn": "ridiculous; way off; outrageous",
+      "register": "spoken",
+      "example": "一杯咖啡卖八十，太离谱了吧。",
+      "exampleEn": "Eighty yuan for a coffee—that's ridiculous.",
+      "meaningZh": "太不合常理，差得太远",
+      "usageNote": "Very common complaint word. 太离谱了.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "你收到过让你特别感动的信或消息吗？说说当时的情况。",
+    "questionEn": "Have you ever received a letter or message that really moved you? Describe it.",
+    "mustUse": [
+      "expr:da-cha",
+      "expr:xin-you-ling-xi"
+    ],
+    "starter": "我记得有一次……",
+    "partnerRole": "liuayi"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:57:36.475Z",
+  "grading": {
+    "knownCoverage": 0.942652329749104,
+    "challengeShare": 0.08781362007168458,
+    "coverageByLevel": {
+      "1": 0.6559139784946236,
+      "2": 0.8028673835125448,
+      "3": 0.8333333333333334,
+      "4": 0.8602150537634409,
+      "5": 0.9121863799283154,
+      "6": 0.942652329749104,
+      "7": 0.9731182795698925
+    },
+    "aboveLevel": [
+      "姨",
+      "哎",
+      "抖",
+      "一眼",
+      "挂念",
+      "雪山",
+      "撒",
+      "文",
+      "大家庭",
+      "望",
+      "难怪",
+      "耽误",
+      "延误",
+      "看得出",
+      "格",
+      "愣"
+    ],
+    "gradedAt": "2026-12-13T04:57:36.477Z"
+  }
+}

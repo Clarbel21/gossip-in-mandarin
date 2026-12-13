@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-036",
+  "seriesId": "neighbors-01",
+  "episode": 36,
+  "level": 6,
+  "title": "驿站新规矩",
+  "teaser": "小唐第一次一个人管驿站，大闸蟹没人取、有人要寄气罐，老陈在视频里教她立规矩。",
+  "teaserEn": "Xiao Tang runs the parcel station alone for the first time—uncollected hairy crabs, someone mailing a gas canister—and Lao Chen coaches her on setting rules over video.",
+  "previously": "全楼在食堂包饺子，王奶奶终于把欠孙大爷四十年的那声谢谢说出了口。老陈临走前对小唐说：驿站交给你，我放心了。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，你能看见吗？我把镜头对着货架了，你看这一地的箱子。",
+      "en": "Uncle Chen, can you see? I've pointed the camera at the shelves. Look at all these boxes on the floor.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）看见了看见了。双十二刚过，正常。你一个人忙得过来吗？",
+      "en": "(On video) I see, I see. Double Twelve just ended, it's normal. Can you handle it alone?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "忙不过来也得忙啊。我昨天算了一下，这一周进出的快递加起来得有两吨。",
+      "en": "Even if I can't, I have to. I did the math yesterday—this week's parcels in and out must add up to two tons.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mang-bu-guo-lai"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "两吨？哎哟，小唐，你这小身板，可别累坏了。",
+      "en": "Two tons? Oh my, Xiao Tang, with your little frame, don't wear yourself out.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘姨，最头疼的不是多，是有人买水产品。502那箱大闸蟹，三天了都没人来取。",
+      "en": "Auntie Liu, the headache isn't the amount, it's people ordering seafood. That box of hairy crabs for 502 has sat here three days.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）我跟你说过，咱们驿站没有冷柜，生鲜储存不了，放久了要出事。",
+      "en": "(On video) I told you, our station has no freezer, we can't store fresh food. Leave it too long and there'll be trouble.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我知道，我都把冷气开到最低了，还是有味儿……",
+      "en": "I know, I turned the AC to the coldest setting and it still smells...",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "大冬天开冷气，你这电费都够买一箱螃蟹了。走，我去敲502的门。",
+      "en": "Running the AC in the dead of winter—your power bill could buy a box of crabs. Come on, I'll go knock on 502's door.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）以后你在门口贴个通知：生鲜当天不取，打电话提醒；第二天还不取，退回。",
+      "en": "(On video) From now on put up a notice: fresh food not collected the same day gets a reminder call; not collected the next day, it goes back.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "这样会不会得罪人啊？我刚接手，不想一上来就立规矩。",
+      "en": "Won't that offend people? I just took over, I don't want to lay down rules the moment I start.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:li-gui-ju"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐，我当了三十年老师，跟你说，规矩一开始不立，以后就立不起来了。",
+      "en": "Xiao Tang, I was a teacher for thirty years. Trust me: if you don't set rules at the start, you never will.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "行，那我顺便把别的也写上。早上还有个人要寄一箱东西，里面是露营用的小气罐。",
+      "en": "OK, then I'll add the other stuff too. This morning someone wanted to send a box with a small camping gas canister in it.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）那可不能收！易燃气体，快递公司查出来要罚款的。",
+      "en": "(On video) You can't take that! Flammable gas—if the courier finds it, there's a fine.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我没收，可那人还不高兴，说别的驿站都给寄。",
+      "en": "I didn't, but he got annoyed and said other stations would send it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "别的驿站出了事，他找谁去？你别理他。",
+      "en": "If something goes wrong at another station, who's he going to blame? Ignore him.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "还有门口停车的事。物业刚给了我一块牌子，\"此处禁止停放机动车\"。",
+      "en": "And the parking at the door. Property management just gave me a sign: \"No motor vehicles parked here.\"",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）挂上，挂显眼点。上回快递车被堵了一下午，司机差点跟人吵起来。",
+      "en": "(On video) Hang it up somewhere visible. Last time the delivery truck was blocked all afternoon and the driver nearly got into a fight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "楼道两侧也别让人堆箱子，消防检查要来了，我在群里说了好几遍了。",
+      "en": "And don't let people stack boxes along the stairwell. Fire inspection's coming; I've said it in the group chat several times.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，楼道里那些箱子，一半是你们广场舞队的音箱。",
+      "en": "Auntie, half those boxes in the stairwell are your square-dance team's speakers.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎，那不一样……好好好，我让她们搬走。",
+      "en": "Hey, that's different... fine, fine, I'll have them moved.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）孙大爷的报刊你别忘了，报纸杂志他每天上午十点来拿，晚一分钟都着急。",
+      "en": "(On video) Don't forget Uncle Sun's newspapers and magazines. He picks them up at ten every morning; a minute late and he gets anxious.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "记着呢。不过今天他那箱被压扁了，杂志全皱了，他看着可心疼了。",
+      "en": "I remember. But today his box got crushed flat and the magazines were all wrinkled. He looked heartbroken.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "这么多纸箱你别扔，攒着卖给收废品的，人家拿去做再生纸。",
+      "en": "Don't throw out all these cardboard boxes. Save them for the scrap collector—they turn them into recycled paper.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧阿姨，你连这都懂？",
+      "en": "No way, Auntie, you even know that?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我们广场舞队的扇子，就是再生纸制成的，环保着呢。",
+      "en": "Our square-dance team's fans are made of recycled paper. Very eco-friendly.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）通知最后写上我电话，有问题拨打这个号，别让人天天堵着你一个小姑娘吵。",
+      "en": "(On video) Put my number at the bottom—if there's a problem, call it. Don't let people corner a young woman like you and argue every day.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，你人都不在这儿了，还替我挡着。",
+      "en": "Uncle Chen, you're not even here and you're still shielding me.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）驿站交给你了，我就得管到底。说话算话。",
+      "en": "(On video) I handed the station to you, so I'll see it through. I keep my word.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-hua-suan-hua"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）对了，邮局前两天说清理老仓库，翻出来一批当年没送到的信，让各个驿站帮着转。",
+      "en": "(On video) Oh, and the post office said the other day they were clearing out an old warehouse and found a batch of letters that were never delivered. They're asking stations to help pass them on.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "难怪……这儿有个旧信封，寄件地址是西藏，收件人写的是王奶奶，邮戳是……一九八六年？",
+      "en": "No wonder... there's an old envelope here. Sent from Tibet, addressed to Grandma Wang, and the postmark is... 1986?",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "一九八六年的信，现在才到？！",
+      "en": "A letter from 1986, only arriving now?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:mang-bu-guo-lai",
+      "term": "忙不过来",
+      "pinyin": "máng bu guò lái",
+      "meaningEn": "to have too much to handle; can't cope with the workload",
+      "register": "spoken",
+      "example": "年底订单太多，我一个人根本忙不过来。",
+      "exampleEn": "There are too many orders at year-end; I can't handle it alone.",
+      "meaningZh": "事情太多，忙不完",
+      "usageNote": "Very common. Opposite: 忙得过来.",
+      "level": 5
+    },
+    {
+      "id": "expr:li-gui-ju",
+      "term": "立规矩",
+      "pinyin": "lì guī ju",
+      "meaningEn": "to lay down the rules; set ground rules",
+      "register": "spoken",
+      "example": "新领导一来就立规矩，大家都不太习惯。",
+      "exampleEn": "The new boss laid down rules the moment he arrived, and nobody's used to it.",
+      "meaningZh": "定下必须遵守的规定",
+      "usageNote": "Neutral; can sound strict. 给某人立规矩 = set rules for someone.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-hua-suan-hua",
+      "term": "说话算话",
+      "pinyin": "shuō huà suàn huà",
+      "meaningEn": "to keep one's word; mean what one says",
+      "register": "spoken",
+      "example": "你放心，我说话算话，下周一定还你。",
+      "exampleEn": "Don't worry, I keep my word—I'll definitely pay you back next week.",
+      "meaningZh": "答应的事一定做到",
+      "usageNote": "Used to promise or to praise someone's reliability.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "你觉得新接手一份工作，应该一开始就立规矩吗？为什么？",
+    "questionEn": "When you take over a new job, should you set rules right from the start? Why?",
+    "mustUse": [
+      "expr:mang-bu-guo-lai",
+      "expr:li-gui-ju"
+    ],
+    "starter": "我觉得刚接手的时候……",
+    "partnerRole": "laochen"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:57:36.452Z",
+  "grading": {
+    "knownCoverage": 0.9312714776632303,
+    "challengeShare": 0.10481099656357389,
+    "coverageByLevel": {
+      "1": 0.6048109965635738,
+      "2": 0.7164948453608248,
+      "3": 0.7783505154639175,
+      "4": 0.8384879725085911,
+      "5": 0.8951890034364262,
+      "6": 0.9312714776632303,
+      "7": 0.9639175257731959
+    },
+    "aboveLevel": [
+      "进出",
+      "哎",
+      "姨",
+      "闸",
+      "退回",
+      "得罪",
+      "接手",
+      "规矩",
+      "顺便",
+      "小气",
+      "罐",
+      "停放",
+      "显眼",
+      "皱",
+      "攒",
+      "废品",
+      "难怪",
+      "戳"
+    ],
+    "gradedAt": "2026-12-13T04:57:36.464Z"
+  }
+}
