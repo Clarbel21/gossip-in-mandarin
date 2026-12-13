@@ -7,7 +7,7 @@
   "title": "小雅被安排相亲了",
   "teaser": "苏苏妈妈把手伸向了小雅，结果相亲对象是个能跟她吵一晚上的大学老师。",
   "teaserEn": "Susu's mom sets up Xiaoya on a blind date — and the guy turns out to be a professor who can argue with her all night.",
-  "previously": "苏苏向老板表白成功，店里换了新老板。可他盯着菜单翻了三轮，配方那页居然没签字，配方到底归谁？",
+  "previously": "老板想要回他爸留下的配方，小雅翻出当年的转让合同：配方那一页，老板根本没签字。",
   "cast": [
     {
       "id": "susu",
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "然后对方一来就递名片：大学老师，研究方向是婚恋观念的历史演变。开口第一句，'女士，您怎么看当代妇女的婚恋问题？'",
-      "en": "Then the guy sits down and hands me his card: university professor, research focus on how views of marriage have evolved historically. His first line: 'Madam, what's your take on modern women and marriage?'",
+      "text": "然后对方一来就递名片：大学老师，研究婚恋的。开口第一句，\"您怎么看当代年轻人的婚恋问题？\"",
+      "en": "Then he hands me his card right away: university lecturer, studies relationships. His first line: \"What's your view on young people and marriage today?\"",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -117,8 +117,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "于是从'婚姻是不是妇女的必选项'开始，一路辩到他大学时期建的理论模型，他说那些模型都是他亲手搭的，我笑出了声。",
-      "en": "So from 'is marriage a must for women,' we argued all the way to his undergrad-era theoretical models — he said he'd built those models with his own hands, and I actually laughed out loud.",
+      "text": "于是从\"结婚是不是人生必选项\"开始，一路辩到他写的论文，我笑出了声。",
+      "en": "So we started from \"is marriage compulsory in life\" and argued all the way to his own papers. I burst out laughing.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -148,8 +148,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "你就不能少打个比方？……不过他那套确实让我察觉自己哪里站不住脚，从而越吵越想吵。",
-      "en": "Could you ease up on the gym metaphors?... Though his stuff did show me where my logic was shaky, which made me argue harder.",
+      "text": "你就不能少打个比方？……不过他确实让我发现自己哪儿站不住脚，所以越吵越想吵。",
+      "en": "Can you drop the analogies? ...But he did make me see where my arguments were weak, so the more we argued, the more I wanted to.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -347,24 +347,20 @@
   },
   "createdAt": "2026-12-13T02:30:41.913Z",
   "focus": {
-    "words": [
-      "从而",
-      "时期",
-      "妇女"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9401869158878504,
-    "challengeShare": 0.10614525139664804,
+    "knownCoverage": 0.9455252918287937,
+    "challengeShare": 0.09496124031007752,
     "coverageByLevel": {
-      "1": 0.6149532710280374,
-      "2": 0.7420560747663552,
-      "3": 0.8130841121495327,
-      "4": 0.8672897196261682,
-      "5": 0.902803738317757,
-      "6": 0.9401869158878504,
-      "7": 0.9738317757009346
+      "1": 0.622568093385214,
+      "2": 0.7568093385214008,
+      "3": 0.8287937743190662,
+      "4": 0.8793774319066148,
+      "5": 0.914396887159533,
+      "6": 0.9455252918287937,
+      "7": 0.9727626459143969
     },
     "aboveLevel": [
       "哎呀",
@@ -373,19 +369,15 @@
       "哎",
       "撤",
       "借口",
-      "演变",
       "开口",
-      "婚姻",
       "选项",
       "辩",
-      "亲手",
       "较劲",
-      "察觉",
       "斗",
       "说真的",
       "愣",
       "火锅"
     ],
-    "gradedAt": "2026-12-13T02:30:41.926Z"
+    "gradedAt": "2026-12-13T02:42:30.896Z"
   }
 }

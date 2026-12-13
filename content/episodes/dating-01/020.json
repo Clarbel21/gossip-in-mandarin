@@ -7,7 +7,7 @@
   "title": "阿诚要走",
   "teaser": "阿诚为了Coco要离开深圳，可他一走，火锅店的三成股份怎么办？三个人第一次为钱红了脸。",
   "teaserEn": "Acheng announces he's moving to Coco's city—but what happens to his stake in the hotpot shop? For the first time, the three friends argue about money.",
-  "previously": "苏苏向老板表白成功，可新老板发现配方没人签字；妈妈的“人才库”把小雅也排了进去，那位大学老师居然自己摸到了火锅店。",
+  "previously": "阿诚和Coco异地两个月，人瘦了一圈。他把健身房的私教课全退了，下周五的机票也选好了。",
   "cast": [
     {
       "id": "susu",
@@ -58,13 +58,6 @@
       "text": "都谈好了！Coco在一所华语培训机构当老师，那边还要建新校区，正缺人。",
       "en": "It's all settled! Coco teaches at a Chinese-language training school, and they're building a new campus—short on staff.",
       "tone": "excited",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "acheng",
-      "text": "她说那边有座海边的教堂，想在……咳，这个先不说了。",
-      "en": "She says there's a church by the sea there, and she wants to... ahem, never mind that for now.",
-      "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
@@ -161,20 +154,13 @@
     },
     {
       "speaker": "susu",
-      "text": "好，不吵。其实我听到风声了——老板好像想把老店连配方一起盘下来。",
-      "en": "Fine, no fighting. Actually I heard through the grapevine—the boss might want to take over the old shop, recipe included.",
+      "text": "好，不吵。其实我听到风声了——老板好像有意思把店重新盘回去一部分。",
+      "en": "Okay, no fighting. Actually I've heard — the boss seems interested in buying back part of the shop.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
         "expr:ting-dao-feng-sheng"
       ]
-    },
-    {
-      "speaker": "susu",
-      "text": "还想在水产品供应链上加一条线，听说在打听谁认识做机动车生意的人。",
-      "en": "He even wants to add a line to the seafood supply chain—apparently asking around for anyone who knows the motor vehicle business.",
-      "tone": "confiding",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "susu",
@@ -197,10 +183,16 @@
       ]
     },
     {
-      "speaker": "xiaoya",
-      "text": "少往我心里去，别给我扣帽子。我是按规矩说话，协议我今晚拟，给两边三十天时间考虑。",
-      "en": "Don't put words in my mouth. I'm just going by the book—I'll draft the agreement tonight and give both sides thirty days to think it over.",
+      "speaker": "susu",
+      "text": "少给我扣帽子！我是真为你着想。",
+      "en": "Don't pin that on me! I'm genuinely thinking of you.",
       "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "都别吵了。按规矩来，协议我今晚拟，给两边三十天考虑。",
+      "en": "Stop arguing. We do it properly: I'll draft an agreement tonight and give both sides thirty days to think.",
       "pauseAfterMs": 300
     },
     {
@@ -212,8 +204,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "对了，那个大学老师又约我，一坐下就辩论政权更替，饭都吃不安生。",
-      "en": "Oh, and that professor asked me out again—the moment we sat down he was debating regime change. Couldn't even eat in peace.",
+      "text": "对了，那个大学老师又约我了，一坐下就跟我辩论吃饭该不该AA，饭都吃不安生。",
+      "en": "Oh, and that lecturer asked me out again. The moment we sat down he started debating whether to split the bill — I couldn't eat in peace.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -377,26 +369,22 @@
   "createdAt": "2026-12-13T02:34:01.523Z",
   "focus": {
     "words": [
-      "水产品",
       "华语",
-      "机动车",
-      "教堂",
-      "哲学",
-      "政权"
+      "哲学"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9492600422832981,
-    "challengeShare": 0.09915611814345991,
+    "knownCoverage": 0.9452054794520548,
+    "challengeShare": 0.10022779043280182,
     "coverageByLevel": {
-      "1": 0.6342494714587738,
-      "2": 0.7547568710359408,
-      "3": 0.8583509513742071,
-      "4": 0.8921775898520085,
-      "5": 0.9217758985200846,
-      "6": 0.9492600422832981,
-      "7": 0.9809725158562368
+      "1": 0.639269406392694,
+      "2": 0.7648401826484018,
+      "3": 0.865296803652968,
+      "4": 0.8949771689497716,
+      "5": 0.9223744292237442,
+      "6": 0.9452054794520548,
+      "7": 0.9817351598173516
     },
     "aboveLevel": [
       "股份",
@@ -404,11 +392,12 @@
       "流水",
       "吃亏",
       "要不",
+      "着想",
       "规矩",
       "拟",
       "火锅",
       "掺"
     ],
-    "gradedAt": "2026-12-13T02:34:01.533Z"
+    "gradedAt": "2026-12-13T02:42:53.040Z"
   }
 }

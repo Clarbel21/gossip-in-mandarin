@@ -7,7 +7,7 @@
   "title": "欠的人情",
   "teaser": "钱总一句“老赵不欠我”，反倒让小七翻出十年前那口黑锅。",
   "teaserEn": "Boss Qian insists Lao Zhao owes him nothing—instead, Xiaoqi uncovers the blame Lao Zhao took for him ten years ago.",
-  "previously": "杀青夜大飞翻出老赵从不让人碰的旧笔记本，第一页竟是钱总的本名；最后一页还写着“欠他一个人情，还没还”。这个人情到底欠的是谁？",
+  "previously": "老赵的旧笔记本第一页写着钱总的本名，记着当年借给他的钱；最后一页却写着：欠他一个人情，还没还。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -55,20 +55,6 @@
       "targets": [
         "expr:mai-ren-qing"
       ]
-    },
-    {
-      "speaker": "laozhao",
-      "text": "……你们俩嘀咕什么呢。灯我收了，先走。",
-      "en": "...What are you two whispering about? I'm done with the lights, heading off.",
-      "tone": "deadpan",
-      "pauseAfterMs": 800
-    },
-    {
-      "speaker": "xiaoqi",
-      "text": "诶，你发现没，一提老赵他就停下，脚步明显一顿。",
-      "en": "Hey, did you notice? The second we said 'Lao Zhao,' his steps actually faltered.",
-      "tone": "curious",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "dafei",
@@ -163,8 +149,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "我捋一下：第一，当年钱总把锅甩给灯光部；第二，老赵一声不吭认了；此后十年，俩人再没同过一个组。",
-      "en": "Let me piece it together: first, Qian dumped the blame on the lighting crew; second, Lao Zhao accepted it without a word; after that, the two never worked on the same set again for ten years.",
+      "text": "我捋一下：第一，当年钱总把锅甩给了灯光组；第二，老赵一声不吭认了；第三，钱总这些年一直请老赵进组，怕是心里有愧。",
+      "en": "Let me sort it out: one, back then Mr Qian pushed the blame onto the lighting crew; two, Lao Zhao took it without a word; three, Mr Qian has kept hiring Lao Zhao all these years, probably out of guilt.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -194,8 +180,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "看得挺入神啊。少说话，多干活——陈年旧账翻出来，对谁都没好处。",
-      "en": "Reading quite intently, aren't you. Talk less, work more—digging up old scores does nobody any good.",
+      "text": "（电话里）听说你们在翻我那本子？少说话，多干活——陈年旧账翻出来，对谁都没好处。",
+      "en": "(on the phone) I hear you're going through my notebook? Talk less, work more — digging up old accounts does nobody any good.",
       "tone": "deadpan",
       "pauseAfterMs": 500
     },
@@ -353,22 +339,20 @@
   },
   "createdAt": "2026-12-13T02:28:51.461Z",
   "focus": {
-    "words": [
-      "此后"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9282608695652174,
-    "challengeShare": 0.12364425162689804,
+    "knownCoverage": 0.9295454545454546,
+    "challengeShare": 0.12018140589569161,
     "coverageByLevel": {
-      "1": 0.6086956521739131,
-      "2": 0.75,
-      "3": 0.8239130434782609,
-      "4": 0.8608695652173913,
-      "5": 0.9065217391304348,
-      "6": 0.9282608695652174,
-      "7": 0.9630434782608696
+      "1": 0.6227272727272727,
+      "2": 0.7659090909090909,
+      "3": 0.8363636363636363,
+      "4": 0.8704545454545455,
+      "5": 0.9113636363636364,
+      "6": 0.9295454545454546,
+      "7": 0.9659090909090909
     },
     "aboveLevel": [
       "当面",
@@ -386,6 +370,6 @@
       "瞎",
       "不知"
     ],
-    "gradedAt": "2026-12-13T02:28:51.465Z"
+    "gradedAt": "2026-12-13T02:42:03.910Z"
   }
 }

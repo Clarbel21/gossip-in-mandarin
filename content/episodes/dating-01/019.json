@@ -7,7 +7,7 @@
   "title": "阿诚瘦了",
   "teaser": "Coco走了两个月，阿诚天天视频，人瘦了一圈，还偷偷看机票——这熬得下去吗？",
   "teaserEn": "Two months into Coco's work trip, Acheng video-calls daily and is wasting away — and he's secretly browsing flight tickets.",
-  "previously": "苏苏向老板表白成功，可新老板翻菜单时发现配方那页没人签字；妈妈的\"人才库\"还把小雅也排了进去，那位大学老师居然自己摸到了火锅店。",
+  "previously": "小雅去相亲，对方是个能跟她辩论一晚上的大学老师，还发消息约她：下周五，火锅店见？",
   "cast": [
     {
       "id": "susu",
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "两个月。她去海湾那边做项目，说好每天视频报平安。这次真的不一样。",
-      "en": "Two months. She's doing a project over in the Gulf, and we agreed to video call every day. This time it's really different.",
+      "text": "两个月。她去外地做项目，说好每天视频报平安。这次真的不一样。",
+      "en": "Two months. She's working on a project out of town, and we video call every day. This time it's really different.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -66,8 +66,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "我跟你们说，她每天教我中文，我教她我们老家话，视频内容天天变换，一点都不闷。",
-      "en": "Listen, she teaches me Chinese every day, I teach her my hometown dialect — our video calls never get boring.",
+      "text": "我跟你们说，她每天教我做饭，我教她练核心，视频内容天天换，一点都不闷。",
+      "en": "I'm telling you, every day she teaches me to cook and I teach her core workouts. Something new every call, never boring.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -80,8 +80,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "她会说\"吃饭了吗\"，我学会了他们那边\"公鸡\"怎么讲。可爱吧？",
-      "en": "She can say \"have you eaten?\" and I've learned how to say \"rooster\" in her dialect. Adorable, right?",
+      "text": "她做的酸菜鱼都快赶上饭店了，我教的平板支撑她能撑两分钟了。可爱吧？",
+      "en": "Her pickled-cabbage fish is almost restaurant quality, and she can hold the plank I taught her for two minutes. Cute, right?",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -148,8 +148,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "下周五，坐早班机，十个小时就到。就是一直没敢付款。",
-      "en": "Next Friday, taking the early flight — ten hours and I'm there. I just never dared to pay.",
+      "text": "下周五，坐早班机，三个小时就到。就是一直没敢付款。",
+      "en": "Next Friday, early flight, three hours. I just haven't dared to pay.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -207,8 +207,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "分开两个月而已，又不是什么灾害，至于把你熬瘦一圈吗。",
-      "en": "It's two months apart, not a disaster. Does it really have to wear you down to half your size?",
+      "text": "分开两个月而已，至于把你熬瘦一圈吗？",
+      "en": "It's only two months apart. Is it worth wasting away over?",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -266,17 +266,6 @@
       "en": "My suitcase is already packed. The Friday ticket… hasn't been paid for yet.",
       "tone": "hook",
       "pauseAfterMs": 600
-    },
-    {
-      "speaker": "susu",
-      "text": "你们说，熬不住的时候，是立刻飞过去摊牌，还是先守住工作？要是我的话，我觉得……哎，还是你们先说。",
-      "en": "So tell us — when you can't take the distance anymore, do you fly over immediately and lay it all out, or protect your job first? If it were me, I think… oh, you go first.",
-      "tone": "invite",
-      "pauseAfterMs": 800,
-      "targets": [
-        "expr:ao-bu-zhu",
-        "expr:tan-pai"
-      ]
     }
   ],
   "targets": [
@@ -375,25 +364,20 @@
   },
   "createdAt": "2026-12-13T02:32:39.818Z",
   "focus": {
-    "words": [
-      "灾害",
-      "变换",
-      "海湾",
-      "公鸡"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9592274678111588,
-    "challengeShare": 0.09421841541755889,
+    "knownCoverage": 0.9595505617977528,
+    "challengeShare": 0.09641255605381166,
     "coverageByLevel": {
-      "1": 0.6931330472103004,
-      "2": 0.7982832618025751,
-      "3": 0.8648068669527897,
-      "4": 0.8905579399141631,
-      "5": 0.9206008583690987,
-      "6": 0.9592274678111588,
-      "7": 0.9828326180257511
+      "1": 0.6808988764044944,
+      "2": 0.797752808988764,
+      "3": 0.8651685393258427,
+      "4": 0.8898876404494382,
+      "5": 0.9191011235955057,
+      "6": 0.9595505617977528,
+      "7": 0.9820224719101124
     },
     "aboveLevel": [
       "攻",
@@ -403,9 +387,8 @@
       "嚼",
       "付款",
       "而已",
-      "熬",
-      "哎"
+      "熬"
     ],
-    "gradedAt": "2026-12-13T02:32:39.826Z"
+    "gradedAt": "2026-12-13T02:42:53.033Z"
   }
 }

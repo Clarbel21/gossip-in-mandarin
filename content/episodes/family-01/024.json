@@ -7,7 +7,7 @@
   "title": "一场五十年的误会",
   "teaser": "照片背后的字居然是姥爷写的，姐妹俩断联原来是一场天大的误会，可姥姥听完直接宣布了一件大事。",
   "teaserEn": "The writing on the back of the photo turns out to be Grandpa's — the sisters' fifty-year split was one giant misunderstanding. But Grandma's announcement at the end shocks everyone.",
-  "previously": "上次佳佳刷到寻亲视频，发现姨姥姥和姥姥长得像得吓人，照片背面那行字的笔迹成了谜，大家约好等姨姥姥来把话说清楚。",
+  "previously": "二舅交出了藏了多年的姐妹合影，可姥姥看着照片背面的字，说：这不是我写的。",
   "cast": [
     {
       "id": "jiajia",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "jiajia",
-      "text": "我跟你说，姨姥姥人已经进门了，我刚翻箱倒柜把那张合影找出来，现在就等姥姥看背面那行字。",
-      "en": "I'm telling you, my great-aunt just arrived. I rummaged through everything to dig out that old photo — now we just wait for Grandma to read the back of it.",
+      "text": "我跟你说，姨姥姥又来了，那张合影就摆在桌上，姥姥又把它拿起来了。",
+      "en": "Listen, Great-aunt's back, the photo's on the table, and Grandma's picked it up again.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -41,8 +41,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "视频呢？视频呢？让我也看看，我这五十年的悬案不能缺席啊。",
-      "en": "Where's the video? Come on, let me see — I can't be absent from a fifty-year-old mystery.",
+      "text": "视频开着呢吧？让我也看看，这么大的事我不能缺席啊。",
+      "en": "The video's on, right? Let me see too, I can't miss something this big.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "好，照片交出去了。姥姥翻到背面的时候，手停了一下……然后眼泪就下来了。",
-      "en": "Okay, photo handed over. Grandma paused when she turned it over... and then the tears came.",
+      "text": "姥姥又把照片翻到背面，手停了一下……然后眼泪就下来了。",
+      "en": "Grandma turned the photo over again, her hand paused... and then the tears came.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -99,8 +99,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "那个时期就是那样，一句话能压死人。姥姥说腿都疼得站不住了，还是非要站着拉着妹妹的手。",
-      "en": "That's how it was in that era — one sentence could crush a person. Grandma's legs hurt so badly she could barely stand, but she insisted on holding her sister's hand.",
+      "text": "那个年代就是那样，一句话能压死人。姥姥说腿都疼得站不住了，还是非要站着拉着妹妹的手。",
+      "en": "That's how it was back then — one sentence could crush you. Grandma's legs hurt so much she can barely stand, but she insists on standing, holding her sister's hand.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -348,28 +348,26 @@
   },
   "createdAt": "2026-12-13T02:28:57.184Z",
   "focus": {
-    "words": [
-      "时期"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.923469387755102,
-    "challengeShare": 0.10714285714285714,
+    "knownCoverage": 0.9237435008665511,
+    "challengeShare": 0.10398613518197573,
     "coverageByLevel": {
-      "1": 0.5867346938775511,
-      "2": 0.7278911564625851,
-      "3": 0.8061224489795918,
-      "4": 0.8486394557823129,
-      "5": 0.8945578231292517,
-      "6": 0.923469387755102,
-      "7": 0.9727891156462585
+      "1": 0.5771230502599654,
+      "2": 0.7244367417677643,
+      "3": 0.8076256499133448,
+      "4": 0.8526863084922011,
+      "5": 0.8977469670710572,
+      "6": 0.9237435008665511,
+      "7": 0.9722703639514731
     },
     "aboveLevel": [
       "合影",
-      "背面",
       "缺席",
       "看热闹",
+      "背面",
       "姥爷",
       "开口",
       "瞒",
@@ -388,6 +386,6 @@
       "缓",
       "抹"
     ],
-    "gradedAt": "2026-12-13T02:28:57.198Z"
+    "gradedAt": "2026-12-13T02:41:39.839Z"
   }
 }

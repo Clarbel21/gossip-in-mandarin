@@ -7,7 +7,7 @@
   "title": "姥姥分钱，全家炸锅",
   "teaser": "姥姥一开口分拆迁款，三姨拦浩浩、二舅想多拿、佳佳一分不要，浩浩直接在群里来了个大的。",
   "teaserEn": "Grandma announces how the demolition money gets split — aunt blocks Haohao, uncle wants more, Jiajia wants none, and Haohao drops a bombshell in the group chat.",
-  "previously": "上次佳佳刷到寻亲视频，发现姨姥姥和姥姥长得像得吓人，照片背面那行字的笔迹成了谜，大家约好等姨姥姥来把话说清楚。",
+  "previously": "照片背面是姥爷的字，姐妹俩断联五十年原来是一场误会。姥姥当场宣布：拆迁款分三份，其中一份给浩浩做直播。",
   "cast": [
     {
       "id": "jiajia",
@@ -45,29 +45,29 @@
     },
     {
       "speaker": "jiajia",
-      "text": "按人头，一人一份。但你那份先扣着，等你考上了再说。",
-      "en": "Per head, one share each. But yours is held back until you pass the civil-service exam.",
+      "text": "就是分三份那事。二舅不干了，三姨也说你那份不能拿。",
+      "en": "It's the three-share thing. Second Uncle won't accept it, and Aunt says you can't take your share.",
       "tone": "setup",
       "pauseAfterMs": 400
     },
     {
       "speaker": "haohao",
-      "text": "什么？总得有个理由吧？",
-      "en": "What? There has to be a reason at least?",
+      "text": "我那份怎么了？总得有个理由吧？",
+      "en": "What's wrong with my share? There has to be a reason, right?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
       "speaker": "jiajia",
-      "text": "姥姥原话：不能惯着年轻人。我一听，这哲学够深的呀。",
-      "en": "Grandma's exact words: can't spoil the young. Honestly, that's some deep philosophy.",
+      "text": "三姨原话：不能惯着年轻人，拿钱去搞直播，那是不务正业。",
+      "en": "Aunt's exact words: don't spoil young people; spending money on livestreaming isn't a proper job.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "haohao",
-      "text": "服了。合着我明天坐电车去考场她就立马发钱是吧？我越想越窝火。",
-      "en": "Unbelievable. So if I take the trolleybus to the exam tomorrow she'll hand it over? The more I think, the more it burns me up.",
+      "text": "服了。合着我只要去考公，这钱就能拿是吧？我越想越窝火。",
+      "en": "Unbelievable. So if I do the civil service exam, then I can have it? The more I think, the angrier I get.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -76,8 +76,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "还有二舅，当场说他搞的那个太阳能项目供给出了问题，钱得周转，暗示自己该多拿。",
-      "en": "And Second Uncle brought up his solar project right there — said his supply chain hit a snag and he needs cash, hinting he should get more.",
+      "text": "还有二舅，当场说他那个项目资金周转不开，暗示自己该多拿。",
+      "en": "And Second Uncle said right there that his project is short of cash, hinting he should get more.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -111,22 +111,22 @@
     },
     {
       "speaker": "sanyi",
-      "text": "你姥姥说了，妇女过了六十就别惦记小辈的钱。你有工作，这份你就别要了，啊？",
-      "en": "Your grandma says women over sixty shouldn't covet the younger generation's money. You've got a job — just skip your share, okay?",
+      "text": "你姥姥说了，谁有本事谁少拿。你有工作，这份你就别要了，啊？",
+      "en": "Your grandma said whoever can earn takes less. You have a job, so don't take this share, okay?",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
       "speaker": "jiajia",
-      "text": "姨，这话里有话呀，是不是有人想让我的那份让出去？",
-      "en": "Auntie, there's more to this than you're saying — does someone want my share to go to them?",
+      "text": "三姨，这话里有话呀，是不是有人想让我那份让出去？",
+      "en": "Aunt, there's something behind that. Does someone want me to give up my share?",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
     {
       "speaker": "sanyi",
-      "text": "哪有哪有。……哎对了，你姨姥姥从高原捎了牦牛肉干，风干制成的那种，给你寄点？",
-      "en": "No no, nothing like that. Oh, right — your great-aunt brought yak jerky back from the plateau, the air-dried kind. Want me to send you some?",
+      "text": "哪有哪有。……哎对了，你姨姥姥从北方捎了牛肉干，给你寄点？",
+      "en": "No, no. ...Oh, by the way, your great-aunt brought beef jerky from the north. Shall I send you some?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -180,8 +180,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "就那饭桌，二舅和大舅妈吵得跟公鸡抢食似的，你还在旁边添火。",
-      "en": "At that table, Second Uncle and Big Uncle's wife were pecking at each other like roosters fighting over feed — and you just kept stoking it.",
+      "text": "那饭桌上二舅和大舅妈吵成那样，你还在旁边添火。",
+      "en": "At dinner Second Uncle and Big Aunt were fighting like that, and you were adding fuel.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -310,36 +310,26 @@
   },
   "createdAt": "2026-12-13T02:30:11.828Z",
   "focus": {
-    "words": [
-      "制成",
-      "高原",
-      "公鸡",
-      "供给",
-      "太阳能",
-      "哲学",
-      "妇女",
-      "电车"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9351230425055929,
-    "challengeShare": 0.10738255033557047,
+    "knownCoverage": 0.9361702127659575,
+    "challengeShare": 0.08983451536643026,
     "coverageByLevel": {
-      "1": 0.6510067114093959,
-      "2": 0.785234899328859,
-      "3": 0.8389261744966443,
-      "4": 0.8769574944071589,
-      "5": 0.9038031319910514,
-      "6": 0.9351230425055929,
-      "7": 0.9776286353467561
+      "1": 0.6761229314420804,
+      "2": 0.8132387706855791,
+      "3": 0.8699763593380615,
+      "4": 0.9054373522458629,
+      "5": 0.9219858156028369,
+      "6": 0.9361702127659575,
+      "7": 0.9787234042553191
     },
     "aboveLevel": [
       "拍板",
       "惯",
+      "业",
       "周转",
-      "惦记",
-      "姨",
       "哎",
       "捎",
       "哎呀",
@@ -354,6 +344,6 @@
       "算盘",
       "拦"
     ],
-    "gradedAt": "2026-12-13T02:30:11.837Z"
+    "gradedAt": "2026-12-13T02:41:39.847Z"
   }
 }
