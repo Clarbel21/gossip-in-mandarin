@@ -132,8 +132,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "我没睡，顺手看着你们俩呢。妇女能顶半边天，你们俩今晚顶一整晚就行。",
-      "en": "I wasn't asleep—kept an eye on you two. Women hold up half the sky; you two just need to hold up one whole night.",
+      "text": "我没睡，顺手看着你们俩呢。你们俩今晚把这关过了就行。",
+      "en": "I'm awake, keeping an eye on you two. Just get through tonight.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -156,15 +156,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "行行行。就是这晚上真难熬，感觉像在无边的大海里划船，方向还全在你手里。",
-      "en": "Fine, fine. But this night is brutal—like rowing across a boundless sea, with the direction entirely in your hands.",
+      "text": "行行行。就是这晚上真难熬，感觉怎么写都写不到头。",
+      "en": "Fine, fine. Tonight's just brutal. Feels like no matter how much I write, there's no end.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "别海了。英国首相通宵开会也没你话多。第七页，继续。",
-      "en": "Enough with the ocean metaphors. Even the UK Prime Minister all-nighters weren't this talkative. Page seven. Keep going.",
+      "text": "少说两句，你话比字还多。第七页，继续。",
+      "en": "Talk less — you've said more words than you've typed. Page seven, keep going.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -173,15 +173,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "你听外面，垃圾车都来了。连楼下那只公鸡都比咱们起得晚，咱们算什么啊？",
-      "en": "Listen outside—the garbage truck's already out. Even the rooster downstairs gets up later than us. What does that make us?",
+      "text": "你听外面，垃圾车都来了。天都快亮了，咱们算什么啊？",
+      "en": "Listen outside, the garbage truck's here. It's almost dawn. What are we even doing?",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "算军队里的夜班哨兵。少感慨，快看周姐刚发的修改意见。",
-      "en": "Night-shift sentries in an army. Less philosophizing—check the revision notes Zhou-jie just sent.",
+      "text": "算公司最后两个活人。少感慨，快看周姐刚发的修改意见。",
+      "en": "We're the last two living people in the company. Stop sighing and read Sister Zhou's new comments.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -201,8 +201,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "等等——文档里这几段根本不是我写的！逻辑严得跟去教堂忏悔似的，一句废话都没有。谁干的？",
-      "en": "Wait—these paragraphs aren't mine! The logic is as airtight as a confession booth—zero filler. Who wrote these?",
+      "text": "等等——文档里这几段根本不是我写的！逻辑严得一句废话都没有。谁干的？",
+      "en": "Wait — these paragraphs aren't mine! The logic is so tight there's not a wasted word. Who did this?",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
@@ -253,8 +253,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "说真的，要是你的活儿半夜塌了，我会雪中送炭还是让你自己扛？换你，你怎么选？",
-      "en": "Honestly—if your work collapsed in the middle of the night, would I bring charcoal in a snowstorm, or let you carry it alone? You tell me: what would you pick?",
+      "text": "行吧，等着呗。反正这一晚，没白熬。",
+      "en": "Fine, we wait. Anyway, tonight wasn't for nothing.",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -369,27 +369,20 @@
   },
   "createdAt": "2026-12-13T04:04:27.662Z",
   "focus": {
-    "words": [
-      "教堂",
-      "公鸡",
-      "妇女",
-      "首相",
-      "军队",
-      "无边"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9173838209982789,
-    "challengeShare": 0.1153184165232358,
+    "knownCoverage": 0.9271402550091075,
+    "challengeShare": 0.0965391621129326,
     "coverageByLevel": {
-      "1": 0.6041308089500861,
-      "2": 0.7349397590361446,
-      "3": 0.8037865748709122,
-      "4": 0.8605851979345955,
-      "5": 0.8864027538726333,
-      "6": 0.9173838209982789,
-      "7": 0.9707401032702238
+      "1": 0.6338797814207651,
+      "2": 0.75591985428051,
+      "3": 0.8269581056466302,
+      "4": 0.8779599271402551,
+      "5": 0.9052823315118397,
+      "6": 0.9271402550091075,
+      "7": 0.9726775956284153
     },
     "aboveLevel": [
       "感慨",
@@ -400,10 +393,7 @@
       "动静",
       "顺路",
       "顺手",
-      "半边天",
       "熬",
-      "夜班",
-      "哨",
       "盯",
       "文",
       "注",
@@ -413,12 +403,8 @@
       "歪",
       "封面",
       "一眼",
-      "功",
-      "说真的",
-      "活儿",
-      "塌",
-      "扛"
+      "功"
     ],
-    "gradedAt": "2026-12-13T04:04:27.673Z"
+    "gradedAt": "2026-12-13T04:06:21.043Z"
   }
 }

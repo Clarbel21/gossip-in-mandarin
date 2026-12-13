@@ -7,7 +7,7 @@
   "title": "周姐拒绝了？",
   "teaser": "王总当众夸人，周姐爆料拒了旧老板的邀请，最后丽丽一句话让所有人傻眼。",
   "teaserEn": "The boss praises them publicly, Zhou-jie reveals she turned down her old boss — then Lili drops a bombshell about who's taking over.",
-  "previously": "方案数据被删，阿杰掏出三天前的备份救场，但今晚改的全没了。周姐提醒：王总这反应，没那么简单。",
+  "previously": "阿杰通宵恢复数据，小林重写方案，丽丽偷偷送来夜宵，天亮前终于赶完。王总看完方案，只问了一句：这是谁做的？",
   "cast": [
     {
       "id": "xiaolin",
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "得亏我有备份，不然那现场就是灾害级的，夸两句就想翻篇？想得美。",
-      "en": "Good thing I had a backup, or that scene would've been disaster-level. Two compliments and he wants to move on? Dream on.",
+      "text": "得亏我有备份，不然那现场就是事故级的，夸两句就想翻篇？想得美。",
+      "en": "Good thing I had a backup, or it would've been a disaster. Think a couple of compliments make it go away? Dream on.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -65,8 +65,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "听姐一句。这个时期公司要的是稳人心，当众夸你们，其实是给整个部门做人情。",
-      "en": "Listen to me. Right now the company needs to keep morale steady — praising you publicly is really a favor to the whole department.",
+      "text": "听姐一句。这时候公司要的是稳人心，当众夸你们，其实是给整个部门做人情。",
+      "en": "Listen to me. Right now the company needs to steady people's nerves. Praising you in public is really doing the whole department a favor.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -158,15 +158,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我就说嘛！我就说周姐肯定会留——",
-      "en": "I knew it! I knew Zhou-jie would definitely stay—",
+      "text": "我就说嘛！……诶，丽丽在门口招手。她说什么？王总下个月调走，接任的人……是周姐？！",
+      "en": "I knew it! …Hey, Lili's waving at the door. What's she saying? Mr. Wang is transferring next month, and his replacement is… Sister Zhou?!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
-      "speaker": "xiaolin",
-      "text": "绝……绝了。等等，那拒绝旧公司是……",
-      "en": "Ama... amazing. Wait — so turning down the old company was...",
+      "speaker": "ajie",
+      "text": "绝了。所以拒绝旧公司，是早知道要接任？",
+      "en": "Wow. So she turned down the old company because she already knew she'd take over?",
       "tone": "surprised",
       "pauseAfterMs": 400,
       "targets": [
@@ -174,9 +174,9 @@
       ]
     },
     {
-      "speaker": "ajie",
-      "text": "你品，你细品。当众夸人，做人情，一环扣一环。",
-      "en": "Think about it. Really think. Public praise, favors to the department — it all connects, step by step.",
+      "speaker": "xiaolin",
+      "text": "你品，你细品——这话今天轮到我说了。当众夸人，做人情，一环扣一环。",
+      "en": "Think about it, really think — today it's my turn to say that. Public praise, favors, one link after another.",
       "tone": "teasing",
       "pauseAfterMs": 500,
       "targets": [
@@ -204,15 +204,15 @@
     },
     {
       "speaker": "ajie",
-      "text": "行了，她一个字都不会说的。不过说真的——换成你，你会怎么选？",
-      "en": "Save it, she won't say a word. But seriously — if it were you, what would you choose?",
+      "text": "行了，她一个字都不会说的。",
+      "en": "Forget it, she won't say a word.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaolin",
-      "text": "如果是你，留还是走？来，评论区聊聊，我看看你们是不是都嘴硬。",
-      "en": "If it were you — stay or go? Come chat in the comments; let's see if you're all just pretending to be tough.",
+      "text": "没事，等下个月叫她“周总”，看她还绷不绷得住。",
+      "en": "No problem. Next month we'll call her \"Director Zhou\" and see if she can keep a straight face.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -313,23 +313,20 @@
   },
   "createdAt": "2026-12-13T04:05:23.618Z",
   "focus": {
-    "words": [
-      "灾害",
-      "时期"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9178470254957507,
-    "challengeShare": 0.14689265536723164,
+    "knownCoverage": 0.9154929577464789,
+    "challengeShare": 0.13764044943820225,
     "coverageByLevel": {
-      "1": 0.6260623229461756,
-      "2": 0.7563739376770539,
-      "3": 0.8385269121813032,
-      "4": 0.8640226628895185,
-      "5": 0.8895184135977338,
-      "6": 0.9178470254957507,
-      "7": 0.9745042492917847
+      "1": 0.6366197183098592,
+      "2": 0.7605633802816901,
+      "3": 0.847887323943662,
+      "4": 0.8816901408450705,
+      "5": 0.8985915492957747,
+      "6": 0.9154929577464789,
+      "7": 0.971830985915493
     },
     "aboveLevel": [
       "夸",
@@ -344,9 +341,8 @@
       "虚",
       "惊",
       "别说",
-      "说真的",
-      "换成"
+      "绷"
     ],
-    "gradedAt": "2026-12-13T04:05:23.625Z"
+    "gradedAt": "2026-12-13T04:06:21.206Z"
   }
 }

@@ -7,7 +7,7 @@
   "title": "俩人吵翻天",
   "teaser": "周姐放手不管了，小林和阿杰第一次自己扛项目，方案没吵完，电脑先崩了。",
   "teaserEn": "Zhou Jie hands off the project, and Xiaolin and Ajie have to handle it alone — before they finish arguing, the computer crashes.",
-  "previously": "Kevin被揭穿后灰溜溜走了，周姐收了工牌却被一位神秘老板拉去谈了半小时，回来意味深长地说，新项目让小林和阿杰自己试试。",
+  "previously": "小林和阿杰担心周姐要走，想办法探口风，结果被一眼看穿。周姐说：我走不走，取决于你们俩。",
   "cast": [
     {
       "id": "xiaolin",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "阿杰阿杰，大事！周姐真把水产品的电商方案整个丢给咱俩了，一周内独立交，一句指导都不给。",
-      "en": "Ajie, big news! Zhou Jie really dumped the whole fresh seafood e-commerce plan on us, due in one week, with zero guidance.",
+      "text": "阿杰阿杰，大事！周姐真把新项目的方案整个丢给咱俩了，一周内独立交，一句指导都不给。",
+      "en": "Ajie, big news! Sister Zhou handed the whole new-project proposal to us. We hand it in on our own within a week, no guidance at all.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -62,15 +62,15 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "我跟你说，咱搞个大的：直播带货，产地直采，把海边整个村庄的渔船都接进来，海鲜现捞现卖！",
-      "en": "Hear me out, let's go big: livestream selling, direct from the docks, bring in the fishing boats of an entire village — seafood caught live on stream!",
+      "text": "我跟你说，咱搞个大的：直播带货，产地直采，全国各地的特产一网打尽！",
+      "en": "Listen, let's go big: livestream sales, direct sourcing, specialties from all over the country!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "预算呢？冷链一条船一天多少钱你查过吗？别光画饼。",
-      "en": "And the budget? Did you check what one cold-chain boat costs a day? Don't just draw pies.",
+      "text": "物流成本你算过吗？别光画饼。",
+      "en": "Have you calculated logistics costs? Don't just make empty promises.",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -222,8 +222,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "不过……那是三天前的版本。今晚改的全在里面。",
-      "en": "But... it's from three days ago. Everything we did tonight was lost.",
+      "text": "不过……那是三天前的版本。今晚改的，全没了。",
+      "en": "But… that's the version from three days ago. Everything from tonight is gone.",
       "tone": "deadpan",
       "pauseAfterMs": 600
     },
@@ -342,35 +342,32 @@
   },
   "createdAt": "2026-12-13T04:03:05.867Z",
   "focus": {
-    "words": [
-      "水产品",
-      "村庄"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9146341463414634,
-    "challengeShare": 0.12439024390243902,
+    "knownCoverage": 0.9238578680203046,
+    "challengeShare": 0.116751269035533,
     "coverageByLevel": {
-      "1": 0.5560975609756098,
-      "2": 0.6926829268292682,
-      "3": 0.7536585365853659,
-      "4": 0.8170731707317073,
-      "5": 0.8829268292682927,
-      "6": 0.9146341463414634,
-      "7": 0.9707317073170731
+      "1": 0.5634517766497462,
+      "2": 0.6979695431472082,
+      "3": 0.7563451776649747,
+      "4": 0.8223350253807107,
+      "5": 0.8908629441624365,
+      "6": 0.9238578680203046,
+      "7": 0.9796954314720813
     },
     "aboveLevel": [
       "砸",
       "产地",
       "采",
-      "渔船",
-      "捞",
-      "预算",
+      "特产",
+      "物流",
       "格局",
       "掺",
       "框架",
       "优化",
+      "预算",
       "谱",
       "糊",
       "哼",
@@ -380,6 +377,6 @@
       "备份",
       "迈"
     ],
-    "gradedAt": "2026-12-13T04:03:05.874Z"
+    "gradedAt": "2026-12-13T04:05:55.537Z"
   }
 }
