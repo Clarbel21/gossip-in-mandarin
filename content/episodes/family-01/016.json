@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-016",
+  "seriesId": "family-01",
+  "episode": 16,
+  "level": 6,
+  "title": "越圆越露馅",
+  "teaser": "三姨追问新群，佳佳浩浩编谎编到崩溃，最后三姨甩出一句十年前的秘密。",
+  "teaserEn": "Aunt 3 interrogates them about the new group chat, their cover story falls apart, and she drops a decade-old bombshell.",
+  "previously": "姥姥瞒着三姨拉了个小群，把佳佳和浩浩拉进去，大家怀疑跟拆迁和二舅有关。三姨半夜打电话问：为什么没拉我？",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我问你个事儿，姥姥是不是偷偷拉了个新群？你在里头吧？",
+      "en": "Jiajia, let me ask you something—did Grandma secretly make a new group chat? You're in it, right?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "啊？什么新群？我不知道啊，我这几天忙项目，群消息都没看。",
+      "en": "Huh? What new group? I have no idea, I've been slammed with a project and haven't checked group messages.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你别跟我这儿装啊。摆明了有大事，你这话说得跟真的一样，糊弄事儿呢？",
+      "en": "Don't play dumb with me. There's obviously something big going on—you sound so convincing, are you feeding me nonsense?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hu-nong-shir"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "真没有……哦，可能就是姥姥刚学会用那个识字的app，建着玩的？她最近老学发语音。",
+      "en": "Really not... oh, maybe Grandma made it after figuring out that literacy app? She's been learning to send voice messages lately.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "一个八十岁老太太建群玩？你越描我越觉得你心虚。王浩呢？让他接电话！",
+      "en": "An eighty-year-old making groups for fun? The more you explain, the more guilty you sound. Where's Haohao? Put him on!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-xu"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行行行，我喊他去。浩浩！快来救场，我编不下去了。",
+      "en": "Fine, fine, I'll get him. Haohao! Come bail me out, I can't keep this lie going.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。姑，您听我说，那群就是聊养生的，真的。",
+      "en": "My mom's next door, let me keep it down. Auntie, listen, that group is just about health tips, really.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "聊养生？那你说说，姥姥上一条语音讲的是什么？",
+      "en": "Health tips? Then tell me, what was Grandma's last voice message about?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "就讲什么……阳光照耀大地，多喝水多睡觉……哎，我怎么知道？我脑子里还储存着上回的段子呢。",
+      "en": "Something like... sunshine shining on the earth, drink more water, sleep more... hey, how would I know? My head's still full of jokes from last time.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你脑子储存得挺好啊，连她哪条语音都知道。那看来姥姥真在里面养生！",
+      "en": "Good storage, huh—you even know which voice message it was. So Grandma really is doing health stuff in there!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "对对对……等会儿，我是不是把不该说的说了？完了，露馅了。",
+      "en": "Right, right... wait a second, did I just say what I shouldn't have? Oh no, the cover's blown.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:lou-xian"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浩浩你圆谎能不能走点心？养生群谁背语音内容啊？这就叫越圆越露馅。",
+      "en": "Haohao, could you put a little effort into covering the lie? Who memorizes voice messages in a health group? That's exactly how you dig a deeper hole.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yuan-huang",
+        "expr:lou-xian"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们俩这谎编得有鼻子有眼的，添油加醋的功夫跟谁学的？接着编，我看你们还能圆多久。",
+      "en": "You two tell such a vivid story—who taught you to embellish like that? Go on, let's see how long you can keep it up.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tian-you-jia-cu",
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，您先别激动，群里到现在一句话没聊正经的，您这纯属捕风捉影。",
+      "en": "Auntie, calm down—nobody's said anything serious in that group at all. You're chasing shadows here.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-feng-zhuo-ying"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我激动什么呀。对了王浩，你前天没在家，干嘛去了？别以为我不知道。",
+      "en": "Who's excited? By the way, Haohao, you weren't home the day before yesterday—where'd you go? Don't think I don't know.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "行，那我也摊牌：我去面试了。面试官问我职业规划，我说在考公，他脸都绿了，我恨不得当场自杀。",
+      "en": "Fine, I'll come clean too: I went to an interview. When the interviewer asked about my career plans and I said I'm studying for the civil-service exam, his face went green—I wanted to die on the spot.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你这是心里没底才嘴硬！没事，面试和考公不冲突，两条腿走路。",
+      "en": "You're just being stubborn because you're unsure of yourself! It's fine—an interview and the exam don't conflict, walk on both legs.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "等会儿……我听见姥姥在隔壁说话，她在跟谁打电话？不会是您吧，姑？",
+      "en": "Wait... I can hear Grandma talking next door—who's she on the phone with? Don't tell me it's you, Auntie?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哦，我和你姥姥呀，没事儿打打电话，你们聊你们的。",
+      "en": "Oh, me and your grandma? We're just chatting, nothing. You two carry on.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，你注意到没有？姥姥不拉三姨进群，就是怕她嘴快透风。现在这俩人居然直接通话了。",
+      "en": "Haohao, did you notice? Grandma didn't add Auntie to the group precisely because she leaks like a sieve. And now those two are talking on the phone directly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，信息量太大。养生群里那些文章还说什么按摩能治残疾、吸毒排毒，全是假的，姥姥天天转。",
+      "en": "Unbelievable, too much to process. Those articles in the health group claim massage cures disabilities and doing drugs detoxes you—all fake—and Grandma forwards them daily.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "先别管养生了。我猜这事儿要想得以平息，只能等姥姥自己开口。她连字都刚学会认，肯定憋不住的。",
+      "en": "Forget the health stuff for now. My guess is this only dies down once Grandma speaks up herself. She just learned to read—there's no way she can hold it in.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，你们年轻人不懂。我跟你们讲，拆迁的事，我十年前就知道了。",
+      "en": "Jiajia, you young people wouldn't get it. Let me tell you—I've known about the demolition for ten years.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……十年前？",
+      "en": "...Ten years ago?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "姑，那您这十年一直装不知道？您这心眼儿、这城府，可真够深的啊。",
+      "en": "Auntie, so you've been pretending not to know for ten years? That's some serious scheming on your part.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "新小区马路多宽阔，谁家不想要？可你们就不好奇，我到底是怎么知道的？",
+      "en": "Those new blocks have such wide roads—who wouldn't want that? But aren't you curious how on earth I knew?",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你倒是说呀！三姨？喂？挂了？！她每次都在最关键的时候挂电话！",
+      "en": "Then tell us! Auntie? Hello? She hung up?! She always hangs up at the most crucial moment!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "行，那你来猜猜：三姨知道十年了还不说，她在等什么？",
+      "en": "Alright, your turn to guess: Auntie has known for ten years without saying a word—what's she waiting for?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:hu-nong-shir",
+      "term": "糊弄事儿",
+      "pinyin": "hù nong shìr",
+      "meaningEn": "to go through the motions; to fob someone off with sloppy work",
+      "register": "spoken",
+      "example": "这份报告明显是糊弄事儿，数据都没核对。",
+      "exampleEn": "This report was clearly just going through the motions—the data wasn't even checked.",
+      "meaningZh": "敷衍了事，不认真对待",
+      "usageNote": "Very common spoken phrase, mildly critical. Used when calling out lazy or insincere effort. Not rude between people who know each other.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-xu",
+      "term": "心虚",
+      "pinyin": "xīn xū",
+      "meaningEn": "to have a guilty conscience; to feel unsure because of a guilty secret",
+      "register": "spoken",
+      "example": "他一被问工资就低头，明显心虚了。",
+      "exampleEn": "He lowered his head as soon as salary came up—clearly feeling guilty.",
+      "meaningZh": "因为做了亏心事或撒谎而心里不踏实",
+      "usageNote": "Very common in daily speech. Often paired with 越…越心虚. Light, teasing tone is fine among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:yuan-huang",
+      "term": "圆谎",
+      "pinyin": "yuán huǎng",
+      "meaningEn": "to patch up a lie; to make a story consistent",
+      "register": "spoken",
+      "example": "第一个谎撒出去，之后要花十个谎来圆。",
+      "exampleEn": "Once you tell the first lie, it takes ten more to patch it up.",
+      "meaningZh": "为了掩盖一个谎而继续编话，把漏洞补上",
+      "usageNote": "Used when a lie starts to unravel and the liar has to invent more details. Often implies it won't work.",
+      "level": 6
+    },
+    {
+      "id": "expr:lou-xian",
+      "term": "露馅",
+      "pinyin": "lòu xiàn",
+      "meaningEn": "to give oneself away; for the truth to leak out",
+      "register": "spoken",
+      "example": "他说是第一次来这家店，结果服务员喊出了他的名字，当场露馅。",
+      "exampleEn": "He claimed it was his first time at the restaurant, then the waiter called him by name—instantly busted.",
+      "meaningZh": "隐藏的事暴露了，谎言被戳穿",
+      "usageNote": "Very common. Often used with 彻底 or 说漏嘴导致露馅. Neutral, often slightly humorous.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-feng-zhuo-ying",
+      "term": "捕风捉影",
+      "pinyin": "bǔ fēng zhuō yǐng",
+      "meaningEn": "to chase after rumors or shadows; to make accusations on flimsy grounds",
+      "register": "neutral",
+      "example": "没证据就说是他干的，你这是捕风捉影。",
+      "exampleEn": "You're accusing him with no evidence—that's just chasing shadows.",
+      "meaningZh": "说话没有根据，凭猜测乱下结论",
+      "usageNote": "A set idiom, mildly critical. Used to dismiss someone's claim as baseless. Suitable in conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:tan-pai",
+      "term": "摊牌",
+      "pinyin": "tān pái",
+      "meaningEn": "to lay one's cards on the table; to reveal one's real position",
+      "register": "spoken",
+      "example": "再拖下去没意义了，周末我跟他们摊牌。",
+      "exampleEn": "Dragging it on is pointless—I'll lay my cards on the table this weekend.",
+      "meaningZh": "把真实想法或情况公开说出来",
+      "usageNote": "Common in both work and personal contexts. Can be serious or playful depending on tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:tou-feng",
+      "term": "透风",
+      "pinyin": "tòu fēng",
+      "meaningEn": "for news to leak out; to spill a secret",
+      "register": "spoken",
+      "example": "这计划还没定，你可别出去透风。",
+      "exampleEn": "This plan isn't finalized yet—don't go leaking it.",
+      "meaningZh": "消息泄露出去，嘴不严",
+      "usageNote": "Usually about secrets slipping out, often in 嘴快透风 or 走漏风声 style contexts. Mildly critical.",
+      "level": 6
+    },
+    {
+      "id": "expr:tian-you-jia-cu",
+      "term": "添油加醋",
+      "pinyin": "tiān yóu jiā cù",
+      "meaningEn": "to embellish and exaggerate when retelling a story",
+      "register": "spoken",
+      "example": "这事经过他一转述，添油加醋，完全变味了。",
+      "exampleEn": "After he retold it with his own embellishments, the story was completely twisted.",
+      "meaningZh": "转述事情时夸大、增加细节",
+      "usageNote": "Common, mildly critical. Used about gossip and retold stories. Fine in casual talk.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bie-bu-zhu",
+    "expr:you-bi-zi-you-yan"
+  ],
+  "mission": {
+    "question": "三姨十年前就知道拆迁的事却一直装不知道——你觉得她是憋不住的性格吗？她到底在憋什么？",
+    "questionEn": "Aunt 3 has known about the demolition compensation for ten years but pretended she didn't — do you think she's really the type who can hold it in? What do you think she's waiting for?",
+    "mustUse": [
+      "expr:tan-pai",
+      "expr:xin-xu"
+    ],
+    "starter": "我觉得三姨早该摊牌了，因为她……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:51:42.087Z",
+  "focus": {
+    "words": [
+      "得以",
+      "自杀",
+      "识字",
+      "宽阔",
+      "照耀",
+      "吸毒",
+      "储存",
+      "残疾"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9396709323583181,
+    "challengeShare": 0.10948905109489052,
+    "coverageByLevel": {
+      "1": 0.6087751371115173,
+      "2": 0.7257769652650823,
+      "3": 0.7970749542961609,
+      "4": 0.8537477148080439,
+      "5": 0.9049360146252285,
+      "6": 0.9396709323583181,
+      "7": 0.9762340036563071
+    },
+    "aboveLevel": [
+      "不知",
+      "哦",
+      "养生",
+      "大地",
+      "哎",
+      "点心",
+      "正经",
+      "恨不得",
+      "平息",
+      "开口",
+      "心眼儿",
+      "小区"
+    ],
+    "gradedAt": "2026-12-13T01:51:42.098Z"
+  }
+}

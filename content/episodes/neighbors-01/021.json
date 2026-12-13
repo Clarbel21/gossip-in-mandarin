@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-021",
+  "seriesId": "neighbors-01",
+  "episode": 21,
+  "level": 6,
+  "title": "两万块",
+  "teaser": "刘阿姨发起众筹帮老陈交场地费，连神秘的502都转账了，可老陈为什么死活不肯收？",
+  "teaserEn": "Liu Ayi starts a crowdfunding drive for Lao Chen's 20,000 yuan fee — even the mysterious 502 donates. So why won't Lao Chen take a cent?",
+  "previously": "物业下了通知：老陈的驿站想留下，得交一年两万块场地费。全楼都炸了。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔陈叔！群里炸了，您快看，孙大爷转了两百！",
+      "en": "Uncle Chen! The group chat blew up — look, Grandpa Sun donated two hundred!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……孙大爷？你猜怎么着，他俩上个月还吵得不可开交呢。",
+      "en": "Hmm... Grandpa Sun? Guess what, those two were at each other's throats just last month.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我说呢，刘阿姨那句回复怎么带了三个感叹号。",
+      "en": "That explains it — no wonder Liu Ayi's reply had three exclamation marks.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈！小唐啊！一上午三百多人跟着捐，钱齐了！众人拾柴火焰高嘛。",
+      "en": "Lao Chen! Little Tang! Over three hundred people chipped in this morning — the money's all there! Many hands make the fire burn bright.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhong-ren-shi-chai-huo-yan-gao"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "转账记录跟一片海洋似的。502还转了一千，备注就俩字——加油。",
+      "en": "The donation list is like an ocean. That mysterious 502 even sent a thousand, with just two words in the note: 'hang in there.'",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎哟……刘姐，这、这房租的事好商量，你先把钱退了吧。",
+      "en": "Oh my... Liu-jie, this rent thing can be worked out — just refund the money, please.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "打什么哈哈！两万块的事，商量商量就商量出来了？你别糊弄我。",
+      "en": "Stop stalling! Twenty thousand yuan doesn't just appear by 'working things out.' Don't fob me off.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "我扫个件儿啊……手今天疼得厉害，扫了三遍才成，再加上天冷，手都不听使唤。",
+      "en": "Let me just scan this package... my hand's really aching today, took three tries. Plus with this cold weather, my hand just won't obey.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，大家一片心意你不收，过意不去的是我们！这像话吗？",
+      "en": "Let me be reasonable here — everyone gave from the heart, and if you refuse, it's US who feel bad. Is that right?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:guo-yi-bu-qu",
+        "expr:yi-pian-xin-yi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "两千份爱心汇成一片海洋，老板拒收……这剧情也太离谱了。",
+      "en": "Two thousand donations pooled into an ocean, and the owner refuses... this plot is just absurd.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈，是不是赵经理又说什么了？你跟我说，我明儿就去找孙大爷——",
+      "en": "Lao Chen, did Manager Zhao say something again? Tell me, and I'll go find Grandpa Sun first thing tomorrow—",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "没人说什么。我就是想啊，干这行十几年，也该见好就收了。",
+      "en": "Nobody said anything. I just figured — after a dozen years in this business, it's time to quit while I'm ahead.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "见好就收？你收的是哪门子好啊？跟我说实话，今天必须摊牌。",
+      "en": "Quit while ahead? What good exactly are you quitting on? Be straight with me — time to lay your cards on the table today.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tan-pai",
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎呀，还有件儿没入库呢……",
+      "en": "Oh dear, I've still got packages to log in...",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，不是吧……您老家是不是有什么事？是不是要坐好几个小时的车回去？",
+      "en": "Uncle Chen, no way... is something going on back home? Do you have to ride several hours back?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "哪有的事。哎，这包裹谁的？周先生402的，得亏它到了，我忙着呢。",
+      "en": "Nothing of the sort. Hey, whose package is this? Mr. Zhou's, 402 — thank goodness it arrived, I'm busy here.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dei-kui"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，我就不该问。",
+      "en": "...Fine. I shouldn't have asked.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "liuayi",
+      "text": "行，你想捂着就捂着，钱我放群里，你什么时候想收什么时候收。",
+      "en": "Fine, keep it bottled up if you want. The money stays in the group — take it whenever you're ready.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "……钱我肯定不收。本来我就打算把驿站关了，回老家。",
+      "en": "...I'm definitely not taking the money. I was already planning to close the station and go back home.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，我……我回来取件的，您这话我可全听见了。",
+      "en": "Uncle Chen, I... I just came back to pick up a package. I heard every word of that.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……你听见了？那我摊牌也不算晚——坐下来，我给你讲讲，这就跟快递一样，有的件儿必须送回原地。",
+      "en": "Hmm... you heard that? Then it's not too late to lay it all out — sit down, let me explain. It's just like packages: some have to go back to where they came from.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那我问最后一个：您关了驿站，我们全楼的快递可怎么办啊？",
+      "en": "Then one last question: if you close the station, what happens to the whole building's packages?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhong-ren-shi-chai-huo-yan-gao",
+      "term": "众人拾柴火焰高",
+      "pinyin": "zhòngrén shí chái huǒyàn gāo",
+      "meaningEn": "When everyone gathers firewood, the flames rise high — many hands make light work",
+      "register": "spoken",
+      "example": "捐书活动三天就收了两百本，真是众人拾柴火焰高。",
+      "exampleEn": "The book donation drive collected two hundred books in three days — many hands really do make light work.",
+      "meaningZh": "人多力量大，大家一起出力事情就容易办成",
+      "usageNote": "Used to encourage group effort, often when fundraising or organizing. Warm, positive tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:guo-yi-bu-qu",
+      "term": "过意不去",
+      "pinyin": "guòyì bù qù",
+      "meaningEn": "to feel bad or sorry (about something)",
+      "register": "spoken",
+      "example": "让你等我半小时，真有点过意不去。",
+      "exampleEn": "Making you wait half an hour — I really feel bad about that.",
+      "meaningZh": "心里感到抱歉、不安",
+      "usageNote": "Very common polite expression. Mild, everyday guilt or embarrassment.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-pian-xin-yi",
+      "term": "一片心意",
+      "pinyin": "yīpiàn xīnyì",
+      "meaningEn": "a token of one's sincere feelings",
+      "register": "spoken",
+      "example": "东西不值钱，就是一片心意，你收下吧。",
+      "exampleEn": "It's nothing valuable, just a small token of my feelings — please accept it.",
+      "meaningZh": "表达真诚情意的一份东西",
+      "usageNote": "Said when giving gifts or money to show it's the thought that counts, not the amount.",
+      "level": 5
+    },
+    {
+      "id": "expr:tan-pai",
+      "term": "摊牌",
+      "pinyin": "tān pái",
+      "meaningEn": "to lay one's cards on the table; to reveal one's real position",
+      "register": "spoken",
+      "example": "谈了三次都没结果，他决定跟老板摊牌。",
+      "exampleEn": "After three talks with no result, he decided to lay his cards on the table with his boss.",
+      "meaningZh": "把真实的想法或底牌亮出来",
+      "usageNote": "Used when someone finally stops hiding their position in a negotiation or relationship. Neutral, slightly dramatic.",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while you're ahead; to stop when things are still good",
+      "register": "spoken",
+      "example": "股票涨了两成就卖了，见好就收嘛。",
+      "exampleEn": "He sold the stock once it rose twenty percent — quit while you're ahead.",
+      "meaningZh": "情况好的时候就及时停下来，不贪心",
+      "usageNote": "Often about gambling, investing, or careers — advising restraint. Neutral, advisory tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:dei-kui",
+      "term": "得亏",
+      "pinyin": "dèikuī",
+      "meaningEn": "fortunately; luckily (thanks to)",
+      "register": "spoken",
+      "example": "得亏带了伞，不然淋成落汤鸡了。",
+      "exampleEn": "Good thing I brought an umbrella, or I'd be soaked.",
+      "meaningZh": "幸亏、多亏",
+      "usageNote": "Very colloquial northern-flavored but standard. Often followed by a clause explaining what saved the situation.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:li-pu"
+  ],
+  "mission": {
+    "question": "全楼给老陈众筹了两万，他死活不收，还说要把驿站关了回老家。你觉得他是嫌大家可怜他，还是藏着别的事？换你住这楼，你捐不捐？",
+    "questionEn": "The whole building crowdfunded 20,000 yuan for Lao Chen, but he refuses to take it and says he's closing the shop and going back home. Is it pride, or is something else going on? Would you have donated?",
+    "mustUse": [
+      "expr:zhong-ren-shi-chai-huo-yan-gao",
+      "expr:tan-pai"
+    ],
+    "starter": "要我说，老陈不收钱肯定是因为……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:05:37.349Z",
+  "focus": {
+    "words": [
+      "海洋"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9166666666666666,
+    "challengeShare": 0.13404825737265416,
+    "coverageByLevel": {
+      "1": 0.6397849462365591,
+      "2": 0.7876344086021505,
+      "3": 0.8333333333333334,
+      "4": 0.8736559139784946,
+      "5": 0.8951612903225806,
+      "6": 0.9166666666666666,
+      "7": 0.9489247311827957
+    },
+    "aboveLevel": [
+      "感叹",
+      "注",
+      "哎",
+      "糊",
+      "使唤",
+      "剧情",
+      "哎呀",
+      "捂",
+      "不算",
+      "原地"
+    ],
+    "gradedAt": "2026-12-13T02:05:37.353Z"
+  }
+}

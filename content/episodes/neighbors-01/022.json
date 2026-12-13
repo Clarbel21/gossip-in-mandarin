@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-022",
+  "seriesId": "neighbors-01",
+  "episode": 22,
+  "level": 6,
+  "title": "老陈要走，谁来接？",
+  "teaser": "全楼都劝老陈留下，他终于摊牌了——原来是去外地当爷爷。可小唐脱口说了一句让所有人愣住的话。",
+  "teaserEn": "The whole building begs Lao Chen to stay. He finally reveals the truth—he's becoming a grandpa in Shenzhen. Then Xiaotang blurts out something nobody expects.",
+  "previously": "物业通知老陈：驿站想留下，一年得交两万块场地费。全楼都炸了，孙大爷还转了200块捐款，老陈终于要摊牌说出真相。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，刘阿姨已经在这儿说了半个小时了，我进门都没人搭理我。",
+      "en": "Mr. Chen, Aunt Liu's been talking at you for half an hour—nobody even noticed me walking in.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊你来得正好！捐款都三百多了，他还在那儿打哈哈，一句准话都不给，这像话吗？",
+      "en": "Xiaotang, perfect timing! Donations are over three hundred and he's still dodging—not one straight answer. Is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-ha-ha"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，您到底什么意思啊？群里的人都等着呢，有人一天给您打八个电话。",
+      "en": "Mr. Chen, what's the verdict? The whole group chat is waiting—some people have called you eight times a day.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……我这不是还没摊牌嘛，急什么。这就跟快递一样，签收之前，谁也不知道里头是什么。",
+      "en": "Well... I haven't laid my cards on the table yet, no rush. It's just like packages—nobody knows what's inside until it's signed for.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊！帮王奶奶收件、盯着电动车别乱停、孩子放学没人管都在这儿写作业，这么好的驿站你说关就关？",
+      "en": "Let me reason with you! You collect Grandma Wang's packages, keep the e-bikes from parking all over, kids do homework here after school. Such a good station and you'd just close it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "孩子嘛，就得有个地方奔跑撒欢儿……行了行了，别扫了，事到如今，我也不瞒你们了。",
+      "en": "Kids do need somewhere to run around... Alright, enough scanning. At this point, I won't hide it from you anymore.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "啊？出什么事了？不会是身体……",
+      "en": "Huh? What happened? Don't tell me it's your health...",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "儿子在深圳添了个孙女。媳妇一个人带孩子，抽不开身，让我过去帮忙。这一过去，我就长住深圳了。",
+      "en": "My son had a baby girl in Shenzhen. My daughter-in-law can't manage alone, so I'm going over to help—and once I'm there, I'm settling in Shenzhen for good.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:chou-bu-kai-shen"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎哟……那可真是……",
+      "en": "Oh my... well, that's really...",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "真有点舍不得。这驿站我守了六年，比我自己家还熟。",
+      "en": "I really can't bear to leave. Six years at this station—I know it better than my own home.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:she-bu-de"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "这不算坏消息啊！当爷爷是喜事！可你走了，两万块怎么办、快递怎么办？得想个两全其美的办法。你说是不是？",
+      "en": "That's not bad news! A grandchild is a joy! But if you leave, what about the fee, the packages? We need a win-win solution. Am I right?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-quan-qi-mei"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……我就不该问。群里已经开始传小道消息了，说您是被物业挤走的，物业费都替您吵起来了。",
+      "en": "...I shouldn't have asked. The group's already circulating rumors that the property office squeezed you out—people are fighting over it now.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiao-dao-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "还是那个理儿，有的件儿必须送回原地。孙女的头三年，错过了就错过了，补不回来。",
+      "en": "Same logic as the packages—some have to go back to their origin. A granddaughter's first three years, once missed, can't be made up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "上个月我还为场地费跟你翻脸，现在想想，真有点过意不去。",
+      "en": "Last month I even fell out with you over the fee. Thinking back now, I feel really bad about it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:guo-yi-bu-qu"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗨，得亏你帮我收过那么多捐款单子，我心里有数。你要真想帮，帮驿站想条活路。",
+      "en": "Oh come on. Thanks to you collecting all those donation slips, I know where people stand. If you really want to help, help find the station a way out.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dei-kui"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那驿站到底关不关？你给句准话！",
+      "en": "So is the station closing or not? Give us a straight answer!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "下个月就撤。钥匙留给你们，后面的事，你们看着办吧。",
+      "en": "I'm leaving next month. I'll leave the keys with you—what happens after, you figure it out.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧，说关就关……",
+      "en": "No way, just like that...",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……那个，驿站，我来接手。",
+      "en": "...Um. The station—I'll take it over.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你？！小唐啊，你画画的人，懂快递吗？",
+      "en": "You?! Xiaotang, you're an illustrator—do you even know anything about packages?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，我就知道不该多嘴。但话说出去了，也收不回来了。",
+      "en": "...Fine, I knew I shouldn't have opened my mouth. But it's out there now—can't take it back.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:she-bu-de",
+      "term": "舍不得",
+      "pinyin": "shě bu de",
+      "meaningEn": "to be reluctant to part with; can't bear to",
+      "register": "spoken",
+      "example": "这件旧毛衣都破洞了，我还是舍不得扔。",
+      "exampleEn": "This old sweater has holes in it, but I still can't bear to throw it away.",
+      "meaningZh": "不愿意失去、离开",
+      "usageNote": "Very common and warm; used for people, places, things. No negative tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:chou-bu-kai-shen",
+      "term": "抽不开身",
+      "pinyin": "chōu bu kāi shēn",
+      "meaningEn": "to be too busy to get away; unable to free oneself",
+      "register": "spoken",
+      "example": "这周项目上线，我实在抽不开身去参加婚礼。",
+      "exampleEn": "The project launches this week, so I really can't get away for the wedding.",
+      "meaningZh": "太忙，没法脱身",
+      "usageNote": "Neutral, common excuse for not attending something.",
+      "level": 5
+    },
+    {
+      "id": "expr:liang-quan-qi-mei",
+      "term": "两全其美",
+      "pinyin": "liǎng quán qí měi",
+      "meaningEn": "a solution satisfying both sides; win-win",
+      "register": "neutral",
+      "example": "想在郊区住又不想离公司太远，得找个两全其美的方案。",
+      "exampleEn": "Wanting to live in the suburbs but not far from work means finding a win-win plan.",
+      "meaningZh": "办法让两边都满意",
+      "usageNote": "Usually about finding a solution: 想个两全其美的办法.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-dao-xiao-xi",
+      "term": "小道消息",
+      "pinyin": "xiǎo dào xiāo xi",
+      "meaningEn": "hearsay; gossip from unofficial channels",
+      "register": "spoken",
+      "example": "我听说要放假，不过只是小道消息，等通知吧。",
+      "exampleEn": "I heard we get the day off, but that's just hearsay—wait for the official notice.",
+      "meaningZh": "非官方渠道传的消息",
+      "usageNote": "Mild; implies the info may not be reliable.",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-dao-ru-jin",
+      "term": "事到如今",
+      "pinyin": "shì dào rú jīn",
+      "meaningEn": "now that things have come to this point",
+      "register": "spoken",
+      "example": "事到如今，再后悔也没用了，只能往前看。",
+      "exampleEn": "Now that things have come to this, regretting is useless—we can only move forward.",
+      "meaningZh": "事情已经发展到这个地步",
+      "usageNote": "Signals honesty or resignation about an unavoidable situation.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ha-ha",
+      "term": "打哈哈",
+      "pinyin": "dǎ hā ha",
+      "meaningEn": "to dodge with jokes or vague talk; to laugh things off",
+      "register": "slang",
+      "example": "问他什么时候还钱，他就光打哈哈，一句实话没有。",
+      "exampleEn": "Ask him when he'll pay you back and he just jokes around—no straight answer at all.",
+      "meaningZh": "用玩笑或含糊的话应付、回避正题",
+      "usageNote": "Slightly critical; implies someone is avoiding giving a real answer.",
+      "level": 6
+    },
+    {
+      "id": "expr:kan-zhe-ban",
+      "term": "看着办",
+      "pinyin": "kàn zhe bàn",
+      "meaningEn": "to handle it as one sees fit; figure it out yourself",
+      "register": "spoken",
+      "example": "预算就这些了，剩下的你看着办。",
+      "exampleEn": "This is all the budget we have—handle the rest as you see fit.",
+      "meaningZh": "自己看着情况处理",
+      "usageNote": "Hands off responsibility to the listener; can be trust or indifference depending on tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tan-pai",
+    "expr:dei-kui",
+    "expr:guo-yi-bu-qu"
+  ],
+  "mission": {
+    "question": "我刚才一时冲动说要接手驿站，你说我是不是疯了？要不你来替我劝劝：到底是让我试试，还是赶紧找个台阶下？",
+    "questionEn": "I just blurted out that I'll take over the delivery station. Am I crazy? Should I actually try, or find a way out fast?",
+    "mustUse": [
+      "expr:she-bu-de",
+      "expr:liang-quan-qi-mei"
+    ],
+    "starter": "小唐啊，我倒觉得……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:06:22.911Z",
+  "focus": {
+    "words": [
+      "奔跑"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9253731343283582,
+    "challengeShare": 0.11910669975186104,
+    "coverageByLevel": {
+      "1": 0.6442786069651741,
+      "2": 0.7885572139303483,
+      "3": 0.8432835820895522,
+      "4": 0.8805970149253731,
+      "5": 0.8955223880597015,
+      "6": 0.9253731343283582,
+      "7": 0.9577114427860697
+    },
+    "aboveLevel": [
+      "不知",
+      "盯",
+      "业",
+      "撒",
+      "瞒",
+      "媳妇",
+      "哎",
+      "不算",
+      "喜事",
+      "原地",
+      "撤",
+      "钥匙",
+      "接手"
+    ],
+    "gradedAt": "2026-12-13T02:06:22.921Z"
+  }
+}

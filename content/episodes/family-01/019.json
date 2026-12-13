@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-019",
+  "seriesId": "family-01",
+  "episode": 19,
+  "level": 6,
+  "title": "房产证上不是姥爷？",
+  "teaser": "老房子的房产证找到了，可上面的名字，全家没人认识。",
+  "teaserEn": "The old property deed turns up — but the name on it is someone nobody in the family has ever heard of.",
+  "previously": "上次姥姥瞒着三姨拉了个小群，二舅又在群里发老房子照片说要回家看看，全家怀疑他是冲拆迁款来的。佳佳还发现他找的那本房产证十年前就注销了，事情肯定没那么简单。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，起床没？二舅果然把房产证翻出来了，我昨晚十一点才看到群消息。",
+      "en": "Haohao, are you up? Second Uncle did dig out the property deed, just like I predicted — I only saw the group message at eleven last night.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "害，我八点就醒了，考公人哪有懒觉。他是不是发群里炫耀了？",
+      "en": "Ugh, I was up at eight — no sleeping in for a civil-exam grind. Did he post it in the group to show off?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "才不是呢，果不其然，他惦记的根本不是房子，是想拿产权说话，分拆迁款。",
+      "en": "Not at all — just as I thought, what he's after isn't the house itself, he wants to use the ownership to claim a share of the demolition payout.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:guo-bu-qi-ran"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我就说嘛，回家看看是假，看钱是真的。然后呢？",
+      "en": "I told you so — the 'visiting home' part is fake, the money part is real. Then what?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "公示附件里有产权证的照片，你注意到没有，产权人那栏写的根本不是姥爷。",
+      "en": "There's a photo of the deed in the public notice's attachments — did you notice? The owner's name isn't Grandpa at all.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "不是姥爷？那写的谁？",
+      "en": "Not Grandpa? Then who's it say?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "周秀兰。全家没人听过这名字，你说离谱不离谱？",
+      "en": "Zhou Xiulan. Nobody in the family has ever heard that name. How absurd is that?",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "周秀兰？我真是一头雾水，亲戚里没这人啊。等等，我小声点，我妈在隔壁。",
+      "en": "Zhou Xiulan? I'm completely lost — no relative by that name. Wait, let me lower my voice, my mom's next door.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yi-tou-wu-shui"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我直接打给你，咱问问三姨，她消息最灵通。",
+      "en": "Let me just call you — we should ask Aunt San, she's the best-informed.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，王浩，我跟你们讲，你们说的这名字，我做会计三十年，头一回听见。",
+      "en": "Jiajia, Haohao, let me tell you — this name you're asking about, thirty years of accounting, and I've never once heard it.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，那姥爷的老房子怎么会在别人名下？",
+      "en": "Mom, then how is Grandpa's old house in someone else's name?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我不是爱管闲事的人啊，但这事必须弄清来龙去脉，不能稀里糊涂。",
+      "en": "I'm not one to meddle, but we have to get to the bottom of this — we can't just leave it muddled.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lai-long-qu-mai"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这事说来话长，姥爷和二舅指定有一个人知道内情，能瞒到今天也不容易。",
+      "en": "This is a long story — either Grandpa or Second Uncle definitely knows what's going on. Keeping it hidden this long wasn't easy.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-lai-hua-chang"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，都五十年了，谁还较真这个啊，房子爱写谁写谁呗。",
+      "en": "Aunt San, it's been fifty years — who still cares about this stuff? Let the deed say whatever.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳你不懂，这不是较真，家里的事要是捅出去，亲戚们还不得天天嚼舌根？",
+      "en": "Jiajia, you don't get it. This isn't nitpicking — if word gets out, the relatives will gossip behind our backs nonstop.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhen",
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，说正事呢你们俩先吵上了。哦对了，我早上偷听到妈打电话来着。",
+      "en": "Unbelievable, we're on the topic and you two start bickering. Oh right — I overheard Mom on the phone this morning.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "二舅嘴上说等姥姥看着办，其实是怕直接问撕破脸，以后没法做人。",
+      "en": "Second Uncle says he'll leave it to Grandma to decide, but really he's scared that asking directly would tear the family apart.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:si-po-lian",
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "所以他宁可耗着。事到如今，也只能等姥姥先开口了。",
+      "en": "So he'd rather drag it out. At this point, all we can do is wait for Grandma to speak first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不过话说回来，要不咱直接问姥姥？反正瞒也瞒不住了。",
+      "en": "Then again, should we just ask Grandma directly? It's not like it can stay hidden anyway.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "你敢问你去，我可不敢，姥姥一发火全家鸡飞狗跳。",
+      "en": "You ask her if you dare — I won't. When Grandma gets angry the whole house goes into chaos.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行行行，我就随口一说，我才懒得管呢，等姥姥自己开口吧。",
+      "en": "Fine, fine, I was just asking casually — I couldn't care less. Let Grandma bring it up herself.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "等等，姥姥在小群发语音了，你先别说话，我听听。",
+      "en": "Wait, Grandma just sent a voice message in the small group — hold on, let me listen.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "她的声音怎么有点抖……她在说一个姨姥姥，说是五十年没见了。",
+      "en": "Why is her voice trembling... She's talking about a great-aunt — says she hasn't seen her in fifty years.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "姨姥姥？咱家还有姨姥姥？",
+      "en": "A great-aunt? We have a great-aunt?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，你说……她不会就是周秀兰吧？",
+      "en": "Haohao, could it be... is she actually Zhou Xiulan?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:guo-bu-qi-ran",
+      "term": "果不其然",
+      "pinyin": "guǒ bù qí rán",
+      "meaningEn": "just as expected; sure enough",
+      "register": "spoken",
+      "example": "天气预报说有雨，果不其然，下午就下起来了。",
+      "exampleEn": "The forecast said rain, and sure enough, it started coming down in the afternoon.",
+      "meaningZh": "果然像预料的那样，事情和猜想一致",
+      "usageNote": "用来表示自己的猜测被证实了，带一点\"我早就知道\"的语气，中性偏口语。",
+      "level": 6
+    },
+    {
+      "id": "expr:lai-long-qu-mai",
+      "term": "来龙去脉",
+      "pinyin": "lái lóng qù mài",
+      "meaningEn": "the whole story from beginning to end",
+      "register": "neutral",
+      "example": "开会之前，你得先把这件事的来龙去脉搞清楚。",
+      "exampleEn": "Before the meeting, you need to get the whole story straight first.",
+      "meaningZh": "一件事情从头到尾的经过和原因",
+      "usageNote": "常和\"弄清\"\"搞清楚\"搭配，表示想把事情完全弄明白，语气中性。",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-tou-wu-shui",
+      "term": "一头雾水",
+      "pinyin": "yì tóu wù shuǐ",
+      "meaningEn": "totally confused; completely in the dark",
+      "register": "spoken",
+      "example": "他讲了半天技术细节，我听得一头雾水。",
+      "exampleEn": "He talked about technical details forever and I was completely lost.",
+      "meaningZh": "完全不明白，非常困惑",
+      "usageNote": "形容听不懂或看不清状况时的迷茫状态，很口语，带点自嘲。",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-dao-ru-jin",
+      "term": "事到如今",
+      "pinyin": "shì dào rú jīn",
+      "meaningEn": "at this point; things being what they are now",
+      "register": "neutral",
+      "example": "事到如今，机票也退不了，只能改签了。",
+      "exampleEn": "At this point the ticket can't be refunded — we'll just have to rebook.",
+      "meaningZh": "事情已经发展到这个地步，言外之意是没有别的选择了",
+      "usageNote": "用于无奈或认命的语气，暗示局面已经定了，只能接受或想办法。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-lai-hua-chang",
+      "term": "说来话长",
+      "pinyin": "shuō lái huà cháng",
+      "meaningEn": "it's a long story",
+      "register": "spoken",
+      "example": "你问我们怎么认识的？说来话长，改天细讲。",
+      "exampleEn": "You're asking how we met? It's a long story — I'll tell you another time.",
+      "meaningZh": "事情原因复杂，一句话讲不完",
+      "usageNote": "常用来开头或搪塞，暗示后面有故事可讲，也可以故意卖关子。",
+      "level": 5
+    },
+    {
+      "id": "expr:li-pu",
+      "term": "离谱",
+      "pinyin": "lí pǔ",
+      "meaningEn": "absurd; outrageous; off the charts",
+      "register": "slang",
+      "example": "这家店一碗面卖八十八，也太离谱了吧。",
+      "exampleEn": "Eighty-eight yuan for a bowl of noodles at this place? That's ridiculous.",
+      "meaningZh": "形容事情太不符合常理，让人难以相信",
+      "usageNote": "年轻人常用，语气可轻可重，表示\"太夸张、太不像话\"，不算不礼貌。",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-zhen",
+      "term": "较真",
+      "pinyin": "jiào zhēn",
+      "meaningEn": "to take things too seriously; to nitpick; to insist on being right",
+      "register": "spoken",
+      "example": "他就是句玩笑话，你别较真。",
+      "exampleEn": "He was just joking — don't take it so seriously.",
+      "meaningZh": "对小事过分认真、非争个明白不可",
+      "usageNote": "常带贬义，劝别人别在小事情上计较时用，\"别较真\"很常见。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:si-po-lian",
+    "expr:kan-zhe-ban",
+    "expr:jiao-she-gen"
+  ],
+  "mission": {
+    "question": "房产证上写着五十年没见的妹妹的名字，你觉得姥姥当年是有苦衷，还是故意瞒着全家？要不要直接问清楚？",
+    "questionEn": "The deed names grandma's long-lost sister — do you think grandma had her reasons, or was she hiding it on purpose? Should the family just ask her directly?",
+    "mustUse": [
+      "expr:shi-dao-ru-jin",
+      "expr:lai-long-qu-mai"
+    ],
+    "starter": "我觉得姥姥……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:54:41.947Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8968058968058968,
+    "challengeShare": 0.13970588235294118,
+    "coverageByLevel": {
+      "1": 0.6707616707616708,
+      "2": 0.7714987714987716,
+      "3": 0.8353808353808354,
+      "4": 0.855036855036855,
+      "5": 0.8697788697788698,
+      "6": 0.8968058968058968,
+      "7": 0.972972972972973
+    },
+    "aboveLevel": [
+      "产",
+      "炫耀",
+      "惦记",
+      "公示",
+      "栏",
+      "姥爷",
+      "亲戚",
+      "灵通",
+      "稀",
+      "糊涂",
+      "情",
+      "瞒",
+      "捅",
+      "哦",
+      "宁可",
+      "耗",
+      "开口",
+      "要不",
+      "发火",
+      "懒得",
+      "抖"
+    ],
+    "gradedAt": "2026-12-13T01:54:41.957Z"
+  }
+}

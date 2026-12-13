@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-017",
+  "seriesId": "neighbors-01",
+  "episode": 17,
+  "level": 6,
+  "title": "盒子一开，旧账全翻",
+  "teaser": "铁盒子里竟是旧信和一枚戒指，全楼都在猜是谁埋的，孙大爷却突然紧张起来。",
+  "teaserEn": "The iron box turns out to hold old letters and a ring — the whole building is guessing who buried it, and Grandpa Sun suddenly gets nervous.",
+  "previously": "电梯施工挖出一个铁盒子，老陈说这盒子一开，楼里的旧账怕是要重新翻一遍，大家都等着看里面到底装了什么。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laochen",
+      "text": "嗯……人都在啊？行，那我开了啊。",
+      "en": "Hmm... everyone's here? Fine, I'll open it then.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔你慢点，别一剪刀下去剪坏了。",
+      "en": "Uncle Chen, careful — don't wreck it with the scissors.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎哟，信！一摞老信，纸都黄了，还有……一枚戒指？",
+      "en": "Oh my, letters! A stack of old letters, all yellowed, and... a ring?",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的，埋土里几十年还这么亮？这戒指看着不便宜啊。",
+      "en": "For real? Decades underground and it still shines? That ring looks pricey.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，来路不明的东西，必须交给派出所，谁也不能私吞，你说是不是？",
+      "en": "Let me tell you how it is: stuff with unknown origins must go to the police. Nobody pockets it. Agreed?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lai-lu-bu-ming"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，可交上去，登记、笔录、公告，没一个月下不来。",
+      "en": "...Fine. But once it's handed in — paperwork, statements, public notice — won't wrap up for a month.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎哎，孙大爷，您挤什么……您平时看热闹都不带站的，今天怎么急了？",
+      "en": "Hey hey, Grandpa Sun, why are you pushing in... You never even stop for gossip — why the rush today?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧，孙爷爷拦着不让动，说谁也不许交派出所。可平时大家不都听刘阿姨的吗？这下两边顶上了，谁也不让谁。",
+      "en": "No way — Grandpa Sun's blocking it, says nobody's allowed to hand it to the police. But doesn't everyone usually listen to Auntie Liu? Now the two sides are butting heads, neither budging.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "孙建国，这像话吗？东西又不是你家的，你拦着干什么？",
+      "en": "Sun Jianguo! Is that acceptable? It's not your stuff — why are you blocking it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊，就是这盒子里的信封，日期有点眼熟。",
+      "en": "I didn't say anything... it's just the envelope's date looks a bit familiar.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "然后呢？陈叔你别卖关子啊，我这好奇心快憋不住要爆了。",
+      "en": "And then? Don't keep us hanging, Uncle Chen — my curiosity's about to burst.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……那个年份，跟王奶奶老照片背面写的，是同一年。",
+      "en": "Hmm... that year is the same one written on the back of Grandma Wang's old photo.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧！群里都猜是四十年前的定情信物了，我不该问，但我真想知道答案。",
+      "en": "No way! The group chat's already guessing it's a forty-year-old love token. I shouldn't ask — but I really want to know.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "小唐，可别捕风捉影，人家情侣没坐实之前，咱们就是瞎猜。",
+      "en": "Xiao Tang, don't chase shadows — until it's confirmed, we're just speculating.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-feng-zhuo-ying"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "猜归猜，道理归道理。信封上要是真写着名字，就该物归原主，瞒着才不像话！",
+      "en": "Guessing aside, the principle stands: if the envelope has a real name, it should be returned to its owner. Hiding it is unacceptable!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wu-gui-yuan-zhu"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎哎，二位消消气。我看啊，先放我这驿站锁起来，稳妥点，别当街吵。",
+      "en": "Easy, easy, you two. Let's keep it locked at my shop — safer that way. Don't fight in the street.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wen-tuo"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈你别在这儿和稀泥，他就差把'这事我知道'写在脑门上了，我非要问个水落石出！",
+      "en": "Lao Chen, stop trying to smooth things over — he's practically got 'I know something' written on his forehead. I'm getting to the bottom of this!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，您这么较真，孙爷爷越拦越说明有事……哎您等等我。",
+      "en": "Auntie Liu, the harder you push, the more his stonewalling proves something's up... hey, wait for me.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "孙爷爷，那戒指是金的吧？您年轻时候见过？",
+      "en": "Grandpa Sun, that ring's gold, right? Did you see it back in the day?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他光打哈哈，一句实话没有。明摆着有事，还想得美能瞒住全楼？",
+      "en": "He just dodged, not one honest word. Something's obviously up — dream on if he thinks he can hide it from the whole building.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ming-bai-zhe",
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "小唐，压低声，别掉链子，这事越急越问不出来。",
+      "en": "Xiao Tang, lower your voice, don't drop the ball — the more we rush, the less we'll get out of him.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:diao-lian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，人散得差不多了，我回去画画了。",
+      "en": "...Fine. Everyone's pretty much gone — I'm heading back to draw.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "都走了？孙大爷，您还有什么话，就剩咱俩了。",
+      "en": "Everyone gone? Grandpa Sun, if there's something to say, it's just the two of us now.",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……他压着嗓子跟我说，这盒子，是他四十年前亲手埋的。",
+      "en": "Hmm... he dropped his voice and told me — this box, he buried it with his own hands forty years ago.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我在门口听见一半，脚都钉住了——陈叔，这瓜你必须分我一半。",
+      "en": "I was at the door, heard half of it, and my feet froze right there — Uncle Chen, you've got to share half of this gossip with me.",
+      "tone": "excited",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:lai-lu-bu-ming",
+      "term": "来路不明",
+      "pinyin": "lái lù bù míng",
+      "meaningEn": "of unknown origin; of questionable provenance",
+      "register": "spoken",
+      "example": "他账上突然多了一笔来路不明的钱，家里人都不敢问。",
+      "exampleEn": "A sum of money with unknown origin suddenly appeared in his account; even his family didn't dare ask.",
+      "meaningZh": "来历不清楚，不知道从哪儿来的",
+      "usageNote": "Used for objects, money or people whose origin is unclear; often implies suspicion. Neutral to slightly wary tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:wu-gui-yuan-zhu",
+      "term": "物归原主",
+      "pinyin": "wù guī yuán zhǔ",
+      "meaningEn": "to return something to its rightful owner",
+      "register": "neutral",
+      "example": "捡到钱包先别花里面的钱，赶紧物归原主才是正事。",
+      "exampleEn": "If you pick up a wallet, don't touch the cash — return it to its owner right away.",
+      "meaningZh": "东西回到原来的主人手里",
+      "usageNote": "A set phrase for returning lost items to their owner; positive, fair-minded tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:wen-tuo",
+      "term": "稳妥",
+      "pinyin": "wěn tuǒ",
+      "meaningEn": "safe and reliable; the prudent option",
+      "register": "spoken",
+      "example": "搬家这种事还是找正规公司稳妥，便宜的不一定靠谱。",
+      "exampleEn": "For moving house, a proper company is the safer bet — cheap ones aren't always reliable.",
+      "meaningZh": "稳当妥当，不容易出问题",
+      "usageNote": "Common for plans and decisions; choosing 稳妥 means playing it safe.",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-bu-zhu",
+      "term": "憋不住",
+      "pinyin": "biē bu zhù",
+      "meaningEn": "unable to hold it in; can't keep a secret or suppress a feeling",
+      "register": "spoken",
+      "example": "那个惊喜我憋不住，提前三天就告诉她了。",
+      "exampleEn": "I couldn't keep the surprise in and told her three days early.",
+      "meaningZh": "忍不住，藏不住了",
+      "usageNote": "Very colloquial; used for secrets, laughter, or words that finally come out.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-feng-zhuo-ying",
+      "term": "捕风捉影",
+      "pinyin": "bǔ fēng zhuō yǐng",
+      "meaningEn": "to chase the wind and clutch at shadows; to speculate on flimsy grounds",
+      "register": "neutral",
+      "example": "仅凭人家一次加班就说他要跳槽，纯属捕风捉影。",
+      "exampleEn": "Claiming he's job-hopping just because he worked late once is pure speculation.",
+      "meaningZh": "说话没有根据，凭一点影子就乱猜",
+      "usageNote": "A chengyu used to criticize gossip or accusations with no real evidence; mildly disapproving.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-zhen",
+      "term": "较真",
+      "pinyin": "jiào zhēn",
+      "meaningEn": "to take things too seriously; to insist on getting to the bottom of something",
+      "register": "spoken",
+      "example": "食堂多收五毛钱他都要理论，真够较真的。",
+      "exampleEn": "He argues even over fifty cents overcharged at the canteen — talk about nitpicking.",
+      "meaningZh": "认真到不肯让步，非要弄清楚不可",
+      "usageNote": "Often slightly negative — telling someone not to 较真 means let it go; but can be neutral for being rigorous.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ming-bai-zhe",
+    "expr:xiang-de-mei",
+    "expr:diao-lian-zi"
+  ],
+  "mission": {
+    "question": "孙大爷埋的盒子他自己最清楚，你觉得他该主动跟王奶奶摊牌，还是继续瞒着？来，站个队。",
+    "questionEn": "Grandpa Sun knows exactly why he buried the box — do you think he should come clean to Grandma Wang, or keep hiding it? Pick a side.",
+    "mustUse": [
+      "expr:bie-bu-zhu"
+    ],
+    "starter": "我觉得他应该……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:00:45.217Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8922018348623854,
+    "challengeShare": 0.13958810068649885,
+    "coverageByLevel": {
+      "1": 0.5848623853211009,
+      "2": 0.7408256880733946,
+      "3": 0.786697247706422,
+      "4": 0.823394495412844,
+      "5": 0.8692660550458715,
+      "6": 0.8922018348623854,
+      "7": 0.9610091743119266
+    },
+    "aboveLevel": [
+      "哎",
+      "枚",
+      "戒指",
+      "看热闹",
+      "拦",
+      "好奇心",
+      "背面",
+      "情",
+      "情侣",
+      "瞎",
+      "瞒",
+      "不像话",
+      "消",
+      "稀",
+      "水落石出",
+      "实话",
+      "嗓子",
+      "亲手",
+      "钉"
+    ],
+    "gradedAt": "2026-12-13T02:00:45.227Z"
+  }
+}

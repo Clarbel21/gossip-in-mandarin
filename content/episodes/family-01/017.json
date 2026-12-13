@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-017",
+  "seriesId": "family-01",
+  "episode": 17,
+  "level": 6,
+  "title": "三姨早就知道",
+  "teaser": "三姨摊牌：拆迁的事她知道十年了，一直不说，就为防着一个人。",
+  "teaserEn": "Auntie drops the bomb: she's known about the demolition plans for ten years—and kept quiet to guard against one person.",
+  "previously": "姥姥瞒着三姨拉了个小群，大家怀疑跟拆迁和二舅有关。三姨半夜打来电话质问：为什么没拉我？说到一半突然挂断。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，昨天妈那电话挂得也太蹊跷了吧，说到一半没声了，吓我一跳。",
+      "en": "Haohao, Mom hanging up mid-sentence last night was so weird—she just went silent and scared me.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "害，我妈在隔壁，我小声点。我猜她心里憋着事，憋得越狠挂得越快。",
+      "en": "Ugh—Mom's in the next room, so I'll keep it down. My guess is something's eating at her, and the worse it is, the faster she hangs up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你说怪不怪，姥姥拉群瞒着她，她挂电话又瞒着我们，一个比一个能藏。",
+      "en": "Isn't that something? Grandma hid the group chat from her, and she hung up hiding things from us—each one better at concealing than the last.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，这家人一个个的。等等，她视频打过来了，接不接？",
+      "en": "Unbelievable, this whole family. Wait—she's video calling in. Do we pick up?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "接，她主动打来肯定要摊牌，不接她能念叨我一年。",
+      "en": "Pick up. If she's calling herself, she's ready to lay her cards on the table—if I don't answer she'll nag me for a year.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，王浩，你们都在？好，那我跟你们讲，昨晚是我不对，今天我把话说清楚。",
+      "en": "Jiajia, Wang Hao, you're both there? Good. Let me tell you—last night was on me, and today I'm making everything clear.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "拆迁这个事，我十年前就知道了，区里的规划我一页一页看过，这些年一直一点没变。",
+      "en": "About the demolition—I found out ten years ago. I read every page of the district plan, and it hasn't changed at all in all these years.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "十年？你连姥姥都瞒着？",
+      "en": "Ten years? You even kept it from Grandma?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "谁瞒着她，我跟你姥姥早就统一口径了，对外就一个说法，谁知道老太太自己又拉群。",
+      "en": "I didn't hide it from her! Your grandma and I agreed on one story long ago—we were aligned on what to tell people. Who knew the old lady would go start her own group chat.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tong-yi-kou-jing"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有，那小群里一个二舅家的人都没有，摆明了就是防着我们露馅，姥姥也是这个思路吧？",
+      "en": "Did you notice? Nobody from Second Uncle's family is in that group—it was clearly set up so we wouldn't give ourselves away. Grandma was thinking the same way, right?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-zhe",
+        "expr:bai-ming-le",
+        "expr:lou-xian"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "对喽。你二舅前几年回来过一趟，到处打听老房子，从那以后我就格外防着他。",
+      "en": "Exactly. Your Second Uncle came back a few years ago asking all about the old house. Ever since then I've been extra careful around him.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fang-zhe"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "消息一旦透风，他一回来就惦记拆迁款，全家鸡犬不宁。所以不能打草惊蛇，只能瞒。",
+      "en": "The moment word got out, he'd come back sniffing around for the payout and the whole family would be in chaos. So we couldn't startle the snake—we had to keep it quiet.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:da-cao-jing-she",
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的……妈，你这卧底十年，比谍战片还刺激啊。",
+      "en": "No way... Mom, ten years undercover? That's more intense than a spy movie.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "刺激什么呀，这十年我心里不是滋味，谁都瞒着，连你姥姥有时候问我，我都得编。",
+      "en": "Intense my foot. These ten years felt awful—I was hiding it from everyone, and whenever your grandma asked, I had to make things up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "所以昨晚你才发那么大火，你其实是委屈，不是真怪我们没拉你。",
+      "en": "So that's why you blew up last night—you were actually hurt, not really blaming us for leaving you out.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "可不是嘛。不过话又说回来，文件眼看要落地了，藏也藏不住，与其等消息传开，不如把话挑明。",
+      "en": "Exactly. But then again, the documents are about to be finalized—can't hide it much longer. Better to lay everything out than wait for the news to spread.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tiao-ming",
+        "expr:hua-you-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "趁着这个周末大家都在，当面把话说开，省得你二舅回来一闹，全家撕破脸。",
+      "en": "Everyone's around this weekend, so we'll talk it through face to face—before your Second Uncle comes back and blows things up.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他这次回来，摆明了是冲房子来的，上个月还问我妈老房子多少平呢。",
+      "en": "And this time he's coming back clearly for the house—he even asked my mom last month how big the old place is.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "那姥姥什么态度？她可是说了算的人。",
+      "en": "So what's Grandma's take? She's the one who calls the shots.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你姥姥心里有数，她跟我说，到时候看着办，谁也别想占谁便宜。",
+      "en": "Your grandma knows exactly what she's doing. She told me we'll deal with it when the time comes—nobody's taking advantage of anybody.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行，那这周末就趁二舅回来之前开个会，咱们头一回全站一条线上。",
+      "en": "Alright, let's have a meeting this weekend before Second Uncle comes back—for the first time we're all on the same side.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "等一下……他在大群里发消息了！一张老房子的照片，就配了四个字：回家看看。",
+      "en": "Hold on... he just posted in the big group chat! A photo of the old house, with four words: Coming home for a look.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……他这是提前宣战啊。妈，周末的会，恐怕得提前了。",
+      "en": "...That's basically declaring war early. Mom, I'm afraid that weekend meeting just got moved up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "sanyi",
+      "text": "……王浩，你先别回他。让我想想，这一步棋，他到底是怎么知道风声的。",
+      "en": "...Wang Hao, don't reply to him. Let me think—how on earth did he catch wind of this?",
+      "tone": "twist",
+      "pauseAfterMs": 1200
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tong-yi-kou-jing",
+      "term": "统一口径",
+      "pinyin": "tǒng yī kǒu jìng",
+      "meaningEn": "to get one's story straight; to agree on a unified version of events",
+      "register": "spoken",
+      "example": "面试前我们统一口径，都说他上一份工作是主动辞职的。",
+      "exampleEn": "Before the interview we got our story straight—we all said he'd quit his last job voluntarily.",
+      "meaningZh": "商量好对外说一致的话",
+      "usageNote": "Often used for family, companies or officials coordinating what they tell outsiders. Slightly sly or humorous tone; not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-cao-jing-she",
+      "term": "打草惊蛇",
+      "pinyin": "dǎ cǎo jīng shé",
+      "meaningEn": "to tip someone off by acting carelessly; to startle the snake in the grass",
+      "register": "neutral",
+      "example": "先别问财务那边，免得打草惊蛇，让他把账先做了手脚。",
+      "exampleEn": "Don't ask the finance side yet, or you'll tip him off and he'll fudge the books first.",
+      "meaningZh": "行动不慎，惊动了对方，让对方有所防备",
+      "usageNote": "A classic idiom used when a careless move alerts the person you're watching. Neutral, common in both spoken and written Chinese.",
+      "level": 6
+    },
+    {
+      "id": "expr:fang-zhe",
+      "term": "防着",
+      "pinyin": "fáng zhe",
+      "meaningEn": "to guard against; to keep watch on someone (out of distrust)",
+      "register": "spoken",
+      "example": "合租最好先说好规矩，不然天天防着室友用你东西，太累了。",
+      "exampleEn": "Set ground rules before sharing an apartment—otherwise you'll exhaust yourself guarding your stuff from your roommate.",
+      "meaningZh": "提防、防备某人",
+      "usageNote": "Very colloquial. Used for being wary of a specific person; implies some distrust, so tone can be a bit pointed.",
+      "level": 5
+    },
+    {
+      "id": "expr:bai-ming-le",
+      "term": "摆明了",
+      "pinyin": "bǎi míng le",
+      "meaningEn": "clearly; obviously (someone's intention is plain to see)",
+      "register": "spoken",
+      "example": "他临时取消聚会又不给理由，摆明了不想来。",
+      "exampleEn": "He canceled the get-together last minute with no excuse—he clearly just didn't want to come.",
+      "meaningZh": "明摆着，意图很明显",
+      "usageNote": "Very common in speech, usually with a slightly critical or resigned tone: 'it's obvious what they're doing.'",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-bu-shi-zi-wei",
+      "term": "心里不是滋味",
+      "pinyin": "xīn lǐ bù shì zī wèi",
+      "meaningEn": "to feel bad; a bitter, uncomfortable feeling inside",
+      "register": "spoken",
+      "example": "看着同学都升职了，自己还在原地，心里真不是滋味。",
+      "exampleEn": "Watching my classmates all get promoted while I stay in place—it really doesn't feel good.",
+      "meaningZh": "心里难受、不是滋味的感觉",
+      "usageNote": "Common way to describe mild hurt or jealousy, weaker than 'heartbroken'. Very natural in conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ming",
+      "term": "挑明",
+      "pinyin": "tiǎo míng",
+      "meaningEn": "to lay things out openly; to say clearly what's been left unsaid",
+      "register": "spoken",
+      "example": "室友老是不倒垃圾，我打算今天跟她挑明，别再互相憋着了。",
+      "exampleEn": "My roommate never takes out the trash—I'm going to bring it up openly today instead of both of us simmering.",
+      "meaningZh": "把藏着的话说开、说清楚",
+      "usageNote": "Used when hidden tension finally gets addressed directly. Neutral tone, common in family or relationship talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-you-shuo-hui-lai",
+      "term": "话又说回来",
+      "pinyin": "huà yòu shuō huí lái",
+      "meaningEn": "but then again; on the other hand",
+      "register": "spoken",
+      "example": "这份工作钱是少，可话又说回来，离家近也省不少事。",
+      "exampleEn": "This job pays less—but then again, being close to home saves a lot of hassle.",
+      "meaningZh": "换个角度再说说，转折用",
+      "usageNote": "A discourse marker to switch perspective mid-conversation. Completely neutral, very frequent in natural speech.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tan-pai",
+    "expr:tou-feng",
+    "expr:lou-xian"
+  ],
+  "mission": {
+    "question": "三姨瞒了十年是为了防着二舅，你觉得她这么做对吗？换成你，会一开始就把话挑明吗？",
+    "questionEn": "Auntie kept the secret for ten years to guard against Second Uncle. Do you think she was right? Would you have laid the cards on the table from the start?",
+    "mustUse": [
+      "expr:fang-zhe",
+      "expr:tiao-ming"
+    ],
+    "starter": "我觉得三姨……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:52:34.037Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9248434237995825,
+    "challengeShare": 0.11666666666666667,
+    "coverageByLevel": {
+      "1": 0.6325678496868476,
+      "2": 0.7682672233820459,
+      "3": 0.8434237995824635,
+      "4": 0.8768267223382046,
+      "5": 0.9018789144050104,
+      "6": 0.9248434237995825,
+      "7": 0.9686847599164927
+    },
+    "aboveLevel": [
+      "憋",
+      "瞒",
+      "谁知道",
+      "思路",
+      "惦记",
+      "卧",
+      "委屈",
+      "可不是",
+      "落地",
+      "与其",
+      "趁着",
+      "当面",
+      "撕",
+      "趁",
+      "棋"
+    ],
+    "gradedAt": "2026-12-13T01:52:34.047Z"
+  }
+}

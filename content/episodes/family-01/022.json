@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-022",
+  "seriesId": "family-01",
+  "episode": 22,
+  "level": 6,
+  "title": "二十桌接风宴",
+  "teaser": "姨姥姥还没进门，大舅妈先把二十桌订上了，全家吵成一锅粥。",
+  "teaserEn": "Before Grand-Aunt even arrives, Aunt #1 books twenty banquet tables—and the whole family erupts.",
+  "previously": "上次姥姥说漏了嘴，提到五十年没见的姨姥姥周秀兰。佳佳深夜刷到一个寻亲视频，发现那位老人的笑脸和姥姥像得吓人，但还没敢拿给姥姥看。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，我妈在阳台打电话，我小声点。大舅妈刚在群里发话，姨姥姥下周到，要订二十桌接风宴。",
+      "en": "Sis, my mom's on the balcony, I'll keep it down. Aunt #1 just announced in the family chat—Grand-Aunt arrives next week, and she's booking twenty tables for the welcome banquet.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "二十桌？她请的还是姨姥姥还是半个常州？",
+      "en": "Twenty tables? Is she hosting Grand-Aunt or half of Changzhou?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "大舅妈的原话是，五十年才回来一个同胞姐妹，排场不能小。",
+      "en": "Aunt #1's exact words: it's been fifty years since her own sister came back—no way the scale could be small.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "至于吗，一个老太太进门，搞这么大阵仗，纯纯兴师动众。",
+      "en": "Seriously? One old lady walks in and you stage all this? It's pure overkill.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xing-shi-dong-zhong",
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "酒店厅都看好了，说是能坐下二十桌带舞台那种。",
+      "en": "She's already picked the hotel hall—the kind that fits twenty tables plus a stage.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "这哪是接风，这是讲排场给外人看的。哎，这叫体面，你不懂。",
+      "en": "This isn't a welcome dinner, it's showing off for outsiders. Oh wait—this is called 'dignity.' You wouldn't get it.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiang-pai-chang"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "行行行。那姥姥什么态度？她本人知道吗？",
+      "en": "Fine, fine. So what's Grandma's take? Does she even know?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我跟你们讲，我不是爱管闲事的人啊，菜单和座位表我已经包了。",
+      "en": "Jiajia, listen—now I'm not one to meddle, but I've already taken over the menu and the seating chart.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "还有，谁也不许提老房子拆迁的事。多谢提醒，先不聊了啊。",
+      "en": "Also, nobody breathes a word about the old house demolition. Thanks for the heads-up, gotta run.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "她提醒我们不提拆迁，说明她比谁都惦记这事。",
+      "en": "The fact she told us not to mention the demolition means she's the one thinking about it most.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，我给你爆个料。姥姥一听二十桌，脸当场就撂下来了。",
+      "en": "Sis, got some inside info for you. The moment Grandma heard 'twenty tables,' her face just dropped.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "真的假的？她甩脸色了？",
+      "en": "For real? She gave everyone the cold shoulder?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuai-lian-se"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "还说了一句，不办也行，人到了比什么都强。",
+      "en": "And she said—if it's too much trouble, don't bother. Having her here beats any banquet.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就说嘛。五十年没见，人还没碰面，姐妹俩先闹别扭了。",
+      "en": "I knew it. Fifty years apart, and the two sisters are sulking before they've even met.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-bie-niu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姥姥刚才在院子里来回走，跟等什么人似的，结果就是等我下楼拿快递。",
+      "en": "Grandma was pacing around the yard like she was waiting for someone—turns out she just wanted me to grab a package.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，三姨跟你商量个事，我琢磨着二十桌是不是有点过了。",
+      "en": "Jiajia, let me ask you something—I keep wondering if twenty tables is a bit much.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，我随口一说，她们家办事一贯这个风格。",
+      "en": "Auntie, just my two cents—but that's always been their family's style.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我一提简办，大舅妈回我一句：你们这是跟我见外。",
+      "en": "When I suggested keeping it simple, Aunt #1 shot back: 'Oh, so you're treating me like an outsider.'",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jian-wai"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "还好意思说，当年大舅结婚她可一桌都没摆。",
+      "en": "And she has the nerve to talk? She didn't lay on a single table when Big Uncle got married.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hai-hao-yi-si-shuo"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "可不是嘛。话说回来，她真正想下脸子的还是姥姥，你品品。",
+      "en": "Exactly. But then again—the one she's really upset with is Grandma. Think about it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "群里已经吵起来了，大舅妈咬定这桌酒是给姥姥的面子，让她必须领情。",
+      "en": "The group chat is already on fire. Aunt #1 insists the banquet is honoring Grandma, who'd better be grateful.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ling-qing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，听我一句，别搅和，你一进群就是第三个战场。",
+      "en": "Sis, take my advice—stay out of it. The moment you join the chat, you're battlefield number three.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我才懒得管。那个……常州哪个酒店的厅能坐下二十桌，你知道吗？",
+      "en": "Not my business at all. So…… which hotel in Changzhou has a hall that seats twenty tables—know any?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，你这说一套做一套的。",
+      "en": "Unbelievable. You say one thing and do another.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "结果当天，姨姥姥拄着拐一进门，全场一下就静了。",
+      "en": "Then on the day itself, Grand-Aunt walked in leaning on her cane—and the whole room went silent.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "她扫了一圈，就说：房子我不要，我只要一样东西。",
+      "en": "She looked around the room and said: I don't want the house. There's only one thing I want.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "jiajia",
+      "text": "然后她眼睛直直看向姥姥。你猜她要的是什么？评论区聊聊。",
+      "en": "Then she looked straight at Grandma. Guess what she asked for—tell me in the comments.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xing-shi-dong-zhong",
+      "term": "兴师动众",
+      "pinyin": "xīng shī dòng zhòng",
+      "meaningEn": "to make a big fuss; mobilize a huge effort over something small",
+      "register": "neutral",
+      "example": "就搬个沙发，你叫了五个人，也太兴师动众了。",
+      "exampleEn": "You called five people just to move one sofa? That's a huge fuss over nothing.",
+      "meaningZh": "为小事大张旗鼓，惊动很多人",
+      "usageNote": "Complains that someone is making things far bigger than necessary; mildly critical but common and polite enough.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiang-pai-chang",
+      "term": "讲排场",
+      "pinyin": "jiǎng páichǎng",
+      "meaningEn": "to put on a show of grandeur; to be ostentatious",
+      "register": "spoken",
+      "example": "他们家办婚礼特别讲排场，光车队就十二辆车。",
+      "exampleEn": "Their family goes all out for weddings—the motorcade alone had twelve cars.",
+      "meaningZh": "讲究场面大、气派，爱面子",
+      "usageNote": "Slightly disapproving—used when someone spends on appearances. Not rude, but a criticism.",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-wai",
+      "term": "见外",
+      "pinyin": "jiàn wài",
+      "meaningEn": "to treat someone as an outsider",
+      "register": "spoken",
+      "example": "来我家吃饭还带东西？你这就见外了啊。",
+      "exampleEn": "You brought a gift just for dinner at my place? Now you're treating me like a stranger.",
+      "meaningZh": "把亲近的人当外人，太客气",
+      "usageNote": "Used among close people, often to protest when someone is being overly polite or distant. Warm, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhi-yu-ma",
+      "term": "至于吗",
+      "pinyin": "zhìyú ma",
+      "meaningEn": "is it really worth it? / is it that serious?",
+      "register": "spoken",
+      "example": "不就迟到了五分钟吗，至于吗，生这么大气。",
+      "exampleEn": "You're five minutes late, that's all—was it worth getting this angry?",
+      "meaningZh": "表示某事没必要做到这个程度",
+      "usageNote": "Very common rhetorical pushback; casual and a bit dismissive, fine among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:hai-hao-yi-si-shuo",
+      "term": "还好意思说",
+      "pinyin": "hái hǎoyìsi shuō",
+      "meaningEn": "and you have the nerve to say that?",
+      "register": "spoken",
+      "example": "你还说我乱花钱？你上周刚买了新手机，还好意思说。",
+      "exampleEn": "You're calling me a spender? You bought a new phone last week—look who's talking.",
+      "meaningZh": "指责对方自己也有错，没资格批评别人",
+      "usageNote": "Sharp retort pointing out hypocrisy; can sound confrontational, use carefully.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuai-lian-se",
+      "term": "甩脸色",
+      "pinyin": "shuǎ liǎnsè",
+      "meaningEn": "to show displeasure on one's face; to sulk openly",
+      "register": "spoken",
+      "example": "他没评上优秀就天天甩脸色，谁跟他说话都爱答不理。",
+      "exampleEn": "Ever since he didn't get the award, he's been sulking and ignoring everyone.",
+      "meaningZh": "板着脸表示不满，让人难堪",
+      "usageNote": "Describes passive-aggressive coldness; critical of the person doing it, everyday use.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-bie-niu",
+      "term": "闹别扭",
+      "pinyin": "nào bièniu",
+      "meaningEn": "to bicker; to be at odds over a small thing",
+      "register": "spoken",
+      "example": "俩孩子又闹别扭了，为谁先用平板吵了一下午。",
+      "exampleEn": "The two kids are feuding again—they fought all afternoon over whose turn it was to use the tablet.",
+      "meaningZh": "因小事怄气、不痛快",
+      "usageNote": "Mild and even affectionate—often used for couples, kids, or close family friction. Not rude.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ling-qing",
+    "expr:hua-shuo-hui-lai"
+  ],
+  "mission": {
+    "question": "你觉得接风宴该听大舅妈的订二十桌讲排场，还是听姥姥的一家人简单吃一顿？要是你家族里吵成这样，你站哪边？",
+    "questionEn": "Should the welcome banquet be twenty tables of show, or one simple family dinner? Whose side are you on?",
+    "mustUse": [
+      "expr:jiang-pai-chang",
+      "expr:jian-wai"
+    ],
+    "starter": "要我说，二十桌实在是……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:57:22.606Z",
+  "focus": {
+    "words": [
+      "同胞"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.943127962085308,
+    "challengeShare": 0.10874704491725769,
+    "coverageByLevel": {
+      "1": 0.6398104265402843,
+      "2": 0.7654028436018957,
+      "3": 0.8151658767772512,
+      "4": 0.8625592417061612,
+      "5": 0.8981042654028436,
+      "6": 0.943127962085308,
+      "7": 0.966824644549763
+    },
+    "aboveLevel": [
+      "周到",
+      "哎",
+      "体面",
+      "惦记",
+      "来回",
+      "琢磨",
+      "可不是",
+      "搅",
+      "懒得",
+      "拄"
+    ],
+    "gradedAt": "2026-12-13T01:57:22.615Z"
+  }
+}

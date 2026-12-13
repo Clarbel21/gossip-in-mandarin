@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-021",
+  "seriesId": "family-01",
+  "episode": 21,
+  "level": 6,
+  "title": "直播间找到人了",
+  "teaser": "浩浩开直播间帮姥姥寻亲，粉丝一晚上就挖出线索，三姨头一回夸他。",
+  "teaserEn": "Haohao livestreams to help Grandma find her long-lost sister—and the fans crack the case overnight.",
+  "previously": "上次姥姥说漏了嘴，提到五十年没见的姨姥姥周秀兰。佳佳深夜刷到一个寻亲视频，发现那位老人的笑脸和姥姥像得吓人，但还没敢拿给姥姥看。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，我妈在楼下买菜，我抓紧说。昨晚我把那个寻亲视频剪进直播间了，弹幕直接炸了。",
+      "en": "Sis, my mom's out grocery shopping—I'll talk fast. Last night I cut that missing-person video into my livestream, and the chat exploded.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "炸了？炸出什么了？你先说重点。",
+      "en": "Exploded? Exploded into what? Cut to the point.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "一个海外粉丝私信我，说她认识北方一个姓周的老人，情况全对得上！",
+      "en": "An overseas fan DM'd me—she says she knows an old lady surnamed Zhou up north, and every detail matches!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不会吧？她在国外怎么认识的？",
+      "en": "No way? How would she know her from abroad?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "她普通话特别好，说从小在家说中文。她在社区做帮扶，专门帮残疾人跑腿办证，认识好多老人。",
+      "en": "Her Mandarin is great—she grew up speaking Chinese at home. She does community outreach, helping disabled folks run errands, so she knows lots of elderly people.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "绝了……那你注意到没有，她说的年份对得上吗？别空欢喜。",
+      "en": "Amazing... but did you notice—do the years match up? Don't count your chickens.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jue-le"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "对得上，八三年搬到同一个小区，她还在厂里做过气体检测，跟姥姥一个厂！",
+      "en": "They do—she moved into the same complex in '83, and she even did gas testing at the same factory as Grandma!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "服了。但你千万别嘴快，先核实清楚再告诉姥姥，不然老人家白高兴一场。",
+      "en": "Unbelievable. But don't blab too fast—verify it first before telling Grandma, or she'll get her hopes up for nothing.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zui-kuai"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩！你手机开着直播干什么呢？我跟你们讲，这种事得走正规渠道，你们年轻人不懂！",
+      "en": "Wang Hao! Why is your phone running a livestream? Let me tell you—these things need proper channels, you young people don't get it!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，你声音小点……你怎么知道的？你不是不爱管闲事的人吗？",
+      "en": "Mom, lower your voice... how do you even know? Weren't you the one who 'never meddles'?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "天下没有不透风的墙。不过话说回来，那个粉丝到底说了什么？你发我看看。",
+      "en": "No wall is completely airtight. But then again—what exactly did that fan say? Send it to me.",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "你看后台，私信总量两千多条。粉丝把资料都整理成文档了：周秀兰，老伴当年是海军。",
+      "en": "Look at my inbox—over two thousand DMs in total. The fans even compiled everything into a doc: Zhou Xiulan, whose husband was a navy man back in the day.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "等等……这粉丝的奶奶，是不是当年跟姥姥一个歌唱队的？",
+      "en": "Wait... was this fan's grandma in the same singing troupe as Grandma back then?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "正是！五十年了，两个人还一直互相牵挂着。妈，我这次办得怎么样？",
+      "en": "Exactly! Fifty years, and they've still been worrying about each other all along. So Mom, how'd I do this time?",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:qian-gua"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "……行，我承认，妈要对你刮目相看了。",
+      "en": "...Fine, I admit it—Mom's got to see you in a whole new light.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gua-mu-xiang-kan"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "呦，某人上次不是说直播是不务正业吗？这会儿态度转得比翻书还快。",
+      "en": "Oh? Didn't somebody say last time that livestreaming was a waste of time? Your attitude flipped faster than a page.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，你别钻牛角尖。这么大的事一晚上就有眉目，靠的就是人多力量大。",
+      "en": "Jiajia, don't get stuck on that. A matter this big got somewhere in one night—it's all thanks to many hands making light work.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-mei-mu",
+        "expr:ren-duo-li-liang-da",
+        "expr:zuan-niu-jiao-jian"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "那些粉丝不图什么，姥姥就算嘴上不领情，这份心意她也收到了。",
+      "en": "Those fans want nothing in return. Even if Grandma doesn't show appreciation out loud, she'll feel the kindness.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ling-qing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "要是两位老人真能见上面，这才是缘分奇妙的地方。落叶归根，她八成也想回来。",
+      "en": "If the two of them really get to meet, that's where fate gets wonderful. Roots call you home—she'd probably want to come back.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:luo-ye-gui-gen"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "话别说太满，浩浩，万一又——",
+      "en": "Don't jinx it, Haohao, what if—",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "……姐。视频请求。是那个老人的孙女，我接了啊。",
+      "en": "...Sis. Incoming video call. It's the old lady's granddaughter—I'm answering.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "haohao",
+      "text": "她说……她奶奶让她带一句话。这五十年，奶奶一直在等姐姐先开口。",
+      "en": "She says... her grandma asked her to pass on one thing: these fifty years, Grandma's been waiting for her older sister to speak first.",
+      "tone": "twist",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……我先缓缓。这信息量太大了，我得想想怎么跟姥姥说。",
+      "en": "...Give me a second. That's a lot to take in—I need to think about how to tell Grandma.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "haohao",
+      "text": "那你来吧，姐。你说，这第一句话，到底该怎么开？",
+      "en": "Then it's on you, sis. So—how should that first sentence even go?",
+      "tone": "invite",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jue-le",
+      "term": "绝了",
+      "pinyin": "jué le",
+      "meaningEn": "amazing! incredible!",
+      "register": "slang",
+      "example": "这家小店的面绝了，我连汤都喝完了。",
+      "exampleEn": "The noodles at this little place are incredible—I even finished the soup.",
+      "meaningZh": "表示惊叹，太厉害、太不可思议了",
+      "usageNote": "Very casual spoken exclamation among friends; positive and enthusiastic, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:zui-kuai",
+      "term": "嘴快",
+      "pinyin": "zuǐ kuài",
+      "meaningEn": "to blurt things out; can't keep a secret",
+      "register": "spoken",
+      "example": "这事我还没告诉我妈，你到了别嘴快。",
+      "exampleEn": "I haven't told my mom about this yet—don't blurt it out when you get there.",
+      "meaningZh": "说话不小心，容易把不该说的提前说出去",
+      "usageNote": "Used to warn someone or tease them after they've leaked something; mildly critical but friendly.",
+      "level": 6
+    },
+    {
+      "id": "expr:gua-mu-xiang-kan",
+      "term": "刮目相看",
+      "pinyin": "guā mù xiāng kàn",
+      "meaningEn": "to see someone in a whole new light",
+      "register": "neutral",
+      "example": "他坚持跑步一年，瘦了三十斤，同事都对他刮目相看。",
+      "exampleEn": "He kept running for a year and lost thirty pounds—his coworkers see him in a whole new light.",
+      "meaningZh": "用新的眼光看待某人，usually someone who improved",
+      "usageNote": "Often used with 要对/让人; expresses genuine surprise at someone's growth, positive tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:you-mei-mu",
+      "term": "有眉目",
+      "pinyin": "yǒu méi mu",
+      "meaningEn": "to start taking shape; to have leads",
+      "register": "spoken",
+      "example": "找工作的事终于有眉目了，下周有一家要面试我。",
+      "exampleEn": "The job hunt is finally showing promise—one company wants to interview me next week.",
+      "meaningZh": "事情有了初步的进展或线索",
+      "usageNote": "Casual; used when a previously messy situation finally shows progress.",
+      "level": 6
+    },
+    {
+      "id": "expr:ren-duo-li-liang-da",
+      "term": "人多力量大",
+      "pinyin": "rén duō lì liàng dà",
+      "meaningEn": "many hands make light work; the more people, the stronger the effort",
+      "register": "spoken",
+      "example": "搬家叫上五个同学，两个小时就完了，果然人多力量大。",
+      "exampleEn": "We got five classmates to help with the move and finished in two hours—many hands really do make light work.",
+      "meaningZh": "人越多，做成事的可能性越大",
+      "usageNote": "Common saying, warm and encouraging; often used to praise collective effort.",
+      "level": 6
+    },
+    {
+      "id": "expr:ling-qing",
+      "term": "领情",
+      "pinyin": "lǐng qíng",
+      "meaningEn": "to accept and appreciate someone's kindness",
+      "register": "spoken",
+      "example": "我好心帮她排队买票，她居然不领情，还嫌我多事。",
+      "exampleEn": "I kindly lined up to buy her a ticket, but she didn't appreciate it—said I was meddling.",
+      "meaningZh": "接受别人的好意并心存感激",
+      "usageNote": "Often in 不领情 or 领这份情; used when someone rejects or fails to appreciate goodwill.",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-shuo-hui-lai",
+      "term": "话说回来",
+      "pinyin": "huà shuō huí lái",
+      "meaningEn": "but then again; that said",
+      "register": "spoken",
+      "example": "他确实有点磨蹭，但话说回来，交出去的活儿从没出过错。",
+      "exampleEn": "He is a bit slow, but then again, nothing he's handed in has ever had errors.",
+      "meaningZh": "把话题拉回来或换个角度再说",
+      "usageNote": "A natural discourse marker to pivot mid-conversation; neutral, very common in speech.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:qian-gua",
+    "expr:luo-ye-gui-gen",
+    "expr:zuan-niu-jiao-jian"
+  ],
+  "mission": {
+    "question": "两边都拉不下脸先开口，你觉得该谁先联系谁？浩浩和三姨想直接安排两位老人视频，我倒觉得得先问姥姥——你怎么看？",
+    "questionEn": "Both sisters are too proud to reach out first. Should the family set up a video call right away, or ask Grandma first?",
+    "mustUse": [
+      "expr:you-mei-mu",
+      "expr:ren-duo-li-liang-da"
+    ],
+    "starter": "我倒觉得……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:56:26.800Z",
+  "focus": {
+    "words": [
+      "气体",
+      "总量",
+      "歌唱",
+      "残疾人",
+      "奇妙",
+      "海军"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9299065420560748,
+    "challengeShare": 0.10981308411214953,
+    "coverageByLevel": {
+      "1": 0.6308411214953271,
+      "2": 0.7710280373831776,
+      "3": 0.8364485981308412,
+      "4": 0.8644859813084113,
+      "5": 0.8948598130841121,
+      "6": 0.9299065420560748,
+      "7": 0.9766355140186916
+    },
+    "aboveLevel": [
+      "寻",
+      "幕",
+      "粉丝",
+      "小区",
+      "核实",
+      "老人家",
+      "后台",
+      "文",
+      "伴",
+      "业",
+      "这会儿",
+      "心意",
+      "缘分",
+      "别说",
+      "开口",
+      "缓缓"
+    ],
+    "gradedAt": "2026-12-13T01:56:26.810Z"
+  }
+}

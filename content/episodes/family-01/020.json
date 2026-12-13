@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-020",
+  "seriesId": "family-01",
+  "episode": 20,
+  "level": 6,
+  "title": "五十年没见",
+  "teaser": "姥姥一早念叨周秀兰，佳佳半夜翻寻亲帖，随手刷到一个视频，里面的老太太和姥姥好似一个模子刻出来的。",
+  "teaserEn": "Grandma keeps murmuring a name from fifty years ago. Jiajia digs through missing-person posts late at night—then stumbles on a video of an old lady who looks just like her grandma.",
+  "previously": "上次姥姥瞒着三姨拉了个小群，二舅说要回老家看老房子，房产证的事还没搞清楚。昨晚姥姥说漏了嘴，提到五十年没见的姨姥姥周秀兰。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，我小声点，我妈在隔壁。姥姥一早就在客厅叹气，嘴里一直念周秀兰这三个字。",
+      "en": "Sis, I'll keep it down, Mom's next door. Grandma's been sighing in the living room all morning, muttering the name Zhou Xiulan.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "真的假的？你注意到没有，昨晚她也是说到这个名字就停了。",
+      "en": "Seriously? Did you notice, she also cut herself off last night right when that name came up.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我就说嘛，这名字肯定有事。要不你找机会套套话？",
+      "en": "See, I knew that name meant something. Why don't you find a chance to fish it out of her?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行，我端盘水果过去试试，我就随口一问啊。",
+      "en": "Fine, I'll bring her some fruit and try. Just a casual question, that's all.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "姥姥，您刚才是不是在念叨一个叫周秀兰的？",
+      "en": "Grandma, were you just murmuring a name—Zhou Xiulan?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，别问了，这事说来话长，一言难尽。",
+      "en": "Jiajia, dear, don't ask. It's a long story, and there's just too much to it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-lai-hua-chang",
+        "expr:yi-yan-nan-jin"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "没事，我反正闲着，您讲讲呗。",
+      "en": "It's fine, I've got nothing but time. Tell me.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "当年分家产闹翻了，你姥姥跟她妹妹说断就断，一断就是五十年，一刀两断。",
+      "en": "They fought over splitting the family property. Your grandma and her sister cut each other off just like that—fifty years, clean break.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-dao-liang-duan"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "唉，不提也罢。",
+      "en": "Sigh... better left unsaid.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bu-ti-ye-ba"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "您都说不提也罢了，怎么话头又捡回来了？",
+      "en": "You said it's better left unsaid, yet here you are picking the thread right back up.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-ti-ye-ba"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "唉，那年代，妹妹远嫁北方，你姥姥一摞一摞地写信过去，一封都没回。",
+      "en": "In those days her sister married far away up north. Your grandma sent stack after stack of letters—not one reply.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "可她心里那份牵挂，五十了你猜怎么着，现在提起来还是放不下。",
+      "en": "But that worry in her heart, fifty years on—bring it up now and she still can't let it go.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:qian-gua"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "那怎么不主动找找？",
+      "en": "So why didn't she ever reach out herself?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，那会儿拉不下脸啊。就这么各过各的，谁也不肯先低头。",
+      "en": "You young people wouldn't get it. She couldn't swallow her pride. So they just went on living their own lives, neither willing to bow first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "为几件家当至于吗？半辈子啊。",
+      "en": "Over a few household things? Seriously? Half a lifetime!",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，那不是钱的事！",
+      "en": "Wang Hao! It was never about the money!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "姥姥，别钻牛角尖了，事到如今，不如把人找回来。",
+      "en": "Grandma, don't keep going down this dead end. At this point, why not just find her?",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zuan-niu-jiao-jian",
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "都八十了，人还在不在都不知道。落叶归根，总得有个念想吧。",
+      "en": "We're all eighty now—who knows if she's even alive. Roots, you know. A person needs something to hold onto at the end.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:luo-ye-gui-gen"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "好，这事我当正事办，你别急。",
+      "en": "Okay, I'll treat this as serious business, not gossip. Just don't worry.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，我跟你说，我今晚在好几个寻亲平台上打了十几通电话，还翻了翻报刊数据库里的老帖子。",
+      "en": "Haohao, listen—I made a dozen calls on missing-person platforms tonight, and dug through old posts in newspaper archives.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "然后呢？",
+      "en": "And?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "啥也没有。怪不得人说大海捞针，差不多得了吧。",
+      "en": "Nothing. No wonder they say it's like fishing a needle out of the ocean. Maybe I should just call it quits.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:cha-bu-duo-de-le"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "你嘴上说得轻巧，你这不还在刷吗？我跟着你看了半小时了。",
+      "en": "Easy for you to say—you're still scrolling right now. I've been watching along with you for half an hour.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "就是不甘心嘛。等等……这条视频有点不对劲，是个老人寻亲的。",
+      "en": "I just can't give up. Wait... there's something off about this video. An old person looking for family.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "她说自己五十年前从南方嫁到北方……这个笑容，跟姥姥简直一个模子刻出来的。",
+      "en": "She says she married from the south to the north fifty years ago... That smile—it's like Grandma's face copied and pasted.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，我手都抖了。我按了暂停，你看这张脸——你说，我敢直接拿给姥姥看吗？",
+      "en": "Haohao, my hands are shaking. I hit pause—look at this face. Tell me, do I dare show Grandma right away?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-lai-hua-chang",
+      "term": "说来话长",
+      "pinyin": "shuō lái huà cháng",
+      "meaningEn": "it's a long story",
+      "register": "spoken",
+      "example": "你问我为什么换工作？说来话长，改天喝咖啡我慢慢讲。",
+      "exampleEn": "Why did I change jobs? It's a long story—coffee another day and I'll tell you everything.",
+      "meaningZh": "事情复杂，要从头讲很久",
+      "usageNote": "Used to dodge or preface a complicated story; often a polite way to avoid explaining. Neutral, common.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-yan-nan-jin",
+      "term": "一言难尽",
+      "pinyin": "yī yán nán jìn",
+      "meaningEn": "hard to explain in a few words",
+      "register": "spoken",
+      "example": "问他俩为什么分手，他只说了一句：一言难尽。",
+      "exampleEn": "Asked why they broke up, he only said: it's hard to explain in a few words.",
+      "meaningZh": "情况复杂，一句话说不清楚",
+      "usageNote": "Said with a sigh when something involves too many feelings or details to summarize. Softer, more emotional than 说来话长.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-dao-liang-duan",
+      "term": "一刀两断",
+      "pinyin": "yī dāo liǎng duàn",
+      "meaningEn": "to make a clean break",
+      "register": "spoken",
+      "example": "发现他一直在撒谎，她决定跟他一刀两断。",
+      "exampleEn": "Once she found out he'd been lying all along, she decided to cut him off for good.",
+      "meaningZh": "坚决断绝关系，不再来往",
+      "usageNote": "Strong image—cutting something with one blow of a knife. Used for relationships ending decisively; can sound harsh.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-ti-ye-ba",
+      "term": "不提也罢",
+      "pinyin": "bù tí yě bà",
+      "meaningEn": "better left unmentioned",
+      "register": "spoken",
+      "example": "我上大学那点破事，不提也罢，说起来全是糗。",
+      "exampleEn": "My embarrassing college days? Better left unmentioned—it's all cringe.",
+      "meaningZh": "不提这件事也好，提了伤心或没必要",
+      "usageNote": "Said with a sigh to wave off a painful or pointless topic. Often the speaker actually wants to talk about it.",
+      "level": 6
+    },
+    {
+      "id": "expr:qian-gua",
+      "term": "牵挂",
+      "pinyin": "qiān guà",
+      "meaningEn": "to worry about someone far away; to miss and care about",
+      "register": "neutral",
+      "example": "儿子出国以后，她天天牵挂，恨不得视频二十四小时开着。",
+      "exampleEn": "Since her son went abroad, she worries about him constantly—she'd keep the video call on 24/7 if she could.",
+      "meaningZh": "惦记、放心不下（多指对远方的人）",
+      "usageNote": "Warm, tender word for caring about someone from a distance—family, old friends, hometown. Very natural in emotional talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:zuan-niu-jiao-jian",
+      "term": "钻牛角尖",
+      "pinyin": "zuān niú jiǎo jiān",
+      "meaningEn": "to get stuck in a mental dead end; to obsess over a dead-end issue",
+      "register": "spoken",
+      "example": "别为一句评论钻牛角尖了，网友说什么都有。",
+      "exampleEn": "Don't obsess over one comment—people online will say anything.",
+      "meaningZh": "钻进细枝末节出不来，想不开",
+      "usageNote": "Casual, slightly critical—used to tell someone to stop overthinking or obsessing. Not rude among friends/family.",
+      "level": 6
+    },
+    {
+      "id": "expr:luo-ye-gui-gen",
+      "term": "落叶归根",
+      "pinyin": "luò yè guī gēn",
+      "meaningEn": "fallen leaves return to the roots; one longs to return home in old age",
+      "register": "neutral",
+      "example": "他在国外住了三十年，退休后还是回了老家，真是落叶归根。",
+      "exampleEn": "He lived abroad for thirty years, but moved back to his hometown after retiring—truly, fallen leaves return to the roots.",
+      "meaningZh": "漂泊的人老了想回到故乡",
+      "usageNote": "A classic idiom from nature imagery—warm, nostalgic, about homesickness and returning to one's roots in old age.",
+      "level": 6
+    },
+    {
+      "id": "expr:cha-bu-duo-de-le",
+      "term": "差不多得了",
+      "pinyin": "chà bu duō dé le",
+      "meaningEn": "that's enough, give it a rest",
+      "register": "spoken",
+      "example": "游戏都凌晨两点了，差不多得了吧，明天还上班呢。",
+      "exampleEn": "It's 2 a.m. and you're still gaming—wrap it up, you've got work tomorrow.",
+      "meaningZh": "差不多就行了，别再继续了",
+      "usageNote": "Very colloquial; can be a self-reminder or a blunt brush-off to someone going overboard. Tone matters—can sound dismissive.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shi-dao-ru-jin"
+  ],
+  "mission": {
+    "question": "你觉得该不该直接告诉姥姥视频里可能就是周秀兰？万一认错了，或者她妹妹根本不想认这个姐姐呢？",
+    "questionEn": "Do you think Jiajia should tell Grandma about the video right away? What if it's not her, or if her sister doesn't want to reunite?",
+    "mustUse": [
+      "expr:yi-dao-liang-duan",
+      "expr:qian-gua"
+    ],
+    "starter": "我觉得吧，先别急着告诉姥姥，因为……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:55:32.886Z",
+  "focus": {
+    "words": [
+      "报刊"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9207161125319693,
+    "challengeShare": 0.13994910941475827,
+    "coverageByLevel": {
+      "1": 0.6419437340153452,
+      "2": 0.7774936061381074,
+      "3": 0.8388746803069054,
+      "4": 0.8618925831202046,
+      "5": 0.8925831202046036,
+      "6": 0.9207161125319693,
+      "7": 0.9641943734015346
+    },
+    "aboveLevel": [
+      "一早",
+      "要不",
+      "产",
+      "唉",
+      "嫁",
+      "不肯",
+      "不知",
+      "寻",
+      "数据库",
+      "帖子",
+      "怪不得",
+      "捞",
+      "甘心",
+      "抖"
+    ],
+    "gradedAt": "2026-12-13T01:55:32.896Z"
+  }
+}
