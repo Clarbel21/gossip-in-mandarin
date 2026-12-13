@@ -7,7 +7,7 @@
   "title": "佳佳的心事",
   "teaser": "三姨头一回没催婚，只问她累不累——结果把佳佳问哭了。",
   "teaserEn": "For the first time, Third Aunt doesn't push marriage—she just asks if Jiajia is tired. And that's what breaks her.",
-  "previously": "年夜饭上二舅宣布把拆迁款全捐给老家小学，全桌都懵了。挂电话前浩浩接到校长来电：二舅三十年前还欠学校一笔学费，必须当面说清楚。",
+  "previously": "二舅说要把拆迁款里自己那份捐给老家小学，全家都不信。佳佳刚答应去打听，校长就打来电话：二舅三十年前欠学校一笔学费。",
   "cast": [
     {
       "id": "jiajia",
@@ -38,8 +38,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "怎么，不行吗？我就随口一问，你考公书背到第几页了？",
-      "en": "What, not allowed? Just asking casually—which page of your civil-service book are you on?",
+      "text": "怎么，不行吗？我就随口一问，你上班第一周怎么样？",
+      "en": "What, I can't? Just asking — how was your first week at work?",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -52,29 +52,29 @@
     },
     {
       "speaker": "jiajia",
-      "text": "公司让我接一个太阳能App的项目，方案改到第八版了，甲方还在那儿变来变去。",
-      "en": "The company put me on a solar-energy app project. I'm on version eight of the design and the client keeps changing their mind.",
+      "text": "公司让我接一个新App的项目，方案改到第八版了，甲方还在那儿变来变去。",
+      "en": "The company put me on a new app project. The proposal's on its eighth version and the client keeps changing their mind.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
     {
       "speaker": "haohao",
-      "text": "第八版？他们要做太阳能板给谁用啊，做成什么样子有想法没有？",
-      "en": "Version eight? Who are these solar panels even for—do they have any idea what they want?",
+      "text": "第八版？他们到底想要什么样的？",
+      "en": "Eighth version? What do they actually want?",
       "tone": "curious",
       "pauseAfterMs": 200
     },
     {
       "speaker": "jiajia",
-      "text": "说是给一个残疾人福利机构做的，面板在低温下也得正常供电，听着挺有意义吧？",
-      "en": "Supposedly for a disability welfare center—the panels have to keep supplying power even in low temperatures. Sounds meaningful, right?",
+      "text": "他们自己也说不清，每次开会都把上一次的推翻。",
+      "en": "They can't say either. Every meeting overturns the last one.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
       "speaker": "haohao",
-      "text": "挺有意义啊，那问题在哪儿？",
-      "en": "That does sound meaningful. So where's the problem?",
+      "text": "甲方不都这样吗？那问题在哪儿？",
+      "en": "Aren't all clients like that? So what's the problem?",
       "tone": "curious",
       "pauseAfterMs": 200
     },
@@ -244,8 +244,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "好家伙，悬念还给咱留上了。那你们说，佳佳到底该留杭州还是回常州？",
-      "en": "Wow, leaving us on a cliffhanger. So what do you all think—should Jiajia stay in Hangzhou or go back to Changzhou?",
+      "text": "好家伙，悬念还给咱留上了。妈，今晚你还睡得着吗？",
+      "en": "Wow, she's leaving us on a cliffhanger. Mom, are you going to sleep at all tonight?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -357,28 +357,24 @@
   },
   "createdAt": "2026-12-13T03:14:55.717Z",
   "focus": {
-    "words": [
-      "低温",
-      "残疾人",
-      "太阳能"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9530201342281879,
-    "challengeShare": 0.08928571428571429,
+    "knownCoverage": 0.9502369668246445,
+    "challengeShare": 0.08037825059101655,
     "coverageByLevel": {
-      "1": 0.6599552572706935,
-      "2": 0.7874720357941835,
-      "3": 0.8411633109619687,
-      "4": 0.87248322147651,
-      "5": 0.9194630872483222,
-      "6": 0.9530201342281879,
-      "7": 0.9910514541387024
+      "1": 0.6753554502369669,
+      "2": 0.7938388625592417,
+      "3": 0.8459715639810427,
+      "4": 0.8791469194312796,
+      "5": 0.9289099526066351,
+      "6": 0.9502369668246445,
+      "7": 0.990521327014218
     },
     "aboveLevel": [
       "别提了",
-      "供",
+      "推翻",
       "折磨",
       "惦记",
       "姨",
@@ -389,6 +385,6 @@
       "好家伙",
       "悬念"
     ],
-    "gradedAt": "2026-12-13T03:14:55.724Z"
+    "gradedAt": "2026-12-13T03:42:48.504Z"
   }
 }
