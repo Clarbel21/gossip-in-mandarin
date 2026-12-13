@@ -7,7 +7,7 @@
   "title": "主席说他早心里有数",
   "teaser": "线索指向学生会副主席，老王去找主席对质，结果主席一句话让所有人愣住。",
   "teaserEn": "The clues point to the student council VP. Laowang confronts the president — and the president's response stuns everyone.",
-  "previously": "上集阿凯说漏了大刘的行踪，大刘认了是替人做人情，还带回从不说话的小孙，奖学金的疑云越来越浓。",
+  "previously": "队友承认举报信是他写的，可他说，是学生会的一个人教他这么写的。",
   "cast": [
     {
       "id": "laowang",
@@ -30,16 +30,16 @@
   ],
   "lines": [
     {
-      "speaker": "laowang",
-      "text": "家人们，我跟你们说个事儿，我篮球队那哥们儿刚给我发消息，奖学金名单是副主席改的。",
-      "en": "Guys, big news — my basketball teammate just messaged me: the scholarship list was changed by the student council VP.",
+      "speaker": "akai",
+      "text": "老王，婷婷，我篮球队那哥们儿刚给我发消息，说教他写信的，是学生会副主席。",
+      "en": "Lao Wang, Tingting, my teammate just messaged me: the one who taught him to write the letter was the student union vice-president.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
-      "speaker": "akai",
+      "speaker": "laowang",
       "text": "就那个副主席？他跟主席不是斗了好几年了吗？这瓜是越滚越大了。",
-      "en": "That VP? Hasn't he been fighting the president for years? This melon just keeps getting bigger.",
+      "en": "That vice-president? Hasn't he been fighting the president for years? This is snowballing.",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
@@ -65,8 +65,8 @@
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，要不直接找大刘摊牌，问他到底替谁做人情，问完不就完了？",
-      "en": "Whatever, let's just confront Daliu directly and ask who he was doing the favor for. Easy.",
+      "text": "无所谓啦，要不直接找副主席摊牌，问完不就完了？",
+      "en": "Whatever, why not just confront the vice-president? Ask and be done.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -186,8 +186,8 @@
     },
     {
       "speaker": "akai",
-      "text": "不会吧，你答应了？哥你一个外班的，冲上去当证人，回头被找茬怎么办？",
-      "en": "No way — you agreed? You're from another department. If you testify, what if the VP goes after you?",
+      "text": "不会吧，你答应了？回头被人找茬怎么办？",
+      "en": "No way, you said yes? What if someone comes after you later?",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -224,8 +224,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "那把问题抛给你：换你坐在老王那个位置，主席当面问你要不要当证人，你答不答应？",
-      "en": "So here's the question for you: if you were in Laowang's shoes and the president asked you face-to-face to be the witness — would you say yes?",
+      "text": "你自己想清楚，这个证人，你到底当不当？",
+      "en": "Think it through yourself: are you going to be the witness or not?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -344,16 +344,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9229074889867841,
-    "challengeShare": 0.13157894736842105,
+    "knownCoverage": 0.9267139479905437,
+    "challengeShare": 0.13411764705882354,
     "coverageByLevel": {
-      "1": 0.579295154185022,
-      "2": 0.7268722466960352,
-      "3": 0.8061674008810573,
-      "4": 0.8766519823788547,
-      "5": 0.8942731277533039,
-      "6": 0.9229074889867841,
-      "7": 0.973568281938326
+      "1": 0.5815602836879432,
+      "2": 0.7304964539007093,
+      "3": 0.8108747044917257,
+      "4": 0.8770685579196218,
+      "5": 0.8936170212765957,
+      "6": 0.9267139479905437,
+      "7": 0.9739952718676123
     },
     "aboveLevel": [
       "斗",
@@ -373,10 +373,8 @@
       "出手",
       "当着",
       "证人",
-      "小人",
-      "抛",
-      "当面"
+      "小人"
     ],
-    "gradedAt": "2026-12-13T01:59:23.101Z"
+    "gradedAt": "2026-12-13T02:29:50.405Z"
   }
 }

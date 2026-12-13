@@ -7,7 +7,7 @@
   "title": "大刘的家底儿",
   "teaser": "三人堵到大刘，他说出不敢开口的家里事，婷婷想出两全的办法——结果陈老师推门进来了。",
   "teaserEn": "The trio corners Dalu, who finally opens up about his family. Tingting finds a win-win plan — then the counselor walks in.",
-  "previously": "上集阿凯说漏了大刘的行踪，大刘认了是替人做人情，还带回从不说话的小孙，奖学金的疑云越来越浓。",
+  "previously": "大刘半夜三点突然发来消息：奖学金我不要了，你们别为我闹了。",
   "cast": [
     {
       "id": "laowang",
@@ -103,24 +103,17 @@
     },
     {
       "speaker": "laowang",
-      "text": "他老家在平原农村，他爸在工地上干活，一年到头帮人家盖房子，他妈身体还不好。",
-      "en": "His family's in a farming village on the plains. His dad works on a construction site, building houses for other people year-round, and his mom's health is poor.",
+      "text": "他老家在农村，他爸在工地上干活，他妈身体还不好。",
+      "en": "His family's in the countryside. His dad works on building sites and his mum isn't well.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
-      "text": "我去，所以他在校外打工，暑假还去码头当船员？怪不得群里消息从来不回。",
-      "en": "Whoa, so he works off-campus, AND he's a crew member at the docks over summer? No wonder he never replies in the group chat.",
+      "text": "我去，所以他在校外打好几份工？怪不得群里消息从来不回。",
+      "en": "Whoa, so he works several jobs off campus? No wonder he never replies in the group.",
       "tone": "surprised",
       "pauseAfterMs": 300
-    },
-    {
-      "speaker": "laowang",
-      "text": "他本来想当飞行员的，体检差一点没过；他哥在军队，回不来，家里全靠他。",
-      "en": "He originally wanted to be a pilot but just missed the physical. His older brother's in the army and can't come home — everything rests on him.",
-      "tone": "confiding",
-      "pauseAfterMs": 400
     },
     {
       "speaker": "tingting",
@@ -156,8 +149,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "冷眼看他俩表演完，我才提了个两全的办法：大刘搭作业的骨架，细节让小孙补。",
-      "en": "After watching you two perform, I proposed a win-win: Dalu builds the skeleton of the assignment, Xiao Sun fills in the details.",
+      "text": "等他俩折腾完，我才提了个两全的办法：大刘搭作业的框架，细节让小孙补。",
+      "en": "Once those two were done fussing, I suggested a way that works for everyone: Daliu builds the frame of the assignment, Xiaosun fills in the details.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -213,8 +206,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急。阿凯张嘴就说'我们在办学'，我差点当场气笑，这借口亏你想得出来。",
-      "en": "Stay calm. Akai blurted out 'we're running a school' — I nearly died. Where do you get these excuses?",
+      "text": "先别急。阿凯张嘴就说\"我们在复习\"，我差点当场气笑，这借口亏你想得出来。",
+      "en": "Hold on. Akai blurts out \"we're revising\" — I nearly laughed out loud. What an excuse.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -234,8 +227,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "你觉得大刘这种宁愿自己扛也不领情的人，咱伸手帮，到底算多管闲事还是雪中送炭？来聊聊。",
-      "en": "Someone like Dalu who'd rather carry it all alone than accept help — is stepping in meddling, or throwing him a rope in the snow? Let's hear you.",
+      "text": "大刘这种宁愿自己扛也不领情的人，咱们想帮他，还真得讲究方法。",
+      "en": "With someone like Daliu, who would rather carry it alone than accept help, we really have to be careful how we help.",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -352,34 +345,29 @@
   },
   "createdAt": "2026-12-13T02:01:23.648Z",
   "focus": {
-    "words": [
-      "平原",
-      "船员",
-      "办学",
-      "军队",
-      "飞行员"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9408602150537635,
-    "challengeShare": 0.1039426523297491,
+    "knownCoverage": 0.9383429672447013,
+    "challengeShare": 0.09633911368015415,
     "coverageByLevel": {
-      "1": 0.6129032258064516,
-      "2": 0.7401433691756273,
-      "3": 0.7992831541218638,
-      "4": 0.8835125448028673,
-      "5": 0.9121863799283154,
-      "6": 0.9408602150537635,
-      "7": 0.9767025089605734
+      "1": 0.6223506743737958,
+      "2": 0.7533718689788054,
+      "3": 0.8092485549132948,
+      "4": 0.8940269749518305,
+      "5": 0.9210019267822736,
+      "6": 0.9383429672447013,
+      "7": 0.9749518304431599
     },
     "aboveLevel": [
       "自尊心",
       "业",
       "工地",
-      "一年到头",
       "怪不得",
       "从来不",
+      "折腾",
+      "框架",
       "不算",
       "糊",
       "憋",
@@ -391,10 +379,8 @@
       "借口",
       "好心",
       "宁愿",
-      "扛",
-      "伸手",
-      "炭"
+      "扛"
     ],
-    "gradedAt": "2026-12-13T02:01:23.659Z"
+    "gradedAt": "2026-12-13T02:30:14.800Z"
   }
 }

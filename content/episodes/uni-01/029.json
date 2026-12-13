@@ -7,7 +7,7 @@
   "title": "队友到底查什么",
   "teaser": "阿凯替队友说话，婷婷火大，老王两头劝，结果一条旧消息让阿凯当场沉默了。",
   "teaserEn": "Akai defends his teammate, Tingting gets furious, Laowang plays peacemaker — until one old message leaves Akai speechless.",
-  "previously": "上集主席告诉老王，有人举报大刘家里根本不困难，材料还是从院办流出来的。三人正纠结要不要问大刘，大刘却提前回来了，旁边还跟着从不说话的小孙。",
+  "previously": "从不说话的小孙暗示：举报的人想要大刘的奖学金名额。而名单上排在大刘后面的，是阿凯篮球队的队友。",
   "cast": [
     {
       "id": "laowang",
@@ -75,8 +75,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "一，他上次在院办见过大刘的材料；二，他跟主席描述的对得上；三，",
-      "en": "One: he saw Dalui's paperwork at the college office. Two: his story matches the chairman's. Three—",
+      "text": "一，他一直打听大刘；二，名单上排在大刘后面的就是他；三，他专门挑你问。",
+      "en": "One, he keeps asking about Daliu; two, he's right behind Daliu on the list; three, he picked you to ask.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -239,8 +239,8 @@
     },
     {
       "speaker": "akai",
-      "text": "我只想问一句：换你收到那条消息，你会当场问他吗？还是先装傻，跟老王他们商量好再动？",
-      "en": "One question for you: if you'd gotten that message, would you confront him on the spot, or play dumb and plan it out with Laowang first?",
+      "text": "我现在脑子乱得很……老王，婷婷，你们说，我该不该当面问他？",
+      "en": "My head's a mess right now... Lao Wang, Tingting, should I ask him to his face?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -357,16 +357,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9388753056234719,
-    "challengeShare": 0.09046454767726161,
+    "knownCoverage": 0.9341772151898734,
+    "challengeShare": 0.09620253164556962,
     "coverageByLevel": {
-      "1": 0.5990220048899756,
-      "2": 0.7677261613691931,
-      "3": 0.8557457212713936,
-      "4": 0.8948655256723717,
-      "5": 0.9095354523227384,
-      "6": 0.9388753056234719,
-      "7": 0.9731051344743277
+      "1": 0.5949367088607594,
+      "2": 0.7569620253164557,
+      "3": 0.8556962025316456,
+      "4": 0.8911392405063291,
+      "5": 0.9037974683544304,
+      "6": 0.9341772151898734,
+      "7": 0.9721518987341772
     },
     "aboveLevel": [
       "应付",
@@ -379,8 +379,9 @@
       "表白",
       "八卦",
       "阵地",
-      "捂"
+      "捂",
+      "当面"
     ],
-    "gradedAt": "2026-12-13T01:56:58.601Z"
+    "gradedAt": "2026-12-13T02:29:31.793Z"
   }
 }

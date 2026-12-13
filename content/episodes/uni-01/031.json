@@ -7,7 +7,7 @@
   "title": "队友承认了，还有下文",
   "teaser": "阿凯球场对质回来了，队友认了，可举报信背后还有别人。",
   "teaserEn": "Akai comes back from the confrontation — his teammate admits it, but someone else is behind the report.",
-  "previously": "上集阿凯因为把大刘的行踪说漏了嘴而内疚，三人纠结要不要当面问大刘；大刘却提前回来，还带着从不说话的小孙。",
+  "previously": "阿凯想起来，是他自己把大刘的出门时间随口告诉了队友。他决定去球场找队友，当面问清楚。",
   "cast": [
     {
       "id": "laowang",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "laowang",
-      "text": "我去，阿凯你可算回来了，对质得怎么样？大刘认没认？",
-      "en": "Whoa, Akai, you're finally back. How did the confrontation go? Did Daliu admit it?",
+      "text": "我去，阿凯你可算回来了，对质得怎么样？你队友认没认？",
+      "en": "Whoa, Akai, you're finally back. How did the showdown go? Did your teammate admit it?",
       "tone": "hook",
       "pauseAfterMs": 200,
       "targets": [
@@ -68,8 +68,8 @@
     },
     {
       "speaker": "akai",
-      "text": "他说申请材料确实是假的，家里最近困难，那笔奖学金对他不是小事。",
-      "en": "He said the application materials were fake, his family's tight on money lately, and that scholarship isn't small money for him.",
+      "text": "他说举报信确实是他写的。他家里最近也困难，那笔奖学金对他不是小事。",
+      "en": "He said he did write the report. His family's been struggling lately too; that scholarship isn't small money for him.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -95,8 +95,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "讲道理啊，他家里困难是一回事，一时糊涂造假材料是另一回事，两件事得分开看。",
-      "en": "Honestly, his family being broke is one thing, faking the materials in a moment of foolishness is another — you have to look at them separately.",
+      "text": "讲道理啊，他家里困难是一回事，一时糊涂去举报别人是另一回事，两件事得分开看。",
+      "en": "Look, his family struggling is one thing; reporting someone in a moment of madness is another. We have to separate them.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -115,8 +115,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "那队友知道举报信是谁写的吗？你们俩关系会不会伤和气啊？",
-      "en": "Does your teammate know who wrote the report? Won't this hurt your friendship?",
+      "text": "那举报信是他自己想出来的？你们俩不会因为这事伤和气吧？",
+      "en": "So did he come up with the report himself? This won't ruin things between you two, will it?",
       "tone": "curious",
       "pauseAfterMs": 200
     },
@@ -232,16 +232,6 @@
       "en": "Fine, fine. How I feel? Angry and sad at the same time — like the cafeteria's combo meal, everything mixed together.",
       "tone": "confiding",
       "pauseAfterMs": 300
-    },
-    {
-      "speaker": "laowang",
-      "text": "总之这事没完。要是你朋友被人拉着做人情、坑了你一把，你原谅还是查到底？",
-      "en": "Anyway, this isn't over. If your friend got roped into doing someone a favor and burned you, would you forgive or keep digging?",
-      "tone": "invite",
-      "pauseAfterMs": 600,
-      "targets": [
-        "expr:zuo-ren-qing"
-      ]
     }
   ],
   "targets": [
@@ -359,27 +349,26 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9279069767441861,
-    "challengeShare": 0.11574074074074074,
+    "knownCoverage": 0.9251207729468599,
+    "challengeShare": 0.11778846153846154,
     "coverageByLevel": {
-      "1": 0.5465116279069767,
-      "2": 0.713953488372093,
-      "3": 0.8186046511627907,
-      "4": 0.8558139534883721,
-      "5": 0.8976744186046511,
-      "6": 0.9279069767441861,
-      "7": 0.9767441860465116
+      "1": 0.5579710144927537,
+      "2": 0.7270531400966184,
+      "3": 0.8236714975845411,
+      "4": 0.8526570048309179,
+      "5": 0.8961352657004831,
+      "6": 0.9251207729468599,
+      "7": 0.9758454106280193
     },
     "aboveLevel": [
       "从头",
       "圈子",
       "开口",
+      "举报",
       "认错",
       "愣",
       "一回事",
-      "造假",
       "借口",
-      "举报",
       "和气",
       "把手",
       "辞",
@@ -388,9 +377,8 @@
       "惊",
       "一头",
       "正经",
-      "搅",
-      "坑"
+      "搅"
     ],
-    "gradedAt": "2026-12-13T01:58:37.421Z"
+    "gradedAt": "2026-12-13T02:29:50.393Z"
   }
 }

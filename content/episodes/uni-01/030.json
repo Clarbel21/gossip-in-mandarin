@@ -7,7 +7,7 @@
   "title": "阿凯内疚了",
   "teaser": "大刘的行踪是阿凯说漏的嘴，这下他坐不住了。",
   "teaserEn": "Akai realizes HE was the one who leaked Daliu's schedule — and now he can't sit still.",
-  "previously": "上集有人举报大刘家里根本不困难，材料还是从院办流出来的；三人正纠结要不要当面问大刘，大刘却提前回来，还带着从不说话的小孙。",
+  "previously": "阿凯翻聊天记录，发现队友上个月问过他：大刘每天几点出门？",
   "cast": [
     {
       "id": "laowang",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "akai",
-      "text": "那啥，我想起来了，昨天我跟队友吃饭，把大刘几点出门、常去哪个食堂，全说了。",
-      "en": "Wait, I just remembered — yesterday when I ate with my teammate, I told him everything about Daliu: when he leaves, which canteen he goes to.",
+      "text": "那啥，我想起来了，上个月我跟队友吃饭，把大刘几点出门、常去哪个食堂，全说了。",
+      "en": "Um, I remember now. Last month at dinner with my teammate, I told him everything — when Daliu leaves, which canteen he goes to.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -68,8 +68,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "而且大刘回来那天，那脸色，我到现在仍旧记得，跟结了冰似的。",
-      "en": "And Daliu's face when he came back that day — I still remember it, like it had frozen over.",
+      "text": "而且大刘回来那天那脸色，我到现在还记得，冷得跟冰似的。",
+      "en": "And Daliu's face the day he came back — I still remember it, cold as ice.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -206,16 +206,6 @@
       "en": "Let him go, we can't stop him anyway. But Akai — you report back to us, got it?",
       "tone": "teasing",
       "pauseAfterMs": 600
-    },
-    {
-      "speaker": "akai",
-      "text": "行行行。那换你们说说：要是把朋友的事说漏了嘴，你会怎么收场？",
-      "en": "Fine, fine. Now you tell me: if you leaked a friend's private info, how would you fix it?",
-      "tone": "invite",
-      "pauseAfterMs": 0,
-      "targets": [
-        "expr:shou-chang"
-      ]
     }
   ],
   "targets": [
@@ -314,22 +304,21 @@
   "createdAt": "2026-12-13T01:57:47.785Z",
   "focus": {
     "words": [
-      "仍旧",
       "总量"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9278350515463918,
-    "challengeShare": 0.09536082474226804,
+    "knownCoverage": 0.9239130434782609,
+    "challengeShare": 0.10054347826086957,
     "coverageByLevel": {
-      "1": 0.6237113402061856,
-      "2": 0.7603092783505154,
-      "3": 0.8247422680412371,
-      "4": 0.8711340206185567,
-      "5": 0.9097938144329897,
-      "6": 0.9278350515463918,
-      "7": 0.979381443298969
+      "1": 0.6168478260869565,
+      "2": 0.7581521739130435,
+      "3": 0.8206521739130435,
+      "4": 0.8695652173913043,
+      "5": 0.904891304347826,
+      "6": 0.9239130434782609,
+      "7": 0.9782608695652174
     },
     "aboveLevel": [
       "吹牛",
@@ -348,6 +337,6 @@
       "哎",
       "拦"
     ],
-    "gradedAt": "2026-12-13T01:57:47.794Z"
+    "gradedAt": "2026-12-13T02:29:31.802Z"
   }
 }

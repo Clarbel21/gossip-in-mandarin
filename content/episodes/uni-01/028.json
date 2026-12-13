@@ -38,8 +38,8 @@
     },
     {
       "speaker": "akai",
-      "text": "诶，这屋里冷气怎么突然这么足啊，怪冷的我跟你说。",
-      "en": "Huh, why did the air in this room suddenly turn so cold? It's freezing, honestly.",
+      "text": "诶，这屋里气氛怎么突然这么冷啊，我跟你说。",
+      "en": "Hey, why did the mood in here suddenly go so cold, I'm telling you.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
@@ -83,8 +83,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "合着你早就知道了？那你刚才闷声不响半天，吓死我们。",
-      "en": "So you knew all along? And you sat there silent the whole time—you scared us half to death.",
+      "text": "什么？你点头了？合着你早就知道了？那你刚才闷声不响半天，吓死我们。",
+      "en": "What? You nodded? So you knew all along? Sitting there silent all this time, you scared us to death.",
       "tone": "surprised",
       "pauseAfterMs": 300,
       "targets": [
@@ -138,8 +138,8 @@
     },
     {
       "speaker": "akai",
-      "text": "……行吧。这消息我不能再往外透风了，咱们四个谁也别说出去。",
-      "en": "...Alright. I can't let this news leak any further—none of us says a word, deal?",
+      "text": "……行吧。这消息我不能再往外透风了，咱们几个谁也别说出去。",
+      "en": "...Fine. I can't let this leak any further. None of us says a word.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -148,8 +148,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "放心放心，这次真的一个字都不发。总之，这事儿就烂在咱们四个肚子里。",
-      "en": "Relax, this time I really won't post a single word. In short, this stays between the four of us.",
+      "text": "放心放心，这次真的一个字都不发。总之，这事儿就烂在咱们几个肚子里。",
+      "en": "Don't worry, not a single word this time. This stays between us.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -271,22 +271,21 @@
   "createdAt": "2026-12-13T01:55:53.378Z",
   "focus": {
     "words": [
-      "冷气",
       "长短"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9188311688311688,
-    "challengeShare": 0.11935483870967742,
+    "knownCoverage": 0.919093851132686,
+    "challengeShare": 0.1157556270096463,
     "coverageByLevel": {
-      "1": 0.5974025974025974,
-      "2": 0.762987012987013,
-      "3": 0.827922077922078,
-      "4": 0.8636363636363636,
-      "5": 0.8896103896103896,
-      "6": 0.9188311688311688,
-      "7": 0.961038961038961
+      "1": 0.6019417475728155,
+      "2": 0.7702265372168284,
+      "3": 0.8349514563106796,
+      "4": 0.8673139158576052,
+      "5": 0.8932038834951457,
+      "6": 0.919093851132686,
+      "7": 0.9611650485436893
     },
     "aboveLevel": [
       "谱",
@@ -301,6 +300,6 @@
       "点心",
       "探"
     ],
-    "gradedAt": "2026-12-13T01:55:53.386Z"
+    "gradedAt": "2026-12-13T02:29:31.782Z"
   }
 }

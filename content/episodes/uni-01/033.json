@@ -7,7 +7,7 @@
   "title": "半夜三点睡不着",
   "teaser": "老王失眠到天亮，婷婷连夜整理证据，阿凯劝他别连累队友——大刘突然发来一条消息。",
   "teaserEn": "Lao Wang can't sleep, Tingting preps the evidence overnight, Akai warns about dragging teammates in — then Daliu texts out of nowhere.",
-  "previously": "上集阿凯说漏了大刘的行踪，大刘认了是替人做人情，还带回从不说话的小孙，奖学金的疑云越来越浓。",
+  "previously": "线索指向学生会副主席。主席说他早有怀疑，还当面问老王：会上，你能不能站出来当证人？",
   "cast": [
     {
       "id": "laowang",
@@ -162,8 +162,8 @@
     },
     {
       "speaker": "akai",
-      "text": "行吧，你是班长，你说了算。哎不行，先说吃的，我饿得能吃下一头牛。",
-      "en": "Alright, you're the class monitor, your call. But wait — food first, I'm so hungry I could eat a whole cow.",
+      "text": "行吧，你是班长，你说了算。",
+      "en": "Fine, you're the monitor, it's your call.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -207,8 +207,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "总之他肯定知道点什么。换你在我们这儿，是让我作证，还是劝我算了？",
-      "en": "Either way he definitely knows something. If you were us, would you tell me to testify, or to let it go?",
+      "text": "总之他肯定知道点什么。明天，咱们得先去找大刘。",
+      "en": "Anyway, he definitely knows something. Tomorrow we go to Daliu first.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -325,16 +325,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9353233830845771,
-    "challengeShare": 0.11442786069651742,
+    "knownCoverage": 0.9368421052631579,
+    "challengeShare": 0.11052631578947368,
     "coverageByLevel": {
-      "1": 0.5920398009950248,
-      "2": 0.7412935323383084,
-      "3": 0.8308457711442786,
-      "4": 0.8731343283582089,
-      "5": 0.9054726368159204,
-      "6": 0.9353233830845771,
-      "7": 0.9825870646766169
+      "1": 0.5921052631578947,
+      "2": 0.7447368421052631,
+      "3": 0.8342105263157895,
+      "4": 0.8789473684210526,
+      "5": 0.9105263157894737,
+      "6": 0.9368421052631579,
+      "7": 0.9815789473684211
     },
     "aboveLevel": [
       "翻来覆去",
@@ -350,11 +350,10 @@
       "幕",
       "捂",
       "一早",
-      "一头",
       "震",
       "从来不",
       "常理"
     ],
-    "gradedAt": "2026-12-13T02:00:12.813Z"
+    "gradedAt": "2026-12-13T02:29:50.415Z"
   }
 }
