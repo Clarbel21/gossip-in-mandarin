@@ -161,8 +161,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "我才没难过。……好吧，其实心里没底。五千块、晚星文化、瓜田李下，这几环到底怎么连的，我像个盲人摸路。",
-      "en": "I'm not upset... fine, honestly I have no idea what's going on. The 5k, Wanxing Culture, Guatian Lixia—how do these pieces connect? I'm like a blind person groping for the road.",
+      "text": "我才没难过。……好吧，其实心里没底。五千块、晚星文化、瓜田李下，这几环到底怎么连的，我一点头绪都没有。",
+      "en": "I'm not upset. ...Okay, honestly I'm unsure. The five thousand, Wanxing Culture, Guatian Lixia — how do they connect? I have no clue.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -171,8 +171,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "钱一转出去就进了黑箱，所以查到真人才难。",
-      "en": "Once the money leaves, it goes into a black box—that's why tracing the real person is so hard.",
+      "text": "钱转来转去，绕了好几层空壳公司，所以查到真人才难。",
+      "en": "The money goes round through layers of shell companies, so finding the real person is hard.",
       "tone": "thoughtful",
       "pauseAfterMs": 200
     },
@@ -188,8 +188,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "现在才承认？秘书长们消息灵通得很嘛。",
-      "en": "Only admitting that now? Very well-informed, Mr. Secretary-General.",
+      "text": "现在才承认？平时不是消息灵通得很嘛。",
+      "en": "Only admitting it now? Aren't you usually so well informed?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -351,23 +351,20 @@
   },
   "createdAt": "2026-12-13T01:27:35.479Z",
   "focus": {
-    "words": [
-      "盲人",
-      "秘书长"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9101123595505618,
-    "challengeShare": 0.14285714285714285,
+    "knownCoverage": 0.9066666666666666,
+    "challengeShare": 0.141280353200883,
     "coverageByLevel": {
-      "1": 0.5550561797752809,
-      "2": 0.6853932584269663,
-      "3": 0.7910112359550562,
-      "4": 0.8449438202247191,
-      "5": 0.8719101123595505,
-      "6": 0.9101123595505618,
-      "7": 0.9730337078651685
+      "1": 0.5533333333333333,
+      "2": 0.6866666666666666,
+      "3": 0.7955555555555556,
+      "4": 0.8444444444444444,
+      "5": 0.8733333333333333,
+      "6": 0.9066666666666666,
+      "7": 0.9711111111111111
     },
     "aboveLevel": [
       "帖子",
@@ -383,6 +380,7 @@
       "粉",
       "冤",
       "公道",
+      "壳",
       "灵通",
       "截",
       "备份",
@@ -390,6 +388,6 @@
       "深夜",
       "瞪"
     ],
-    "gradedAt": "2026-12-13T01:27:35.488Z"
+    "gradedAt": "2026-12-13T01:53:53.752Z"
   }
 }
