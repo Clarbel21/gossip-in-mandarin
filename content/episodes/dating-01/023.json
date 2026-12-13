@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-023",
+  "seriesId": "dating-01",
+  "episode": 23,
+  "level": 6,
+  "title": "王先生真栽了",
+  "teaser": "王先生不回消息躲着苏苏妈，小雅一查：这回不是吹牛，是真被骗了。",
+  "teaserEn": "Mr. Wang has gone silent — Xiaoya digs in and finds out he really got scammed this time.",
+  "previously": "上集大学老师突然杀到火锅店，正好跟门口的老周撞了个正着，一个进也不是走也不是，小雅夹在中间一脸懵。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "先别点菜，我跟你们说个事。我妈那边王先生，整整两周不回消息了，电话不接，微信装死。",
+      "en": "Hold off on ordering — I've got something to tell you. Mr. Wang, from my mom's side, has been ghosting for two whole weeks. Won't answer calls, dead silent on WeChat.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧，上周不还晒驾驶游艇的照片吗？这么快就凉了？",
+      "en": "No way — wasn't he just posting yacht-driving photos last week? Over this fast?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我妈都急了，天天问我是不是要吹。你们帮我分析分析。",
+      "en": "My mom's freaking out, asking me daily if it's falling apart. Help me analyze this.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。我上周刚跟他吃过一顿饭，说到项目细节他就支支吾吾。我就纳闷了，这人什么时候这么嘴严过？",
+      "en": "Hold it. I just had dinner with him last week — whenever the project details came up, he got all evasive. I was puzzled. Since when has this guy been so tight-lipped?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-jiu-na-men-le",
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "对，我后来套话也没套出来。他以前吹牛恨不得开新闻发布会，突然闭嘴肯定有事。",
+      "en": "Right, I tried fishing for info later and got nothing. He used to brag like he was holding a press conference. Going suddenly quiet means something's up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tao-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "所以我让做金融的朋友查了一下。果不其然——他真被人骗了。",
+      "en": "So I had a finance friend of mine look into it. Sure enough — he really got scammed.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:guo-bu-qi-ran"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "啊？骗了多少？",
+      "en": "What? How much?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "投了个乡村射击俱乐部加电车充电站的项目，说覆盖三个城镇，钱全打水漂。",
+      "en": "He put money into some rural shooting club plus EV-charging-station project — supposedly covering three towns. All the money's gone.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "射击俱乐部？在一个村庄里建射击场？这项目听着就不对劲啊。",
+      "en": "A shooting club? Built in a village? That project sounded off from the start.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "对方还给他画饼，说什么村里妇女排着队来充电，电力的供给马上就不够用了。连这都信。",
+      "en": "The guy even painted him a picture — village women lining up to charge their cars, the power supply about to run short. And he bought it.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，骗子讲故事真的一套一套的，编得有鼻子有眼，照片都有，晒驾驶游艇、跟领导合影。",
+      "en": "I'm telling you, scammers spin stories like pros — detailed down to the last detail, with photos: yacht-driving shots, group photos with officials.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "所以他是自作自受，谁让他当初吹得那么大，海归精英人设，现在有苦说不出，只能躲着不回消息。",
+      "en": "So he brought it on himself — bragging so big about his overseas-elite persona. Now he can't voice his misery and can only hide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-ku-shuo-bu-chu",
+        "expr:zi-zuo-zi-shou"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，人家都栽这么大的跟头了，你们还落井下石。",
+      "en": "You guys are terrible — the man took such a huge fall and you're piling on.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "话说回来，他躲着你妈，八成也是不想让相亲黄得太难看，想缓过来再说。",
+      "en": "That said, he's probably dodging your mom because he doesn't want the matchmaking to fall apart too ugly — planning to explain once he recovers.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "那我现在纠结的是，到底要不要告诉我妈。她那个人才库吹了多少年，脸往哪儿搁。",
+      "en": "My real dilemma is whether to tell my mom. She's bragged about her talent-pool for years — where would she put her face?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "瞒着只会更闹心，纸包不住火，她迟早知道，到时候还觉得你俩合伙骗她。",
+      "en": "Hiding it will only stress you out more — you can't wrap fire in paper. She'll find out eventually and think you two conspired to deceive her.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你妈那个人精，闻着味儿就知道了。我猜她早就猜到了，还愣是装不知道，等你先开口。",
+      "en": "Your mom's a sharp one — she smells it already. I bet she guessed long ago but still keeps pretending not to know, waiting for you to speak first.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "……你还别说，真有可能。她最近老在饭桌上欲言又止的。",
+      "en": "...You might be right, actually. She keeps starting to say something at dinner then stopping herself.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "那王先生这相亲算是彻底黄了吧？可惜了，人其实还挺真诚的。",
+      "en": "So the matchmaking's completely done for then? Kind of a shame — he was actually pretty sincere.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "等一下。我把你妈人才库的名单调出来，跟骗子信息对一下……",
+      "en": "Wait. Let me pull up your mom's talent-pool list and cross-check it with the scammer's info...",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "怎么了？你脸色不太对。",
+      "en": "What's wrong? Your face just changed.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这下好了。骗王先生的这个人，居然也在你妈的人才库里，编号还挺靠前。",
+      "en": "Well, this is great. The guy who scammed Mr. Wang is actually in your mom's talent pool too — with a pretty high-ranking number.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:zhe-xia-hao-le"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧！那到底是谁给谁下的套啊？",
+      "en": "No way! So who set a trap for whom?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我妈该不会……拿王先生当鱼饵了吧？你们说我下周回家怎么开口？",
+      "en": "Don't tell me my mom... used Mr. Wang as bait? How am I supposed to bring this up when I go home next week?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:you-ku-shuo-bu-chu",
+      "term": "有苦说不出",
+      "pinyin": "yǒu kǔ shuō bu chū",
+      "meaningEn": "to suffer in silence; unable to voice one's grievance",
+      "register": "spoken",
+      "example": "帮朋友搬家扭了腰，还得笑着说没事，真是有苦说不出。",
+      "exampleEn": "I threw out my back helping a friend move but had to smile and say I was fine — suffering in silence.",
+      "meaningZh": "心里委屈或难受，但没法说出口",
+      "usageNote": "Describes situations where complaining would make things worse, so one keeps quiet. Sympathetic or wry tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zi-zuo-zi-shou",
+      "term": "自作自受",
+      "pinyin": "zì zuò zì shòu",
+      "meaningEn": "to reap what one sows; to have only oneself to blame",
+      "register": "spoken",
+      "example": "熬夜看球第二天迟到挨骂，纯属自作自受。",
+      "exampleEn": "Staying up to watch the game and then getting scolded for being late — that's entirely on him.",
+      "meaningZh": "自己做的错事，后果由自己承担",
+      "usageNote": "Blunt and slightly cold — implies 'you asked for it.' Use carefully with friends; it can sound unsympathetic.",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-jiu-na-men-le",
+      "term": "我就纳闷了",
+      "pinyin": "wǒ jiù nàmèn le",
+      "meaningEn": "I was wondering / that puzzled me",
+      "register": "spoken",
+      "example": "我就纳闷了，快递怎么三天没动，原来地址写错了。",
+      "exampleEn": "I kept wondering why the package hadn't moved for three days — turns out the address was wrong.",
+      "meaningZh": "表示一直想不明白某件事",
+      "usageNote": "Very colloquial opener when recounting something odd. Often precedes the explanation of what turned out to be going on.",
+      "level": 6
+    },
+    {
+      "id": "expr:guo-bu-qi-ran",
+      "term": "果不其然",
+      "pinyin": "guǒ bù qí rán",
+      "meaningEn": "sure enough; just as expected",
+      "register": "neutral",
+      "example": "他说这周一定交稿，果不其然又拖了。",
+      "exampleEn": "He swore he'd submit this week — and sure enough, he delayed again.",
+      "meaningZh": "事情果然和预料的一样",
+      "usageNote": "Slightly formal but common in speech when a suspicion gets confirmed. Often said with a satisfied or rueful tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-xia-hao-le",
+      "term": "这下好了",
+      "pinyin": "zhè xià hǎo le",
+      "meaningEn": "well, great — now look what happened (sarcastic)",
+      "register": "spoken",
+      "example": "钥匙锁车里了，这下好了，只能等开锁师傅。",
+      "exampleEn": "Locked the keys in the car — great, now we just have to wait for the locksmith.",
+      "meaningZh": "反话，表示事情变糟了",
+      "usageNote": "Sarcastic — 'hǎo' (good) means the opposite. Used when a situation suddenly gets worse or more complicated.",
+      "level": 6
+    },
+    {
+      "id": "expr:you-bi-zi-you-yan",
+      "term": "有鼻子有眼",
+      "pinyin": "yǒu bízi yǒu yǎn",
+      "meaningEn": "described in vivid, convincing detail (often false)",
+      "register": "spoken",
+      "example": "同事把八卦说得有鼻子有眼，结果全是编的。",
+      "exampleEn": "A coworker told the gossip in vivid detail — turns out it was all made up.",
+      "meaningZh": "把事情说得活灵活现、煞有介事",
+      "usageNote": "Often used with a hint of doubt — the story sounds detailed and real, but might be made up.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tao-hua",
+    "expr:zui-yan",
+    "expr:hua-shuo-hui-lai"
+  ],
+  "mission": {
+    "question": "王先生栽了跟头，你觉得苏苏该不该把被骗的事告诉她妈？告诉我为什么。",
+    "questionEn": "Mr. Wang took a fall — do you think Susu should tell her mom he got scammed? Why or why not?",
+    "mustUse": [
+      "expr:zi-zuo-zi-shou"
+    ],
+    "starter": "我觉得……因为王先生可以说是自作自受，但是……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:13:36.530Z",
+  "focus": {
+    "words": [
+      "射击",
+      "驾驶",
+      "村庄",
+      "供给",
+      "妇女",
+      "城镇",
+      "电车"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9278131634819533,
+    "challengeShare": 0.10615711252653928,
+    "coverageByLevel": {
+      "1": 0.564755838641189,
+      "2": 0.7303609341825902,
+      "3": 0.7940552016985138,
+      "4": 0.8365180467091295,
+      "5": 0.8980891719745223,
+      "6": 0.9278131634819533,
+      "7": 0.9723991507430998
+    },
+    "aboveLevel": [
+      "吹牛",
+      "恨不得",
+      "发布会",
+      "覆盖",
+      "漂",
+      "合影",
+      "精英",
+      "设",
+      "栽",
+      "缓",
+      "吹了",
+      "搁",
+      "瞒",
+      "迟早",
+      "合伙",
+      "愣",
+      "不知",
+      "开口",
+      "别说",
+      "编号"
+    ],
+    "gradedAt": "2026-12-13T03:13:36.541Z"
+  }
+}

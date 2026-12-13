@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-029",
+  "seriesId": "dating-01",
+  "episode": 29,
+  "level": 6,
+  "title": "一张纸条的悬念",
+  "teaser": "婚礼有惊无险办完了，可大学老师当众递给小雅一张纸条——下周五，换他请客，地点还不在火锅店。",
+  "teaserEn": "The wedding went off without a hitch — but the professor handed Xiaoya a note in front of everyone: next Friday, it's his treat, and not at the hotpot place.",
+  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟门口的老周撞了个正着。散场时苏苏妈妈把翻烂的人才库塞给苏苏：以后你说了算。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "停停停，筷子先放下——婚礼复盘会现在开始，限时发言。",
+      "en": "Stop, stop, chopsticks down — the wedding debrief starts now, timed speeches only.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "三句话。多一句，我就把你那份虾滑涮了。",
+      "en": "Three sentences. One more, and I'm throwing your shrimp paste into the hotpot.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "第一句：婚礼当天早上毛肚全断货，店里手忙脚乱，我妈都想亲自上阵了。",
+      "en": "First sentence: that morning the tripe supply ran out completely, the whole place was in a frantic rush — even my mom wanted to step in herself.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shou-mang-jiao-luan"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "然后我出场了！连夜开车去东莞拉货，天亮才到，肩膀到现在还疼得抬不起来。幸好虚惊一场，宾客没饿着。",
+      "en": "Then I stepped up! Drove overnight to Dongguan for supplies, got back at dawn — my shoulder still hurts too much to lift. Luckily it was a false alarm, nobody went hungry.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xu-jing-yi-chang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "时间线呢？你凌晨五点发的是方向盘自拍。",
+      "en": "Where's the timeline? At 5 a.m. you posted a steering-wheel selfie.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "我作证，欢迎横幅都是他凌晨拿打印纸做的，字还歪着。",
+      "en": "I can vouch for him — the welcome banner was made by him before dawn out of printer paper, and the characters were crooked.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "关键时刻挑大梁的是我好吗？你们怎么这样？",
+      "en": "I'm the one who carried the team at the critical moment, okay? Why are you two like this?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:tiao-da-liang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "挑大梁？顺便路上接了Coco三个电话吧。",
+      "en": "Carried the team? Meanwhile you took three calls from Coco on the road.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:tiao-da-liang"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我帮腔一句：他这次真靠谱，综合评分八分。",
+      "en": "Let me back him up here: he was genuinely reliable this time, overall score eight.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bang-qiang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你看，苏苏都说靠谱……等等，才八分？",
+      "en": "See, even Susu says I'm reliable… wait, only an eight?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "好了，我问正事：到底谁把婚礼日期透风给大学老师的？他不但来了，还主持了流程。",
+      "en": "Okay, serious question: who leaked the wedding date to the professor? Not only did he show up, he emceed the whole thing.",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "对啊，他还搬桌子，跟办自己家的事似的。",
+      "en": "Right, he even moved tables around like it was his own family's event.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我说的。我就提了一句，人家正好路过。",
+      "en": "I did. I mentioned it once — he happened to be passing by.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "路过？穿着西装路过？阿诚，对个眼神——你俩是不是在闹别扭？",
+      "en": "Passing by? In a suit? Acheng, eye contact — are you two having a little lovers' quarrel?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-bie-niu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我就说嘛！闹别扭才需要和好啊，哈哈。",
+      "en": "I knew it! You only make up after a quarrel, haha.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-bie-niu"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。证据呢？",
+      "en": "Stop. Where's your evidence?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "证据写在你们俩脸上。我复述一下现场——他当众递给你一张纸条，还说了句'多谢上次救场'。",
+      "en": "The evidence is written on both your faces. Let me reenact the scene — he handed you a note in front of everyone and said, 'Thanks for bailing us out last time.'",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiu-chang",
+        "expr:dang-zhong"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "普通道谢。他那帮学生的辩论水平停留在小学生水平，他忍不住指点两句罢了。",
+      "en": "An ordinary thank-you. His students' debate skills are stuck at grade-school level — he just can't help offering a few pointers.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "救场的是我！那老师就搬了两张桌子……",
+      "en": "I'm the one who saved the day! That professor only moved a couple of tables…",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:jiu-chang"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "哎哎，人家研究海湾安全、给政党刊物写评论的，搬桌子也是脑力劳动。",
+      "en": "Hey hey, the man researches Gulf security and writes commentary for party journals — moving tables is intellectual labor too.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "跟你有什么关系，多管闲事。",
+      "en": "What's it got to do with you? Stop minding other people's business.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "综合复盘：横幅、唱歌环节、他抢着结账……好了，纸条内容念一下？",
+      "en": "Full recap: the banner, the singing, him fighting to pay the bill… Okay, now read out the note?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "'下周五，换我请你，不在火锅店。'就一句。",
+      "en": "'Next Friday, my treat — not at the hotpot place.' That's all it says.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧！换他请客？地点呢？地点呢？！",
+      "en": "No way! His treat? Where? Where?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "不在火锅店！这是从毛肚到西餐的飞跃啊！是不是哪个海湾边的餐厅？",
+      "en": "Not the hotpot place! That's a leap from tripe to fine dining! Is it some restaurant by a bay?",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "到了就知道了。对了，老周上周末也约我去他新弄的小菜园摘草莓，我没去。",
+      "en": "You'll find out when we get there. By the way, Lao Zhou also invited me last weekend to pick strawberries at his new little vegetable garden. I didn't go.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "等等，老周也约你？！给点信息啊朋友！",
+      "en": "Hold on, Lao Zhou asked you out too?! Give us some info, friend!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "下周五的事，下周五再说。你们猜吧——你们觉得他是道谢，还是追我？",
+      "en": "Friday's business can wait till Friday. You guys guess — do you think it's a thank-you, or is he pursuing me?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xu-jing-yi-chang",
+      "term": "虚惊一场",
+      "pinyin": "xū jīng yī chǎng",
+      "meaningEn": "a false alarm; a scare that turns out to be nothing",
+      "register": "spoken",
+      "example": "以为钱包被偷了，结果在另一件外套口袋里，真是虚惊一场。",
+      "exampleEn": "I thought my wallet was stolen, but it turned out to be in my other coat's pocket — what a false alarm.",
+      "meaningZh": "本来以为出了大事，结果什么都没发生",
+      "usageNote": "Common and light in tone; used when something seemed like a big problem but resolved harmlessly. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiu-chang",
+      "term": "救场",
+      "pinyin": "jiù chǎng",
+      "meaningEn": "to save the situation; to bail someone out when things go wrong on the spot",
+      "register": "spoken",
+      "example": "主持人忘词了，多亏同事上台救场。",
+      "exampleEn": "The host forgot his lines — luckily a coworker stepped in to save the show.",
+      "meaningZh": "在出问题的时候及时帮忙，把场面圆回来",
+      "usageNote": "Used for stepping in at the last minute to fix an awkward or failing situation. Neutral, often grateful tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:tiao-da-liang",
+      "term": "挑大梁",
+      "pinyin": "tiǎo dà liáng",
+      "meaningEn": "to play the leading role; to carry the main responsibility",
+      "register": "spoken",
+      "example": "这次项目没人牵头，最后是小李挑了大梁。",
+      "exampleEn": "Nobody was leading this project, so in the end Xiao Li carried it.",
+      "meaningZh": "在重要事情里承担最关键的部分",
+      "usageNote": "Positive and a bit vivid; used when someone takes on the biggest share of a task. Casual but respectful.",
+      "level": 6
+    },
+    {
+      "id": "expr:dang-zhong",
+      "term": "当众",
+      "pinyin": "dāng zhòng",
+      "meaningEn": "in front of everyone; publicly",
+      "register": "neutral",
+      "example": "他当众承认自己记错了日期，还挺坦率的。",
+      "exampleEn": "He admitted in front of everyone that he'd gotten the date wrong — pretty candid of him.",
+      "meaningZh": "当着大家的面",
+      "usageNote": "Neutral word for doing something publicly; often used when the public setting makes things awkward or significant.",
+      "level": 5
+    },
+    {
+      "id": "expr:bang-qiang",
+      "term": "帮腔",
+      "pinyin": "bāng qiāng",
+      "meaningEn": "to chime in and back someone up in a conversation",
+      "register": "spoken",
+      "example": "我跟老板提加薪，同事赶紧帮腔说我的业绩最好。",
+      "exampleEn": "When I asked the boss for a raise, my coworker quickly chimed in that I had the best performance.",
+      "meaningZh": "帮着别人说话、附和补一句",
+      "usageNote": "Casual; often slightly playful, describing someone supporting another person's point mid-conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-bie-niu",
+      "term": "闹别扭",
+      "pinyin": "nào biè niu",
+      "meaningEn": "to sulk; to bicker over hurt feelings (often between people close to each other)",
+      "register": "spoken",
+      "example": "他俩就为谁洗碗的事闹了三天别扭。",
+      "exampleEn": "The two of them sulked over who does the dishes for three whole days.",
+      "meaningZh": "因为小事不开心，互相怄气、不痛快",
+      "usageNote": "Very common and affectionate in tone; usually describes couples or close friends being petty with each other. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:duo-guan-xian-shi",
+      "term": "多管闲事",
+      "pinyin": "duō guǎn xián shì",
+      "meaningEn": "to meddle in other people's business",
+      "register": "spoken",
+      "example": "我们又没吵架，你着什么急，真是多管闲事。",
+      "exampleEn": "We weren't even fighting — why are you worked up? Talk about meddling.",
+      "meaningZh": "管了不该管、跟自己没关系的事",
+      "usageNote": "Can be sharp or teasing depending on tone; mildly critical, but common between close friends without real offense.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tou-feng",
+    "expr:shou-mang-jiao-luan"
+  ],
+  "mission": {
+    "question": "大学老师当众递纸条约小雅下周五吃饭，地点还不告诉别人——你觉得这是朋友道谢，还是在追求？你站哪边？",
+    "questionEn": "The professor handed Xiaoya a note in front of everyone, asking her to dinner next Friday at a secret location. Do you think it's just a thank-you, or is he making a move? Which side are you on?",
+    "mustUse": [
+      "expr:dang-zhong",
+      "expr:nao-bie-niu"
+    ],
+    "starter": "我觉得他就是……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:28:15.759Z",
+  "focus": {
+    "words": [
+      "政党",
+      "海湾"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.91415313225058,
+    "challengeShare": 0.12296983758700696,
+    "coverageByLevel": {
+      "1": 0.5730858468677494,
+      "2": 0.7262180974477959,
+      "3": 0.7958236658932715,
+      "4": 0.839907192575406,
+      "5": 0.877030162412993,
+      "6": 0.91415313225058,
+      "7": 0.9675174013921114
+    },
+    "aboveLevel": [
+      "限",
+      "虾",
+      "涮",
+      "连夜",
+      "肩膀",
+      "幸好",
+      "凌晨",
+      "方向盘",
+      "歪",
+      "顺便",
+      "谱",
+      "流程",
+      "穿着",
+      "眼神",
+      "指点",
+      "哎",
+      "刊物",
+      "火锅",
+      "飞跃"
+    ],
+    "gradedAt": "2026-12-13T03:28:15.766Z"
+  }
+}

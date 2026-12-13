@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-025",
+  "seriesId": "dating-01",
+  "episode": 25,
+  "level": 6,
+  "title": "阿诚的送别锅",
+  "teaser": "阿诚下周一去外地，最后一顿火锅，三个人谁都不肯先说那个走字。",
+  "teaserEn": "Acheng leaves on Monday. One last hotpot night, and none of the three will say the word 'leave' out loud.",
+  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟门口的老周撞了个正着。散场时苏苏妈妈把翻烂的人才库塞给苏苏：以后你说了算。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "老板，老规矩，四人份，毛肚双份，牛肉多来点。",
+      "en": "Boss, the usual—portions for four, extra beef, and double the tripe.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "等会儿，四人份？咱们三个，第四个是谁啊？",
+      "en": "Hold on—for four? There's three of us. Who's the fourth person?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "请……请老板啊，他人呢，他不是回老家了嘛，请他吃个……心意。",
+      "en": "It's for... for the boss! He went back to his hometown, so it's... you know, a gesture.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。老板上个月就走了，你当我的记性在糊弄事儿？",
+      "en": "Stop right there. The boss left last month—you think my memory is just going through the motions?",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hu-nong-shir"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "行吧瞒不住。周一我就去成都当分店教练了，群里都开始欢迎我的到来了。",
+      "en": "Fine, can't hide it. Monday I start as head coach at the Chengdu branch—the group chat's already welcoming me.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "就是那个从飞行员体检刷下来之后，一直闹心的机会？",
+      "en": "You mean the opportunity you'd been stressing over ever since you got cut from the pilot physical?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "对。撸铁再疼我都扛得住，可刷下来那阵，心里空得没边儿。说好了，这一年先不想感情的事，把工作干明白。",
+      "en": "Yeah. Lifting hurts, I can take it—but right after that rejection, I felt empty beyond words. So—deal made: this year, no relationship stuff, just focus on work.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-hao-le"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "去成都给祖国火锅事业添砖加瓦，我们阿诚出息了。",
+      "en": "Off to Chengdu to help build the motherland's hotpot industry. Our Acheng is going places.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句。Coco知道吗？",
+      "en": "Just one question. Does Coco know?",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "她……她肯定……支持我啊。",
+      "en": "She... she definitely... supports me.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，到现在一次视频都没打过，对吧？",
+      "en": "Just one question—you haven't video-called even once, right?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我用数据说话：异地，零视频，信任的桥梁断了一半，综合评分三分。",
+      "en": "Let me put it in numbers: long distance, zero video calls, the bridge of trust half broken. Overall score: three out of ten.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样！人家只是忙……",
+      "en": "How can you two be like this! She's just busy, okay...",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "哎不行，说着说着我真有点舍不得你。哎呀我自己先笑了，笑完更难受。",
+      "en": "Oh no, talking about it, I really am going to miss you. Ha, I'm laughing at myself first—and laughing makes it worse.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:she-bu-de"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你倒好，上周还骂他抢你最后一片毛肚。",
+      "en": "Look at you—last week you were cursing him for stealing your last slice of tripe.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ni-dao-hao"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "牛肉都给你，全是你的，走之前随便抢。",
+      "en": "All the beef's yours. Take it all—grab whatever you want before you go.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "谢了……其实Coco最近消息越来越短，我问怎么了，她又不说，一言难尽。",
+      "en": "Thanks... Actually, Coco's texts have been getting shorter lately. I ask what's wrong, she won't say. It's a long story.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-yan-nan-jin"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住，我就问一句——这消息是你亲眼看到的，还是听谁说的？不管哪种，都别往心里去。",
+      "en": "Hold on, one question—did you see this yourself, or did someone tell you? Either way, don't take it to heart.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wang-xin-li-qu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "行，我尽量。周一之前不胡思乱想。",
+      "en": "Okay, I'll try. No overthinking before Monday.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "事到如今，我妈把人才库全塞给我了，总算让我自己说了算了。",
+      "en": "At this point, my mom handed the whole matchmaker file over to me—at last I get the final say.",
+      "tone": "setup",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "得亏接了这个烫手山芋，不然我现在还在跟编号前十喝咖啡呢。",
+      "en": "Good thing I took on that hot potato, otherwise I'd still be having coffee with candidate number ten.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dei-kui"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "来，碰一个。不说再见啊，说了就走不远了。",
+      "en": "Come on, glasses up. No goodbyes—if we say it, I won't get far.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "一路顺风。……走得再远，周五这个位子给你留着。",
+      "en": "Safe travels. ...No matter how far you go, this seat on Fridays stays yours.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:yi-lu-shun-feng"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "结果第二天，我刚拖着箱子出小区，就看见火锅店门口站着个人，好似在哪见过——是Coco。",
+      "en": "But the next day, right as I rolled my suitcase out of the complex, I saw someone standing at the hotpot shop—someone who looked so familiar. It was Coco.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "她拖着行李箱，瘦了一圈。她说她调回深圳了，本来想给我个惊喜，然后问我：你要走？",
+      "en": "She had her own suitcase, looking thinner. She said she'd transferred back to Shenzhen, meant to surprise me—and then she asked me: you're leaving?",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "我箱子都没来得及放下。你们说，她早不来晚不来，偏偏卡在这天，这趟到底值不值？",
+      "en": "I hadn't even put my suitcase down. Tell me—she couldn't have come earlier or later, it had to be that exact day. Was her trip worth it or not?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-hao-le",
+      "term": "说好了",
+      "pinyin": "shuō hǎo le",
+      "meaningEn": "we agreed; it's been settled (often used to remind someone of a promise, including one to oneself)",
+      "register": "spoken",
+      "example": "说好了谁先到家谁做饭，你别想赖。",
+      "exampleEn": "We agreed whoever gets home first cooks—don't even try to get out of it.",
+      "meaningZh": "事先约好、商量定了；也常用来提醒自己或别人别忘了约定",
+      "usageNote": "Very common in daily talk. Can remind others of a deal, or mark a resolution you made to yourself. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:she-bu-de",
+      "term": "舍不得",
+      "pinyin": "shě bu de",
+      "meaningEn": "to be reluctant to part with someone or something; to hate to let go",
+      "register": "spoken",
+      "example": "养了五年的猫要送给朋友了，我真舍不得。",
+      "exampleEn": "I've had my cat for five years and now I have to give her to a friend—I really can't bear to.",
+      "meaningZh": "对人对物不忍心分开、放弃",
+      "usageNote": "Warm, everyday word for reluctance to part. Works for people, things, habits. Never rude.",
+      "level": 4
+    },
+    {
+      "id": "expr:yi-lu-shun-feng",
+      "term": "一路顺风",
+      "pinyin": "yí lù shùn fēng",
+      "meaningEn": "bon voyage; have a smooth trip",
+      "register": "spoken",
+      "example": "你赶飞机吧，一路顺风，到了报个平安。",
+      "exampleEn": "Go catch your flight—have a safe trip, and let us know when you land.",
+      "meaningZh": "祝福别人旅途平安顺利",
+      "usageNote": "Standard farewell for someone traveling. Friendly and warm; fine with colleagues, friends, family.",
+      "level": 5
+    },
+    {
+      "id": "expr:dei-kui",
+      "term": "得亏",
+      "pinyin": "děi kuī",
+      "meaningEn": "luckily; thankfully (it's a good thing that...)",
+      "register": "spoken",
+      "example": "得亏出门前看了眼天气预报，不然又得淋成落汤鸡。",
+      "exampleEn": "Thank goodness I checked the weather before heading out, or I'd have been soaked again.",
+      "meaningZh": "幸好、多亏",
+      "usageNote": "Northern colloquial, same family as 多亏. Relaxed, grateful tone; very common in chat.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-yan-nan-jin",
+      "term": "一言难尽",
+      "pinyin": "yì yán nán jìn",
+      "meaningEn": "it's a long story; too complicated to explain in a few words",
+      "register": "spoken",
+      "example": "问我换工作的事？一言难尽，改天慢慢聊。",
+      "exampleEn": "You're asking about my job change? It's a long story—let's talk another time.",
+      "meaningZh": "事情复杂，一句话说不清楚",
+      "usageNote": "Used to dodge a question politely or signal the situation is messy. Not rude, slightly resigned tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:wang-xin-li-qu",
+      "term": "往心里去",
+      "pinyin": "wǎng xīn lǐ qù",
+      "meaningEn": "to take something to heart; to let words or gossip affect you",
+      "register": "spoken",
+      "example": "他就是随口一句玩笑，你别往心里去。",
+      "exampleEn": "He was just joking—don't take it to heart.",
+      "meaningZh": "把别人的话或传闻当真、放在心上",
+      "usageNote": "Most often in the negative: 别往心里去 / 别往心里去那些话. Comforting, kindly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-dao-hao",
+      "term": "你倒好",
+      "pinyin": "nǐ dào hǎo",
+      "meaningEn": "look at you / nice going you (pointing out someone's contradiction or nerve, half-teasing)",
+      "register": "spoken",
+      "example": "你倒好，让我少玩手机，自己刷到半夜。",
+      "exampleEn": "Nice going—you tell me to cut back on my phone, then you scroll till midnight yourself.",
+      "meaningZh": "指责对方言行相反或不讲理，带点讽刺的嗔怪",
+      "usageNote": "Mild sarcasm between friends or family; points out the other person's double standard. Playful or lightly annoyed depending on tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shi-dao-ru-jin",
+    "expr:hu-nong-shir"
+  ],
+  "mission": {
+    "question": "Coco早不说晚不说，偏偏卡在阿诚要走的前一天调回深圳——你觉得这是巧合，还是有人提前走漏了消息？她这一趟，值不值？",
+    "questionEn": "Coco moved back to Shenzhen exactly one day before Acheng leaves—coincidence, or did someone leak the news? Was her trip worth it?",
+    "mustUse": [
+      "expr:shuo-hao-le",
+      "expr:wang-xin-li-qu"
+    ],
+    "starter": "我觉得这事儿绝不巧……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:16:05.166Z",
+  "focus": {
+    "words": [
+      "到来",
+      "桥梁",
+      "好似",
+      "飞行员",
+      "祖国"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9354838709677419,
+    "challengeShare": 0.10368663594470046,
+    "coverageByLevel": {
+      "1": 0.6221198156682027,
+      "2": 0.7511520737327189,
+      "3": 0.8294930875576036,
+      "4": 0.8755760368663594,
+      "5": 0.9009216589861752,
+      "6": 0.9354838709677419,
+      "7": 0.9792626728110599
+    },
+    "aboveLevel": [
+      "规矩",
+      "他人",
+      "心意",
+      "记性",
+      "瞒",
+      "扛",
+      "火锅",
+      "砖",
+      "瓦",
+      "出息",
+      "哎",
+      "哎呀",
+      "胡思乱想",
+      "烫",
+      "编号",
+      "位子",
+      "小区",
+      "偏偏"
+    ],
+    "gradedAt": "2026-12-13T03:16:05.176Z"
+  }
+}

@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-030",
+  "seriesId": "dating-01",
+  "episode": 30,
+  "level": 6,
+  "title": "小雅没来，锅都白涮了",
+  "teaser": "小雅第一次缺席周五局，苏苏和阿诚瞎猜她的约会进展，结果全猜错，还差点把八卦当新闻传出去。",
+  "teaserEn": "Xiaoya skips Friday hotpot for the first time. Susu and Acheng gossip wildly about her date — and get everything wrong.",
+  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟门口的老周撞了个正着。散场时苏苏妈妈把翻烂的人才库塞给苏苏：以后你说了算。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "锅都点好了，你们看她那个位子——空的。",
+      "en": "The pot's already ordered — look at her seat. Empty.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，小雅周五缺席？不可能，太阳打西边出来了。",
+      "en": "I'm telling you, Xiaoya missing Friday hotpot? Impossible. Pigs would fly first.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:que-xi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我发消息她也不回。耍我呢吧，人呢？",
+      "en": "She's not answering my texts either. Is she messing with us? Where is she?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shua-wo-ne"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "先涮着先涮着。对了，我有内部消息——上周小雅见过老周了。",
+      "en": "Let's just start eating. Oh, I have inside info — Xiaoya met up with Lao Zhou last week.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:nei-bu-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "真的假的？谁跟你说的？",
+      "en": "Seriously? Who told you?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "反正消息可靠。我猜，老周约她摘草莓道歉那次，其实成了。",
+      "en": "Reliable source, trust me. My guess: that strawberry-picking apology date actually happened.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "来来来，你们帮我分析分析。我给老周拉个表，综合评分六分起步。",
+      "en": "Okay, help me break this down. I'm making a spreadsheet on Lao Zhou. Starting score: six out of ten.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你这跟健身看体重一样，光看数字不行，得看体脂、看趋势。",
+      "en": "That's like judging fitness by weight alone — you gotta look at body fat, at the trend.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "行，那趋势是——上次不回消息，这次一起摘草莓，下一步是不是求婚？",
+      "en": "Fine, so the trend is: ignored texts last time, strawberry date now — next step, a proposal?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的有可能！我跟我对象当年也是，三个月就……",
+      "en": "Totally possible! My girlfriend and I, back then, after just three months—",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "打住打住，我们这是瞎猜，你别越说越像真事儿。",
+      "en": "Stop stop — we're just guessing wildly, don't make it sound like fact.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-cai"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "【消息】你们俩是不是在传闲话？我在录音棚旁边，听得到，别瞎说。",
+      "en": "[text] Are you two spreading gossip? I'm right next to the recording studio — I can hear you. Don't.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "acheng",
+      "text": "她在录音棚旁边？那她根本不在约会啊！吓我一跳，你们怎么这样。",
+      "en": "She's next to a recording studio? So she's not on a date at all! You scared me — how are you two like this.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "那你说内部消息哪来的？",
+      "en": "Then where did your inside info come from?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nei-bu-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我们健身房一会员说的……哦不对，他可能是看错人了。行了行了，别都瞪着我，又不怪我。",
+      "en": "A member at my gym told me... oh wait, he probably saw the wrong person. Okay okay, stop staring at me — it's not my fault.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我说呢，时间线根本对不上。行，八卦撤回，当我脑内储存清零。",
+      "en": "That explains it — the timeline never matched. Fine, gossip retracted, consider my mental storage wiped.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "不过话说回来，她人没来，还要管我们聊什么，多管闲事吧？",
+      "en": "Still — she didn't even come, and she's policing what we talk about. Kind of meddling, no?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "就是，缺席还要远程监工，可真行。有本事回来当面管。",
+      "en": "Right — skipping the dinner AND supervising remotely. Impressive. Come back and boss us around in person.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:que-xi",
+        "expr:ke-zhen-xing"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "哎哎，话是这么说，但我得帮她帮腔一句：她要不管咱俩，咱俩早把王先生那种骗子当好人了。",
+      "en": "Hey, true, but let me back her up for a second: without her watching us, we'd have fallen for scammers like Mr. Wang.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bang-qiang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "【消息】少猜我，多涮肉。",
+      "en": "[text] Stop guessing about me, start cooking the meat.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "你看，还闹别扭上了。没有她，这局连吵架都不热闹，涮着都寡淡。",
+      "en": "See, now she's sulking. Without her, this dinner doesn't even have a good argument — everything tastes bland.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-bie-niu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "对啊，跟卧推没人保护一样，练是能练，心里不踏实。",
+      "en": "Exactly — like bench-pressing without a spotter. You can do it, but it doesn't feel right.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "【推门】老周问我，愿不愿意见他家里人。",
+      "en": "[pushes door open] Lao Zhou asked me if I'd meet his family.",
+      "tone": "twist",
+      "pauseAfterMs": 1000
+    },
+    {
+      "speaker": "susu",
+      "text": "……你刚才在录音棚旁边，就为了憋这句？",
+      "en": "...You were next to the recording studio just to save that line for now?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "见家里人？！这可比摘草莓大太多了——等等，让我先消化一下。",
+      "en": "Meeting the family?! That's way bigger than strawberry picking — hold on, let me process this.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-jia-li-ren"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，认真的人这么快吗？",
+      "en": "I'll just ask one thing — is it normal for someone serious to move this fast?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我数据不够，不敢下结论。你呢，阿诚，恋爱专家先说？",
+      "en": "Not enough data for me to conclude. What about you, Acheng — love expert first?",
+      "tone": "teasing",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:que-xi",
+      "term": "缺席",
+      "pinyin": "quē xí",
+      "meaningEn": "to be absent; to miss (an event)",
+      "register": "neutral",
+      "example": "今天开会他缺席了，听说家里有点事。",
+      "exampleEn": "He was absent from today's meeting — I heard something came up at home.",
+      "meaningZh": "该到场而没到场",
+      "usageNote": "Slightly formal word but common in casual speech for someone missing a regular gathering; carries a hint that their absence is noticed.",
+      "level": 5
+    },
+    {
+      "id": "expr:xia-cai",
+      "term": "瞎猜",
+      "pinyin": "xiā cāi",
+      "meaningEn": "to guess blindly; wild guessing",
+      "register": "spoken",
+      "example": "别瞎猜了，答案我直接告诉你。",
+      "exampleEn": "Stop guessing blindly — I'll just tell you the answer.",
+      "meaningZh": "没有根据乱猜",
+      "usageNote": "Very common everyday word; can be teasing or self-deprecating. Not rude.",
+      "level": 4
+    },
+    {
+      "id": "expr:nei-bu-xiao-xi",
+      "term": "内部消息",
+      "pinyin": "nèibù xiāoxi",
+      "meaningEn": "inside information; insider tip",
+      "register": "spoken",
+      "example": "他自称有内部消息，说这楼盘要涨价。",
+      "exampleEn": "He claims to have inside info that this housing complex will go up in price.",
+      "meaningZh": "只有内部人知道的消息",
+      "usageNote": "Often used half-jokingly among friends to sound important. Not rude, but can be teasing.",
+      "level": 5
+    },
+    {
+      "id": "expr:shua-wo-ne",
+      "term": "耍我呢",
+      "pinyin": "shuǎ wǒ ne",
+      "meaningEn": "are you messing with me?; playing me?",
+      "register": "slang",
+      "example": "约好三点，你现在才出门？耍我呢？",
+      "exampleEn": "We agreed on three and you're only leaving now? Are you messing with me?",
+      "meaningZh": "表示被捉弄或事不出所料时的不满",
+      "usageNote": "Casual and a bit blunt; used with friends or when annoyed. Avoid with strangers or superiors.",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-shuo-ne",
+      "term": "我说呢",
+      "pinyin": "wǒ shuō ne",
+      "meaningEn": "no wonder; that explains it",
+      "register": "spoken",
+      "example": "我说呢，他今天怎么这么高兴，原来是升职了。",
+      "exampleEn": "No wonder he's so happy today — turns out he got promoted.",
+      "meaningZh": "恍然大悟时说的话，相当于“怪不得”",
+      "usageNote": "Used when something suddenly makes sense. Very natural in conversation; neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:ke-zhen-xing",
+      "term": "可真行",
+      "pinyin": "kě zhēn xíng",
+      "meaningEn": "well, aren't you something (sarcastic)",
+      "register": "slang",
+      "example": "借我的钱不还，还先买了新手机，你可真行。",
+      "exampleEn": "You haven't paid me back but bought a new phone first — well, aren't you something.",
+      "meaningZh": "反话，表面夸奖实则吐槽",
+      "usageNote": "Sarcastic and mildly biting, but common among close friends. Don't use it to someone sensitive.",
+      "level": 5
+    },
+    {
+      "id": "expr:jian-jia-li-ren",
+      "term": "见家里人",
+      "pinyin": "jiàn jiālǐ rén",
+      "meaningEn": "to meet someone's family (a big step in dating)",
+      "register": "spoken",
+      "example": "他都带你回家过年了，这不是要见家里人吗？",
+      "exampleEn": "He's taking you home for New Year — isn't that meeting the family?",
+      "meaningZh": "恋爱中带对方见父母家人，意味着关系认真",
+      "usageNote": "Signals a relationship is getting serious. Neutral and very common in dating talk.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bang-qiang",
+    "expr:duo-guan-xian-shi",
+    "expr:nao-bie-niu"
+  ],
+  "mission": {
+    "question": "见家里人这事，你觉得是老周认真了，还是他走得太快？你会站哪边？",
+    "questionEn": "Meeting the family — is Lao Zhou getting serious, or is he moving too fast? Which side are you on?",
+    "mustUse": [
+      "expr:jian-jia-li-ren",
+      "expr:xia-cai"
+    ],
+    "starter": "我觉得这次……",
+    "partnerRole": "acheng"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:29:05.907Z",
+  "focus": {
+    "words": [
+      "储存"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9209876543209876,
+    "challengeShare": 0.10810810810810811,
+    "coverageByLevel": {
+      "1": 0.6246913580246913,
+      "2": 0.7407407407407407,
+      "3": 0.8271604938271605,
+      "4": 0.8716049382716049,
+      "5": 0.9061728395061729,
+      "6": 0.9209876543209876,
+      "7": 0.9679012345679012
+    },
+    "aboveLevel": [
+      "位子",
+      "涮",
+      "起步",
+      "求婚",
+      "闲话",
+      "瞎",
+      "哦",
+      "瞪",
+      "八卦",
+      "撤",
+      "远程",
+      "当面",
+      "哎",
+      "卧",
+      "憋"
+    ],
+    "gradedAt": "2026-12-13T03:29:05.918Z"
+  }
+}

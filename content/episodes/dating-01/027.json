@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-027",
+  "seriesId": "dating-01",
+  "episode": 27,
+  "level": 6,
+  "title": "王先生要结婚了",
+  "teaser": "人才库骗子竟然先一步脱单，新娘还是相亲角认识的？",
+  "teaserEn": "The scammer from Mom's matchmaking database is getting married first — to a woman he met at the marriage market?",
+  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟门口的老周撞了个正着。散场时苏苏妈妈把翻烂的人才库塞给苏苏：以后你说了算。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "都坐好了？毛肚先别下，我跟你们说，今天有个大爆料。",
+      "en": "Everyone seated? Don't drop the tripe in yet — I've got a big scoop today.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。先把菜下了，你边等边说。",
+      "en": "Hold it. Let the food cook first, you can talk while we wait.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "让他说，你们帮我分析分析，我最近信息严重不足。",
+      "en": "Let him talk — help me analyze this, my intel has been seriously lacking lately.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你猜怎么着？王先生，要结婚了！",
+      "en": "Guess what? Mr. Wang — he's getting married!",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:ni-cai-zen-me-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？上回说他年薪百万，上上回说他离异带娃。你这消息来源可不太可靠啊。",
+      "en": "Where's your evidence? Last time he earned a million a year, the time before he was divorced with a kid. Your source doesn't seem very reliable.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "这次真的不一样！我健身房的会员亲眼看见他在相亲角发传单，新娘就是那儿认识的。",
+      "en": "This time it's really different! A guy at my gym saw him handing out flyers at the marriage market — the bride is someone he met there.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "绝了。我认真相亲三年，被一个骗子抢先上岸。我不是不服气……好吧，我就是不服气。",
+      "en": "Unbelievable. Three years of serious matchmaking, and a scammer made it ashore before me. I'm not bitter... okay, I'm bitter.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-fu-qi",
+        "expr:jue-le"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样？人家结婚是好事嘛。",
+      "en": "Why are you two like this? Someone's getting married, that's a good thing!",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "等一下，我妈来电话了。……喂，妈。什么？你也听说了？",
+      "en": "Hold on, my mom's calling... Hi, Mom. What? You heard too?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "她嘴上说替王先生高兴，可语气酸得很：库里几十个硕士，怎么就他先成了？我就说嘛，她这种人迟早会酸。",
+      "en": "She says she's happy for him, but her voice is sour: dozens of master's degrees in her database, and HE got there first? I knew it — she was bound to get sour sooner or later.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chi-zao"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这事传开了吧。走，我打听一下新娘什么来头。",
+      "en": "So the news has spread. Come on, let me make some inquiries about the bride.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-kai-le",
+        "expr:da-ting-yi-xia"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你有必要查底细吗？人家结个婚，你跟查案子似的。",
+      "en": "Do you really need to dig into her background? They're just getting married and you're acting like it's a case.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cha-di-xi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "闲话传到后来都变形，我这是核实，不是捕风捉影。",
+      "en": "Gossip warps as it spreads. I'm verifying, not chasing shadows.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-feng-zhuo-ying"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "行行行，你查你的，我把毛肚捞了啊，再煮就老了。",
+      "en": "Fine, fine, do your digging — I'm fishing out the tripe or it'll overcook.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "查完了，时间线对得上。新娘外企高管，信基督教，父母也是相亲角老会员。正经认识的。",
+      "en": "Done. The timeline checks out. Bride's a senior exec at a foreign firm, a Christian, and her parents are veteran members of the marriage market too. They met legitimately.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "哇，条件这么好？我跟你们说，这次我还真得对他刮目相看。",
+      "en": "Whoa, those credentials? I have to admit, this time he's earned some genuine respect.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gua-mu-xiang-kan"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "……挺好的呀。真的，挺好的。",
+      "en": "...That's nice. Really. Very nice.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "声音越来越小了。人才库刚交到你手里就空欢喜，我懂。",
+      "en": "Your voice is getting smaller and smaller. The database lands in your hands and it's a letdown — I get it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "不过话说回来，骗子能真心想结婚，也算你妈人才库唯一的成果，别不服气了。",
+      "en": "Then again, a scammer sincerely wanting to get married counts as your mom's database's only success. Stop being sour.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-fu-qi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "好啦，我服了，综合评分我给王先生六点五分，扣的半分是因为他骗过我。",
+      "en": "Fine, I concede. Overall score for Mr. Wang: 6.5. The half point deducted is because he scammed me once.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "等会儿……他给我发消息了。他说婚礼想在这家店办，请我务必帮个忙。",
+      "en": "Wait... he just messaged me. He wants to hold the wedding at this hotpot place and asks me to help out.",
+      "tone": "surprised",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧？在我们常来的这家？老板回老家了，店还在啊。",
+      "en": "No way? At our regular spot? The owner went back to his hometown but the place is still here.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句：帮忙费他打算怎么付？",
+      "en": "Just one question: how does he plan to pay for the favor?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "我毛肚都停在半空了。这话……到底该怎么回？你们说，我该答应还是拉黑？",
+      "en": "My chopsticks are frozen mid-air. How on earth do I reply? Tell me — should I agree or block him?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bao-liao",
+      "term": "爆料",
+      "pinyin": "bào liào",
+      "meaningEn": "to spill the tea; to reveal juicy news",
+      "register": "spoken",
+      "example": "她一进群就开始爆料，说经理下个月要离职。",
+      "exampleEn": "As soon as she joined the group chat she started spilling the tea, saying the manager is quitting next month.",
+      "meaningZh": "爆出内幕消息或猛料",
+      "usageNote": "Very common in casual chat, like 'I've got news'. Light, fun tone, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-cai-zen-me-zhe",
+      "term": "你猜怎么着",
+      "pinyin": "nǐ cāi zěn me zhe",
+      "meaningEn": "guess what!",
+      "register": "spoken",
+      "example": "你猜怎么着？我家楼下那只流浪猫被人领养了。",
+      "exampleEn": "Guess what? The stray cat downstairs got adopted.",
+      "meaningZh": "吊人胃口的开场，引出意外的消息",
+      "usageNote": "Used to build suspense before revealing news. Playful, very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-fu-qi",
+      "term": "不服气",
+      "pinyin": "bù fú qì",
+      "meaningEn": "unwilling to accept defeat; bitter about losing",
+      "register": "spoken",
+      "example": "他比我晚来两年工资却更高，我肯定不服气啊。",
+      "exampleEn": "He joined two years after me but earns more — of course I'm bitter about it.",
+      "meaningZh": "不服输，心里憋着一股劲儿",
+      "usageNote": "Describes refusing to accept that someone beat you. Neutral, often said half-jokingly.",
+      "level": 5
+    },
+    {
+      "id": "expr:jue-le",
+      "term": "绝了",
+      "pinyin": "jué le",
+      "meaningEn": "unbelievable; amazing (or absurdly ridiculous)",
+      "register": "slang",
+      "example": "他把外卖地址写成了公司，外卖员直接送到我工位上了，绝了。",
+      "exampleEn": "He wrote his office as the delivery address, so the courier brought his food straight to my desk. Unbelievable.",
+      "meaningZh": "表示太夸张、太离谱或太棒了",
+      "usageNote": "Very casual exclamation, can be positive or sarcastic depending on tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:cha-di-xi",
+      "term": "查底细",
+      "pinyin": "chá dǐ xì",
+      "meaningEn": "to dig into someone's background",
+      "register": "spoken",
+      "example": "谈生意之前，我习惯先把合作方的底细查清楚。",
+      "exampleEn": "Before doing business, I always dig into the other party's background first.",
+      "meaningZh": "调查一个人的底细和背景",
+      "usageNote": "Neutral, often used about vetting people before trust or business. Slightly nosy connotation.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-feng-zhuo-ying",
+      "term": "捕风捉影",
+      "pinyin": "bǔ fēng zhuō yǐng",
+      "meaningEn": "to chase rumors with no factual basis",
+      "register": "written",
+      "example": "仅凭一张聊天截图就说人家要跳槽，这纯属捕风捉影。",
+      "exampleEn": "Claiming someone's job-hopping based on one screenshot is pure speculation.",
+      "meaningZh": "说话没有根据，纯属猜测",
+      "usageNote": "A set phrase criticizing groundless claims. Can sound accusatory, so use carefully.",
+      "level": 6
+    },
+    {
+      "id": "expr:gua-mu-xiang-kan",
+      "term": "刮目相看",
+      "pinyin": "guā mù xiāng kàn",
+      "meaningEn": "to see someone in a new light; newfound respect",
+      "register": "neutral",
+      "example": "他以前总迟到，现在天天最早到，真让人刮目相看。",
+      "exampleEn": "He used to always be late, but now he's the first one in every day — he's really earned respect.",
+      "meaningZh": "用新的眼光看待进步了的某人",
+      "usageNote": "Positive, used when someone surprises you by doing better than expected.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:chi-zao",
+    "expr:chuan-kai-le",
+    "expr:da-ting-yi-xia"
+  ],
+  "mission": {
+    "question": "骗子王先生要在你们常去的火锅店办婚礼，还请苏苏帮忙，你觉得她该答应还是该拉黑？你会站哪边？",
+    "questionEn": "The scammer wants to hold his wedding at your hotpot spot and asks Susu for help. Should she agree or block him — which side are you on?",
+    "mustUse": [
+      "expr:bu-fu-qi",
+      "expr:gua-mu-xiang-kan"
+    ],
+    "starter": "要是我的话，我第一反应是……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:24:47.124Z",
+  "focus": {
+    "words": [
+      "基督教"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9434889434889435,
+    "challengeShare": 0.09313725490196079,
+    "coverageByLevel": {
+      "1": 0.6240786240786241,
+      "2": 0.7567567567567568,
+      "3": 0.8329238329238329,
+      "4": 0.8771498771498771,
+      "5": 0.9164619164619164,
+      "6": 0.9434889434889435,
+      "7": 0.9680589680589681
+    },
+    "aboveLevel": [
+      "年薪",
+      "传单",
+      "语气",
+      "闲话",
+      "核实",
+      "捞",
+      "外企",
+      "正经",
+      "真心",
+      "务必"
+    ],
+    "gradedAt": "2026-12-13T03:24:47.134Z"
+  }
+}

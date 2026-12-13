@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-021",
+  "seriesId": "dating-01",
+  "episode": 21,
+  "level": 6,
+  "title": "大学老师杀来了",
+  "teaser": "大学老师突然杀到火锅店，跟小雅从毛肚涮几秒吵到房价——这是抬杠还是吃醋？结果老周也推门进来了。",
+  "teaserEn": "The professor shows up at the hotpot place and bickers with Xiaoya from tripe timing to housing prices—bickering or jealousy? Then her ex walks in.",
+  "previously": "阿诚为了Coco订了下周五搬去外地的机票，老板那三成股份卖不卖还没定。苏苏妈妈突然来电，说要出手买股份。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "都别刷手机了，锅先关小点。我下午听到风声，说小雅今晚不是一个人来。",
+      "en": "Put your phones down, turn the heat off a bit. I heard through the grapevine this afternoon that Xiaoya isn't coming alone tonight.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ting-dao-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的假的？跟谁啊？",
+      "en": "No way. With who?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "我妈那消息网跟军队似的，谁家班长表弟娶了谁，她都门儿清。",
+      "en": "My mom's information network is like an army—who married whose squad leader's cousin, she knows it all.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "等等，门开了——跟着小雅进来的那位是……",
+      "en": "Hold on, the door just opened—the guy walking in with Xiaoya is...",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "我说什么来着，撞个正着！那不是我妈人才库里排第一的大学老师吗？",
+      "en": "What did I say? Caught them red-handed! Isn't that the university professor ranked number one in my mom's 'talent pool'?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhuang-ge-zheng-zhao"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "这也太巧了吧？她上次不是说随便见见吗，怎么坐得离咱们这么近？",
+      "en": "What a coincidence—didn't she say it was just a casual meeting last time? Why are they sitting this close to us?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。他刚才夹毛肚，非说涮十秒才科学，还讲了半天什么低温锁鲜。",
+      "en": "Stop. Just now with his tripe, he insisted ten seconds was the scientific way, and lectured us about low-temperature flavor locking.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我说七秒就够了，他非说七秒和十秒效果相等，还给我列数据。",
+      "en": "I said seven seconds is plenty, but he insisted seven and ten seconds are equally effective—and started citing data at me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们俩这是抬杠抬上头了，从毛肚吵到房价，隔壁山谷都能听见回音。",
+      "en": "You two are hooked on bickering—from tripe all the way to housing prices. The echo could be heard in the next valley over.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，他说房价还得涨，我随口问了个数据，至于被教育半天吗？",
+      "en": "I'll just ask one thing: he said housing prices will keep rising, I casually asked about one data point—did he really need to lecture me for ages?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "嘘——他起身去结账了。小雅，交代吧，这人到底干嘛的？",
+      "en": "Shh—he's gone to pay. Xiaoya, spill. What does this guy actually do?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "随便吃个饭，聊得来就多聊两句，没别的。",
+      "en": "Just a casual meal. We click, so we chat more. That's all.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样？别打哈哈了行不行，我们全程都看见了，你们聊了一个多小时。",
+      "en": "How can you be like this? Quit dodging, okay? We saw the whole thing—you talked for over an hour.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-ha-ha"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我早帮他套过话了。问他办学忙不忙，他说新项目批了，总算能施展开了。",
+      "en": "I already pumped him for info. I asked if running school programs keeps him busy—he said the new project got approved and he can finally show what he can do.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "你们猜我最后问出什么？他早查过，知道咱们每周五都来，把这事挺当回事的。",
+      "en": "Guess what I found out in the end? He'd already looked into it—he knows we come every Friday. He's taking this pretty seriously.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "可能人家就随口一提。你们别钻牛角尖，也别多管闲事。",
+      "en": "Maybe he just mentioned it in passing. Don't go down a rabbit hole, and stay out of my business.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuan-niu-jiao-jian"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我闻着不对。咱俩跟你多说两句，他眼神就变了——该不会是吃醋了吧？",
+      "en": "Something's off. Whenever the two of us talk to you a bit more, his eyes change—is he jealous, maybe?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chi-cu"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "吃醋？他谁啊。再瞎猜，我真跟你们翻脸了啊。",
+      "en": "Jealous? He's nobody. Keep guessing like that and I'll actually turn on you two.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:chi-cu",
+        "expr:fan-lian"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "行，不猜。可他一转身你就瞄门口，这回我可什么都没说啊。",
+      "en": "Fine, no more guessing. But the second he turned away, you glanced at the door—and I didn't say a word this time.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……随口聊聊怎么了。到这个岁数，找个能说话的，比在沙漠里找水还难。",
+      "en": "...What's wrong with a casual chat? At our age, finding someone you can actually talk to is harder than finding water in a desert.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，感情就跟健身一样，得慢慢练。不像我，这次是真的不一样。",
+      "en": "I'm telling you, relationships are like working out—you build up slowly. Unlike me, this time it's really different.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "打住，Coco那事儿还没完呢。她照片背景里的军舰，你查过是哪片海吗？",
+      "en": "Hold on, the Coco thing isn't over yet. That warship in the background of her photos—did you check which sea it was in?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "我怎么就成被告了……她爸是海军，怎么了嘛。",
+      "en": "How did I end up on trial? Her dad's in the navy, so what?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……等一下，门口那人，怎么这么眼熟。",
+      "en": "...Wait a second. That guy at the door—why does he look so familiar?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "老周！果不其然，你前脚刚说别提他，他后脚人就到了。",
+      "en": "Lao Zhou! Just as expected—the second you said not to mention him, here he is.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "他看见老师了，愣在门口，进也不是，走也不是。",
+      "en": "He's spotted the professor—frozen at the door, unable to walk in or leave.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "你们说，他俩这算天生抬杠，还是越吵越上头？换你，受得了吗？",
+      "en": "So tell me—are those two just born bickerers, or is it 'the more we argue, the closer we get'? Could you put up with that?",
+      "tone": "invite",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tai-gang",
+      "term": "抬杠",
+      "pinyin": "tái gàng",
+      "meaningEn": "to bicker for the sake of arguing; to nitpick deliberately",
+      "register": "spoken",
+      "example": "你别跟我抬杠了，我就是随口一说。",
+      "exampleEn": "Stop arguing with me just for the sake of it—I was only saying that casually.",
+      "meaningZh": "故意唱反调、争来争去，不一定真有道理",
+      "usageNote": "Very common in daily chat, slightly mocking but not rude. Use for someone who argues just to argue.",
+      "level": 6
+    },
+    {
+      "id": "expr:chi-cu",
+      "term": "吃醋",
+      "pinyin": "chī cù",
+      "meaningEn": "to be jealous (in a romantic context)",
+      "register": "spoken",
+      "example": "她看见男朋友跟别的女生吃饭，立马就吃醋了。",
+      "exampleEn": "When she saw her boyfriend eating with another girl, she instantly got jealous.",
+      "meaningZh": "因为喜欢的人跟别人亲近而不高兴",
+      "usageNote": "Lighthearted and common; often used teasingly. Never used for non-romantic jealousy.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhuang-ge-zheng-zhao",
+      "term": "撞个正着",
+      "pinyin": "zhuàng gè zhèng zháo",
+      "meaningEn": "to run straight into something; to be caught right in the act",
+      "register": "spoken",
+      "example": "我偷偷吃宵夜，一开门跟我妈撞个正着。",
+      "exampleEn": "I was secretly eating a midnight snack and opened the door straight into my mom.",
+      "meaningZh": "刚好碰上，躲都躲不开",
+      "usageNote": "Neutral, often used with a surprised or amused tone when you stumble onto something at exactly the wrong (or right) moment.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ha-ha",
+      "term": "打哈哈",
+      "pinyin": "dǎ hā ha",
+      "meaningEn": "to dodge a question with jokes or vague talk",
+      "register": "spoken",
+      "example": "问他工资多少，他光打哈哈，一句实话没有。",
+      "exampleEn": "Ask him his salary and he just jokes around—not one honest word.",
+      "meaningZh": "故意说些不痛不痒的话，把话题岔开",
+      "usageNote": "Casual and mildly critical; used when someone clearly avoids giving a real answer.",
+      "level": 6
+    },
+    {
+      "id": "expr:zuan-niu-jiao-jian",
+      "term": "钻牛角尖",
+      "pinyin": "zuān niú jiǎo jiān",
+      "meaningEn": "to obsess over a dead-end detail; to overthink into a corner",
+      "register": "spoken",
+      "example": "别钻牛角尖了，他没回消息可能只是在开会。",
+      "exampleEn": "Stop obsessing—he didn't reply probably because he's in a meeting.",
+      "meaningZh": "在一件小事上想不开，越想越偏",
+      "usageNote": "Common, gently critical. Usually said to tell someone to stop overthinking something trivial.",
+      "level": 6
+    },
+    {
+      "id": "expr:dang-hui-shi",
+      "term": "当回事",
+      "pinyin": "dàng huí shì",
+      "meaningEn": "to take something seriously; to treat it as a big deal",
+      "register": "spoken",
+      "example": "医生说的话你得当回事，别再熬夜了。",
+      "exampleEn": "You need to take what the doctor said seriously—stop staying up so late.",
+      "meaningZh": "把某事认真对待，放在心上",
+      "usageNote": "Very common. Often used in the negative—'别不当回事' means don't shrug it off.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ting-dao-feng-sheng",
+    "expr:fan-lian"
+  ],
+  "mission": {
+    "question": "你觉得大学老师跟小雅从毛肚吵到房价，是天生抬杠的冤家，还是越吵越上头、其实早就动心了？换你，能跟一个抬杠抬到你怀疑人生的人处对象吗？",
+    "questionEn": "Do you think the professor and Xiaoya are just born bickerers, or is this 'the more we argue, the closer we get'? Could you date someone who argues with you over everything?",
+    "mustUse": [
+      "expr:tai-gang",
+      "expr:chi-cu"
+    ],
+    "starter": "我觉得他们俩就是……",
+    "partnerRole": "susu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:11:51.267Z",
+  "focus": {
+    "words": [
+      "相等",
+      "沙漠",
+      "军舰",
+      "办学",
+      "军队",
+      "低温",
+      "山谷"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9574036511156186,
+    "challengeShare": 0.09330628803245436,
+    "coverageByLevel": {
+      "1": 0.6734279918864098,
+      "2": 0.7971602434077079,
+      "3": 0.8356997971602435,
+      "4": 0.8722109533468559,
+      "5": 0.9188640973630832,
+      "6": 0.9574036511156186,
+      "7": 0.9756592292089249
+    },
+    "aboveLevel": [
+      "娶",
+      "涮",
+      "上头",
+      "全程",
+      "眼神",
+      "瞎",
+      "愣",
+      "天生"
+    ],
+    "gradedAt": "2026-12-13T03:11:51.278Z"
+  }
+}

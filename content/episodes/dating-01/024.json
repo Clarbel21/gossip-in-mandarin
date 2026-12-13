@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-024",
+  "seriesId": "dating-01",
+  "episode": 24,
+  "level": 6,
+  "title": "人才库出事了",
+  "teaser": "苏苏妈妈的人才库混进了骗子，这回她终于低头认错了。",
+  "teaserEn": "A scammer snuck into Susu's mom's matchmaker database — and for once, Mom admits she was wrong.",
+  "previously": "上集大学老师突然杀到火锅店，跟门口的老周撞了个正着。阿诚那边王先生两周不回消息，结果发现骗子就藏在苏苏妈妈的人才库里。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "先别急着涮肉，王先生的号今天彻底注销了，我妈人才库里那个李总，编号排前十。",
+      "en": "Hold the meat for a sec — Mr. Wang's account is fully deleted today, and that Mr. Li in my mom's database ranks in the top ten.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧？编号前十？那可是阿姨压箱底的资源啊。",
+      "en": "No way? Top ten? That's your mom's reserve-tier resource!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就纳闷了，一个两周不回消息的人，怎么进的优质池子？",
+      "en": "I was wondering — how did someone who ghosted for two weeks get into the premium pool?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-jiu-na-men-le"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "这下好了，我妈刚才还嘴硬，说网恋翻车跟她有什么关系。",
+      "en": "Well, great. Mom was still stubborn just now, saying an online-dating disaster has nothing to do with her.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhe-xia-hao-le"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。证据呢？先确认他到底是不是骗子。",
+      "en": "Stop. Where's the evidence? First confirm whether he's actually a scammer.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "你们猜我妈下午又打来说什么？她说——这回我认栽。",
+      "en": "Guess what Mom called to say this afternoon? She said — this time, I concede.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:ren-zai"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，这可比王先生跑路还稀奇，阿姨居然认错了！",
+      "en": "I'm telling you, that's even rarer than Mr. Wang running off — Auntie actually admitted a mistake!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "她那个脾气能低头？我听着像话里有话。",
+      "en": "With her temper, she'd bow her head? Sounds like there's more behind those words.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "原话是：二十年的红娘口碑，头一回栽跟头栽得这么大，丢面子倒是小事。",
+      "en": "Her exact words: twenty years of matchmaker reputation, first time she's ever fallen this hard — losing face is the smaller issue.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:diu-mian-zi",
+        "expr:zai-gen-tou"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句。那个李总，当初谁牵线进的库？",
+      "en": "Just one question. This Mr. Li — who vouched him into the database?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "她支支吾吾半天，最后承认是老姐妹介绍的，材料那人说什么她记什么，压根没核实。",
+      "en": "She hemmed and hawed, then admitted an old friend introduced him — she just copied whatever was on the papers, zero verification.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "所以是纯糊弄事儿。材料写他不曾有过婚史、名下三辆机动车，她一个字没查？",
+      "en": "So it was pure going-through-the-motions. The file said he'd never been married, owned three motor vehicles — and she didn't check a word?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-nong-shir"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "说得有鼻子有眼的，还配了照片，说实话我第一眼也想信。",
+      "en": "It was described in vivid detail, with photos too — honestly, I almost believed it at first glance.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我这儿还有个小道消息！健身房一个阿姨说，李总上周还在她们小区推销太阳能理财。",
+      "en": "I've got insider gossip! A gym member said Mr. Li was pitching solar-energy investments in her compound last week.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-dao-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "太阳能理财？接着说，阿姨投了多少？",
+      "en": "Solar-energy investing? Go on — how much did the auntie put in?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "五万！说是什么可再生能源项目，收益翻倍，教会里好几个阿姨都跟随他投了。",
+      "en": "Fifty thousand! Some renewable-energy project, double returns — several aunties from her church followed him in.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "专门面向退休阿姨下手，太坏了。事到如今，光叹气没用，得分工。",
+      "en": "Targeting retired aunties specifically — that's vile. At this point, sighing is useless; we split up the work.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我查他的转账记录和判决文书，我怀疑他名下还有涉毒品的旧案。",
+      "en": "I'll pull his transfer records and court judgments — I suspect he has an old drug-related case.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，又派我干最难的……行吧，我去问那位阿姨，保证问出细节。",
+      "en": "Why do you always give me the hardest job... Fine, I'll question the auntie and get the details, promise.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我列表格分析他的话术，再向平台和警方反映，看能不能给立案。",
+      "en": "I'll chart out his sales pitch in a spreadsheet, then report to the platform and the police and see if they'll file a case.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "结果对上了。收钱的账户和库里那个优质单身男的联系方式，同一个人。",
+      "en": "It matches. The account receiving the money and the premium bachelor's contact in the database — same person.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "我把证据发给我妈，她沉默了一下午，回了一句：骗老姐妹，比丢面子重一百倍。",
+      "en": "I sent her the evidence. She stayed silent all afternoon, then replied: cheating her old friends weighs a hundred times more than losing face.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:diu-mian-zi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "她还说要亲自登门赔礼，我看这回阿姨是真急了。",
+      "en": "She also said she'll apologize in person. I think Auntie is genuinely shaken this time.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "苏苏，这话你别往心里去。她要真想将功补过，赔礼那趟我陪她跑。",
+      "en": "Susu, don't take it to heart. If she truly wants to make up for it, I'll go along on the apology trip.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiang-gong-bu-guo"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "还有更离谱的。她临走把那本翻烂的人才库塞给我，说：以后，你说了算。",
+      "en": "Here's the wilder part. Before leaving, she shoved her dog-eared database at me and said: from now on, you call the shots.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "acheng",
+      "text": "接啊！你天天做风险评估，比她靠谱十倍。",
+      "en": "Take it! You do risk assessment every day — ten times more reliable than her.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "接可以，先把库清干净再说。要是你们，接，还是劝她收手？",
+      "en": "Taking it is fine — but clean the database first. If it were you, would you take over, or tell her to quit?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ren-zai",
+      "term": "认栽",
+      "pinyin": "rèn zāi",
+      "meaningEn": "to admit defeat; to accept one's loss",
+      "register": "spoken",
+      "example": "买完第二天就降价三百块，我认栽，谁让我手快呢。",
+      "exampleEn": "The price dropped 300 yuan the day after I bought it. My loss — I was too hasty.",
+      "meaningZh": "承认自己失败或吃亏，认了",
+      "usageNote": "Very common in casual speech; a bit self-deprecating but not rude. Used when someone finally admits they lost or were wrong.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiang-gong-bu-guo",
+      "term": "将功补过",
+      "pinyin": "jiāng gōng bǔ guò",
+      "meaningEn": "to make up for a mistake with good deeds",
+      "register": "neutral",
+      "example": "把生日忘了？那你请全组喝奶茶将功补过吧。",
+      "exampleEn": "You forgot the birthday? Then treat the whole team to bubble tea to make up for it.",
+      "meaningZh": "用好的行为弥补之前犯的错",
+      "usageNote": "Often used half-jokingly among friends when someone volunteers to fix their own mess. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:diu-mian-zi",
+      "term": "丢面子",
+      "pinyin": "diū miàn zi",
+      "meaningEn": "to lose face; to be embarrassed publicly",
+      "register": "spoken",
+      "example": "唱歌跑调被同事录下来发群里，他丢面子丢大了。",
+      "exampleEn": "A coworker recorded his off-key singing and posted it in the group chat — huge embarrassment for him.",
+      "meaningZh": "在别人面前没面子、难堪",
+      "usageNote": "Everyday phrase about social embarrassment. Neutral tone, very frequent in talk about reputation.",
+      "level": 5
+    },
+    {
+      "id": "expr:zai-gen-tou",
+      "term": "栽跟头",
+      "pinyin": "zāi gēn tou",
+      "meaningEn": "to suffer a setback; to fall flat",
+      "register": "spoken",
+      "example": "第一次自己装修房子就栽了个大跟头，多花了两万。",
+      "exampleEn": "Renovating my own place for the first time, I fell flat and overspent by twenty thousand.",
+      "meaningZh": "遭遇失败或挫折",
+      "usageNote": "Common metaphor for failing badly. Neutral; often used with 头一回 or 在……上.",
+      "level": 5
+    },
+    {
+      "id": "expr:hu-nong-shir",
+      "term": "糊弄事儿",
+      "pinyin": "hù nong shìr",
+      "meaningEn": "to go through the motions; to do a half-hearted, sloppy job",
+      "register": "spoken",
+      "example": "这份报告明显是糊弄事儿，数据连日期都没改。",
+      "exampleEn": "This report was clearly slapped together — they didn't even update the dates in the data.",
+      "meaningZh": "做事敷衍，随便应付",
+      "usageNote": "Colloquial and slightly critical; describes careless, perfunctory work. Common in northern speech but standard everywhere.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-dao-xiao-xi",
+      "term": "小道消息",
+      "pinyin": "xiǎo dào xiāo xi",
+      "meaningEn": "hearsay; word on the street; unofficial gossip",
+      "register": "spoken",
+      "example": "小道消息说公司年底要发双倍奖金，别当真啊。",
+      "exampleEn": "Word on the street says the company will pay double year-end bonuses — don't take it seriously though.",
+      "meaningZh": "非官方渠道传来的消息，不一定可靠",
+      "usageNote": "Light-hearted way to introduce gossip. Signals the info may not be reliable — use it when sharing rumors.",
+      "level": 5
+    },
+    {
+      "id": "expr:shi-dao-ru-jin",
+      "term": "事到如今",
+      "pinyin": "shì dào rú jīn",
+      "meaningEn": "at this point; things having come to this",
+      "register": "neutral",
+      "example": "事到如今，机票都买了，不去也得上。",
+      "exampleEn": "At this point the tickets are bought — like it or not, we have to go.",
+      "meaningZh": "事情已经发展到这个地步",
+      "usageNote": "Used when a situation has escalated and there's no turning back. Slightly serious tone but fine in conversation.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhe-xia-hao-le",
+    "expr:wo-jiu-na-men-le",
+    "expr:you-bi-zi-you-yan"
+  ],
+  "mission": {
+    "question": "苏苏妈把人才库交给苏苏了——你觉得苏苏该接手这个",
+    "questionEn": "Susu's mom just handed over the matchmaker database. Should Susu take it over, or convince her mom to quit matchmaking for good? And would you help the mom make up for her mistake by going after the scammer?",
+    "mustUse": [
+      "expr:jiang-gong-bu-guo",
+      "expr:ren-zai"
+    ],
+    "starter": "要我说，苏苏应该……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:14:44.012Z",
+  "focus": {
+    "words": [
+      "不曾",
+      "跟随",
+      "太阳能",
+      "毒品",
+      "再生",
+      "面向",
+      "机动车"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9301848049281314,
+    "challengeShare": 0.13729508196721313,
+    "coverageByLevel": {
+      "1": 0.5646817248459959,
+      "2": 0.6694045174537988,
+      "3": 0.7453798767967146,
+      "4": 0.8275154004106776,
+      "5": 0.8809034907597536,
+      "6": 0.9301848049281314,
+      "7": 0.973305954825462
+    },
+    "aboveLevel": [
+      "涮",
+      "注",
+      "销",
+      "编号",
+      "稀奇",
+      "认错",
+      "娘",
+      "口碑",
+      "栽",
+      "核实",
+      "一眼",
+      "小区",
+      "能源",
+      "下手",
+      "判决",
+      "文",
+      "单身",
+      "谱",
+      "临"
+    ],
+    "gradedAt": "2026-12-13T03:14:44.022Z"
+  }
+}
