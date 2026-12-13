@@ -45,22 +45,22 @@
     },
     {
       "speaker": "haohao",
-      "text": "一个海外粉丝私信我，说她认识北方一个姓周的老人，情况全对得上！",
-      "en": "An overseas fan DM'd me—she says she knows an old lady surnamed Zhou up north, and every detail matches!",
+      "text": "一个粉丝私信我，说她们小区有个姓周的老太太，情况全对得上！",
+      "en": "A fan messaged me saying there's an old lady surnamed Zhou in her estate, and everything matches!",
       "tone": "excited",
       "pauseAfterMs": 500
     },
     {
       "speaker": "jiajia",
-      "text": "不会吧？她在国外怎么认识的？",
-      "en": "No way? How would she know her from abroad?",
+      "text": "不会吧？这么巧？",
+      "en": "No way? That lucky?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
       "speaker": "haohao",
-      "text": "她普通话特别好，说从小在家说中文。她在社区做帮扶，专门帮残疾人跑腿办证，认识好多老人。",
-      "en": "Her Mandarin is great—she grew up speaking Chinese at home. She does community outreach, helping disabled folks run errands, so she knows lots of elderly people.",
+      "text": "她在社区做志愿者，专门帮老人跑腿办事，认识好多老人。",
+      "en": "She volunteers in her community, running errands for old people, so she knows loads of them.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -76,8 +76,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "对得上，八三年搬到同一个小区，她还在厂里做过气体检测，跟姥姥一个厂！",
-      "en": "They do—she moved into the same complex in '83, and she even did gas testing at the same factory as Grandma!",
+      "text": "对得上！老太太五十年前从常州嫁过去的，娘家就在姥姥那条街！",
+      "en": "They match! The old lady married away from Changzhou fifty years ago, and her family home was on Grandma's street!",
       "tone": "excited",
       "pauseAfterMs": 400
     },
@@ -117,22 +117,15 @@
     },
     {
       "speaker": "haohao",
-      "text": "你看后台，私信总量两千多条。粉丝把资料都整理成文档了：周秀兰，老伴当年是海军。",
-      "en": "Look at my inbox—over two thousand DMs in total. The fans even compiled everything into a doc: Zhou Xiulan, whose husband was a navy man back in the day.",
+      "text": "你看后台，私信两千多条。粉丝把资料都整理成文档了：周秀兰，今年七十七，老伴已经走了。",
+      "en": "Look at the back end, over two thousand messages. Fans organised it all into a document: Zhou Xiulan, seventy-seven, widowed.",
       "tone": "setup",
       "pauseAfterMs": 500
     },
     {
-      "speaker": "sanyi",
-      "text": "等等……这粉丝的奶奶，是不是当年跟姥姥一个歌唱队的？",
-      "en": "Wait... was this fan's grandma in the same singing troupe as Grandma back then?",
-      "tone": "surprised",
-      "pauseAfterMs": 600
-    },
-    {
       "speaker": "haohao",
-      "text": "正是！五十年了，两个人还一直互相牵挂着。妈，我这次办得怎么样？",
-      "en": "Exactly! Fifty years, and they've still been worrying about each other all along. So Mom, how'd I do this time?",
+      "text": "妈，姥姥五十年没见的人，我一晚上就找到线索了。我这次办得怎么样？",
+      "en": "Mum, the person Grandma hasn't seen in fifty years — I found a lead in one night. How did I do?",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -180,8 +173,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "要是两位老人真能见上面，这才是缘分奇妙的地方。落叶归根，她八成也想回来。",
-      "en": "If the two of them really get to meet, that's where fate gets wonderful. Roots call you home—she'd probably want to come back.",
+      "text": "要是两位老人真能见上面，那可太好了。落叶归根，她八成也想回来。",
+      "en": "If the two of them can really meet, that'd be wonderful. Leaves return to their roots — she probably wants to come back too.",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -332,33 +325,28 @@
   },
   "createdAt": "2026-12-13T01:56:26.800Z",
   "focus": {
-    "words": [
-      "气体",
-      "总量",
-      "歌唱",
-      "残疾人",
-      "奇妙",
-      "海军"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9299065420560748,
-    "challengeShare": 0.10981308411214953,
+    "knownCoverage": 0.9242424242424242,
+    "challengeShare": 0.10353535353535354,
     "coverageByLevel": {
-      "1": 0.6308411214953271,
-      "2": 0.7710280373831776,
-      "3": 0.8364485981308412,
-      "4": 0.8644859813084113,
-      "5": 0.8948598130841121,
-      "6": 0.9299065420560748,
-      "7": 0.9766355140186916
+      "1": 0.6338383838383839,
+      "2": 0.7752525252525253,
+      "3": 0.8409090909090909,
+      "4": 0.8712121212121212,
+      "5": 0.9015151515151515,
+      "6": 0.9242424242424242,
+      "7": 0.9747474747474747
     },
     "aboveLevel": [
       "寻",
       "幕",
       "粉丝",
       "小区",
+      "嫁",
+      "娘",
       "核实",
       "老人家",
       "后台",
@@ -367,11 +355,10 @@
       "业",
       "这会儿",
       "心意",
-      "缘分",
       "别说",
       "开口",
       "缓缓"
     ],
-    "gradedAt": "2026-12-13T01:56:26.810Z"
+    "gradedAt": "2026-12-13T02:27:02.130Z"
   }
 }

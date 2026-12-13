@@ -7,7 +7,7 @@
   "title": "电梯通了？",
   "teaser": "电梯剪彩全楼围观，老陈偷偷告别，结果第一次坐就亮了红灯。",
   "teaserEn": "The building holds a ribbon-cutting for the new elevator—just as Old Chen quietly says goodbye, the very first ride flashes an error.",
-  "previously": "上回物业要收驿站两万块场地费，老陈含糊应付，小唐嘴快说想接手驿站；402周先生被亲哥告上法庭的事还悬着。",
+  "previously": "402周先生被人起诉，全楼传得沸沸扬扬，结果他自己说出了真相：告他的人，是他亲哥。",
   "cast": [
     {
       "id": "laochen",
@@ -126,8 +126,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "孙大爷扶着王奶奶进去了……你看他那个小心翼翼的样子，跟首相出访似的。",
-      "en": "Old Sun is helping Grandma Wang in... look how careful he is, like a prime minister on an official visit.",
+      "text": "孙大爷扶着王奶奶进去了……你看他那个小心翼翼的样子，跟扶着个宝贝似的。",
+      "en": "Grandpa Sun's helping Grandma Wang in... look how careful he is, like he's holding something precious.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -164,8 +164,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "他来了来了，慢悠悠踱过来，跟巡视领地似的，生怕功劳被别人抢了去。",
-      "en": "Here he comes, strolling over leisurely like he's inspecting his territory, terrified someone else might snatch the credit.",
+      "text": "他来了来了，慢悠悠地踱过来，一点都不着急。",
+      "en": "Here he comes, strolling over, not in the least hurry.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -208,8 +208,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "小声点，业委会那边孙大爷和刘阿姨本来就掰，现在跟两个政党抢席位似的，谁都想说了算。",
-      "en": "Keep it down—Old Sun and Liu Ayi were already at odds on the residents' committee; now it's like two political parties scrambling for seats, each wanting the final say.",
+      "text": "小声点，阿姨，您跟孙大爷好不容易和好了，可别又为业委会的事掐起来。",
+      "en": "Keep it down, Auntie. You and Grandpa Sun only just made up, don't start fighting over the owners' committee again.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -244,13 +244,6 @@
       "en": "I shouldn't have asked. Now I've got yet another mystery on my hands.",
       "tone": "deadpan",
       "pauseAfterMs": 400
-    },
-    {
-      "speaker": "xiaotang",
-      "text": "你说，这红灯到底是调试没刷完，还是验收那天有人走形式？要是你，你会跟刘阿姨一起去找物业讨说法吗？",
-      "en": "So tell me—was that red light really unfinished debugging, or did someone just go through the motions at the acceptance check? If it were you, would you join Liu Ayi to demand answers from the property office?",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -359,24 +352,20 @@
   },
   "createdAt": "2026-12-13T02:10:02.216Z",
   "focus": {
-    "words": [
-      "政党",
-      "出访",
-      "首相"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9123809523809524,
-    "challengeShare": 0.13068181818181818,
+    "knownCoverage": 0.9240246406570842,
+    "challengeShare": 0.11247443762781185,
     "coverageByLevel": {
-      "1": 0.6152380952380953,
-      "2": 0.7409523809523809,
-      "3": 0.8038095238095239,
-      "4": 0.8514285714285714,
-      "5": 0.8819047619047619,
-      "6": 0.9123809523809524,
-      "7": 0.9676190476190476
+      "1": 0.6262833675564682,
+      "2": 0.7597535934291582,
+      "3": 0.8151950718685832,
+      "4": 0.86652977412731,
+      "5": 0.8952772073921971,
+      "6": 0.9240246406570842,
+      "7": 0.9691991786447639
     },
     "aboveLevel": [
       "塌",
@@ -388,21 +377,16 @@
       "哎",
       "糊",
       "验收",
-      "生怕",
-      "功劳",
       "调试",
       "不准",
       "小区",
       "不算",
       "业",
       "主",
-      "掰",
-      "席位",
+      "掐",
       "琢磨",
-      "谜",
-      "红灯",
-      "讨"
+      "谜"
     ],
-    "gradedAt": "2026-12-13T02:10:02.227Z"
+    "gradedAt": "2026-12-13T02:28:04.927Z"
   }
 }

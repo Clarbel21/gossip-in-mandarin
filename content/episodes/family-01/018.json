@@ -147,8 +147,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "为什么又是我？我又不是警察。这差事我干不了，你还不如让我去考飞行员。",
-      "en": "Why is it always me? I'm not a cop. Can't do this job — you might as well send me off to become a pilot.",
+      "text": "为什么又是我？我又不是警察，这差事我干不了。",
+      "en": "Why me again? I'm not the police, I can't do this job.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -182,22 +182,15 @@
     },
     {
       "speaker": "jiajia",
-      "text": "姥姥不是信佛教吗，天天在屋里念经，说不定她早看明白了，就我们瞎忙。",
-      "en": "Isn't Grandma Buddhist? She chants every day — maybe she saw through it long ago, and we're the ones running around blind.",
+      "text": "姥姥心里明镜似的，说不定她早看明白了，就咱们瞎忙。",
+      "en": "Grandma sees everything clearly. Maybe she figured it out long ago and we're the only ones running around.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
-      "speaker": "sanyi",
-      "text": "对了，后头那块园地也得留心，老房子的地契说不定就……算了，我不说了，你们自己体会。",
-      "en": "Oh, and keep an eye on the little garden plot out back — the property deed might be... never mind, I'll let you figure it out.",
-      "tone": "twist",
-      "pauseAfterMs": 500
-    },
-    {
       "speaker": "haohao",
-      "text": "周六晚上我跟你说，我溜到老房子，二舅半夜打着手电在屋里翻箱倒柜。",
-      "en": "So Saturday night, listen — I snuck over to the old house, and Er Jiu was rummaging through everything with a flashlight at midnight.",
+      "text": "姐，我跟你说，周六晚上我溜到老房子，看见二舅半夜打着手电在屋里翻箱倒柜。",
+      "en": "Sis, listen, Saturday night I snuck over to the old house and saw Second Uncle rummaging through everything with a torch in the middle of the night.",
       "tone": "hook",
       "pauseAfterMs": 400
     },
@@ -210,8 +203,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "不会吧？那本证十年前就注销了，公示上写得清清楚楚，找它干嘛？",
-      "en": "No way? That deed was voided ten years ago — the public notice said so clearly. Why look for it?",
+      "text": "不会吧？房产证不是一直在姥姥那儿锁着吗？他找它干嘛？",
+      "en": "No way? Isn't the deed always locked up at Grandma's? Why would he look for it?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -224,8 +217,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "得，明早我就给三姨打电话。换你是三姨，是直接挑明，还是接着挑刺暗中观察？",
-      "en": "Ugh, I'm calling Third Aunt first thing tomorrow. If you were her — would you confront him directly, or keep nitpicking and watching from the shadows?",
+      "text": "得，明早我就给三姨打电话。",
+      "en": "Right, I'll call Aunt first thing tomorrow.",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -344,25 +337,22 @@
     "words": [
       "有着",
       "建筑",
-      "佛教",
       "民工",
-      "园地",
-      "飞行员",
       "长短"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9126819126819127,
-    "challengeShare": 0.1288981288981289,
+    "knownCoverage": 0.9135514018691588,
+    "challengeShare": 0.1191588785046729,
     "coverageByLevel": {
-      "1": 0.6112266112266113,
-      "2": 0.7318087318087318,
-      "3": 0.7962577962577962,
-      "4": 0.841995841995842,
-      "5": 0.8794178794178794,
-      "6": 0.9126819126819127,
-      "7": 0.9604989604989606
+      "1": 0.616822429906542,
+      "2": 0.735981308411215,
+      "3": 0.8014018691588785,
+      "4": 0.8481308411214953,
+      "5": 0.8878504672897196,
+      "6": 0.9135514018691588,
+      "7": 0.955607476635514
     },
     "aboveLevel": [
       "公示",
@@ -374,18 +364,15 @@
       "划算",
       "活儿",
       "不肯",
-      "经",
       "瞎",
-      "留心",
       "溜",
       "着手",
       "产",
-      "注",
-      "销",
       "闷",
       "不知",
-      "暗中"
+      "注",
+      "销"
     ],
-    "gradedAt": "2026-12-13T01:53:46.941Z"
+    "gradedAt": "2026-12-13T02:26:26.166Z"
   }
 }

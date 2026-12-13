@@ -7,7 +7,7 @@
   "title": "402被告了？",
   "teaser": "402周先生被人起诉，全楼传得沸沸扬扬，结果真相一句就把大家说懵了。",
   "teaserEn": "Mr. Zhou from 402 is being sued — rumors fly through the building until one sentence leaves everyone stunned.",
-  "previously": "物业要收驿站两万块场地费，老陈打哈哈不给准话；小唐嘴一快，说自己来接手驿站。老陈还留了个悬念：下回扫码的时候自己看。",
+  "previously": "小唐接手驿站第一周手忙脚乱，刘阿姨帮倒忙摔破了402周先生的包裹，里面掉出来一封律师函。",
   "cast": [
     {
       "id": "laochen",
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "听说欠款小于十万块都不至于走这一步，要是为点鸡毛蒜皮闹上法庭，那不是小题大做嘛。",
-      "en": "I heard for anything under a hundred thousand, people don't usually go this far. If it's over some trivial thing and they take it to court, that's making a mountain out of a molehill.",
+      "text": "要是为点鸡毛蒜皮的事闹上法庭，那不是小题大做嘛。",
+      "en": "If it's gone to court over trivial stuff, isn't that making a mountain out of a molehill?",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -201,8 +201,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "嗯……早年信件靠马车，走一个月；如今一秒传遍全楼。咱们看热闹归看热闹，别添乱。",
-      "en": "Hmm... in the old days a letter traveled by horse cart for a month; now it crosses the building in a second. Watch the show by all means — just don't make it worse.",
+      "text": "嗯……以前一封信走半个月，如今一句话一秒钟就传遍全楼。咱们看热闹归看热闹，别添乱。",
+      "en": "Hmm... a letter used to take half a month; now one sentence spreads round the building in a second. Watch the drama if you like, but don't add to the mess.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -212,13 +212,6 @@
       "en": "...I shouldn't have asked. A brother suing his own brother — what on earth is hidden in there? The more I think about it, the less I can sleep.",
       "tone": "confiding",
       "pauseAfterMs": 300
-    },
-    {
-      "speaker": "laochen",
-      "text": "嗯……要换成是你，亲哥把你告了，你是上门问个明白，还是等法庭上见？评论区聊聊，我扫我的码。",
-      "en": "Hmm... if it were you, and your own brother sued you — would you knock on his door and ask him straight, or wait to meet in court? Tell us in the comments; I'll keep scanning.",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -317,23 +310,21 @@
   "createdAt": "2026-12-13T02:08:59.975Z",
   "focus": {
     "words": [
-      "小于",
-      "拨打",
-      "马车"
+      "拨打"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9064220183486239,
-    "challengeShare": 0.14495412844036698,
+    "knownCoverage": 0.9110671936758893,
+    "challengeShare": 0.1324110671936759,
     "coverageByLevel": {
-      "1": 0.5669724770642202,
-      "2": 0.691743119266055,
-      "3": 0.7596330275229358,
-      "4": 0.818348623853211,
-      "5": 0.8623853211009175,
-      "6": 0.9064220183486239,
-      "7": 0.9688073394495413
+      "1": 0.5711462450592886,
+      "2": 0.7055335968379447,
+      "3": 0.7727272727272727,
+      "4": 0.8300395256916996,
+      "5": 0.8754940711462451,
+      "6": 0.9110671936758893,
+      "7": 0.9683794466403162
     },
     "aboveLevel": [
       "业",
@@ -358,12 +349,8 @@
       "堂",
       "碰上",
       "斗",
-      "亲情",
-      "早年",
-      "信件",
-      "换成",
-      "码"
+      "亲情"
     ],
-    "gradedAt": "2026-12-13T02:08:59.986Z"
+    "gradedAt": "2026-12-13T02:28:04.912Z"
   }
 }

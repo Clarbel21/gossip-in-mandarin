@@ -7,7 +7,7 @@
   "title": "五十年没见",
   "teaser": "姥姥一早念叨周秀兰，佳佳半夜翻寻亲帖，随手刷到一个视频，里面的老太太和姥姥好似一个模子刻出来的。",
   "teaserEn": "Grandma keeps murmuring a name from fifty years ago. Jiajia digs through missing-person posts late at night—then stumbles on a video of an old lady who looks just like her grandma.",
-  "previously": "上次姥姥瞒着三姨拉了个小群，二舅说要回老家看老房子，房产证的事还没搞清楚。昨晚姥姥说漏了嘴，提到五十年没见的姨姥姥周秀兰。",
+  "previously": "老房子的房产证上写着一个全家都不认识的名字：周秀兰。姥姥在小群里发语音，说起一个五十年没见的妹妹。",
   "cast": [
     {
       "id": "jiajia",
@@ -52,15 +52,15 @@
     },
     {
       "speaker": "jiajia",
-      "text": "行，我端盘水果过去试试，我就随口一问啊。",
-      "en": "Fine, I'll bring her some fruit and try. Just a casual question, that's all.",
+      "text": "行，我给三姨打个电话，她肯定知道点什么。",
+      "en": "Okay, I'll call Aunt. She must know something.",
       "tone": "setup",
       "pauseAfterMs": 600
     },
     {
       "speaker": "jiajia",
-      "text": "姥姥，您刚才是不是在念叨一个叫周秀兰的？",
-      "en": "Grandma, were you just murmuring a name—Zhou Xiulan?",
+      "text": "三姨，姥姥是不是一直在念叨一个叫周秀兰的人？",
+      "en": "Aunt, has Grandma been going on about someone called Zhou Xiulan?",
       "tone": "curious",
       "pauseAfterMs": 500
     },
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "可她心里那份牵挂，五十了你猜怎么着，现在提起来还是放不下。",
-      "en": "But that worry in her heart, fifty years on—bring it up now and she still can't let it go.",
+      "text": "可她心里那份牵挂，五十年了，现在提起来还是放不下。",
+      "en": "But she's still attached — fifty years on, she still can't let it go when it comes up.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -159,8 +159,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "姥姥，别钻牛角尖了，事到如今，不如把人找回来。",
-      "en": "Grandma, don't keep going down this dead end. At this point, why not just find her?",
+      "text": "三姨，您劝劝姥姥，别钻牛角尖了。事到如今，不如把人找回来。",
+      "en": "Aunt, talk Grandma round, don't let her dwell on it. At this point, why not find her sister?",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -187,8 +187,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "浩浩，我跟你说，我今晚在好几个寻亲平台上打了十几通电话，还翻了翻报刊数据库里的老帖子。",
-      "en": "Haohao, listen—I made a dozen calls on missing-person platforms tonight, and dug through old posts in newspaper archives.",
+      "text": "浩浩，我跟你说，我今晚在好几个寻亲平台上打了十几通电话，还翻了好多老帖子。",
+      "en": "Haohao, tonight I called a dozen-odd family-search platforms and dug through loads of old posts.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -356,22 +356,20 @@
   },
   "createdAt": "2026-12-13T01:55:32.886Z",
   "focus": {
-    "words": [
-      "报刊"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9207161125319693,
-    "challengeShare": 0.13994910941475827,
+    "knownCoverage": 0.9216710182767625,
+    "challengeShare": 0.12239583333333333,
     "coverageByLevel": {
-      "1": 0.6419437340153452,
-      "2": 0.7774936061381074,
-      "3": 0.8388746803069054,
-      "4": 0.8618925831202046,
-      "5": 0.8925831202046036,
-      "6": 0.9207161125319693,
-      "7": 0.9641943734015346
+      "1": 0.6475195822454308,
+      "2": 0.783289817232376,
+      "3": 0.8433420365535248,
+      "4": 0.8616187989556136,
+      "5": 0.8981723237597912,
+      "6": 0.9216710182767625,
+      "7": 0.9634464751958225
     },
     "aboveLevel": [
       "一早",
@@ -382,13 +380,12 @@
       "不肯",
       "不知",
       "寻",
-      "数据库",
       "帖子",
       "怪不得",
       "捞",
       "甘心",
       "抖"
     ],
-    "gradedAt": "2026-12-13T01:55:32.896Z"
+    "gradedAt": "2026-12-13T02:26:41.481Z"
   }
 }

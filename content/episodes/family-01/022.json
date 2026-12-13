@@ -7,7 +7,7 @@
   "title": "二十桌接风宴",
   "teaser": "姨姥姥还没进门，大舅妈先把二十桌订上了，全家吵成一锅粥。",
   "teaserEn": "Before Grand-Aunt even arrives, Aunt #1 books twenty banquet tables—and the whole family erupts.",
-  "previously": "上次姥姥说漏了嘴，提到五十年没见的姨姥姥周秀兰。佳佳深夜刷到一个寻亲视频，发现那位老人的笑脸和姥姥像得吓人，但还没敢拿给姥姥看。",
+  "previously": "浩浩用直播间帮姥姥寻亲，一晚上就找到了姨姥姥周秀兰。她的孙女转告：奶奶一直在等姐姐先开口。",
   "cast": [
     {
       "id": "jiajia",
@@ -70,8 +70,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "这哪是接风，这是讲排场给外人看的。哎，这叫体面，你不懂。",
-      "en": "This isn't a welcome dinner, it's showing off for outsiders. Oh wait—this is called 'dignity.' You wouldn't get it.",
+      "text": "这哪是接风，这是讲排场给外人看的。",
+      "en": "That's not a welcome dinner, that's putting on a show for outsiders.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -94,8 +94,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "还有，谁也不许提老房子拆迁的事。多谢提醒，先不聊了啊。",
-      "en": "Also, nobody breathes a word about the old house demolition. Thanks for the heads-up, gotta run.",
+      "text": "还有，谁也不许提老房子拆迁的事。先不聊了啊，我还得去订菜。",
+      "en": "And nobody mentions the old house demolition. I'll go now, I still have to sort out the dishes.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -139,13 +139,6 @@
       "targets": [
         "expr:nao-bie-niu"
       ]
-    },
-    {
-      "speaker": "haohao",
-      "text": "姥姥刚才在院子里来回走，跟等什么人似的，结果就是等我下楼拿快递。",
-      "en": "Grandma was pacing around the yard like she was waiting for someone—turns out she just wanted me to grab a package.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "sanyi",
@@ -224,22 +217,22 @@
     },
     {
       "speaker": "sanyi",
-      "text": "结果当天，姨姥姥拄着拐一进门，全场一下就静了。",
-      "en": "Then on the day itself, Grand-Aunt walked in leaning on her cane—and the whole room went silent.",
+      "text": "佳佳，浩浩，姨姥姥提前到了！刚进门，拄着拐，全场一下就静了。",
+      "en": "Jiajia, Haohao, Great-aunt arrived early! She just walked in with her cane and the whole room went quiet.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
     {
-      "speaker": "haohao",
-      "text": "她扫了一圈，就说：房子我不要，我只要一样东西。",
-      "en": "She looked around the room and said: I don't want the house. There's only one thing I want.",
+      "speaker": "sanyi",
+      "text": "她扫了一圈，就说了一句：房子我不要，我只要一样东西。",
+      "en": "She looked around and said just one thing: I don't want the house, I only want one thing.",
       "tone": "twist",
       "pauseAfterMs": 700
     },
     {
       "speaker": "jiajia",
-      "text": "然后她眼睛直直看向姥姥。你猜她要的是什么？评论区聊聊。",
-      "en": "Then she looked straight at Grandma. Guess what she asked for—tell me in the comments.",
+      "text": "一样东西？什么东西啊？三姨你倒是说啊！",
+      "en": "One thing? What thing? Aunt, tell us!",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -357,29 +350,26 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.943127962085308,
-    "challengeShare": 0.10874704491725769,
+    "knownCoverage": 0.9493670886075949,
+    "challengeShare": 0.09113924050632911,
     "coverageByLevel": {
-      "1": 0.6398104265402843,
-      "2": 0.7654028436018957,
-      "3": 0.8151658767772512,
-      "4": 0.8625592417061612,
-      "5": 0.8981042654028436,
-      "6": 0.943127962085308,
-      "7": 0.966824644549763
+      "1": 0.6582278481012658,
+      "2": 0.7848101265822784,
+      "3": 0.8329113924050633,
+      "4": 0.8734177215189873,
+      "5": 0.9088607594936708,
+      "6": 0.9493670886075949,
+      "7": 0.9670886075949368
     },
     "aboveLevel": [
       "周到",
-      "哎",
-      "体面",
       "惦记",
-      "来回",
       "琢磨",
       "可不是",
       "搅",
       "懒得",
       "拄"
     ],
-    "gradedAt": "2026-12-13T01:57:22.615Z"
+    "gradedAt": "2026-12-13T02:27:02.142Z"
   }
 }

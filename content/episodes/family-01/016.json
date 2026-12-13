@@ -79,8 +79,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "我妈在隔壁，我小声点。姑，您听我说，那群就是聊养生的，真的。",
-      "en": "My mom's next door, let me keep it down. Auntie, listen, that group is just about health tips, really.",
+      "text": "妈，您听我说，那群就是聊养生的，真的。",
+      "en": "Mum, listen, that group is just about healthy living, honestly.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -93,15 +93,15 @@
     },
     {
       "speaker": "haohao",
-      "text": "就讲什么……阳光照耀大地，多喝水多睡觉……哎，我怎么知道？我脑子里还储存着上回的段子呢。",
-      "en": "Something like... sunshine shining on the earth, drink more water, sleep more... hey, how would I know? My head's still full of jokes from last time.",
+      "text": "就讲……多喝水多睡觉什么的……哎，我哪记得那么清楚？",
+      "en": "Just... drink more water, sleep more, that kind of thing... come on, how would I remember exactly?",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
     {
       "speaker": "sanyi",
-      "text": "你脑子储存得挺好啊，连她哪条语音都知道。那看来姥姥真在里面养生！",
-      "en": "Good storage, huh—you even know which voice message it was. So Grandma really is doing health stuff in there!",
+      "text": "记不清？那你倒挺清楚她讲的是养生。",
+      "en": "Can't remember? But you're quite sure it was about health.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -156,8 +156,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "行，那我也摊牌：我去面试了。面试官问我职业规划，我说在考公，他脸都绿了，我恨不得当场自杀。",
-      "en": "Fine, I'll come clean too: I went to an interview. When the interviewer asked about my career plans and I said I'm studying for the civil-service exam, his face went green—I wanted to die on the spot.",
+      "text": "行，那我也摊牌：我去面试了。面试官问我职业规划，我说在考公，他脸都绿了，我恨不得找个地缝钻进去。",
+      "en": "Fine, I'll come clean too: I went to an interview. They asked about my career plans, I said I'm studying for the civil service exam, his face went green, and I wanted the ground to swallow me.",
       "tone": "twist",
       "pauseAfterMs": 400,
       "targets": [
@@ -172,23 +172,9 @@
       "pauseAfterMs": 300
     },
     {
-      "speaker": "haohao",
-      "text": "等会儿……我听见姥姥在隔壁说话，她在跟谁打电话？不会是您吧，姑？",
-      "en": "Wait... I can hear Grandma talking next door—who's she on the phone with? Don't tell me it's you, Auntie?",
-      "tone": "surprised",
-      "pauseAfterMs": 500
-    },
-    {
-      "speaker": "sanyi",
-      "text": "哦，我和你姥姥呀，没事儿打打电话，你们聊你们的。",
-      "en": "Oh, me and your grandma? We're just chatting, nothing. You two carry on.",
-      "tone": "deadpan",
-      "pauseAfterMs": 400
-    },
-    {
       "speaker": "jiajia",
-      "text": "浩浩，你注意到没有？姥姥不拉三姨进群，就是怕她嘴快透风。现在这俩人居然直接通话了。",
-      "en": "Haohao, did you notice? Grandma didn't add Auntie to the group precisely because she leaks like a sieve. And now those two are talking on the phone directly.",
+      "text": "浩浩，你注意到没有？姥姥不拉三姨进群，就是怕她嘴快透风。",
+      "en": "Haohao, did you notice? Grandma left Aunt out of the group because she was afraid she'd let it slip.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -196,16 +182,9 @@
       ]
     },
     {
-      "speaker": "haohao",
-      "text": "服了，信息量太大。养生群里那些文章还说什么按摩能治残疾、吸毒排毒，全是假的，姥姥天天转。",
-      "en": "Unbelievable, too much to process. Those articles in the health group claim massage cures disabilities and doing drugs detoxes you—all fake—and Grandma forwards them daily.",
-      "tone": "annoyed",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "jiajia",
-      "text": "先别管养生了。我猜这事儿要想得以平息，只能等姥姥自己开口。她连字都刚学会认，肯定憋不住的。",
-      "en": "Forget the health stuff for now. My guess is this only dies down once Grandma speaks up herself. She just learned to read—there's no way she can hold it in.",
+      "text": "先别管养生了。我猜这事儿啊，只能等姥姥自己开口。她连字都刚学会认，肯定憋不住的。",
+      "en": "Forget the health stuff. I reckon only Grandma can tell us. She's only just learned to read, she won't be able to hold it in.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -228,15 +207,15 @@
     },
     {
       "speaker": "haohao",
-      "text": "姑，那您这十年一直装不知道？您这心眼儿、这城府，可真够深的啊。",
-      "en": "Auntie, so you've been pretending not to know for ten years? That's some serious scheming on your part.",
+      "text": "妈，那您这十年一直装不知道？您这心眼儿、这城府，可真够深的啊。",
+      "en": "Mum, so you've pretended not to know for ten years? That's some serious scheming.",
       "tone": "curious",
       "pauseAfterMs": 400
     },
     {
       "speaker": "sanyi",
-      "text": "新小区马路多宽阔，谁家不想要？可你们就不好奇，我到底是怎么知道的？",
-      "en": "Those new blocks have such wide roads—who wouldn't want that? But aren't you curious how on earth I knew?",
+      "text": "拆迁谁家不盼着？可你们就不好奇，我到底是怎么知道的？",
+      "en": "Who doesn't hope for demolition money? But aren't you curious how I knew?",
       "tone": "hook",
       "pauseAfterMs": 600
     },
@@ -246,13 +225,6 @@
       "en": "Then tell us! Auntie? Hello? She hung up?! She always hangs up at the most crucial moment!",
       "tone": "surprised",
       "pauseAfterMs": 400
-    },
-    {
-      "speaker": "haohao",
-      "text": "行，那你来猜猜：三姨知道十年了还不说，她在等什么？",
-      "en": "Alright, your turn to guess: Auntie has known for ten years without saying a word—what's she waiting for?",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -375,43 +347,35 @@
   "createdAt": "2026-12-13T01:51:42.087Z",
   "focus": {
     "words": [
-      "得以",
-      "自杀",
-      "识字",
-      "宽阔",
-      "照耀",
-      "吸毒",
-      "储存",
-      "残疾"
+      "识字"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9396709323583181,
-    "challengeShare": 0.10948905109489052,
+    "knownCoverage": 0.9402298850574713,
+    "challengeShare": 0.10779816513761468,
     "coverageByLevel": {
-      "1": 0.6087751371115173,
-      "2": 0.7257769652650823,
-      "3": 0.7970749542961609,
-      "4": 0.8537477148080439,
-      "5": 0.9049360146252285,
-      "6": 0.9396709323583181,
-      "7": 0.9762340036563071
+      "1": 0.6022988505747127,
+      "2": 0.7402298850574712,
+      "3": 0.8160919540229885,
+      "4": 0.8735632183908046,
+      "5": 0.9103448275862069,
+      "6": 0.9402298850574713,
+      "7": 0.9793103448275862
     },
     "aboveLevel": [
       "不知",
       "哦",
       "养生",
-      "大地",
       "哎",
       "点心",
       "正经",
       "恨不得",
-      "平息",
+      "缝",
       "开口",
       "心眼儿",
-      "小区"
+      "盼"
     ],
-    "gradedAt": "2026-12-13T01:51:42.098Z"
+    "gradedAt": "2026-12-13T02:26:26.144Z"
   }
 }

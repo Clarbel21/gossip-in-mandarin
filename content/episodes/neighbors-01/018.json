@@ -7,7 +7,7 @@
   "title": "没送出去的戒指",
   "teaser": "铁盒子里的戒指和信，牵出孙大爷四十年前一段没说出口的心事。",
   "teaserEn": "A ring and a letter in the buried box point to a confession Grandpa Sun never made forty years ago.",
-  "previously": "电梯施工挖出一个铁盒子，老陈说这盒子一开，楼里的旧账怕是要重新翻一遍，大家都等着看里面到底装了什么。",
+  "previously": "铁盒子里是一摞旧信和一枚戒指。人散了以后，孙大爷压低嗓子告诉老陈：这个盒子，是他四十年前亲手埋的。",
   "cast": [
     {
       "id": "laochen",
@@ -146,15 +146,15 @@
     },
     {
       "speaker": "liuayi",
-      "text": "我猜啊——当年教初等数学的林老师？还是那位信基督教、总穿灰裙子的周老师？",
-      "en": "Let me guess—Teacher Lin who taught elementary math? Or that Christian Teacher Zhou who always wore a gray dress?",
+      "text": "我猜啊——当年教数学的林老师？还是总穿灰裙子的周老师？",
+      "en": "My guess — Teacher Lin who taught maths back then? Or Teacher Zhou who always wore a grey skirt?",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "liuayi",
-      "text": "对了还有教音乐的李老师，国庆领着学生升国旗的那个！",
-      "en": "Oh, and Teacher Li who taught music—the one who led the students raising the flag on National Day!",
+      "text": "对了，还有教音乐的李老师，嗓子特别好的那个！",
+      "en": "Oh, and Teacher Li who taught music, the one with the lovely voice!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -180,8 +180,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "唉……楼仍旧是这栋楼，可老邻居走的走、散的散，物是人非啊。",
-      "en": "Sigh…… it's still the same building, but the old neighbors have moved away or drifted apart—same walls, different people.",
+      "text": "唉……楼还是这栋楼，可老邻居走的走、散的散，物是人非啊。",
+      "en": "Ah... the building's the same, but the old neighbours have all gone their ways. Things aren't what they were.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -238,8 +238,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "行吧，这瓜我吃到根儿了。你们说，这信他到底该不该亲手交出去？",
-      "en": "Fine, I've eaten this melon all the way to the root. So tell me—should he actually hand over that letter in person?",
+      "text": "行吧，这瓜我吃到根儿了。陈叔，这信……孙大爷到底会不会亲手交出去？",
+      "en": "Okay, I've got to the bottom of this one. Uncle Chen, this letter... will Grandpa Sun hand it over himself?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -340,25 +340,21 @@
   "createdAt": "2026-12-13T02:01:59.579Z",
   "focus": {
     "words": [
-      "胡同儿",
-      "仍旧",
-      "国旗",
-      "初等",
-      "基督教"
+      "胡同儿"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9047619047619048,
-    "challengeShare": 0.12337662337662338,
+    "knownCoverage": 0.8960176991150443,
+    "challengeShare": 0.1261061946902655,
     "coverageByLevel": {
-      "1": 0.5974025974025974,
-      "2": 0.7359307359307359,
-      "3": 0.7965367965367965,
-      "4": 0.8441558441558441,
-      "5": 0.8896103896103896,
-      "6": 0.9047619047619048,
-      "7": 0.961038961038961
+      "1": 0.6039823008849557,
+      "2": 0.7389380530973452,
+      "3": 0.7942477876106194,
+      "4": 0.8429203539823009,
+      "5": 0.8871681415929203,
+      "6": 0.8960176991150443,
+      "7": 0.9557522123893806
     },
     "aboveLevel": [
       "勿",
@@ -374,6 +370,7 @@
       "摊",
       "哎",
       "灰",
+      "嗓子",
       "谱",
       "唉",
       "栋",
@@ -381,6 +378,6 @@
       "瞅",
       "亲手"
     ],
-    "gradedAt": "2026-12-13T02:01:59.590Z"
+    "gradedAt": "2026-12-13T02:27:15.031Z"
   }
 }

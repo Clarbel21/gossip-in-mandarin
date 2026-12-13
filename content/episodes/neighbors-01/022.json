@@ -7,7 +7,7 @@
   "title": "老陈要走，谁来接？",
   "teaser": "全楼都劝老陈留下，他终于摊牌了——原来是去外地当爷爷。可小唐脱口说了一句让所有人愣住的话。",
   "teaserEn": "The whole building begs Lao Chen to stay. He finally reveals the truth—he's becoming a grandpa in Shenzhen. Then Xiaotang blurts out something nobody expects.",
-  "previously": "物业通知老陈：驿站想留下，一年得交两万块场地费。全楼都炸了，孙大爷还转了200块捐款，老陈终于要摊牌说出真相。",
+  "previously": "全楼众筹凑齐了两万块场地费，老陈却死活不收，说他本来就打算把驿站关了，回老家。",
   "cast": [
     {
       "id": "laochen",
@@ -72,8 +72,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "孩子嘛，就得有个地方奔跑撒欢儿……行了行了，别扫了，事到如今，我也不瞒你们了。",
-      "en": "Kids do need somewhere to run around... Alright, enough scanning. At this point, I won't hide it from you anymore.",
+      "text": "行了行了，别扫了，事到如今，我也不瞒你们了。",
+      "en": "Alright, alright, stop scanning. At this point I won't hide it from you.",
       "tone": "confiding",
       "pauseAfterMs": 600,
       "targets": [
@@ -106,8 +106,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "真有点舍不得。这驿站我守了六年，比我自己家还熟。",
-      "en": "I really can't bear to leave. Six years at this station—I know it better than my own home.",
+      "text": "真有点舍不得。这驿站我守了十年，比我自己家还熟。",
+      "en": "I really hate to leave. I've run this station ten years, I know it better than my own home.",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -126,8 +126,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "……我就不该问。群里已经开始传小道消息了，说您是被物业挤走的，物业费都替您吵起来了。",
-      "en": "...I shouldn't have asked. The group's already circulating rumors that the property office squeezed you out—people are fighting over it now.",
+      "text": "……我就不该问。群里已经开始传小道消息了，说您是被物业挤走的。",
+      "en": "...I shouldn't have asked. Rumours are already going round the group that management squeezed you out.",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -315,28 +315,25 @@
   },
   "createdAt": "2026-12-13T02:06:22.911Z",
   "focus": {
-    "words": [
-      "奔跑"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9253731343283582,
-    "challengeShare": 0.11910669975186104,
+    "knownCoverage": 0.9295039164490861,
+    "challengeShare": 0.11197916666666667,
     "coverageByLevel": {
-      "1": 0.6442786069651741,
-      "2": 0.7885572139303483,
-      "3": 0.8432835820895522,
-      "4": 0.8805970149253731,
-      "5": 0.8955223880597015,
-      "6": 0.9253731343283582,
-      "7": 0.9577114427860697
+      "1": 0.6527415143603134,
+      "2": 0.8015665796344648,
+      "3": 0.8537859007832899,
+      "4": 0.8903394255874674,
+      "5": 0.9033942558746736,
+      "6": 0.9295039164490861,
+      "7": 0.9608355091383812
     },
     "aboveLevel": [
       "不知",
       "盯",
       "业",
-      "撒",
       "瞒",
       "媳妇",
       "哎",
@@ -347,6 +344,6 @@
       "钥匙",
       "接手"
     ],
-    "gradedAt": "2026-12-13T02:06:22.921Z"
+    "gradedAt": "2026-12-13T02:27:44.512Z"
   }
 }

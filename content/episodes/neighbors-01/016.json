@@ -7,7 +7,7 @@
   "title": "电梯开工，挖出个铁盒子",
   "teaser": "围挡一拉，老陈生意掉一半，刘阿姨天天监工，结果施工队一铲子挖出个生锈的铁盒子。",
   "teaserEn": "The elevator construction begins, Chen's business tanks, Aunt Liu plays supervisor daily — until the crew digs up a rusty iron box.",
-  "previously": "王奶奶家的窗户二十年前被楼上砸了，刘阿姨翻出老照片，发现爬窗台的年轻人竟是她丈夫。",
+  "previously": "王奶奶终于在加装电梯的同意书上签了字，还加了一句：电梯装好那天，我要第一个坐。",
   "cast": [
     {
       "id": "laochen",
@@ -234,13 +234,6 @@
       "en": "...My guess is, once that box opens, the old stories of this building are all going to get dug up again.",
       "tone": "hook",
       "pauseAfterMs": 400
-    },
-    {
-      "speaker": "xiaotang",
-      "text": "你们说，这盒子里到底是钱、是信，还是谁压箱底二十年的秘密？评论区猜猜呗？",
-      "en": "What do you all think is in the box—money, letters, or someone's twenty-year-old secret? Take a guess in the comments!",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -356,16 +349,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9223826714801444,
-    "challengeShare": 0.13153153153153152,
+    "knownCoverage": 0.9206049149338374,
+    "challengeShare": 0.13584905660377358,
     "coverageByLevel": {
-      "1": 0.6010830324909747,
-      "2": 0.7256317689530686,
-      "3": 0.7942238267148014,
-      "4": 0.8393501805054152,
-      "5": 0.8826714801444043,
-      "6": 0.9223826714801444,
-      "7": 0.9638989169675091
+      "1": 0.6049149338374291,
+      "2": 0.7334593572778828,
+      "3": 0.7996219281663516,
+      "4": 0.8412098298676749,
+      "5": 0.8790170132325141,
+      "6": 0.9206049149338374,
+      "7": 0.9640831758034026
     },
     "aboveLevel": [
       "接通",
@@ -388,6 +381,6 @@
       "探",
       "锈"
     ],
-    "gradedAt": "2026-12-13T01:59:51.327Z"
+    "gradedAt": "2026-12-13T02:27:15.011Z"
   }
 }

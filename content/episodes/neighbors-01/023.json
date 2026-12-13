@@ -5,9 +5,9 @@
   "episode": 23,
   "level": 6,
   "title": "小唐开驿站第一周",
-  "teaser": "小唐接手驿站才一周，包裹堆成山，刘阿姨天天来",
+  "teaser": "小唐接手驿站才一周，包裹堆成山，刘阿姨天天来帮倒忙。",
   "teaserEn": "Xiao Tang's first week running the package station: chaos, mountains of parcels, and Aunt Liu's 'help'.",
-  "previously": "物业要驿站交两万块场地费，老陈一直打哈哈不给准话。捐款才三百多，关键时刻小唐嘴一快，说自己来接手驿站。",
+  "previously": "老陈说出实情：儿子在深圳添了孙女，他要过去帮忙带。小唐一冲动，说驿站她来接手。",
   "cast": [
     {
       "id": "laochen",
@@ -151,8 +151,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "阿姨，我腰都疼了……（小声）您这哪是传授经验，是把压力传输给我。",
-      "en": "Auntie, my back aches... (quietly) You're not passing on experience, you're passing the stress to me.",
+      "text": "阿姨，我腰都疼了……（小声）您这哪是帮忙，是给我添乱。",
+      "en": "Auntie, my back hurts... (quietly) This isn't helping, it's making more mess.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -255,13 +255,6 @@
       "en": "Hmm... next time you're scanning, look for yourself. I'm heading back to move boxes.",
       "tone": "deadpan",
       "pauseAfterMs": 400
-    },
-    {
-      "speaker": "xiaotang",
-      "text": "哎你别走啊！……行吧。你们说，到底是谁呢？评论区聊聊？",
-      "en": "Hey, don't leave! ...Fine. So, who do you all think it is? Tell us in the comments!",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -360,22 +353,20 @@
   },
   "createdAt": "2026-12-13T02:07:23.605Z",
   "focus": {
-    "words": [
-      "传输"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9349904397705545,
-    "challengeShare": 0.08986615678776291,
+    "knownCoverage": 0.9365079365079365,
+    "challengeShare": 0.08531746031746032,
     "coverageByLevel": {
-      "1": 0.6137667304015296,
-      "2": 0.7323135755258127,
-      "3": 0.7934990439770554,
-      "4": 0.8833652007648184,
-      "5": 0.9177820267686424,
-      "6": 0.9349904397705545,
-      "7": 0.982791586998088
+      "1": 0.6190476190476191,
+      "2": 0.7400793650793651,
+      "3": 0.7956349206349206,
+      "4": 0.8888888888888888,
+      "5": 0.9226190476190477,
+      "6": 0.9365079365079365,
+      "7": 0.9821428571428571
     },
     "aboveLevel": [
       "慢慢来",
@@ -386,7 +377,6 @@
       "哎呀",
       "差错",
       "而已",
-      "传授",
       "家伙",
       "假装",
       "顺便",
@@ -397,6 +387,6 @@
       "告",
       "栋"
     ],
-    "gradedAt": "2026-12-13T02:07:23.617Z"
+    "gradedAt": "2026-12-13T02:27:44.524Z"
   }
 }

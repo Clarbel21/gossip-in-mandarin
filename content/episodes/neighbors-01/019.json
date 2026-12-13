@@ -65,16 +65,9 @@
       "pauseAfterMs": 300
     },
     {
-      "speaker": "laochen",
-      "text": "刘姐，咱俩上周不是说好了吗，这事儿到此为止。",
-      "en": "Sister Liu, didn't we agree last week? This matter ends here.",
-      "tone": "teasing",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "liuayi",
-      "text": "看什么看，我这人嘴严得很——你眼睛别这么瞟我，行了吧？",
-      "en": "What are you looking at? I'm very tight-lipped—stop glancing at me like that, okay?",
+      "text": "看什么看，我这人嘴严得很，我就是路过问问。",
+      "en": "What are you looking at? I can keep a secret, I was just passing by and asking.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -120,8 +113,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "她那会儿的表情，好似心里压着一块四十年的石头，我在旁边看着都难受。",
-      "en": "Her expression at that moment was like someone with a forty-year stone pressing on her heart. It hurt just watching.",
+      "text": "她那会儿的表情，像心里压着一块石头，一压就是四十年，我在旁边看着都难受。",
+      "en": "Her face then, like there's been a stone on her heart for forty years. It hurt just watching.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -165,8 +158,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "这就跟快递一样，积压越久越沉。她那心事就像一片海，无边无际，咱站在岸上，看不见底的。",
-      "en": "It's just like packages—the longer they sit, the heavier they get. What she carries is like an ocean, boundless. We're standing on shore; we can't see the bottom.",
+      "text": "这就跟快递一样，压得越久越沉。她那心事啊，咱们站在外头，看不见底的。",
+      "en": "It's like a parcel: the longer it sits, the heavier it gets. Her worries — from outside, we can't see the bottom.",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
@@ -234,8 +227,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "那你们说，下一步是让他们俩自己见一面，还是咱彻底别掺和了？要是你，你会送那封信吗？",
-      "en": "So tell me—do we let the two of them meet on their own, or do we step back completely? If it were you, would you have delivered that letter?",
+      "text": "那下一步呢？是让他们俩自己见一面，还是咱们彻底别掺和了？",
+      "en": "So what next? Let the two of them meet on their own, or do we stay out of it completely?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -348,23 +341,20 @@
   },
   "createdAt": "2026-12-13T02:03:11.778Z",
   "focus": {
-    "words": [
-      "无边",
-      "好似"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9340463458110517,
-    "challengeShare": 0.10160427807486631,
+    "knownCoverage": 0.939047619047619,
+    "challengeShare": 0.09904761904761905,
     "coverageByLevel": {
-      "1": 0.6274509803921569,
-      "2": 0.7825311942959001,
-      "3": 0.8199643493761141,
-      "4": 0.8680926916221033,
-      "5": 0.9055258467023173,
-      "6": 0.9340463458110517,
-      "7": 0.966131907308378
+      "1": 0.6285714285714286,
+      "2": 0.7828571428571428,
+      "3": 0.8266666666666667,
+      "4": 0.8723809523809524,
+      "5": 0.9085714285714286,
+      "6": 0.939047619047619,
+      "7": 0.9714285714285714
     },
     "aboveLevel": [
       "揣",
@@ -376,7 +366,6 @@
       "试探",
       "老人家",
       "难为情",
-      "积",
       "心事",
       "索性",
       "哎",
@@ -384,6 +373,6 @@
       "一面",
       "掺"
     ],
-    "gradedAt": "2026-12-13T02:03:11.791Z"
+    "gradedAt": "2026-12-13T02:27:33.290Z"
   }
 }
