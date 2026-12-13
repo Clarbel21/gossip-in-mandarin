@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-031",
+  "seriesId": "family-01",
+  "episode": 31,
+  "level": 6,
+  "title": "辞职信写好了没发",
+  "teaser": "佳佳认真考虑辞职回常州，浩浩帮她算账，三姨嘴上欢迎心里打鼓——可辞职信写好了，她却迟迟没点发送。",
+  "teaserEn": "Jiajia is seriously thinking of quitting her Hangzhou job and moving back to Changzhou. Haohao runs the numbers, Aunt 3 says the right things but worries inside—and Jiajia's resignation letter is written, just never sent.",
+  "previously": "佳佳刚答应二舅去打听欠学费的事，转头就跟浩浩说了句惊人的话：她想回常州。全家都在等她今天给个准话。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，你也开个视频，三姨也来。我跟你们说正经的，回常州这事，我是认真的。",
+      "en": "Haohao, get on video too, and you too Auntie. I'm being serious here—I really mean it about moving back to Changzhou.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。姐，真的假的？你昨天还说不急呢。",
+      "en": "My mom's next door, I'll talk quietly. Sis, seriously? You said yesterday you weren't in a hurry.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "那是昨天的我。今天的工作卡在瓶颈了，天天加班，我真的扛不住。",
+      "en": "That was yesterday's me. My work has hit a bottleneck now—overtime every day, I really can't hold up anymore.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ping-jing",
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "这心事你憋多久了？我怎么一点都没看出来。",
+      "en": "How long have you been carrying this worry? How did I not notice at all?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-shi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "半年了吧。在你面前谁还老挂着一张脸啊。",
+      "en": "Half a year maybe. You don't exactly want to walk around with a long face in front of your little cousin.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，姨听见了。回来姨当然欢迎，就是……杭州那工作多好啊。",
+      "en": "Jiajia, Auntie heard. Of course Auntie welcomes you back, it's just... your Hangzhou job is so good.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈你别急，我先给姐算笔账。工资两万，房租三千五，通勤来回俩小时。",
+      "en": "Mom, hold on, let me run the numbers for her first. Salary twenty grand, rent thirty-five hundred, two hours commuting a day.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "回常州工资砍半，但住家里不花钱，时间全省下来。其实……也没差多少。",
+      "en": "Back in Changzhou the salary is cut in half, but living at home is free, and all that time is saved. Honestly... it's not that different.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行啊你，算得挺细。",
+      "en": "Look at you, pretty detailed with the math.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，你要真辞，先别急着走人，跟公司谈谈调岗，给自己留余地。",
+      "en": "Sis, if you really quit, don't rush to walk out—talk to the company about a transfer first, keep some room for yourself.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zou-ren",
+        "expr:liu-yu-di"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……你小子什么时候靠谱了？",
+      "en": "...Since when did you become reliable?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你们讲，你二舅最近忙着办学捐款的事，那头还没弄完呢。哎对了，说回来——",
+      "en": "Let me tell you, your Second Uncle has been busy with that school donation thing, it's not settled yet. Oh right, back to the point—",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，大公司的饭碗不是谁都能捧的，别一时冲动就撂挑子。",
+      "en": "You young people don't understand—a big company job isn't something everyone can hold. Don't drop everything on impulse.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liao-tiao-zi"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，辞职和考公是两码事，你别往我身上扯。",
+      "en": "Mom, quitting a job and taking the civil service exam are two different things—don't drag me into it.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liang-ma-shi"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我提你干嘛了？我不是爱管闲事的人啊，我就是怕佳佳后悔。",
+      "en": "When did I bring you up? I'm not a busybody—I'm just afraid Jiajia will regret it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "多谢提醒啊，我还怕你们巴不得我留在杭州，永远别回来呢。",
+      "en": "Thanks for the reminder—I was afraid you'd all rather I stay in Hangzhou and never come back.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哎哟，你这孩子。往好处想嘛，回了常州离家近，怎么都不亏。",
+      "en": "Oh, you child. Look on the bright side—back in Changzhou you're close to home, you can't lose either way.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:wang-hao-chu-xiang"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "其实……我怕的不是工资低。我怕大家说我是混不下去、被炒鱿鱼才灰溜溜回来的。",
+      "en": "Actually... it's not the lower salary I'm afraid of. I'm afraid people will say I couldn't hack it and got fired, and came back with my tail between my legs.",
+      "tone": "confiding",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:chao-you-yu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "谁敢这么说，我第一个怼他。姐，你挑大梁惯了，回常州说不定正好喘口气。",
+      "en": "Anyone who says that, I'll shut them down first. Sis, you're used to carrying everything alone—back home you might finally catch a break.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tiao-da-liang"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "再说了，就当碰运气，不行咱再杀回杭州呗。",
+      "en": "Besides, treat it as a gamble—if it doesn't work out, we storm back to Hangzhou.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你这话说得倒轻巧。行，我心里有数了。",
+      "en": "Easy for you to say. Fine, I've got it figured out now.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "那就这么定了？姨晚上给你做红烧鱼。",
+      "en": "So it's settled? Auntie will make braised fish tonight.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "别别别，先别声张。决定了我明天告诉你们。",
+      "en": "No no no, keep it quiet for now. If I decide, I'll tell you tomorrow.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "（深夜，电脑屏幕）辞职信写好三天了。发送键就在那儿……再放放吧。",
+      "en": "(Late night, computer screen) The resignation letter's been written for three days. The send button is right there... let it sit a bit longer.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "haohao",
+      "text": "（第二天的语音）姐？说好今天给准话的，你到底点没点发送啊？",
+      "en": "(Voice message the next day) Sis? You said you'd give us an answer today—did you hit send or not?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:liao-tiao-zi",
+      "term": "撂挑子",
+      "pinyin": "liào tiāo zi",
+      "meaningEn": "to drop one's load mid-way; to quit abruptly and abandon responsibility",
+      "register": "spoken",
+      "example": "项目最关键的时候他撂挑子，害得全组陪他加班。",
+      "exampleEn": "He bailed right when the project hit its most critical stage, making the whole team work overtime for him.",
+      "meaningZh": "中途扔下担子不干，比喻半路撂下责任",
+      "usageNote": "长辈或同事常用，带一点批评的语气，指中途放弃该负的责任，不算脏话但语气不轻。",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-da-liang",
+      "term": "挑大梁",
+      "pinyin": "tiāo dà liáng",
+      "meaningEn": "to carry the biggest responsibility; to be the backbone",
+      "register": "spoken",
+      "example": "组长一走，整个项目就靠小林一个人挑大梁。",
+      "exampleEn": "Once the team lead left, Xiaolin had to shoulder the whole project alone.",
+      "meaningZh": "承担最重要的任务或角色",
+      "usageNote": "夸人的时候用，说某人是团队里的顶梁柱，语气偏褒义。",
+      "level": 6
+    },
+    {
+      "id": "expr:chao-you-yu",
+      "term": "炒鱿鱼",
+      "pinyin": "chǎo yóu yú",
+      "meaningEn": "to get fired; to be fired from a job",
+      "register": "slang",
+      "example": "他上班老迟到，上个月终于被炒鱿鱼了。",
+      "exampleEn": "He was always late to work, and last month he finally got fired.",
+      "meaningZh": "被解雇、被开除",
+      "usageNote": "口语里最常用的\"被开除\"说法，带点调侃，比\"被解雇\"随意得多。",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-ren",
+      "term": "走人",
+      "pinyin": "zǒu rén",
+      "meaningEn": "to leave; to walk out (of a job or a place)",
+      "register": "spoken",
+      "example": "加班费再不给，这活儿我不干了，直接走人。",
+      "exampleEn": "If they don't pay overtime, I'm done with this job—I'll just walk out.",
+      "meaningZh": "离开，常指不干了、直接走掉",
+      "usageNote": "很口语，语气果断，常在说\"不干了就走人\"这种场景里出现。",
+      "level": 5
+    },
+    {
+      "id": "expr:liu-yu-di",
+      "term": "留余地",
+      "pinyin": "liú yú dì",
+      "meaningEn": "to leave room for maneuver; not to go all the way",
+      "register": "spoken",
+      "example": "谈价钱的时候别一口回绝，先留个余地。",
+      "exampleEn": "When negotiating the price, don't flat-out refuse—leave some room first.",
+      "meaningZh": "说话做事不做到绝，给以后留转圜的空间",
+      "usageNote": "常用来劝人别把话说死、别把事做绝，中性偏建议的语气。",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-ma-shi",
+      "term": "两码事",
+      "pinyin": "liǎng mǎ shì",
+      "meaningEn": "two different things; totally unrelated matters",
+      "register": "spoken",
+      "example": "省钱和抠门是两码事，别把我说得那么小气。",
+      "exampleEn": "Saving money and being stingy are two different things—don't call me cheap.",
+      "meaningZh": "完全不同的两件事，不能混为一谈",
+      "usageNote": "口语高频，用来纠正别人把两件事混在一起，语气直接但不粗鲁。",
+      "level": 5
+    },
+    {
+      "id": "expr:wang-hao-chu-xiang",
+      "term": "往好处想",
+      "pinyin": "wǎng hǎo chù xiǎng",
+      "meaningEn": "to look on the bright side",
+      "register": "spoken",
+      "example": "航班取消了正好，往好处想，你能多陪爸妈一天。",
+      "exampleEn": "The flight being cancelled works out—look on the bright side, you get one more day with your parents.",
+      "meaningZh": "从积极的方面考虑事情",
+      "usageNote": "安慰别人时的常用语，语气温和，长辈尤其爱说。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ping-jing",
+    "expr:xin-shi",
+    "expr:kang-bu-zhu"
+  ],
+  "mission": {
+    "question": "要是你在杭州干得好好的，工资高但特别累，你会辞了回老家吗？你觉得佳佳该直接辞职，还是先留余地跟公司谈谈？",
+    "questionEn": "If you had a well-paid but exhausting job in a big city, would you quit and move home? Should Jiajia quit outright, or leave room to negotiate first?",
+    "mustUse": [
+      "expr:liu-yu-di",
+      "expr:liang-ma-shi"
+    ],
+    "starter": "要是我，我会先……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:45:30.761Z",
+  "focus": {
+    "words": [
+      "办学"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9268867924528302,
+    "challengeShare": 0.1445221445221445,
+    "coverageByLevel": {
+      "1": 0.6202830188679245,
+      "2": 0.7759433962264151,
+      "3": 0.8372641509433962,
+      "4": 0.8608490566037735,
+      "5": 0.8867924528301887,
+      "6": 0.9268867924528302,
+      "7": 0.9787735849056604
+    },
+    "aboveLevel": [
+      "正经",
+      "憋",
+      "姨",
+      "来回",
+      "砍",
+      "辞",
+      "谱",
+      "哎",
+      "饭碗",
+      "捧",
+      "扯",
+      "巴不得",
+      "灰",
+      "溜",
+      "惯",
+      "喘",
+      "口气",
+      "深夜"
+    ],
+    "gradedAt": "2026-12-13T03:45:30.765Z"
+  }
+}

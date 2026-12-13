@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-033",
+  "seriesId": "family-01",
+  "episode": 33,
+  "level": 6,
+  "title": "合伙还是谈恋爱",
+  "teaser": "老同学请佳佳合伙开咖啡店，三姨说看人品，浩浩说看账本，佳佳决定亲自去店里蹲一天。",
+  "teaserEn": "An old classmate invites Jiajia to co-open a coffee shop. Sanyi says judge his character, Haohao says judge his ledger—so Jiajia goes to see for herself.",
+  "previously": "佳佳刚答应二舅去打听欠学费的事，还透露了想回常州的念头。今天有个常州开咖啡店的老同学请她坐坐，聊合伙的事。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "我跟你说，昨晚跟陈明聊了俩小时，他一见面一点叙旧的意思都没有，张嘴就是营业额。",
+      "en": "I'm telling you, I talked to Chen Ming for two hours last night—the moment we met, not one word about old times, straight into revenue.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？十年没见的老同学，连叙旧都省了？",
+      "en": "Seriously? A friend you haven't seen in ten years and he skips the catching-up entirely?",
+      "tone": "surprised",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "jiajia",
+      "text": "房租、流水、利润，一样一样问我。我越听越糊涂，这人是想找合伙人还是想处对象？",
+      "en": "Rent, cash flow, profit—he asked about all of it, one by one. The more I listened, the more confused I got: does he want a business partner or a girlfriend?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。但一个大叔约你开店，明摆着醉翁之意不在酒。",
+      "en": "My mom's next door, let me keep it down. But a middle-aged guy inviting you to open a shop? Clearly the coffee is not the point.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "别打岔，就事论事。先把账的问题捋清楚，人再说。",
+      "en": "Stop changing the subject, let's stick to the matter at hand—sort out the numbers first, people second.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiu-shi-lun-shi",
+        "expr:bie-da-cha"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我跟你们讲，我不是爱管闲事的人啊，可这事儿得先看人品，钱是身外之物。",
+      "en": "Jiajia, listen, I'm not one to meddle, but for this you look at character first—money can always be earned again.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "当年我跟人合伙卖袜子，说好利润对半分摊，做到第三个月还是闹掰了。",
+      "en": "Back in the day I partnered with someone selling socks, agreed to split profits fifty-fifty, and by month three we'd fallen out.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-bai",
+        "expr:fen-tan"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "说白了，人不行，账再漂亮也白搭。",
+      "en": "Put plainly: if the person's no good, pretty numbers are worthless.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-bai-le"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "三姨，您那年代才讲人品。现在先看账本，账要是做出来的，趁早跑。",
+      "en": "Auntie, your era was about character. Now you check the ledger first—if the books are cooked, run.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "难得你说得在理。不过先说好，我明天去店里只是看看，不代表答应合伙，更不代表答应处对象。",
+      "en": "For once you make sense. But let's get this straight: I'm only going to look tomorrow—it doesn't mean I'm partnering up, and definitely not dating him.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xian-shuo-hao"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "看什么呀！我跟你们讲，他家一家子都信基督教，家教好得很，人品差不了。",
+      "en": "What's there to look at! I'm telling you, his whole family are Christians—great upbringing, character can't be bad.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，人家信什么跟我合不合伙是两码事，咱能不能公私分明一点？",
+      "en": "Auntie, what they believe has nothing to do with whether I partner with him. Can we keep business and personal stuff separate?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gong-si-fen-ming"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "你们聊人品，我聊数据。他店照片我看过了，连报刊角都摆得整整齐齐，说明老板细心。",
+      "en": "You two talk character, I'll talk data. I've seen his shop photos—even the newspaper corner is perfectly neat. The guy's meticulous.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他那计划书我也看了，写得跟合同似的，还给予合伙人优先分红权。可他高中数学都不及格。",
+      "en": "I saw his proposal too—written like a contract, even offering partners priority dividends. But the guy failed math in high school.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "赶巧我也翻过两页，一堆漂亮话，初等逻辑都过不去，看着就像模板改的。",
+      "en": "Funny enough I flipped through a couple pages too—lots of pretty words, elementary logic doesn't hold up. Looks like a template he edited.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qiao"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "对了，我妈听说你要回常州，激动得都开始打听店面了，到现在还天天追着问我有没有消息。",
+      "en": "Oh right—Mom heard you might move back to Changzhou and got so excited she's already scouting shop locations. She still hounds me daily for updates.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我还没答应呢，她下手比我做决定还快。折腾半天，方向还是得我自己定。",
+      "en": "I haven't even said yes, and she's moving faster than I can decide. After all this back-and-forth, the direction is still mine to choose.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-teng-ban-tian"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我这不是怕你放鸽子嘛。人家大老远请你，你去不去总得给个话呀。",
+      "en": "I'm just worried you'll stand him up. He invited you all the way out—at least give the man an answer.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-ge-zi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "放心，明天我自己去，蹲一天：看账、看人、看他怎么对员工。",
+      "en": "Relax, I'm going myself tomorrow, staying the whole day: checking the books, watching him, seeing how he treats his staff.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "让我去尝口咖啡都不行？我又不发朋友圈。",
+      "en": "Can't I just go taste the coffee? I promise I won't post it.",
+      "tone": "teasing",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不行。你去一趟，大舅妈明天就知道我处对象了，这速度比二舅的投资还猛。",
+      "en": "No way. One trip with you and Auntie Da knows I'm dating by tomorrow—that spreads faster than Second Uncle's investment.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了。行，我复习我的申论去，政党、人权、毒品这些词天天背，结果家里最大的案子是你的合伙。",
+      "en": "Unbelievable. Fine, I'll go study my exam essays—political parties, human rights, drugs, I memorize these daily, yet the family's biggest case is your partnership.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "傍晚语音。就一句话：账是真的，人也是真的。",
+      "en": "(Evening voice message.) Just one line: the books are real, and so is the person.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "haohao",
+      "text": "就这？什么意思啊？你到底选哪边，说话呀！",
+      "en": "That's it? What does that mean? Which side did you pick—say something!",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "明天再说，困死了。你也想想，要是账漂亮人靠不住，你敢合伙吗？",
+      "en": "Tomorrow. I'm exhausted. You think about it too—if the books are gorgeous but the person isn't, would you dare partner up?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:gong-si-fen-ming",
+      "term": "公私分明",
+      "pinyin": "gōng sī fēn míng",
+      "meaningEn": "to keep a clear line between public/business and private matters",
+      "register": "neutral",
+      "example": "谈恋爱归谈恋爱，上班的时候咱们公私分明，别互相包庇。",
+      "exampleEn": "Dating is dating, but at work let's keep business and personal matters separate—no covering for each other.",
+      "meaningZh": "工作和私事分得清清楚楚，不混在一起",
+      "usageNote": "Used when reminding someone not to mix business with personal feelings; fairly neutral, slightly formal but common in daily talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-bai-le",
+      "term": "说白了",
+      "pinyin": "shuō bái le",
+      "meaningEn": "to put it plainly; in plain terms",
+      "register": "spoken",
+      "example": "说白了，他就是嫌工资低才跳槽的。",
+      "exampleEn": "To put it plainly, he only changed jobs because the pay was too low.",
+      "meaningZh": "把话挑明，直接说出本质",
+      "usageNote": "A softener before a blunt truth; very common in spoken Chinese, neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:xian-shuo-hao",
+      "term": "先说好",
+      "pinyin": "xiān shuō hǎo",
+      "meaningEn": "let's agree on this upfront; just so we're clear first",
+      "register": "spoken",
+      "example": "先说好，借你的车我可以开，油钱你自己出。",
+      "exampleEn": "Let's be clear first: I can borrow your car, but you're paying for the gas.",
+      "meaningZh": "提前把条件或界限讲清楚",
+      "usageNote": "Used to set terms before doing something, often to avoid misunderstanding later; casual and friendly.",
+      "level": 5
+    },
+    {
+      "id": "expr:nao-bai",
+      "term": "闹掰",
+      "pinyin": "nào bāi",
+      "meaningEn": "to fall out; to break up (a relationship or partnership)",
+      "register": "spoken",
+      "example": "他们俩合伙开饭馆，不到半年就闹掰了。",
+      "exampleEn": "They partnered on a restaurant and fell out in less than half a year.",
+      "meaningZh": "关系破裂，合作或感情散了",
+      "usageNote": "Casual word for relationships or partnerships falling apart; not rude, common among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:fen-tan",
+      "term": "分摊",
+      "pinyin": "fēn tān",
+      "meaningEn": "to share (a cost) proportionally; to split",
+      "register": "neutral",
+      "example": "出去旅游的费用咱们按人头分摊吧。",
+      "exampleEn": "Let's split the travel costs equally per person.",
+      "meaningZh": "把费用按比例分开承担",
+      "usageNote": "Common for splitting costs like rent or bills; neutral, everyday word.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-teng-ban-tian",
+      "term": "折腾半天",
+      "pinyin": "zhē teng bàn tiān",
+      "meaningEn": "after all that fuss; spent ages messing around with no result",
+      "register": "spoken",
+      "example": "折腾半天，原来文件一直在我自己包里。",
+      "exampleEn": "After all that fuss, the file was in my own bag the whole time.",
+      "meaningZh": "费了很多周折或时间，往往没什么结果",
+      "usageNote": "Expresses mild exasperation after wasted effort; very colloquial, slightly complaining tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiu-shi-lun-shi",
+      "term": "就事论事",
+      "pinyin": "jiù shì lùn shì",
+      "meaningEn": "to stick to the matter at hand; discuss the issue itself, not the person",
+      "register": "neutral",
+      "example": "咱们就事论事，别一吵架就翻旧账。",
+      "exampleEn": "Let's stick to the issue—don't drag up old grievances every time we argue.",
+      "meaningZh": "只谈事情本身，不扯别的",
+      "usageNote": "Used when asking people not to digress or make things personal; neutral, slightly firm tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bie-da-cha",
+    "expr:fang-ge-zi",
+    "expr:gan-qiao"
+  ],
+  "mission": {
+    "question": "你觉得合伙伴侣这种事，应该先看人品还是先看账本？要是账漂亮但人靠不住，你还敢合伙吗？",
+    "questionEn": "When mixing business with a friend, should you judge their character or their ledger first? If the books look great but the person doesn't, would you still go in?",
+    "mustUse": [
+      "expr:gong-si-fen-ming",
+      "expr:shuo-bai-le"
+    ],
+    "starter": "要我说，合伙之前先说好……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:48:51.372Z",
+  "focus": {
+    "words": [
+      "基督教",
+      "政党",
+      "人权",
+      "毒品",
+      "报刊",
+      "给予",
+      "初等"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9191321499013807,
+    "challengeShare": 0.14792899408284024,
+    "coverageByLevel": {
+      "1": 0.5680473372781065,
+      "2": 0.7061143984220908,
+      "3": 0.7850098619329389,
+      "4": 0.8323471400394478,
+      "5": 0.8599605522682445,
+      "6": 0.9191321499013807,
+      "7": 0.9644970414201184
+    },
+    "aboveLevel": [
+      "流水",
+      "糊涂",
+      "合伙",
+      "之",
+      "人品",
+      "趁早",
+      "家教",
+      "码",
+      "细心",
+      "分红",
+      "过不去",
+      "下手",
+      "老远"
+    ],
+    "gradedAt": "2026-12-13T03:48:51.377Z"
+  }
+}
