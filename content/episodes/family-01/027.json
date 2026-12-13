@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-027",
+  "seriesId": "family-01",
+  "episode": 27,
+  "level": 6,
+  "title": "全家围观最后一播",
+  "teaser": "浩浩的最后一场直播，姥姥一个礼物把评论区炸了，谁料一条留言让全家愣住。",
+  "teaserEn": "At Haohao's final livestream, Grandma's big gift blows up the comments — until one message leaves the whole family speechless.",
+  "previously": "浩浩说单位那边出了事，但今晚十二点照常开播最后一场直播，还话说完下播账号就注销。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，还有十分钟开播，你们真来啊？",
+      "en": "Sis, ten minutes till I go live. You're really coming?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我才懒得管，我今晚十一点半就要睡了。",
+      "en": "I couldn't care less. I'm going to bed at eleven thirty.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "那你直播间怎么已经开好了，还静音挂着？",
+      "en": "Then why is my stream already open on your end, muted in the background?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就随口一问，你注意到没有，三姨刚发了个四分钟的语音。",
+      "en": "Just asking casually. And did you notice? Third Aunt just sent a four-minute voice message.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我跟你们讲，我水果瓜子都买好了，今晚谁也别拦我，我非得给浩浩捧场不可。",
+      "en": "Jiajia, listen, I bought fruit and sunflower seeds. Nobody's stopping me tonight — I'm definitely showing up to support Haohao.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:peng-chang"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "三姨你可别刷礼物，我看你上次差点手滑充了六百。",
+      "en": "Third Aunt, please don't send gifts — last time you almost accidentally topped up six hundred yuan.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，你管得着吗？我给自己外甥捧个场怎么了，又不是爱管闲事。",
+      "en": "Wang Hao, since when do you get a say? What's wrong with showing up for my nephew? That's not being a busybody.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "行了行了，开播了。废话不多说，最后一次开船，老粉们都在吧？",
+      "en": "Okay okay, I'm live. No more chit-chat — one last boat ride. Old fans, you all here?",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fei-hua-bu-duo-shuo"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "今天风小，驾驶起来轻松，你们看这几个仪器，读数都稳得很。",
+      "en": "Light wind today, easy to pilot. Look at these instruments — all the readings are steady.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "从这儿开出去绕过海湾，回头你们看岸上那排灯，我天天看着它们下班。",
+      "en": "We head out, curve around the bay, and back there — see that row of lights on shore? I look at them every day after work.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "明天一早我坐电车去单位报到，以后这船，就交给别人开啦。",
+      "en": "Tomorrow morning I take the trolleybus to report to my new job. From now on, someone else gets to captain this boat.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "哎哎等一下，谁在刷火箭？——姥姥？你怎么进的直播间？！",
+      "en": "Wait wait — who's sending rockets? Grandma?! How did you even get into my stream?!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "sanyi",
+      "text": "她前两天刚学会，一天到晚抱着手机练，评论区都炸了。",
+      "en": "She just learned a couple days ago, practices on her phone all day. The comments section has blown up.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zha-le"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "有人爆料说这是我八十岁的奶奶，一排人问是真的假的，服了。",
+      "en": "Someone just revealed this is my eighty-year-old grandma, and a whole line of people are asking if it's real. Unbelievable.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有，二舅也在直播间，还有大舅妈，这消息传开得也太快了吧。",
+      "en": "Did you notice? Second Uncle's in the stream too, and Big Aunt. News travels way too fast.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "可不是嘛，大舅妈刚才还刷了个礼物，就为了讲个面子。你们年轻人不懂，我看一眼就想抹眼泪。",
+      "en": "Exactly — Big Aunt even sent a gift, just to save face. You young people don't get it — one look and I'm wiping tears.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "说依依不舍是真心的，以后想看你开船，还得专门坐车去江边等。",
+      "en": "When I say I can't bear to see it end, I mean it. After this, to watch you sail I'd have to go wait by the river.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-yi-bu-she"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "三姨你别哭啊。说正经的，这几年多亏你们撑我，我心里都记着呢。",
+      "en": "Third Aunt, don't cry. Seriously though — these years you all backed me, and I remember every bit of it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-zheng-jing-de"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "尤其是姐，嘴上说懒得看，每场都在，我可都看见了。",
+      "en": "Especially you, sis. You say you can't be bothered, but you're at every stream — I've seen it all.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "谁在每场都在？我就……偶尔路过。哎不对，说正经的——你昨天说下播就把账号注销，耍我呢？",
+      "en": "Who's at every stream? I just... pass by sometimes. Wait, no — seriously — you said yesterday you'd delete the account after this stream. Are you messing with me?",
+      "tone": "curious",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-zheng-jing-de",
+        "expr:shua-wo-ne"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我说过这话吗？姐，你可别往我头上安，别岔开话题。",
+      "en": "Did I ever say that? Sis, don't pin that on me — stop changing the subject.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，注销就注销嘛，孩子要上班了，留着账号做什么。",
+      "en": "Jiajia, let him delete it. The boy has a job now — what's he keeping the account for?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不是，一个播了四年的号说没就没，我看着心里过不去。",
+      "en": "No, but — a channel he ran for four years, gone just like that? It doesn't sit right with me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-guo-bu-qu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "下播前最后一分钟了啊，我把留言都念一遍……等等，这条新的。",
+      "en": "One last minute before I end the stream — let me read through the messages... hold on, this new one.",
+      "tone": "curious",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "haohao",
+      "text": "「姨姥姥的孙女：奶奶想这个春节来常州过年。」——姨姥姥？哪个姨姥姥？",
+      "en": "'Great-aunt's granddaughter: Grandma wants to come to Changzhou for Spring Festival.' — Great-aunt? Which great-aunt?",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "sanyi",
+      "text": "就是姥姥五十年没见的那个妹妹啊，听说她当年在外地办学，还信基督教，后来怎么就断了呢……",
+      "en": "It's Grandma's sister, the one she hasn't seen in fifty years! Rumor is she ran a school somewhere else and was Christian — but how did they lose touch back then?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "五十年没联系，突然孙女冒出来说要来过年？三姨，这里头绝对有事。",
+      "en": "Fifty years of no contact, and suddenly her granddaughter shows up saying she wants to come for the New Year? Third Aunt, there's definitely more to this.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我账号注不注销已经不重要了，我现在只想知道，姥姥看到这条留言了没有。",
+      "en": "Whether I delete my account doesn't matter anymore — I just want to know if Grandma has seen this message.",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:peng-chang",
+      "term": "捧场",
+      "pinyin": "pěng chǎng",
+      "meaningEn": "to show up and support someone; to be there for them",
+      "register": "spoken",
+      "example": "他第一次上台说相声，全班同学都去捧场。",
+      "exampleEn": "It was his first time performing crosstalk onstage, and the whole class showed up to support him.",
+      "meaningZh": "到场支持某人，给人助兴",
+      "usageNote": "Common when someone performs, streams, or hosts an event and friends or family come to support them. Warm, casual tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zha-le",
+      "term": "炸了",
+      "pinyin": "zhà le",
+      "meaningEn": "(comments, internet) blew up, went crazy",
+      "register": "slang",
+      "example": "球星宣布退役的消息一出，评论区直接炸了。",
+      "exampleEn": "As soon as the star announced his retirement, the comment section completely blew up.",
+      "meaningZh": "形容评论区或网络舆论一下子非常热闹、激动",
+      "usageNote": "Very common online slang for when a comment section or group chat suddenly erupts. Informal, energetic, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:bao-liao",
+      "term": "爆料",
+      "pinyin": "bào liào",
+      "meaningEn": "to leak or reveal juicy information; a scoop",
+      "register": "spoken",
+      "example": "有知情人爆料，这家店后厨根本没洗过菜。",
+      "exampleEn": "An insider leaked that this restaurant's kitchen never washes the vegetables.",
+      "meaningZh": "透露别人不知道的内幕消息",
+      "usageNote": "Used for revealing surprising insider info, often in gossip or news contexts. Neutral, very frequent online.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-yi-bu-she",
+      "term": "依依不舍",
+      "pinyin": "yī yī bù shě",
+      "meaningEn": "reluctant to part; can't bear to say goodbye",
+      "register": "neutral",
+      "example": "毕业那天大家依依不舍地在校门口拍了合照。",
+      "exampleEn": "On graduation day, everyone reluctantly took a group photo at the school gate.",
+      "meaningZh": "舍不得分开或结束",
+      "usageNote": "A set phrase for reluctant goodbyes, said of people, places, or an era ending. A bit sentimental but everyday.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-zheng-jing-de",
+      "term": "说正经的",
+      "pinyin": "shuō zhèngjīng de",
+      "meaningEn": "seriously though; all jokes aside",
+      "register": "spoken",
+      "example": "说正经的，你那份简历到底改好没有？",
+      "exampleEn": "Seriously though — have you actually finished revising that resume?",
+      "meaningZh": "从开玩笑转入认真话题",
+      "usageNote": "A conversational pivot used to drop the joking tone and raise something real. Very common among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:fei-hua-bu-duo-shuo",
+      "term": "废话不多说",
+      "pinyin": "fèihuà bù duō shuō",
+      "meaningEn": "enough talk, let's get to it",
+      "register": "spoken",
+      "example": "废话不多说，直接上菜。",
+      "exampleEn": "Enough talk — here's the food, straight up.",
+      "meaningZh": "不再多说多余的话，直接开始",
+      "usageNote": "A punchy opener before getting to the point, common among streamers and hosts. Casual, energetic.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shua-wo-ne",
+    "expr:xin-li-guo-bu-qu"
+  ],
+  "mission": {
+    "question": "姨姥姥五十年没联系，突然孙女留言说要来常州过年——你觉得这一家人该热情接她来，还是先弄清楚她当年为什么断了联系？",
+    "questionEn": "Great-aunt lost touch for fifty years, and now her granddaughter says she wants to come to Changzhou for Spring Festival — should the family warmly welcome her, or first find out why she cut contact all those years ago?",
+    "mustUse": [
+      "expr:shuo-zheng-jing-de"
+    ],
+    "starter": "我觉得吧，这事得……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:12:07.205Z",
+  "focus": {
+    "words": [
+      "驾驶",
+      "岸上",
+      "仪器",
+      "海湾",
+      "办学",
+      "电车",
+      "基督教"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9296875,
+    "challengeShare": 0.11328125,
+    "coverageByLevel": {
+      "1": 0.64453125,
+      "2": 0.76953125,
+      "3": 0.826171875,
+      "4": 0.85546875,
+      "5": 0.88671875,
+      "6": 0.9296875,
+      "7": 0.990234375
+    },
+    "aboveLevel": [
+      "懒得",
+      "瓜子",
+      "拦",
+      "非得",
+      "充",
+      "捧",
+      "粉",
+      "一早",
+      "哎",
+      "一天到晚",
+      "可不是",
+      "一眼",
+      "抹",
+      "真心",
+      "多亏",
+      "账号",
+      "注",
+      "销",
+      "岔"
+    ],
+    "gradedAt": "2026-12-13T03:12:07.210Z"
+  }
+}

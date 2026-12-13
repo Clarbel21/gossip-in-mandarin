@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-029",
+  "seriesId": "family-01",
+  "episode": 29,
+  "level": 6,
+  "title": "二舅说要捐钱",
+  "teaser": "抠了半辈子的二舅突然要把拆迁款捐给小学，全家人第一反应不是感动，是不信。",
+  "teaserEn": "The stingiest uncle in the family suddenly announces he'll donate his demolition payout to his old primary school. Nobody believes it for a second.",
+  "previously": "姨姥姥和她的孙女突然来常州过年，五十年不联系，肯定有事。年夜饭桌上二舅突然清嗓子宣布要紧的事，全桌都屏住了呼吸。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，昨晚那桌你缓过来了没？你二舅那句话一出口，我筷子都停在半空了。",
+      "en": "Haohao, did you recover from last night's dinner table? When your uncle said that, my chopsticks just froze mid-air.",
+      "tone": "hook",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，他把拆迁款里自己那份全捐给老家小学，一分不留，当场全桌都懵了。",
+      "en": "Unbelievable. He's donating his whole share of the demolition payout to his old primary school, not keeping a cent. The whole table went blank.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我现在还是半信半疑的，你二舅那人是连停车费都想报销的主儿。",
+      "en": "I still only half believe it. Your uncle is the guy who'd try to expense his parking fee.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ban-xin-ban-yi"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我就纳闷了，他是不是被什么人洗脑了，还是电梯里又扫码进了什么群。",
+      "en": "I keep wondering—did someone brainwash him, or did he scan some QR code into another scam group in the elevator?",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:wo-jiu-na-men-le"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有，大舅妈当时脸都绿了，笑得比哭还难看。",
+      "en": "Did you notice? Auntie's face turned green on the spot—she was smiling worse than crying.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "她饭都没吃完就去厨房嘀咕，说一个抠门三十年的会计，买件新衣服都心疼，突然大方了？",
+      "en": "She left the table before finishing and muttered in the kitchen—thirty years stingy, winces at buying a new shirt, suddenly generous?",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kou-men"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "一个抠了三十年的会计说裸捐就裸捐，这里面一定有故事，你信吗？",
+      "en": "A cheapskate accountant for thirty years announces he's giving it all away—there's definitely a story here. Do you buy it?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点说——这事下午就在亲戚群里传开了，比新闻联播还快。",
+      "en": "My mom's next door, let me whisper—by this afternoon it'd already spread through the family group chat, faster than the evening news.",
+      "tone": "confiding",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:chuan-kai-le"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你们讲，我可什么都不知道啊，我也不是爱管闲事的人，人家的事我不打听。",
+      "en": "Listen, I know nothing about this, okay? I'm not one to meddle—I don't go poking into other people's business.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，您都发三条六十秒语音了，还不算多管闲事啊？",
+      "en": "Auntie, you've sent three sixty-second voice messages already—how is that not meddling?",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳，明天你反正顺路，去那小学帮我打听打听，就说……随口问问，别提咱们家。",
+      "en": "Jiajia, you're passing that school tomorrow anyway—go ask around for me. Just casually, don't mention our family.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，您派别人去打听，还说自己不多管闲事？您才是全家最大的嘴巴。",
+      "en": "Mom, you send someone else to dig around and claim you don't meddle? You're the biggest blabbermouth in the whole family.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行吧，我去。不过我猜啊，一种可能是二舅做人情，做给全村看的。",
+      "en": "Fine, I'll go. But my guess—one possibility is he's doing this to save face in front of the whole village.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "还有呢？会不会是浪子回头？年轻的时候混过，现在想补偿社会什么的。",
+      "en": "And what else? Maybe he's a changed man—was wild in his youth and now wants to give back?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lang-zi-hui-tou"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，你二舅这辈子除了炒股就没走过弯路，他回头什么呀，他连路口都不认识。",
+      "en": "Haohao, your uncle's never taken a wrong path in his life except in stocks. What's he turning back from? He doesn't even know where the intersection is.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "也对，我听说他当年在学校倒是栽过跟头，跟老师吵架，毕业照上他站得比谁都远。",
+      "en": "True. Though I heard he did have a rough patch back at that school—fought with a teacher, stood farthest from everyone in the graduation photo.",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "所以也可能是补偿？哎你等会儿，你怎么什么都知道，你不是在屋里复习申论吗。",
+      "en": "So maybe it's to make up for that? Wait—how do you know all this? Weren't you in your room studying?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈打电话声音太大了，隔着两堵墙我照样听得一清二楚，这算不算听力满分。",
+      "en": "My mom's phone voice carries through two walls. That counts as a perfect listening score, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈刚说到重点——二舅这些年炒股赔了不少，那份拆迁款是他唯一剩下的钱。",
+      "en": "Mom just got to the point—uncle's lost a lot in stocks these years. That payout is the only money he has left.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "全捐出去等于不留余地，他自己以后怎么办，吃西北风吗？",
+      "en": "Donating all of it means no safety net at all. What happens to him afterwards—live on thin air?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "可我还是觉得说不通，他连给自己留条后路都不留，这不像是他会做的事。",
+      "en": "But I still can't make sense of it. He wouldn't even leave himself an escape route—that's so unlike him.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "要么他在攒什么大招，要么这钱根本没到位，光嘴上宣布一下。",
+      "en": "Either he's saving some big move, or the money isn't even there yet and he just announced it verbally.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，钱要花在刀刃上，你可别花冤枉钱，也别被人几句话就哄住了。",
+      "en": "Jiajia, money should be spent where it counts—don't waste a cent, and don't get sweet-talked by anyone.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-yuan-wang-qian"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "明天去学校嘴严一点，问两句就够了，别回来当大嘴巴，全家都传一遍。",
+      "en": "At the school tomorrow, keep your mouth shut. Ask a couple of questions, that's it. Don't come back blabbing it all over the family.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-zui-ba"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "知恩图报这种事吧，一般真人不露相，说不定二舅憋了三十年就等这一天。",
+      "en": "Things like repaying old kindness—real players keep a low profile. Maybe he's been holding this in for thirty years waiting for this day.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhi-en-tu-bao"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "憋三十年？他那点心思藏不过一顿年夜饭。行了行了，我明天去，挂了啊。",
+      "en": "Thirty years? He can't hide a thought through one New Year's dinner. Okay okay, I'll go tomorrow—hanging up.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "喂？哪位？……你是学校的校长？什么？二舅三十年前还欠学校一笔学费？这事必须当面说清楚？",
+      "en": "Hello? Who's this? ...You're the principal of that school? What? Uncle still owed the school tuition fees thirty years ago? And you need to tell the family face to face?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:lang-zi-hui-tou",
+      "term": "浪子回头",
+      "pinyin": "làng zǐ huí tóu",
+      "meaningEn": "a prodigal son turns back; a wayward person finally reforms",
+      "register": "spoken",
+      "example": "他大学天天打游戏挂科，毕业后居然创业成功了，真是浪子回头。",
+      "exampleEn": "He flunked courses gaming all day in college, but started a business after graduating—quite the turnaround.",
+      "meaningZh": "不务正业的人改邪归正、变好了",
+      "usageNote": "常用于惊讶或欣慰地评价一个以前不靠谱的人突然变好，语气多为感慨，不礼貌程度无。",
+      "level": 6
+    },
+    {
+      "id": "expr:ban-xin-ban-yi",
+      "term": "半信半疑",
+      "pinyin": "bàn xìn bàn yí",
+      "meaningEn": "half believing, half doubting",
+      "register": "spoken",
+      "example": "他说这房子低于市价三十万，我半信半疑地跟着去看了一眼。",
+      "exampleEn": "He said the apartment was 300k below market price, so I went to look with mixed feelings of belief and doubt.",
+      "meaningZh": "有点相信又有点怀疑",
+      "usageNote": "描述对消息将信将疑的心态，中性词，口语书面都能用。",
+      "level": 5
+    },
+    {
+      "id": "expr:zhi-en-tu-bao",
+      "term": "知恩图报",
+      "pinyin": "zhī ēn tú bào",
+      "meaningEn": "to remember a kindness and repay it",
+      "register": "neutral",
+      "example": "当年老师借钱给他上学，他发达后给学校捐了栋楼，真算知恩图报。",
+      "exampleEn": "His teacher once loaned him tuition money; when he made it big, he donated a building to the school—truly grateful and repaying.",
+      "meaningZh": "记得别人对自己的恩情，想办法报答",
+      "usageNote": "褒义，常用来夸人品性好、有良心，口语书面都常见。",
+      "level": 6
+    },
+    {
+      "id": "expr:kou-men",
+      "term": "抠门",
+      "pinyin": "kōu mén",
+      "meaningEn": "stingy, tight-fisted",
+      "register": "spoken",
+      "example": "他抠门到连奶茶都点最小杯，还要跟同事拼单。",
+      "exampleEn": "He's so stingy he orders the smallest milk tea and splits orders with coworkers.",
+      "meaningZh": "很小气，舍不得花钱",
+      "usageNote": "口语常用，带调侃意味，熟人之间说不算骂人，对不熟的人说会有点冒犯。",
+      "level": 5
+    },
+    {
+      "id": "expr:zuo-ren-qing",
+      "term": "做人情",
+      "pinyin": "zuò rén qíng",
+      "meaningEn": "to do something to win favor or goodwill from others",
+      "register": "spoken",
+      "example": "他请全组喝奶茶，其实是刚抢了别人的项目，做人情给大家看。",
+      "exampleEn": "He bought milk tea for the whole team—actually he'd just grabbed someone else's project, currying favor.",
+      "meaningZh": "故意做某事给人看，换取好感和面子",
+      "usageNote": "略带贬义或中性，暗示动机不纯粹，是给别人看的。",
+      "level": 6
+    },
+    {
+      "id": "expr:wo-jiu-na-men-le",
+      "term": "我就纳闷了",
+      "pinyin": "wǒ jiù nàmèn le",
+      "meaningEn": "I just couldn't figure it out / I was so puzzled",
+      "register": "spoken",
+      "example": "我就纳闷了，外卖怎么每次到我手里汤都洒了一半。",
+      "exampleEn": "I just can't figure it out—why is half the soup always spilled by the time my delivery reaches me?",
+      "meaningZh": "表示不理解、想不通某事",
+      "usageNote": "口语开头语，常带一点吐槽语气，后面接自己想不通的事。",
+      "level": 5
+    },
+    {
+      "id": "expr:duo-guan-xian-shi",
+      "term": "多管闲事",
+      "pinyin": "duō guǎn xián shì",
+      "meaningEn": "to meddle in other people's business",
+      "register": "spoken",
+      "example": "人家小两口吵架，你去劝什么，这不是多管闲事吗。",
+      "exampleEn": "That couple was arguing—why did you step in? Isn't that meddling?",
+      "meaningZh": "管了不该自己管的、跟自己无关的事",
+      "usageNote": "略带贬义，常用于自嘲或劝别人别掺和，语气可轻可重。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:chuan-kai-le",
+    "expr:hua-yuan-wang-qian",
+    "expr:da-zui-ba"
+  ],
+  "mission": {
+    "question": "你觉得二舅捐钱是真浪子回头，还是像佳佳说的另有隐情？换你是二舅，你会把最后一笔钱全捐吗？",
+    "questionEn": "Do you think uncle's donation is a genuine change of heart, or is there something else going on? If you were him, would you donate your last pot of money?",
+    "mustUse": [
+      "expr:lang-zi-hui-tou",
+      "expr:ban-xin-ban-yi"
+    ],
+    "starter": "我觉得他是真的浪子回头，因为……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:14:01.060Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9304347826086956,
+    "challengeShare": 0.109375,
+    "coverageByLevel": {
+      "1": 0.6156521739130435,
+      "2": 0.7669565217391304,
+      "3": 0.8295652173913044,
+      "4": 0.8591304347826086,
+      "5": 0.8973913043478261,
+      "6": 0.9304347826086956,
+      "7": 0.9704347826086956
+    },
+    "aboveLevel": [
+      "缓",
+      "报销",
+      "主",
+      "码",
+      "抠",
+      "裸",
+      "亲戚",
+      "不知",
+      "不算",
+      "顺路",
+      "栽",
+      "哎",
+      "余地",
+      "攒",
+      "到位",
+      "哄",
+      "憋",
+      "心思",
+      "年夜饭",
+      "当面"
+    ],
+    "gradedAt": "2026-12-13T03:14:01.069Z"
+  }
+}

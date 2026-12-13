@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-028",
+  "seriesId": "family-01",
+  "episode": 28,
+  "level": 6,
+  "title": "两个姥姥第一次过年",
+  "teaser": "姥姥和五十年没见的姨姥姥终于坐上同一张年夜饭桌，大舅妈非要讲排场，结果二舅饭没吃完先站起来要宣布事。",
+  "teaserEn": "Grandma and her long-lost sister finally share a New Year's Eve table — but before the toast, Second Uncle stands up to 'announce something.'",
+  "previously": "浩浩最后一播下播注销账号，结果直播间炸出一条留言：姨姥姥的孙女说今年要来常州过年。三姨和佳佳都闻到味儿了：五十年不联系，突然来过年，这里头绝对有事。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我跟你们讲，姨姥姥跟她孙女昨天就到常州了，高铁上坐了五个钟头。",
+      "en": "Jiajia, listen up — Auntie Yi and her granddaughter got to Changzhou yesterday, five hours on the high-speed rail.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨你这条语音快一分钟了，重点呢？",
+      "en": "That voice message was almost a minute long, Sanyi. Get to the point?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "重点是这消息半天就传开了，连你大舅妈深圳的同学都知道了。",
+      "en": "The point is, the news spread in half a day — even your auntie's old classmate in Shenzhen knows.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-kai-le"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，你看群了没？还有，你注意到没有，姥姥自己一个字都没发。",
+      "en": "Sis, did you check the group? Also, notice anything? Grandma herself hasn't sent a single word.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就随口一问啊，五十年不见的亲姐妹，姥姥能不紧张吗。",
+      "en": "Just asking casually — fifty years without seeing your own sister, wouldn't Grandma be nervous?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。听她打电话说，一个信教一个说了算，这俩坐一桌，你说奇不奇妙。",
+      "en": "My mom's next door, so I'll whisper. I overheard her on the phone — one's religious, the other rules the house. Those two at one table? Talk about an awkward marvel.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "浩浩你别瞎爆料，这要是传出去，第一个被骂的就是你。",
+      "en": "Haohao, stop spilling secrets — if this gets out, you'll be the first one blamed.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，我就是复述一遍，出处是我妈。",
+      "en": "Ugh, I'm just repeating it — the source is my own mom.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩！我跟你们讲，大舅妈把城里的饭店全订了，菜单都发群里了。",
+      "en": "Wang Hao! Listen — Auntie booked the fanciest restaurant in town, and posted the menu in the group.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我看了一眼，一个包厢，四个凉菜八个热菜，你注意到没有，还有燕窝。",
+      "en": "I glanced at it — one private room, four cold dishes, eight hot ones, and, notice this, bird's nest soup.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我不是爱管闲事的人啊，但这菜单我研究了一晚上，两个八十岁的老人，吃这个干嘛。",
+      "en": "Not that I like meddling, but I studied that menu all night — two eighty-year-olds, why eat like that?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这纯是讲排场，花冤枉钱，家里做顿家常饭多好，还宽敞自在。",
+      "en": "It's pure showing off and wasting money. A simple home-cooked meal would be more comfortable and relaxing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiang-pai-chang",
+        "expr:hua-yuan-wang-qian"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "大舅妈就好面子嘛，人家等你这句话好久了。",
+      "en": "Auntie just cares about appearances. She's been waiting ages for someone to say that.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "然后呢？年夜饭真的开吃了吗？我视频里看你们桌挺热闹的。",
+      "en": "So then? Did the dinner actually happen? It looked lively on your table in the video call.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "全程围着俩老人转，一会儿夹菜一会儿问东问西，我筷子都没停过。",
+      "en": "The whole table revolved around the two old ladies — serving food, asking questions — I never stopped eating.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "哎不对，我怎么觉得姨姥姥一直端着，客气得像个客人。",
+      "en": "Wait, did I imagine it, or was Auntie Yi keeping up appearances the whole time, polite like a guest?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duan-zhe"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？姥姥也是，笑归笑，一句话不多说。",
+      "en": "For real? Grandma too — she smiled and all, but barely said a word.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就说嘛，俩人其实处不来，只是谁都没说出口。",
+      "en": "See, I knew it — the two of them really don't get along, they just haven't said it out loud.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chu-bu-lai"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "对了姐，我刚才偷听到大舅妈接电话，提了二舅那个投资项目，我差点当场问出来。",
+      "en": "Oh sis, I just overheard Auntie on the phone mentioning Second Uncle's investment thing — I almost asked right there.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩你给我闭嘴！谁再当大嘴巴，年夜饭别想上桌！",
+      "en": "Wang Hao, shut it! Anyone who runs their mouth doesn't get a seat at the New Year's table!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-zui-ba"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "他自己往群里发的资料，做得跟报刊广告似的，我能不问吗。",
+      "en": "He posted the materials in the group himself — done up like a newspaper ad, how could I not ask?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "行行行，大过年的，吃菜，吃菜。刚才说什么来着，哦对，二舅端酒杯了。",
+      "en": "Fine, fine — it's New Year's, just eat. Now what were we saying? Right, Second Uncle raised his glass.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐你说正经的，二舅刚才突然站起来了，端着杯子扫了一圈全桌。",
+      "en": "Sis, seriously — Second Uncle suddenly stood up, glass in hand, scanning the whole table.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:duan-zhe",
+        "expr:shuo-zheng-jing-de"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "然后呢？他说话没有？",
+      "en": "And then? Did he say anything?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "清了清嗓子，说：趁今天人齐，我宣布一件事。全桌瞬间安静，我手都停在半空了。",
+      "en": "He cleared his throat and said: 'While everyone's here today, I have an announcement.' The whole table went silent — my chopsticks froze midair.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你们讲，这种时候谁插嘴谁倒霉，等他说完再问。",
+      "en": "Listen, whoever interrupts at a moment like this is asking for trouble — wait till he's done.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我的摄像头还没关呢，他到底要说什么啊，你们先猜。",
+      "en": "My camera's still on! What is he going to say? You guys guess first.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chuan-kai-le",
+      "term": "传开了",
+      "pinyin": "chuán kāi le",
+      "meaningEn": "the news has spread (around)",
+      "register": "spoken",
+      "example": "他辞职的事第二天就在全公司传开了。",
+      "exampleEn": "Word of his resignation spread through the whole company by the next day.",
+      "meaningZh": "消息扩散开了，很多人都知道了",
+      "usageNote": "Neutral, very common for gossip or news spreading through a community; often used with 消息 or an event.",
+      "level": 5
+    },
+    {
+      "id": "expr:bao-liao",
+      "term": "爆料",
+      "pinyin": "bào liào",
+      "meaningEn": "to spill insider info; to leak a scoop",
+      "register": "spoken",
+      "example": "他一喝多就开始爆料同事的工资。",
+      "exampleEn": "Once he drinks too much, he starts spilling everyone's salaries.",
+      "meaningZh": "把别人不知道的内幕说出来",
+      "usageNote": "Casual and media-flavored; used about juicy or hidden information. Not rude, but the person doing it may get blamed.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiang-pai-chang",
+      "term": "讲排场",
+      "pinyin": "jiǎng pái chang",
+      "meaningEn": "to put on a show; to go for grandeur",
+      "register": "spoken",
+      "example": "他们婚礼摆了三十桌，纯粹是讲排场。",
+      "exampleEn": "They set thirty tables for the wedding — pure showing off.",
+      "meaningZh": "做事讲究场面大、气派，爱面子",
+      "usageNote": "Slightly critical; describes spending or arranging things for face rather than practicality. Common for weddings, banquets.",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-yuan-wang-qian",
+      "term": "花冤枉钱",
+      "pinyin": "huā yuān wang qián",
+      "meaningEn": "to waste money; to spend money for nothing",
+      "register": "spoken",
+      "example": "这手机买贵了，纯粹花冤枉钱。",
+      "exampleEn": "This phone was overpriced — a total waste of money.",
+      "meaningZh": "花了不该花的钱，钱花得不值",
+      "usageNote": "Everyday complaint about unnecessary spending; mildly regretful or critical tone, very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:duan-zhe",
+      "term": "端着",
+      "pinyin": "duān zhe",
+      "meaningEn": "to put on airs; to keep up a formal front",
+      "register": "spoken",
+      "example": "跟朋友吃饭他还端着，一点都不放松。",
+      "exampleEn": "Even eating with friends he puts on airs — totally stiff.",
+      "meaningZh": "放不下架子，不放松，装得很有分寸",
+      "usageNote": "Colloquial and a bit critical: someone is being stiff or guarded instead of relaxed and genuine.",
+      "level": 6
+    },
+    {
+      "id": "expr:chu-bu-lai",
+      "term": "处不来",
+      "pinyin": "chǔ bu lái",
+      "meaningEn": "can't get along; don't click",
+      "register": "spoken",
+      "example": "他俩不是坏人，就是处不来。",
+      "exampleEn": "They're not bad people, they just can't get along.",
+      "meaningZh": "性格不合，相处起来不融洽",
+      "usageNote": "Neutral, very common for describing incompatible personalities, often said with a shrug.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-zui-ba",
+      "term": "大嘴巴",
+      "pinyin": "dà zuǐ bā",
+      "meaningEn": "a blabbermouth; someone who can't keep secrets",
+      "register": "slang",
+      "example": "这事别告诉他，他是个大嘴巴。",
+      "exampleEn": "Don't tell him about this — he's a blabbermouth.",
+      "meaningZh": "管不住嘴、爱把秘密说出去的人",
+      "usageNote": "Mildly insulting but often said jokingly to family or friends; telling someone not to be one is common.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-zheng-jing-de",
+      "term": "说正经的",
+      "pinyin": "shuō zhèng jīng de",
+      "meaningEn": "seriously though; jokes aside",
+      "register": "spoken",
+      "example": "说正经的，房租到底谁出？",
+      "exampleEn": "Seriously though — who's actually paying the rent?",
+      "meaningZh": "从玩笑切到认真话题的口头引子",
+      "usageNote": "A natural conversational pivot; signals that what follows is the real point.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "二舅站起来要宣布的事，你猜是好事还是坏事？要是你坐那张桌上，你会当场问还是装傻？",
+    "questionEn": "What do you think Second Uncle is about to announce — good news or bad? If you were at that table, would you ask or play dumb?",
+    "mustUse": [
+      "expr:jiang-pai-chang",
+      "expr:hua-yuan-wang-qian"
+    ],
+    "starter": "我猜二舅要宣布的是……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:13:07.134Z",
+  "focus": {
+    "words": [
+      "报刊",
+      "奇妙"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9419354838709677,
+    "challengeShare": 0.09247311827956989,
+    "coverageByLevel": {
+      "1": 0.6494623655913978,
+      "2": 0.7698924731182796,
+      "3": 0.832258064516129,
+      "4": 0.8795698924731182,
+      "5": 0.9075268817204301,
+      "6": 0.9419354838709677,
+      "7": 0.9720430107526882
+    },
+    "aboveLevel": [
+      "瞎",
+      "一眼",
+      "窝",
+      "宽敞",
+      "年夜饭",
+      "全程",
+      "哎",
+      "哦",
+      "嗓子",
+      "趁",
+      "瞬间",
+      "插嘴",
+      "倒霉"
+    ],
+    "gradedAt": "2026-12-13T03:13:07.139Z"
+  }
+}
