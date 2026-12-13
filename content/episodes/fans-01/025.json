@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-025",
+  "seriesId": "fans-01",
+  "episode": 25,
+  "level": 6,
+  "title": "瓜田李下塌房了",
+  "teaser": "假料号自己露馅全网群嘲，甜甜关站重开，结果深夜收到一条工作室私信……",
+  "teaserEn": "The fake-leak account exposes itself and gets roasted by the whole internet; Tiantian reopens her fan station—then a midnight DM changes everything.",
+  "previously": "昨晚三人反将一军，故意放饵钓出“瓜田李下”，对方却反问“这鱼饵是不是你们仨做的”，还叫出了甜甜的真名。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "都到齐了？先别说话，让我缓两秒，今天这个瓜把我笑得手机都拿不稳了。",
+      "en": "Everyone's here? Hold on, let me catch my breath—today's gossip had me laughing so hard I could barely hold my phone.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你倒是说啊！我在教室后面坐了半天了，急死我了。",
+      "en": "Just say it! I've been sitting in the back of my classroom forever waiting.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "瓜田李下昨晚自己发澄清，想洗白，结果配图的IP没删，查出来是个男性账号。",
+      "en": "Guatian Lixia posted a clarification last night trying to clear its name, but forgot to scrub the IP—it turned out to be a male account.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等等，男性？它之前不是天天装小女生跟粉丝卖惨吗？",
+      "en": "Wait, male? Wasn't it posing as a little girl every day, fishing for sympathy from fans?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "更绝的来了：注册地址跟杰姐前公司在同一栋楼。你说这算什么？",
+      "en": "Here's the kicker: the account was registered in the same building as Jie Jie's former agency. What do you make of that?",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "完了，这还不算坐实吗？全网现在骂成什么样了？塌房塌得明明白白。",
+      "en": "That's it, isn't that basically confirmed? The whole internet is roasting it—it completely collapsed.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ta-fang"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我刚刷完，评论区都笑疯了。一个放假料的号，被自己的配图卖了。",
+      "en": "I just scrolled through it—the comments are hilarious. A fake-leak account sold out by its own screenshot.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "就是！之前骂我们多管闲事、说我们小题大做的那几个，现在一个个全闭嘴了。大快人心！",
+      "en": "Exactly! The ones who called us busybodies making a fuss have all gone quiet now. So satisfying!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-kuai-ren-xin"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你先别得意。吹牛皮吹了半年的“圈内大料”，最后就这？一条配图翻车的澄清。",
+      "en": "Don't get ahead of yourself. Six months of bragging about 'insider scoops,' and this is all it was? A clarification that blew up over a screenshot.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chui-niu-pi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎，说到这个，其实咱们反将一军那个计划，我早就有眉目了，你们的饵料思路还是我提的吧。",
+      "en": "Speaking of which, about our plan to turn the tables—I actually saw it coming early on. Wasn't the bait idea mine?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-mei-mu",
+        "expr:fan-jiang-yi-jun"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "还好意思说？饵是我出的，甜甜半夜陪聊到三点，你就负责在群里喊加油。",
+      "en": "You have the nerve to say that? I came up with the bait, Tiantian chatted till 3 a.m., and you just cheered from the group chat.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "细节不重要，重要的是结果！懂我意思就行，这个我不能说太细。",
+      "en": "Details don't matter—results do! You know what I mean. I can't go into too much detail on this.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "行行行，你功劳最大。反正他自己作到今天这一步，自作自受，怪不了别人。",
+      "en": "Fine, fine, you take all the credit. Anyway, he worked his way into this mess himself—it's his own doing, nobody else to blame.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zi-zuo-zi-shou"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "但我有个问题一直没问。对方能叫出甜甜的真名，这事就这么算过去了？",
+      "en": "But there's something I've been meaning to ask. They knew Tiantian's real name—is it really just over like that?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "律师函昨天到了，账号平台也封了。应该就是虚惊一场吧……我自己也这么安慰自己。",
+      "en": "The lawyer's letter arrived yesterday and the platform banned the account. It was probably just a false alarm… that's what I keep telling myself.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xu-jing-yi-chang"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "那个自称懂行的人，到现在还没下文。这事你们别太当回事，但也别完全不当回事，知道吧。",
+      "en": "That so-called insider still hasn't followed up. Don't take this too seriously—but don't ignore it completely either, got it?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "知道了知道了。对了，跟你们说个正事：站子今晚重开。",
+      "en": "Got it, got it. Oh right, serious news: my fan station reopens tonight.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "重开？刚出完这种事，你确定？",
+      "en": "Reopen? Right after all this? Are you sure?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "新剧在沙漠取景，我机票都订好了，去看射击戏的路透。这次只拍景不拍人，谁也别想说三道四。",
+      "en": "The new drama is filming in the desert—I've already booked my ticket to see the shooting scenes. This time I'll only shoot scenery, no people, so nobody can point fingers.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "沙漠拍射击戏？这标题我都替你想好了：《顶流荒漠大片，全网炸了》。",
+      "en": "Shooting scenes in the desert? I've got your headline ready: 'Top Star's Desert Blockbuster Breaks the Internet.'",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你就惦记你那流量吧。",
+      "en": "All you ever think about is your traffic.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "彼此彼此。哎甜甜，你几号出发？到了先给我们发张沙漠照看看。",
+      "en": "Likewise. Hey Tiantian, when do you leave? Send us a desert photo when you land.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "周五。我飞机刚抵达那边就……",
+      "en": "Friday. As soon as my flight lands there, I'll…",
+      "tone": "setup",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "leige",
+      "text": "甜甜？人呢？怎么突然不说话了。",
+      "en": "Tiantian? Hello? Why did you go quiet all of a sudden?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你们……你们等我一下。江屿工作室刚才给我发私信了。",
+      "en": "You… give me a second. Jiang Yu's studio just sent me a private message.",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "不会吧。发什么了？",
+      "en": "No way. What did it say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "说……下部戏想请我去拍官方剧照，明早九点前要回复。",
+      "en": "It says… they want to invite me to shoot official stills for the next drama, and I need to reply by nine tomorrow morning.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "九点前回复？大晚上发这个，这邀请怎么听着不太对劲呢……",
+      "en": "Reply by nine? Sending this late at night—something about this invitation feels off…",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先别急着高兴。甜甜，九点之前，你先想清楚他们到底图什么。",
+      "en": "Don't celebrate just yet. Tiantian, before nine, figure out what they're really after.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我要是真去了，你们说……这算好事还是坑啊？",
+      "en": "If I really do go… do you think this is a good thing or a trap?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ta-fang",
+      "term": "塌房",
+      "pinyin": "tā fáng",
+      "meaningEn": "(of an idol or public figure) to have one's image collapse; to be exposed in a scandal",
+      "register": "slang",
+      "example": "他一被拍到私下的样子，粉丝连夜脱粉，真是说塌房就塌房。",
+      "exampleEn": "Once paparazzi caught him off guard in private, fans unfollowed overnight—he really fell apart just like that.",
+      "meaningZh": "偶像或公众人物形象崩塌、出丑闻",
+      "usageNote": "Fan-circle slang, very common online. Used when a beloved figure is exposed doing something bad. Casual, slightly gleeful tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-kuai-ren-xin",
+      "term": "大快人心",
+      "pinyin": "dà kuài rén xīn",
+      "meaningEn": "so satisfying; everyone's hearts are refreshed (when justice is done)",
+      "register": "neutral",
+      "example": "那个坑人的中介终于被吊销执照了，真是大快人心。",
+      "exampleEn": "That scamming agent finally got his license revoked—so satisfying.",
+      "meaningZh": "坏人受到惩罚，大家感到痛快",
+      "usageNote": "Used when a bad person finally gets what they deserve. Positive and emphatic; common in speech and headlines.",
+      "level": 5
+    },
+    {
+      "id": "expr:zi-zuo-zi-shou",
+      "term": "自作自受",
+      "pinyin": "zì zuò zì shòu",
+      "meaningEn": "to suffer the consequences of one's own actions; to have it coming",
+      "register": "neutral",
+      "example": "他非要熬夜打游戏，第二天感冒了，还不是自作自受。",
+      "exampleEn": "He insisted on staying up all night gaming and caught a cold the next day—his own fault entirely.",
+      "meaningZh": "自己做的事，自己承担后果",
+      "usageNote": "Said about someone who caused their own trouble. Slightly judgmental but not rude; often said with a shrug.",
+      "level": 5
+    },
+    {
+      "id": "expr:chui-niu-pi",
+      "term": "吹牛皮",
+      "pinyin": "chuī niú pí",
+      "meaningEn": "to brag; to talk big",
+      "register": "spoken",
+      "example": "他吹牛皮说认识老板，结果连公司门都进不去。",
+      "exampleEn": "He bragged that he knew the boss, but couldn't even get through the company's front door.",
+      "meaningZh": "说大话、夸海口",
+      "usageNote": "Very colloquial and a bit mocking. Often shortened to 吹牛. Fine among friends; avoid in formal settings.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-mei-mu",
+      "term": "有眉目",
+      "pinyin": "yǒu méi·mu",
+      "meaningEn": "to begin to take shape; to have some leads or a rough idea",
+      "register": "spoken",
+      "example": "搬家的事总算有眉目了，房子基本看好了。",
+      "exampleEn": "The moving plans are finally taking shape—I've basically found a place.",
+      "meaningZh": "事情开始有点头绪、有进展",
+      "usageNote": "Said when a plan or investigation is starting to come together. Neutral and common in daily talk.",
+      "level": 5
+    },
+    {
+      "id": "expr:dang-hui-shi",
+      "term": "当回事",
+      "pinyin": "dàng huí shì",
+      "meaningEn": "to take something seriously; to treat it as important",
+      "register": "spoken",
+      "example": "医生叮嘱他忌口，他压根没当回事，该吃还吃。",
+      "exampleEn": "The doctor told him to watch his diet, but he didn't take it seriously at all—he eats whatever he wants.",
+      "meaningZh": "认真对待、放在心上",
+      "usageNote": "Usually in 别太当回事 / 没当回事. Conversational; used to tell someone not to worry or to criticize someone for ignoring something.",
+      "level": 5
+    },
+    {
+      "id": "expr:xu-jing-yi-chang",
+      "term": "虚惊一场",
+      "pinyin": "xū jīng yī chǎng",
+      "meaningEn": "a false alarm; needless worry that turns out fine",
+      "register": "neutral",
+      "example": "以为钱包被偷了，结果在另一个口袋里，虚惊一场。",
+      "exampleEn": "I thought my wallet was stolen, but it was in another pocket—just a false alarm.",
+      "meaningZh": "白担心一场，其实没有危险",
+      "usageNote": "Used after a scare turns out to be nothing. Relieved, light tone; very common in daily conversation.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:fan-jiang-yi-jun"
+  ],
+  "mission": {
+    "question": "工作室请甜甜去剧组拍剧照，你觉得这是认可她的技术，还是想把她“收编”看住她？要是你，去还是不去？",
+    "questionEn": "The studio invites Tiantian to shoot official stills—genuine recognition, or a way to keep her close and watched? Would you go?",
+    "mustUse": [
+      "expr:ta-fang",
+      "expr:dang-hui-shi"
+    ],
+    "starter": "我倒觉得……",
+    "partnerRole": "leige"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:37:22.360Z",
+  "focus": {
+    "words": [
+      "男性",
+      "射击",
+      "沙漠",
+      "抵达"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9402173913043478,
+    "challengeShare": 0.11573236889692586,
+    "coverageByLevel": {
+      "1": 0.6177536231884058,
+      "2": 0.7590579710144928,
+      "3": 0.8297101449275363,
+      "4": 0.8659420289855072,
+      "5": 0.9112318840579711,
+      "6": 0.9402173913043478,
+      "7": 0.9818840579710145
+    },
+    "aboveLevel": [
+      "缓",
+      "澄清",
+      "删",
+      "账号",
+      "粉丝",
+      "栋",
+      "不算",
+      "塌",
+      "白白",
+      "吹了",
+      "哎",
+      "思路",
+      "功劳",
+      "自称",
+      "文",
+      "荒",
+      "大片",
+      "惦记",
+      "流量",
+      "坑"
+    ],
+    "gradedAt": "2026-12-13T01:37:22.370Z"
+  }
+}

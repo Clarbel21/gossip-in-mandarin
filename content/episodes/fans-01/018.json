@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-018",
+  "seriesId": "fans-01",
+  "episode": 18,
+  "level": 6,
+  "title": "顺藤摸瓜查公司",
+  "teaser": "三人顺着晚星文化往上查，磊哥的线人爆出一句：你们要找的人，就在杰姐公司上班。",
+  "teaserEn": "The trio traces the shell company up the chain — and Lei Ge's informant drops a bomb: the person you're looking for works at Jie Jie's agency.",
+  "previously": "昨晚三人查出“瓜田李下”挂在晚星文化名下，法人竟是林晚晚，可林晚晚当面否认签过字。她到底是被谁蒙在鼓里，还是在提前找背锅的人？",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoyu",
+      "text": "我把晚星文化的工商信息全拉出来了，你们自己看截图。",
+      "en": "I pulled up all the business registration info for Wanxing Culture — look at the screenshots yourselves.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "经营范围里有时装、医药，还有农业开发，跟艺人工作室八竿子打不着，看着更是离谱。悬乎吧？",
+      "en": "Their business scope includes fashion, pharmaceuticals, even agricultural development — nothing to do with a celebrity studio. Suspicious, right?",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xuan-hu"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "懂的都懂。我敢拍胸脯，这就是个替人代持的空壳，业务是幌子。",
+      "en": "You know how this goes. I'll guarantee it: it's a shell company held on someone's behalf, the businesses are just cover.",
+      "tone": "confiding",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！重点根本不是经营范围，是林晚晚怎么当上法人的！",
+      "en": "No no, listen to me! The point isn't the business scope, it's how Lin Wanwan became the legal representative!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "问到点子上了。工商注册的门道我略知一二，这个我不能说太细……",
+      "en": "Now you're asking the right question. I know a thing or two about company registration, but I can't go into too much detail...",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你别打哈哈了，说人话。",
+      "en": "Stop stalling and give it to us straight.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-ha-ha"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "行，多半是有人拿着她的身份证复印件冒名顶替签的字，把壳公司办了下来。",
+      "en": "Fine — most likely someone used a copy of her ID to sign in her name, and that's how the shell company got set up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:mao-ming-ding-ti"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等等！现在当法人要本人到场或者视频核验的，内部没人开绿灯根本办不成！",
+      "en": "Wait! These days becoming a legal rep requires in-person or video verification — it can't happen unless someone inside green-lights it!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "所以下一步查股东，看有没有人代持，咱们顺藤摸瓜往上摸。",
+      "en": "So next we check the shareholders, see if anyone's holding shares for someone else — we follow the vine to the melon.",
+      "tone": "setup",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shun-teng-mo-gua"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我下午打过市场监管热线了，三趟！转来转去全是踢皮球，我差点当场发火。",
+      "en": "I already called the market regulation hotline this afternoon — three times! They just passed me around like a ball, I nearly lost my temper.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ti-pi-qiu"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "明摆着人家不想让个人查，你跟接线员较什么劲。",
+      "en": "Obviously they don't want individuals digging. Why are you fighting with the operator?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ming-bai-zhe"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那你说怎么办？总不能干等着吧？",
+      "en": "Then what do you suggest? We can't just sit around waiting.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "我有个老线人叫老周，以前干代理注册，手里有几条老关系。",
+      "en": "I've got an old informant called Lao Zhou — he used to do registration agency work and still has some old connections.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？别又是上次那种假料。",
+      "en": "Where's the proof? Don't pull another fake tip like last time.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "你先别催，我正要打给他呢。喂老周？哎，最近忙不忙？嫂子挺好的吧？",
+      "en": "Hold on, I'm calling him right now. Hey Lao Zhou! Busy lately? And your wife's doing well?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "他绕什么呢，快摊牌啊！",
+      "en": "Why is he beating around the bush? Just lay your cards on the table!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "老周，这人情我卖了，下回帮你推一篇，行了吧？",
+      "en": "Lao Zhou, fine, I'll do you this favor — I'll plug your business in a post next time. Deal?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "他说什么了？答应了没？",
+      "en": "What did he say? Did he agree?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "还没松口。老周这人嘴严，得给他点时间。不过一听是林晚晚的事，语气立马变了。",
+      "en": "He hasn't caved yet. Lao Zhou keeps his lips sealed, he needs time. But the moment he heard it was about Lin Wanwan, his tone changed.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "趁等消息我把话说前头——我真不想查到杰姐头上，怕牵连我们哥哥。我才没难过，就是烦。",
+      "en": "While we wait, let me say this upfront — I really don't want this leading to Jie Jie, it could drag my Yuyu into it. I'm not upset, just annoyed.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你品：要是真是杰姐公司操作的，那林晚晚从头到尾被蒙在鼓里，最惨的是她。",
+      "en": "Think about it: if it really was Jie Jie's company pulling the strings, then Lin Wanwan was kept in the dark the whole time — she's the one getting screwed.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:meng-zai-gu-li"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "你们俩都消消气。不过说实话，我心里也犯嘀咕，这水比我想的深。",
+      "en": "Cool it, both of you. But honestly, I've got a bad feeling too — this water runs deeper than I thought.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "leige",
+      "text": "等下，手机震了……老周回消息了，发的语音，我点开。",
+      "en": "Wait, my phone just buzzed... Lao Zhou replied, it's a voice message, I'm opening it.",
+      "tone": "surprised",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "leige",
+      "text": "他就一句：“你们要找的人，就在杰姐的公司上班。”然后秒挂。",
+      "en": "He only said one line: 'The person you're looking for works at Jie Jie's company.' Then he hung up instantly.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……不会吧。那、那我们哥哥怎么办啊。",
+      "en": "...No way. Then... then what happens to my Yuyu?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "所以现在轮到你们站队了：林晚晚是真不知情，还是知情等着反咬一口？",
+      "en": "So now it's time to pick a side: was Lin Wanwan really clueless, or did she know and is waiting to strike back?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xuan-hu",
+      "term": "悬乎",
+      "pinyin": "xuán hu",
+      "meaningEn": "dodgy; fishy; risky",
+      "register": "spoken",
+      "example": "这条山路晚上没灯，一个人走有点悬乎。",
+      "exampleEn": "There are no lights on this mountain road at night — walking it alone is a bit risky.",
+      "meaningZh": "不靠谱、危险、可疑",
+      "usageNote": "北方口语，形容事情可疑或危险，语气轻松，朋友间常用，不算粗鲁。",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ha-ha",
+      "term": "打哈哈",
+      "pinyin": "dǎ hā ha",
+      "meaningEn": "to stall with jokes and small talk; to dodge a question",
+      "register": "spoken",
+      "example": "我问他到底借不借钱，他光打哈哈，半天不给我准话。",
+      "exampleEn": "I asked him if he'd lend me the money, but he just dodged and never gave me a straight answer.",
+      "meaningZh": "故意绕弯子、不正面回答",
+      "usageNote": "形容有人避重就轻、拿客气话搪塞，带点不耐烦的指责，熟人之间用。",
+      "level": 6
+    },
+    {
+      "id": "expr:mao-ming-ding-ti",
+      "term": "冒名顶替",
+      "pinyin": "mào míng dǐng tì",
+      "meaningEn": "to impersonate someone and take their place",
+      "register": "neutral",
+      "example": "有人冒名顶替他参加了那场考试，成绩全被取消了。",
+      "exampleEn": "Someone took the exam in his name; all the results were voided.",
+      "meaningZh": "假冒别人的名义或身份",
+      "usageNote": "较正式的四字说法，新闻和法律语境常见，聊天里用会显得说得挺严重。",
+      "level": 6
+    },
+    {
+      "id": "expr:shun-teng-mo-gua",
+      "term": "顺藤摸瓜",
+      "pinyin": "shùn téng mō guā",
+      "meaningEn": "to follow the vine to find the melon; to trace a clue to its source",
+      "register": "spoken",
+      "example": "警察从一张收据入手，顺藤摸瓜端掉了整个造假团伙。",
+      "exampleEn": "Starting from a single receipt, the police followed the trail and busted the whole counterfeiting ring.",
+      "meaningZh": "沿着线索一步步追查到底",
+      "usageNote": "常用俗语，形容顺着线索追查，语气积极，聊天和新闻都能用。",
+      "level": 6
+    },
+    {
+      "id": "expr:ti-pi-qiu",
+      "term": "踢皮球",
+      "pinyin": "tī pí qiú",
+      "meaningEn": "to pass the buck; each party keeps pushing responsibility to another",
+      "register": "spoken",
+      "example": "为了退这笔押金，物业和中介踢了一个星期皮球。",
+      "exampleEn": "Over getting my deposit back, the property manager and the agent passed the buck for a whole week.",
+      "meaningZh": "互相推诿，谁也不负责",
+      "usageNote": "比喻说法，常抱怨机构之间互相推卸责任，带无奈和不满，不粗鲁。",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-yan",
+      "term": "嘴严",
+      "pinyin": "zuǐ yán",
+      "meaningEn": "tight-lipped; good at keeping secrets",
+      "register": "spoken",
+      "example": "放心跟她说吧，她嘴严，从来不往外传事。",
+      "exampleEn": "Feel free to tell her — she's tight-lipped and never spreads things.",
+      "meaningZh": "说话谨慎，不会泄露秘密",
+      "usageNote": "形容人守口如瓶，是褒义评价，聊天中很常用。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:meng-zai-gu-li",
+    "expr:pai-xiong-pu",
+    "expr:ming-bai-zhe"
+  ],
+  "mission": {
+    "question": "如果老周说的属实——操作冒名顶替的人就在杰姐公司——你觉得林晚晚是真被蒙在鼓里，还是早就知情、在等时机反咬一口？站哪边？",
+    "questionEn": "If the informant is right and the impersonation was run by someone inside Jie Jie's agency — do you think Lin Wanwan really was kept in the dark, or she knew all along and is waiting to strike back? Pick a side.",
+    "mustUse": [
+      "expr:mao-ming-ding-ti",
+      "expr:shun-teng-mo-gua"
+    ],
+    "starter": "我觉得她是……，因为要真是冒名顶替，她完全可以顺藤摸瓜……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:30:07.882Z",
+  "focus": {
+    "words": [
+      "医药",
+      "时装",
+      "更是"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9151785714285714,
+    "challengeShare": 0.1358574610244989,
+    "coverageByLevel": {
+      "1": 0.5714285714285714,
+      "2": 0.7142857142857143,
+      "3": 0.8125,
+      "4": 0.8482142857142857,
+      "5": 0.8772321428571429,
+      "6": 0.9151785714285714,
+      "7": 0.9799107142857143
+    },
+    "aboveLevel": [
+      "截",
+      "谱",
+      "持",
+      "壳",
+      "法人",
+      "点子",
+      "略",
+      "核",
+      "验",
+      "绿灯",
+      "监管",
+      "发火",
+      "催",
+      "哎",
+      "嫂子",
+      "摊",
+      "人情",
+      "语气",
+      "趁",
+      "从头",
+      "消",
+      "震",
+      "不知",
+      "情"
+    ],
+    "gradedAt": "2026-12-13T01:30:07.886Z"
+  }
+}

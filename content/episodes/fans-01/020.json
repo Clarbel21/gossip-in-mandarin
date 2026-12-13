@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-020",
+  "seriesId": "fans-01",
+  "episode": 20,
+  "level": 6,
+  "title": "墙倒众人推",
+  "teaser": "杰姐一走，江屿工作室乱成一锅粥，代言连夜跑路，甜甜嘴上退坑，手比谁都诚实。",
+  "teaserEn": "With Jie gone, Jiang Yu's studio descends into chaos and endorsements bail overnight. Tiantian swears she's quitting the fandom—her scrolling thumb says otherwise.",
+  "previously": "昨晚三人查出“瓜田李下”挂在晚星文化名下，法人竟是林晚晚，线人还撂话：要找的人就在杰姐公司上班。结果声明先到——杰姐辞职了，小鱼直说这一步太巧了。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "都到了吧？我刚拿到消息，杰姐辞职第二天，江屿工作室已经乱成一锅粥了。",
+      "en": "Everyone here? I just got word—the day after Jie quit, Jiang Yu's studio turned into total chaos.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:luan-cheng-yi-guo-zhou"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "什么？等等，乱成什么样？",
+      "en": "What? Wait, how messy are we talking?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "三个代言，连夜全撤了，法务、宣传的人也在打包走人，这标题我都想好了。",
+      "en": "Three endorsements pulled overnight, legal and PR staff packing up too. I've already got my headline.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！这些品牌就是墙倒众人推，平时赔着笑来签约，一出事跑得比谁都快。",
+      "en": "No! Hear me out! These brands just pile on when someone's down—they were all smiles signing contracts, and now they run faster than anyone.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qiang-dao-zhong-ren-tui"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你品，品牌方撤代言就是随大溜避险，怕被连累而已，没那么多戏。",
+      "en": "Think about it—brands pulling out is just following the crowd to play it safe. No drama there.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:sui-da-liu"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那你说杰姐辞职是怎么回事？也太巧了吧！",
+      "en": "Then explain Jie quitting. Isn't that way too much of a coincidence?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-qiao-le"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "对啊，太巧了。她前脚刚走，后脚工作室就散架，说明她早把后果都算完了。",
+      "en": "Exactly, too coincidental. She leaves, the studio falls apart right after—she'd already counted on all of it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tai-qiao-le"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "行，那我从今天开始退坑，谁拦我跟谁急！",
+      "en": "Fine, I'm quitting the fandom starting today. Anyone who tries to stop me, we fight!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "得了吧，五分钟前你还率领反黑组的人刷数据呢，别嘴硬了。",
+      "en": "Come on, five minutes ago you were still leading the anti-hate team pushing his data. Quit pretending.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我就是憋不住看了一眼而已，用不着你管！",
+      "en": "I just couldn't help taking one look. You don't get a say!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "嘴硬。手倒是挺诚实的。",
+      "en": "Stubborn as ever. Your hand is honest, at least.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "据我所知，杰姐不是被踢走的，她本来就有别的公司在挖她。",
+      "en": "As far as I know, Jie wasn't pushed out—another company was trying to poach her anyway.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那她为什么偏偏这个时候走？我们哥哥不是那种人，他不可能对不起杰姐。",
+      "en": "Then why leave right now? Our guy isn't like that—he'd never wrong Jie.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "她是碍于面子不好明说，只能自己请辞，替工作室把雷扛了。这个我不能说太细。",
+      "en": "She couldn't say it outright, out of face, so she resigned herself and took the hit for the studio. I can't go into detail.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ai-yu-mian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "懂的都懂是吧？行，那换个问法：江屿发工资了吗？",
+      "en": "'You know what I mean,' right? Fine, let me ask differently: has Jiang Yu paid his staff?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "诶诶，打住打住，这个话题太敏感，我可不能接啊。",
+      "en": "Whoa whoa, hold on—that topic's way too sensitive, I can't touch that.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "事到如今，一封辞职信把所有追问都堵死了。可比辞职更奇怪的是，她和江屿这十年，到底是老板和艺人，还是别的什么？",
+      "en": "At this point, one resignation letter shuts down every question. But stranger than quitting: after ten years, were she and Jiang Yu just boss and artist—or something else?",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "啊！快看我手机！他发微博了！",
+      "en": "Ah! Look at my phone! He just posted!",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "我刷一下……没文字，没声明，就一张照片。",
+      "en": "Let me refresh... no text, no statement, just one photo.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "是他和杰姐的合影，十年前的，两个人笑得可开心了。",
+      "en": "It's him and Jie, from ten years ago, both smiling so happily.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "杰姐前脚辞职，他后脚发旧照，还卖人情给谁看呢？",
+      "en": "Jie quits, and right after he posts an old photo—who's he doing that favor for?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "他这是……想说什么啊？",
+      "en": "What is he... trying to say?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "明天，咱们必须把这条微博挖到底。",
+      "en": "Tomorrow, we dig this post all the way down.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:qiang-dao-zhong-ren-tui",
+      "term": "墙倒众人推",
+      "pinyin": "qiáng dǎo zhòng rén tuī",
+      "meaningEn": "when the wall falls, everyone pushes it—people pile on someone who's already in trouble",
+      "register": "spoken",
+      "example": "他公司一出丑闻，连老朋友都躲着他，真是墙倒众人推。",
+      "exampleEn": "As soon as his company hit scandal, even old friends avoided him—everyone piles on when you're down.",
+      "meaningZh": "比喻一个人失势后，大家都来踩一脚",
+      "usageNote": "常用来说世态炎凉，带一点感叹和不满的语气，不算骂人。",
+      "level": 6
+    },
+    {
+      "id": "expr:luan-cheng-yi-guo-zhou",
+      "term": "乱成一锅粥",
+      "pinyin": "luàn chéng yī guō zhōu",
+      "meaningEn": "in total chaos, like a pot of mixed-up porridge",
+      "register": "spoken",
+      "example": "系统一崩，客服中心乱成一锅粥，电话都被打爆了。",
+      "exampleEn": "When the system crashed, the service center turned into total chaos and the phones blew up.",
+      "meaningZh": "形容场面混乱、没法收拾",
+      "usageNote": "很生动的口语比喻，形容团队、场面乱套，语气轻松也可以很夸张。",
+      "level": 5
+    },
+    {
+      "id": "expr:zui-ying",
+      "term": "嘴硬",
+      "pinyin": "zuǐ yìng",
+      "meaningEn": "to refuse to admit something even though everyone can see it",
+      "register": "spoken",
+      "example": "他明明很想念家，还嘴硬说一个人住更自由。",
+      "exampleEn": "He clearly misses home but keeps insisting living alone is freer.",
+      "meaningZh": "心里明白嘴上不承认",
+      "usageNote": "常用来说明明在乎却死不承认的人，带点调侃，不伤人。",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-bu-zhu",
+      "term": "憋不住",
+      "pinyin": "biē bu zhù",
+      "meaningEn": "can't hold it in, can't keep it to oneself",
+      "register": "spoken",
+      "example": "这个秘密她憋不住了，当晚就告诉了闺蜜。",
+      "exampleEn": "She couldn't keep the secret in and told her best friend that night.",
+      "meaningZh": "忍不住，藏不住",
+      "usageNote": "口语高频，可以说憋不住话、憋不住笑，语气很自然。",
+      "level": 5
+    },
+    {
+      "id": "expr:ai-yu-mian-zi",
+      "term": "碍于面子",
+      "pinyin": "ài yú miàn zi",
+      "meaningEn": "for the sake of saving face",
+      "register": "spoken",
+      "example": "他碍于面子没好意思拒绝，硬着头皮帮亲戚担保。",
+      "exampleEn": "To save face he couldn't bring himself to refuse and reluctantly cosigned for a relative.",
+      "meaningZh": "因为怕丢面子、不好开口而不得不做或不做某事",
+      "usageNote": "解释某人做事的原因，中性偏口语，聊人际关系时很常用。",
+      "level": 6
+    },
+    {
+      "id": "expr:sui-da-liu",
+      "term": "随大溜",
+      "pinyin": "suí dà liū",
+      "meaningEn": "to go with the flow, follow the crowd without thinking",
+      "register": "spoken",
+      "example": "别人报什么班他也报什么班，纯粹是随大溜。",
+      "exampleEn": "He signs up for whatever classes others take—he's just following the crowd.",
+      "meaningZh": "跟着大多数人走，自己没有主见",
+      "usageNote": "略带一点批评的日常口语，也可以只是客观描述从众。",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-dao-ru-jin",
+      "term": "事到如今",
+      "pinyin": "shì dào rú jīn",
+      "meaningEn": "at this point, now that things have come to this",
+      "register": "neutral",
+      "example": "事到如今，机票也退不了，只能改签了。",
+      "exampleEn": "At this point the ticket can't be refunded; we'll just have to rebook.",
+      "meaningZh": "事情已经发展到现在这个地步",
+      "usageNote": "常引出对现状的总结或无奈的判断，口语书面都可以。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tai-qiao-le",
+    "expr:mai-ren-qing"
+  ],
+  "mission": {
+    "question": "江屿十年前和杰姐的合影，你觉得他是想力挺杰姐，还是想跟幕后的人喊话？你会怎么解读这条微博？",
+    "questionEn": "Why do you think Jiang Yu posted that ten-year-old photo with Jie—is he standing by her, or sending a message to whoever's behind it all?",
+    "mustUse": [
+      "expr:qiang-dao-zhong-ren-tui",
+      "expr:zui-ying"
+    ],
+    "starter": "我觉得这条微博是……",
+    "partnerRole": "tiantian"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:32:37.856Z",
+  "focus": {
+    "words": [
+      "率领"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9442896935933147,
+    "challengeShare": 0.10249307479224377,
+    "coverageByLevel": {
+      "1": 0.5738161559888579,
+      "2": 0.7075208913649025,
+      "3": 0.8189415041782729,
+      "4": 0.8551532033426184,
+      "5": 0.9164345403899722,
+      "6": 0.9442896935933147,
+      "7": 0.9805013927576601
+    },
+    "aboveLevel": [
+      "连夜",
+      "撤",
+      "而已",
+      "坑",
+      "拦",
+      "一眼",
+      "偏偏",
+      "辞",
+      "扛",
+      "追问",
+      "合影"
+    ],
+    "gradedAt": "2026-12-13T01:32:37.859Z"
+  }
+}

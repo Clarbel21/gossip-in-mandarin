@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-017",
+  "seriesId": "fans-01",
+  "episode": 17,
+  "level": 6,
+  "title": "见完林晚晚",
+  "teaser": "甜甜见完林晚晚回来了——当年那张照片，居然是他们自己放的？",
+  "teaserEn": "Tiantian is back from meeting Lin Wanwan — that leaked photo years ago was staged by her own team?",
+  "previously": "五千块是晚星文化转的，“瓜田李下”就挂在这家公司名下，法人写着林晚晚。磊哥预言全网都会来找甜甜——果然，甜甜被人肉了，最后还是决定去见林晚晚。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "我回来了我回来了！活着回来的！你们不知道我今天紧张成什么样。",
+      "en": "I'm back, I'm back! Back alive! You have no idea how nervous I was today.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "快说快说，林晚晚本人什么水平？跟热搜上一样吗？",
+      "en": "Quick, what's Lin Wanwan like in person? Same as on the trending lists?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "tiantian",
+      "text": "温柔多了！说话慢慢的，全程给我倒水，我全程心里没底，就怕被套话。",
+      "en": "Way gentler! She spoke slowly, poured me water the whole time — I was on edge, terrified she'd fish for info.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-hua",
+        "expr:xin-li-mei-di"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "人家主动约一个站姐单独见面，你还敢去，胆子不小。",
+      "en": "She invited a fan-site admin to meet one-on-one and you actually went. Bold.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！结果是她先交的底，把我听傻了。",
+      "en": "No, listen to me! Turns out she laid her cards on the table first. I was stunned.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "leige",
+      "text": "交什么底了？你倒是说啊，别卖关子，这是我的活儿。",
+      "en": "What cards? Come on, don't keep me in suspense — that's my job.",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "tiantian",
+      "text": "当年那张凌晨同框的热搜照，是他们团队自己安排人拍的。",
+      "en": "That trending photo of them together at dawn years ago — her own team arranged for someone to shoot it.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "然后自己泄露出去的？",
+      "en": "And then leaked it themselves?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "对！故意做成被偷拍的样子。她说这叫将计就计，堵住别人的嘴。",
+      "en": "Yes! Made it look like paparazzi caught them. She called it turning the trick against the trickster, to shut people up.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiang-ji-jiu-ji"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "等一下，我吃了这么多年瓜，头一回听说艺人自导自演，我看不懂了。",
+      "en": "Hold on, I've eaten so much gossip over the years, first time hearing a star stages it herself. I don't get it.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你品，这不就是剧宣吗？新剧上线前炒一把绯闻。",
+      "en": "Think about it — isn't this just show promotion? Hype a romance before a new drama drops.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "懂了，这流程我熟。先炒热度抬咖位，艺人对外一概说被蒙在鼓里。",
+      "en": "Got it, I know this playbook. Hype it up first; the star then tells everyone they were kept in the dark.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:meng-zai-gu-li"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "舆论真炸了就让宣传团队背锅，艺人清清白白。这套我见多了。",
+      "en": "If public opinion blows up, the PR team takes the fall and the star stays spotless. I've seen it plenty.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你还好意思分析，当年添油加醋写她的稿子，是不是也有你一份？",
+      "en": "And you have the nerve to analyze — were you among those adding fuel to the fire with those write-ups back then?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细。反正营销号那堆料，十句里八句是编的。",
+      "en": "I can't go into too much detail. Let's just say of all that gossip-account material, eight of ten items were made up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "重点是，她对你这么客气，明摆着在做人情，想借你的嘴放话。",
+      "en": "The point is, her being so nice to you is clearly doing you a favor — she wants to talk through you.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ming-bai-zhe"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "也不是抹不开面子——我们哥哥的粉丝才不吃这套……不过说实话，我听完是有点犯嘀咕。",
+      "en": "It's not that I was too polite to refuse — our brother's fans don't fall for that... though honestly, after hearing her out, I did start to wonder.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-di-gu",
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "想明白就好。人家要的是你这座桥梁，不是你这个人。",
+      "en": "Good that you get it. What she wants is you as a bridge, not you as a person.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "等等，聊了这么久，她没提晚星文化？那五千块的事？",
+      "en": "Wait, after all that talk, she never mentioned Wanxing Culture? The five thousand yuan thing?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "提了。临走她压低声音说：用我名字注册的晚星文化，我根本不知情。",
+      "en": "She did. As I was leaving she lowered her voice: that Wanxing Culture registered under my name, I knew nothing about it.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "她还说，连法人是怎么回事都没搞清楚，还让我别到处说。",
+      "en": "She even said she never figured out what this legal-representative business was about, and asked me not to spread it around.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "leige",
+      "text": "不对啊，法人是有签字备案的，她说不知情？那签名哪来的？",
+      "en": "That's not right — legal reps have signed filings. She didn't know? Then where did the signature come from?",
+      "tone": "surprised",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "要么有人敢拍胸脯替她办，要么她在提前找背锅的人。你们自己选。",
+      "en": "Either someone promised her they'd handle it all, or she's picking her scapegoat in advance. Pick one.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-guo",
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……我突然不敢想答案了。",
+      "en": "... Suddenly I don't dare think about the answer.",
+      "tone": "hook",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jiang-ji-jiu-ji",
+      "term": "将计就计",
+      "pinyin": "jiāng jì jiù jì",
+      "meaningEn": "to turn someone's trick against them; play along with a scheme and use it to your advantage",
+      "register": "spoken",
+      "example": "他们想低价收购，老板将计就计，故意把价格抬了上去。",
+      "exampleEn": "They wanted a low-price buyout, so the boss played along with their plan and deliberately raised the price.",
+      "meaningZh": "利用对方已经设下的计谋，反过来对付对方",
+      "usageNote": "常用于形容聪明的反击策略，中性偏褒义，口语书面都能用。",
+      "level": 6
+    },
+    {
+      "id": "expr:meng-zai-gu-li",
+      "term": "蒙在鼓里",
+      "pinyin": "méng zài gǔ lǐ",
+      "meaningEn": "to be kept in the dark; to be left unaware of what's really going on",
+      "register": "spoken",
+      "example": "全公司都知道要搬办公室了，就我一个人蒙在鼓里。",
+      "exampleEn": "The whole company knew about the office move except me — I was the only one kept in the dark.",
+      "meaningZh": "被人隐瞒，对真相完全不知道",
+      "usageNote": "非常常用的口语表达，多用于别人瞒着你做事的场合，语气中性。",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-guo",
+      "term": "背锅",
+      "pinyin": "bēi guō",
+      "meaningEn": "to take the blame for something (often for someone else's fault)",
+      "register": "slang",
+      "example": "方案明明是老板改的，最后让实习生背锅，太离谱了。",
+      "exampleEn": "The boss made the changes himself, yet the intern had to take the blame — ridiculous.",
+      "meaningZh": "替别人承担责任、挨骂",
+      "usageNote": "网络时代高频口语，带一点委屈或无奈的意味，很随意，不正式场合用。",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-di-gu",
+      "term": "犯嘀咕",
+      "pinyin": "fàn dígū",
+      "meaningEn": "to have doubts; to wonder uneasily about something",
+      "register": "spoken",
+      "example": "他这几天总加班，电话一响就出去接，我心里直犯嘀咕。",
+      "exampleEn": "He's been working late every day and steps out whenever his phone rings — I can't help feeling suspicious.",
+      "meaningZh": "心里犹豫、怀疑，拿不准",
+      "usageNote": "北方口语，形容心里不踏实、暗自怀疑，语气轻松，不带攻击性。",
+      "level": 6
+    },
+    {
+      "id": "expr:pai-xiong-pu",
+      "term": "拍胸脯",
+      "pinyin": "pāi xiōngpú",
+      "meaningEn": "to guarantee confidently; to slap one's chest and promise",
+      "register": "spoken",
+      "example": "他拍胸脯说周五一定交稿，结果到现在一个字没写。",
+      "exampleEn": "He slapped his chest promising to deliver by Friday, and hasn't written a word so far.",
+      "meaningZh": "很有把握地保证、打包票",
+      "usageNote": "口语，画面感强；有时暗含事后办不到的讽刺意味。",
+      "level": 6
+    },
+    {
+      "id": "expr:mo-bu-kai-mian-zi",
+      "term": "抹不开面子",
+      "pinyin": "mǒ bu kāi miànzi",
+      "meaningEn": "to find it hard to refuse out of consideration for face or the relationship",
+      "register": "spoken",
+      "example": "老同学开口借钱，我抹不开面子，只好借了。",
+      "exampleEn": "An old classmate asked to borrow money; too embarrassed to say no, I lent it.",
+      "meaningZh": "碍于情面，不好意思拒绝或开口",
+      "usageNote": "常用口语，形容因为不好意思而勉强答应某事，语气无奈。",
+      "level": 6
+    },
+    {
+      "id": "expr:ming-bai-zhe",
+      "term": "明摆着",
+      "pinyin": "míngbaizhe",
+      "meaningEn": "obviously; plainly evident",
+      "register": "spoken",
+      "example": "他迟到还怪堵车，明摆着就是睡过头了。",
+      "exampleEn": "He blamed the traffic for being late, but it was obviously oversleeping.",
+      "meaningZh": "很明显、一目了然",
+      "usageNote": "口语，常放在句首或句中，语气笃定，有时带点不耐烦。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tao-hua",
+    "expr:xin-li-mei-di",
+    "expr:tian-you-jia-cu"
+  ],
+  "mission": {
+    "question": "林晚晚说自己对晚星文化“完全不知情”，你觉得她是真的蒙在鼓里，还是在提前给自己找背锅的人？",
+    "questionEn": "Lin Wanwan claims she knew nothing about the company registered in her name — do you think she was really kept in the dark, or is she setting someone up to take the blame?",
+    "mustUse": [
+      "expr:meng-zai-gu-li",
+      "expr:bei-guo"
+    ],
+    "starter": "我觉得她是……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:28:24.719Z",
+  "focus": {
+    "words": [
+      "桥梁"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9213759213759214,
+    "challengeShare": 0.13480392156862744,
+    "coverageByLevel": {
+      "1": 0.5798525798525799,
+      "2": 0.714987714987715,
+      "3": 0.7936117936117936,
+      "4": 0.828009828009828,
+      "5": 0.8697788697788698,
+      "6": 0.9213759213759214,
+      "7": 0.9803439803439803
+    },
+    "aboveLevel": [
+      "不知",
+      "温柔",
+      "全程",
+      "胆子",
+      "活儿",
+      "凌晨",
+      "框",
+      "泄露",
+      "绯闻",
+      "流程",
+      "一概",
+      "舆论",
+      "白白",
+      "销",
+      "人情",
+      "粉丝",
+      "临",
+      "情",
+      "法人"
+    ],
+    "gradedAt": "2026-12-13T01:28:24.727Z"
+  }
+}

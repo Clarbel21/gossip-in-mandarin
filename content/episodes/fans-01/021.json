@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-021",
+  "seriesId": "fans-01",
+  "episode": 21,
+  "level": 6,
+  "title": "原来是表姐",
+  "teaser": "杰姐的身份曝光了，全网风向一夜大变，可磊哥手里那份匿名材料才是真正的炸弹。",
+  "teaserEn": "Jie Jie's true identity is exposed and public opinion flips overnight—but Lei Ge's anonymous file is the real bomb.",
+  "previously": "昨晚三人查出“瓜田李下”挂在晚星文化名下，法人竟是林晚晚，线人撂话要找的人就在杰姐公司上班。结果杰姐先辞职了，小鱼直说这一步太巧。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "我先说啊，自从传出杰姐要来的消息，网上扒她背景的帖子一夜之间盖了几千楼。",
+      "en": "First off—ever since word got out that Jie Jie was coming, posts digging into her background got thousands of replies overnight.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！连我们哥哥小时候住的楼房都被人扒出来了，配图都是十年前的，离谱吧？",
+      "en": "No, listen to me! They even dug up the building where our Yu-gege lived as a kid—with photos from ten years ago. Isn't that absurd?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细，但我据可靠消息收到一个信儿——你们猜杰姐到底是谁。",
+      "en": "I can't go into too much detail, but I've heard from a reliable source—guess who Jie Jie actually is.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你少卖关子！她不就是前经纪人吗，还能是什么？",
+      "en": "Stop stalling! Isn't she just the former manager? What else could she be?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "亲表姐。江屿的亲表姐，从他跑龙套那年就跟着他，可以说是他一手带大的。",
+      "en": "His own cousin. Jie Jie is Jiang Yu's actual cousin—she's been with him since his extra days, basically raised his career single-handedly.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:yi-shou-dai-da"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等等，让我缓一下……我说呢，每次活动她看我们哥哥的眼神都不一样！",
+      "en": "Wait, let me process this... No wonder! At every event she looked at our Yu-gege differently!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "懂的都懂。十年啊，从龙套到顶流，这可不是一般雇佣关系。",
+      "en": "IYKYK. Ten years—from extra to top star. That's not your typical employer-employee thing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "十年的情分，哪是说断就断的……我没有哭啊！我就是眼睛有点干。",
+      "en": "Ten years of bond—you can't just cut that off overnight... I'm not crying! My eyes are just a bit dry.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qing-fen"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？你说她是为了保护他才辞职的，人家声明里一个字都没提。",
+      "en": "Where's the evidence? You say she quit to protect him—her statement doesn't mention it once.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "有些话不能明说啊！当着司长那样的人物，哪个经纪人敢把家务事写进声明？",
+      "en": "Some things can't be said openly! With bigwigs around, what manager would write family matters into a statement?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "这不就是剧宣吗？说辞一套一套的，碍于面子做给大家看罢了。",
+      "en": "Isn't this just drama promo? A polished story, saving face and performing for the public, that's all.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ai-yu-mian-zi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎哎，别伤和气，我就是转述消息，真假你们自己品。",
+      "en": "Hey hey, no need to ruin the mood—I'm just passing on info; judge for yourselves whether it's true.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那你说，江屿辞职后脚就发的那组旧照，怎么解释？驾驶座上那张，一看就是杰姐拍的。",
+      "en": "Then explain the old photos Jiang Yu posted right after she quit. The one in the driver's seat—that was clearly taken by Jie Jie.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "所以啊，那是表姐走之前做人情，替他把铺垫都铺好了。",
+      "en": "Exactly—Jie Jie did him a favor before leaving, laying all the groundwork for him.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "风向变了。昨天还在骂他的，今天全在发心疼帖，随大溜倒戈的可不少。",
+      "en": "The tide has turned. People cursing him yesterday are all posting sympathy threads today—plenty just jumped on the bandwagon.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:feng-xiang-bian-le",
+        "expr:sui-da-liu"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我刷到有人在剧组附近拍到他们，说是低温天气还拍了夜戏，在山谷里……",
+      "en": "I saw someone spotted them near the set—filming night scenes despite the freezing weather, out in some mountain valley...",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "就这？拍个夜戏也值得上热搜？",
+      "en": "That's it? Filming a night scene is worth a trending topic now?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "别说，他们前阵子拍升旗奏国歌那场戏，导演据说当场发怒重拍了五遍。",
+      "en": "Well, when they filmed that flag-raising anthem scene recently, the director reportedly got furious and made them redo it five times.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "不过说真的——我一直觉得新剧的收视数据不对劲，我说呢，原来是这么回事。",
+      "en": "But seriously—I always felt the new drama's ratings data was off. No wonder... turns out that's what it was.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "什么怎么回事？你别一半一半的，快说！",
+      "en": "What's what? Stop with the half-sentences, out with it!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "我刚收到一份匿名文件，发送人就是之前那个假料号……我打开看看第一行。",
+      "en": "I just received an anonymous file—sent by that fake-leak account... let me open it and read the first line.",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "leige",
+      "text": "“江屿新剧的收视，确实买过。”",
+      "en": "\"The ratings for Jiang Yu's new drama were indeed bought.\"",
+      "tone": "twist",
+      "pauseAfterMs": 1200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不会吧……不可能，肯定是假料号瞎编的！",
+      "en": "No way... impossible! That fake account must be making it up!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先别急着站队。杰姐偏偏挑这个节骨眼辞职……你们不觉得顺序很奇怪吗？",
+      "en": "Don't pick a side just yet. Jie Jie quit at exactly this moment... doesn't the timing seem odd to you?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:feng-xiang-bian-le",
+      "term": "风向变了",
+      "pinyin": "fēng xiàng biàn le",
+      "meaningEn": "the tide has turned; public opinion has shifted",
+      "register": "spoken",
+      "example": "公司高层换人之后，办公室的风向变了，谁都不敢多说话。",
+      "exampleEn": "After the management change, the mood in the office shifted—nobody dared say much.",
+      "meaningZh": "舆论或形势的方向改变了",
+      "usageNote": "母语者评论网络舆论或形势突变时用，语气中性略带讽刺，不算不礼貌。",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-shou-dai-da",
+      "term": "一手带大",
+      "pinyin": "yī shǒu dài dà",
+      "meaningEn": "to raise or build something up single-handedly",
+      "register": "spoken",
+      "example": "这家小店是老板娘一手带大的，从一个摊位做到三家分店。",
+      "exampleEn": "The owner built this little shop up herself, from one stall to three branches.",
+      "meaningZh": "亲自从小培养到成熟",
+      "usageNote": "常用于人带小孩、带艺人、带公司，带感情色彩，含辛苦和功劳，很口语。",
+      "level": 6
+    },
+    {
+      "id": "expr:qing-fen",
+      "term": "情分",
+      "pinyin": "qíng fen",
+      "meaningEn": "affection and bond built over time;人情",
+      "register": "neutral",
+      "example": "虽然我们不在一个城市了，但二十年的情分还在。",
+      "exampleEn": "We live in different cities now, but the bond of twenty years is still there.",
+      "meaningZh": "长期相处积累的感情",
+      "usageNote": "比“感情”更重“欠着的、积累的”意味，常和“说断就断”“念旧情”搭配。",
+      "level": 6
+    },
+    {
+      "id": "expr:zuo-ren-qing",
+      "term": "做人情",
+      "pinyin": "zuò rén qíng",
+      "meaningEn": "to do someone a favor, often to gain goodwill",
+      "register": "spoken",
+      "example": "他把这个项目让给老同学，明摆着是做人情。",
+      "exampleEn": "He handed the project to his old classmate—clearly doing him a favor.",
+      "meaningZh": "给人好处、施恩，好让人记着人情",
+      "usageNote": "常带一点算计的意味，指帮人是有目的或交换的，语气可轻可重。",
+      "level": 6
+    },
+    {
+      "id": "expr:shang-he-qi",
+      "term": "伤和气",
+      "pinyin": "shāng hé qi",
+      "meaningEn": "to hurt the friendly relationship; cause bad blood",
+      "register": "spoken",
+      "example": "几万块钱而已，别为这个伤了兄弟之间的和气。",
+      "exampleEn": "It's just a few thousand bucks—don't let it ruin the friendship.",
+      "meaningZh": "破坏彼此之间的和睦",
+      "usageNote": "劝架、避免争吵时常用，如“别伤了和气”，语气温和。",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-shuo-ne",
+      "term": "我说呢",
+      "pinyin": "wǒ shuō ne",
+      "meaningEn": "no wonder; so that's why (something finally makes sense)",
+      "register": "spoken",
+      "example": "我说呢，他最近天天加班，原来是在偷偷准备跳槽。",
+      "exampleEn": "No wonder he's been working late every day—he's secretly job hunting.",
+      "meaningZh": "表示恍然大悟：“怪不得、原来如此”",
+      "usageNote": "事情真相揭开时脱口而出，语气轻松，等于“怪不得”。",
+      "level": 5
+    },
+    {
+      "id": "expr:li-pu",
+      "term": "离谱",
+      "pinyin": "lí pǔ",
+      "meaningEn": "absurd, outrageous, off the charts",
+      "register": "slang",
+      "example": "外卖显示已送达，可我根本没收到，太离谱了。",
+      "exampleEn": "The delivery app says it arrived, but I never got it. Absurd.",
+      "meaningZh": "离奇、不合常理到夸张的程度",
+      "usageNote": "年轻人日常吐槽用得极多，程度可轻可重，“太离谱了”表强烈不满。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ai-yu-mian-zi",
+    "expr:sui-da-liu"
+  ],
+  "mission": {
+    "question": "杰姐一手带大江屿十年，为了保他把辞职、发旧照全安排好了——你站她还是站江屿？",
+    "questionEn": "Jie Jie built Jiang Yu's career from scratch over ten years and orchestrated her exit to protect him—whose side are you on?",
+    "mustUse": [
+      "expr:yi-shou-dai-da",
+      "expr:feng-xiang-bian-le"
+    ],
+    "starter": "我觉得杰姐……",
+    "partnerRole": "leige"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:33:33.586Z",
+  "focus": {
+    "words": [
+      "驾驶",
+      "国歌",
+      "司长",
+      "楼房",
+      "山谷",
+      "低温",
+      "发怒"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9223946784922394,
+    "challengeShare": 0.12195121951219512,
+    "coverageByLevel": {
+      "1": 0.5587583148558758,
+      "2": 0.6962305986696231,
+      "3": 0.8048780487804879,
+      "4": 0.844789356984479,
+      "5": 0.8824833702882483,
+      "6": 0.9223946784922394,
+      "7": 0.9711751662971175
+    },
+    "aboveLevel": [
+      "扒",
+      "帖子",
+      "经",
+      "跑龙套",
+      "缓",
+      "眼神",
+      "可不是",
+      "雇佣",
+      "当着",
+      "辞",
+      "哎",
+      "真假",
+      "垫",
+      "剧组",
+      "别说",
+      "说真的",
+      "匿名",
+      "瞎",
+      "偏偏"
+    ],
+    "gradedAt": "2026-12-13T01:33:33.594Z"
+  }
+}
