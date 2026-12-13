@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-025",
+  "seriesId": "family-01",
+  "episode": 25,
+  "level": 6,
+  "title": "姥姥分钱，全家炸锅",
+  "teaser": "姥姥一开口分拆迁款，三姨拦浩浩、二舅想多拿、佳佳一分不要，浩浩直接在群里来了个大的。",
+  "teaserEn": "Grandma announces how the demolition money gets split — aunt blocks Haohao, uncle wants more, Jiajia wants none, and Haohao drops a bombshell in the group chat.",
+  "previously": "上次佳佳刷到寻亲视频，发现姨姥姥和姥姥长得像得吓人，照片背面那行字的笔迹成了谜，大家约好等姨姥姥来把话说清楚。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "你看群了没？姥姥今晚在饭桌上直接拍板了拆迁款怎么分，二舅筷子都停了。",
+      "en": "Have you checked the group? Grandma settled how the demolition money gets split right at dinner — Second Uncle's chopsticks froze.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "等下，我妈在隔壁，我小声点。到底怎么分的？",
+      "en": "Hold on, my mom's in the next room, I'll keep it down. How exactly is it split?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "按人头，一人一份。但你那份先扣着，等你考上了再说。",
+      "en": "Per head, one share each. But yours is held back until you pass the civil-service exam.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "什么？总得有个理由吧？",
+      "en": "What? There has to be a reason at least?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "姥姥原话：不能惯着年轻人。我一听，这哲学够深的呀。",
+      "en": "Grandma's exact words: can't spoil the young. Honestly, that's some deep philosophy.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了。合着我明天坐电车去考场她就立马发钱是吧？我越想越窝火。",
+      "en": "Unbelievable. So if I take the trolleybus to the exam tomorrow she'll hand it over? The more I think, the more it burns me up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "还有二舅，当场说他搞的那个太阳能项目供给出了问题，钱得周转，暗示自己该多拿。",
+      "en": "And Second Uncle brought up his solar project right there — said his supply chain hit a snag and he needs cash, hinting he should get more.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "然后呢？他是不是还想拉你妈帮腔？",
+      "en": "And then? Did he try to get your mom to back him up?",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bang-qiang"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "结果我妈一句话把他顶回去：钱是姥姥的，姥姥说了要一碗水端平。俩人在饭桌上推来推去，谁也不松口。",
+      "en": "But my mom shut him down in one line: the money's Grandma's, and Grandma says it gets split fairly. The two of them shoved it back and forth at the table, neither budging.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-wan-shui-duan-ping",
+        "expr:tui-lai-tui-qu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我跟你们讲啊，我不是爱管闲事的人，但有几句你得听我说完。",
+      "en": "Jiajia, listen — I'm not one to meddle, but you need to hear me out on this.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你姥姥说了，妇女过了六十就别惦记小辈的钱。你有工作，这份你就别要了，啊？",
+      "en": "Your grandma says women over sixty shouldn't covet the younger generation's money. You've got a job — just skip your share, okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "姨，这话里有话呀，是不是有人想让我的那份让出去？",
+      "en": "Auntie, there's more to this than you're saying — does someone want my share to go to them?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哪有哪有。……哎对了，你姨姥姥从高原捎了牦牛肉干，风干制成的那种，给你寄点？",
+      "en": "No no, nothing like that. Oh, right — your great-aunt brought yak jerky back from the plateau, the air-dried kind. Want me to send you some?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哎呀我又跑题了。反正你别要，钱留给需要的人，多好。",
+      "en": "Oops, I wandered off again. Anyway, don't take your share — leave it for someone who needs it, that's better.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我倒觉得她说反了，我一分不要是真心话，钱就该给需要的人，不是让她拿来当筹码。",
+      "en": "The way I see it, she's got it backwards. I genuinely don't want my share — the money should go to whoever needs it, not be used as a bargaining chip.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-dao-jue-de"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "二舅才是戏多的，我怀疑他记仇大舅家当年不肯借钱，想借分钱找回场子。",
+      "en": "Second Uncle's the one putting on a show. I bet he's holding a grudge over Big Uncle's family refusing to lend him money, and wants to get even through the split.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ji-chou"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "二舅也是想不开，都多少年了还抓着这点破事不放。你注意到没有，大舅妈还在群里阴阳怪气，说有的人别眼红志强马上成家。",
+      "en": "Second Uncle just can't let it go — that was ages ago. Did you notice? Big Uncle's wife got all passive-aggressive in the group, saying some people shouldn't be jealous that Zhiqiang's about to get married.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yan-hong",
+        "expr:xiang-bu-kai"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我在群里给两边打了个圆场，留了余地，别为鸡毛蒜皮伤感情。这不就得了，谁心里没有个小算盘。",
+      "en": "I smoothed it over in the group, left everyone a way out — no point hurting feelings over trifles. There you go, everyone's got their own little abacus going.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhe-bu-jiu-de-le"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "就那饭桌，二舅和大舅妈吵得跟公鸡抢食似的，你还在旁边添火。",
+      "en": "At that table, Second Uncle and Big Uncle's wife were pecking at each other like roosters fighting over feed — and you just kept stoking it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "那……我来个大的？发之前你拦我一下。",
+      "en": "Well then... what if I go big? Talk me out of it before I hit send.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不拦，我倒想看看往后这家里怎么收场。",
+      "en": "Nope, not stopping you. I want to see how this family cleans up after this.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "发了：姥姥，这钱我不要，我面试过了。",
+      "en": "Sent it: 'Grandma, I don't want the money. I passed the interview.'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩！你说什么？！你给我把电话打过来，马上！",
+      "en": "Wang Hao! What did you just say?! Call me right now, this instant!",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wo-huo",
+      "term": "窝火",
+      "pinyin": "wō huǒ",
+      "meaningEn": "to feel frustrated and angry but hold it in",
+      "register": "spoken",
+      "example": "排队排了一个钟头，有人硬插到我前面，我心里特别窝火。",
+      "exampleEn": "I waited in line for an hour and someone just cut in front of me — I was so frustrated I could barely speak.",
+      "meaningZh": "有委屈或烦恼憋在心里，说不出又咽不下",
+      "usageNote": "Very common in casual speech for suppressed anger. Not rude; often used with 越想越 or 心里.",
+      "level": 6
+    },
+    {
+      "id": "expr:bang-qiang",
+      "term": "帮腔",
+      "pinyin": "bāng qiāng",
+      "meaningEn": "to chime in and back someone up in an argument",
+      "register": "spoken",
+      "example": "我跟老板提加班费的时候，同事一句都没帮腔。",
+      "exampleEn": "When I brought up overtime pay with the boss, none of my coworkers backed me up.",
+      "meaningZh": "别人说话时在旁边帮着说、附和支持",
+      "usageNote": "Neutral-to-slightly-critical depending on context; often used about family or workplace arguments.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-wan-shui-duan-ping",
+      "term": "一碗水端平",
+      "pinyin": "yì wǎn shuǐ duān píng",
+      "meaningEn": "to treat everyone equally; to be even-handed",
+      "register": "spoken",
+      "example": "带两个班的新老师，改作业也尽量一碗水端平。",
+      "exampleEn": "The new teacher with two classes tries to grade fairly for both.",
+      "meaningZh": "处事公平，对各方一视同仁",
+      "usageNote": "A common idiom, usually about family or a person in charge dividing things fairly. No negative tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:tui-lai-tui-qu",
+      "term": "推来推去",
+      "pinyin": "tuī lái tuī qù",
+      "meaningEn": "to keep pushing something back and forth (responsibility, blame, or a thing)",
+      "register": "spoken",
+      "example": "出了问题，两个部门推来推去，最后谁也不管。",
+      "exampleEn": "When the problem came up, the two departments kept passing the buck until nobody handled it.",
+      "meaningZh": "互相推卸或来回推让，谁都不肯接",
+      "usageNote": "Describes endless back-and-forth; often about duties, blame, or politely refusing money or gifts.",
+      "level": 6
+    },
+    {
+      "id": "expr:ji-chou",
+      "term": "记仇",
+      "pinyin": "jì chóu",
+      "meaningEn": "to hold a grudge",
+      "register": "spoken",
+      "example": "他就是记仇，三年前你没借他充电宝，现在还在提。",
+      "exampleEn": "He really holds grudges — you didn't lend him a power bank three years ago and he still brings it up.",
+      "meaningZh": "把别人对自己的不好记在心里，一直不放",
+      "usageNote": "Casual and common; mildly critical when said about someone, but not offensive.",
+      "level": 5
+    },
+    {
+      "id": "expr:yan-hong",
+      "term": "眼红",
+      "pinyin": "yǎn hóng",
+      "meaningEn": "to be jealous or envious of someone",
+      "register": "spoken",
+      "example": "同事升职了，有人背地里眼红，到处挑他毛病。",
+      "exampleEn": "When a coworker got promoted, some people got jealous and nitpicked him behind his back.",
+      "meaningZh": "看见别人有好处就嫉妒",
+      "usageNote": "Very colloquial; slightly negative about the jealous person but commonly used in teasing.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:wo-dao-jue-de",
+    "expr:zhe-bu-jiu-de-le",
+    "expr:xiang-bu-kai"
+  ],
+  "mission": {
+    "question": "如果你是浩浩，姥姥扣着你那份钱逼你考公，你敢不敢当着全家说'这钱我不要'？你会接着考公还是去干自己想干的事？",
+    "questionEn": "If you were Haohao and Grandma held back your share to pressure you into the civil-service exam, would you dare tell the whole family 'I don't want the money'? Would you keep studying for the exam or chase what you actually want?",
+    "mustUse": [
+      "expr:tui-lai-tui-qu",
+      "expr:yi-wan-shui-duan-ping"
+    ],
+    "starter": "要是我，我肯定不肯跟家里推来推去，我会……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:30:11.828Z",
+  "focus": {
+    "words": [
+      "制成",
+      "高原",
+      "公鸡",
+      "供给",
+      "太阳能",
+      "哲学",
+      "妇女",
+      "电车"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9351230425055929,
+    "challengeShare": 0.10738255033557047,
+    "coverageByLevel": {
+      "1": 0.6510067114093959,
+      "2": 0.785234899328859,
+      "3": 0.8389261744966443,
+      "4": 0.8769574944071589,
+      "5": 0.9038031319910514,
+      "6": 0.9351230425055929,
+      "7": 0.9776286353467561
+    },
+    "aboveLevel": [
+      "拍板",
+      "惯",
+      "周转",
+      "惦记",
+      "姨",
+      "哎",
+      "捎",
+      "哎呀",
+      "真心",
+      "筹码",
+      "不肯",
+      "成家",
+      "余地",
+      "蒜",
+      "伤感",
+      "情",
+      "算盘",
+      "拦"
+    ],
+    "gradedAt": "2026-12-13T02:30:11.837Z"
+  }
+}

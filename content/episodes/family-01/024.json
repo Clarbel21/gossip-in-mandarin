@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-024",
+  "seriesId": "family-01",
+  "episode": 24,
+  "level": 6,
+  "title": "一场五十年的误会",
+  "teaser": "照片背后的字居然是姥爷写的，姐妹俩断联原来是一场天大的误会，可姥姥听完直接宣布了一件大事。",
+  "teaserEn": "The writing on the back of the photo turns out to be Grandpa's — the sisters' fifty-year split was one giant misunderstanding. But Grandma's announcement at the end shocks everyone.",
+  "previously": "上次佳佳刷到寻亲视频，发现姨姥姥和姥姥长得像得吓人，照片背面那行字的笔迹成了谜，大家约好等姨姥姥来把话说清楚。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "我跟你说，姨姥姥人已经进门了，我刚翻箱倒柜把那张合影找出来，现在就等姥姥看背面那行字。",
+      "en": "I'm telling you, my great-aunt just arrived. I rummaged through everything to dig out that old photo — now we just wait for Grandma to read the back of it.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-xiang-dao-gui"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "视频呢？视频呢？让我也看看，我这五十年的悬案不能缺席啊。",
+      "en": "Where's the video? Come on, let me see — I can't be absent from a fifty-year-old mystery.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，这不光是看热闹的事，是老人一辈子的心结，都严肃点。",
+      "en": "You young people don't get it — this isn't just spectacle, it's a wound your elders carried their whole lives. Be serious.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "好，照片交出去了。姥姥翻到背面的时候，手停了一下……然后眼泪就下来了。",
+      "en": "Okay, photo handed over. Grandma paused when she turned it over... and then the tears came.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "是姥爷的字。她认出来了，嘴里一直念'是你，一直都是你'，我们全听不懂。",
+      "en": "It was Grandpa's handwriting. She recognized it, kept murmuring 'it was you, it was you all along' — none of us understood.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "等等，我一直以为背面那行字是姨姥姥藏着掖着不让看的什么秘密，结果是我姥爷写的？",
+      "en": "Hold on — I thought the writing was some secret my great-aunt was hiding. It was Grandpa who wrote it?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cang-zhe-ye-zhe"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "老太太终于开口了，她说当年有人传闲话，说你姨姥姥偷偷给她男人写信，姥爷替妹妹瞒着，瞒了一辈子。",
+      "en": "Grandma finally spoke. She said back then someone spread gossip that her sister had secretly written letters to her husband — Grandpa covered for his little sister his whole life.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chuan-xian-hua"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "所以她们俩是被谣言拆开的？就因为几句没影儿的话，亲姐妹直接划清界限五十年？",
+      "en": "So they were torn apart by rumors? Just a few baseless words and the sisters cut ties for fifty years?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-qing-jie-xian"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "那个时期就是那样，一句话能压死人。姥姥说腿都疼得站不住了，还是非要站着拉着妹妹的手。",
+      "en": "That's how it was in that era — one sentence could crush a person. Grandma's legs hurt so badly she could barely stand, but she insisted on holding her sister's hand.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁端螃蟹呢，我小声点说个内部消息——二舅昨晚喝多了，跟我漏过一句。",
+      "en": "My mom's in the next room carrying the crabs, so I'll keep it down — I've got some inside info. Second Uncle let something slip last night when he was drunk.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nei-bu-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就随口一问，他喝多了还能漏出什么？",
+      "en": "Just curious — what could a drunk man possibly let slip?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "当年是邻居为了争那间房，故意在两姐妹中间挑事。闹到最后全是鸡毛蒜皮的小事，可谁都想不开，谁也不肯先低头。",
+      "en": "Back then a neighbor wanting that one room deliberately stirred things up between the sisters. It all boiled down to petty trivialities, but neither could let it go, neither would bow first.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ji-mao-suan-pi",
+        "expr:xiang-bu-kai"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我就说嘛，你姥姥家里当年闹那么僵，根源绝对不在姐妹俩身上。",
+      "en": "I knew it — things got that bad at Grandma's house, the root of it was never the sisters themselves.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有，话这种东西传着传着就被人当真了，越传越离谱，最后连当事人自己都信了。",
+      "en": "Did you notice? Words get believed the more they're repeated, the story gets wilder and wilder — till even the people involved believed it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "那姥爷把字写在照片背面算什么？留证据？",
+      "en": "Then what was Grandpa's writing on the back of the photo for? Keeping evidence?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我倒觉得，他是想在两家之间搭座桥。当年不敢说，就把话藏在照片里，等后人自己发现。",
+      "en": "The way I see it, he wanted to build a bridge between the two families. He didn't dare say it back then, so he hid the words in the photo, waiting for later generations to find them.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:wo-dao-jue-de"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "那这不就得了，早把话说清楚，哪有五十年的事。",
+      "en": "Well, there you go — if they'd just cleared it up back then, none of this fifty-year mess would exist.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-bu-jiu-de-le"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，你懂什么，说话前过过脑子。人家姐妹俩抱头痛哭呢，你搁那儿总结陈词。",
+      "en": "Wang Hao, what do you know? Think before you speak. The sisters are crying in each other's arms and you're there summing things up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "虽然浩浩嘴欠，但他这次真说对了一半——谣言一句就给拆穿了，跟纸糊的一样，哪撑得了五十年。",
+      "en": "Hao Hao is mouthy, but he was half right this time — the rumor got exposed with one sentence, flimsy as paper, it could never have held up fifty years.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chai-chuan"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，被夸都像挨骂。哎我妈把螃蟹端进来了，气氛刚缓过来。",
+      "en": "Unbelievable — even a compliment sounds like a scolding from you. Oh, my mom's bringing the crabs in, just as things were warming up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你们讲，老太太刚抹完眼泪就说话了，嗓门还挺大——老房子拆迁款，分三份。",
+      "en": "Listen up — Grandma wiped her tears and then announced, in a surprisingly loud voice: the demolition money from the old house, split three ways.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "一份给她和姨姥姥养老，一份给孩子们，这个正常。第三份呢？",
+      "en": "One share for her and her sister's retirement, one for the kids — that's normal. What's the third?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "第三份……专门给浩浩，说是给他做直播的启动资金。全屋一下子没声了。",
+      "en": "The third share... reserved specially for Hao Hao, as startup money for his livestreaming. The whole room went silent.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "……我手里的螃蟹都掉了。她连我偷偷试镜的事都知道？这家里就没有秘密了是吧。",
+      "en": "...I dropped the crab right out of my hand. She even knew about my secret audition? So there are no secrets in this family.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就说嘛，老太太八十岁才学会发语音，你以为她天天在群里发的是锻炼视频？",
+      "en": "See, she only learned to send voice messages at eighty — you really thought those daily clips were workout videos?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "那问题来了：这份钱我到底敢不敢接？接了直播，还是接着考公？你先说你站哪边。",
+      "en": "So here's the question: do I dare take that money? Livestreaming, or keep studying for the civil service exam? Which side are you on?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:hua-qing-jie-xian",
+      "term": "划清界限",
+      "pinyin": "huà qīng jièxiàn",
+      "meaningEn": "to draw a clear line; to make a clean break with someone",
+      "register": "neutral",
+      "example": "自从他借钱不还，我就跟他划清界限了。",
+      "exampleEn": "Since he borrowed money and never paid it back, I've cut him off completely.",
+      "meaningZh": "明确断绝关系，不再来往",
+      "usageNote": "Used when someone officially distances themselves from a person, group, or even a bad habit. Neutral tone, common in both serious and joking contexts.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-xian-hua",
+      "term": "传闲话",
+      "pinyin": "chuán xiánhuà",
+      "meaningEn": "to spread gossip",
+      "register": "spoken",
+      "example": "小区里就那么几个爱传闲话的，谁家的事她们都知道。",
+      "exampleEn": "There are just a few gossip-mongers in this neighborhood who know everything about everyone.",
+      "meaningZh": "把别人的私事、闲话到处说",
+      "usageNote": "Everyday spoken phrase, mildly disapproving. Describes people who carry gossip around, often causing trouble.",
+      "level": 5
+    },
+    {
+      "id": "expr:ji-mao-suan-pi",
+      "term": "鸡毛蒜皮",
+      "pinyin": "jīmáo suànpí",
+      "meaningEn": "trivial matters; petty trifles",
+      "register": "spoken",
+      "example": "两口子别为鸡毛蒜皮的事吵个没完，多伤感情。",
+      "exampleEn": "A married couple shouldn't fight endlessly over trivial little things — it hurts the relationship.",
+      "meaningZh": "无关紧要的小事",
+      "usageNote": "Vivid colloquial idiom, literally 'chicken feathers and garlic skins.' Used to dismiss something as unimportant; slightly belittling.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-bu-kai",
+      "term": "想不开",
+      "pinyin": "xiǎng bu kāi",
+      "meaningEn": "unable to let something go; stuck on an idea; to take things too hard",
+      "register": "spoken",
+      "example": "他就是想不开，一件小事跟朋友十年没来往。",
+      "exampleEn": "He just couldn't let it go — he hasn't spoken to his friend in ten years over one small thing.",
+      "meaningZh": "放不下某件事，钻牛角尖",
+      "usageNote": "Very common spoken phrase. Often used about stubbornness over a grievance; in serious contexts it can hint at despair, so tone matters.",
+      "level": 5
+    },
+    {
+      "id": "expr:nei-bu-xiao-xi",
+      "term": "内部消息",
+      "pinyin": "nèibù xiāoxi",
+      "meaningEn": "inside information; insider news",
+      "register": "spoken",
+      "example": "跟你透个内部消息，公司下个月要搬新办公室。",
+      "exampleEn": "Let me give you some inside info — the company is moving offices next month.",
+      "meaningZh": "只有内部人才知道的消息",
+      "usageNote": "Colloquial, often said with a conspiratorial tone before sharing a secret. Common at work, in family gossip, even jokingly about stock tips.",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-dao-jue-de",
+      "term": "我倒觉得",
+      "pinyin": "wǒ dào juéde",
+      "meaningEn": "the way I see it; I'd actually say (contrary to others)",
+      "register": "spoken",
+      "example": "大家都嫌那家店贵，我倒觉得性价比还行。",
+      "exampleEn": "Everyone complains that restaurant is pricey, but I actually think it's decent value.",
+      "meaningZh": "提出跟别人不太一样的看法",
+      "usageNote": "Soft way to introduce a differing opinion after others have spoken. Polite but confident; great for discussions.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-bu-jiu-de-le",
+      "term": "这不就得了",
+      "pinyin": "zhè bù jiù déle",
+      "meaningEn": "there you go; see, that settles it",
+      "register": "spoken",
+      "example": "你直接跟他道歉不就行了？这不就得了。",
+      "exampleEn": "Just apologize to him directly — see, problem solved.",
+      "meaningZh": "表示问题就这么解决了，'我说得没错吧'",
+      "usageNote": "Very colloquial, used when a solution is obvious or when your point is confirmed. Can sound slightly smug, so mind the tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:fan-xiang-dao-gui",
+    "expr:cang-zhe-ye-zhe",
+    "expr:chai-chuan"
+  ],
+  "mission": {
+    "question": "姥姥把拆迁款分三份，居然有一份给我做直播——你说我该收下这份钱去追梦，还是规规矩矩接着考公？要是你，你选哪个？",
+    "questionEn": "Grandma is splitting the demolition money three ways, and one share is for my streaming career — should I take the money and chase the dream, or play it safe and keep studying for the civil service exam? What would you pick?",
+    "mustUse": [
+      "expr:wo-dao-jue-de",
+      "expr:xiang-bu-kai"
+    ],
+    "starter": "我倒觉得，浩浩你应该……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:28:57.184Z",
+  "focus": {
+    "words": [
+      "时期"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.923469387755102,
+    "challengeShare": 0.10714285714285714,
+    "coverageByLevel": {
+      "1": 0.5867346938775511,
+      "2": 0.7278911564625851,
+      "3": 0.8061224489795918,
+      "4": 0.8486394557823129,
+      "5": 0.8945578231292517,
+      "6": 0.923469387755102,
+      "7": 0.9727891156462585
+    },
+    "aboveLevel": [
+      "合影",
+      "背面",
+      "缺席",
+      "看热闹",
+      "姥爷",
+      "开口",
+      "瞒",
+      "谣言",
+      "不肯",
+      "僵",
+      "根源",
+      "当真",
+      "谱",
+      "当事人",
+      "后人",
+      "搁",
+      "糊",
+      "夸",
+      "哎",
+      "缓",
+      "抹"
+    ],
+    "gradedAt": "2026-12-13T02:28:57.198Z"
+  }
+}

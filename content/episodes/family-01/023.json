@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-023",
+  "seriesId": "family-01",
+  "episode": 23,
+  "level": 6,
+  "title": "照片在我手里",
+  "teaser": "姨姥姥只要一张旧合影，全家翻个底朝天，最后竟然在二舅那儿——可照片背面的字，姥姥说不是她写的。",
+  "teaserEn": "The aunt only wants one old photo. The whole family searches high and low and it turns out Second Uncle has kept it all along—except the words on the back weren't written by Grandma.",
+  "previously": "上次姥姥说漏了嘴，提到五十年没见的姨姥姥周秀兰。佳佳深夜刷到一个寻亲视频，发现那位老人的笑脸和姥姥像得吓人，但还没敢拿给姥姥看。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，我妈在厨房蒸螃蟹呢，水产品的味儿飘一屋子，我小声点，跟你说个大事。",
+      "en": "Sis, my mom's steaming crabs in the kitchen, the smell is everywhere. I'll keep my voice down—I've got big news.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "又怎么了，志强哥的婚宴改地点了？不至于吧，我上礼拜才听说订二十桌。",
+      "en": "What now? Did Zhiqiang's wedding venue change? That seems unlikely—I just heard last week they booked twenty tables.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "不是。姨姥姥今天当面提了个要求：就想看看姐妹俩唯一那张合影。大舅妈当场脸就垮了。",
+      "en": "No. Today the aunt made one request to everyone's face: to see the only photo of the two sisters together. Aunt #1's face just fell.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "呵，平时请客抢着张罗的，真到人家开口要东西就不乐意了。你注意到没有，她管钱的事特别上心。",
+      "en": "Ha, she's always eager to host, but the moment the aunt actually asks for something, she gets all reluctant. Did you notice? She's especially keen about money matters.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我就随口一问啊，你说这照片五十年都没了，姨姥姥咋还惦记着？",
+      "en": "Just asking casually here—how come after fifty years she's still hung up on this photo?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "这才不是随口一提。五十年都憋着，那得多憋屈？她这趟就是冲这张照片来的。",
+      "en": "That wasn't a casual mention. Keeping it bottled up for fifty years—that's a lot of swallowed grievance. This trip is all about that photo.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-qu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我跟你们讲，今天全家在老房子翻箱倒柜找了一下午，相册、樟木箱全翻遍了，愣是一张都没有。",
+      "en": "Jiajia, let me tell you, the whole family searched through every box in the old house this afternoon—all the albums, the camphor chest, and not a single photo turned up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fan-xiang-dao-gui"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，三姨你这六十秒语音我听了两遍才敢回。妈，疼就揉揉腰，别硬撑着搬箱子。",
+      "en": "Unbelievable, Auntie, I had to listen to your sixty-second voice message twice before replying. Mom, if your back hurts, rub it—don't push yourself hauling boxes.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我不是爱管闲事的人啊，可姥姥腰疼得直不起来，这事总得有人管吧。对了，说到哪儿了？",
+      "en": "I'm not one to meddle, but Grandma's back pain is so bad she can't straighten up—someone has to handle this. Oh wait, where was I?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "你说到找照片。害，重点来了——我刚偷听我妈打电话，她说这些年是二舅把照片藏着掖着，谁问都说不记得。",
+      "en": "You were talking about finding the photo. Ugh, here's the key—I overheard Mom on the phone: all these years it's Second Uncle who's been hiding the photo, telling everyone he can't remember.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:cang-zhe-ye-zhe"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就说嘛。大舅妈气得差点跟他翻脸，是不是还老给他甩脸色？",
+      "en": "I knew it. Aunt #1 nearly fell out with him over it—did she keep sulking at him too?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-lian",
+        "expr:shuai-lian-se"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "甩了，饭桌上都不给好脸。不过两口子闹别扭，转头又坐一桌吃饭了，亲戚嘛。",
+      "en": "She did—wouldn't even be civil at dinner. But the two of them bicker and then sit at the same table again an hour later. That's family for you.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-bie-niu"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "至于吗，为一张照片。再说了，他要是真想独吞拆迁款，留着照片干嘛？我倒觉得他这次没使坏。",
+      "en": "Is it even worth it, over one photo? Besides, if he really wanted to hog the demolition payout, why keep the photo? I actually think he's not up to anything this time.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，你猜怎么着——他今天晚上已经把照片拿给姥姥了。瞒了五十年，今天可算自作自受了。",
+      "en": "Guess what—he already gave the photo to Grandma tonight. He hid it for fifty years, and today it finally came back to bite him.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zi-zuo-zi-shou"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "什么？王浩你早说啊！那我现在就过去，当面问问二舅他到底瞒了多少事！",
+      "en": "What? Wang Hao, you should've said so earlier! I'm heading over right now to ask Second Uncle to his face how much he's been hiding!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "三姨您别去拆穿，行吗？就让他自己开口，有些话当面说才不算见外。",
+      "en": "Auntie, please don't call him out. Let him say it himself—some things only stop feeling awkward when said face to face.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chai-chuan"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，浩浩说得对。你们俩要再吵起来，这戏就看不下去了，坐下听就行。",
+      "en": "Auntie, Hao Hao's right. If you two start fighting, we won't get to see how this plays out—just sit and listen.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "行行行，我不去。你们年轻人不懂，这叫给台阶。那我搬个小板凳守着。",
+      "en": "Fine, fine, I won't go. You young folks don't get it—this is called giving someone a way out. I'll just pull up a stool and keep watch.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "说正事。姥姥刚把照片翻过来，背面有一行字，她盯着看了半天，声音都发抖了。",
+      "en": "Serious stuff now. Grandma just flipped the photo over—there's a line of writing on the back. She stared at it forever, and her voice was shaking.",
+      "tone": "hook",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "jiajia",
+      "text": "写的什么？别卖关子！",
+      "en": "What did it say? Don't keep us hanging!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "她就说了一句：这……不是我写的。然后全家都愣在那儿，二舅的脸一下就白了。",
+      "en": "She just said one thing: 'This... isn't my handwriting.' Then the whole family froze, and Second Uncle's face went white.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "jiajia",
+      "text": "等一下，不是姥姥写的，那是谁写的？五十年前到底出了什么事？",
+      "en": "Hold on—if it wasn't Grandma who wrote it, then who did? What actually happened fifty years ago?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我要知道就好了。反正姨姥姥明天还要来一趟，这回是真有事要说了。",
+      "en": "I wish I knew. Anyway, the aunt is coming again tomorrow—this time she really has something to say.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "那明天谁都别缺席。你也说说——照片背面那行字，你觉得会是谁写的？",
+      "en": "Then nobody can miss tomorrow. And you tell me—who do you think wrote that line on the back of the photo?",
+      "tone": "invite",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bie-qu",
+      "term": "憋屈",
+      "pinyin": "biēqu",
+      "meaningEn": "to feel wronged and unable to vent it; suffocated frustration",
+      "register": "spoken",
+      "example": "方案明明是我的，功劳却算在组长头上，说不出的憋屈。",
+      "exampleEn": "The plan was clearly mine, but the credit went to the team lead—it's a frustration I can't even put into words.",
+      "meaningZh": "心里委屈、有话说不出来的难受感觉",
+      "usageNote": "Very common everyday word for that stuck, hard-to-swallow feeling. Mild, self-empathetic tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-xiang-dao-gui",
+      "term": "翻箱倒柜",
+      "pinyin": "fān xiāng dǎo guì",
+      "meaningEn": "to rummage through every box and drawer; to search everywhere",
+      "register": "spoken",
+      "example": "钥匙一丢，我翻箱倒柜找了半天，结果在冰箱里。",
+      "exampleEn": "When I lost my keys I turned the whole apartment upside down—only to find them in the fridge.",
+      "meaningZh": "把箱子和柜子都翻遍，形容彻底地找东西",
+      "usageNote": "Vivid everyday idiom for turning a place upside down looking for something. Neutral, slightly humorous.",
+      "level": 6
+    },
+    {
+      "id": "expr:cang-zhe-ye-zhe",
+      "term": "藏着掖着",
+      "pinyin": "cáng zhe yē zhe",
+      "meaningEn": "to hide and keep something secret; to conceal",
+      "register": "spoken",
+      "example": "你有对象这么久都藏着掖着，今天总算带出来给我们看了。",
+      "exampleEn": "You've been hiding your boyfriend all this time, and today you finally brought him out to meet us.",
+      "meaningZh": "把东西或事情偷偷藏起来，不让别人知道",
+      "usageNote": "Colloquial, often mildly reproachful when someone hides information or keeps things from family. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-lian",
+      "term": "翻脸",
+      "pinyin": "fān liǎn",
+      "meaningEn": "to fall out with someone suddenly; to turn hostile",
+      "register": "spoken",
+      "example": "俩人合伙做生意，因为分钱的事当场就翻脸了。",
+      "exampleEn": "The two business partners fell out on the spot over how to split the money.",
+      "meaningZh": "突然变脸、闹翻，不再客气",
+      "usageNote": "Common spoken word for relationships or friendships suddenly turning sour. Can imply the falling-out is sudden or disproportionate.",
+      "level": 5
+    },
+    {
+      "id": "expr:zi-zuo-zi-shou",
+      "term": "自作自受",
+      "pinyin": "zì zuò zì shòu",
+      "meaningEn": "to suffer the consequences of one's own actions; to reap what one sows",
+      "register": "neutral",
+      "example": "谁让他熬夜看球还不请假，第二天上班打瞌睡，纯属自作自受。",
+      "exampleEn": "He stayed up watching the game without taking leave, then dozed off at work—entirely his own doing.",
+      "meaningZh": "自己做的错事，后果自己承受",
+      "usageNote": "Slightly judgmental; said about someone who caused their own trouble. Can sound harsh—soften it with friends or family.",
+      "level": 6
+    },
+    {
+      "id": "expr:chai-chuan",
+      "term": "拆穿",
+      "pinyin": "chāichuān",
+      "meaningEn": "to expose; to call someone's bluff; to strip away a pretense",
+      "register": "spoken",
+      "example": "他装作第一次来这家店，服务员一句话就把他拆穿了。",
+      "exampleEn": "He pretended it was his first time at the restaurant, but one line from the waiter exposed him.",
+      "meaningZh": "把别人隐瞒或伪装的事当面揭出来",
+      "usageNote": "Common in daily talk; implies catching someone's deception. Tone depends on context—can be playful or serious.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhi-yu-ma",
+    "expr:nao-bie-niu",
+    "expr:shuai-lian-se"
+  ],
+  "mission": {
+    "question": "你觉得二舅把照片藏着掖着五十年，是心虚还是心里一直惦记着这段姐妹情？要是你，会当面拆穿他还是让他自己开口？",
+    "questionEn": "Do you think Second Uncle hid the photo for fifty years out of guilt, or because he truly cared about the sisters' bond? If it were you, would you call him out or let him explain himself?",
+    "mustUse": [
+      "expr:cang-zhe-ye-zhe",
+      "expr:chai-chuan"
+    ],
+    "starter": "我倒觉得二舅……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:27:57.236Z",
+  "focus": {
+    "words": [
+      "水产品"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9178832116788321,
+    "challengeShare": 0.12181818181818181,
+    "coverageByLevel": {
+      "1": 0.6532846715328468,
+      "2": 0.7718978102189781,
+      "3": 0.8302919708029197,
+      "4": 0.8613138686131386,
+      "5": 0.8941605839416058,
+      "6": 0.9178832116788321,
+      "7": 0.9744525547445255
+    },
+    "aboveLevel": [
+      "蒸",
+      "飘",
+      "当面",
+      "合影",
+      "垮",
+      "呵",
+      "罗",
+      "开口",
+      "乐意",
+      "惦记",
+      "憋",
+      "愣",
+      "揉",
+      "甩",
+      "两口子",
+      "亲戚",
+      "独",
+      "瞒",
+      "不算",
+      "见外",
+      "背面",
+      "盯",
+      "发抖",
+      "缺席"
+    ],
+    "gradedAt": "2026-12-13T02:27:57.247Z"
+  }
+}
