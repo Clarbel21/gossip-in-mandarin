@@ -7,7 +7,7 @@
   "title": "一张纸条的悬念",
   "teaser": "婚礼有惊无险办完了，可大学老师当众递给小雅一张纸条——下周五，换他请客，地点还不在火锅店。",
   "teaserEn": "The wedding went off without a hitch — but the professor handed Xiaoya a note in front of everyone: next Friday, it's his treat, and not at the hotpot place.",
-  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟门口的老周撞了个正着。散场时苏苏妈妈把翻烂的人才库塞给苏苏：以后你说了算。",
+  "previously": "三人在火锅店给王先生办婚礼，忙得手忙脚乱。婚礼当天早上，供应商打电话说：毛肚断货了。",
   "cast": [
     {
       "id": "susu",
@@ -195,8 +195,8 @@
     },
     {
       "speaker": "susu",
-      "text": "哎哎，人家研究海湾安全、给政党刊物写评论的，搬桌子也是脑力劳动。",
-      "en": "Hey hey, the man researches Gulf security and writes commentary for party journals — moving tables is intellectual labor too.",
+      "text": "哎哎，人家大学老师，搬桌子也是脑力劳动。",
+      "en": "Hey, he's a university lecturer. Even moving tables is brain work for him.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -233,29 +233,22 @@
     },
     {
       "speaker": "susu",
-      "text": "不在火锅店！这是从毛肚到西餐的飞跃啊！是不是哪个海湾边的餐厅？",
-      "en": "Not the hotpot place! That's a leap from tripe to fine dining! Is it some restaurant by a bay?",
+      "text": "不在火锅店！这是从毛肚到西餐的飞跃啊！",
+      "en": "Not at the hotpot place! That's a leap from tripe to Western food!",
       "tone": "excited",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "xiaoya",
-      "text": "到了就知道了。对了，老周上周末也约我去他新弄的小菜园摘草莓，我没去。",
-      "en": "You'll find out when we get there. By the way, Lao Zhou also invited me last weekend to pick strawberries at his new little vegetable garden. I didn't go.",
+      "speaker": "acheng",
+      "text": "西餐？小雅，你会用刀叉吗？",
+      "en": "Western food? Xiaoya, can you even use a knife and fork?",
       "tone": "thoughtful",
       "pauseAfterMs": 600
     },
     {
-      "speaker": "susu",
-      "text": "等等，老周也约你？！给点信息啊朋友！",
-      "en": "Hold on, Lao Zhou asked you out too?! Give us some info, friend!",
-      "tone": "surprised",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "xiaoya",
-      "text": "下周五的事，下周五再说。你们猜吧——你们觉得他是道谢，还是追我？",
-      "en": "Friday's business can wait till Friday. You guys guess — do you think it's a thank-you, or is he pursuing me?",
+      "text": "下周五的事，下周五再说。你们俩，少猜。",
+      "en": "Next Friday's business can wait till next Friday. You two, stop guessing.",
       "tone": "invite",
       "pauseAfterMs": 800
     }
@@ -367,23 +360,20 @@
   },
   "createdAt": "2026-12-13T03:28:15.759Z",
   "focus": {
-    "words": [
-      "政党",
-      "海湾"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.91415313225058,
-    "challengeShare": 0.12296983758700696,
+    "knownCoverage": 0.91005291005291,
+    "challengeShare": 0.12169312169312169,
     "coverageByLevel": {
-      "1": 0.5730858468677494,
-      "2": 0.7262180974477959,
-      "3": 0.7958236658932715,
-      "4": 0.839907192575406,
-      "5": 0.877030162412993,
-      "6": 0.91415313225058,
-      "7": 0.9675174013921114
+      "1": 0.5608465608465608,
+      "2": 0.716931216931217,
+      "3": 0.791005291005291,
+      "4": 0.8412698412698413,
+      "5": 0.8783068783068783,
+      "6": 0.91005291005291,
+      "7": 0.9682539682539683
     },
     "aboveLevel": [
       "限",
@@ -402,10 +392,9 @@
       "眼神",
       "指点",
       "哎",
-      "刊物",
       "火锅",
       "飞跃"
     ],
-    "gradedAt": "2026-12-13T03:28:15.766Z"
+    "gradedAt": "2026-12-13T03:41:33.860Z"
   }
 }
