@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-035",
+  "seriesId": "family-01",
+  "episode": 35,
+  "level": 6,
+  "title": "清明回老家",
+  "teaser": "全家站在拆迁的空地上忆童年，佳佳当场拍板要回常州，三姨却憋了句让人心痒的话。",
+  "teaserEn": "The family gathers on the soon-to-be-demolished old plot, Jiajia decides on the spot to move back to Changzhou, and Sanyi drops a mysterious hint.",
+  "previously": "二舅在老家小学当了门卫，天天在群里发孩子们的照片。姥姥说：明年清明，全家回老家给姥爷上坟，二舅带路。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，你到哪了？我们车刚上高架，平时开四十分钟，照现在这速度得俩小时。",
+      "en": "Sis, where are you? We just got on the overpass. Normally it's forty minutes; at this speed it'll be two hours.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我跟你们讲，前面堵得死死的，你们别急啊，慢慢来。",
+      "en": "Jiajia, let me tell you both—the traffic ahead is completely jammed. Don't rush, take it slow.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈从出门到现在发了八条语音，我车都成语音直播间了。",
+      "en": "My mom has sent eight voice messages since we left the house. The car's basically a voice-message livestream now.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我到了。哎，你们看这儿……真是物是人非啊。",
+      "en": "I'm here. Wow, look at this place... it really is the same place, but nothing's the same anymore.",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:wu-shi-ren-fei"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "哪儿都拆了，我小时候追着跑的那条巷子，现在就剩一片空地了。",
+      "en": "Everything's demolished. The alley I used to run around in as a kid is just empty ground now.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有？墙角那棵枣树还在。",
+      "en": "Did you notice? The jujube tree in the corner is still there.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哎哟，我一站这儿就触景生情。以前你姥姥就在这个院子里做饭，一到饭点整条巷子都是香味……",
+      "en": "Oh, standing here brings back so many memories. Your grandma used to cook in this very courtyard—come mealtime, the whole alley smelled amazing...",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chu-jing-sheng-qing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "打住打住，妈，你别从五十年前讲起，长话短说。",
+      "en": "Okay, stop, stop—Mom, don't start from fifty years ago. Make it quick.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chang-hua-duan-shuo",
+        "expr:da-zhu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，这叫感情。行行行，说正事。",
+      "en": "You young people don't get it—this is called sentiment. Fine, fine, let's talk business.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了。哎你们看，那边墙上那个旧门牌还挂着呢。",
+      "en": "Wow. Hey look, that old house-number plate is still hanging on that wall.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "那门牌是你姥爷亲手钉的，几十年了都没掉，比现在的东西结实多了。",
+      "en": "Your grandpa nailed that plate up himself. Decades and it never fell off — sturdier than anything today.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "对了妈，拆迁款到底怎么分啊？我随口一问。",
+      "en": "So Mom, how's the compensation money getting split? Just asking casually.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，这个话题打住，回头再说。",
+      "en": "Wang Hao, stop right there—we'll talk about that later.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-zhu"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "拆迁款我才懒得管，谁爱操心谁操心。不过……不瞒你说，我最近真在琢磨回常州的事。",
+      "en": "I honestly couldn't care less about the money—whoever wants to worry about it can. But... to be honest, I've really been thinking about moving back to Changzhou.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-man-ni-shuo"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "说到底你在杭州不就是漂着吗，有一说一，早该回来了。",
+      "en": "At the end of the day, you're just drifting in Hangzhou. Honestly, you should've come back ages ago.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-yi-shuo-yi",
+        "expr:shuo-dao-di"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "别看我现在朋友圈光鲜，加班到半夜的时候谁知道啊。",
+      "en": "Sure my Moments feed looks glamorous—nobody sees me working overtime till midnight.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-kan"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，说句不好听的，你一年一年这么拖着，只会越来越难回来。",
+      "en": "Jiajia, to put it bluntly—the longer you keep dragging this out year after year, the harder it'll be to come back.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-ju-bu-hao-ting-de"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行，那我一锤定音：清明过完我就辞职，下个月搬回常州。",
+      "en": "Fine, then let me settle it once and for all: after Qingming I quit, and next month I move back to Changzhou.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yi-chui-ding-yin"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？就这么定了？姐你可真敢啊。",
+      "en": "For real? Just like that? Sis, you've got guts.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我就说嘛，我早看这孩子有主意。",
+      "en": "See, I always said this girl knows her own mind.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳，你过来一下……其实那个陈之远啊，是我十年前就看中的。",
+      "en": "Jiajia, come here a sec… actually, that Chen Zhiyuan — I had my eye on him for you ten years ago.",
+      "tone": "confiding",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "haohao",
+      "text": "什么？！妈，你连这个都提前布局了？",
+      "en": "What?! Mom, you planned even that in advance?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨！合着你十年前就开始下这盘棋了？",
+      "en": "Auntie! So you started this chess game ten years ago?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哎，我可什么都没说，你们俩别瞎传啊。",
+      "en": "Hey, I didn't say anything. Don't you two go spreading it.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了。姐，这下你回常州，到底是回家，还是掉进我妈挖的坑？",
+      "en": "Unbelievable. Sis, so moving back to Changzhou — are you going home, or falling into the pit my mom dug?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wu-shi-ren-fei",
+      "term": "物是人非",
+      "pinyin": "wù shì rén fēi",
+      "meaningEn": "the things are still there but the people are gone/changed; the place is the same but everything feels different",
+      "register": "neutral",
+      "example": "毕业十年回到学校，操場还在，真是物是人非。",
+      "exampleEn": "Ten years after graduation I went back to school—the field was still there, but it all felt so different.",
+      "meaningZh": "景物依旧，人事已变，感慨变化大",
+      "usageNote": "Used with a sigh when revisiting an old place. A set phrase, literary flavor but common in speech; not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:chu-jing-sheng-qing",
+      "term": "触景生情",
+      "pinyin": "chù jǐng shēng qíng",
+      "meaningEn": "to be moved by what one sees; a scene stirs up memories or feelings",
+      "register": "neutral",
+      "example": "翻到老照片，他触景生情，眼泪都下来了。",
+      "exampleEn": "Flipping through old photos, he was overcome with emotion and started to tear up.",
+      "meaningZh": "看到眼前的景象而引发某种感情",
+      "usageNote": "Neutral, often about nostalgia. Very common when revisiting old places.",
+      "level": 6
+    },
+    {
+      "id": "expr:chang-hua-duan-shuo",
+      "term": "长话短说",
+      "pinyin": "cháng huà duǎn shuō",
+      "meaningEn": "to make a long story short; to cut to the point",
+      "register": "spoken",
+      "example": "长话短说，会议改到周四下午开了。",
+      "exampleEn": "Long story short: the meeting's been moved to Thursday afternoon.",
+      "meaningZh": "把很长的内容压缩着讲，快点说重点",
+      "usageNote": "Very common and practical. Can be a bit blunt when interrupting a long-winded speaker, but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-man-ni-shuo",
+      "term": "不瞒你说",
+      "pinyin": "bù mán nǐ shuō",
+      "meaningEn": "to tell you the truth; honestly, I'll not hide it from you",
+      "register": "spoken",
+      "example": "不瞒你说，我这个月工资已经花光了。",
+      "exampleEn": "I'll be honest with you—I've already blown through this month's salary.",
+      "meaningZh": "坦白说，实话告诉你",
+      "usageNote": "Softens the way into a confession or secret. Friendly, slightly intimate tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-ju-bu-hao-ting-de",
+      "term": "说句不好听的",
+      "pinyin": "shuō jù bù hǎo tīng de",
+      "meaningEn": "to put it bluntly; to say something harsh but true",
+      "register": "spoken",
+      "example": "说句不好听的，你再拖下去这病就更难治了。",
+      "exampleEn": "To put it bluntly, if you keep putting this off, the illness will only get harder to treat.",
+      "meaningZh": "先打招呼再说不中听的实话，缓冲刺耳的话",
+      "usageNote": "A politeness cushion before criticism or an unpleasant truth. Adds weight; not inherently rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-zhu",
+      "term": "打住",
+      "pinyin": "dǎ zhù",
+      "meaningEn": "to stop; to cut off (a topic or speech)",
+      "register": "spoken",
+      "example": "这个话题咱们打住，再吵下去没意思了。",
+      "exampleEn": "Let's drop this topic—it's pointless to keep arguing.",
+      "meaningZh": "让话题或话语停下来",
+      "usageNote": "Short and punchy. Often doubled as '打住打住' to interrupt someone; casual, can sound a bit abrupt.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-chui-ding-yin",
+      "term": "一锤定音",
+      "pinyin": "yī chuí dìng yīn",
+      "meaningEn": "to settle something with one final decision; the gavel falls",
+      "register": "neutral",
+      "example": "老板一锤定音，项目下周一启动。",
+      "exampleEn": "The boss made the final call: the project starts next Monday.",
+      "meaningZh": "一句话当场定下大事，不再更改",
+      "usageNote": "Dramatic and confident, used for big decisions. Positive connotation of being decisive.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bie-kan",
+    "expr:you-yi-shuo-yi",
+    "expr:shuo-dao-di"
+  ],
+  "mission": {
+    "question": "佳佳当场一锤定音要回常州，你觉得她是冲动了，还是早就该这么做？换成你，会为了家乡放弃大城市的工资吗？",
+    "questionEn": "Jiajia decided on the spot to move back to Changzhou. Was that impulsive, or long overdue? Would you give up a big-city salary for your hometown?",
+    "mustUse": [
+      "expr:yi-chui-ding-yin",
+      "expr:chu-jing-sheng-qing"
+    ],
+    "starter": "要我说，佳佳这一锤定音……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:50:29.124Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9196891191709845,
+    "challengeShare": 0.11658031088082901,
+    "coverageByLevel": {
+      "1": 0.6269430051813472,
+      "2": 0.7435233160621761,
+      "3": 0.8212435233160622,
+      "4": 0.8652849740932642,
+      "5": 0.8886010362694301,
+      "6": 0.9196891191709845,
+      "7": 0.9844559585492227
+    },
+    "aboveLevel": [
+      "慢慢来",
+      "哎",
+      "巷",
+      "空地",
+      "枣",
+      "香味",
+      "姥爷",
+      "亲手",
+      "钉",
+      "懒得",
+      "操心",
+      "琢磨",
+      "漂",
+      "谁知道",
+      "清明",
+      "之",
+      "布局",
+      "棋",
+      "瞎",
+      "坑"
+    ],
+    "gradedAt": "2026-12-13T04:00:33.138Z"
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-025",
+  "seriesId": "neighbors-01",
+  "episode": 25,
+  "level": 6,
+  "title": "电梯通了？",
+  "teaser": "电梯剪彩全楼围观，老陈偷偷告别，结果第一次坐就亮了红灯。",
+  "teaserEn": "The building holds a ribbon-cutting for the new elevator—just as Old Chen quietly says goodbye, the very first ride flashes an error.",
+  "previously": "402周先生被人起诉，全楼传得沸沸扬扬，结果他自己说出了真相：告他的人，是他亲哥。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，你们群里@我三十次，我还以为楼塌了呢，结果就为了今天剪彩？",
+      "en": "Liu Ayi, you @-ed me thirty times in the group chat. I thought the building had collapsed—and it was just for today's ribbon-cutting?",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:jian-cai"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "剪彩是小事吗？新电梯装好了，全楼的大喜日子！王奶奶膝盖疼了半个月，就等着这一天呢。",
+      "en": "Not a small thing at all! With the new elevator finally installed, it's a big day for the whole building. Grandma Wang's knees have been aching for half a month—she's been waiting for exactly this day.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-cai"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "这下好了，红绸子都拉上了，跟办春晚似的。",
+      "en": "Well, look at that now—they've even hung up red silk, like they're staging the Spring Festival Gala.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:zhe-xia-hao-le"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "这像话吗？人家孙大爷亲自上门去请王奶奶，几十年的老对头，今天倒像多年的老朋友似的。",
+      "en": "Is that any way to talk? Old Sun personally went to invite Grandma Wang—decades of friction, and today they act like old friends.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？我一直以为他们俩这辈子都不打算说话了。",
+      "en": "Really? I always assumed those two had sworn never to speak again.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……人与人呐，这就跟快递一样，表面上贴的是同一个单子，里头装的什么，得拆开才知道。",
+      "en": "Hmm... people are like packages—same label on the outside, but you only know what's inside once you open it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，你今天怎么光低头扫码不抬……不是，你墙上怎么贴了张'转让'？",
+      "en": "Uncle Chen, why are you just scanning away without looking up—wait, why is there a 'for transfer' notice on your wall?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "今天不是最后一天嘛。我可什么都没说啊。",
+      "en": "Well, today is my last day. I never said a thing.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "说好的剪彩，怎么在这儿变成告别会了……行吧。我这心情，一半高兴一半难受，搅在一起，说不上来。",
+      "en": "It was supposed to be a ribbon-cutting, how did it turn into a farewell party... Fine. My feelings right now—half happy, half sad, all mixed together. I can't describe it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-cai"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，别钻牛角尖，陈叔回老家享福去，是好事！来来来，都听我讲两句——",
+      "en": "Xiao Tang, don't dwell on it. Uncle Chen is going home to enjoy retirement—that's a good thing! Now, everyone, let me say a few words—",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuan-niu-jiao-jian"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "今天电梯通了，王奶奶第一个坐！我看着依依不舍的倒是你们这些年轻人。",
+      "en": "Today the elevator works, and Grandma Wang rides first! The ones looking all reluctant to part are actually you young people.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:yi-yi-bu-she"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "孙大爷扶着王奶奶进去了……你看他那个小心翼翼的样子，跟扶着个宝贝似的。",
+      "en": "Grandpa Sun's helping Grandma Wang in... look how careful he is, like he's holding something precious.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "三楼……四楼……全楼都仰着头数呢。",
+      "en": "Third floor... fourth floor... the whole building is counting with heads tilted up.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "屏幕上的数字一变我就心跳一下——哎？！怎么跳出'故障，请等待救援'了？！",
+      "en": "Every time the number on the screen changed my heart skipped—huh?! Why does it say 'malfunction, please wait for rescue'?!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "亮红灯了！王奶奶还在里头呢！这是真故障还是糊弄我们？",
+      "en": "It's flashing red! Grandma Wang is still in there! Is this a real malfunction or are they putting on a show?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-hong-deng"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "赵经理呢？验收那天是不是光走了个形式？这么大的事拖到现在才来，这像话吗！",
+      "en": "Where's Manager Zhao? Did they just go through the motions at the acceptance check? Something this big and he only shows up now—unacceptable!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他来了来了，慢悠悠地踱过来，一点都不着急。",
+      "en": "Here he comes, strolling over, not in the least hurry.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他一句'调试没刷完，你们小题大做'就想打发我们？电梯里坐着人呢！",
+      "en": "He wants to brush us off with 'debugging wasn't finished, you're making a mountain out of a molehill'? There's a person inside that elevator!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiao-ti-da-zuo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……下来了下来了，王奶奶笑着朝我们摆手呢。有惊无险，电梯恢复了。",
+      "en": "...She's out! Grandma Wang is waving at us with a smile. A scare but no harm done—the elevator's back.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-jing-wu-xian"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "说虚惊一场吧，我手心还全是汗；说真该害怕吧，它又跑得好好的了。我拿不准该不该追究。",
+      "en": "Call it a false alarm, but my palms are still sweaty; say it was truly dangerous, but the elevator's running fine now. I can't decide whether to push for answers.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xu-jing-yi-chang"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "拿不准什么？小区的事就得有人管。我现在一个人说了不算，等我把业主群里的人组织起来。",
+      "en": "What's there to be unsure about? Someone has to look after things in this neighborhood. My word alone isn't enough—I need to rally the group members.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "小声点，阿姨，您跟孙大爷好不容易和好了，可别又为业委会的事掐起来。",
+      "en": "Keep it down, Auntie. You and Grandpa Sun only just made up, don't start fighting over the owners' committee again.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……最后一箱了，我搬上车喽。我可什么都没说啊。",
+      "en": "Hmm... last box, time to load up. I never said a thing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔你到底想说什么？",
+      "en": "Uncle Chen, what are you actually trying to say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "验收那天我看见的，明明是通过了。怎么今天突然又亮红灯……你自己琢磨琢磨，别钻牛角尖。",
+      "en": "What I saw on acceptance day was a clear pass. How did it suddenly flash red today... Think it over yourself—just don't go down a dead end.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:liang-hong-deng",
+        "expr:zuan-niu-jiao-jian"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。这一问，又一个谜。",
+      "en": "I shouldn't have asked. Now I've got yet another mystery on my hands.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jian-cai",
+      "term": "剪彩",
+      "pinyin": "jiǎn cǎi",
+      "meaningEn": "to cut the ribbon (at an opening ceremony)",
+      "register": "neutral",
+      "example": "新商场周六开业，请了明星来剪彩。",
+      "exampleEn": "The new mall opens Saturday—they've invited a celebrity to cut the ribbon.",
+      "meaningZh": "在正式启用前举行的开业、开通仪式",
+      "usageNote": "用于新设施、新店开业的正式场合，语气正式但日常也可调侃用。",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-xia-hao-le",
+      "term": "这下好了",
+      "pinyin": "zhè xià hǎo le",
+      "meaningEn": "well, now look what happened (often ironic or exasperated)",
+      "register": "spoken",
+      "example": "你非要熬夜看球，这下好了，早上起不来了吧。",
+      "exampleEn": "You insisted on staying up for the game—well, now you can't get up in the morning, can you.",
+      "meaningZh": "表示事情演变成某种局面，常带无奈或调侃",
+      "usageNote": "口语感叹语，可表示好事也可反讽坏事，语气随意。",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-yi-bu-she",
+      "term": "依依不舍",
+      "pinyin": "yī yī bù shě",
+      "meaningEn": "reluctant to part; unwilling to let go",
+      "register": "spoken",
+      "example": "毕业那天，大家依依不舍地在校门口拍了好多照片。",
+      "exampleEn": "On graduation day, everyone reluctantly took tons of photos at the school gate.",
+      "meaningZh": "形容舍不得离开或告别的样子",
+      "usageNote": "形容告别时的留恋，语气温和带感情。",
+      "level": 5
+    },
+    {
+      "id": "expr:liang-hong-deng",
+      "term": "亮红灯",
+      "pinyin": "liàng hóng dēng",
+      "meaningEn": "to flash a red light; (figuratively) to signal trouble or failure",
+      "register": "spoken",
+      "example": "项目预算超了两倍，董事会那边已经亮红灯了。",
+      "exampleEn": "The project budget has doubled—the board is already signaling red alerts.",
+      "meaningZh": "本义指设备故障警示灯亮起，比喻出现问题、亮起警告信号",
+      "usageNote": "既指真实故障灯，也常用比喻关系或项目'出问题了'，语气可轻可重。",
+      "level": 6
+    },
+    {
+      "id": "expr:you-jing-wu-xian",
+      "term": "有惊无险",
+      "pinyin": "yǒu jīng wú xiǎn",
+      "meaningEn": "a scare but no harm done",
+      "register": "spoken",
+      "example": "骑车差点摔倒，好在有惊无险，人没事。",
+      "exampleEn": "He nearly fell off his bike, but it was a scare and nothing more—he's fine.",
+      "meaningZh": "经历了让人担心的场面，但最终平安无事",
+      "usageNote": "事后总结时用，带点松一口气的庆幸感。",
+      "level": 6
+    },
+    {
+      "id": "expr:xu-jing-yi-chang",
+      "term": "虚惊一场",
+      "pinyin": "xū jīng yī cháng",
+      "meaningEn": "a false alarm",
+      "register": "spoken",
+      "example": "医院检查完说一切正常，原来是虚惊一场。",
+      "exampleEn": "The hospital check came back all normal—turns out it was a false alarm.",
+      "meaningZh": "白担心一场，其实根本没有什么危险",
+      "usageNote": "确认没事之后说，常带自嘲或松口气。",
+      "level": 6
+    },
+    {
+      "id": "expr:zuan-niu-jiao-jian",
+      "term": "钻牛角尖",
+      "pinyin": "zuān niú jiān jiān",
+      "meaningEn": "to get stuck on a dead-end line of thinking; to obsess over an unimportant point",
+      "register": "spoken",
+      "example": "他就是钻牛角尖，非要搞清楚谁动了他的杯子。",
+      "exampleEn": "He's just obsessing—he insists on figuring out who touched his cup.",
+      "meaningZh": "比喻固执地纠结一个点，越想越偏",
+      "usageNote": "劝别人别想太多时常用，略带责备但不算重。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:xiao-ti-da-zuo"
+  ],
+  "mission": {
+    "question": "电梯刚剪彩就亮红灯，你觉得是赵经理说的'调试没刷完'，还是验收那天有人走形式、根本没测到位？你会跟刘阿姨他们一起找物业讨说法吗？",
+    "questionEn": "The elevator hit an error right after the ribbon-cutting. Do you buy the property manager's 'debugging wasn't finished' excuse, or did the acceptance check just go through the motions? Would you join Liu Ayi to demand answers?",
+    "mustUse": [
+      "expr:jian-cai",
+      "expr:liang-hong-deng"
+    ],
+    "starter": "我倒觉得这红灯不是巧合，因为……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:10:02.216Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9240246406570842,
+    "challengeShare": 0.11247443762781185,
+    "coverageByLevel": {
+      "1": 0.6262833675564682,
+      "2": 0.7597535934291582,
+      "3": 0.8151950718685832,
+      "4": 0.86652977412731,
+      "5": 0.8952772073921971,
+      "6": 0.9240246406570842,
+      "7": 0.9691991786447639
+    },
+    "aboveLevel": [
+      "塌",
+      "膝盖",
+      "码",
+      "搅",
+      "享",
+      "小心翼翼",
+      "哎",
+      "糊",
+      "验收",
+      "调试",
+      "不准",
+      "小区",
+      "不算",
+      "业",
+      "主",
+      "掐",
+      "琢磨",
+      "谜"
+    ],
+    "gradedAt": "2026-12-13T02:28:04.927Z"
+  }
+}

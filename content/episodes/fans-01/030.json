@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-030",
+  "seriesId": "fans-01",
+  "episode": 30,
+  "level": 6,
+  "title": "这次我们自己写",
+  "teaser": "不靠爆料了，磊哥熬夜写了当小编以来最认真的一篇稿子——发出去一小时，江屿转发了。",
+  "teaserEn": "No more leaks—Lei writes the most earnest article of his career, and an hour after posting, Jiang Yu reposts it.",
+  "previously": "甜甜蹲到了场记小姑娘，发现她就像当年的自己：有人花钱买她的图，付钱的是瓜田李下手下的新号。那个号也给甜甜发了私信。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "我念啊——“别多管闲事，不然我把你真名挂出去。”切，我才不怕呢！",
+      "en": "Let me read it—'Stay out of this, or I'll expose your real name.' Pfft, like I'm scared!",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "行行行，你不怕，你手抖什么？",
+      "en": "Sure, you're not scared. Then why are your hands shaking?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "这是冷的！今晚降温了，冻得我手到现在还是凉的。",
+      "en": "It's the cold! The temperature dropped tonight, my hands are still freezing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "借口。你就是窝火，我听得出来。",
+      "en": "Excuse. You're fuming inside, I can hear it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "用不着你管！……好吧，是有一点点。",
+      "en": "None of your business! ...Fine, maybe a tiny bit.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我说句公道话：那个场记小姑娘十有八九是冤枉的。换汤不换药，还是那个老号换了个马甲放假料。",
+      "en": "Let me be fair here: that script girl is almost certainly innocent. Same trick, new skin—it's still the old account with a new mask.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:huan-tang-bu-huan-yao"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "这我不能说太细……不过我私底下也这么猜的。",
+      "en": "I can't go into detail on this... but privately I guessed the same.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "所以这次咱们别猜瓜了，也别到处传闲话，把小姑娘的事说清楚，行吗？",
+      "en": "So this time, no more guessing, no more spreading gossip. Let's clear the girl's name, okay?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chuan-xian-hua"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "……我干这行三年，天天听风就是雨。这次我想站出来，写篇实事求是的稿子。",
+      "en": "...I've been in this game three years, always chasing rumors. This time I want to stand up and write an honest, fact-based piece.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhan-chu-lai",
+        "expr:shi-shi-qiu-shi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你？认真起来可真行。太阳打西边出来了。",
+      "en": "You? Quite impressive when you're serious. Pigs must be flying.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "去去去，别打岔。你少来这套，我可认真的。",
+      "en": "Hey, quit it. Save the sarcasm—I'm dead serious.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！那几张图的角度我一眼就认出来，是小姑娘常用的机位，图是真的，被人断章取义了！",
+      "en": "No! Listen to me! I recognized those photo angles instantly—they're her usual camera positions. The photos are real, just taken out of context!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "图是哪儿拍的？",
+      "en": "Where were the photos taken?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "就在影视城的老街，小姑娘蹲在台阶上拍的，我和她聊过机位！",
+      "en": "On the old street at the studio lot, she shot it crouched on the steps. I talked to her about the angle!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "好，时间线你列给我，每张图在哪儿拍的，一张都不落。",
+      "en": "Good, give me the timeline — where every photo was taken, don't miss one.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "写之前提醒一句：留余地。别把小姑娘直接推到风口浪尖上。",
+      "en": "One warning before we write: leave some wiggle room. Don't shove the girl right into the spotlight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liu-yu-di"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "对，我们替她挡枪可以，别替她拉偏架，更不能写完就撂挑子不管了。",
+      "en": "Right—we can shield her, but don't take sides unfairly, and definitely don't abandon her halfway after writing it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:la-pian-jia",
+        "expr:liao-tiao-zi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "懂了懂了，稿子里不点名、不下结论，只摆事实。",
+      "en": "Got it. No naming names, no conclusions, just facts.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "标题我想好了——",
+      "en": "I've got the title—",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "打住。你先把那句“懂的都懂”删了——",
+      "en": "Stop. First delete that 'you know the deal' line of yours—",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！他是不是又想写“懂的都懂”？！",
+      "en": "No! Listen! Is he trying to sneak in 'you know the deal' again?!",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "写了。我一个字一个字给他删了。",
+      "en": "He did. I deleted it character by character.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "删都删了，这不就得了……标题党是当不成了，唉。",
+      "en": "Fine, it's deleted, happy now? ...No more clickbait life for me. Sigh.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-bu-jiu-de-le"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "小标题我再顺一下，写得朴实点，谁都能看懂，别整那些花活儿。发文了啊，都闭嘴。",
+      "en": "Let me smooth the subheadings, keep them plain so anyone can follow, no gimmicks. Posting now — everyone quiet.",
+      "tone": "excited",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tiantian",
+      "text": "阅读量……怎么没人说话？",
+      "en": "The view count... why is nobody talking?",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "啊啊啊！！是江屿本人转发了！！我们哥哥配文：谢谢每一个认真的人！破防了！！",
+      "en": "AHHH!! It's Jiang Yu himself reposting!! Our oppa wrote: thank you to everyone who takes things seriously. I'm broken!!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "三年了，头一回被正主翻牌。看你们俩激动成那样，我居然有点感同身受，也想哭。",
+      "en": "Three years, and the star finally noticed me for once. Seeing you two this worked up, I weirdly feel it too—I could almost cry.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-tong-shen-shou"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "行了，别煽情，看看评论区风向。",
+      "en": "Okay, enough with the tears. Check which way the comments are going.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "leige",
+      "text": "……不好。那个拿甜甜真名注册的号，刚在转发底下阴阳怪气回了一句，几秒就删了。",
+      "en": "...Not good. The account using Tiantian's real name just posted a snide reply under his repost and deleted it within seconds.",
+      "tone": "twist",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "tiantian",
+      "text": "这什么意思啊？他到底想干嘛？",
+      "en": "What does that mean? What does he want?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhan-chu-lai",
+      "term": "站出来",
+      "pinyin": "zhàn chū lái",
+      "meaningEn": "to step forward, to speak up publicly",
+      "register": "spoken",
+      "example": "公司出问题的时候，经理第一个站出来承担责任。",
+      "exampleEn": "When the company ran into trouble, the manager was the first to step forward and take responsibility.",
+      "meaningZh": "主动站到前面公开表态",
+      "usageNote": "Neutral, positive tone; used when someone publicly takes responsibility or speaks up for others.",
+      "level": 5
+    },
+    {
+      "id": "expr:shi-shi-qiu-shi",
+      "term": "实事求是",
+      "pinyin": "shí shì qiú shì",
+      "meaningEn": "to seek truth from facts; to be honest and objective",
+      "register": "neutral",
+      "example": "写报告要实事求是，数据是多少就是多少。",
+      "exampleEn": "Reports must be based on facts—whatever the data says, that's what it says.",
+      "meaningZh": "按照事实说话办事，不夸大不歪曲",
+      "usageNote": "Slightly formal but common in daily speech; praising someone's honest, fact-based attitude.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-xian-hua",
+      "term": "传闲话",
+      "pinyin": "chuán xián huà",
+      "meaningEn": "to spread gossip",
+      "register": "spoken",
+      "example": "办公室里就她一个人爱传闲话，大家都有点躲着她。",
+      "exampleEn": "She's the only one in the office who loves spreading gossip, so everyone kind of avoids her.",
+      "meaningZh": "把别人的闲言碎语传来传去",
+      "usageNote": "Disapproving but mild; often used in the negative, e.g. telling someone not to spread gossip.",
+      "level": 5
+    },
+    {
+      "id": "expr:la-pian-jia",
+      "term": "拉偏架",
+      "pinyin": "lā piān jià",
+      "meaningEn": "to mediate unfairly, taking sides while pretending to be neutral",
+      "register": "spoken",
+      "example": "他嘴上说劝架，其实一直在拉偏架，谁看不出来啊。",
+      "exampleEn": "He claims he's mediating, but he's clearly taking sides—everyone can see it.",
+      "meaningZh": "表面劝架，实际偏帮一方",
+      "usageNote": "Disapproving; describes a fake peacemaker. Common in arguments about internet drama.",
+      "level": 6
+    },
+    {
+      "id": "expr:liu-yu-di",
+      "term": "留余地",
+      "pinyin": "liú yú dì",
+      "meaningEn": "to leave room; not to go to extremes",
+      "register": "spoken",
+      "example": "跟人谈判的时候要留余地，别一上来就把话说死了。",
+      "exampleEn": "When negotiating, leave yourself some room—don't make absolute statements right away.",
+      "meaningZh": "说话做事不把话说死、不把事做绝",
+      "usageNote": "Neutral advice; often used when warning someone not to be too absolute.",
+      "level": 6
+    },
+    {
+      "id": "expr:liao-tiao-zi",
+      "term": "撂挑子",
+      "pinyin": "liào tiāo zi",
+      "meaningEn": "to quit halfway, to abandon one's responsibility",
+      "register": "spoken",
+      "example": "项目做到一半他就撂挑子了，剩下的人只好加班收尾。",
+      "exampleEn": "He quit halfway through the project, so the rest of us had to work late to wrap it up.",
+      "meaningZh": "把担子扔下不管了",
+      "usageNote": "Disapproving but informal; criticized when someone drops their duty midway.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-bu-jiu-de-le",
+      "term": "这不就得了",
+      "pinyin": "zhè bù jiù dé le",
+      "meaningEn": "see, that settles it; wasn't that easy?",
+      "register": "spoken",
+      "example": "你早点把文件发过来，这不就得了，吵什么吵。",
+      "exampleEn": "If you'd just sent the file earlier, problem solved—what was all the arguing for?",
+      "meaningZh": "表示问题已经解决了，不用再纠结",
+      "usageNote": "Very colloquial, slightly exasperated or satisfied tone; often after someone finally agrees or complies.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:huan-tang-bu-huan-yao",
+    "expr:wo-huo",
+    "expr:gan-tong-shen-shou"
+  ],
+  "mission": {
+    "question": "如果是你，被对方用真名威胁之后，你会站出来把事情说清楚，还是先躲一躲？为什么？",
+    "questionEn": "If someone threatened to expose your real name, would you stand up and set the record straight, or lie low first? Why?",
+    "mustUse": [
+      "expr:zhan-chu-lai",
+      "expr:chuan-xian-hua"
+    ],
+    "starter": "我会站出来，因为……",
+    "partnerRole": "leige"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:52:33.490Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9468302658486708,
+    "challengeShare": 0.11788617886178862,
+    "coverageByLevel": {
+      "1": 0.6114519427402862,
+      "2": 0.7464212678936605,
+      "3": 0.8466257668711656,
+      "4": 0.8936605316973415,
+      "5": 0.9243353783231084,
+      "6": 0.9468302658486708,
+      "7": 0.9856850715746421
+    },
+    "aboveLevel": [
+      "抖",
+      "借口",
+      "公道",
+      "冤枉",
+      "打岔",
+      "一眼",
+      "浪",
+      "删",
+      "唉",
+      "朴实",
+      "活儿",
+      "文",
+      "主",
+      "情"
+    ],
+    "gradedAt": "2026-12-13T02:55:36.249Z"
+  }
+}

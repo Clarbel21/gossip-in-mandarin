@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-035",
+  "seriesId": "fans-01",
+  "episode": 35,
+  "level": 6,
+  "title": "最后一次蹲点",
+  "teaser": "甜甜去见新老板，磊哥和小鱼在酒店对面蹲点直播，结果她当场拒绝，还憋出一个大计划。",
+  "teaserEn": "Tiantian meets her new boss while Leige and Xiaoyu stake out across from the hotel—she turns the offer down flat and drops a surprise plan.",
+  "previously": "三人查出投资方已经被人收购，新老板想洗白。新老板约甜甜见面，地点在她第一次蹲点拍江屿的那家酒店。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoyu",
+      "text": "我到酒店对面了。磊哥，你这一身帽子口罩加望远镜，蹲点蹲得跟特工似的，要不要再配个对讲机？",
+      "en": "I'm across from the hotel now. Leige, that getup—cap, mask, binoculars—you look like a secret agent staking the place out. Want a walkie-talkie to go with it?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dun-dian"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "这叫田野调查，懂不懂？装备专业一点，瓜才够大。",
+      "en": "This is field research, okay? The more professional the gear, the juicier the scoop.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你那望远镜是从哪儿借的？",
+      "en": "Where did you borrow those binoculars?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "别管哪儿借的。别打岔，甜甜到哪儿了？",
+      "en": "Never mind where. Don't change the subject, where's Tiantian?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "看她发定位刚到楼下。你一个人蹲在路灯底下那块马路牙子上，像等着谁来认领的失踪人口。",
+      "en": "She just shared her location, she's downstairs. You squatting on the curb under a streetlight look like a missing person waiting for someone to claim you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我上来了。老板让我先在会议室等他，人迟到了十分钟，发消息也没下文。",
+      "en": "I'm upstairs. The boss told me to wait in the meeting room—he's ten minutes late, and my messages got zero response.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-xia-wen"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "懂的都懂，这是下马威，让你知道谁说了算。",
+      "en": "Everyone knows what this is—a power play, to show you who calls the shots.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "记住，你今天是去谈判的，不是碰运气。谈崩了就下楼，我们仨吃饭去。",
+      "en": "Remember, you're going in to negotiate, not to try your luck. If it falls apart, come down and the three of us go eat.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:peng-yun-qi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "行，我开免提进去，你们帮我听着。",
+      "en": "Fine, I'll turn on speakerphone and you two listen for me.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "他来了……你们听，他一开口就把买图和请我进组说成同一个金主的洗白方案。说白了，是让我把图和账号全交给公司。",
+      "en": "He's here... listen—he's spinning the fan-account purchase and the job offer as one sponsor's image-repair plan. In plain terms, he wants me to hand over all my photos and the account to the company.",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-bai-le",
+        "expr:xi-bai"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "旧照呢？他提了吗？这个我不能说太细——等下，他自己说了？",
+      "en": "What about the old photos? Did he bring them up? I can't go into too much detail—wait, he said it himself?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "他说三年前的旧照可以帮我删。我回他：拍我们哥哥和替资本打工是两码事，旧照我自己认，账号不给。",
+      "en": "He offered to delete those three-year-old chase photos for me. I told him: shooting my idol and working for capital are two different things. I'll own the photos myself, but the account stays mine.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:liang-ma-shi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "他当场变脸，让我想清楚再走人。我说用不着你管，起身就出来了。",
+      "en": "His face changed on the spot and he told me to think it over before I leave. I said that's none of your business, stood up, and walked out.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-ren"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "就这么拒了？说实话，这条件多少人真扛不住啊。",
+      "en": "You just turned it down like that? Honestly, plenty of people couldn't hold up under an offer like that.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "十万加推文素材啊！标题我都想好了——《站姐怒拒资本，转身……》",
+      "en": "That's viral-article material! I've already got the headline—'Fan photographer refuses capital, turns around and...'",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？人家那番话，你录下来了吗？",
+      "en": "Where's the evidence? Did you even record what he said?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "录了，免提一直开着，你们不是都听见了吗？我下来了，都别围着我。",
+      "en": "I recorded it, the speaker was on the whole time, didn't you hear? I'm down now, don't crowd me.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "嘴硬。你黑眼圈都快掉到下巴了，回去得好好补救一下。",
+      "en": "Sure you're not. Your dark circles are about to reach your chin—go home and do something about them.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "就是有点闹心。膝盖疼是蹲点三年落下的，这点疼我忍得住。",
+      "en": "I'm just a bit upset. The ache in my knees is from three years of staking out—that kind of pain I can take.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dun-dian"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "那以后你什么打算？总不能不追了吧？",
+      "en": "So what's your plan from here on? You're not quitting the fandom, right?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我站的这块地方，就是当年第一次蹲到我们哥哥的地方。那天我等到天亮都没走。",
+      "en": "Where I'm standing is where I first caught our idol back then. I waited till dawn and didn't leave.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "所以我决定了：以后不拍别人了，拍我们自己。咱仨搞个播客，这就是咱们自己的小天地。",
+      "en": "So here's my decision: from now on I'm not shooting anyone else—I'm shooting us. The three of us start a podcast—our own little space.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "好主意！那听谁的，你说了算？",
+      "en": "Great idea! So who's in charge—you call the shots?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-shuo-le-suan"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "对，我说了算。",
+      "en": "Yep—I call the shots.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "行，你说了算。只要你俩别录着录着闹掰，我每周准时来。",
+      "en": "Fine, you're the boss. As long as you two don't fall out mid-recording, I'll show up every week.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-bai"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "名字还没定呢。走，先吃饭，边吃边想。",
+      "en": "We haven't picked a name yet. Come on, let's eat first and think while we eat.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:dun-dian",
+      "term": "蹲点",
+      "pinyin": "dūn diǎn",
+      "meaningEn": "to stake out a spot; to keep watch at a fixed place waiting for someone/something",
+      "register": "spoken",
+      "example": "记者在机场蹲点三个小时，终于拍到了那个歌手。",
+      "exampleEn": "The reporter staked out the airport for three hours and finally got shots of the singer.",
+      "meaningZh": "守在某个地点长时间等待目标出现",
+      "usageNote": "Very common in fan culture, journalism and police contexts. Neutral, slightly playful when used for celebrity spotting.",
+      "level": 6
+    },
+    {
+      "id": "expr:mei-xia-wen",
+      "term": "没下文",
+      "pinyin": "méi xiàwén",
+      "meaningEn": "no follow-up; the matter just went silent",
+      "register": "spoken",
+      "example": "我把简历发过去之后就没了下文。",
+      "exampleEn": "After I sent my resume over, there was never any follow-up.",
+      "meaningZh": "事情之后没有任何消息或回应",
+      "usageNote": "Used when someone stops replying or a promised thing never materializes. Mildly frustrated tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-ma-shi",
+      "term": "两码事",
+      "pinyin": "liǎng mǎ shì",
+      "meaningEn": "two different things; not the same matter at all",
+      "register": "spoken",
+      "example": "开玩笑和人身攻击是两码事，别混在一起。",
+      "exampleEn": "Joking around and personal attacks are two different things—don't mix them up.",
+      "meaningZh": "完全不同的两件事，不能混为一谈",
+      "usageNote": "Used to firmly separate two things someone is conflating. Firm but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-bai-le",
+      "term": "说白了",
+      "pinyin": "shuō bái le",
+      "meaningEn": "to put it bluntly; in plain terms",
+      "register": "spoken",
+      "example": "说白了，他就是不想加班，又不好意思直说。",
+      "exampleEn": "To put it bluntly, he just doesn't want to work overtime but is too embarrassed to say so.",
+      "meaningZh": "直白地说，把话说透",
+      "usageNote": "Very common spoken filler before stating the naked truth. Slightly confrontational but natural.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-shuo-le-suan",
+      "term": "你说了算",
+      "pinyin": "nǐ shuō le suàn",
+      "meaningEn": "you call the shots; it's up to you",
+      "register": "spoken",
+      "example": "周末去哪儿玩你说了算，我都行。",
+      "exampleEn": "Wherever we go this weekend is up to you—I'm easy.",
+      "meaningZh": "由你决定，你做主",
+      "usageNote": "Hands decision-making power to someone; can be sincere or sarcastic depending on tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-ren",
+      "term": "走人",
+      "pinyin": "zǒu rén",
+      "meaningEn": "to leave; to walk out (often abruptly)",
+      "register": "spoken",
+      "example": "加班费都不给，这活儿没法干，我明天就走人。",
+      "exampleEn": "They won't even pay overtime—this job's a no-go, I'm walking out tomorrow.",
+      "meaningZh": "离开，走掉（常指干脆地离开）",
+      "usageNote": "Casual; often implies leaving without ceremony or quitting on the spot.",
+      "level": 5
+    },
+    {
+      "id": "expr:nao-bai",
+      "term": "闹掰",
+      "pinyin": "nào bāi",
+      "meaningEn": "to fall out; to break up (a friendship, partnership)",
+      "register": "spoken",
+      "example": "他俩合伙开店半年就闹掰了，现在见面都不说话。",
+      "exampleEn": "They opened a shop together and fell out within six months—now they don't even talk.",
+      "meaningZh": "闹翻，关系破裂",
+      "usageNote": "Casual, used for friends, couples or partners splitting over conflict. Not vulgar.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:peng-yun-qi",
+    "expr:xi-bai",
+    "expr:kang-bu-zhu"
+  ],
+  "mission": {
+    "question": "甜甜当场拒绝金主、转身搞自己的播客，你觉得她是刚还是冲动？换你，会选择跟资本合作先捞一波，还是自己从头开始？",
+    "questionEn": "Tiantian turned down the money and chose to start her own podcast instead—was that gutsy or impulsive? If it were you, would you take the corporate deal first, or start from scratch on your own?",
+    "mustUse": [
+      "expr:liang-ma-shi",
+      "expr:shuo-bai-le"
+    ],
+    "starter": "说白了，换我的话……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:41:58.465Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9302832244008714,
+    "challengeShare": 0.11038961038961038,
+    "coverageByLevel": {
+      "1": 0.5816993464052288,
+      "2": 0.7363834422657952,
+      "3": 0.8453159041394336,
+      "4": 0.8801742919389978,
+      "5": 0.9084967320261438,
+      "6": 0.9302832244008714,
+      "7": 0.9738562091503268
+    },
+    "aboveLevel": [
+      "口罩",
+      "望远镜",
+      "田野",
+      "打岔",
+      "路灯",
+      "失踪",
+      "免",
+      "开口",
+      "主",
+      "账号",
+      "删",
+      "文",
+      "素材",
+      "补救",
+      "膝盖",
+      "落下",
+      "天地"
+    ],
+    "gradedAt": "2026-12-13T03:45:07.587Z"
+  }
+}

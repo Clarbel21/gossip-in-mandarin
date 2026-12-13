@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-035",
+  "seriesId": "uni-01",
+  "episode": 35,
+  "level": 6,
+  "title": "名单反转了",
+  "teaser": "陈老师接手重新评选，三人等结果等到心焦，公示名单一出，全场傻眼。",
+  "teaserEn": "Teacher Chen takes over the scholarship review. The trio waits nervously — and the published list delivers a shocking twist.",
+  "previously": "三人找大刘谈心，想出了两全的办法，结果陈老师突击查宿舍，一眼看见了桌上的举报材料。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "跟你们说个事儿，我刚听到风声，陈老师把奖学金这摊子接过去了，要按规定重新评。",
+      "en": "Guys, I just got word — Teacher Chen has taken over the scholarship mess and is re-running the review by the book.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ting-dao-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "重新评？那之前忙活的那堆材料算什么，白忙一场？",
+      "en": "Re-run it? Then what about all that paperwork we did before — all for nothing?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "谁说不是呢，我这一下午心里七上八下的，比查期末成绩还慌。",
+      "en": "Exactly. I've been on edge all afternoon — more nervous than checking final grades.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。陈老师肯接手，说明咱们上周交的材料起了作用，不然她懒得管。",
+      "en": "Calm down. If Chen is willing to take it over, it means the materials we submitted last week did something — otherwise she wouldn't bother.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "话是这么说，可我就怕阿凯上次嘴快，被当成打小报告的，那就悬乎了。",
+      "en": "True, but I'm worried Akai talked too fast last time and now gets seen as a snitch — that would be dicey.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xuan-hu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "诶，什么叫打小报告，我就是……就是说漏了一嘴，小事儿。",
+      "en": "Hey, who's a snitch — I just let one thing slip. No big deal.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "她要是想查，材料里什么都看得出来，跟你嘴快不快没关系。",
+      "en": "If she wants to investigate, everything's in the paperwork — whether you blabbed or not doesn't matter.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "对了，楼群里都传疯了，说主席这次要栽了，连他哪个会议室谈的话都写出来了。",
+      "en": "Oh and the dorm group chat is blowing up — people say the president is done for this time, they even wrote out which meeting room he talked in.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，连会议室都有？说得有鼻子有眼的，八成是真的。",
+      "en": "Whoa, even the meeting room? That detailed — it's got to be true.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，会议室谁都能编。全是捕风捉影，你们别随大溜跟着起哄。",
+      "en": "Be reasonable — anyone can make up a meeting room. It's all rumor-chasing; don't just join the mob and pile on.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-feng-zhuo-ying",
+        "expr:sui-da-liu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，反正我队友排大刘后面，能不能轮上他，我心里一点谱儿都没有，没谱儿。",
+      "en": "Whatever. My teammate is ranked behind Dalio anyway — whether it reaches him, I have no idea at all.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mei-pur"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "你还无所谓？我这一肚子窝火没处撒！早知道当初就别多管闲事，省得现在提心吊胆。",
+      "en": "Easy for you to say! I'm furious with nowhere to vent — should've never stuck our noses in, then we wouldn't be biting our nails now.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-guan-xian-shi",
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "那你冲我发什么火？当初拉我进群的是谁，现在倒跟我翻脸？",
+      "en": "Then why are you taking it out on me? Who dragged me into the group in the first place — and now you turn on me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-lian"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，你们俩吵能吵出名单来吗？结果没公示之前，一切都不算数。",
+      "en": "Stop, both of you. Will arguing produce the list? Nothing counts before it's officially published.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "……行吧，总之我先把手机充上电，名单一出我第一时间刷。",
+      "en": "...Fine. Anyway, I'm charging my phone — I'll refresh the second the list drops.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "那我先睡了，名单出来叫我。",
+      "en": "I'm going to sleep then. Wake me when the list's out.",
+      "tone": "teasing",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "laowang",
+      "text": "出来了出来了！公示名单！我手都在抖——大刘在上面！你队友也在！",
+      "en": "It's out! The published list! My hands are shaking — Dalio's on it! Your teammate too!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "真的假的？我看看——诶？等会儿，主席的名字怎么没了？",
+      "en": "For real? Let me see — huh? Wait, where's the president's name?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tingting",
+      "text": "下面有备注：主席主动申请把自己的名额让出来了。",
+      "en": "There's a note at the bottom: the president voluntarily gave up his spot.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，耍我呢吧？前面传得那么悬乎，现在突然主动让贤？",
+      "en": "Whoa, are they messing with us? All that drama earlier, and now suddenly a noble surrender?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xuan-hu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我还劝队友别想得美，说这次彻底没戏……结果人家真上了。",
+      "en": "I even told my teammate not to get his hopes up, that it was hopeless this time... and he actually made it.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，能让出名额，要么是真大方，要么是舆论压得他不得不让，演给大家看的。",
+      "en": "The way I see it, giving up the spot means either he's genuinely generous, or public pressure left him no choice and it's a show.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "管他图什么，反正这回大刘总算没白受委屈。",
+      "en": "Whatever his reasons, at least this time Daliu didn't suffer for nothing.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ting-dao-feng-sheng",
+      "term": "听到风声",
+      "pinyin": "tīng dào fēng shēng",
+      "meaningEn": "to get wind of something; to hear rumors about something",
+      "register": "spoken",
+      "example": "我听到风声说公司年底要裁员，你有所耳闻吗？",
+      "exampleEn": "I got wind that the company might do layoffs at year-end — have you heard anything?",
+      "meaningZh": "听到消息、风传，通常是不太确定的小道消息",
+      "usageNote": "Used when you heard something indirectly and it's not official yet. Neutral, very common in daily talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:you-bi-zi-you-yan",
+      "term": "有鼻子有眼",
+      "pinyin": "yǒu bízi yǒu yǎn",
+      "meaningEn": "described in vivid, convincing detail (though it may still be rumor)",
+      "register": "spoken",
+      "example": "他把那晚的事说得有鼻子有眼，我差点就信了。",
+      "exampleEn": "He described what happened that night in such convincing detail that I almost believed him.",
+      "meaningZh": "形容讲述得详细具体，好像真的一样",
+      "usageNote": "Often describes rumors or stories told so concretely they sound believable. Slightly skeptical undertone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-feng-zhuo-ying",
+      "term": "捕风捉影",
+      "pinyin": "bǔ fēng zhuō yǐng",
+      "meaningEn": "to chase the wind and clutch at shadows; to make accusations on flimsy grounds",
+      "register": "neutral",
+      "example": "网上那些传闻全是捕风捉影，当事人已经出来澄清了。",
+      "exampleEn": "Those online rumors were all groundless — the person involved has already come out to clarify.",
+      "meaningZh": "说话或做事没有根据，凭空猜测",
+      "usageNote": "Criticizes talk or claims that have no real evidence. Common in arguments and news commentary.",
+      "level": 6
+    },
+    {
+      "id": "expr:xuan-hu",
+      "term": "悬乎",
+      "pinyin": "xuán hu",
+      "meaningEn": "dicey; risky; uncertain; close call",
+      "register": "spoken",
+      "example": "他开车差点撞上护栏，真悬乎。",
+      "exampleEn": "He nearly hit the guardrail while driving — that was really close.",
+      "meaningZh": "危险、不保险、说不准",
+      "usageNote": "Colloquial northern-flavored word for something risky or too close to call. Casual, fine among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:mei-pur",
+      "term": "没谱儿",
+      "pinyin": "méi pǔr",
+      "meaningEn": "to have no idea; unreliable; no certainty",
+      "register": "spoken",
+      "example": "面试结果还没消息，我心里一点谱儿都没有。",
+      "exampleEn": "No news from the interview yet — I have absolutely no idea how it'll go.",
+      "meaningZh": "心里没有把握，或指人不靠谱",
+      "usageNote": "Very colloquial. Can describe your own uncertainty or someone unreliable ('这人没谱儿').",
+      "level": 6
+    },
+    {
+      "id": "expr:sui-da-liu",
+      "term": "随大溜",
+      "pinyin": "suí dà liū",
+      "meaningEn": "to follow the crowd; to go with the flow without thinking",
+      "register": "spoken",
+      "example": "别人考什么证你就考什么证，别光随大溜。",
+      "exampleEn": "Don't just take every certification everyone else takes — follow the crowd less.",
+      "meaningZh": "跟着大多数人走，自己没有主见",
+      "usageNote": "Mildly critical — implies someone lacks their own opinion. Very common in daily speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-de-mei",
+      "term": "想得美",
+      "pinyin": "xiǎng de měi",
+      "meaningEn": "dream on; in your dreams; you wish",
+      "register": "spoken",
+      "example": "还想让我帮你写报告？想得美。",
+      "exampleEn": "You expect me to write your report for you? Dream on.",
+      "meaningZh": "想法太天真、太乐观，不可能实现",
+      "usageNote": "Playful or teasing put-down. Can also be self-deprecating, as used here. Not rude among friends.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:duo-guan-xian-shi",
+    "expr:wo-huo",
+    "expr:fan-lian"
+  ],
+  "mission": {
+    "question": "主席把自己的名额让出来，你觉得他是真心觉得大刘他们更值得，还是被舆论逼得没办法、做样子给大家看？",
+    "questionEn": "Do you think the president gave up his spot because he genuinely believes Dalio and the teammate deserve it more, or was he forced by public opinion and just putting on a show?",
+    "mustUse": [
+      "expr:ting-dao-feng-sheng",
+      "expr:sui-da-liu"
+    ],
+    "starter": "我觉得吧，主席让名额这事……",
+    "partnerRole": "laowang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:02:17.407Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9238329238329238,
+    "challengeShare": 0.13447432762836187,
+    "coverageByLevel": {
+      "1": 0.5675675675675675,
+      "2": 0.7076167076167076,
+      "3": 0.8181818181818182,
+      "4": 0.8796068796068796,
+      "5": 0.8992628992628993,
+      "6": 0.9238329238329238,
+      "7": 0.972972972972973
+    },
+    "aboveLevel": [
+      "摊",
+      "忙活",
+      "接手",
+      "懒得",
+      "看得出",
+      "次要",
+      "栽",
+      "起哄",
+      "谱",
+      "撒",
+      "提心吊胆",
+      "公示",
+      "不算",
+      "充",
+      "抖",
+      "注",
+      "耍",
+      "舆论",
+      "委屈"
+    ],
+    "gradedAt": "2026-12-13T02:30:14.812Z"
+  }
+}

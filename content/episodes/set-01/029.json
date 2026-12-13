@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-029",
+  "seriesId": "set-01",
+  "episode": 29,
+  "level": 6,
+  "title": "梯子上摔下来",
+  "teaser": "新灯光师夜戏从梯子上摔下来，老赵连夜从老家赶回，进门第一句话就把人问住了。",
+  "teaserEn": "The new lighting guy falls off a ladder during a night shoot, and Lao Zhao rushes back overnight—his first words stun everyone.",
+  "previously": "陆铭的条件是让替身小姑娘当动作指导，武行老师傅都不服气。结果第一场打戏，小姑娘亲自上阵，一条过。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七你先别补妆了，出事了，夜里那场戏，新来的灯光师从梯子上直接摔下来了。",
+      "en": "Xiaoqi, forget the touch-up for now—something happened. During the night shoot, the new lighting guy fell right off the ladder.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，人怎么样？",
+      "en": "No way—is he okay?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "送医院了，好在没伤到头。你说离谱不离谱，那么高的梯子，底下连个扶的人都没有。",
+      "en": "They took him to the hospital. Luckily his head's fine. Isn't it absurd? That tall a ladder and nobody was steadying it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等等等，我本子上记着呢。第一，那梯子是旧的；第二，当晚赶进度，压根没人检查安全。",
+      "en": "Wait wait, I've got it in my notebook. One, the ladder was old. Two, they were rushing the schedule that night—nobody checked safety at all.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "对，就没把安全当回事，都觉得摔不着自己。",
+      "en": "Right, nobody took safety seriously—everyone figured it wouldn't be them.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那后来呢？梯子到底哪来的？",
+      "en": "Then what? Where did the ladder even come from?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说个八卦，你猜怎么着——老赵走之前就提过那梯子不稳。",
+      "en": "Let me give you some gossip—guess what: before Lao Zhao left, he'd already pointed out that ladder was shaky.",
+      "tone": "hook",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，他都提了，怎么还用那梯子啊？",
+      "en": "No way—he flagged it, so why was that ladder still in use?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "结果有人嫌他多管闲事，话说得可难听了。老赵一气之下，杀青第二天就回了老家。",
+      "en": "Then someone said he was meddling, really nasty stuff. Lao Zhao got angry and went back to his hometown the day after wrap.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我就纳闷了，安全的事怎么就成了多管闲事？",
+      "en": "I just can't wrap my head around it—how is a safety issue 'minding other people's business'?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-guan-xian-shi",
+        "expr:wo-jiu-na-men-le"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "人家当时原话是——我们组的事，用不着你管。",
+      "en": "The exact words were: 'This is our crew's business, you don't need to butt in.'",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yong-bu-zhao-ni-guan"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "这话简直离谱。他那徒弟还在组里呢，出了事谁罩着？",
+      "en": "That's just ridiculous. His apprentice was still in the crew—who'd look out for him?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵那人你还不了解？要说他记仇？他才不记那个仇，他是真不放心徒弟。",
+      "en": "You don't really know Lao Zhao, do you? Grudge-holding? He's not holding any grudge—he's genuinely worried about his apprentice.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ji-chou"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，电话，是老赵。赵老师！",
+      "en": "Wait, phone call—it's Lao Zhao. Master Zhao!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）我坐高铁呢，连夜赶回去。我在老家坐了几个小时车，一听说这事就买了票。",
+      "en": "(on the phone) I'm on the high-speed train, heading back overnight. I'd only been home a few hours when I heard, and I grabbed a ticket right away.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:lian-ye"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "您不用这么急吧？",
+      "en": "You really didn't have to rush like this.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）徒弟躺在医院，我在家里坐得住吗？",
+      "en": "(on the phone) My apprentice is lying in hospital. How could I sit still at home?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "听见没，这才叫师傅。那边胖哥呢？",
+      "en": "Hear that? That's what a real master is. What about Pangge over there?",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "在片场发火呢，怪年轻人毛手毛脚。",
+      "en": "He's blowing up on set, blaming the young guys for being clumsy.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "这下好了，出了事才知道着急，早干嘛去了？",
+      "en": "Well, now look—only panicking after something's happened. Where was that urgency before?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-xia-hao-le"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "可他自己也不懂灯光啊。",
+      "en": "But he doesn't know lighting himself.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "所以说隔行如隔山，灯光的事，外行就别瞎指挥。",
+      "en": "Exactly—different trades are like different worlds. Outsiders shouldn't meddle in lighting.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ge-hang-ru-ge-shan"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "陆铭那边听说了吗？",
+      "en": "Has Lu Ming heard?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "听说了，他让助理送了果篮去医院，还说明天一早亲自去看。",
+      "en": "He has. He had his assistant send a fruit basket to the hospital and said he'd visit himself first thing tomorrow.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "算他有良心。可这事要是传到平台那儿，又是一堆麻烦。",
+      "en": "Good of him. But if this reaches the platform, it's another pile of trouble.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）到站了，我先进灯光组，你们该干嘛干嘛。",
+      "en": "(on the phone) I'm at the station. I'll go to the lighting team first—you all carry on.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "半夜三点，老赵直接杀到灯架前，看了一眼，脸就沉下来了。",
+      "en": "Three a.m., Lao Zhao walks straight up to the light rig, takes one look, and his face goes dark.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laozhao",
+      "text": "这灯，谁装的？",
+      "en": "Who rigged this light?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "全场没一个人敢接话。我服了，这半夜的，到底藏着什么事啊？",
+      "en": "Not a single person dared to answer. Unbelievable—what on earth is going on here in the middle of the night?",
+      "tone": "invite",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:fu-le"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:lian-ye",
+      "term": "连夜",
+      "pinyin": "lián yè",
+      "meaningEn": "through the night; that very night",
+      "register": "spoken",
+      "example": "听说台风要来，他们连夜把窗户都加固了。",
+      "exampleEn": "Hearing the typhoon was coming, they reinforced the windows overnight.",
+      "meaningZh": "当夜连夜进行，中途不停",
+      "usageNote": "表示事情紧急，当夜不停歇地做某事，中性偏口语，常用在赶路、赶工的场合。",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-xia-hao-le",
+      "term": "这下好了",
+      "pinyin": "zhè xià hǎo le",
+      "meaningEn": "well, now look what happened (sarcastic)",
+      "register": "spoken",
+      "example": "你非要熬夜打游戏，这下好了，早上又起不来。",
+      "exampleEn": "You insisted on staying up gaming—well, now look, you can't get up in the morning again.",
+      "meaningZh": "表示事情变糟了，带点埋怨的口气",
+      "usageNote": "出了坏结果时用，带讽刺或无奈，不算骂人，但语气有指责意味。",
+      "level": 5
+    },
+    {
+      "id": "expr:duo-guan-xian-shi",
+      "term": "多管闲事",
+      "pinyin": "duō guǎn xián shì",
+      "meaningEn": "to meddle in other people's business",
+      "register": "spoken",
+      "example": "我们两口子吵架，你别多管闲事。",
+      "exampleEn": "We're a couple having an argument—stop meddling.",
+      "meaningZh": "管了不该自己管的事",
+      "usageNote": "指责别人插手与自己无关的事，语气偏批评，当面说不太礼貌。",
+      "level": 5
+    },
+    {
+      "id": "expr:yong-bu-zhao-ni-guan",
+      "term": "用不着你管",
+      "pinyin": "yòng bu zháo nǐ guǎn",
+      "meaningEn": "you don't need to concern yourself with this",
+      "register": "spoken",
+      "example": "我跳槽是我自己的事，用不着你管。",
+      "exampleEn": "Changing jobs is my own business—you don't need to concern yourself.",
+      "meaningZh": "叫别人别插手，语气比较冲",
+      "usageNote": "直接回绝别人关心或插手，带不耐烦甚至敌意，慎用。",
+      "level": 5
+    },
+    {
+      "id": "expr:ji-chou",
+      "term": "记仇",
+      "pinyin": "jì chóu",
+      "meaningEn": "to hold a grudge",
+      "register": "spoken",
+      "example": "他可记仇了，三年前你抢他车位他还记得。",
+      "exampleEn": "He really holds grudges—he still remembers you took his parking spot three years ago.",
+      "meaningZh": "把别人对自己的不好记在心里",
+      "usageNote": "说别人记仇带一点调侃；说'我不记仇'是澄清。语气轻。",
+      "level": 5
+    },
+    {
+      "id": "expr:dang-hui-shi",
+      "term": "当回事",
+      "pinyin": "dàng huí shì",
+      "meaningEn": "to take something seriously",
+      "register": "spoken",
+      "example": "体检报告他一直没当回事，结果查出了问题。",
+      "exampleEn": "He never took his checkup report seriously, and it turned out something was wrong.",
+      "meaningZh": "认真对待，不忽视",
+      "usageNote": "常用否定式'没当回事''不当回事'，批评别人敷衍。",
+      "level": 5
+    },
+    {
+      "id": "expr:li-pu",
+      "term": "离谱",
+      "pinyin": "lí pǔ",
+      "meaningEn": "ridiculous; outrageous",
+      "register": "slang",
+      "example": "一份外卖等了两个小时，也太离谱了。",
+      "exampleEn": "Waiting two hours for one takeout order is just ridiculous.",
+      "meaningZh": "不合常理，太夸张了",
+      "usageNote": "年轻人常用，表示震惊或不满，语气可轻可重，日常吐槽很自然。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:wo-jiu-na-men-le",
+    "expr:fu-le",
+    "expr:ge-hang-ru-ge-shan"
+  ],
+  "mission": {
+    "question": "老赵之前提醒过梯子不稳却被嫌多管闲事，你觉得这种\"多管闲事\"在剧组里该不该管？出了事到底该怪谁？",
+    "questionEn": "Lao Zhao warned everyone the ladder was unsafe but was told he was minding other people's business. Should people keep \"butting in\" like that, and who's really to blame for the accident?",
+    "mustUse": [
+      "expr:duo-guan-xian-shi",
+      "expr:zhe-xia-hao-le"
+    ],
+    "starter": "要我说，这种事根本不算多管闲事，因为……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:27:33.514Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9420654911838791,
+    "challengeShare": 0.09798994974874371,
+    "coverageByLevel": {
+      "1": 0.6347607052896725,
+      "2": 0.7758186397984886,
+      "3": 0.8337531486146096,
+      "4": 0.8765743073047859,
+      "5": 0.9143576826196473,
+      "6": 0.9420654911838791,
+      "7": 0.9874055415617129
+    },
+    "aboveLevel": [
+      "梯子",
+      "好在",
+      "当晚",
+      "进度",
+      "八卦",
+      "罩",
+      "仇",
+      "发火",
+      "外行",
+      "瞎",
+      "一早",
+      "良心",
+      "一眼"
+    ],
+    "gradedAt": "2026-12-13T03:38:38.495Z"
+  }
+}

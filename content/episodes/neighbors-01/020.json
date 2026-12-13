@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-020",
+  "seriesId": "neighbors-01",
+  "episode": 20,
+  "level": 6,
+  "title": "驿站要被赶走？",
+  "teaser": "物业一纸通知要老陈搬出小区，全楼炸了锅，赵经理最后甩出一句让人血压飙升的话。",
+  "teaserEn": "The property office tells Lao Chen to move his parcel station out of the compound — and the whole building erupts.",
+  "previously": "铁盒子里的旧信收信人竟然是一楼的王奶奶，信和戒指到底送不送、怎么送，大家还没吵出结果。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔！您还搁这儿扫码呢？门上贴的通知您没看见？",
+      "en": "Uncle Chen! You're still scanning packages? Didn't you see the notice on the door?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……看见了。这不，手上还剩五个件儿，先扫完。",
+      "en": "Hmm... saw it. Just five packages left, let me finish scanning first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "月底前搬出小区？您不着急啊？我刚才腿都软了。",
+      "en": "Move out by the end of the month? You're not worried? My legs went weak when I saw it.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "这就跟快递一样，急件的标签贴得最响，往往最先出问题的是慢件。",
+      "en": "It's just like parcels — the ones with the loudest 'urgent' stickers aren't usually the ones that go wrong first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "到底为什么啊？总得有个理由吧？",
+      "en": "But why? There has to be a reason, right?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "说是电梯井施工，把门口给占了，大家进出不方便。",
+      "en": "They say the elevator shaft renovation blocks the entrance, so it's inconvenient for people coming and going.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "谁签的字？孙大爷？还是赵经理？",
+      "en": "Who signed off on this? Grandpa Sun? Or Manager Zhao?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "这个嘛……我可什么都没说啊。",
+      "en": "Well now... I didn't say anything, okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "liuayi",
+      "text": "都别扫码了！我在业主群里都看见了！",
+      "en": "Stop scanning for a second! I saw everything in the owners' group chat!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨您慢点说，又有人爆料了？",
+      "en": "Auntie Liu, slow down — someone leaked something again?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "内部文件早就下来了，就等贴出来走走过场！这像话吗？",
+      "en": "The internal document came down ages ago — the notice is just for show! Is this acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-guo-chang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧，走过场都懒得走过场了，直接一张纸……这也太离谱了。",
+      "en": "No way — they couldn't even bother going through the motions, just slapped up one sheet... That's absurd.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-guo-chang",
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈在这儿十年了，谁家没在这儿取过件？说赶就赶，我第一个不答应！",
+      "en": "Lao Chen's been here ten years — whose family hasn't picked up parcels here? Kicking him out like that? Not on my watch!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨您这是替陈叔打抱不平呢，我听着都热血了。",
+      "en": "Auntie, you're standing up for Uncle Chen — even I'm fired up listening to you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-bao-bu-ping"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "真不行，咱们全楼一起去物业讨个说法，我看他们怎么收场！",
+      "en": "If it comes to it, the whole building goes to the management office to demand an explanation. Let's see how they get out of that!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……阿姨，冷静，咱先讲理，行吧？",
+      "en": "...Auntie, deep breaths. Let's try talking first, okay?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟赵经理打了三轮电话，全是官腔，什么'为了大局''流程合规'，跟念稿子似的。",
+      "en": "I called Manager Zhao three times — all bureaucratic empty talk, 'for the greater good,' 'procedure-compliant,' like he was reading off a script.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他那官腔掺着套话，听着跟客服机器人似的。",
+      "en": "His officialese mixed with canned phrases — sounds just like a customer-service bot.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "要不你打他办公室电话试试？我是不打了，一句实话听不着。",
+      "en": "Why don't you call his office line? I'm done — you can't get a single honest word out of him.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。我可不想跟机器人吵架。",
+      "en": "I shouldn't have asked. I'm not fighting a robot.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他今天来驿站那一套，明摆着就是走过场，我是半点不买账！",
+      "en": "That whole routine of his here today was obviously for show — I don't buy it one bit!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mai-zhang",
+        "expr:zou-guo-chang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他刚走的时候，我看您差点跟他撕破脸。",
+      "en": "When he just left, I thought you were about to openly fall out with him.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "都消消气。其实我私下找过赵经理，想讨价还价，多交点租金也行。",
+      "en": "Let's all cool down. Actually, I went to Manager Zhao privately to negotiate — I said I'd pay more rent.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tao-jia-huan-jia"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "然后呢？他怎么说？",
+      "en": "And then? What did he say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "他回了俩字——没门儿。跟物业讲道理，就跟找快递公司索赔似的，电话打到你手软。",
+      "en": "He gave me two words — no way. Reasoning with the property office is like filing a claim with a courier: the phone calls never end.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:mei-menr"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "一句'没门儿'？这像话吗？你心里别憋屈着，有话咱们全楼给你撑腰！",
+      "en": "Just 'no way'? Is that acceptable? Don't swallow it alone — the whole building has your back!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-menr",
+        "expr:bie-qu"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎，这中间的事儿啊，一言难尽。我都习惯了，不碍事。",
+      "en": "Ah, the whole story is too long to tell. I'm used to it — it's fine.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-yan-nan-jin"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "不碍事？结果人家临走撂下一句：想留下也行，交一年场地费，两万。你说这是租驿站还是抢钱？",
+      "en": "It's fine? He dropped one last line on his way out: if you want to stay, pay a year's space fee — twenty thousand. Is that renting or robbery?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……两万？这哪是收场地费，这是明抢啊！",
+      "en": "...Twenty thousand? That's not a site fee, that's daylight robbery!",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这钱，交还是不交，你们说呢？",
+      "en": "Hmm... this money — pay it or not? What do you all think?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-bao-bu-ping",
+      "term": "打抱不平",
+      "pinyin": "dǎ bào bù píng",
+      "meaningEn": "to stand up for someone being treated unfairly",
+      "register": "spoken",
+      "example": "看到服务员被客人骂，他当场站出来打抱不平。",
+      "exampleEn": "When he saw a waiter getting yelled at by a customer, he stood up for them on the spot.",
+      "meaningZh": "替受委屈的人出头、说话",
+      "usageNote": "中性偏褒义，口语常用，表示主动为别人抱不平，语气可以很热血也可以带点调侃",
+      "level": 6
+    },
+    {
+      "id": "expr:tao-jia-huan-jia",
+      "term": "讨价还价",
+      "pinyin": "tǎo jià huán jià",
+      "meaningEn": "to bargain; to haggle",
+      "register": "spoken",
+      "example": "为了婚礼场地，她跟酒店讨价还价了整整两周。",
+      "exampleEn": "She haggled with the hotel over the wedding venue for two whole weeks.",
+      "meaningZh": "就价格或条件反复商量、争取让步",
+      "usageNote": "日常口语，既可以指买东西砍价，也可以指谈条件，中性",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-menr",
+      "term": "没门儿",
+      "pinyin": "méi ménr",
+      "meaningEn": "no way; not a chance",
+      "register": "slang",
+      "example": "想让我周末加班？没门儿。",
+      "exampleEn": "You want me to work overtime this weekend? No chance.",
+      "meaningZh": "绝对不行，没戏",
+      "usageNote": "很口语、干脆的拒绝，语气直接但不粗鲁，朋友之间常用",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-zhang",
+      "term": "买账",
+      "pinyin": "mǎi zhàng",
+      "meaningEn": "to buy it; to accept someone's explanation or excuse",
+      "register": "spoken",
+      "example": "他每次都拿堵车当借口，同事早就不买账了。",
+      "exampleEn": "He always uses traffic as an excuse — his coworkers stopped buying it long ago.",
+      "meaningZh": "接受、认可对方的说法或做法",
+      "usageNote": "多用于否定：'不买账'，表示不接受、不认可，口语常见",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-guo-chang",
+      "term": "走过场",
+      "pinyin": "zǒu guò chǎng",
+      "meaningEn": "to go through the motions; a mere formality",
+      "register": "spoken",
+      "example": "这次安全检查就是走过场，五分钟就结束了。",
+      "exampleEn": "This safety inspection was just going through the motions — it ended in five minutes.",
+      "meaningZh": "做样子，敷衍了事，不求实际效果",
+      "usageNote": "带批评意味，指做事只做表面功夫，日常和职场都常用",
+      "level": 6
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to fall out openly; to tear off the friendly mask",
+      "register": "spoken",
+      "example": "为了遗产分配，兄弟俩最终撕破脸，再也不来往了。",
+      "exampleEn": "Over the inheritance split, the two brothers finally fell out and stopped seeing each other.",
+      "meaningZh": "双方彻底翻脸，不再维持表面和气",
+      "usageNote": "表示关系破裂、公开冲突，语气较重，常用于'差点撕破脸''跟某人撕破脸'",
+      "level": 6
+    },
+    {
+      "id": "expr:li-pu",
+      "term": "离谱",
+      "pinyin": "lí pǔ",
+      "meaningEn": "ridiculous; outrageous; off the charts",
+      "register": "slang",
+      "example": "一杯奶茶卖八十块？也太离谱了吧。",
+      "exampleEn": "Eighty yuan for one cup of bubble tea? That's ridiculous.",
+      "meaningZh": "太不正常、太夸张，不合常理",
+      "usageNote": "年轻人高频口语，吐槽用，语气可以轻可以重",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:yi-yan-nan-jin",
+    "expr:bie-qu"
+  ],
+  "mission": {
+    "question": "老陈这驿站到底该怎么办？你觉得该交这两万的场地费忍下来，还是全楼跟物业撕破脸硬刚到底？",
+    "questionEn": "What should Lao Chen do — swallow it and pay the 20,000 yuan 'space fee', or have the whole building openly fight the property office?",
+    "mustUse": [
+      "expr:si-po-lian",
+      "expr:tao-jia-huan-jia"
+    ],
+    "starter": "要我说，这钱根本不能交，咱们应该……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:04:04.247Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.912751677852349,
+    "challengeShare": 0.12080536912751678,
+    "coverageByLevel": {
+      "1": 0.6017897091722595,
+      "2": 0.7494407158836689,
+      "3": 0.796420581655481,
+      "4": 0.8590604026845637,
+      "5": 0.8881431767337807,
+      "6": 0.912751677852349,
+      "7": 0.970917225950783
+    },
+    "aboveLevel": [
+      "搁",
+      "码",
+      "小区",
+      "标签",
+      "施工",
+      "进出",
+      "业",
+      "主",
+      "懒得",
+      "讨",
+      "腔",
+      "大局",
+      "流程",
+      "掺",
+      "要不",
+      "实话",
+      "消",
+      "私下",
+      "索赔",
+      "哎",
+      "碍事",
+      "临"
+    ],
+    "gradedAt": "2026-12-13T02:27:33.303Z"
+  }
+}

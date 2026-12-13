@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-023",
+  "seriesId": "set-01",
+  "episode": 23,
+  "level": 6,
+  "title": "陆铭的新歌",
+  "teaser": "陆铭要写主题曲，可曲子竟是替身小姑娘她爸的遗作，版权这事要炸。",
+  "teaserEn": "Lu Ming wants to write the theme song — but the melody is the stand-in girl's late father's unpublished work. The copyright fight is about to explode.",
+  "previously": "夜戏停电，新灯光师一个人摸黑把电接回来，大飞终于服气。老赵还打电话来问：那孩子，你们没欺负他吧？",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，过来过来，跟你说个爆料，声音小点儿。",
+      "en": "Xiao Qi, come here, come here. I've got a scoop for you — keep your voice down.",
+      "tone": "hook",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "又怎么了？你上次还说胖哥要辞职呢，结果他今天照骂不误。",
+      "en": "Now what? Last time you said Pang Ge was quitting, and he's still yelling at everyone today.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "这次不一样。陆铭今天在我化妆间哼了一首曲子，说要给咱剧写主题曲。",
+      "en": "This time it's different. Lu Ming was humming a melody in my makeup room today, saying he wants to write the theme song for our show.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他自己写？不请专业作曲？",
+      "en": "He's writing it himself? Not hiring a professional composer?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "而且那段旋律我听着耳熟，好像十年前听过的小样。你说巧不巧？",
+      "en": "And the melody sounded familiar — like a demo I heard ten years ago. Isn't that a coincidence?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上记着呢。第一，咱剧二十天拍完一百集，主题曲本来走个形式就行。第二，陆铭的歌早没市场了。",
+      "en": "It's in my notebook. First, we're shooting a hundred episodes in twenty days — the theme song was supposed to be a formality. Second, Lu Ming's songs have no market anymore.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "所以事出反常必有妖！那旋律听着就有故事，不像他平时唱的那种口水歌。",
+      "en": "So something's fishy! That melody has a story in it — nothing like the catchy fluff he usually sings.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "然后呢然后呢？",
+      "en": "And then? And then what?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "dafei",
+      "text": "然后替身小姑娘路过听见，当场眼泪就下来了。她说那是她爸生前写的曲子，一直没发表。",
+      "en": "Then the little stand-in girl walked by, heard it, and burst into tears on the spot. She said it was a melody her late father wrote, never released.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧……所以陆铭手里的小样是她爸的遗作？她心里得多难受啊。",
+      "en": "No way... so the demo Lu Ming has is her father's unfinished work? How awful must she feel?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "不过我跟你说，脸不会骗人。陆铭八成是抹不开面子，不好意思直说想用人家的曲子。",
+      "en": "But listen, faces don't lie. Lu Ming is probably just too embarrassed to admit he wants to use her father's melody.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）剧组嘛，什么事都有。版权这种事钱总说了算，你们俩别在这儿捕风捉影。",
+      "en": "(on the phone) On a film set, anything can happen. Copyright is Boss Qian's call, you two shouldn't chase shadows.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-feng-zhuo-ying"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）少说话，多干活。等人家把话挑明再说。",
+      "en": "(on the phone) Talk less, work more. Wait until people say things out loud.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tiao-ming"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "话不能这么说，人家老爸的心血不能白拿，真闹到撕破脸就难看了。",
+      "en": "You can't put it like that. You can't just take her dad's life's work. If it comes to a fallout, it'll be ugly.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "大飞哥，先别翻旧账。陆铭当年是有过抄歌的传闻，可那都是别人瞎编的，别急着给他定罪。",
+      "en": "Dafei, don't drag up old stuff. There were rumors back then that Lu Ming copied songs, but people made them up. Don't convict him yet.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "行，没谱儿就没谱儿。哎哎哎！他过去了，陆铭亲自去找那小姑娘了！",
+      "en": "Fine, if it's baseless, it's baseless. Hey hey hey! He's going over — Lu Ming is going to see the girl himself!",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-pur"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "难得啊，他今天连保姆车都没坐，自己拖着箱子走进来的。",
+      "en": "Rare — he didn't even take his van today, he walked in dragging his own suitcase.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "离得近，我听见了——他说要物归原主，版权费他来出。",
+      "en": "I was close enough to hear — he said he wants to return it to its rightful owner, and he'll pay the rights fee.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wu-gui-yuan-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "小姑娘什么反应？",
+      "en": "How did the girl react?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "dafei",
+      "text": "冷冷一句：我不要钱。",
+      "en": "She said, coldly: I don't want money.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我猜啊，她该不会一字一句地说：歌可以用，但署名必须写她爸的名字吧？",
+      "en": "I bet — knowing her, she probably said word for word: the song can be used, but the credit must carry her father's name.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shu-ming"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "陆铭愣了一下，倒也说话算话，当场就点头了。",
+      "en": "Lu Ming froze for a second, but he kept his word and nodded on the spot.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-hua-suan-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我记下来：这事儿说到底就是一道特别简单的算术题，谁写的曲子，名字归谁。",
+      "en": "Let me note this down: in the end it's a really simple bit of arithmetic — whoever wrote the melody, the name is theirs.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "钱总肯定不乐意，他连盒饭都要砍价。这下有好戏了。",
+      "en": "Mr. Qian won't like it. He haggles over boxed lunches. This'll be fun.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "走，盯着点。明天钱总一来，这事儿就得挑明了。",
+      "en": "Come on, keep an eye on it. Once Mr. Qian shows up tomorrow, this has to come out in the open.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:tiao-ming"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bao-liao",
+      "term": "爆料",
+      "pinyin": "bào liào",
+      "meaningEn": "to leak juicy news; a scoop",
+      "register": "slang",
+      "example": "他一喝多就爱跟人爆料公司的事。",
+      "exampleEn": "Whenever he gets drunk, he loves leaking company gossip to people.",
+      "meaningZh": "透露内幕消息，常指八卦",
+      "usageNote": "口语，中性偏八卦。朋友间聊新鲜内幕时用，语气轻快。",
+      "level": 5
+    },
+    {
+      "id": "expr:tiao-ming",
+      "term": "挑明",
+      "pinyin": "tiǎo míng",
+      "meaningEn": "to put things plainly; to lay one's cards on the table",
+      "register": "spoken",
+      "example": "两个人别再猜来猜去了，找个时间挑明吧。",
+      "exampleEn": "You two should stop guessing and just lay it all out someday.",
+      "meaningZh": "把没说破的事直接说清楚",
+      "usageNote": "口语，指把心里话或敏感的事说开，常带点紧张气氛。",
+      "level": 6
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to fall out openly; to turn on each other",
+      "register": "spoken",
+      "example": "合伙十年，最后为了钱还是撕破脸了。",
+      "exampleEn": "Partners for ten years, yet in the end they fell out openly over money.",
+      "meaningZh": "关系公开破裂，不再客气",
+      "usageNote": "口语，语气较重，指闹到不再给对方留情面的程度。",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-jiu-zhang",
+      "term": "翻旧账",
+      "pinyin": "fān jiù zhàng",
+      "meaningEn": "to dig up old grievances",
+      "register": "spoken",
+      "example": "吵架就吵架，别老翻旧账行不行？",
+      "exampleEn": "Fine, we're arguing, but can you stop dredging up the past?",
+      "meaningZh": "重新提起过去的矛盾或错误",
+      "usageNote": "口语，多带批评语气，说人吵架时重提往事。",
+      "level": 6
+    },
+    {
+      "id": "expr:wu-gui-yuan-zhu",
+      "term": "物归原主",
+      "pinyin": "wù guī yuán zhǔ",
+      "meaningEn": "to return something to its rightful owner",
+      "register": "neutral",
+      "example": "捡到钱包要物归原主，这是基本道理。",
+      "exampleEn": "If you find a wallet, you return it to its owner — that's basic.",
+      "meaningZh": "东西还给原来的主人",
+      "usageNote": "中性，稍正式，强调东西本来属于谁。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-hua-suan-hua",
+      "term": "说话算话",
+      "pinyin": "shuō huà suàn huà",
+      "meaningEn": "to keep one's word",
+      "register": "spoken",
+      "example": "他答应周四还钱，周四真还了，说话算话。",
+      "exampleEn": "He promised to pay back on Thursday, and he actually did — a man of his word.",
+      "meaningZh": "说过的话一定做到，守信用",
+      "usageNote": "口语，夸人或要求人守信用，语气肯定。",
+      "level": 5
+    },
+    {
+      "id": "expr:shu-ming",
+      "term": "署名",
+      "pinyin": "shǔ míng",
+      "meaningEn": "to sign one's name; credited authorship",
+      "register": "neutral",
+      "example": "这篇文章最后署名是他妹妹，不是他。",
+      "exampleEn": "The article is credited to his younger sister, not him.",
+      "meaningZh": "在作品上写上作者的名字",
+      "usageNote": "中性偏正式，常用于文章、歌曲、影视的作者名字。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:mo-bu-kai-mian-zi",
+    "expr:mei-pur",
+    "expr:bu-feng-zhuo-ying"
+  ],
+  "mission": {
+    "question": "你觉得替身小姑娘要求署名，是讲原则还是故意闹大？陆铭直接答应会不会更好？",
+    "questionEn": "Do you think the stand-in girl demanding the credit is principled or stirring things up? Should Lu Ming just agree right away?",
+    "mustUse": [
+      "expr:shu-ming",
+      "expr:shuo-hua-suan-hua"
+    ],
+    "starter": "我觉得小姑娘要求署名……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:16:37.115Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9162790697674419,
+    "challengeShare": 0.12093023255813953,
+    "coverageByLevel": {
+      "1": 0.6186046511627907,
+      "2": 0.7465116279069768,
+      "3": 0.8069767441860465,
+      "4": 0.8418604651162791,
+      "5": 0.8790697674418605,
+      "6": 0.9162790697674419,
+      "7": 0.9837209302325581
+    },
+    "aboveLevel": [
+      "化妆",
+      "哼",
+      "曲",
+      "旋律",
+      "反常",
+      "口水",
+      "替身",
+      "生前",
+      "骗人",
+      "剧组",
+      "心血",
+      "传闻",
+      "瞎",
+      "哎",
+      "保姆",
+      "愣",
+      "说到底",
+      "乐意",
+      "砍",
+      "盯"
+    ],
+    "gradedAt": "2026-12-13T03:37:02.992Z"
+  }
+}

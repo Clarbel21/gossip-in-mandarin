@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-018",
+  "seriesId": "neighbors-01",
+  "episode": 18,
+  "level": 6,
+  "title": "没送出去的戒指",
+  "teaser": "铁盒子里的戒指和信，牵出孙大爷四十年前一段没说出口的心事。",
+  "teaserEn": "A ring and a letter in the buried box point to a confession Grandpa Sun never made forty years ago.",
+  "previously": "铁盒子里是一摞旧信和一枚戒指。人散了以后，孙大爷压低嗓子告诉老陈：这个盒子，是他四十年前亲手埋的。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，说话算话啊，盒子都打开一半了，您答应的那半个瓜呢？",
+      "en": "Chen, a promise is a promise—the box is already half open. Where's the half of the gossip you owed me?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……先等等，我先扫几个件儿，你稍安勿躁。",
+      "en": "Hmm…… hold on, let me scan a few packages first. Patience.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "又是这套。您嘴严是出了名的，可昨天您那个表情，比业主群还藏不住话。",
+      "en": "Here we go again. You're famous for keeping your mouth shut, but that look on your face yesterday was louder than the owners' group chat.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊。不过……你要真想知道，就凑近点儿。",
+      "en": "I didn't say a thing. But…… if you really want to know, come a little closer.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "凑了，您说吧，我耳朵都竖起来了。",
+      "en": "Closer. Go on, my ears are perked up already.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "那戒指，是孙大爷年轻时买的。他约姑娘在胡同儿口的茶馆见面，本想求婚。",
+      "en": "That ring was bought by Grandpa Sun when he was young. He arranged to meet the girl at the teahouse by the alley—he meant to propose.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "结果那天厂里临时叫他加班，愣是把人放了一下午鸽子。",
+      "en": "But that day the factory suddenly called him in to work overtime, and he stood the girl up for a whole afternoon.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？那后来呢？",
+      "en": "Seriously? What happened after that?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "后来姑娘第二天就调走了。他赶到车站，人家坐的那趟火车刚开走，没追上。",
+      "en": "The next day the girl was transferred away. By the time he got to the station, her train had just left. He never caught up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "这份苦，他一个人咽了四十年，戒指也一直没送出去。",
+      "en": "He swallowed that bitterness alone for forty years, and the ring never got delivered.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……这下是真错过一辈子了。我就不该问，听完心里怪沉的。",
+      "en": "……So he really did miss his whole chance. I shouldn't have asked—now my heart feels heavy.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cuo-guo"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "等会儿！谁的四十年？谁的戒指？我跟你讲道理啊，这种事必须问清楚！",
+      "en": "Wait a minute! Whose forty years? Whose ring? Let me be reasonable here—this kind of thing must be cleared up!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨，您这话题换得也太快了吧，上一秒还在说广场舞比赛呢。",
+      "en": "Ms. Liu, you switch topics way too fast—one second ago we were talking about the dance competition.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "这像话吗？都传成这样了，孙大爷还不摊牌？对象到底是谁？",
+      "en": "Is that acceptable? It's spread this far and Grandpa Sun still won't come clean? Who exactly is it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎哎，刘老师您别较真，咱们可不能捕风捉影，不就一个戒指嘛。",
+      "en": "Hey hey, Teacher Liu, don't take it so seriously—we shouldn't go chasing rumors over one ring.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhen",
+        "expr:bu-feng-zhuo-ying"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我猜啊——当年教数学的林老师？还是总穿灰裙子的周老师？",
+      "en": "My guess — Teacher Lin who taught maths back then? Or Teacher Zhou who always wore a grey skirt?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "对了，还有教音乐的李老师，嗓子特别好的那个！",
+      "en": "Oh, and Teacher Li who taught music, the one with the lovely voice!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "越猜越离谱了……这不是带着全楼一起嚼舌根嘛。",
+      "en": "Your guesses are getting more and more ridiculous…… you're basically leading the whole building in gossiping.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，我这不叫嚼舌根，我这叫调查研究，你说是不是？",
+      "en": "Xiao Tang, that's not gossip, that's called research and investigation. Am I right or not?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "唉……楼还是这栋楼，可老邻居走的走、散的散，物是人非啊。",
+      "en": "Ah... the building's the same, but the old neighbours have all gone their ways. Things aren't what they were.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wu-shi-ren-fei"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔你这话说得跟诗似的……哟，那儿怎么站着个人？孙大爷？",
+      "en": "Chen, you sound like a poet…… oh, who's that standing over there? Grandpa Sun?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "小点声。他刚才一脸难为情，冲刘阿姨甩了句'少管闲事'就走了。",
+      "en": "Keep it down. Just now he looked so embarrassed—he snapped at Ms. Liu 'mind your own business' and left.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nan-wei-qing"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不会吧……陈叔，他是不是来取戒指的？",
+      "en": "No way…… Chen, did he come to pick up the ring?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "果不其然，让你说着了。可这盒子里啊，还压着一封没拆的信。",
+      "en": "Just as you guessed. But there's still an unopened letter pressed at the bottom of that box.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:guo-bu-qi-ran"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "我瞅瞅收信人写的谁……一楼，王秀兰收。",
+      "en": "Let me see who it's addressed to…… First floor, for Wang Xiulan.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我倒吸一口凉气——那不是王奶奶吗？！",
+      "en": "I gasp—isn't that Grandma Wang?!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "行吧，这瓜我吃到根儿了。陈叔，这信……孙大爷到底会不会亲手交出去？",
+      "en": "Okay, I've got to the bottom of this one. Uncle Chen, this letter... will Grandpa Sun hand it over himself?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:cuo-guo",
+      "term": "错过",
+      "pinyin": "cuò guò",
+      "meaningEn": "to miss (an opportunity, a person, a moment)",
+      "register": "spoken",
+      "example": "早知道今天打折，我昨晚就该下单，这波优惠又错过了。",
+      "exampleEn": "If I'd known about today's sale, I would've ordered last night—I missed the deal again.",
+      "meaningZh": "失去了时机或人，没能把握住",
+      "usageNote": "Very common in daily speech, often with a sigh or regret. Neutral, works in any situation from trains to love.",
+      "level": 5
+    },
+    {
+      "id": "expr:nan-wei-qing",
+      "term": "难为情",
+      "pinyin": "nán wéi qíng",
+      "meaningEn": "embarrassed; shy; feeling awkward",
+      "register": "spoken",
+      "example": "借钱这种事他开不了口，一脸难为情地在门口站了半天。",
+      "exampleEn": "He couldn't bring himself to ask for a loan; he stood at the door looking awkward for ages.",
+      "meaningZh": "不好意思，觉得尴尬",
+      "usageNote": "Softer than '尴尬'—describes mild embarrassment, often about feelings or asking favors. Never rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:wu-shi-ren-fei",
+      "term": "物是人非",
+      "pinyin": "wù shì rén fēi",
+      "meaningEn": "the place remains the same but the people are gone; things stay, people change",
+      "register": "spoken",
+      "example": "毕业十年回学校，操场还在，老师大多退休了，真是物是人非。",
+      "exampleEn": "Ten years after graduation I went back to school—the field was still there, but most teachers had retired. Same place, different people.",
+      "meaningZh": "东西还在原来的地方，人却变了、散了，感叹时光流逝",
+      "usageNote": "A nostalgic, wistful set phrase used when revisiting old places. Has a gentle, melancholy tone, not negative.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-yan",
+      "term": "嘴严",
+      "pinyin": "zuǐ yán",
+      "meaningEn": "tight-lipped; good at keeping secrets",
+      "register": "spoken",
+      "example": "你放心跟她说，她这人嘴严，转头不会告诉任何人。",
+      "exampleEn": "You can tell her—she's tight-lipped and won't repeat it to anyone.",
+      "meaningZh": "口风紧，不随便把秘密说出去",
+      "usageNote": "Everyday word used to praise or (ironically) describe someone's discretion. Neutral and friendly.",
+      "level": 5
+    },
+    {
+      "id": "expr:guo-bu-qi-ran",
+      "term": "果不其然",
+      "pinyin": "guǒ bù qí rán",
+      "meaningEn": "just as expected; sure enough",
+      "register": "spoken",
+      "example": "我说他准会迟到，果不其然，电影都开场十分钟了人才到。",
+      "exampleEn": "I said he'd definitely be late—and sure enough, he showed up ten minutes after the movie started.",
+      "meaningZh": "事情的发展和预料的一样",
+      "usageNote": "Slightly literary but very common in speech, used when a prediction turns out right. Often starts or ends the sentence.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-she-gen",
+      "term": "嚼舌根",
+      "pinyin": "jiáo shé gēn",
+      "meaningEn": "to gossip behind people's backs; to chew over other people's business",
+      "register": "spoken",
+      "example": "楼下那几位一凑到一起就嚼舌根，谁家的事都传得飞快。",
+      "exampleEn": "Those ladies downstairs start gossiping the moment they get together—everything spreads like wildfire.",
+      "meaningZh": "背后议论、传播别人的私事",
+      "usageNote": "Disapproving but everyday word for gossiping, often used to accuse others (sometimes while doing it yourself). Mildly negative.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:jiao-zhen",
+    "expr:bu-feng-zhuo-ying"
+  ],
+  "mission": {
+    "question": "孙大爷把这封信在盒子底下压了四十年，你觉得他现在到底该不该把信亲手交给王奶奶？还是就让往事留在土里？",
+    "questionEn": "Grandpa Sun kept this letter buried for forty years — do you think he should finally hand it to Grandma Wang in person, or just let the past stay buried?",
+    "mustUse": [
+      "expr:cuo-guo",
+      "expr:wu-shi-ren-fei"
+    ],
+    "starter": "我觉得他应该……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:01:59.579Z",
+  "focus": {
+    "words": [
+      "胡同儿"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8960176991150443,
+    "challengeShare": 0.1261061946902655,
+    "coverageByLevel": {
+      "1": 0.6039823008849557,
+      "2": 0.7389380530973452,
+      "3": 0.7942477876106194,
+      "4": 0.8429203539823009,
+      "5": 0.8871681415929203,
+      "6": 0.8960176991150443,
+      "7": 0.9557522123893806
+    },
+    "aboveLevel": [
+      "勿",
+      "业",
+      "主",
+      "凑",
+      "竖",
+      "戒指",
+      "求婚",
+      "愣",
+      "鸽子",
+      "咽",
+      "摊",
+      "哎",
+      "灰",
+      "嗓子",
+      "谱",
+      "唉",
+      "栋",
+      "甩",
+      "瞅",
+      "亲手"
+    ],
+    "gradedAt": "2026-12-13T02:27:15.031Z"
+  }
+}

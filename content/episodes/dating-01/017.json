@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-017",
+  "seriesId": "dating-01",
+  "episode": 17,
+  "level": 6,
+  "title": "配方是家传的",
+  "teaser": "老板想要回他爸留下的老配方，苏苏夹在中间——直到小雅翻出当年的合同。",
+  "teaserEn": "The new owner wants the old recipe; the old boss says it's locked in his safe—until Xiaoya digs out the original transfer contract.",
+  "previously": "老板回深圳，第一次以男朋友身份来火锅店吃饭。可他朋友透露：他这次回来，想把老配方要回去。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说个大事，我刚才听到风声了——老板真打算要回配方，说那是他爸留下的。",
+      "en": "Big news, I just heard — the boss really wants the recipe back. He says his dad left it to him.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "等会儿，消息来源是哪儿？健身房更衣室？那能信几分？",
+      "en": "Hold on, where'd you hear this? The gym locker room? How much of that can you trust?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的！他朋友亲口说的。说配方是他爸的心血，他想留个念想。",
+      "en": "Really! His friend told me himself. He says the recipe was his dad's life's work and he wants something to remember him by.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。配方是他爸传下来的没错，可咱们盘店的时候是连配方一起盘的，用了这么久，他都没吭过声。",
+      "en": "Stop. Sure, his dad passed it down, but we took over the shop recipe and all, and we've used it all this time without a word from him.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "对，那锅底我看着熬的，当年的账我也整理过，清清楚楚。",
+      "en": "Right, I watched that broth being made, and I sorted out the accounts back then — all clear.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "可他一回来就翻菜单，你们觉得他图什么？",
+      "en": "But the moment he's back he's flipping through the menu. What do you think he's after?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "图个念想啊！我跟你们说，这是人家的家传秘方，换我我也想要回来。",
+      "en": "Something to remember his dad by! I'm telling you, it's a family secret recipe. In his shoes I'd want it back too.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你们帮我分析分析……他刚给我发消息了，说配方的事想跟咱们好好谈，不想伤感情。",
+      "en": "Help me think this through... he just texted me. He wants to talk properly about the recipe, doesn't want to hurt feelings.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "还说愿意出钱买回去。我夹在中间，一边是男朋友一边是朋友，太左右为难了。",
+      "en": "And he says he'll pay to buy it back. I'm stuck in the middle, boyfriend on one side, friends on the other. It's so hard.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuo-you-wei-nan"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "这还用想？谈感情怎么能谈钱！配方是他爸的心血，还给他得了。",
+      "en": "Is there anything to think about? You can't put money on feelings! It's his dad's life's work, just give it back.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "泼个冷水。店现在是咱们三个的，合同怎么写的才是关键，这事只能公事公办。",
+      "en": "Let me pour cold water on that. The shop belongs to the three of us now. What the contract says is what matters — this has to be done by the book.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gong-shi-gong-ban"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样！人家想他爸想成那样，你跟我讲合同？",
+      "en": "How can you be like this! He misses his dad so much and you talk contracts?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "他难受我理解，但如果他拖着不谈，光踢皮球，把事全推给苏苏，那才叫坑人。",
+      "en": "I get that he's upset, but if he stalls and just plays ping-pong with the problem, dumping it all on Susu—that's what would really hurt her.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ti-pi-qiu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "他不会的，他不是那种关键时刻掉链子的人！",
+      "en": "He won't. He's not the kind of guy who drops the ball when it matters!",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:diao-lian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？恋爱脑先生，空口无凭。",
+      "en": "Where's your evidence, Mr. Lovestruck? Words alone prove nothing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "哎呀犯不着，配方的事八字没一撇呢，你们俩先吵起来了。说着说着我都笑了。",
+      "en": "Oh come on, it's not worth it—the recipe thing isn't even close to settled and you two are already fighting. I'm laughing just listening.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-bu-zhao"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "他又没正式开口，可能就是随口一提。再说了，他也不会硬逼咱们开绿灯，把配方交出去。",
+      "en": "He hasn't formally asked, maybe it was just a passing thought. And he wouldn't force us to give the green light and hand over the recipe.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kai-lv-deng"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "话说回来，这些消息到底谁传出来的，我现在都纳闷。",
+      "en": "Then again, who's spreading all these rumors? Even I'm puzzled now.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "传话的人先放一边。先走一步看一步，别自己吓自己。",
+      "en": "Set the rumor-spreader aside for now. Let's take it one step at a time and not scare ourselves.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那你倒是说说，万一他真逼上门来怎么办？",
+      "en": "Then tell us—what if he really comes knocking to force it?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "所以我把当年的转让合同带来了。别催我，我一页页看。",
+      "en": "That's why I brought the original transfer contract. Stop rushing me, I'm going through it page by page.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "不会吧……配方那页，他真的没签字？",
+      "en": "No way... On the recipe page, he really didn't sign?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "我看看我看看……天哪，真没有！那这配方……",
+      "en": "Let me see, let me see... Oh my god, it's true! So this recipe...",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句：白纸黑字摆在这儿，这配方，法律上到底是谁的？",
+      "en": "Just one question: with the contract in black and white right here—who does this recipe legally belong to?",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zuo-you-wei-nan",
+      "term": "左右为难",
+      "pinyin": "zuǒ yòu wéi nán",
+      "meaningEn": "caught in a dilemma; torn between two options",
+      "register": "spoken",
+      "example": "婆婆和我妈同时约我周末吃饭，我真是左右为难。",
+      "exampleEn": "My mother-in-law and my mom both invited me to dinner the same weekend—I'm truly torn.",
+      "meaningZh": "夹在两边，怎么选都难",
+      "usageNote": "Used when someone is squeezed between two choices, both with costs. Neutral, very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:gong-shi-gong-ban",
+      "term": "公事公办",
+      "pinyin": "gōng shì gōng bàn",
+      "meaningEn": "to handle business strictly by the rules, without personal feelings",
+      "register": "spoken",
+      "example": "别怪我不留情面，投标的事咱们公事公办。",
+      "exampleEn": "Don't blame me for being blunt—we'll run the bidding strictly by procedure.",
+      "meaningZh": "公家的事按规矩办，不讲私情",
+      "usageNote": "Neutral, slightly stern. Often used when someone wants to keep feelings out of a matter.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-bu-zhao",
+      "term": "犯不着",
+      "pinyin": "fàn bù zháo",
+      "meaningEn": "not worth it; no need to (go to that trouble)",
+      "register": "spoken",
+      "example": "为了五十块钱跟他吵半天，犯不着。",
+      "exampleEn": "It's not worth arguing with him for half an hour over fifty yuan.",
+      "meaningZh": "不值得，没必要",
+      "usageNote": "Casual and common for talking someone out of overreacting. Light tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:ti-pi-qiu",
+      "term": "踢皮球",
+      "pinyin": "tī píqiú",
+      "meaningEn": "to pass the buck; to kick a problem back and forth",
+      "register": "spoken",
+      "example": "我找客服退款，他们把我踢皮球踢了一星期。",
+      "exampleEn": "I asked customer service for a refund and they passed me around for a whole week.",
+      "meaningZh": "互相推卸责任，问题被推来推去",
+      "usageNote": "Vivid, mildly critical. Used about departments, companies, or people dodging responsibility.",
+      "level": 6
+    },
+    {
+      "id": "expr:kai-lv-deng",
+      "term": "开绿灯",
+      "pinyin": "kāi lǜdēng",
+      "meaningEn": "to give the green light; to approve or allow something",
+      "register": "spoken",
+      "example": "经理给我们组的新方案开了绿灯，下周就能动工。",
+      "exampleEn": "The manager gave our team's new plan the green light—we can start next week.",
+      "meaningZh": "放行、批准某件事",
+      "usageNote": "Neutral, common in work contexts. Often used with 给……开绿灯.",
+      "level": 5
+    },
+    {
+      "id": "expr:diao-lian-zi",
+      "term": "掉链子",
+      "pinyin": "diào liànzi",
+      "meaningEn": "to drop the ball; to fail someone at a crucial moment",
+      "register": "slang",
+      "example": "决赛那天他偏偏发烧，真是关键时候掉链子。",
+      "exampleEn": "He happened to catch a fever on finals day—dropping the ball at the worst moment.",
+      "meaningZh": "关键时候出岔子、不顶用",
+      "usageNote": "Casual, mildly blaming. Very common; often used with 关键时刻.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhao-cha",
+    "expr:tiao-ci",
+    "expr:zou-yi-bu-kan-yi-bu"
+  ],
+  "mission": {
+    "question": "如果你是苏苏：一边是男朋友的家传配方，一边是白纸黑字的合同，你会劝老板给配方，还是公事公办按合同来？",
+    "questionEn": "If you were Susu: between her boyfriend's family recipe and a signed contract, would you persuade the boss to hand it over, or handle it strictly by the contract?",
+    "mustUse": [
+      "expr:zuo-you-wei-nan",
+      "expr:gong-shi-gong-ban"
+    ],
+    "starter": "换我肯定觉得左右为难，不过我觉得……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:29:41.108Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9595505617977528,
+    "challengeShare": 0.0738255033557047,
+    "coverageByLevel": {
+      "1": 0.6247191011235955,
+      "2": 0.7213483146067415,
+      "3": 0.8292134831460675,
+      "4": 0.8943820224719101,
+      "5": 0.9438202247191011,
+      "6": 0.9595505617977528,
+      "7": 0.9887640449438202
+    },
+    "aboveLevel": [
+      "更衣室",
+      "心血",
+      "熬",
+      "秘方",
+      "伤感",
+      "情",
+      "坑",
+      "哎呀",
+      "撇",
+      "开口",
+      "闷",
+      "催"
+    ],
+    "gradedAt": "2026-12-13T02:42:53.019Z"
+  }
+}

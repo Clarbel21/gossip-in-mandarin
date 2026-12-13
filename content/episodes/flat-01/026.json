@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-026",
+  "seriesId": "flat-01",
+  "episode": 26,
+  "level": 6,
+  "title": "看房的到底是谁",
+  "teaser": "刘阿姨妹妹来看房，自称公益基金会秘书长，结果一句话说漏，背后的神秘人物当场穿帮。",
+  "teaserEn": "Auntie Liu's younger sister comes to view the apartment claiming to be a charity secretary-general — but one slip of the tongue exposes who's really behind it.",
+  "previously": "上集小周的猫被张叔抓个正着，阿豪的紧急联系人竟是林姐；刘阿姨发语音说房租不涨，但有个条件。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都几点了，人怎么还不来？我跟你说，我紧张得跟等高考查分似的。",
+      "en": "What time is it, why isn't she here yet? I'm telling you, I'm as nervous as waiting for exam results.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……你紧张什么啊，就是看看房。对了，猫粮我先收房间了啊，一会儿别出岔子。",
+      "en": "Uh... what are you nervous about, it's just a viewing. Oh, I've stashed the cat food in my room, so no mishaps later.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这不是看房的事儿！你想想，房租说不涨就不涨，突然带人来看房，这里头能没事？",
+      "en": "It's not just about viewing! Rent suddenly 'not rising' but she brings people to look around — something's up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "来啦来啦，人家刚进门……哎，你们好，快请坐。",
+      "en": "She's here, she just walked in... Hi, please come in and sit.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她说她是一个什么公益基金会的秘书长。",
+      "en": "She says she's the secretary-general of some charity foundation.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "秘书长？还说她们基金会捐了好几所学校……你们懂的，听着就特别有实力嘛。",
+      "en": "Secretary-general? She also said her foundation has funded several schools... you know, sounds really impressive.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "嘴上是这么说，眼睛可没闲着，一进门就举着手机拍客厅，阳光一照进来，她连声夸采光好。",
+      "en": "That's what she said, but her eyes were busy — phone out filming the living room the moment she entered, and as soon as the sunlight came in she kept praising the lighting.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "可能是我想多了，看房的拍点照片，也正常吧？",
+      "en": "Maybe I'm overthinking, taking photos at a viewing is normal, right?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就随口问了一句她是干嘛的，你猜她说什么？她说刘阿姨讲了，等她把房子买下来，还接着租给我们，租金一分不涨，就当给我们打折了！",
+      "en": "I casually asked what she does, and guess what? She said Auntie Liu told her that once she buys the place, she'll keep renting to us at the same rent, like a discount for us!",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:da-zhe-kou"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等，合着房子还没卖，买家都替我们把租金定好了？",
+      "en": "Wait, so the flat isn't even sold and the buyer has already set our rent?",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？我越想越不对。群里那些事，是谁给她透的风？连阿晴发的温馨提示内容都在里面！",
+      "en": "Do you even need to ask? The more I think, the weirder. Who leaked the group chat stuff to her? Even Aqing's 'friendly reminders' were in there!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎呀，没别的意思哈，我就是觉得群里说话，大家都注意点分寸嘛……",
+      "en": "Oh, no offense meant, I just think we should all watch our words in the group...",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "话都传到房东耳朵里了！阿晴，你是不是跟谁说漏嘴了？",
+      "en": "It's all got back to the landlady! Aqing, did you let something slip to someone?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-yan-li-jianr",
+        "expr:da-zhe-kou"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "你这话什么意思嘛，我发温馨提示，是为大家好……",
+      "en": "What's that supposed to mean? My friendly reminders were for everyone's good...",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都别吵……我刚才看见一个东西。她手机屏保，和林姐朋友圈那张合照，一模一样。",
+      "en": "Stop fighting... I just saw something. Her phone wallpaper is identical to the photo on Lin Jie's feed.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "穿帮了！哪来的什么基金会，合着是林姐的人来看房！",
+      "en": "Busted! There's no charity — it's Lin Jie's people checking out the place!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-bang",
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "不会吧……那这照片怎么会在她手机里，你们懂的，我有点不敢往下想。",
+      "en": "No way... how is that photo on her phone? You know, I'm scared to think further.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "刘阿姨这是想忽悠我们自己主动搬走，违约金一分不用赔，多精啊！",
+      "en": "Auntie Liu is trying to trick us into moving out on our own so she skips the penalty — how clever!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "行，那我就直说了。真要卖房也该明说，别一边让我们背锅，一边还装好人！",
+      "en": "Fine, I'll say it straight. If she wants to sell, say so — don't make us take the blame while playing the good guy!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……算了。我觉得吧，也可能是阿豪在中间牵的线，林姐通过他才知道这房子……",
+      "en": "Or maybe... never mind. I think maybe A-Hao set it up — Lin Jie learned about the place through him...",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "够了！合着最后背锅的是我们三个？我这火都快憋不住了！",
+      "en": "Enough! So in the end the three of us take the blame? I can barely hold my temper!",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:he-zhe",
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "小点声小点声，楼下张叔……",
+      "en": "Keep it down, Uncle Zhang downstairs...",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "这事儿不能惯着。她要真想让我们走，让她当面说清楚！",
+      "en": "We can't let this slide. If she wants us out, she can say it to our faces!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "完了完了……刘阿姨在群里发语音了，六十秒，开头就喊阿晴的全名……还提到了猫。",
+      "en": "Oh no... Auntie Liu sent a sixty-second voice message to the group. It opens with Aqing's full name... and mentions the cat.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "连猫都知道了？这话里话外的，不就是想撵我们走嘛！",
+      "en": "She knows about the cat too? Reading between the lines, she just wants us out!",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chuan-bang",
+      "term": "穿帮",
+      "pinyin": "chuān bāng",
+      "meaningEn": "to be exposed; to give oneself away (a lie or disguise falling apart)",
+      "register": "spoken",
+      "example": "他假装会弹吉他，结果一上手就穿帮了。",
+      "exampleEn": "He pretended he could play guitar, but got exposed the moment he tried.",
+      "meaningZh": "谎言或伪装被揭穿，露出真相",
+      "usageNote": "Casual and common; used when someone's lie or act accidentally falls apart. Neutral in tone, often with a bit of schadenfreude.",
+      "level": 6
+    },
+    {
+      "id": "expr:he-zhe",
+      "term": "合着",
+      "pinyin": "hé zhe",
+      "meaningEn": "so it turns out...; you mean to tell me... (realizing something after the fact)",
+      "register": "spoken",
+      "example": "合着你早就知道，就瞒着我一个人？",
+      "exampleEn": "So you knew all along and kept it from just me?",
+      "meaningZh": "原来、敢情，表示恍然大悟带点不满",
+      "usageNote": "Very colloquial northern-flavored but standard Mandarin; used when you realize the real situation and feel a bit duped.",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-guo",
+      "term": "背锅",
+      "pinyin": "bēi guō",
+      "meaningEn": "to take the blame for something you didn't do",
+      "register": "slang",
+      "example": "这次事故明明是流程问题，凭什么让实习生背锅？",
+      "exampleEn": "The accident was clearly a process issue — why make the intern take the blame?",
+      "meaningZh": "替别人承担过错和责任",
+      "usageNote": "Casual slang, pairs naturally with 甩锅; sympathetic tone toward the person blamed.",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-you",
+      "term": "忽悠",
+      "pinyin": "hū you",
+      "meaningEn": "to bamboozle; to trick someone with smooth talk",
+      "register": "slang",
+      "example": "别听销售忽悠，那功能根本用不上。",
+      "exampleEn": "Don't fall for the salesman's pitch — that feature is useless.",
+      "meaningZh": "用花言巧语骗人、哄人",
+      "usageNote": "Popular nationwide, casual and slightly humorous; implies being talked into something through exaggeration.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:mei-yan-li-jianr",
+    "expr:da-zhe-kou"
+  ],
+  "mission": {
+    "question": "刘阿姨嘴上说房租不涨，实际想借看房忽悠我们搬走。你觉得我们该当场拆穿她，还是装傻继续住？换成你，这折扣你敢要吗？",
+    "questionEn": "Auntie Liu says rent won't rise, but is she really just trying to trick us into moving out? Would you confront her or play dumb and stay? And would you dare take that discount?",
+    "mustUse": [
+      "expr:chuan-bang",
+      "expr:hu-you"
+    ],
+    "starter": "要是我的话，我就……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:24:35.185Z",
+  "focus": {
+    "words": [
+      "秘书长"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9428007889546351,
+    "challengeShare": 0.09664694280078895,
+    "coverageByLevel": {
+      "1": 0.650887573964497,
+      "2": 0.7672583826429981,
+      "3": 0.8481262327416174,
+      "4": 0.863905325443787,
+      "5": 0.9072978303747534,
+      "6": 0.9428007889546351,
+      "7": 0.9704142011834319
+    },
+    "aboveLevel": [
+      "岔",
+      "哎",
+      "公益",
+      "夸",
+      "采",
+      "温馨",
+      "哎呀",
+      "分寸",
+      "违约",
+      "要不",
+      "憋",
+      "惯",
+      "当面"
+    ],
+    "gradedAt": "2026-12-13T01:49:40.937Z"
+  }
+}

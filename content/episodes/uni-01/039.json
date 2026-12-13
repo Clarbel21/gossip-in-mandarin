@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-039",
+  "seriesId": "uni-01",
+  "episode": 39,
+  "level": 6,
+  "title": "有人在背后说老王",
+  "teaser": "竞选前夜，有人放话老王当证人就是为了出风头，老王想忍，婷婷不同意。",
+  "teaserEn": "On the eve of the election, word gets out that Lao Wang testified just to show off. He wants to let it go—Tingting doesn't.",
+  "previously": "老王被推去竞选，天天对着镜子练演讲，婷婷当军师，阿凯帮他拉票。结果对手公布了：是学生会副主席的室友。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说个事儿，年级群里有人放话，说我上次当证人，就是为了竞选出风头。",
+      "en": "Guys, someone in the year-group chat is saying I testified last time just to show off for the election.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chu-feng-tou"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "还说我是顺便拉票呢。这都什么跟什么啊，这就开始编排我了？",
+      "en": "They even say I was canvassing votes while I was at it. What kind of nonsense is this—starting to smear me already?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:la-piao"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，背后说两句能掉块肉吗？无所谓啦，明天该投还投。",
+      "en": "LOL, a couple of words behind your back—does it take a chunk out of you? Whatever, people will still vote tomorrow.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hou-shuo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "你倒是不往心里去，那名字挂群里，我脸往哪儿搁？",
+      "en": "Easy for you not to take it to heart—my name's hanging right there in the chat. Where am I supposed to put my face?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:wang-xin-li-qu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "跟你爆个料啊，篮球队群里早传过这话了，我还以为你知道呢。",
+      "en": "Let me drop some info on you: the basketball team chat spread this ages ago. Thought you already knew.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "啊？早就传过？那你们怎么没人跟我说一声啊！",
+      "en": "What?! They were saying it already? And nobody thought to give me a heads-up?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，咱们捋一捋。第一，这话昨天还没人提，今天突然冒出来；",
+      "en": "Hold on, let's go through this. First, nobody said this yesterday, yet it suddenly pops up today;",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "第二，时间卡在投票前夜；第三，我上次提醒过你——沉不住气的人，先输一半。",
+      "en": "Second, the timing is right on the eve of the vote. Third, I warned you before—whoever loses their cool has already lost half.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chen-bu-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "所以……是对手那边的人在背后说的？",
+      "en": "So… it's people on the other candidate's side saying it behind my back?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bei-hou-shuo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "果不其然。副主席上次被你一作证搞得灰头土脸，今天才放出来，不像巧合。",
+      "en": "As expected. Your testimony humiliated the vice-president last time, and this comes out today. Not a coincidence.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "要我说，想开点呗，嘴长在别人身上，你管得了吗。",
+      "en": "My take? Just let it go—people's mouths are their own, what can you do about it?",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "……嗯，我想开点，不往心里去，就当没看见。",
+      "en": "...Yeah. I'll let it go, not take it to heart, pretend I didn't see it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:wang-xin-li-qu",
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "你声音都蔫了还说想开点。讲道理啊，你现在这状态，明天的演讲肯定砸。",
+      "en": "Your voice is totally deflated and you say you'll let it go. Honestly, in this state your speech tomorrow is doomed.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "要不算了吧。我这人一辈子抹不开面子，硬着头皮上去，也是给人家当垫脚石。",
+      "en": "Maybe just forget it. I can never say no for face's sake anyway; even if I grit my teeth and go up, I'd just be someone else's stepping stone.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi",
+        "expr:ying-zhe-tou-pi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "你这话我可不爱听。他们说你出风头，你就真蔫了，这不等于替他们认输吗？",
+      "en": "I don't like hearing that. They say you're showing off and you just deflate—that's basically conceding on their behalf.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chu-feng-tou"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我建议把话挑明，直接在群里说清楚，别让人觉得你心虚。",
+      "en": "My suggestion: address it head-on, clarify things right in the chat, so nobody thinks you feel guilty.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-ming"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "哎，那啥，你要真不想出这个头，当初答应干嘛呢？",
+      "en": "Uh, hey—if you really didn't want the spotlight, why did you say yes in the first place?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "你站着说话不腰疼！我那不是抹不开主席的面子嘛，怎么还成我想抢风头了？",
+      "en": "Easy for you to say! I just couldn't say no to the president. How does that make me a spotlight-grabber?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "行行行，我就是问问，小事儿，你别上头。",
+      "en": "Fine, fine, just asking. Small thing, don't get worked up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "行了行了，别吵了。要么这样，我今晚帮你把澄清声明写出来，你来发。",
+      "en": "Okay okay, stop fighting. Here's the plan: I'll help you draft a clarification tonight, and you post it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "哎等等，我手机响了……我去，小雨在表白墙发长文了。",
+      "en": "Oh wait, my phone just buzzed... Whoa, Xiaoyu posted a long piece on the confession wall.",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "标题就是——\"别冤枉302戴眼镜的那位\"。",
+      "en": "The title is—'Don't wrong the guy with glasses in 302.'",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "不会吧？！等等，我看看，我看看！",
+      "en": "No way?! Hold on, let me see, let me see!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急着高兴，把她的文章读完再说……不过阿凯，你的脸怎么红了？",
+      "en": "Don't celebrate yet, finish reading her post first... Though, Akai, why is your face turning red?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，你倒是说句话啊。",
+      "en": "Akai, say something!",
+      "tone": "invite",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hou-shuo",
+        "expr:tiao-ming",
+        "expr:xiang-kai-dian"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chu-feng-tou",
+      "term": "出风头",
+      "pinyin": "chū fēng tóu",
+      "meaningEn": "to show off; to seek the limelight",
+      "register": "spoken",
+      "example": "他每次开会都要抢着发言，就是爱出风头。",
+      "exampleEn": "He always grabs the chance to speak first at every meeting—he just loves showing off.",
+      "meaningZh": "故意在人前表现自己，吸引大家注意",
+      "usageNote": "Usually used critically about someone seeking attention. Mildly negative but common among friends; not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:bei-hou-shuo",
+      "term": "背后说",
+      "pinyin": "bèi hòu shuō",
+      "meaningEn": "to badmouth someone behind their back",
+      "register": "spoken",
+      "example": "有意见当面提，别在背后说人。",
+      "exampleEn": "If you have an issue, say it to my face—don't badmouth people behind their backs.",
+      "meaningZh": "在当事人不在场的时候议论、说坏话",
+      "usageNote": "Very common; criticizes the act of talking about people when they're not there. Neutral-negative tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:chen-bu-zhu-qi",
+      "term": "沉不住气",
+      "pinyin": "chén bú zhù qì",
+      "meaningEn": "to lose one's cool; to get flustered easily",
+      "register": "spoken",
+      "example": "面试才等了十分钟，你就沉不住气了？",
+      "exampleEn": "You've only waited ten minutes at the interview and you're already losing your cool?",
+      "meaningZh": "遇事不冷静，沉不住气就先慌了",
+      "usageNote": "Common advice-giving phrase; implies the person is being impatient or anxious. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:wang-xin-li-qu",
+      "term": "往心里去",
+      "pinyin": "wǎng xīn lǐ qù",
+      "meaningEn": "to take something to heart; to let words bother you",
+      "register": "spoken",
+      "example": "他就是说话直，你别往心里去。",
+      "exampleEn": "He's just blunt—don't take it to heart.",
+      "meaningZh": "把别人的话当真、放在心上难受",
+      "usageNote": "Usually in the negative: 别往心里去, meaning 'don't take it personally.' Friendly, reassuring tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:tiao-ming",
+      "term": "挑明",
+      "pinyin": "tiǎo míng",
+      "meaningEn": "to put something out in the open; to speak plainly about a hidden conflict",
+      "register": "spoken",
+      "example": "两人冷战一个月了，总得有人把话挑明。",
+      "exampleEn": "They've been giving each other the silent treatment for a month—someone has to put it all out in the open.",
+      "meaningZh": "把以前没说透的话、矛盾当面说清楚",
+      "usageNote": "Used when someone decides to openly address a hidden issue. Neutral; shows directness, not rudeness.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-kai-dian",
+      "term": "想开点",
+      "pinyin": "xiǎng kāi diǎn",
+      "meaningEn": "don't dwell on it; look on the bright side",
+      "register": "spoken",
+      "example": "工作没了可以再找，你想开点。",
+      "exampleEn": "You can find another job—try not to dwell on it.",
+      "meaningZh": "劝人别钻牛角尖，放宽心",
+      "usageNote": "Standard comforting phrase when someone is upset. Warm, casual; never offensive.",
+      "level": 4
+    }
+  ],
+  "reviewTargets": [
+    "expr:mo-bu-kai-mian-zi",
+    "expr:ying-zhe-tou-pi",
+    "expr:la-piao"
+  ],
+  "mission": {
+    "question": "有人背后说你坏话，你是像老王一样想开点、装没听见，还是像婷婷一样把话挑明？",
+    "questionEn": "If someone badmouths you behind your back, would you brush it off and ignore it like Lao Wang, or confront it head-on like Tingting?",
+    "mustUse": [
+      "expr:bei-hou-shuo",
+      "expr:tiao-ming"
+    ],
+    "starter": "要是我的话，我可能会……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:59:42.019Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9249394673123487,
+    "challengeShare": 0.10653753026634383,
+    "coverageByLevel": {
+      "1": 0.612590799031477,
+      "2": 0.7554479418886199,
+      "3": 0.8353510895883777,
+      "4": 0.8668280871670703,
+      "5": 0.8983050847457628,
+      "6": 0.9249394673123487,
+      "7": 0.9709443099273608
+    },
+    "aboveLevel": [
+      "证人",
+      "竞选",
+      "顺便",
+      "编排",
+      "搁",
+      "灰",
+      "巧合",
+      "砸",
+      "要不",
+      "垫",
+      "虚",
+      "哎",
+      "抹",
+      "上头",
+      "澄清",
+      "表白",
+      "文",
+      "冤枉"
+    ],
+    "gradedAt": "2026-12-13T04:05:30.261Z"
+  }
+}

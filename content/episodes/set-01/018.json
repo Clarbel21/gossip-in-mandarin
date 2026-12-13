@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-018",
+  "seriesId": "set-01",
+  "episode": 18,
+  "level": 6,
+  "title": "第一天没人听",
+  "teaser": "小七第一天当导演，全组没人听她的，直到胖哥突然出现……",
+  "teaserEn": "Xiaoqi's first day directing — nobody listens to her, until Pang Ge shows up and drops a bombshell.",
+  "previously": "钱总突然打来电话，说第三部让场记小七来当导演，大飞和小七都摸不透他葫芦里卖的什么药。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七！导演会都开始五分钟了，你人呢？全组都等着看你新官上任三把火呢。",
+      "en": "Xiaoqi! The directors' meeting started five minutes ago — where are you? The whole crew's waiting to see your 'three fires' on day one.",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:xin-guan-shang-ren-san-ba-huo"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "来了来了，我本子上记着呢——先拍村口的大场面，再补夜里的戏。",
+      "en": "Coming! It's in my notebook: first the big scene at the village entrance, then the night scenes.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "行，那你可说响亮点儿，我陪你进去壮胆。",
+      "en": "Okay, but you'd better say it loud. I'll go in with you for backup.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "（会上）……我刚说夜里补拍，灯光组说灯不够，摄影组说天太冷电池扛不住。各说各的。",
+      "en": "(in the meeting) …I'd barely said \"night reshoots\" when lighting said they're short of lamps and camera said the batteries won't last in the cold. Everyone talking past each other.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，你说话他们全当耳边风了？",
+      "en": "Oh my god, they just let your words go in one ear and out the other?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:er-bian-feng"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不只是耳边风，摄影老李当场看手机。我念到第三条，一半人在打哈欠。",
+      "en": "It's not just in one ear and out the other. Lao Li from camera is on his phone right in front of me. By item three, half of them are yawning.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:er-bian-feng"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，我看啊，就白露那场戏有人认真记了。",
+      "en": "You know what, from what I could see, the only thing people took seriously was Bai Lu's scene.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "白露？她现在可是编剧了，剧本里加了一场男主在桥上跳河的戏。",
+      "en": "Bai Lu? She's a screenwriter now. She added a scene where the male lead jumps off a bridge into the river.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，她是摆明了要抢导演的活儿。那场戏危险系数高，谁拍谁说了算。",
+      "en": "I'm telling you, she's clearly after the director's job. A scene that risky — whoever shoots it calls the shots.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，她当了两部女主，才刚改行写剧本。",
+      "en": "No way. She played the lead in two seasons and only just switched to writing.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "眼睛不会骗人。她开会时眼睛一直在扫你的位子。",
+      "en": "Eyes don't lie. At the meeting her eyes kept drifting to your chair.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我才不犯嘀咕呢。第一，剧本得我签字；第二，戏怎么拍我说了算。",
+      "en": "I'm not worrying about it. One: the script needs my sign-off. Two: how we shoot it is my call.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "说得轻巧。你倒是坐上那把椅子试试。",
+      "en": "Easy for you to say. Try actually sitting in that chair.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "……行吧，我承认，我压不住场。你说一个场记，到底镇得住这帮老油条吗？",
+      "en": "…Fine, I admit it, I can't control the room. Tell me — can a script supervisor ever hold authority over these old hands?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ya-bu-zhu-chang",
+        "expr:zhen-de-zhu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "问你算是问对人了——我刚升化妆组长，说实话我心里也没底。",
+      "en": "You're asking the right person — I just got promoted to head of makeup, and honestly I'm not sure of myself either.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那怎么办？总不能大家都当耳边风，我就干看着吧。",
+      "en": "So what do I do? I can't just watch while everyone ignores me.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:er-bian-feng"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "你想想，钱总开绿灯让你上，肯定另有所图。这位子是他还人情，你知恩图报归知恩图报，戏拍砸了可没人替你扛。",
+      "en": "Think about it — Qian gave you the green light for a reason. The seat is him repaying a favor. Gratitude is gratitude, but if the show flops, nobody carries it for you.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhi-en-tu-bao"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "所以呢？他到底想干嘛？",
+      "en": "So? What is he actually after?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的建议：能拍的大场面自己抓，抓不动的让各组看着办，别硬顶。",
+      "en": "My advice: grab what you can, like the big carriage scene; for what you can't, let each team work it out themselves — don't fight head-on.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "让各组看着办？那我不成摆设了……",
+      "en": "Let the teams decide? Then I'm just decoration…",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "嘘——会议室门开了。",
+      "en": "Shh — the meeting room door just opened.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我的天，是胖哥！他不是杀青后就回老家了吗？行李箱都拖着呢。",
+      "en": "Oh my god, it's Pang Ge! Didn't he go home after we wrapped? He's even dragging his suitcase.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "他把箱子往地上一放，全场安静得能听见空调声。然后他就说了一句——",
+      "en": "He dropped the suitcase on the floor and the whole room went so quiet you could hear the air conditioning. Then he said just one thing—",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他说什么？快说！",
+      "en": "What did he say? Tell me!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "他说：从今天起，我给小七导演当副导演。还补了一句：小七，你本子拿反了。",
+      "en": "He said: \"From today, I'm Director Xiaoqi's assistant director.\" And then: \"Xiaoqi, your notebook's upside down.\"",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "胖哥给场记当副手？这葫芦里到底卖的什么药啊。你说，下一步我该怎么办？",
+      "en": "Pang Ge, working under a script supervisor? What on earth is he playing at? Tell me — what do I do next?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xin-guan-shang-ren-san-ba-huo",
+      "term": "新官上任三把火",
+      "pinyin": "xīn guān shàng rèn sān bǎ huǒ",
+      "meaningEn": "a new official lights three fires — newcomers make a big show of changes at first",
+      "register": "spoken",
+      "example": "新来的经理第一周就改了三次考勤制度，真是新官上任三把火。",
+      "exampleEn": "The new manager changed the attendance rules three times in his first week — classic newcomer's three fires.",
+      "meaningZh": "新上任的人头几件事干得特别起劲，想显示自己有魄力",
+      "usageNote": "Neutral, very common. Often slightly teasing when watching a newcomer's first energetic moves; sometimes used ironically when the fires fizzle out.",
+      "level": 6
+    },
+    {
+      "id": "expr:er-bian-feng",
+      "term": "耳边风",
+      "pinyin": "ěr biān fēng",
+      "meaningEn": "words that go in one ear and out the other; something ignored",
+      "register": "spoken",
+      "example": "医生让他少熬夜，他却当耳边风，照旧加班到半夜。",
+      "exampleEn": "The doctor told him to stop staying up late, but he treated it like wind past his ears and kept working till midnight.",
+      "meaningZh": "听进去却不放在心上的话，当没听见",
+      "usageNote": "Common and mildly critical. Usually in the pattern 把……当/当作耳边风, complaining that someone ignored advice or instructions.",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-ming-le",
+      "term": "摆明了",
+      "pinyin": "bǎi míng le",
+      "meaningEn": "obviously, clearly (deliberately), making no attempt to hide it",
+      "register": "spoken",
+      "example": "他摆明了不想去，微信都不回，还装什么忙。",
+      "exampleEn": "He's obviously not going — he won't even reply on WeChat, why pretend to be busy?",
+      "meaningZh": "明摆着，明显是故意的，不加掩饰",
+      "usageNote": "Very colloquial, often with a slightly accusing or exasperated tone: 他摆明了要…… means 'he's clearly out to…'.",
+      "level": 5
+    },
+    {
+      "id": "expr:ya-bu-zhu-chang",
+      "term": "压不住场",
+      "pinyin": "yā bu zhù chǎng",
+      "meaningEn": "unable to command respect or control a room",
+      "register": "spoken",
+      "example": "他太年轻了，开部门会议明显压不住场，下面人都在聊天。",
+      "exampleEn": "He's too young — at department meetings he clearly can't control the room, with everyone chatting below.",
+      "meaningZh": "镇不住场面，管不了人，别人不把你当回事",
+      "usageNote": "Used for leaders, hosts, or anyone in charge who lacks presence. A bit blunt — saying it about someone to their face is harsh.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhen-de-zhu",
+      "term": "镇得住",
+      "pinyin": "zhèn de zhù",
+      "meaningEn": "able to hold authority, keep people in line",
+      "register": "spoken",
+      "example": "这个班主任特别厉害，再调皮的班她也镇得住。",
+      "exampleEn": "This homeroom teacher is formidable — even the naughtiest class respects her authority.",
+      "meaningZh": "有威信，能让人服气、听话",
+      "usageNote": "Common and neutral; the negative 镇不住 means lacking that authority. Often about managers, teachers, or leaders.",
+      "level": 6
+    },
+    {
+      "id": "expr:kan-zhe-ban",
+      "term": "看着办",
+      "pinyin": "kàn zhe bàn",
+      "meaningEn": "play it by ear; figure it out as you go; use your judgment",
+      "register": "spoken",
+      "example": "预算就这么多了，剩下的你看着办吧。",
+      "exampleEn": "That's all the budget there is — figure out the rest yourself.",
+      "meaningZh": "根据情况自己灵活处理，不给固定办法",
+      "usageNote": "Very common. Can be trust ('use your judgment') or, said coldly, a brush-off ('do whatever, I don't care'). Tone decides.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-de-qing-qiao",
+    "expr:fan-di-gu",
+    "expr:zhi-en-tu-bao"
+  ],
+  "mission": {
+    "question": "要是你第一天当导演，全组没人听你的，你会硬压还是先忍着？你觉得小七压得住场吗？",
+    "questionEn": "If it were your first day directing and nobody listened to you, would you crack down or hold back first? Can Xiaoqi control the set?",
+    "mustUse": [
+      "expr:ya-bu-zhu-chang",
+      "expr:xin-guan-shang-ren-san-ba-huo"
+    ],
+    "starter": "要我说，第一天当导演最忌讳的就是……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:11:02.799Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9497716894977168,
+    "challengeShare": 0.0774487471526196,
+    "coverageByLevel": {
+      "1": 0.5958904109589042,
+      "2": 0.7420091324200914,
+      "3": 0.8424657534246576,
+      "4": 0.867579908675799,
+      "5": 0.9315068493150684,
+      "6": 0.9497716894977168,
+      "7": 0.9885844748858448
+    },
+    "aboveLevel": [
+      "响亮",
+      "壮胆",
+      "扛",
+      "编剧",
+      "主",
+      "活儿",
+      "骗人",
+      "位子",
+      "化妆",
+      "绿灯",
+      "有所",
+      "人情",
+      "砸",
+      "摆设"
+    ],
+    "gradedAt": "2026-12-13T04:37:58.650Z"
+  }
+}

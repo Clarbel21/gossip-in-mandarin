@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-019",
+  "seriesId": "fans-01",
+  "episode": 19,
+  "level": 6,
+  "title": "线索太顺了",
+  "teaser": "线索指到杰姐的助理身上，小鱼一句“太巧了”让所有人愣住——结果杰姐直接辞职了？",
+  "teaserEn": "The trail points to Jie's assistant, Xiaoyu smells a setup—then Jie suddenly announces her resignation.",
+  "previously": "昨晚三人查出“瓜田李下”挂在晚星文化名下，法人竟是林晚晚，可她当面否认签过字。线人临挂电话前撂下一句：你们要找的人，就在杰姐的公司上班。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "人到齐了啊，今晚接着顺藤摸瓜，我手上有最后一环，稳了。",
+      "en": "Everyone's here? Tonight we keep following the vine to the melon—I've got the final link, this is solid.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shun-teng-mo-gua"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "别卖关子，快说！我们哥哥的案子一秒都等不了。",
+      "en": "Stop teasing and spill! We can't wait a second on our gege's case.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "杰姐的助理小周。注册晚星文化那家公司，对接人八成就是他。",
+      "en": "Jie's assistant, Xiao Zhou. The go-between when Wxxing Culture registered is most likely him.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？一个名字就定罪，你的标题写完了吧。",
+      "en": "Where's the evidence? You're convicting on a name—title's probably already written, huh?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "这家公司的经营范围你说离不离谱：卖茶叶、做培训、搞电影发行，什么都往上写。",
+      "en": "Look how absurd this company's business scope is: selling tea, running training courses, film distribution — they put everything down.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "茶叶和电影一起卖？这是公司还是杂货铺啊，无语。",
+      "en": "Selling tea and films together? Is it a company or a corner shop? Speechless.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "空壳公司，什么都写，实际就两三个人操作，查起来不难。",
+      "en": "It's a shell—lists everything but runs on two or three people, easy to trace.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "所以真干活的是小周？",
+      "en": "So the one actually doing the work is Xiao Zhou?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "据我所知，全公司就他嘴不严，典型大嘴巴，什么话都往外说。",
+      "en": "Far as I know he's the only one there who can't keep quiet—a total blabbermouth.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-zui-ba"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你等会儿。昨天还一点线索没有，今天人家自己送上门，也太巧了。",
+      "en": "Hold on. Yesterday zero leads, today it walks up to your door—that's way too convenient.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tai-qiao-le"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！线人不是说就在杰姐公司吗，对上了呀？",
+      "en": "No! Listen to me! The source said it's someone at Jie's company—it matches, doesn't it?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "对上了才可怕。真做事的人会怕你顺藤摸瓜，就摆个人出来当替罪羊。",
+      "en": "That's exactly what's scary. The real culprit would fear you tracing them—so they put someone out as the scapegoat.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ti-zui-yang",
+        "expr:shun-teng-mo-gua"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎，也可能人家是想卖人情，给我个独家呢？",
+      "en": "Or maybe someone's doing me a favor—selling me goodwill with an exclusive?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "做人情让你把一个助理锤成元凶？这人情谁敢接。",
+      "en": "A favor that lets you nail an assistant as the mastermind? Who'd dare accept that favor.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "你这是质疑我专业水平啊，信不信我跟你翻脸？",
+      "en": "Now you're questioning my professionalism—believe it or not, I'll fall out with you.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:fan-lian"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "行，你翻。翻之前先回答：证据呢？",
+      "en": "Fine, fall out. But before you do—evidence?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你们俩别吵了！我们哥哥不是那种人，绝不会拿自己助理顶包！",
+      "en": "You two, stop! Our gege isn't that kind of person—he'd never pin it on his own assistant!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "等等，刚有人扒出来，小周上周刚提了辆新车，这还说什么？",
+      "en": "Wait—someone just dug up that Xiao Zhou picked up a new car last week. What more is there to say?",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "新车说明什么啊，我们哥哥圈子里有钱人多的是，谁还没辆车。",
+      "en": "What does a car prove? The gege circle's full of rich people—who doesn't have a car?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "巧了不是，小周刚发了声明，我念给你们听。",
+      "en": "Coincidence—he just posted a statement, let me read it out.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "停，这文案跟杰姐平时的声明一模一样，连标点都像，欲盖弥彰。你品，这话里有没有话？",
+      "en": "Wait—this text is identical to Jie's usual statements, down to the punctuation. Classic cover-up. Savor it: is there something unsaid here?",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:yu-gai-mi-zhang"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "也就是说……有人替小周说话？那他背后站着谁啊？",
+      "en": "So… someone's speaking for Xiao Zhou? Then who's standing behind him?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不行，今晚必须有人跟杰姐摊牌，一句都不能糊弄。",
+      "en": "No, tonight someone has to lay it all out with Jie—not a single dodge allowed.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "那你去？她最会打哈哈，你顶得住吗？",
+      "en": "So you'll go? She's a master of joking her way out—can you hold up?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-ha-ha"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "这个……这个我不能说太细，反正联系杰姐这事得缓缓。",
+      "en": "Uh… I can't go into detail on this, but contacting Jie should wait a bit.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "又不能说太细？你今天这句用第三次了。",
+      "en": "Can't go into detail again? That's the third time tonight.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "我手机响了——杰姐刚发声明了……她说，她辞职了。",
+      "en": "My phone just buzzed—Jie posted a statement… she's resigning.",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不会吧？这时候辞职？真当替罪羊了？我破防了……我、我才没难过呢。",
+      "en": "No way? Resigning now? They're really making her the scapegoat? I'm shattered… I—I'm not upset at all.",
+      "tone": "surprised",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ti-zui-yang"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "辞职这步棋走得太巧了，堵住了所有追问。那你说，幕后的人，到底是谁？",
+      "en": "Resigning at this exact moment is too convenient—it shuts down every question. So you tell me: who's really behind all this?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:tai-qiao-le"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ti-zui-yang",
+      "term": "替罪羊",
+      "pinyin": "tì zuì yáng",
+      "meaningEn": "scapegoat; someone made to take the blame for others",
+      "register": "neutral",
+      "example": "项目黄了，总监拿实习生当替罪羊，大家都看不下去了。",
+      "exampleEn": "When the project fell apart, the director made the intern the scapegoat—everyone found it hard to watch.",
+      "meaningZh": "代人受过的人",
+      "usageNote": "Common in gossip, news, workplace talk. Neutral, slightly figurative—describes someone unfairly blamed.",
+      "level": 6
+    },
+    {
+      "id": "expr:yu-gai-mi-zhang",
+      "term": "欲盖弥彰",
+      "pinyin": "yù gài mí zhāng",
+      "meaningEn": "the more one tries to cover up, the more it gets exposed",
+      "register": "written",
+      "example": "他删了那条动态，反而欲盖弥彰，评论区全在猜。",
+      "exampleEn": "He deleted that post, which only made things worse—the whole comment section started guessing.",
+      "meaningZh": "越想掩盖，越暴露得明显",
+      "usageNote": "Slightly literary but common in gossip and commentary about cover-ups. Carries a knowing, sarcastic tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:tai-qiao-le",
+      "term": "太巧了",
+      "pinyin": "tài qiǎo le",
+      "meaningEn": "too much of a coincidence (implying something's staged)",
+      "register": "spoken",
+      "example": "我刚说他坏话他就进门，太巧了吧，他该不会听见了吧？",
+      "exampleEn": "I just badmouthed him and he walked in—what a coincidence. He didn't hear, did he?",
+      "meaningZh": "巧合得让人怀疑背后有人安排",
+      "usageNote": "Very common spoken phrase. Can be innocent surprise or, with a suspicious tone, hint that something was arranged.",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-ren-qing",
+      "term": "卖人情",
+      "pinyin": "mài rén qíng",
+      "meaningEn": "to do someone a favor in order to gain credit; to trade on favors",
+      "register": "spoken",
+      "example": "他把好项目让给同事，明摆着是在卖人情。",
+      "exampleEn": "He handed the good project to a coworker—clearly trading for a favor.",
+      "meaningZh": "故意给人好处，让人欠自己情",
+      "usageNote": "Often slightly critical—implies the favor comes with strings attached. Common in workplace talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:tan-pai",
+      "term": "摊牌",
+      "pinyin": "tān pái",
+      "meaningEn": "to lay one's cards on the table; to put everything out openly",
+      "register": "spoken",
+      "example": "再拖下去没意思了，周末我得跟房东摊牌，让他把空调修好。",
+      "exampleEn": "Dragging this out is pointless—this weekend I have to lay it on the table with my landlord and get the AC fixed.",
+      "meaningZh": "把话挑明，不再藏着",
+      "usageNote": "Neutral, common in relationships, negotiations, conflicts. Implies a decisive moment.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-lian",
+      "term": "翻脸",
+      "pinyin": "fān liǎn",
+      "meaningEn": "to fall out with someone suddenly; to turn hostile",
+      "register": "spoken",
+      "example": "别提他借车的事，一提他就跟我翻脸。",
+      "exampleEn": "Don't mention him borrowing the car—he turns on me the second it comes up.",
+      "meaningZh": "突然变脸、闹翻",
+      "usageNote": "Very common and casual. Can be serious (real falling out) or playful between friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-zui-ba",
+      "term": "大嘴巴",
+      "pinyin": "dà zuǐ bā",
+      "meaningEn": "blabbermouth; someone who can't keep a secret",
+      "register": "slang",
+      "example": "这事儿跟谁都别说，小张是个大嘴巴。",
+      "exampleEn": "Don't tell anyone about this—Xiao Zhang is a total blabbermouth.",
+      "meaningZh": "守不住秘密、爱乱传话的人",
+      "usageNote": "Casual and mildly insulting—use about someone's habits, not to their face unless joking.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shun-teng-mo-gua",
+    "expr:da-ha-ha"
+  ],
+  "mission": {
+    "question": "杰姐突然辞职，你觉得她是真想走，还是被公司推出来当替罪羊？还是她跟江屿翻脸、自己摊牌跑路了？",
+    "questionEn": "Did Jie really resign on her own, is she being pushed out as the scapegoat, or did she fall out with Jiang Yu and bail?",
+    "mustUse": [
+      "expr:ti-zui-yang",
+      "expr:tai-qiao-le"
+    ],
+    "starter": "我站____这边，因为……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:31:07.382Z",
+  "focus": {
+    "words": [
+      "发行"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9416846652267818,
+    "challengeShare": 0.08189655172413793,
+    "coverageByLevel": {
+      "1": 0.6069114470842333,
+      "2": 0.7710583153347732,
+      "3": 0.8423326133909287,
+      "4": 0.896328293736501,
+      "5": 0.9244060475161987,
+      "6": 0.9416846652267818,
+      "7": 0.9827213822894169
+    },
+    "aboveLevel": [
+      "谱",
+      "壳",
+      "不难",
+      "哎",
+      "独家",
+      "人情",
+      "锤",
+      "质疑",
+      "扒",
+      "圈子",
+      "文",
+      "标点",
+      "也就是说",
+      "糊",
+      "缓缓",
+      "棋",
+      "追问",
+      "幕后"
+    ],
+    "gradedAt": "2026-12-13T04:37:56.698Z"
+  }
+}

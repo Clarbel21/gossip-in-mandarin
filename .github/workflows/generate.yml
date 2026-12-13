@@ -26,7 +26,7 @@ on:
       upto:
         description: Or fill each series up to this many episodes (overrides count; series already there get none)
         type: choice
-        options: ['-', '10', '15', '20']
+        options: ['-', '10', '15', '20', '25', '30', '35', '40']
         default: '-'
       endpoint:
         description: Zhipu endpoint (coding-plan = GLM Coding Plan quota, standard = normal API)
@@ -39,7 +39,8 @@ permissions:
   actions: write
 
 concurrency:
-  group: generate
+  # One queue per branch and series, so a batch branch can fill several series in parallel.
+  group: generate-${{ github.ref_name }}-${{ inputs.series || 'all' }}
   cancel-in-progress: false
 
 jobs:
@@ -52,7 +53,7 @@ jobs:
       # episodes the run before it just added, or it rewrites the same numbers.
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -113,7 +114,7 @@ jobs:
           fi
           echo "Plan:$jobs"
           # Budget: at most 5 GLM calls per planned episode, and stop everything on a quota error.
-          export LLM_DAILY_LIMIT=$(( $(echo $jobs | wc -w) * 5 ))
+          export LLM_DAILY_LIMIT=$(( $(echo $jobs | wc -w) * 12 ))
           export LLM_USAGE_FILE="$RUNNER_TEMP/llm-usage.json"
           echo "GLM call budget for this run: $LLM_DAILY_LIMIT"
           quota=0
@@ -123,7 +124,20 @@ jobs:
             case "$skip" in *" $s "*) continue ;; esac
             n=$(node scripts/next-episode.js "$s")
             if [ -z "$n" ]; then echo "$s: all episodes exist"; skip="$skip$s "; continue; fi
-            if node scripts/generate.js "$s" "$n" 2>&1 | tee "$RUNNER_TEMP/out.txt"; test "${PIPESTATUS[0]}" = 0; then
+            ok=0
+            tries=0
+            for attempt in 1 2 3 4 5; do
+              if node scripts/generate.js "$s" "$n" 2>&1 | tee "$RUNNER_TEMP/out.txt"; test "${PIPESTATUS[0]}" = 0; then ok=1; break; fi
+              if grep -q '"1302"' "$RUNNER_TEMP/out.txt"; then
+                # Zhipu rate limit (too many requests at once), not the quota: wait and try again.
+                echo "rate limited; waiting 2 minutes"; sleep 120; continue
+              fi
+              grep -qE 'HTTP 429|daily AI limit|quota' "$RUNNER_TEMP/out.txt" && break
+              # A timeout or a failed difficulty gate is often a one-off: try the same episode once more.
+              tries=$((tries+1)); [ "$tries" -ge 2 ] && break
+              echo "retrying $s episode $n"
+            done
+            if [ "$ok" = 1 ]; then
               made=$((made+1))
             else
               failed=1
@@ -162,13 +176,14 @@ jobs:
           git commit -m "New episodes (generated with workflow run ${{ github.run_id }})"
           # main may have moved during the run (other merges): rebase our new files on top and retry.
           pushed=0
-          for i in 1 2 3 4 5; do
-            if git pull --rebase origin main && git push; then pushed=1; break; fi
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            if git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"; then pushed=1; break; fi
             git rebase --abort 2>/dev/null || true
-            echo "push failed, retrying ($i)"; sleep 10
+            echo "push failed, retrying ($i)"; sleep $((5 + RANDOM % 20))
           done
           if [ "$pushed" != 1 ]; then
             echo "::error::Could not save the new episodes (conflict with main). They are in this run's artifact."
             exit 1
           fi
-          gh workflow run pages.yml --ref main
+          # Only main is live; a batch branch waits for review first.
+          if [ "$GITHUB_REF_NAME" = main ]; then gh workflow run pages.yml --ref main; fi

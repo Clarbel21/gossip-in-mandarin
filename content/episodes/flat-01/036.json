@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-036",
+  "seriesId": "flat-01",
+  "episode": 36,
+  "level": 6,
+  "title": "新房东是她外甥女",
+  "teaser": "刘阿姨送上门介绍新房东，居然是她刚毕业的外甥女，一上来就立了三大规矩。",
+  "teaserEn": "Liu Ayi shows up to introduce the new landlord—her fresh-graduate niece, who immediately lays down three strict house rules.",
+  "previously": "大雨蹲守神秘买家，查出内定的买家是刘阿姨的亲戚。最后刘阿姨拎着果篮上门：来给你们介绍介绍新房东。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，刘阿姨拎着果篮一进门就笑，笑得我心里发毛。",
+      "en": "I'm telling you, Liu Ayi walked in with a fruit basket all smiles—it made my skin crawl.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "人家这是给我们做人情嘛，介绍新房东认识，以后有事直接找她，连中介费都省了。",
+      "en": "She was doing us a favor—introducing the new landlord so we can go straight to her and skip the agent.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这算哪门子人情？房东换人，我们房租一分不少，人情在哪儿呢？",
+      "en": "What kind of favor is that? New landlord, same rent—I don't see the favor.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说哈，人家外甥女刚毕业，第一个客户就是咱们，也算……缘分嘛。",
+      "en": "Just saying—her niece just graduated and we're her first clients. Kind of… fate, I guess.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "缘分？人家果篮一放，坐下就立规矩，一条一条念，跟宣读文件似的。",
+      "en": "Fate? She put down the basket, sat right down, and started laying down rules like she was reading a decree.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:li-gui-ju"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "垃圾分类要分开，晚上十一点以后不许洗衣服，不许养宠物——我记得可清楚了。",
+      "en": "Sort your garbage, no laundry after 11 pm, no pets. I remember them perfectly.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "十一点不许洗衣服？离谱不离谱啊？我上夜班，回来不就半夜了？那衣服我几点洗？",
+      "en": "No laundry after eleven? How absurd is that? I work nights—I get home past midnight. When am I supposed to wash?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "人家说这是小区统一要求嘛。没别的意思哈，有些人不守规矩，声音吵得楼下张叔来敲门，你们懂的。",
+      "en": "She said it's a building-wide rule. No offense, but some people don't follow rules and old Zhang downstairs came knocking—y'all know.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "那是我？！那天是谁半夜开洗衣机来着？阿晴你可别指桑骂槐。",
+      "en": "That was ME? Who was running the washer at midnight—Aqing, don't throw shade.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……养宠物那条，是认真的吗？就是……随口问问。",
+      "en": "Um… the no-pets rule—is that for real? Just… asking casually.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "你问这条干嘛？你对这条这么较真，跟猫有仇啊？",
+      "en": "Why are you so worked up about that one? Got a grudge against cats or something?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "没有没有！我觉得吧，可能是我想多了。要不……算了。",
+      "en": "No no! I think… maybe I'm overthinking it. Never mind.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "算了什么算了，你那猫粮快递我帮你收了两回了，这会儿装没事儿人？",
+      "en": "Never mind nothing? I've signed for your cat food deliveries twice—now you play innocent?",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "小声点！……好啦，猫是我表妹的，我这儿就寄养几天。",
+      "en": "Keep it down! Fine—the cat's my cousin's, just boarding here a few days.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我昨晚给大雨发语音了吧？我的意思是，跟房东闹别扭不划算，别一点小事就小题大做。",
+      "en": "I sent Dayu a voice message last night, right? My point was, fighting the landlord gets us nowhere—don't blow small things up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-ti-da-zuo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "你是说谁敢打小报告，猫的事儿大家都别想安生吧？我听明白了——先把刀递出去的，是你吧？",
+      "en": "You're saying whoever tattles makes trouble for everyone over the cat, right? I got it—you're the one handing over the knife first.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎呀，我就是提醒一下嘛。这种人情社会，抹不开面子的话，以后日子不好过。",
+      "en": "I was just reminding you. In this world of favors, if you can't get past the awkwardness, life gets hard.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "该撕破脸就得撕破脸！忍一步她们就得寸进尺，这事儿不能惯着。",
+      "en": "If a falling-out is due, then have it! Give an inch and they'll take a mile—we can't spoil them.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "其实……小雨后来松口了，说其他规矩守得好，猫那条可以开绿灯。",
+      "en": "Actually… Xiaoyu backed down later—keep the other rules and she'll turn a blind eye to the cat.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kai-lv-deng"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "哦？那我这就去找她谈猫的手续？",
+      "en": "Oh? So I go talk to her about the cat's paperwork right now?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "别别别，先别去！我总觉得她这么痛快，后面肯定还有后手。",
+      "en": "Don't don't don't! She agreed too easily—there's definitely a catch coming.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "小周这回说到点子上了。我就随口一猜哈——后手是不是已经来了？",
+      "en": "Xiaozhu nailed it for once. Just guessing—but hasn't the catch already arrived?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "她临走前笑眯眯补了一句：对了，下个月起，房租每人涨五百。三个人当场都僵住了。",
+      "en": "Right before leaving she smiled and added: oh, rent goes up five hundred per person next month. All three of us froze.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "涨五百还笑着说是小事……我当时手里的猫粮都捏变形了。",
+      "en": "Five hundred more, said with a smile like it was nothing… I crushed the cat food bag in my hand.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "然后最绝的来了——刘阿姨在群里发语音：涨价的事啊，是我建议的哈。",
+      "en": "Then the best part—Liu Ayi dropped a voice message in the group: 'the rent hike was my suggestion, by the way.'",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "好一个做人情！人情做到涨房租上头了，听明白了没？",
+      "en": "What a favor! A favor that shows up as a rent hike—did you catch that?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们懂的，她们一个唱红脸一个唱白脸，配合得可默契了嘛。",
+      "en": "You get it—they played good cop and bad cop, perfectly in sync.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……我们搬走？算了，搬家比涨价还贵。",
+      "en": "Maybe… we move out? Never mind, moving costs more than the rent increase.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zuo-ren-qing",
+      "term": "做人情",
+      "pinyin": "zuò rén qíng",
+      "meaningEn": "to do someone a favor (often to gain goodwill or leverage)",
+      "register": "spoken",
+      "example": "他帮我抢到票，回头肯定要我请他吃饭，这就是做人情。",
+      "exampleEn": "He grabbed tickets for me—he'll definitely expect a dinner in return. That's how favors work.",
+      "meaningZh": "给人好处、卖人情，常为了换取好感或人情债",
+      "usageNote": "Common in everyday talk; can be sincere or sarcastic depending on tone. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:li-gui-ju",
+      "term": "立规矩",
+      "pinyin": "lì guī ju",
+      "meaningEn": "to lay down the rules; set boundaries early",
+      "register": "spoken",
+      "example": "新领导上任第一天就给全组立规矩，九点前必须到。",
+      "exampleEn": "The new boss laid down the law on day one: everyone in by nine.",
+      "meaningZh": "一开始就定下要求，让别人遵守",
+      "usageNote": "Used for a boss, landlord, parent, or new partner asserting rules; slightly stern tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:li-pu",
+      "term": "离谱",
+      "pinyin": "lí pǔ",
+      "meaningEn": "ridiculous; outrageous; off the charts",
+      "register": "slang",
+      "example": "一杯奶茶卖六十八，价格也太离谱了。",
+      "exampleEn": "Sixty-eight yuan for one bubble tea? That price is insane.",
+      "meaningZh": "不合常理、让人难以接受",
+      "usageNote": "Very common exclamation among friends; strong but casual, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-zhen",
+      "term": "较真",
+      "pinyin": "jiào zhēn",
+      "meaningEn": "to take something too seriously; to insist on being precise",
+      "register": "spoken",
+      "example": "开玩笑而已，你别这么较真嘛。",
+      "exampleEn": "It was just a joke, don't take it so seriously.",
+      "meaningZh": "对小事认真计较，不肯放过",
+      "usageNote": "Often mildly critical—'why are you making a big deal of this'—but can be neutral.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-ti-da-zuo",
+      "term": "小题大做",
+      "pinyin": "xiǎo tí dà zuò",
+      "meaningEn": "to make a mountain out of a molehill",
+      "register": "neutral",
+      "example": "就是迟到了五分钟，经理非开全员会议，简直小题大做。",
+      "exampleEn": "He was five minutes late and the manager called an all-staff meeting—total overreaction.",
+      "meaningZh": "把小事当成大事来处理",
+      "usageNote": "Standard idiom, mild criticism of overreaction; fine in any setting.",
+      "level": 6
+    },
+    {
+      "id": "expr:mo-bu-kai-mian-zi",
+      "term": "抹不开面子",
+      "pinyin": "mǒ bu kāi miàn zi",
+      "meaningEn": "unable to get past embarrassment; too awkward to refuse someone",
+      "register": "spoken",
+      "example": "他明明不想借车给表哥，可抹不开面子，最后还是答应了。",
+      "exampleEn": "He really didn't want to lend his cousin the car, but couldn't bring himself to refuse.",
+      "meaningZh": "碍于情面，不好意思拒绝或开口",
+      "usageNote": "Very colloquial; describes being trapped by social awkwardness. Neutral, sympathetic tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:kai-lv-deng",
+      "term": "开绿灯",
+      "pinyin": "kāi lǜ dēng",
+      "meaningEn": "to give the green light; to make an exception and allow something",
+      "register": "spoken",
+      "example": "公司破例给实习生开了绿灯，允许远程办公。",
+      "exampleEn": "The company made an exception and let the intern work remotely.",
+      "meaningZh": "放宽限制，允许某事通过",
+      "usageNote": "Metaphor from traffic lights; used when someone in power permits an exception. Neutral.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-xiao-bao-gao",
+    "expr:si-po-lian"
+  ],
+  "mission": {
+    "question": "新房东立了这么多规矩，涨房租还号称是刘阿姨做人情——你觉得该忍下来抹不开面子，还是直接撕破脸跟她谈？",
+    "questionEn": "The new landlord lays down tons of rules and hikes the rent while Liu Ayi calls it 'doing us a favor'—should you swallow it to save face, or openly confront her?",
+    "mustUse": [
+      "expr:li-gui-ju",
+      "expr:zuo-ren-qing"
+    ],
+    "starter": "我觉得这规矩确实有点离谱，不过……",
+    "partnerRole": "xiaozhou"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:00:45.568Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9227871939736346,
+    "challengeShare": 0.12218045112781954,
+    "coverageByLevel": {
+      "1": 0.5932203389830508,
+      "2": 0.7325800376647834,
+      "3": 0.8022598870056498,
+      "4": 0.8455743879472694,
+      "5": 0.8926553672316384,
+      "6": 0.9227871939736346,
+      "7": 0.9774011299435028
+    },
+    "aboveLevel": [
+      "拎",
+      "人情",
+      "缘分",
+      "宣读",
+      "夜班",
+      "小区",
+      "规矩",
+      "仇",
+      "要不",
+      "这会儿",
+      "别扭",
+      "划算",
+      "哎呀",
+      "惯",
+      "哦",
+      "点子",
+      "临",
+      "眯",
+      "僵",
+      "捏",
+      "上头",
+      "默契"
+    ],
+    "gradedAt": "2026-12-13T04:06:51.588Z"
+  }
+}

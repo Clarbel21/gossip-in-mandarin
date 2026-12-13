@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-034",
+  "seriesId": "office-01",
+  "episode": 34,
+  "level": 6,
+  "title": "小美居然是卧底",
+  "teaser": "小美把电话打给小林，说出了自己的身份——证据已经交给丽丽，明天见分晓。",
+  "teaserEn": "Xiaomei calls Xiaolin and reveals who she really is — the evidence is with HR, and everything comes to light tomorrow.",
+  "previously": "离职的小美居然还能登录公司系统。小林忍不住给她打了电话，小美接起来第一句就说：我等你们这个电话，等了很久了。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶诶，进来进来，把门关上。小美昨晚主动给我回电话了，内容绝了。",
+      "en": "Hey hey, come in, shut the door. Xiaomei called me back last night on her own — and what she said was unreal.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，你脸上那个表情已经写好了'重大爆料'四个字。",
+      "en": "Fine. Your face already has 'major bombshell' written all over it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我跟你说，她根本不是Kevin的人，她是王总安排在他身边的卧底，专门收集证据！",
+      "en": "Listen — she's not Kevin's person at all. She's an undercover planted next to him by the boss himself, collecting evidence!",
+      "tone": "excited",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:wo-di"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "耍我呢？卧底？这不是电视剧吗。",
+      "en": "Are you kidding me? An undercover agent? That's straight out of a TV drama.",
+      "tone": "surprised",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:wo-di"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "是吧！我也觉得跟剧本似的，但她说她观察Kevin快三个月了，聊天记录、邮件都留着。",
+      "en": "Right?! I thought it sounded like a script too, but she said she's been watching Kevin for almost three months — keeping chats and emails.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……",
+      "en": "...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐？你倒是说话啊。",
+      "en": "Zhou-jie? Say something.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我半天说不出话，是因为我在想，我上次劝她早点下班，她还给我带了咖啡……唉，知人知面不知心。",
+      "en": "I'm speechless because I'm thinking — last time I told her to leave early, she even brought me coffee... Sigh. You can know someone's face but not their heart.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ban-tian-shuo-bu-chu-hua",
+        "expr:zhi-ren-zhi-mian-bu-zhi-xin"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以小美天天跟着Kevin跑前跑后，都是演的？",
+      "en": "So Xiaomei running around after Kevin every day was all an act?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "对啊！那她以前对周姐爱答不理，也不是真的，是任务！那我们以后是不是也得小心点说话？",
+      "en": "Right! So her ignoring Sister Zhou wasn't real either, it was the mission! Should we be careful what we say from now on?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。谁在演还不一定呢。Kevin那保密能力跟筛子似的，根本捂不住。",
+      "en": "Think about it, really think. It's not even clear who's acting. Kevin can't keep a secret to save his life — nothing stays under wraps.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "离谱，你这话比八卦本身还好笑。",
+      "en": "Ridiculous — that joke is better than the gossip itself.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。这事儿没那么简单。",
+      "en": "Listen to me. This isn't that simple.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "如果小美是王总的人，那泄密的帽子却扣到我头上——就是有人碍于面子，不肯跟我撕破脸，只能让我背锅。",
+      "en": "If Xiaomei belongs to the boss, yet the leak got pinned on me — that means someone, to save face, didn't want to fall out with me openly, so they just let me take the fall.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ai-yu-mian-zi",
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "……这句我得认真回你：不管真假，让你背锅这事，确实不应该。",
+      "en": "...I have to respond to that seriously: true or not, making you take the blame really isn't okay.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "说实话，我今晚有点闹心。八年了，最后得靠一个实习生来还我清白。",
+      "en": "Honestly, I'm a bit upset tonight. Eight years here, and in the end I need an intern to clear my name.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，那证据里会不会有我？我之前到处打听，她会不会打小报告把我供出去？",
+      "en": "Oh no, oh no — will I be in the evidence? I've been snooping around everywhere. Will she snitch on me too?",
+      "tone": "surprised",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "见好就收吧。明天真相就出来了，你现在去打听，消息再杂也理不出个重点。",
+      "en": "Quit while you're ahead. The truth comes out tomorrow — even if you dig up a ton of info now, you won't be able to sort out what matters.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行行行，我不打听……我就是搜一下丽丽的工位在哪，不干别的。",
+      "en": "Fine, fine, no snooping... I'm just looking up where Lili's desk is, that's all.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别吧。你嘴快成这样，进HR办公室三句话就全招了。",
+      "en": "Don't. With a mouth as fast as yours, you'd confess everything within three sentences of entering HR.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等下，手机震了……是小美发来的语音！我点开了啊。",
+      "en": "Wait, my phone just buzzed... It's a voice message from Xiaomei! I'm playing it.",
+      "tone": "hook",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "她就一句：'证据我已经交给丽丽了，明天见分晓。'",
+      "en": "She said just one thing: 'I've already handed the evidence to Lili. Tomorrow we'll see who's right.'",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:jian-fen-xiao"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "好。明天，谁都别装了。",
+      "en": "Good. Tomorrow, nobody plays pretend anymore.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wo-di",
+      "term": "卧底",
+      "pinyin": "wòdǐ",
+      "meaningEn": "undercover agent; mole planted inside",
+      "register": "spoken",
+      "example": "群里那个天天问东问西的，八成是别家公司的卧底。",
+      "exampleEn": "The person in the group chat asking questions all day is probably a mole from another company.",
+      "meaningZh": "偷偷潜入对方内部收集情报的人",
+      "usageNote": "Originally from crime dramas, now used jokingly for anyone secretly gathering info in a group or company. Neutral, often playful.",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-fen-xiao",
+      "term": "见分晓",
+      "pinyin": "jiàn fēnxiǎo",
+      "meaningEn": "to see the outcome; everything will be revealed",
+      "register": "neutral",
+      "example": "两支队伍打了一整天，傍晚终于见分晓。",
+      "exampleEn": "The two teams played all day, and by evening the winner was finally decided.",
+      "meaningZh": "结果、真相揭晓，见高低",
+      "usageNote": "Used when an outcome is about to be decided — a match, a decision, a mystery. Neutral, slightly dramatic.",
+      "level": 6
+    },
+    {
+      "id": "expr:ban-tian-shuo-bu-chu-hua",
+      "term": "半天说不出话",
+      "pinyin": "bàn tiān shuō bu chū huà",
+      "meaningEn": "to be speechless for a long moment",
+      "register": "spoken",
+      "example": "看到账单那一刻，我半天说不出话。",
+      "exampleEn": "The moment I saw the bill, I was speechless for a good while.",
+      "meaningZh": "惊讶或感慨得一下子说不出话来",
+      "usageNote": "Common spoken phrase for shock or being overwhelmed. Casual, no negative tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-xiao-bao-gao",
+      "term": "打小报告",
+      "pinyin": "dǎ xiǎobàogào",
+      "meaningEn": "to snitch; to secretly report someone to the boss",
+      "register": "spoken",
+      "example": "他天天打小报告，同事都不喜欢他。",
+      "exampleEn": "He snitches to the boss every day, so none of his coworkers like him.",
+      "meaningZh": "背地里向领导或老师告状",
+      "usageNote": "Slightly negative — implies sneaky, childhood-flavored tattling. Use for complaining about someone's behavior.",
+      "level": 5
+    },
+    {
+      "id": "expr:bao-liao",
+      "term": "爆料",
+      "pinyin": "bàoliào",
+      "meaningEn": "to reveal explosive info; a bombshell revelation",
+      "register": "slang",
+      "example": "网友爆料，那家店下周就要关门了。",
+      "exampleEn": "Netizens leaked that the shop is closing next week.",
+      "meaningZh": "披露内幕或惊人的消息",
+      "usageNote": "Very common in gossip and entertainment news. Neutral to playful, media-flavored.",
+      "level": 5
+    },
+    {
+      "id": "expr:ai-yu-mian-zi",
+      "term": "碍于面子",
+      "pinyin": "ài yú miànzi",
+      "meaningEn": "for the sake of saving face; reluctant because of pride",
+      "register": "neutral",
+      "example": "他碍于面子，明明吃亏也不好意思提。",
+      "exampleEn": "To save face, he got the short end of the deal but was too embarrassed to bring it up.",
+      "meaningZh": "因为怕伤情面或丢面子而不做某事",
+      "usageNote": "Explains why someone doesn't speak up or act — politeness or pride holds them back. Neutral, everyday.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhi-ren-zhi-mian-bu-zhi-xin",
+    "expr:si-po-lian",
+    "expr:nao-xin"
+  ],
+  "mission": {
+    "question": "小美到底是尽忠职守的卧底，还是单纯爱打小报告的人？你站哪边？",
+    "questionEn": "Is Xiaomei a loyal undercover agent doing her job, or just a snitch? Which side are you on?",
+    "mustUse": [
+      "expr:wo-di",
+      "expr:da-xiao-bao-gao"
+    ],
+    "starter": "我觉得小美算是……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:58:28.609Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9455040871934605,
+    "challengeShare": 0.11716621253405994,
+    "coverageByLevel": {
+      "1": 0.6457765667574932,
+      "2": 0.779291553133515,
+      "3": 0.8583106267029973,
+      "4": 0.885558583106267,
+      "5": 0.9209809264305178,
+      "6": 0.9455040871934605,
+      "7": 0.9809264305177112
+    },
+    "aboveLevel": [
+      "耍",
+      "唉",
+      "不理",
+      "筛",
+      "捂",
+      "谱",
+      "八卦",
+      "好笑",
+      "泄密",
+      "不肯",
+      "真假",
+      "供",
+      "震"
+    ],
+    "gradedAt": "2026-12-13T03:09:35.906Z"
+  }
+}

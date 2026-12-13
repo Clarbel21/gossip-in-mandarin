@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-028",
+  "seriesId": "uni-01",
+  "episode": 28,
+  "level": 6,
+  "title": "闷声不响的小孙",
+  "teaser": "从来不说话的组员突然开口：举报的人要的，是大刘的奖学金名额。",
+  "teaserEn": "The silent groupmate finally speaks: whoever wrote the report wants Liu's scholarship spot.",
+  "previously": "上集主席告诉老王，有人举报大刘家里根本不困难，举报材料是从院办流出来的。三人正纠结要不要直接问大刘，大刘却提前回来了——旁边还跟着从不说话的小孙。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们……这、这是什么阵仗，怎么两个人一起进来了？",
+      "en": "Guys... what is this, why did the two of them walk in together?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "诶，这屋里气氛怎么突然这么冷啊，我跟你说。",
+      "en": "Hey, why did the mood in here suddenly go so cold, I'm telling you.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "行，人齐了正好。先别急，咱们边吃边聊。",
+      "en": "Fine, perfect timing, everyone's here. No rush—let's eat and talk at the same time.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "对了大刘，作业那部分你还欠着呢。另外，最近好像有人在打听你的事，你听说了吗？",
+      "en": "By the way Liu, you still owe us your part of the project. Also, seems like someone's been asking around about you—heard anything?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-ting"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "对对，外头有人说你闲话呢，反正传得挺离谱的，你到底知不知道？",
+      "en": "Yeah, people are gossiping about you behind your back, and the rumors are pretty wild. Do you know anything or not?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，你既然这么说，那我就直说了：有人举报你家庭情况不属实，材料是从院办流出来的。",
+      "en": "Fine, you asked for it: someone reported that your family situation isn't what you claimed, and the material leaked from the dean's office.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "小孙，你这饭都快吃完了，愣是一句话不说，我头皮都发麻了。",
+      "en": "Xiao Sun, you're almost done with your meal and you still haven't said a word—my scalp is tingling.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "什么？你点头了？合着你早就知道了？那你刚才闷声不响半天，吓死我们。",
+      "en": "What? You nodded? So you knew all along? Sitting there silent all this time, you scared us to death.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:men-sheng-bu-xiang",
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "那我来捋一下。第一，材料出自院办；第二，评选名单只有内部人拿得到。闹了半天，举报的人就在学院里。",
+      "en": "Let me sort this out. One, the material came from the dean's office. Two, only insiders can get the selection list. So after all this, the person who reported him is inside the college.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "而且十有八九是冲着那个名额来的，这也太损了吧？",
+      "en": "And nine times out of ten they're after that spot—isn't that just dirty?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "保不齐到时候评选就是走过场，名单早内定了。",
+      "en": "For all we know the whole selection will just be a formality—the list was decided long ago.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-bu-qi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "等等，名单上排在大刘后面的是谁来着？",
+      "en": "Wait, who's ranked right behind Liu on that list again?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "你问我？……是你篮球队那个队友。",
+      "en": "You're asking me? ...It's your teammate on the basketball team.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "……行吧。这消息我不能再往外透风了，咱们几个谁也别说出去。",
+      "en": "...Fine. I can't let this leak any further. None of us says a word.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "放心放心，这次真的一个字都不发。总之，这事儿就烂在咱们几个肚子里。",
+      "en": "Don't worry, not a single word this time. This stays between us.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，这事儿你可得上点心，别到时候两边踢皮球，把正事儿踢没了。",
+      "en": "Akai, take this seriously—don't end up passing the buck back and forth until the real issue gets dropped.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ti-pi-qiu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥……队友今晚还约我吃饭呢。你们说，我是装傻去，还是旁敲侧击探探他？快帮我拿个主意。",
+      "en": "Um... my teammate actually invited me to dinner tonight. So what do you all say—should I play dumb and go, or subtly feel him out? Help me decide, quick.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:pang-qiao-ce-ji"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:pang-qiao-ce-ji",
+      "term": "旁敲侧击",
+      "pinyin": "páng qiāo cè jī",
+      "meaningEn": "to beat around the bush; to probe indirectly",
+      "register": "spoken",
+      "example": "你想借钱就直说，别老跟我旁敲侧击的。",
+      "exampleEn": "If you want to borrow money, just say it—stop hinting around with me.",
+      "meaningZh": "不从正面直接说，而是从侧面暗示、试探",
+      "usageNote": "Neutral, very common. Used when someone avoids asking directly and hints around instead. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:men-sheng-bu-xiang",
+      "term": "闷声不响",
+      "pinyin": "mēn shēng bù xiǎng",
+      "meaningEn": "to stay completely silent; to keep one's mouth shut",
+      "register": "spoken",
+      "example": "他闷声不响地干了一下午，突然就把报告写完了。",
+      "exampleEn": "He worked in total silence all afternoon and suddenly finished the whole report.",
+      "meaningZh": "一声不吭，什么都不说",
+      "usageNote": "Describes someone being unusually quiet, sometimes suspiciously so. Neutral to slightly negative tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ting",
+      "term": "打听",
+      "pinyin": "dǎ ting",
+      "meaningEn": "to ask around; to make inquiries",
+      "register": "spoken",
+      "example": "我到处打听，才知道那家店早就关门了。",
+      "exampleEn": "I asked around everywhere before finding out that shop had closed long ago.",
+      "meaningZh": "向别人询问、了解情况",
+      "usageNote": "Neutral and frequent. Can be innocent (asking directions) or nosy (asking about someone's private affairs) depending on context.",
+      "level": 5
+    },
+    {
+      "id": "expr:shi-you-ba-jiu",
+      "term": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "meaningEn": "nine times out of ten; most likely",
+      "register": "spoken",
+      "example": "他这么晚还没回消息，十有八九是在加班。",
+      "exampleEn": "He still hasn't replied this late—nine times out of ten he's working overtime.",
+      "meaningZh": "可能性非常大，几乎可以肯定",
+      "usageNote": "Very common way to say something is almost certainly true. Neutral, works in any casual conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-le-ban-tian",
+      "term": "闹了半天",
+      "pinyin": "nào le bàntiān",
+      "meaningEn": "so after all that...; turns out (often with mild frustration)",
+      "register": "spoken",
+      "example": "闹了半天你早就买过票了，白提醒你一顿。",
+      "exampleEn": "So you'd already bought the ticket ages ago—what a waste of a reminder.",
+      "meaningZh": "折腾、纠结了半天之后才发现真相，带点无语",
+      "usageNote": "Expresses mild exasperation when the truth turns out simpler or different than expected. Very colloquial.",
+      "level": 6
+    },
+    {
+      "id": "expr:tou-feng",
+      "term": "透风",
+      "pinyin": "tòu fēng",
+      "meaningEn": "to let a secret leak out",
+      "register": "spoken",
+      "example": "这事还没定，你千万别往外透风。",
+      "exampleEn": "This isn't settled yet—whatever you do, don't let it leak.",
+      "meaningZh": "把不该说的消息透露出去",
+      "usageNote": "Casual, often used in '别往外透风' (don't let it leak). Slightly negative—implies breaking trust.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:he-zhe",
+    "expr:bao-bu-qi",
+    "expr:ti-pi-qiu"
+  ],
+  "mission": {
+    "question": "我队友排在大刘后面，今晚他还约我吃饭——你说我是该装傻赴约，还是旁敲侧击试探他一下？",
+    "questionEn": "My teammate is ranked right behind Liu and invited me to dinner tonight—should I play dumb and go, or feel him out subtly?",
+    "mustUse": [
+      "expr:pang-qiao-ce-ji",
+      "expr:shi-you-ba-jiu"
+    ],
+    "starter": "我觉得吧，你先别急着去，因为他十有八九……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:55:53.378Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9158576051779935,
+    "challengeShare": 0.1157556270096463,
+    "coverageByLevel": {
+      "1": 0.6019417475728155,
+      "2": 0.7702265372168284,
+      "3": 0.8349514563106796,
+      "4": 0.8673139158576052,
+      "5": 0.8932038834951457,
+      "6": 0.9158576051779935,
+      "7": 0.9611650485436893
+    },
+    "aboveLevel": [
+      "闲话",
+      "谱",
+      "不知",
+      "举报",
+      "愣",
+      "麻",
+      "出自",
+      "损",
+      "走过场",
+      "别说",
+      "点心",
+      "探"
+    ],
+    "gradedAt": "2026-12-13T04:37:59.098Z"
+  }
+}

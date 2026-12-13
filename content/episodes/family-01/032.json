@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-032",
+  "seriesId": "family-01",
+  "episode": 32,
+  "level": 6,
+  "title": "咖啡店来旧同学",
+  "teaser": "追过佳佳的高中同学在常州开了咖啡店，三姨一开口，全家的雷达都亮了。",
+  "teaserEn": "A high school classmate who once chased Jiajia just opened a coffee shop in Changzhou — and the moment Auntie San opens her mouth, the whole family's radar lights up.",
+  "previously": "佳佳想辞职回常州，浩浩帮她算账，三姨嘴上欢迎心里打鼓。辞职信写好了，她却迟迟没点发送。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "你看群了没？三姨刚发了条六十秒的语音，我到现在都没敢点开。",
+      "en": "Have you checked the family group? Auntie San just sent a sixty-second voice message and I still haven't dared to open it.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我听了，说常州有个姓陈的开咖啡店，指名请你去坐坐。服了，这排面。",
+      "en": "I listened. Some guy surnamed Chen opened a coffee shop in Changzhou and specifically invited you over. Unreal, such VIP treatment.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "姓陈？哪个陈？我怎么一点印象都没有。",
+      "en": "Surnamed Chen? Which Chen? I have zero memory of this person.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。我偷偷帮你查了，陈之远，你高中同学，当年还追过你。",
+      "en": "Mom's in the next room, let me whisper. I secretly looked him up for you: Chen Zhiyuan, your high school classmate. He used to have a thing for you.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不记得……等等，是不是坐我后桌那个？毕业以后就断了联系的那个陈之远？",
+      "en": "I don't remember... wait, is it the guy who sat behind me? The Chen Zhiyuan I lost touch with after graduation?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duan-le-lian-xi"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "你刚才不是不记得吗？后桌都报出来了，细节一个不落。",
+      "en": "Didn't you just say you don't remember? You named exactly where he sat — not one detail missing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我不是爱管闲事的人啊，但你大舅妈已经在群里问，你是不是处对象了。",
+      "en": "Jiajia, I'm not one to pry, but your aunt is already asking in the group whether you're dating someone.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "什么？我去喝杯咖啡而已，跟处对象是两码事，你们让他俩别瞎猜。",
+      "en": "What? I just went for a cup of coffee — that has nothing to do with dating. Tell them to stop guessing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-ma-shi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，你别打岔，听我说完。我回常州本来是办别的事的。",
+      "en": "Auntie, don't interrupt, let me finish. I went back to Changzhou to take care of something else entirely.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-da-cha"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "赶巧他店里开业请人去看，我就顺便坐了坐，真没什么。",
+      "en": "It just happened that his shop was opening and he invited people to check it out, so I stopped by. Really, nothing more.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-qiao"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "顺便？你连他店里墙上贴的报纸杂志都拍照发我了，顺便能顺便成这样？",
+      "en": "Stopped by? You even photographed the newspapers and magazines on his wall and sent them to me. That's some casual visit.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "那叫学习参考！再说了，上次约你吃饭临时取消的可是我，最会放鸽子的人在这屋里。",
+      "en": "That's called research! Besides, the one who canceled on you last minute was me — the biggest flake in this conversation is right here.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-ge-zi"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "行行行。我帮你打听了一下，这人在这片吃得开，店里天天排队。",
+      "en": "Fine, fine. I asked around for you — this guy is well connected around there, his shop has lines every day.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-ting",
+        "expr:chi-de-kai"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你们讲，当年他没追成你，后来家里送他去当兵了，这才断了联系。",
+      "en": "Let me tell you: back then he didn't win you over, then his family sent him into the army, and that's how you lost touch.",
+      "tone": "setup",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:duan-le-lian-xi"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "话说回来，咱家老房子拆迁那边，前两天好像又……",
+      "en": "Speaking of which, our old house's demolition — the other day it seems…",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，你跑题了，咱说咖啡呢。",
+      "en": "Mom, you've gone off topic. We're talking about the coffee shop.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哦对。佳佳呀，人家条件不差，你要再去，可别放人家鸽子啊。",
+      "en": "Oh right. Jiajia, he's a solid catch — if you go again, don't stand him up.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，你们可别打听个没完啊，我才懒得管这些。我就是去学东西的。",
+      "en": "Auntie, don't go digging forever, okay? I honestly couldn't care less. I just went to learn a few things.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-ting"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他那咖啡豆是从云南直接进的货，全常州独一份，我是真去学的。",
+      "en": "He buys his coffee beans straight from Yunnan — the only place in Changzhou that does. I really did go to learn.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "你编吧，连进货渠道都背下来了。姐，他是不是还跟你说了什么？",
+      "en": "Sure, keep making things up — you even memorized his supply chain. Sis, did he tell you something else?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他当面问我……店里缺个合伙人，问我要不要入伙。",
+      "en": "He asked me to my face... his shop needs a business partner, and he asked if I wanted in.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:he-huo-ren"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？姐，你辞职信还没发，机会就先找上门了？",
+      "en": "Seriously? Sis, you haven't even sent your resignation letter and the opportunity found you first?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chao-you-yu"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "所以我才纠结。一边是杭州的工作，一边是开店，两边的风险根本不对等。",
+      "en": "That's why I'm torn. On one side, my job in Hangzhou; on the other, running a shop — the risks aren't remotely equal.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "要我说，反正我周末有空。姐，你那边缺个试喝的没？",
+      "en": "If you ask me, I'm free on weekends anyway. Sis, do you need a taste tester?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你先别想白吃白喝。你们说，我要真跟他合伙，大舅妈那句处对象了，是不是就坐实了？",
+      "en": "Don't start freelancing off me yet. What do you two think — if I really partner with him, doesn't that basically confirm what Auntie said about me dating?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-ting",
+      "term": "打听",
+      "pinyin": "dǎting",
+      "meaningEn": "to ask around; to inquire about (often someone's private matters)",
+      "register": "spoken",
+      "example": "你帮我打听一下那家公司还招不招人。",
+      "exampleEn": "Ask around for me and see if that company is still hiring.",
+      "meaningZh": "私下问、探听消息",
+      "usageNote": "Common in daily chat; slightly nosy when used about other people's affairs, but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:he-huo-ren",
+      "term": "合伙人",
+      "pinyin": "héhuǒrén",
+      "meaningEn": "business partner; partner in a venture",
+      "register": "neutral",
+      "example": "他俩合伙开店三年，现在闹得连合伙人都做不成了。",
+      "exampleEn": "The two of them ran a shop together for three years, and now they can't even stay business partners.",
+      "meaningZh": "一起出资经营、共担风险的人",
+      "usageNote": "Neutral business term, used casually when talking about opening a shop or company together.",
+      "level": 6
+    },
+    {
+      "id": "expr:fang-ge-zi",
+      "term": "放鸽子",
+      "pinyin": "fàng gēzi",
+      "meaningEn": "to stand someone up; to break an appointment without notice",
+      "register": "slang",
+      "example": "他约了人三次放了三次鸽子，现在没人敢约他了。",
+      "exampleEn": "He made plans three times and stood people up all three times — nobody dares invite him out now.",
+      "meaningZh": "约好了却没去、爽约",
+      "usageNote": "Very common casual slang; mildly critical but playful among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:gan-qiao",
+      "term": "赶巧",
+      "pinyin": "gǎnqiǎo",
+      "meaningEn": "it just so happened; by coincidence",
+      "register": "spoken",
+      "example": "我本来去邮局寄快递，赶巧碰见多年没见的班主任。",
+      "exampleEn": "I was just at the post office sending a package when I happened to run into my old homeroom teacher.",
+      "meaningZh": "碰巧、正赶上",
+      "usageNote": "Warm, colloquial way to say something happened by lucky coincidence.",
+      "level": 6
+    },
+    {
+      "id": "expr:duan-le-lian-xi",
+      "term": "断了联系",
+      "pinyin": "duànle liánxì",
+      "meaningEn": "to have lost touch with someone",
+      "register": "spoken",
+      "example": "大学室友换了城市以后就断了联系，前天才重新加上微信。",
+      "exampleEn": "My college roommate and I lost touch after she moved cities — we only re-added each other on WeChat the day before yesterday.",
+      "meaningZh": "不再来往、失去联系",
+      "usageNote": "Neutral, everyday way to describe old friends or classmates you no longer talk to.",
+      "level": 5
+    },
+    {
+      "id": "expr:chi-de-kai",
+      "term": "吃得开",
+      "pinyin": "chī de kāi",
+      "meaningEn": "to be popular and well connected; to get along easily somewhere",
+      "register": "spoken",
+      "example": "他人缘好，在哪个部门都吃得开。",
+      "exampleEn": "He's well liked and gets along everywhere — popular in whichever department he lands in.",
+      "meaningZh": "在某地或某圈子里混得好、受欢迎",
+      "usageNote": "Colloquial and approving; describes someone with connections or clout in a place or field.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-da-cha",
+      "term": "别打岔",
+      "pinyin": "bié dǎchà",
+      "meaningEn": "don't interrupt; stop changing the subject",
+      "register": "spoken",
+      "example": "别打岔，我马上讲到最关键的地方了。",
+      "exampleEn": "Don't interrupt — I'm just getting to the most important part.",
+      "meaningZh": "别插嘴、别岔开话题",
+      "usageNote": "Direct but everyday; fine with family and friends when you want to finish your point.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:chao-you-yu",
+    "expr:liang-ma-shi"
+  ],
+  "mission": {
+    "question": "要是你是佳佳，工作刚说要辞、人就递来一个合伙开店的机会，你敢接吗？说说你站哪边。",
+    "questionEn": "If you were Jiajia — just about to quit your job, and someone offers you a business partnership — would you take it? Pick a side.",
+    "mustUse": [
+      "expr:he-huo-ren",
+      "expr:gan-qiao"
+    ],
+    "starter": "要是我啊，我觉得这事儿得……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:46:37.616Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9472573839662447,
+    "challengeShare": 0.08,
+    "coverageByLevel": {
+      "1": 0.6561181434599156,
+      "2": 0.7869198312236287,
+      "3": 0.8544303797468354,
+      "4": 0.9050632911392406,
+      "5": 0.9282700421940928,
+      "6": 0.9472573839662447,
+      "7": 0.9767932489451476
+    },
+    "aboveLevel": [
+      "之",
+      "而已",
+      "瞎",
+      "顺便",
+      "哦",
+      "鸽子",
+      "懒得",
+      "独",
+      "当面",
+      "合伙"
+    ],
+    "gradedAt": "2026-12-13T04:00:07.042Z"
+  }
+}

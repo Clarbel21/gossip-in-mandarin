@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-030",
+  "seriesId": "uni-01",
+  "episode": 30,
+  "level": 6,
+  "title": "阿凯内疚了",
+  "teaser": "大刘的行踪是阿凯说漏的嘴，这下他坐不住了。",
+  "teaserEn": "Akai realizes HE was the one who leaked Daliu's schedule — and now he can't sit still.",
+  "previously": "阿凯翻聊天记录，发现队友上个月问过他：大刘每天几点出门？",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "akai",
+      "text": "那啥，我想起来了，上个月我跟队友吃饭，把大刘几点出门、常去哪个食堂，全说了。",
+      "en": "Um, I remember now. Last month at dinner with my teammate, I told him everything — when Daliu leaves, which canteen he goes to.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "家人们，出大事了，你不就是把大刘的行踪给说漏嘴了吗？",
+      "en": "Guys, this is huge — didn't you basically leak Daliu's whereabouts?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-lou-zui"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我当时就是吹牛随口一说，谁知道他那帮人当真了啊！我到现在还过意不去。",
+      "en": "I was just bragging and talking casually — who knew they'd take it seriously! I still feel bad about it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:guo-yi-bu-qu"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "说得轻巧。你嘴上没把门的，人家可是拿着这条线索去查人的。",
+      "en": "Easy for you to say. You can't keep your mouth shut, and they went and investigated someone with that lead.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "而且大刘回来那天那脸色，我到现在还记得，冷得跟冰似的。",
+      "en": "And Daliu's face the day he came back — I still remember it, cold as ice.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "说穿了，他八成已经猜到消息是从你这儿流出去的，只是没当面点破。",
+      "en": "To put it bluntly, he's probably already guessed the info came from you — he just didn't call it out to your face.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "不会吧……他还跟我来了句'食堂的饭真香啊'，当时我还笑呢。",
+      "en": "No way... he even said 'the canteen food smells great' — I actually laughed at the time.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "人家那句话是在敲打你，你还笑得出来，我也是服了。",
+      "en": "That line was a jab at you, and you could still laugh — honestly, impressive.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "那我现在怎么办？要不我去道歉？",
+      "en": "So what do I do now? Should I go apologize?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。第一，别再打听；第二，先别急着道歉，不然等于承认咱仨都在背后议论他。",
+      "en": "Hold on. One, stop digging around. Two, don't rush to apologize — that's basically admitting all three of us were gossiping behind his back.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "第三，如果他先开口，你就顺势把话说开。",
+      "en": "Three, if he brings it up first, then you go along and get everything out in the open.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "道理我都懂，可我心里没底，我一开口准把事情搞砸。",
+      "en": "I get the logic, but I have no confidence — the moment I open my mouth I'll make it worse.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-mei-di"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "要不我去两头劝劝？我跟他熟，跟你也熟。",
+      "en": "How about I play peacemaker? I'm close with both of you.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-tou-quan"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，这事得阿凯自己收场，别人替他道歉，大刘多半不领情。",
+      "en": "Let's be real — Akai has to fix this himself. If someone else apologizes for him, Daliu probably won't appreciate it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shou-chang"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "她说得对，躲来躲去，最后难受的还是我。",
+      "en": "She's right — keep hiding and I'm the one who suffers in the end.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "我再给你打个预防针：万一你们打听出来，大刘真在打几份工呢？到时候你们仨可怎么下台？",
+      "en": "Let me give you a heads-up though: what if it turns out Daliu really is working several jobs? How would you three save face then?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "唉，奖学金名额就那么几个，非要争到互相举报这个份上，何必呢。",
+      "en": "Sigh, there's only so much scholarship money to go around — fighting to the point of reporting each other, what's the point?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，反正我不要那份奖学金，我就想知道大刘到底怎么样了。",
+      "en": "Whatever, I don't want that scholarship anyway — I just want to know how Daliu actually is.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "等会儿，你要现在就去？他还在宿舍呢！",
+      "en": "Wait, you're going now? He's still in the dorm!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "走一步看一步吧，反正躲不是办法——我去找他，当面问清楚。",
+      "en": "I'll take it one step at a time — hiding solves nothing. I'm going to find him and ask him face-to-face.",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "哎哎，你先想好第一句说什么再走啊！",
+      "en": "Hey hey, at least figure out your opening line before you go!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "让他去吧，拦是拦不住的。不过阿凯，回来得跟我们汇报啊。",
+      "en": "Let him go, we can't stop him anyway. But Akai — you report back to us, got it?",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-lou-zui",
+      "term": "说漏嘴",
+      "pinyin": "shuō lòu zuǐ",
+      "meaningEn": "to accidentally reveal something one meant to keep secret",
+      "register": "spoken",
+      "example": "我本来想给她个惊喜，结果她爸说漏嘴了。",
+      "exampleEn": "I wanted to surprise her, but her dad accidentally let it slip.",
+      "meaningZh": "不小心把不该说的秘密说了出来",
+      "usageNote": "Very common in daily conversation, self-deprecating tone; not rude. Used when you let a secret slip by accident.",
+      "level": 5
+    },
+    {
+      "id": "expr:guo-yi-bu-qu",
+      "term": "过意不去",
+      "pinyin": "guò yì bù qù",
+      "meaningEn": "to feel sorry; to feel bad about something",
+      "register": "spoken",
+      "example": "让你等我这么久，我真有点过意不去。",
+      "exampleEn": "Making you wait so long — I really feel bad about it.",
+      "meaningZh": "心里感到抱歉、不安",
+      "usageNote": "Common spoken phrase for mild guilt. Softer than 内疚, often used when apologizing or refusing a favor.",
+      "level": 5
+    },
+    {
+      "id": "expr:shou-chang",
+      "term": "收场",
+      "pinyin": "shōu chǎng",
+      "meaningEn": "to bring a situation to an end; to wrap things up",
+      "register": "spoken",
+      "example": "玩笑开过头了，他不知道该怎么收场。",
+      "exampleEn": "The joke went too far and he didn't know how to end it gracefully.",
+      "meaningZh": "结束一件尴尬或麻烦的事，把局面处理好",
+      "usageNote": "Often about awkward or messy situations. '怎么收场' asks how to fix/end an embarrassing mess. Neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-chuan-le",
+      "term": "说穿了",
+      "pinyin": "shuō chuān le",
+      "meaningEn": "to put it bluntly; when you get right down to it",
+      "register": "spoken",
+      "example": "说穿了，他就是嫌工资低才辞职的。",
+      "exampleEn": "Put bluntly, he quit simply because the pay was too low.",
+      "meaningZh": "把话挑明，说出事情的本质",
+      "usageNote": "Used before revealing the real essence of something, often slightly critical. Conversational, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-mei-di",
+      "term": "心里没底",
+      "pinyin": "xīnli méi dǐ",
+      "meaningEn": "to feel unsure; to lack confidence about something",
+      "register": "spoken",
+      "example": "面试前我一晚上没睡好，心里特别没底。",
+      "exampleEn": "I couldn't sleep the night before the interview — I felt so unsure of myself.",
+      "meaningZh": "对结果没有把握，心里不安",
+      "usageNote": "Very common spoken phrase for anxiety before an uncertain outcome. Opposite: 心里有底.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-yi-bu-kan-yi-bu",
+      "term": "走一步看一步",
+      "pinyin": "zǒu yī bù kàn yī bù",
+      "meaningEn": "to take things one step at a time; figure it out as you go",
+      "register": "spoken",
+      "example": "工作的事先别愁，走一步看一步吧。",
+      "exampleEn": "Don't stress about the job yet — just take it one step at a time.",
+      "meaningZh": "先做眼前的事，以后的情况以后再说",
+      "usageNote": "Very common when there's no clear plan. Neutral, slightly resigned tone. Often used with 先 or 只能.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-de-qing-qiao",
+    "expr:liang-tou-quan"
+  ],
+  "mission": {
+    "question": "换你把朋友的事说漏了嘴，你会马上去道歉，还是先想好怎么说？你觉得阿凯这么冲动地去问大刘，是对是错？",
+    "questionEn": "If you accidentally leaked a friend's private info, would you apologize right away or plan it out first? Do you think Akai is being impulsive for better or worse?",
+    "mustUse": [
+      "expr:shuo-lou-zui",
+      "expr:guo-yi-bu-qu"
+    ],
+    "starter": "我觉得阿凯不该这么冲动，他应该……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:57:47.785Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9266304347826086,
+    "challengeShare": 0.09782608695652174,
+    "coverageByLevel": {
+      "1": 0.6195652173913043,
+      "2": 0.7608695652173914,
+      "3": 0.8233695652173914,
+      "4": 0.8722826086956522,
+      "5": 0.907608695652174,
+      "6": 0.9266304347826086,
+      "7": 0.9809782608695652
+    },
+    "aboveLevel": [
+      "吹牛",
+      "谁知道",
+      "当真",
+      "当面",
+      "要不",
+      "开口",
+      "顺势",
+      "砸",
+      "情",
+      "下台",
+      "唉",
+      "举报",
+      "何必",
+      "哎",
+      "拦"
+    ],
+    "gradedAt": "2026-12-13T04:37:59.244Z"
+  }
+}

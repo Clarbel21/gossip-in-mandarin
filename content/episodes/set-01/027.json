@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-027",
+  "seriesId": "set-01",
+  "episode": 27,
+  "level": 6,
+  "title": "陆铭回来了",
+  "teaser": "陆铭靠综艺翻红，身价翻十倍，他还会回来拍第二部吗？大飞和老赵在群里打赌，结果陆铭一句话让所有人都愣住了。",
+  "teaserEn": "Lu Ming's career is red-hot again and his price has gone up tenfold—will he come back for season two? Dafei and Lao Zhao place a bet in the group chat, until one sentence from Lu Ming leaves everyone speechless.",
+  "previously": "平台要求第四部换一个流量男主，小七不同意，钱总左右为难。平台发来的名单上，第一个名字是陆铭。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，把门关上，我有个内部消息，就告诉你一个人。",
+      "en": "Xiaoqi, close the door. I've got some inside info, just for you.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nei-bu-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你上回说胖哥要戒辣，我也以为天大的事呢。行，你说。",
+      "en": "Last time you said Pang Ge was quitting spicy food and I thought it was huge too. Fine, go ahead.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "这次是真的！我跟你说，陆铭的经纪人在打听咱们第四部。",
+      "en": "This time it's real! Lu Ming's agent has been asking about our fourth season.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？他现在多火啊，凭什么回来？",
+      "en": "No way? He's so popular now, why would he come back?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "所以咱们在群里跟老赵打个赌，赌他回不回来，我赌回。",
+      "en": "So let's make a bet with Lao Zhao in the group—whether he comes back. My money's on yes.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "行，我理一下。第一，他靠综艺翻红了；第二，第四部男主还没定。",
+      "en": "OK, let me sort this out. One, he's popular again thanks to the variety show; two, the lead for season four isn't set.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-hong"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "可他现在身价涨了十倍，还回来拍咱们这种小剧？我看悬。",
+      "en": "But his fee is ten times higher now. Come back for a small show like ours? I doubt it.",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-hong",
+        "expr:liu-liang"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（语音）剧组嘛，我跑了二十年，就一句：身价不一样了，人就不一样了。",
+      "en": "(voice message) Twenty years on sets, and I'll say one thing: when your price changes, you change.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shen-jia"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵你这话说得我心里发凉。你们还记得他被雪藏那阵儿吗？天天给全组端茶倒水。",
+      "en": "Lao Zhao, that gives me chills. Remember when he was blacklisted? He served tea to the whole crew every day.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上记着呢，那阵子他还是最早到现场，一句怨言都没有。",
+      "en": "I have it written in my notebook—back then he still showed up earliest, without a single complaint.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "就怕现在回来，架子也跟着回来了，开口就要这要那。",
+      "en": "I'm just afraid if he comes back, the attitude comes with him, demanding this and that.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你是想说摆架子吧？",
+      "en": "You mean he'd put on airs, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bai-jia-zi"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（语音）人走茶凉的事我见多了。少说话，多干活，管他摆不摆。",
+      "en": "(voice message) I've seen plenty of people forgotten once they leave. Talk less, work more; who cares if he puts on airs.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "问题是谁都拿不准。我上周问钱总，他一直打哈哈，问三句答一句。",
+      "en": "The problem is nobody can tell for sure. I asked Qian Zong last week—he just dodged, answering one question out of three.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-ha-ha",
+        "expr:na-bu-zhun"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "问也是白问。就陆铭现在这身价，咱们这小剧组想请他？想得美。",
+      "en": "Asking is pointless. At Lu Ming's current price, a small crew like us wants to hire him? Dream on.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shen-jia",
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，我本子上记着呢——钱总这周三次提到陆铭的名字。",
+      "en": "Wait, I wrote it down — Mr. Qian mentioned Lu Ming's name three times this week.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "我就说嘛！怪不得他最近见人就笑。",
+      "en": "I knew it! No wonder he's been smiling at everyone lately.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那后来呢？咱们赌多少钱？",
+      "en": "And then what? How much are we betting?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（语音）你们少打赌，这消息马上就出来了。",
+      "en": "(voice message) Stop betting, the news will be out any minute.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-du"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵你别乌鸦嘴……哎？经纪人电话？我接了。",
+      "en": "Lao Zhao, don't jinx it... huh? His agent's calling? I'll take it.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "天……他真要回来，片酬只要第一部的价。",
+      "en": "Wow… he really wants to come back, and he only wants his season-one fee.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "真的假的？那还用说，肯定有条件，快讲！",
+      "en": "Seriously? Obviously there's a catch—spill it!",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:na-hai-yong-shuo"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "他说……但有个条件，要当面跟导演说。",
+      "en": "He says… there's one condition, and he'll tell the director in person.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "当面说？还神神秘秘的。这赌，算你赢了。",
+      "en": "In person? So mysterious. OK, you win the bet.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "赢是赢了，可我这心里怎么七上八下的。",
+      "en": "I won, but why do I feel so uneasy?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-du",
+      "term": "打赌",
+      "pinyin": "dǎ dǔ",
+      "meaningEn": "to make a bet; to bet",
+      "register": "spoken",
+      "example": "我跟同事打赌，今晚的球赛肯定有人受伤。",
+      "exampleEn": "I bet my coworker that someone will get injured in tonight's match.",
+      "meaningZh": "就某件事的结果约定输赢",
+      "usageNote": "Very common among friends for fun predictions; light tone, often with 跟某人打赌.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-hong",
+      "term": "翻红",
+      "pinyin": "fān hóng",
+      "meaningEn": "to become popular again (of a celebrity whose career had declined)",
+      "register": "spoken",
+      "example": "他演了个配角意外翻红，通告排到了明年。",
+      "exampleEn": "He unexpectedly got popular again playing a supporting role, and his schedule is booked through next year.",
+      "meaningZh": "过气的明星重新走红",
+      "usageNote": "Entertainment-industry slang, very common on social media; neutral, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:shen-jia",
+      "term": "身价",
+      "pinyin": "shēn jià",
+      "meaningEn": "market value (of a person); salary/price level",
+      "register": "neutral",
+      "example": "拿了冠军之后，他的身价翻了好几倍。",
+      "exampleEn": "After winning the championship, his market value multiplied several times.",
+      "meaningZh": "一个人的身价指他的市场价值或薪酬水平",
+      "usageNote": "Used for celebrities, athletes, professionals; implies how much they can charge now.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ha-ha",
+      "term": "打哈哈",
+      "pinyin": "dǎ hā ha",
+      "meaningEn": "to dodge a question with jokes or vague answers; to stall",
+      "register": "spoken",
+      "example": "我问老板今年发不发年终奖，他就跟我打哈哈。",
+      "exampleEn": "I asked the boss whether there'd be a year-end bonus this year, and he just kept dodging with jokes.",
+      "meaningZh": "故意用玩笑或含糊的话敷衍，不正面回答",
+      "usageNote": "Casual and slightly critical; describes someone avoiding a real answer without being rude about it.",
+      "level": 6
+    },
+    {
+      "id": "expr:na-bu-zhun",
+      "term": "拿不准",
+      "pinyin": "ná bu zhǔn",
+      "meaningEn": "to be unsure; unable to judge",
+      "register": "spoken",
+      "example": "他这话是开玩笑还是认真的？我真拿不准。",
+      "exampleEn": "Was he joking or being serious? I really can't tell.",
+      "meaningZh": "不能确定，判断不了",
+      "usageNote": "Extremely common everyday phrase; neutral, used for anything you can't decide or predict.",
+      "level": 5
+    },
+    {
+      "id": "expr:bai-jia-zi",
+      "term": "摆架子",
+      "pinyin": "bǎi jià zi",
+      "meaningEn": "to put on airs; to act superior",
+      "register": "spoken",
+      "example": "新来的主管动不动就摆架子，大家都躲着他。",
+      "exampleEn": "The new supervisor puts on airs at every turn, so everyone avoids him.",
+      "meaningZh": "自以为了不起，对人摆出高高在上的姿态",
+      "usageNote": "Critical but common; describes celebrities or bosses being arrogant. Not a curse word.",
+      "level": 6
+    },
+    {
+      "id": "expr:na-hai-yong-shuo",
+      "term": "那还用说",
+      "pinyin": "nà hái yòng shuō",
+      "meaningEn": "obviously; needless to say; of course",
+      "register": "spoken",
+      "example": "他请客你还不去？那还用说，肯定去啊。",
+      "exampleEn": "He's treating—are you really not going? Obviously I'm going.",
+      "meaningZh": "表示答案很明显，不用说也知道",
+      "usageNote": "Very natural conversational filler to strongly agree or point out the obvious; light and friendly.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:nei-bu-xiao-xi",
+    "expr:liu-liang",
+    "expr:xiang-de-mei"
+  ],
+  "mission": {
+    "question": "你觉得陆铭只要第一部的片酬，是真心想回来，还是摆架子前的以退为进？他会提什么条件？",
+    "questionEn": "Do you think Lu Ming asking for his old salary is sincere, or a clever setup before he makes a big demand? What condition do you think he'll set?",
+    "mustUse": [
+      "expr:da-du",
+      "expr:na-bu-zhun"
+    ],
+    "starter": "我打赌陆铭是……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:20:27.968Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9429347826086957,
+    "challengeShare": 0.08967391304347826,
+    "coverageByLevel": {
+      "1": 0.6902173913043478,
+      "2": 0.8043478260869565,
+      "3": 0.8559782608695652,
+      "4": 0.8858695652173914,
+      "5": 0.9103260869565217,
+      "6": 0.9429347826086957,
+      "7": 0.9755434782608695
+    },
+    "aboveLevel": [
+      "经",
+      "主",
+      "剧组",
+      "怨言",
+      "架子",
+      "开口",
+      "怪不得",
+      "哎",
+      "当面"
+    ],
+    "gradedAt": "2026-12-13T03:38:02.126Z"
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-029",
+  "seriesId": "flat-01",
+  "episode": 29,
+  "level": 6,
+  "title": "阿豪的底牌",
+  "teaser": "阿豪被堵在客厅那天到底发生了什么？大雨和阿晴、小周复盘全程，越扒越离谱……",
+  "teaserEn": "What really happened when A-hao got cornered in the living room? Da-yu, A-qing and Xiao-zhou replay the whole scene — and it gets wilder and wilder.",
+  "previously": "上集阿豪被大家堵在门口，他说：\"我知道你们都听说了。我们谈谈吧。\"",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "那天他刚换完鞋，我就把他堵在客厅了。你们猜他第一句说什么？",
+      "en": "The second he finished changing his shoes that day, I blocked him in the living room. Guess what his first line was?",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我抱着猫都不敢喘气，就想打圆场，结果一句没插进去。",
+      "en": "I was holding my cat, barely breathing, trying to smooth things over — but couldn't get a word in.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-yuan-chang"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我直接问：你跟中介到底什么关系？他就开始踢皮球，\"见过几面\"\"你问她\"，就是不正面回答。",
+      "en": "I asked straight out: what's your relationship with the agent? He started passing the buck, \"met a few times\", \"ask her\", never a straight answer.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ti-pi-qiu"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "然后我就忍不住插了一句是吧？",
+      "en": "And then I couldn't help jumping in, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我没别的意思哈，我就是说，那天听见他管中介叫李哥，叫得可亲了，你们懂的。",
+      "en": "No offense meant, but I just mentioned I'd heard him call the agent 'Brother Li' — super affectionately. You all get it.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "你那一句，直接把他的台拆了！我还补了一句：我们说的话，你全当耳边风了？",
+      "en": "That one line of yours knocked the ground out from under him! And I added: did everything we said go in one ear and out the other?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:er-bian-feng",
+        "expr:chai-tai"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我那不就是随口一提嘛……可能是我多想了。但他这套东拉西扯的话术，真能做成PPT存档。",
+      "en": "That was just a casual heads-up... maybe I overthought it. But his whole tangled web of excuses could honestly be made into a PowerPoint.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "后来他招架不住了，先给我打预防针，说'你听了别激动'——我一听这话，心就凉半截。",
+      "en": "Then he couldn't hold up anymore. First he braced me — 'don't freak out when you hear this' — and the moment he said that, my heart sank halfway.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-yu-fang-zhen"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "闹了半天，中介李哥是他表弟！这房子挂牌的事，人家早两个月就知道了。",
+      "en": "After all that, it turns out the agent Li is his cousin! He'd known about the listing two months in advance.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:nao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "所以打那以后他就天天往中介那儿跑，等房价降。合着他不是来解决搬家的事，是在等捡漏。",
+      "en": "So from then on he kept running to the agent every day, waiting for the price to drop. Turns out he wasn't trying to solve the moving problem — he was waiting to snag a bargain.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "他还说他买下来，阿晴就不用搬，'直接当房东房客'。好家伙，可真行啊！",
+      "en": "And he said if he bought it, A-qing wouldn't have to move — 'we'd just be landlord and tenant.' Wow, real classy!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ke-zhen-xing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "他这个人啊，嘴上全是替我着想，心里那点算盘，我在隔壁屋都听见响儿了。",
+      "en": "With him, it's all 'I'm doing this for you' out loud, but the little abacus in his head — I could hear it clicking from the next room.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这不就是想趁乱把房子私下拿下嘛，瞒着全屋人，拿我们当垫脚石，这还用问？",
+      "en": "He just wants to grab the flat on the quiet while things are messy, hiding it from all of us and using us as stepping stones. Isn't it obvious?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我那天被逼急了，说了句大实话：阿晴姐最怕的其实不是搬家，是没人跟她商量。",
+      "en": "I got cornered that day and just said the honest truth: what A-qing fears isn't moving — it's that nobody consults her.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "……那句话说出来，屋里安静得掉根针都听得见。我低着头，半天没接话。",
+      "en": "...After he said that, the room went so quiet you could hear a pin drop. I kept my head down and couldn't respond for the longest time.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "阿豪还想找补，说'我不想伤和气'。我说得了吧，你这叫不伤和气？你这叫暗着来。",
+      "en": "A-hao tried to walk it back: 'I just didn't want to spoil the harmony.' I said please — that's not preserving harmony, that's scheming in the dark.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "而且万一他偷偷交了钱，中间再出什么岔子，这房子可就真跟我们没关系了。",
+      "en": "Besides, if he secretly paid and then something went wrong in the middle, the apartment would truly have nothing to do with us.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "最绝的还在后头。他那会儿手机响了，是中介李哥，他手一抖，按了免提。",
+      "en": "The best part came after. His phone rang — it was the agent — and his hand slipped and hit speaker.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "李哥那大嗓门，全屋都听见了：'跟刘阿姨谈妥了！你出那个数，周末就给你留着，你到底买不买？'",
+      "en": "Brother Li's loud voice filled the room: 'Deal's done with Auntie Liu! You put up that number and it's yours this weekend — so, are you buying or not?'",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "我当时就站起来了。他看着我的眼神，那个表情……唉，你们是没看见。",
+      "en": "I stood up right then. The look on his face when he saw me... ugh, you just had to be there.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我猜他最后是没接这个茬儿。就他那反应，这事儿能成？我看够呛。",
+      "en": "I'm guessing he never took the deal in the end. Given how he reacted? Honestly, doubtful.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我不管他买不买，就说一点：以后谁再拿'为你好'当幌子，我第一个不买账。听明白了没？",
+      "en": "Whether he buys it or not, here's my take: next time anyone hides behind 'it's for your own good,' I'm the first one who won't buy it. Clear?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "行行行，你嗓门最大。可他走的时候跟我说，周末有件事，要当面告诉我……",
+      "en": "Fine, fine, you're the loudest. But when he left he told me there's something he wants to tell me in person this weekend...",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-yuan-chang",
+      "term": "打圆场",
+      "pinyin": "dǎ yuánchǎng",
+      "meaningEn": "to smooth things over; to mediate and defuse an awkward moment",
+      "register": "spoken",
+      "example": "他们俩吵起来了，还是服务员过来打圆场，气氛才缓过来。",
+      "exampleEn": "The two of them started arguing, and it was the waiter who stepped in to smooth things over before the mood eased up.",
+      "meaningZh": "在尴尬或冲突的场面里出面调解、缓和气氛",
+      "usageNote": "很日常，中性偏口语，多用于描述某人出面缓和尴尬气氛，无贬义。",
+      "level": 6
+    },
+    {
+      "id": "expr:ti-pi-qiu",
+      "term": "踢皮球",
+      "pinyin": "tī píqiú",
+      "meaningEn": "to pass the buck; to keep shifting responsibility to someone else",
+      "register": "spoken",
+      "example": "我想退货，客服让我找门店，门店又让我找客服，来回踢皮球。",
+      "exampleEn": "I wanted a refund; customer service told me to go to the store, and the store told me to call customer service — they just kept passing the buck.",
+      "meaningZh": "互相推卸责任，把问题推来推去不给答案",
+      "usageNote": "常用在吐槽办事机构或某人推卸责任时，带批评语气但不粗俗。",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yu-fang-zhen",
+      "term": "打预防针",
+      "pinyin": "dǎ yùfángzhēn",
+      "meaningEn": "to give someone a heads-up; to prepare them for bad news in advance",
+      "register": "spoken",
+      "example": "我先给你打个预防针，下周的方案可能要大改。",
+      "exampleEn": "Let me give you a heads-up first: next week's plan might need a major overhaul.",
+      "meaningZh": "事先提醒对方，让他对后面的事有心理准备",
+      "usageNote": "比喻用法，非常常用，语气轻松，说明'接下来要说的可能不好听'。",
+      "level": 6
+    },
+    {
+      "id": "expr:er-bian-feng",
+      "term": "耳边风",
+      "pinyin": "ěrbiānfēng",
+      "meaningEn": "words that go in one ear and out the other; ignored advice",
+      "register": "spoken",
+      "example": "医生让他少熬夜，他全当耳边风，照天天两点睡。",
+      "exampleEn": "The doctor told him to stop staying up late, but it all went in one ear and out the other — he still sleeps at 2 a.m. every day.",
+      "meaningZh": "把别人的话当没听见，完全不当回事",
+      "usageNote": "常和'当'搭配：当耳边风。带责备语气，指对方不重视你的提醒。",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-le-ban-tian",
+      "term": "闹了半天",
+      "pinyin": "nào le bàntiān",
+      "meaningEn": "so it turns out, after all that...; to think all this fuss was for nothing",
+      "register": "spoken",
+      "example": "闹了半天你根本没去面试，白让我们紧张一整天。",
+      "exampleEn": "So after all that, you never even went to the interview? We worried the whole day for nothing.",
+      "meaningZh": "折腾了半天，最后发现真相（常带恍然大悟或不满）",
+      "usageNote": "口语感叹用法，通常表示'原来如此'加一点不爽或无语。",
+      "level": 5
+    },
+    {
+      "id": "expr:ke-zhen-xing",
+      "term": "可真行",
+      "pinyin": "kě zhēnxíng",
+      "meaningEn": "well, aren't you something (sarcastic); unreal, unbelievable",
+      "register": "spoken",
+      "example": "借我车不说，还加满了最贵的油让我报销？你可真行。",
+      "exampleEn": "You borrowed my car without asking, then filled it with the priciest gas and asked me to cover it? Aren't you something.",
+      "meaningZh": "反话，表示对某人的做法很无语、不满",
+      "usageNote": "典型反讽，语气比'真行'重，常带'好家伙'连用，朋友间吐槽很自然。",
+      "level": 6
+    },
+    {
+      "id": "expr:shang-he-qi",
+      "term": "伤和气",
+      "pinyin": "shāng héqi",
+      "meaningEn": "to hurt the relationship or goodwill between people",
+      "register": "neutral",
+      "example": "合伙做生意最怕的就是钱没赚到，先把多年的交情伤和气了。",
+      "exampleEn": "The worst thing about business partnerships is losing money and ruining a friendship of many years.",
+      "meaningZh": "破坏彼此的友好关系，让双方不愉快",
+      "usageNote": "极常用，多在劝架、谈钱谈利益时出现：'别为这点事伤和气'。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:chai-tai",
+    "expr:mai-zhang",
+    "expr:gou-qiang"
+  ],
+  "mission": {
+    "question": "阿豪瞒着所有人想偷偷买房，你说这算'为阿晴着想'，还是算'趁火打劫'？要是你男朋友这样，你还买他的账吗？",
+    "questionEn": "A-hao secretly planned to buy the apartment while hiding it from everyone. Is that 'looking out for A-qing' or 'taking advantage of the chaos'? If your partner did this, would you still buy their story?",
+    "mustUse": [
+      "expr:da-yu-fang-zhen",
+      "expr:shang-he-qi"
+    ],
+    "starter": "我觉得他这就是想不伤和气才瞒着的，因为……",
+    "partnerRole": "aqing"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:28:10.789Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.937037037037037,
+    "challengeShare": 0.08333333333333333,
+    "coverageByLevel": {
+      "1": 0.6444444444444445,
+      "2": 0.7851851851851852,
+      "3": 0.85,
+      "4": 0.8851851851851852,
+      "5": 0.9203703703703704,
+      "6": 0.937037037037037,
+      "7": 0.9722222222222222
+    },
+    "aboveLevel": [
+      "喘",
+      "正面",
+      "扯",
+      "截",
+      "好家伙",
+      "着想",
+      "算盘",
+      "趁",
+      "私下",
+      "瞒",
+      "垫",
+      "实话",
+      "岔",
+      "抖",
+      "免",
+      "妥",
+      "眼神",
+      "唉",
+      "当面"
+    ],
+    "gradedAt": "2026-12-13T01:51:15.110Z"
+  }
+}

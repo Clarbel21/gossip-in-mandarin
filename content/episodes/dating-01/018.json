@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-018",
+  "seriesId": "dating-01",
+  "episode": 18,
+  "level": 6,
+  "title": "小雅被安排相亲了",
+  "teaser": "苏苏妈妈把手伸向了小雅，结果相亲对象是个能跟她吵一晚上的大学老师。",
+  "teaserEn": "Susu's mom sets up Xiaoya on a blind date — and the guy turns out to be a professor who can argue with her all night.",
+  "previously": "老板想要回他爸留下的配方，小雅翻出当年的转让合同：配方那一页，老板根本没签字。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "我把你们俩约到老地方，是因为我刚听到风声——苏苏阿姨的人才库，把小雅也排进去了。",
+      "en": "I got you both here because I just heard through the grapevine — Susu's mom's \"talent pool\" has Xiaoya in it now.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "哎呀，我妈又来了。我先把毛肚下了，这个话题配辣锅。",
+      "en": "Ugh, my mom's at it again. Let me drop the tripe in first — this topic pairs well with spicy broth.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。消息从哪儿来的？健身房更衣室吧？这种话过三个人嘴，能添油加醋成什么版本我都想好了。",
+      "en": "Stop. Where did this come from? The gym locker room? After passing through three mouths, I can imagine how exaggerated it's gotten.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "好吧我招了，是真的。我妈碍于面子答应了人家，说是给老同事一个交代，就当帮妈妈卖个人情嘛。",
+      "en": "Fine, I confess, it's true. My mom agreed out of face-saving — her old colleague needed a favor, so think of it as doing Mom a favor.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ai-yu-mian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "犯不着。你妈的面子是你妈的，我的周末是我的。",
+      "en": "Not worth it. Your mom's face is her business; my weekend is mine.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-bu-zhao"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你看，我就知道你这么说，所以才一直没告诉你呀……哎毛肚熟了你们别抢。",
+      "en": "See, I knew you'd say that, that's why I never told you... hey the tripe's ready, don't fight over it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "行吧，我本来也打算去走过场，公事公办，坐下、吃饭、一小时后说公司有事，撤。",
+      "en": "Fine. I was planning to just go through the motions anyway — strictly business: sit down, eat, after an hour say work calls, leave.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zou-guo-chang",
+        "expr:gong-shi-gong-ban"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你这'公司有事'的借口我都听出茧了。然后呢？",
+      "en": "I've heard your 'work calls' excuse so many times. And then what?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "然后对方一来就递名片：大学老师，研究婚恋的。开口第一句，\"您怎么看当代年轻人的婚恋问题？\"",
+      "en": "Then he hands me his card right away: university lecturer, studies relationships. His first line: \"What's your view on young people and marriage today?\"",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的假的？相亲第一句话就这么问？这不纯纯找抬杠吗。",
+      "en": "Seriously? That's the first line on a blind date? That's just asking for a fight, right?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "于是从\"结婚是不是人生必选项\"开始，一路辩到他写的论文，我笑出了声。",
+      "en": "So we started from \"is marriage compulsory in life\" and argued all the way to his own papers. I burst out laughing.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "等等，你笑了？你跟他吵了一晚上还笑？",
+      "en": "Wait, you laughed? You argued with him all night and laughed?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "他句句抬杠，但句句在点上。说实话，好久没人这么认真地陪我过招了。",
+      "en": "He contradicted me at every turn, but every point landed. Honestly, nobody's seriously sparred with me like this in ages.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，这就是节奏合上了！我带会员训练也一样，俩人互相较劲，进步才快。",
+      "en": "I'm telling you, that's your rhythm clicking! Same as training clients — when two people push each other, you improve faster.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你就不能少打个比方？……不过他确实让我发现自己哪儿站不住脚，所以越吵越想吵。",
+      "en": "Can you drop the analogies? ...But he did make me see where my arguments were weak, so the more we argued, the more I wanted to.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "练腿才叫遭罪呢，跟人斗嘴算什么。你俩这叫棋逢对手，我都替你高兴。",
+      "en": "Leg day is real suffering; a debate is nothing. You two are evenly matched — I'm happy for you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qi-feng-dui-shou"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你们帮我分析分析——他多高？做什么研究？收入多少？给我数据，我给这局打个综合评分。",
+      "en": "Help me analyze this — how tall is he? What does he research? What's his income? Give me data and I'll score this match.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你能不能别刨根问底？我肚子都笑疼了，你先让我吃口锅底行不行。",
+      "en": "Can you stop interrogating me? My stomach hurts from laughing — let me eat first, okay?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，人家苏苏也是关心你。要我说，这真是不打不相识。",
+      "en": "Come on, you two, Susu just cares about you. My take: this is a classic case of becoming friends through a fight.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-da-bu-xiang-shi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "就是。不过说真的，他要是知道了你离过婚还这么来劲，这人得另算分。",
+      "en": "Exactly. But seriously — if he knows you're divorced and still shows up like this, he scores differently.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "他知道。我还告诉他我前夫最近联系我了，他愣了三秒，然后说'那是另一个议题'。",
+      "en": "He knows. I even told him my ex has been contacting me lately. He froze for three seconds, then said, 'That's a separate agenda item.'",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "'议题'？相亲聊出学术会议的感觉了，这人有点东西。",
+      "en": "'Agenda item'? Your date sounded like an academic conference. This guy's got something.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "等会儿——他刚发消息了。'下周五，你们上次吃饭的火锅店见？'",
+      "en": "Wait — he just messaged me. 'Next Friday, see you at that hotpot place where you guys eat?'",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "susu",
+      "text": "他怎么知道这个店？我没跟任何人说过——",
+      "en": "How does he know this place? I never told anyone —",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "我也没说过……你们俩，齐刷刷看我干嘛，又不是我告诉他的！",
+      "en": "I didn't tell anyone either... why are you both looking at ME? I'm not the one who told him!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？——下周五，你们说，我去不去？",
+      "en": "Where's the evidence?... So, next Friday — tell me, should I go?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zou-guo-chang",
+      "term": "走过场",
+      "pinyin": "zǒu guò chǎng",
+      "meaningEn": "to go through the motions; to do something as a formality without real effort",
+      "register": "spoken",
+      "example": "新员工培训就是走个过场，签个字就结束了。",
+      "exampleEn": "The new employee training was just a formality — sign a form and it's over.",
+      "meaningZh": "敷衍了事地做样子，不认真对待",
+      "usageNote": "Casual, mildly critical. Use when someone does something just for show. Not rude, but implies the person isn't serious.",
+      "level": 6
+    },
+    {
+      "id": "expr:qi-feng-dui-shou",
+      "term": "棋逢对手",
+      "pinyin": "qí féng duì shǒu",
+      "meaningEn": "to meet one's match; to face an opponent of equal skill",
+      "register": "neutral",
+      "example": "决赛两队水平接近，解说直呼棋逢对手。",
+      "exampleEn": "The two finalists were evenly matched — the commentator kept saying they'd finally met their match.",
+      "meaningZh": "遇到实力相当的对手，常带兴奋感",
+      "usageNote": "Often positive and excited, used for competition, debate or games where both sides are evenly matched. No negative tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-da-bu-xiang-shi",
+      "term": "不打不相识",
+      "pinyin": "bù dǎ bù xiāng shí",
+      "meaningEn": "no fight, no friendship — people often become friends after clashing",
+      "register": "spoken",
+      "example": "他俩当年在公司吵到拍桌子，现在成了最好的搭档，真是不打不相识。",
+      "exampleEn": "They once argued so hard they slammed tables at the office — now they're best partners. No fight, no friendship.",
+      "meaningZh": "经过冲突或争执反而认识了、成了朋友",
+      "usageNote": "Lighthearted idiom used when two people who argued or competed end up getting along. Warm, humorous tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:tai-gang",
+      "term": "抬杠",
+      "pinyin": "tái gàng",
+      "meaningEn": "to bicker for the sake of it; to deliberately argue against someone",
+      "register": "spoken",
+      "example": "我说天冷该加衣服，他偏说冷是一种心理暗示，他就爱跟我抬杠。",
+      "exampleEn": "I said it's cold and he should add a layer; he insisted cold is just a psychological suggestion. He loves arguing with me for sport.",
+      "meaningZh": "故意跟人唱反调、争辩，常不带正经目的",
+      "usageNote": "Very common colloquial verb. Slightly negative when describing someone who argues just to argue, but can be playful among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:tian-you-jia-cu",
+      "term": "添油加醋",
+      "pinyin": "tiān yóu jiā cù",
+      "meaningEn": "to embellish or exaggerate a story as it spreads",
+      "register": "spoken",
+      "example": "这事本来很小，传到群里就被添油加醋，变成大新闻了。",
+      "exampleEn": "This was originally a small matter, but after getting exaggerated in the group chat it became huge news.",
+      "meaningZh": "转述时夸大、增加细节，使事情失真",
+      "usageNote": "Used for gossip and rumors. Mildly critical of the storyteller, but common and not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:pao-gen-wen-di",
+      "term": "刨根问底",
+      "pinyin": "páo gēn wèn dǐ",
+      "meaningEn": "to dig for every last detail; to question relentlessly",
+      "register": "spoken",
+      "example": "我随口提了一句加班，我妈立刻刨根问底，问我在哪个项目、跟谁加班。",
+      "exampleEn": "I mentioned overtime in passing and my mom immediately dug for every detail — which project, who I was working with.",
+      "meaningZh": "追究底细，追问到底，不放过细节",
+      "usageNote": "Describes someone asking too many questions. Can be neutral or mildly annoying depending on tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:ai-yu-mian-zi",
+      "term": "碍于面子",
+      "pinyin": "ài yú miàn zi",
+      "meaningEn": "for the sake of saving face; because one doesn't want to lose face",
+      "register": "neutral",
+      "example": "他其实不想借车给亲戚，碍于面子还是把钥匙给了。",
+      "exampleEn": "He didn't really want to lend his car to that relative, but for face's sake he handed over the keys.",
+      "meaningZh": "因为顾及情面而不得不做某事",
+      "usageNote": "Common phrase explaining why someone did something reluctantly. Neutral, slightly explanatory tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:gong-shi-gong-ban",
+    "expr:fan-bu-zhao"
+  ],
+  "mission": {
+    "question": "你觉得小雅该不该赴这个约？跟一个总跟自己抬杠的人，能处成对象吗？",
+    "questionEn": "Do you think Xiaoya should go? Can someone who argues with you all the time actually become a partner?",
+    "mustUse": [
+      "expr:tai-gang",
+      "expr:qi-feng-dui-shou"
+    ],
+    "starter": "我觉得这局棋逢对手，但是……",
+    "partnerRole": "susu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:30:41.913Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9455252918287937,
+    "challengeShare": 0.09496124031007752,
+    "coverageByLevel": {
+      "1": 0.622568093385214,
+      "2": 0.7568093385214008,
+      "3": 0.8287937743190662,
+      "4": 0.8793774319066148,
+      "5": 0.914396887159533,
+      "6": 0.9455252918287937,
+      "7": 0.9727626459143969
+    },
+    "aboveLevel": [
+      "哎呀",
+      "更衣室",
+      "情",
+      "哎",
+      "撤",
+      "借口",
+      "开口",
+      "选项",
+      "辩",
+      "较劲",
+      "斗",
+      "说真的",
+      "愣",
+      "火锅"
+    ],
+    "gradedAt": "2026-12-13T02:42:30.896Z"
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-034",
+  "seriesId": "family-01",
+  "episode": 34,
+  "level": 6,
+  "title": "二舅成门卫了",
+  "teaser": "二舅突然回老家小学当门卫，天天发孩子照片，全家头一回觉得他靠谱了？",
+  "teaserEn": "Second Uncle suddenly becomes a school gatekeeper back home, posting photos of the kids every day—is the family finally buying it?",
+  "previously": "佳佳去陈之远的咖啡店看了一下午，出来只说了一句：账是真的，人也是真的。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，你看群了没？二舅发了张照片，站在小学门口，穿着保安制服，笑得特别灿烂。",
+      "en": "Sis, did you see the group? Second Uncle posted a photo standing at the primary-school gate in a security uniform, grinning ear to ear.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不会吧，他还发照片？这不是十年不发一条的人吗。",
+      "en": "No way, he posts photos? Isn't he the guy who hasn't sent a single message in ten years?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。他还配了行字：从此守护祖国花朵。",
+      "en": "Mom's next door, let me keep it down. He even added a caption: 'From now on, guarding the nation's flowers.'",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你们讲，二舅这是改头换面了，回老家小学当门卫去了。",
+      "en": "Let me tell you both—Second Uncle has turned over a whole new leaf; he went back to his hometown to work as a gatekeeper at the elementary school.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gai-tou-huan-mian"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "害，妈，你这条语音六十秒，听得我脑仁疼。重点到底是什么呀？",
+      "en": "Ugh, Mom, your voice message was sixty seconds, my head hurts. What's the point?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "重点是他现在天天给孩子们拍照发群里，谁家孩子摔了磕了，他第一个知道。",
+      "en": "The point is he now takes photos of the kids and posts them in the group every day. If any kid takes a tumble, he's the first to know.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不至于吧，他？当年搞果园生意亏成那样的人？",
+      "en": "Him? Really? The guy who lost so much on that orchard business?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "对啊，折腾半天一分钱没剩，全家跟他差点闹掰。这回转性了？",
+      "en": "Right, after all that fuss he didn't have a cent left, and the whole family nearly fell out with him. And now he's turned over a new leaf?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-teng-ban-tian",
+        "expr:nao-bai"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你注意到没有，门卫还得管车辆进出呢，他驾照都被吊销过。",
+      "en": "Did you notice? A gatekeeper has to manage cars coming in and out, and his license was once revoked.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "害，我偷听到我妈打电话，说校方对他面试就是走过场，聊了聊当天就让他上岗了。",
+      "en": "Ugh, I overheard Mom on the phone—the school just went through the motions with his interview, and he started that same day after a quick chat.",
+      "tone": "hook",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zou-guo-chang"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "当天？正常招个门卫，简历审核这一关都过不了吧。",
+      "en": "Same day? Normally a gatekeeper hire can't even get past the resume screening.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "这么一说，是不是有人打了招呼？我考公面试还得抽签呢，服了。",
+      "en": "Put that way, did someone pull strings? I have to draw lots just for my civil-service interview, I'm done.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-me-yi-shuo"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，你少打听。打不打招呼我不知道，反正现在孩子安全有了保障。",
+      "en": "Wang Hao, stop snooping. Whether someone pulled strings I don't know, but the kids are safe now, that's what matters.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "咱们就事论事啊，别看门卫这活儿不起眼，能让孩子上下学有个人守着，也是好事。",
+      "en": "Let's stick to the matter at hand—the gatekeeper job may not sound glamorous, but having someone watch the kids at drop-off and pickup is a good thing.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-kan",
+        "expr:jiu-shi-lun-shi"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "他以前从来没这么踏实过，这回我看他是真靠谱了。",
+      "en": "He's never been this steady before; this time I really think he's become reliable.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kao-pu"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "多谢提醒，我差点忘了他是全家的良心了。",
+      "en": "Thanks for the reminder—I almost forgot he's the family's shining conscience now.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "有一说一，他要真改好了，对孩子们是好事；就怕他先立人设，后面另有安排。",
+      "en": "To be fair, if he's genuinely reformed, it's good for the kids; I just worry he's building an image first with something else planned behind it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:you-yi-shuo-yi"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，后面那句是中文吗？你就说，他到底是浪子回头还是憋大招。",
+      "en": "Sis, was that second half even Chinese? Just say it—is he genuinely back on track, or cooking up something big?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "说到底，一个十年不回家的人突然守着老家，图什么，得看他下一步。",
+      "en": "At the end of the day, someone who avoided home for ten years suddenly guarding it—his next move will tell us what he's after.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-dao-di"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂。哎对了，姥姥在群里发语音了，她头一回用这个。",
+      "en": "You young people don't get it. Oh right—Grandma sent a voice message in the group, her first time using it.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "她说了什么？该不会是一条一条慢慢念的那种吧？",
+      "en": "What did she say? Don't tell me she read it out character by character, super slowly?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "她说明年清明，全家回老家给姥爷上坟，让二舅带路。",
+      "en": "She said next Qingming, the whole family goes back to sweep Grandpa's grave, and Second Uncle leads the way.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "带路？老家二舅熟门熟路，用得着带吗？这里头有事。",
+      "en": "Lead the way? Second Uncle knows that town like the back of his hand—why would he need to? Something's up.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我就随口一问，会不会上坟是幌子，姥姥另有安排？",
+      "en": "Just asking casually, but could the grave-sweeping be a cover, with Grandma having other plans?",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "嘘，姥姥的语音我听了三遍，她后头还小声嘟囔了一句，我没听清。",
+      "en": "Shh, I've played Grandma's message three times—she murmured something quietly at the end and I couldn't catch it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，你们俩四只耳朵，愣是听不清一句。行了，清明见分晓。",
+      "en": "Unbelievable—the two of you with four ears between you can't make out one sentence. Fine, we'll find out at Qingming.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "反正清明一到，是真改过还是在演戏，一看就知道。",
+      "en": "Anyway, come Qingming, we'll see right away whether he's really changed or just putting on a show.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:kao-pu",
+      "term": "靠谱",
+      "pinyin": "kào pǔ",
+      "meaningEn": "reliable; dependable; trustworthy",
+      "register": "spoken",
+      "example": "他借我的书从来按时还，这人挺靠谱的。",
+      "exampleEn": "He always returns my books on time—he's pretty dependable.",
+      "meaningZh": "可靠，值得信赖",
+      "usageNote": "Very common colloquial praise. '不靠谱' means unreliable. Casual, friendly tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:gai-tou-huan-mian",
+      "term": "改头换面",
+      "pinyin": "gǎi tóu huàn miàn",
+      "meaningEn": "to change one's appearance; to turn over a new leaf (often superficially)",
+      "register": "neutral",
+      "example": "这家店改头换面重新装修，菜品还是老样子。",
+      "exampleEn": "The restaurant got a full makeover, but the dishes are still the same old ones.",
+      "meaningZh": "只改外表或形式，有时带讽刺：换汤不换药",
+      "usageNote": "Can be neutral or slightly ironic—often implies the change is only on the surface. Common in daily speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-kan",
+      "term": "别看",
+      "pinyin": "bié kàn",
+      "meaningEn": "don't be fooled by; despite; even though (introducing a contrast)",
+      "register": "spoken",
+      "example": "别看他个子小，力气比谁都大。",
+      "exampleEn": "Don't be fooled by his small build—he's stronger than anyone.",
+      "meaningZh": "虽然……但是……，别被表面迷惑",
+      "usageNote": "Spoken pattern to introduce something surprising given someone's appearance or situation. Neutral, very natural.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-yi-shuo-yi",
+      "term": "有一说一",
+      "pinyin": "yǒu yī shuō yī",
+      "meaningEn": "to be honest; to be fair; to tell it like it is",
+      "register": "spoken",
+      "example": "有一说一，他家咖啡是贵，但确实好喝。",
+      "exampleEn": "To be fair, their coffee is pricey, but it really is good.",
+      "meaningZh": "实事求是地说话，不夸大不偏袒",
+      "usageNote": "Popular internet-era phrase but now fully mainstream. Used to signal you're about to give a frank, fair opinion.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-guo-chang",
+      "term": "走过场",
+      "pinyin": "zǒu guò chǎng",
+      "meaningEn": "to go through the motions; to do something as a mere formality",
+      "register": "spoken",
+      "example": "这次检查就是走过场，十分钟就结束了。",
+      "exampleEn": "The inspection was just going through the motions—it lasted ten minutes.",
+      "meaningZh": "做样子应付一下，不认真办",
+      "usageNote": "Slightly critical—implies a process was fake or empty. Common when talking about interviews, inspections, meetings.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-dao-di",
+      "term": "说到底",
+      "pinyin": "shuō dào dǐ",
+      "meaningEn": "at the end of the day; when it comes down to it",
+      "register": "spoken",
+      "example": "说到底，吵架的原因还是钱没谈拢。",
+      "exampleEn": "At the end of the day, the argument was really about money.",
+      "meaningZh": "归根结底，把话说透了",
+      "usageNote": "Used to introduce the core point after discussion. Neutral, natural in both speech and writing.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-me-yi-shuo",
+      "term": "这么一说",
+      "pinyin": "zhè me yī shuō",
+      "meaningEn": "now that you mention it; put that way",
+      "register": "spoken",
+      "example": "这么一说，他昨天请假可能真有事。",
+      "exampleEn": "Now that you mention it, him taking leave yesterday might have been for something real.",
+      "meaningZh": "经你这么提醒，我意识到……",
+      "usageNote": "Used when someone's comment makes you see things differently. Very common conversational connector.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhe-teng-ban-tian",
+    "expr:nao-bai",
+    "expr:jiu-shi-lun-shi"
+  ],
+  "mission": {
+    "question": "你觉得二舅这回当门卫是真心改过，还是又在铺垫什么大动作？站哪边？",
+    "questionEn": "Do you think Second Uncle taking the gatekeeper job is a genuine change of heart, or is he setting up some bigger move? Which side are you on?",
+    "mustUse": [
+      "expr:kao-pu",
+      "expr:gai-tou-huan-mian"
+    ],
+    "starter": "我倾向于觉得他是……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:49:43.138Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9070247933884298,
+    "challengeShare": 0.1360824742268041,
+    "coverageByLevel": {
+      "1": 0.6033057851239669,
+      "2": 0.7293388429752066,
+      "3": 0.7933884297520661,
+      "4": 0.8367768595041323,
+      "5": 0.8698347107438017,
+      "6": 0.9070247933884298,
+      "7": 0.9710743801652892
+    },
+    "aboveLevel": [
+      "穿着",
+      "制服",
+      "灿烂",
+      "守护",
+      "磕",
+      "果园",
+      "进出",
+      "吊销",
+      "上岗",
+      "审核",
+      "抽签",
+      "打招呼",
+      "不知",
+      "保障",
+      "活儿",
+      "不起眼",
+      "良心",
+      "设",
+      "浪",
+      "憋",
+      "哎",
+      "清明",
+      "姥爷",
+      "坟",
+      "带路",
+      "愣",
+      "演戏"
+    ],
+    "gradedAt": "2026-12-13T04:00:32.931Z"
+  }
+}

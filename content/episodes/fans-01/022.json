@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-022",
+  "seriesId": "fans-01",
+  "episode": 22,
+  "level": 6,
+  "title": "收视买了吗",
+  "teaser": "磊哥手里握着实锤，发还是不发？材料一翻，付款人那栏让三个人当场沉默。",
+  "teaserEn": "Brother Lei holds hard evidence of rigged ratings—but the payer's name on the invoice silences the whole chat.",
+  "previously": "江屿发了他和杰姐十年前的合影，原来杰姐是他的亲表姐。磊哥却收到一份匿名材料：江屿新剧的收视，确实买过。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "都到齐了吧？先说个事儿，我今天搞到东西了，你们猜是什么。",
+      "en": "Everyone's here? Quick heads-up: I got my hands on something today. Guess what.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！别卖关子了，快说，是不是哥哥的料？",
+      "en": "No! Listen to me! Stop with the suspense—out with it, is it tea about our guy?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细，只能说跟新剧的收视率有关。",
+      "en": "I can't go into too much detail. Let's just say it's about the new drama's ratings.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "就这？你上周也说搞到东西了，结果截图是三个月前的旧闻。",
+      "en": "That's it? Last week you also 'got something,' and it turned out to be a three-month-old screenshot.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "我说呢，怎么总被你们看不起。行，发你们群里了，自己看。",
+      "en": "No wonder you guys never respect me. Fine, I just sent it to the group, look yourselves.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "一份内部材料，写着哥哥新剧的收视是买来的。我现在真是两难：发了有流量，万一假的，我这招牌就砸了。",
+      "en": "An internal document saying the new drama's ratings were bought. I'm really torn here: publishing gets traffic, but if it's fake, my reputation's done.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liang-nan"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不可能！绝对不可能！我们哥哥根本不需要买收视，肯定是假料号瞎编的！",
+      "en": "Impossible! Absolutely not! Our guy doesn't need to buy ratings—it's definitely some fake account making things up!",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？材料上付款人是谁？光喊不可能有什么用？",
+      "en": "Where's the evidence? Who's the payer on the document? Screaming 'impossible' gets you nowhere.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "多谢提醒啊，用不着你教我护哥哥。反正我看这材料就来气。",
+      "en": "Thanks for the tip, but I don't need you to teach me how to defend our guy. This document just makes me mad.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:duo-xie-ti-xing"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你是粉丝当然信他，我是观众，我只看数据。咱俩就这么抬杠，抬到天亮也没结果。",
+      "en": "You're a fan so of course you believe him. I'm just a viewer, I only look at data. If we keep butting heads like this till dawn, it won't settle anything.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "你俩别抬了，这事儿现在真说不清，咱们得先掂量掂量再动。",
+      "en": "You two, quit bickering. This thing honestly can't be called either way right now—let's weigh it carefully before we move.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dian-liang",
+        "expr:shuo-bu-qing"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "话说回来，杰姐刚辞职，材料紧接着就流出来，时间点太巧了，说不定有人做局。",
+      "en": "Come to think of it, Jie jie just resigned and the document leaks right after. The timing's too perfect—someone might be setting a trap.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "我说呢，怪不得这材料来得这么顺利，我还以为自己运气好呢。",
+      "en": "No wonder the document came to me so easily—I thought I was just lucky.",
+      "tone": "twist",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "做局也轮不到害哥哥啊！为了抢收视第一，剧组那些人什么事干不出来？",
+      "en": "Even if it's a setup, why target our guy? To grab the number-one rating spot, those drama people would do anything!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你现在倒是一蹦三尺高地护着他了。粉丝到处刷屏，评论区已经吵翻天了。",
+      "en": "Look at you, jumping three feet high to defend him now. Fans are spamming everywhere and the comment section has exploded.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那叫维权！地铁上公交上都有人在聊这剧，我坐下时旁边一个大姐都在问是不是真的。",
+      "en": "That's standing up for him! People on the subway and buses are all talking about the drama—even this lady next to me asked if it's true.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "懂了懂了，现在全城都在吃这个瓜。这条要是真发出去，标题我都想好了。",
+      "en": "Got it, the whole city is munching on this gossip. If we really publish, I've already got my headline.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……你们爱发就发，我才没当回事。我就是随口问问后面写了什么。",
+      "en": "...Publish it if you want, I don't care. I was just casually asking what the last page says.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你这声音抖成这样，还没当回事呢。",
+      "en": "Your voice is shaking like that and you 'don't care'?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "行了行了，别伤和气。走一步看一步，先查钱是从哪儿出来的。",
+      "en": "Okay okay, let's not spoil the mood. We'll take it one step at a time—first trace where the money came from.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu",
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "对了，材料最后一页我还没给你们看，付款人那栏有名字。",
+      "en": "By the way, I haven't shown you the last page—the payer column has a name on it.",
+      "tone": "hook",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "leige",
+      "text": "……写着，林晚晚工作室。",
+      "en": "...It says: Lin Wanwan's studio.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不会吧不会吧，绝对搞错了，重发一遍我看！",
+      "en": "No way, no way—it's got to be a mistake, resend it, let me look again!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "……离谱。她自己买自己剧的收视？还是有人栽赃她？",
+      "en": "...Absurd. Did she buy ratings for her own drama? Or is someone framing her?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:li-pu"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:liang-nan",
+      "term": "两难",
+      "pinyin": "liǎng nán",
+      "meaningEn": "caught in a dilemma; torn between two bad options",
+      "register": "neutral",
+      "example": "加班能多挣钱，回家能陪爸妈，我真是两难。",
+      "exampleEn": "Working overtime earns more money, but going home means time with my parents—I'm really torn.",
+      "meaningZh": "两边都为难，不好选择",
+      "usageNote": "常用搭配“进退两难”“陷入两难”，语气中性，书面口语都能用。",
+      "level": 6
+    },
+    {
+      "id": "expr:dian-liang",
+      "term": "掂量",
+      "pinyin": "diān liang",
+      "meaningEn": "to weigh things up; to think over the pros and cons before acting",
+      "register": "spoken",
+      "example": "房租涨了这么多，辞职前你掂量掂量。",
+      "exampleEn": "Rent has gone up so much—think it over before you quit.",
+      "meaningZh": "做事前考虑清楚分量和后果",
+      "usageNote": "口语词，常带“掂量掂量”重叠形式，提醒别人别冲动时用，语气较缓和。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-bu-qing",
+      "term": "说不清",
+      "pinyin": "shuō bu qīng",
+      "meaningEn": "hard to say; can't be determined clearly",
+      "register": "spoken",
+      "example": "他俩到底谁先动的手，真说不清。",
+      "exampleEn": "Who threw the first punch between those two? Honestly can't say.",
+      "meaningZh": "情况复杂，无法下结论",
+      "usageNote": "非常口语，表示真假、对错难以判断，语气中性。",
+      "level": 5
+    },
+    {
+      "id": "expr:tai-gang",
+      "term": "抬杠",
+      "pinyin": "tái gàng",
+      "meaningEn": "to bicker for the sake of arguing; to deliberately contradict someone",
+      "register": "spoken",
+      "example": "我说东他偏说西，跟我爸吃饭总得抬杠。",
+      "exampleEn": "I say east, he insists west—dinner with my dad always turns into pointless arguing.",
+      "meaningZh": "故意唱反调、争辩，不讲道理地拌嘴",
+      "usageNote": "口语，略带责备意味，说别人“爱抬杠”是嫌他爱争。",
+      "level": 6
+    },
+    {
+      "id": "expr:duo-xie-ti-xing",
+      "term": "多谢提醒",
+      "pinyin": "duō xiè tí xǐng",
+      "meaningEn": "thanks for the heads-up (often said sarcastically)",
+      "register": "spoken",
+      "example": "我知道会下雨，多谢提醒啊。",
+      "exampleEn": "I know it's going to rain. Thanks for the heads-up.",
+      "meaningZh": "谢谢提醒，常带讽刺口气",
+      "usageNote": "字面客气，实际常用来反呛别人多管闲事，注意语气。",
+      "level": 5
+    },
+    {
+      "id": "expr:hua-shuo-hui-lai",
+      "term": "话说回来",
+      "pinyin": "huà shuō huí lái",
+      "meaningEn": "having said that; but then again; back to the point",
+      "register": "spoken",
+      "example": "他确实小气，话说回来，借钱从来不少还。",
+      "exampleEn": "He is stingy, but then again, he's never short when repaying borrowed money.",
+      "meaningZh": "话题转回或换角度再说",
+      "usageNote": "口语转场词，把话题拉回来或补充另一面，语气自然。",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-yi-bu-kan-yi-bu",
+      "term": "走一步看一步",
+      "pinyin": "zǒu yī bù kàn yī bù",
+      "meaningEn": "to take things one step at a time; figure it out as you go",
+      "register": "spoken",
+      "example": "先到那个城市再说，走一步看一步吧。",
+      "exampleEn": "Let's just get to that city first and figure things out as we go.",
+      "meaningZh": "不急着定计划，边做边看情况",
+      "usageNote": "俗语，情况不明、没法做长远打算时用，语气随意。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:wo-shuo-ne",
+    "expr:li-pu",
+    "expr:shang-he-qi"
+  ],
+  "mission": {
+    "question": "材料付款人写着林晚晚工作室——你觉得是她自己花的钱，还是有人故意栽赃她？要是你手里这份材料，你发不发？",
+    "questionEn": "The payer is Lin Wanwan's studio—do you think she paid for it herself, or someone's framing her? If you had this file, would you publish it?",
+    "mustUse": [
+      "expr:liang-nan",
+      "expr:zou-yi-bu-kan-yi-bu"
+    ],
+    "starter": "我倒觉得……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:34:29.751Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9403669724770642,
+    "challengeShare": 0.10091743119266056,
+    "coverageByLevel": {
+      "1": 0.6238532110091743,
+      "2": 0.7637614678899083,
+      "3": 0.8279816513761468,
+      "4": 0.8830275229357798,
+      "5": 0.9128440366972477,
+      "6": 0.9403669724770642,
+      "7": 0.9793577981651376
+    },
+    "aboveLevel": [
+      "收视率",
+      "截",
+      "流量",
+      "招牌",
+      "砸",
+      "瞎",
+      "付款",
+      "粉丝",
+      "紧接着",
+      "怪不得",
+      "剧组",
+      "蹦",
+      "抖",
+      "栏",
+      "栽"
+    ],
+    "gradedAt": "2026-12-13T02:28:32.748Z"
+  }
+}

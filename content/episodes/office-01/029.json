@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-029",
+  "seriesId": "office-01",
+  "episode": 29,
+  "level": 6,
+  "title": "八年前那口锅",
+  "teaser": "周姐终于开口了：八年前那家公司，她也是这么被算计的。",
+  "teaserEn": "Zhou Jie finally opens up: eight years ago, she got framed the exact same way.",
+  "previously": "周姐终于说出，她和Kevin八年前在另一家公司共事过，还说了一句：他以前，也这么干过一次。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，周姐，你先别走，就两分钟。外面传得可厉害了，你听不听？",
+      "en": "Hey hey, Zhou Jie, don't go yet, just two minutes. The rumors are flying out there — do you want to hear or not?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……说吧。反正茶水间这地方，也不是第一次听新闻了。",
+      "en": "...Go ahead. This break room isn't exactly new to me hearing \"news.\"",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "他们说八年前你在老东家也泄过密，说得有鼻子有眼，连日期都有。",
+      "en": "They say you leaked secrets at your old company eight years ago too — told in vivid detail, even with dates.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "还有人说你在那边就是栽了跟头才跳的槽。是真的吗？",
+      "en": "Some even say you fell hard over there and that's why you changed jobs. Is it true?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "传得这么细啊……行，我讲。八年前，我带的项目方案，泄给了对手。",
+      "en": "The rumors are that detailed, huh... Fine, I'll tell it. Eight years ago, the project proposal I led got leaked to a competitor.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "最后查来查去，是我背了黑锅，走的人是我。委屈了三年，只能忍气吞声。",
+      "en": "In the end, after all the digging, I was the one who took the blame, and I was the one who left. I swallowed my grievances for three years.",
+      "tone": "confiding",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:ren-qi-tun-sheng"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不会吧……那你后来怎么翻身的？",
+      "en": "No way... Then how did you turn things around later?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那份方案的原件我一直留着。前年行业里出了新版规范，我靠它翻了案，才站到今天。",
+      "en": "I kept the original proposal all along. Two years ago when the industry issued new standards, I used it to clear my name — that's how I got where I am.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "等等。当年嫁祸你的，具体是谁？名字说了吧。",
+      "en": "Wait. Back then, who framed you exactly? Say the name.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jia-huo"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那人的前科，我一清二楚。手法，跟现在这位新总监，一模一样。",
+      "en": "I know that person's record inside out. Their method — identical to our current new director's.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:qian-ke"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "一模一样？！不是，你等等——你意思是Kevin——诶，他那简历是真是假啊？",
+      "en": "Identical?! Wait wait — you mean Kevin— hey, is his résumé even real?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "我看过。海归，名校毕业，履历写得挺漂亮。",
+      "en": "I've seen it. Studied abroad, top university, a very pretty résumé.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "丽丽还说过，他在国外拿过好几个大奖。这么优秀的人会泄密？",
+      "en": "Lili said he won several big awards abroad. Would someone that accomplished leak secrets?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "能力跟人品是两回事。你品，你细品。",
+      "en": "Ability and character are two different things. Think about it.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "网上还有人传他学历是买的呢，也传得有鼻子有眼。传闻这种东西，别全信。",
+      "en": "People online even say he bought his degree, with all the details. Don't believe everything you hear.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "唉，听完心里真不是滋味。周姐，要不我直接去捅给王总？",
+      "en": "Ugh, hearing this feels awful. Zhou Jie, should I just go straight to the boss with it?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "别。听姐一句，职场里嚼舌根没好下场。当年我就是太冲动，才吃了大亏。",
+      "en": "Don't. Listen to me — gossiping in the workplace never ends well. Back then I was too impulsive, and that's what cost me.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "胳膊拧不过大腿。他现在是总监，你在他面前冲动，吃亏的还是自己。",
+      "en": "Your arm can't out-wrestle a thigh. He's the director now — act rashly in front of him and you're the one who suffers.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可是干看着，你不憋屈吗？",
+      "en": "But just sitting and watching — doesn't that feel suffocating?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "话说回来，你手里留着证据。翻旧账这事，未必是坏事吧？",
+      "en": "That said, you're holding evidence. Digging up old accounts isn't necessarily a bad thing, is it?",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:hua-shuo-hui-lai",
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "呵，你这是逼我表态呢。行吧，明天之前，我自己拿主意。",
+      "en": "Ha, you're forcing me to take a stand. Fine — before tomorrow, I'll decide for myself.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，手机响了。Kevin在群里发通知：明天上午十点，新项目启动会，王总亲自到场。",
+      "en": "Oh no, my phone's buzzing. Kevin posted in the group: tomorrow ten a.m., new project kickoff, the boss attending in person.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "这个会，来得也太巧了吧？",
+      "en": "This meeting's timing is way too convenient, no?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以明天开会之前，咱们得先想好怎么办。",
+      "en": "So before the meeting tomorrow, we'd better work out what to do.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ren-qi-tun-sheng",
+      "term": "忍气吞声",
+      "pinyin": "rěn qì tūn shēng",
+      "meaningEn": "to swallow one's anger and stay silent",
+      "register": "spoken",
+      "example": "被客户骂了半天，他也只能忍气吞声，毕竟工作不好找。",
+      "exampleEn": "He got yelled at by the client for ages and could only swallow it — jobs aren't easy to find these days.",
+      "meaningZh": "受了气也不敢说出来，只能默默忍着",
+      "usageNote": "Describes forced, suppressed endurance; often used with 只能 or 委屈. Neutral, common in real life.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-bi-zi-you-yan",
+      "term": "有鼻子有眼",
+      "pinyin": "yǒu bízi yǒu yǎn",
+      "meaningEn": "(of a story/rumor) told in vivid, convincing detail",
+      "register": "spoken",
+      "example": "他把那次旅行讲得有鼻子有眼，好像自己真去过似的。",
+      "exampleEn": "He told that travel story in such vivid detail, like he'd actually been there.",
+      "meaningZh": "形容传闻说得活灵活现、细节俱全",
+      "usageNote": "Used about rumors or stories that sound detailed and believable — often with a hint that they might not be true. Colloquial, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-she-gen",
+      "term": "嚼舌根",
+      "pinyin": "jiáo shégēn",
+      "meaningEn": "to gossip behind people's backs",
+      "register": "spoken",
+      "example": "办公室里最爱嚼舌根的就是那几个人，别跟他们聊私事。",
+      "exampleEn": "The biggest office gossips are those few people — don't discuss private matters with them.",
+      "meaningZh": "背后说人闲话、搬弄是非",
+      "usageNote": "Disapproving tone — criticizing gossip itself. Used when telling someone to stop spreading talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-shuo-hui-lai",
+      "term": "话说回来",
+      "pinyin": "huà shuō huílái",
+      "meaningEn": "that said / but then again",
+      "register": "spoken",
+      "example": "这车是贵，话说回来，安全性能确实没得挑。",
+      "exampleEn": "This car is expensive — that said, its safety ratings really can't be faulted.",
+      "meaningZh": "换个角度再说；转折引入另一面",
+      "usageNote": "Discourse marker to shift perspective or add a counterpoint after agreeing. Neutral, very common.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:jia-huo",
+    "expr:qian-ke",
+    "expr:fan-jiu-zhang"
+  ],
+  "mission": {
+    "question": "周姐手里明明留着证据，你觉得她该不该在明天启动会之前，把Kevin的前科直接捅给王总？还是继续忍气吞声，走一步看一步？",
+    "questionEn": "Zhou Jie clearly has evidence on Kevin. Should she go straight to the boss before tomorrow's meeting, or keep quiet and play it by ear?",
+    "mustUse": [
+      "expr:ren-qi-tun-sheng"
+    ],
+    "starter": "我觉得周姐不该再忍气吞声了，因为……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:44:52.437Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9183673469387755,
+    "challengeShare": 0.1116751269035533,
+    "coverageByLevel": {
+      "1": 0.6045918367346939,
+      "2": 0.7576530612244898,
+      "3": 0.8086734693877551,
+      "4": 0.8571428571428571,
+      "5": 0.9005102040816326,
+      "6": 0.9183673469387755,
+      "7": 0.9719387755102041
+    },
+    "aboveLevel": [
+      "泄",
+      "栽",
+      "槽",
+      "委屈",
+      "泄密",
+      "人品",
+      "学历",
+      "传闻",
+      "唉",
+      "滋味",
+      "要不",
+      "捅",
+      "下场",
+      "胳膊",
+      "拧",
+      "吃亏",
+      "憋",
+      "坏事",
+      "呵",
+      "表态"
+    ],
+    "gradedAt": "2026-12-13T02:54:44.650Z"
+  }
+}

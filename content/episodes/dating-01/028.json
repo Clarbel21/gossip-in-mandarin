@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-028",
+  "seriesId": "dating-01",
+  "episode": 28,
+  "level": 6,
+  "title": "火锅店里办婚礼",
+  "teaser": "有人要在咱们常来的火锅店办婚礼，三个人第一次当婚礼策划，状况百出。",
+  "teaserEn": "Someone is getting married at our usual hotpot spot — and the three of us become wedding planners for the first time. Total chaos.",
+  "previously": "王先生的新娘是在火锅店相亲角认识的，苏苏妈妈又骄傲又不服气。王先生还说，婚礼想在火锅店办。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "等一下等一下，先别涮！我跟你们说个事，说完再吃。",
+      "en": "Wait, wait — hold the hotpot! Let me tell you something first, then we eat.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "说。三句话以内。",
+      "en": "Talk. In three sentences or less.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "王先生定了，下个月就在咱们这个火锅店办婚礼！店长答应借场地，求咱们仨帮忙。",
+      "en": "Mr. Wang has decided: next month, wedding right here in our hotpot place! The manager agreed to lend the space and he's begging the three of us to help.",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "啊？在这儿办？红毯铺到毛肚锅边上吗？",
+      "en": "What? Here? Is the red carpet going right next to the tripe pot?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。合同呢？场地协议呢？光靠一张嘴就开工？",
+      "en": "Stop. Where's the contract? A venue agreement? We start work on somebody's word alone?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "哎不过我觉得挺浪漫的，你们帮我分析分析……算了不用分析，我直接建流程表！",
+      "en": "Honestly I think it's romantic — help me analyze— actually forget it, I'll just build the schedule!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "行吧。分工：阿诚管布置，苏苏管流程，合同归我。谁也别乱伸手。",
+      "en": "Fine. Division of labor: Acheng does decorations, Susu does the schedule, I take contracts. Nobody touches anything else.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fen-gong"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "收到！布置这块交给我，你们就等着刮目相看吧。",
+      "en": "Got it! Decorations are on me — just wait, you'll see me in a whole new light.",
+      "tone": "excited",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:gua-mu-xiang-kan"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "一周后现场验收。阿诚，这气球……怎么变成健身主题了？",
+      "en": "One-week inspection. Acheng... how did the balloons turn into a gym theme?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "不行吗？多励志啊！再看这横幅，英文的，国际范儿！",
+      "en": "What's wrong with it? So inspiring! And look at this banner — English, very international!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "上面写的是 \"No pain no gain\"……新郎念不出来啊，哈哈，我实在绷不住了。",
+      "en": "It says \"No pain no gain\"... the groom can't even pronounce it, ha, sorry, I can't hold it in.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "先别笑。场地费这条也太离谱了，超时一小时加两千？我现在就打电话砍价。",
+      "en": "Save the laughing. This venue fee clause is absurd — two thousand extra per hour of overtime? I'm calling to negotiate right now.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "横幅我来改。店里地方不大，换条中文的，挂正中间。",
+      "en": "I'll redo the banner. The place isn't big, so a Chinese one, hung right in the middle.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "行吧，听你的……唉，你们怎么这样，人家熬了三个晚上呢。",
+      "en": "Fine, your call... ugh, why are you guys like this — I stayed up three nights on it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "你就领情吧，改完效果绝了，这顿我请。",
+      "en": "Just take the help graciously — the fixed version will be amazing, dinner's on me.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ling-qing",
+        "expr:jue-le"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "流程表给我。我就问一句，敬茶敬酒抛捧花还致辞——这些环节是不是全在走形式？删三个。",
+      "en": "Give me the schedule. One question — tea toast bouquet speech — aren't these all just going through the motions? Cut three.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-xing-shi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "新人的妈妈一听要删，当场就急了，说一样都不能少。",
+      "en": "The bride's mom flipped out the second she heard about cuts — not one step can go.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "对了那个……我前几天跟别的桌客人透风说店里要办婚礼，应该没事吧？",
+      "en": "By the way... I mentioned to some other tables that a wedding was happening here. That's fine, right?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "大事不好，我刚刷到有人说咱们店被查封了？！我吓得差点把手机扔锅里！",
+      "en": "Disaster! I just saw someone say our restaurant got shut down?! I nearly dropped my phone in the pot!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "时间线对不上。查一下……哦，是传闲话传歪了。虚惊一场。",
+      "en": "The timeline doesn't add up. Let me check... ah, the gossip got distorted on the way around. False alarm.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "吓死我了……所以以后我说话得小心点，一个词传出去能变成一部电视剧。",
+      "en": "You scared me half to death... note to self: be careful what I say — one word becomes a whole drama out there.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "婚礼前夜彩排，我承认我们仨手忙脚乱。流程表改了八版，我还把新郎名字念错了。",
+      "en": "At the rehearsal the night before, I admit we were all over the place. Eight revisions of the schedule, and I read the groom's name wrong.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shou-mang-jiao-luan"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那个不算错，婚礼要有惊喜嘛！我还安排新人坐敞篷车入场，多隆重！",
+      "en": "That doesn't count as a mistake, weddings need surprises! I also arranged for the couple to arrive in a convertible. So grand!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "敞篷车开进火锅店？我就问一句，从哪儿进？否掉。",
+      "en": "A convertible into a hotpot restaurant? Just one question: through which door? Rejected.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样……好吧好吧，那走进来总行了吧。",
+      "en": "Why are you like this… fine, fine, they can walk in.",
+      "tone": "annoyed",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "susu",
+      "text": "结果婚礼当天早上七点，供应商来电——毛肚断货了。",
+      "en": "Then at seven on the wedding morning, the supplier called: out of tripe.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "acheng",
+      "text": "火锅店办婚礼没有毛肚？这也太……我手机呢？",
+      "en": "A hotpot wedding without tripe? That's too… where's my phone?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "阿诚，你手机在汤里泡着呢。都别慌，东莞有个供应商，开车两个小时。",
+      "en": "Acheng, your phone is soaking in the broth. Don't panic. There's a supplier in Dongguan, two hours' drive.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fen-gong",
+      "term": "分工",
+      "pinyin": "fēn gōng",
+      "meaningEn": "division of labor; to divide up the work",
+      "register": "neutral",
+      "example": "聚餐时咱们分下工，你订餐厅，我买蛋糕。",
+      "exampleEn": "Let's split the work for the dinner — you book the restaurant, I'll get the cake.",
+      "meaningZh": "分别负责不同的工作",
+      "usageNote": "日常口语里常说\"分工\"或\"分下工\"，朋友一起办事时很常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-xing-shi",
+      "term": "走形式",
+      "pinyin": "zǒu xíngshì",
+      "meaningEn": "to go through the motions; a mere formality",
+      "register": "spoken",
+      "example": "那个会议就是走形式，结论早就定好了。",
+      "exampleEn": "That meeting was just a formality — the decision was made long ago.",
+      "meaningZh": "只做样子，没有实际意义",
+      "usageNote": "常带一点批评语气，指某事只是例行公事。中性偏口语。",
+      "level": 6
+    },
+    {
+      "id": "expr:ling-qing",
+      "term": "领情",
+      "pinyin": "lǐng qíng",
+      "meaningEn": "to accept someone's kindness or help graciously",
+      "register": "spoken",
+      "example": "我好心帮他搬家，他还不领情，嫌我慢。",
+      "exampleEn": "I kindly helped him move, and he didn't even appreciate it — said I was slow.",
+      "meaningZh": "接受别人的好意",
+      "usageNote": "常用于否定句\"不领情\"，语气可以无奈或抱怨，不含恶意。",
+      "level": 6
+    },
+    {
+      "id": "expr:tou-feng",
+      "term": "透风",
+      "pinyin": "tòu fēng",
+      "meaningEn": "to leak a bit of news; to let something slip to others",
+      "register": "spoken",
+      "example": "这消息你先别往外透风，等官宣。",
+      "exampleEn": "Don't leak this news yet — wait for the official announcement.",
+      "meaningZh": "把消息私下透露给别人",
+      "usageNote": "口语词，指非正式地传递消息，常用于\"跟谁透个风\"。",
+      "level": 6
+    },
+    {
+      "id": "expr:li-pu",
+      "term": "离谱",
+      "pinyin": "lí pǔ",
+      "meaningEn": "ridiculous; outrageous; off the charts",
+      "register": "slang",
+      "example": "外卖等了两个小时还没到，太离谱了。",
+      "exampleEn": "The delivery still hasn't arrived after two hours — absolutely ridiculous.",
+      "meaningZh": "形容事情非常不合理、夸张",
+      "usageNote": "很常用的口语抱怨词，语气可轻可重，朋友间吐槽最常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:shou-mang-jiao-luan",
+      "term": "手忙脚乱",
+      "pinyin": "shǒu máng jiǎo luàn",
+      "meaningEn": "in a frantic rush; flustered and disorganized",
+      "register": "spoken",
+      "example": "客人提前到了，我们还没准备好，一时间手忙脚乱。",
+      "exampleEn": "The guests showed up early before we were ready, and we all scrambled in a panic.",
+      "meaningZh": "形容做事慌乱、没有条理",
+      "usageNote": "形容忙乱状态的中性成语，口语书面都能用，不带责备。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:jue-le",
+    "expr:gua-mu-xiang-kan"
+  ],
+  "mission": {
+    "question": "婚礼开席前毛肚断货了，你是换一家有毛肚的店临时救场，还是按合同留在原店、偷偷换成别的菜糊弄过去？站个队。",
+    "questionEn": "The tripe is out of stock right before the banquet. Do you scramble to switch venues, or quietly swap the dish and fake it? Pick a side.",
+    "mustUse": [
+      "expr:li-pu"
+    ],
+    "starter": "要我站队的话，我觉得……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:27:08.330Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8930817610062893,
+    "challengeShare": 0.14644351464435146,
+    "coverageByLevel": {
+      "1": 0.5513626834381551,
+      "2": 0.710691823899371,
+      "3": 0.7714884696016772,
+      "4": 0.8238993710691824,
+      "5": 0.8616352201257862,
+      "6": 0.8930817610062893,
+      "7": 0.9622641509433962
+    },
+    "aboveLevel": [
+      "涮",
+      "火锅",
+      "开工",
+      "哎",
+      "流程",
+      "伸手",
+      "验收",
+      "励志",
+      "绷",
+      "砍",
+      "唉",
+      "熬",
+      "敬",
+      "敬酒",
+      "抛",
+      "捧",
+      "致辞",
+      "删",
+      "哦",
+      "闲话",
+      "歪",
+      "虚",
+      "惊",
+      "不算",
+      "入场",
+      "隆重",
+      "来电"
+    ],
+    "gradedAt": "2026-12-13T03:41:33.699Z"
+  }
+}

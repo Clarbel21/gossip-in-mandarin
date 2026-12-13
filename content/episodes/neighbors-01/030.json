@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-030",
+  "seriesId": "neighbors-01",
+  "episode": 30,
+  "level": 6,
+  "title": "兄弟俩谈崩了？",
+  "teaser": "周先生和他哥在驿站当面谈判，小唐全程目击，老陈一句话点醒所有人。",
+  "teaserEn": "Mr. Zhou and his brother face off at the courier station. Xiao Tang witnesses it all, and Lao Chen's one sentence changes everything.",
+  "previously": "402周先生和亲哥哥为一楼空房打了官司，刘阿姨想当和事佬，兄弟俩终于同意在驿站见一面。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔您先别挂视频！刘阿姨，周先生和他哥刚才就在这儿，当着我的面吵起来了！",
+      "en": "Uncle Chen, don't hang up the video! Auntie Liu, Mr. Zhou and his brother were right here just now, arguing in front of me!",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……我在屏幕这头都猜得到，一开始肯定谁也不让谁。",
+      "en": "(on video) Hmm… even from here I can guess nobody gave an inch at first.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "别卖关子，后来呢？他们怎么吵起来的？",
+      "en": "Don't keep us in suspense—what happened next? How did the fight start?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "本来是物业牵头搞的调解，赵经理先把流程念了十分钟，我听着明显就是走形式。",
+      "en": "It was supposed to be a mediation organized by property management. Manager Zhao read the procedure for ten minutes—clearly just going through the motions.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-jie"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）这就跟快递一样，面单贴得再漂亮，里头装什么才是关键。",
+      "en": "(on video) It's like a parcel: however nice the label, what's inside is what matters.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "对，然后哥哥一开口就特别不留情面，说弟弟这些年落魄都是自作自受。",
+      "en": "Right, and then the older brother opened his mouth with zero mercy—said his brother's downfall was his own doing.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-liu-qing-mian"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "亲兄弟断了联系十几年，一开口就戳人心窝子，这像话吗？",
+      "en": "Brothers who've been out of touch for over a decade, and the first thing he does is stab him in the heart? Is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duan-le-lian-xi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "弟弟当场甩了脸色站起来要走，可走到门口又停下了，嘟囔了一句：“手头紧，也不代表我要白拿我哥的。”",
+      "en": "The younger one pulled a face and got up to leave, but stopped at the door and muttered: \"Being short on money doesn't mean I want handouts from my brother.\"",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "等等，所以他不是恨他哥？",
+      "en": "Wait, so he doesn't hate his brother?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）我一句话点醒你们：这哪是争房子，是哥俩闹别扭闹了十几年。当年那房子怎么分，谁也没问过他一声。",
+      "en": "(on video) Let me put it in one sentence: this isn't about the flat, the brothers have been sulking at each other for over ten years. Back then nobody even asked him how the flat should be divided.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yi-ju-hua-dian-xing",
+        "expr:nao-bie-niu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "哦……我就说嘛，他甩脸色的时候眼神不是恨，是委屈。",
+      "en": "Oh... I knew it. When he stormed off, the look in his eyes wasn't hatred—it was hurt.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，为了争房子，亲兄弟也得各让一步，哪有解不开的结？非得闹上法庭？",
+      "en": "Let me reason with you: fighting over a house—between brothers, if each takes a step back, what knot can't be untied? Must it go to court?",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ge-rang-yi-bu",
+        "expr:zheng-fang-zi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "要是让孙大爷听见，他肯定说少管闲事，跟楼里大妈们跳跳舞不好吗。",
+      "en": "If Grandpa Sun heard this, he'd definitely say mind your own business—wouldn't dancing with the ladies be better?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你说什么话？我管这楼的事碍着谁了？",
+      "en": "What's that supposed to mean? Who does my looking after this building ever hurt?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "说正经的，兄弟俩散场以后都没走，在门口站了半个多小时。",
+      "en": "Seriously though, after it broke up neither of them left; they stood at the door for over half an hour.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-zheng-jing-de"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "然后呢？那套房子到底怎么说？",
+      "en": "Then what? What about the flat?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "后来哥哥在业主群里发了条消息，说一楼那套房不卖了，借给全楼办邻里食堂，一分钱不要。",
+      "en": "Later the brother posted in the owners' group: the ground-floor flat won't be sold, it'll be lent to the whole building for a neighborhood canteen, free.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "真的假的？那我的食堂……能办了？",
+      "en": "Really? So my canteen… can go ahead?",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "条件就一个，弟弟得点头。结果五分钟以后，弟弟回了一个字：“行。”",
+      "en": "Just one condition: the younger brother has to agree. Five minutes later he replied with one word: \"OK.\"",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-jie",
+        "expr:zhe-bu-jiu-de-le"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你看，各让一步，这不就得了！",
+      "en": "See? Each gives a little, and there you go!",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……哥给台阶，弟就下。这顿饭啊，我人在外地也得回来吃。",
+      "en": "(on video) Hmm… the elder brother offered a way out and the younger took it. Even from out of town, I'll have to come back for that meal.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "行吧，房子有了，下一步就是谁来掌勺……阿姨，您别看我，我连泡面都能煮糊。",
+      "en": "OK, we've got the flat; next question is who cooks… Auntie, don't look at me, I can burn instant noodles.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:tiao-jie"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tiao-jie",
+      "term": "调解",
+      "pinyin": "tiáojiě",
+      "meaningEn": "mediation; to mediate (a dispute)",
+      "register": "neutral",
+      "example": "邻居装修吵了半个月，最后还是居委会出面调解才消停。",
+      "exampleEn": "The neighbor's renovation noise went on for half a month until the neighborhood committee stepped in to mediate.",
+      "meaningZh": "从中劝说，使双方和解",
+      "usageNote": "中性词，正式和日常都常用，比如社区、物业或法院组织的调解。",
+      "level": 5
+    },
+    {
+      "id": "expr:ge-rang-yi-bu",
+      "term": "各让一步",
+      "pinyin": "gè ràng yī bù",
+      "meaningEn": "each side takes a step back; meet halfway",
+      "register": "spoken",
+      "example": "别吵了，你们俩各让一步，一个道个歉一个少要点，不就完了？",
+      "exampleEn": "Stop arguing—you two meet halfway: one apologizes, the other asks for less, and it's done.",
+      "meaningZh": "双方都退让一点，好解决矛盾",
+      "usageNote": "劝架、劝和时常用，语气是善意的建议，不含贬义。",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-ju-hua-dian-xing",
+      "term": "一句话点醒",
+      "pinyin": "yī jù huà diǎn xǐng",
+      "meaningEn": "one sentence wakes someone up; one remark makes it all clear",
+      "register": "spoken",
+      "example": "我纠结了三天要不要辞职，同事一句话点醒了我：先算算存款够撑几个月。",
+      "exampleEn": "I agonized for three days about quitting; one sentence from a colleague woke me up: first calculate how many months your savings can last.",
+      "meaningZh": "一句话就让人明白了关键",
+      "usageNote": "夸别人说话说到点子上时用，带佩服的语气。",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-bie-niu",
+      "term": "闹别扭",
+      "pinyin": "nào bièniu",
+      "meaningEn": "to sulk; to bicker over a grudge",
+      "register": "spoken",
+      "example": "他俩为谁洗碗闹了三天别扭，谁也不理谁。",
+      "exampleEn": "The two of them sulked for three days over whose turn it was to do the dishes, not speaking to each other.",
+      "meaningZh": "因为小矛盾赌气、别扭",
+      "usageNote": "多用于关系亲近的人之间的小别扭，语气轻松，不是大冲突。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-liu-qing-mian",
+      "term": "不留情面",
+      "pinyin": "bù liú qíngmiàn",
+      "meaningEn": "to show no mercy; to spare no one's feelings",
+      "register": "neutral",
+      "example": "面试官不留情面地指出我的简历全是空话，我脸都红了。",
+      "exampleEn": "The interviewer bluntly pointed out my résumé was all empty talk—I went red.",
+      "meaningZh": "说话做事不给对方留面子",
+      "usageNote": "形容批评或拒绝很直接、很伤面子，偏贬义，听的人会不舒服。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-zheng-jing-de",
+      "term": "说正经的",
+      "pinyin": "shuō zhèngjīng de",
+      "meaningEn": "seriously though; jokes aside",
+      "register": "spoken",
+      "example": "哈哈够了够了，说正经的，周末聚餐你到底来不来？",
+      "exampleEn": "Okay, enough joking—seriously though, are you coming to the weekend dinner or not?",
+      "meaningZh": "从玩笑转回正题时的口头语",
+      "usageNote": "聊天从闲扯转进重点时用，很自然的口语开场。",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-bu-jiu-de-le",
+      "term": "这不就得了",
+      "pinyin": "zhè bù jiù dé le",
+      "meaningEn": "See? Problem solved; there you go",
+      "register": "spoken",
+      "example": "你跟你爸道个歉，这不就得了，非得冷战一个礼拜。",
+      "exampleEn": "Just apologize to your dad—see, problem solved. Did you really have to give him the cold shoulder for a week?",
+      "meaningZh": "表示事情按想法顺利解决了",
+      "usageNote": "带点得意的语气，表示'我早说了，这样不就解决了'。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zheng-fang-zi",
+    "expr:duan-le-lian-xi"
+  ],
+  "mission": {
+    "question": "亲兄弟为争房子闹到打官司，你觉得该请人调解、各让一步，还是让法律说了算？要是你哥没问过你就替你做了大决定，你能原谅他吗？",
+    "questionEn": "When brothers fight over a house, should they mediate and meet halfway, or let the law decide? And if your sibling made a big decision for you without asking, could you forgive them?",
+    "mustUse": [
+      "expr:ge-rang-yi-bu",
+      "expr:yi-ju-hua-dian-xing"
+    ],
+    "starter": "要我说，亲兄弟还是各让一步比较好，因为……",
+    "partnerRole": "laochen"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:08:00.645Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9325,
+    "challengeShare": 0.12158808933002481,
+    "coverageByLevel": {
+      "1": 0.6075,
+      "2": 0.73,
+      "3": 0.805,
+      "4": 0.8625,
+      "5": 0.9125,
+      "6": 0.9325,
+      "7": 0.9775
+    },
+    "aboveLevel": [
+      "当着",
+      "牵头",
+      "流程",
+      "开口",
+      "戳",
+      "窝",
+      "甩",
+      "手头",
+      "哦",
+      "眼神",
+      "委屈",
+      "非得",
+      "业",
+      "主",
+      "别看",
+      "糊"
+    ],
+    "gradedAt": "2026-12-13T03:12:07.374Z"
+  }
+}

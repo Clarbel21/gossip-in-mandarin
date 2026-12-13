@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-029",
+  "seriesId": "neighbors-01",
+  "episode": 29,
+  "level": 6,
+  "title": "一楼的空房",
+  "teaser": "402的官司原来争的是一楼那套空房，刘阿姨想当和事佬，兄弟俩居然同意见面——地点定在驿站。",
+  "teaserEn": "The 402 lawsuit turns out to be about the empty first-floor apartment. Auntie Liu wants to play peacemaker—and shockingly, the brothers agree to meet... at the courier station.",
+  "previously": "刘阿姨要在一楼空房办邻里食堂，赵经理却说那房子得房主同意，房主是402周先生十几年没来往的亲哥哥。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "今天驿站就我一个人，件多得要命……哎，这箱寄件人姓周？",
+      "en": "I'm alone at the station today and swamped with parcels… Hey, the sender on this box is named Zhou?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……402那位？你猜怎么着，我昨晚刷群，看见他把一堆法律书挂二手了。",
+      "en": "(on video) Hmm… the guy in 402? Guess what, scrolling the group last night I saw him selling a pile of law books second-hand.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ni-cai-zen-me-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "退书？打官司的还退法律书，这是不打了？",
+      "en": "Returning books? A guy in a lawsuit returning law books—did he give up?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）没准是书看完了，也没准是心凉了。我可什么都没说啊。",
+      "en": "(on video) Maybe he finished reading them, maybe he's lost heart. I didn't say anything.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你们俩在这儿嘀咕什么呢？我跟你讲道理啊，这事我昨天就摸清楚了！",
+      "en": "What are you two whispering about? Let me tell you—I already dug this up yesterday!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨您消息比物业还灵……",
+      "en": "Auntie, your intel is faster than the property office...",
+      "tone": "teasing",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他跟亲哥哥打官司，不是欠钱，是争房子！争的就是一楼王奶奶隔壁那套空房。",
+      "en": "He's suing his own brother—not over money, over an apartment! The empty unit next to Grandma Wang's.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zheng-fang-zi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那套我知道，听说是早年分的回迁房，一直空着，窗户上全是灰。",
+      "en": "I know that one. I heard it was a resettlement flat handed out years ago; it's been empty forever, the windows are covered in dust.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "怪不得他半夜搬东西，见人也不打招呼，光甩脸色。原来心里憋着事。",
+      "en": "No wonder he moves stuff at midnight and just glares at people instead of greeting them. He's bottling something up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuai-lian-se"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）这就跟快递一样，单子看着正常，里头早破了。兄弟俩十几年前就断了联系。",
+      "en": "(on video) It's like a parcel: the label looks fine but inside it broke long ago. The brothers cut off contact over ten years ago.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duan-le-lian-xi"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "为老母亲的赡养费闹翻的。现在老人走了，房子就成死结了，这像话吗？",
+      "en": "They fell out over their mother's care costs. Now she's gone and the apartment's a dead knot. Is that any way to behave?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "亲兄弟为套房撕破脸，十几年不说话，想想都离谱。",
+      "en": "Blood brothers falling out over an apartment, no words for a decade—it's just absurd to think about.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，我出面当这个和事佬！俩人的话我一样多，谁也不偏。",
+      "en": "Let me tell you—I'll be the peacemaker! I'll hear them out equally, favoring neither.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:he-shi-lao"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……刘姐，这就跟分快递似的，手一偏就是拉偏架，到时候两头都埋怨你。",
+      "en": "(on video) Hmm… Sister Liu, it's like sorting parcels: tilt your hand and you're taking sides, and then both of them blame you.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:la-pian-jia"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我干了三十年小学老师，还摆不平两兄弟？我现在就打电话。",
+      "en": "I taught primary school for thirty years—I can't handle two brothers? I'm calling right now.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "喂？……用不着你管？我一片好意！行，我这就跟你们俩划清界限！",
+      "en": "Hello? ...Mind your own business?! I was trying to help! Fine, I'm washing my hands of you both!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-qing-jie-xian"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，人家都说少管闲事了，您就……",
+      "en": "Auntie, he literally said mind your own business, so maybe you should...",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shao-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "少管闲事？我早不管了！……小唐，帮我把这段发到业主群里。",
+      "en": "Mind my own business? I quit ages ago! ...Xiaotang, help me post this to the owners' group.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shao-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧，您嘴上不管，手已经在打字了。",
+      "en": "Seriously? Your mouth says you quit, but your hands are already typing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎？他回电话了……他说愿意见一面，地点指定在楼下驿站。",
+      "en": "Huh? He's calling back... he says he'll meet—the location is the courier station downstairs.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "还有，他点名要小唐在场，说驿站的人谁也不偏。",
+      "en": "And he specifically wants Xiao Tang there; he says station people don't take sides.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我？我就是个看驿站的，怎么又把我拖下水了？",
+      "en": "Me? I just mind the station, how did I get dragged into this again?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……我在驿站守了这么多年，这种事见多了。你就听着，别插嘴。",
+      "en": "(on video) Hmm… I ran that station for years and saw plenty of this. Just listen, don't butt in.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "行吧，明天下午三点，驿站见。我先把柜台擦干净。",
+      "en": "Fine, tomorrow at three, at the station. I'll wipe down the counter first.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:he-shi-lao",
+      "term": "和事佬",
+      "pinyin": "hé shì lǎo",
+      "meaningEn": "a peacemaker; someone who smooths over conflicts (often slightly mocking)",
+      "register": "spoken",
+      "example": "我们家一吵架，我爸就当和事佬，两头都哄。",
+      "exampleEn": "Whenever our family argues, my dad plays peacemaker and soothes both sides.",
+      "meaningZh": "调解纠纷、两边劝和的人，常带一点调侃意味",
+      "usageNote": "口语词，常带轻微调侃，说别人爱管闲事爱劝架时用，不算骂人。",
+      "level": 6
+    },
+    {
+      "id": "expr:zheng-fang-zi",
+      "term": "争房子",
+      "pinyin": "zhēng fáng zi",
+      "meaningEn": "to fight over an apartment/house (in inheritance or disputes)",
+      "register": "spoken",
+      "example": "老人一走，兄妹几个就开始争房子，闹得很僵。",
+      "exampleEn": "As soon as the old man passed, the siblings started fighting over the house and relations froze.",
+      "meaningZh": "为房产的归属发生争执，常见于遗产纠纷",
+      "usageNote": "日常口语，谈家庭财产纠纷时很常用，语气中性。",
+      "level": 5
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to fall out openly; to break off relations and show hostility",
+      "register": "spoken",
+      "example": "合伙做生意最容易撕破脸，钱一扯就什么交情都没了。",
+      "exampleEn": "Business partnerships are the easiest way to fall out—one money dispute and the friendship's gone.",
+      "meaningZh": "关系彻底闹翻，不再顾及情面",
+      "usageNote": "很常用的口语，形容关系从表面客气变成公开翻脸，语气较重。",
+      "level": 6
+    },
+    {
+      "id": "expr:duan-le-lian-xi",
+      "term": "断了联系",
+      "pinyin": "duàn le lián xì",
+      "meaningEn": "to lose contact; to stop communicating",
+      "register": "neutral",
+      "example": "毕业后大家各奔东西，慢慢就断了联系。",
+      "exampleEn": "After graduation everyone went separate ways and gradually lost touch.",
+      "meaningZh": "不再来往、不再联系",
+      "usageNote": "中性说法，形容亲友间长期不来往，不带强烈感情色彩。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuai-lian-se",
+      "term": "甩脸色",
+      "pinyin": "shuǎi liǎn sè",
+      "meaningEn": "to give someone the cold shoulder; to show one's displeasure with facial expressions",
+      "register": "spoken",
+      "example": "他一不高兴就冲同事甩脸色，谁都不愿意跟他一组。",
+      "exampleEn": "Whenever he's upset he gives his coworkers the cold shoulder—nobody wants to team up with him.",
+      "meaningZh": "用不好的表情、态度对待别人，表示不满",
+      "usageNote": "口语，抱怨某人态度差时用，带不满情绪。",
+      "level": 6
+    },
+    {
+      "id": "expr:shao-guan-xian-shi",
+      "term": "少管闲事",
+      "pinyin": "shǎo guǎn xián shì",
+      "meaningEn": "mind your own business",
+      "register": "spoken",
+      "example": "我说了他两句，他回我一句：少管闲事。",
+      "exampleEn": "I gave him a couple of pointers and he snapped back: mind your own business.",
+      "meaningZh": "叫别人不要管跟自己无关的事",
+      "usageNote": "直接、不太客气，通常是被打扰的人说的，朋友间也可半开玩笑。",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-cai-zen-me-zhe",
+      "term": "你猜怎么着",
+      "pinyin": "nǐ cāi zěn me zhe",
+      "meaningEn": "guess what (used to introduce surprising news)",
+      "register": "spoken",
+      "example": "你猜怎么着，我楼下邻居居然开了家咖啡店。",
+      "exampleEn": "Guess what—my downstairs neighbor actually opened a coffee shop.",
+      "meaningZh": "引出让人吃惊的消息的口头语",
+      "usageNote": "讲八卦、报消息前用的口语，拉住听话人注意力，很日常。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:la-pian-jia",
+    "expr:hua-qing-jie-xian"
+  ],
+  "mission": {
+    "question": "亲兄弟为了房子撕破脸十几年，你觉得该有人出面劝和吗？还是像哥哥说的'少管闲事'，让他们自己解决？换你是刘阿姨，你还敢管吗？",
+    "questionEn": "Brothers who haven't spoken in over a decade are fighting over an apartment. Should someone step in as peacemaker, or is it better to 'mind your own business' and let them sort it out? Would you dare get involved if you were Auntie Liu?",
+    "mustUse": [
+      "expr:he-shi-lao",
+      "expr:si-po-lian"
+    ],
+    "starter": "我觉得当和事佬这件事……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:07:02.755Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9200968523002422,
+    "challengeShare": 0.11325301204819277,
+    "coverageByLevel": {
+      "1": 0.6029055690072639,
+      "2": 0.7070217917675545,
+      "3": 0.7796610169491526,
+      "4": 0.864406779661017,
+      "5": 0.9007263922518159,
+      "6": 0.9200968523002422,
+      "7": 0.9685230024213075
+    },
+    "aboveLevel": [
+      "要命",
+      "哎",
+      "灵",
+      "早年",
+      "迁",
+      "灰",
+      "怪不得",
+      "打招呼",
+      "憋",
+      "赡养",
+      "谱",
+      "埋怨",
+      "不平",
+      "好意",
+      "业",
+      "主",
+      "一面",
+      "插嘴",
+      "柜台"
+    ],
+    "gradedAt": "2026-12-13T03:12:07.367Z"
+  }
+}

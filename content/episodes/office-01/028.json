@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-028",
+  "seriesId": "office-01",
+  "episode": 28,
+  "level": 6,
+  "title": "周姐认识Kevin",
+  "teaser": "Kevin为什么半夜用周姐的电脑？周姐一句话，把三个人的下巴都说掉了。",
+  "teaserEn": "Why was Kevin on Zhoujie's computer at midnight? One line from Zhoujie drops everyone's jaw.",
+  "previously": "IT查到，用周姐工号登录的时间是凌晨两点十七分——那天晚上加班到那个点的，只有Kevin。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶诶，大事儿！IT那边听到风声了，周姐的账号已经冻结了！",
+      "en": "Hey hey hey, big news! IT heard about it — Zhoujie's account is already frozen!",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ting-dao-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "小点声，茶水间三个门，你这是广播呢？",
+      "en": "Keep it down. This break room has three doors — are you doing a public broadcast?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "消息传得比邮件还快，早上我还看见丽丽在敲HR的门。你说周姐是不是得罪Kevin了？还是密码被人偷了？",
+      "en": "News travels faster than email here. I even saw Lili knocking on HR's door this morning. Do you think Zhoujie offended Kevin? Or someone stole her password?",
+      "tone": "hook",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "与其在这儿脑补，不如查记录。登录时间一查就清楚了，半夜十二点谁用电脑，一目了然。",
+      "en": "Instead of making things up, just check the records. The login time will tell everything — who used the computer at midnight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:cha-ji-lu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "对啊！万一到时候有人开始翻旧账，把周姐三年前的报销单都翻出来呢？",
+      "en": "Right! What if someone starts digging up old scores and pulls out Zhoujie's expense reports from three years ago?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……你们俩，说完了？",
+      "en": "...You two, done talking?",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐！不是，我们就是——",
+      "en": "Zhoujie! No wait, we were just—",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "别解释，姐不怪你们。账号被冻结，我心里也不是滋味，但这事儿慌没用。",
+      "en": "No need to explain, I don't blame you. Having my account frozen doesn't feel good, but panicking won't help.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以王总那边……",
+      "en": "So what about the boss...",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "已经见过了。他让我这几天先别声张，还是照常上班，该干嘛干嘛。",
+      "en": "I've already seen him. He told me to keep quiet for now and come to work as usual, do my job.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那到底是谁干的？你心里有没有数？",
+      "en": "Then who actually did it? Do you have any idea?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "有个数。我跟Kevin，八年前在另一家公司共事过。",
+      "en": "I have an idea. Kevin and I worked together at another company eight years ago.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:gong-shi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "什么？！",
+      "en": "WHAT?!",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "捂住，捂住嘴，全楼都能听见。",
+      "en": "Cover it — cover your mouth. The whole building can hear you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "八年前？！那他面试的时候怎么不提？当年不是还聊过认不认识谁吗？",
+      "en": "Eight years ago?! Why didn't he mention it at the interview? Didn't they ask whether he knew anyone here?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "他不想提，我也懒得提，就这么窝火着。当年他走的时候，公司刚出过一次泄密风波。",
+      "en": "He didn't want to mention it, and I couldn't be bothered. It's been frustrating to swallow. When he left, the company had just gone through a data leak scandal.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "他走的时候，还挨个给同事拍胸脯，说泄密跟他没关系。结果呢？账号是他手下的。",
+      "en": "When he left, he went around promising everyone it wasn't him. And guess what? The account belonged to someone under him.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以是有前科的人，空降到我们这儿来了。",
+      "en": "So someone with a track record just parachuted into our company.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:qian-ke"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那这次……是有人故意嫁祸给你的？周姐你为什么不跟王总说啊！",
+      "en": "So this time... someone deliberately framed you? Zhoujie, why won't you tell the boss!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jia-huo"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小朋友，有些话说早了，反而没人信。你们信不信，不重要，重要的是王总信不信。",
+      "en": "Kid, say some things too early and no one believes you. Whether you two believe me doesn't matter — whether the boss does, does.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。她这是留着证据呢。",
+      "en": "Think about it. Think carefully. She's holding onto her evidence.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，这事儿没那么简单——他以前，也这么干过一次。",
+      "en": "Listen to me. This thing isn't that simple — he's done this once before.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:gong-shi",
+      "term": "共事",
+      "pinyin": "gòngshì",
+      "meaningEn": "to work together (with someone)",
+      "register": "neutral",
+      "example": "我跟那个项目经理共事过两年，他人还行，就是开会爱跑题。",
+      "exampleEn": "I worked with that project manager for two years. He's decent, but always goes off topic in meetings.",
+      "meaningZh": "一起工作",
+      "usageNote": "Neutral, slightly formal; common in workplace talk about colleagues, current or past.",
+      "level": 6
+    },
+    {
+      "id": "expr:jia-huo",
+      "term": "嫁祸",
+      "pinyin": "jiàhuò",
+      "meaningEn": "to frame someone; to shift blame onto someone else",
+      "register": "neutral",
+      "example": "他把责任推给实习生，明明报告是他自己签的字，这不是嫁祸吗？",
+      "exampleEn": "He pushed the blame onto the intern when he clearly signed the report himself — isn't that framing someone?",
+      "meaningZh": "把责任推给别人",
+      "usageNote": "Serious accusation; implies deliberate blame-shifting, not used jokingly.",
+      "level": 6
+    },
+    {
+      "id": "expr:qian-ke",
+      "term": "前科",
+      "pinyin": "qiánkē",
+      "meaningEn": "criminal record; past record of wrongdoing",
+      "register": "neutral",
+      "example": "这个中介以前骗过客户，有前科，租房的时候你小心点。",
+      "exampleEn": "This agent has scammed clients before — he has a record, so be careful when renting.",
+      "meaningZh": "以前犯过的错或案底",
+      "usageNote": "Originally legal term; colloquially used for someone's history of bad behavior. Slightly accusatory.",
+      "level": 6
+    },
+    {
+      "id": "expr:ting-dao-feng-sheng",
+      "term": "听到风声",
+      "pinyin": "tīngdào fēngshēng",
+      "meaningEn": "to hear rumors; to catch wind of something",
+      "register": "spoken",
+      "example": "我听到风声说下个月要裁员，不知道真假。",
+      "exampleEn": "I caught wind that there'll be layoffs next month — not sure if it's true.",
+      "meaningZh": "听到消息、传闻",
+      "usageNote": "Very common for hearing unofficial news before it's confirmed. Casual, everyday tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-jiu-zhang",
+      "term": "翻旧账",
+      "pinyin": "fān jiùzhàng",
+      "meaningEn": "to dig up old grievances; to bring up past issues",
+      "register": "spoken",
+      "example": "咱们说今天的事，你别翻旧账，三年前那顿饭早就说清楚了。",
+      "exampleEn": "Let's talk about today's issue — don't dig up old scores; we settled that dinner argument three years ago.",
+      "meaningZh": "重新提起以前的矛盾或过错",
+      "usageNote": "Usually negative — complaining that someone is bringing up unrelated past mistakes during an argument.",
+      "level": 5
+    },
+    {
+      "id": "expr:pai-xiong-pu",
+      "term": "拍胸脯",
+      "pinyin": "pāi xiōngpú",
+      "meaningEn": "to make confident promises; to guarantee something",
+      "register": "spoken",
+      "example": "他拍胸脯说周五一定交货，结果拖到了下周三。",
+      "exampleEn": "He guaranteed delivery by Friday, but it got pushed to next Wednesday.",
+      "meaningZh": "很有把握地保证",
+      "usageNote": "Often slightly skeptical — implying someone promised too confidently. Not rude.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:cha-ji-lu",
+    "expr:wo-huo"
+  ],
+  "mission": {
+    "question": "周姐和Kevin以前共事过，她还替他保密，你觉得周姐该不该把Kevin的前科直接告诉王总？",
+    "questionEn": "Zhoujie worked with Kevin before and is still keeping his secret — should she tell the boss about Kevin's track record or stay quiet?",
+    "mustUse": [
+      "expr:qian-ke",
+      "expr:fan-jiu-zhang"
+    ],
+    "starter": "我觉得周姐应该/不应该说出来，因为……",
+    "partnerRole": "xiaolin"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:43:57.525Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9256965944272446,
+    "challengeShare": 0.09287925696594428,
+    "coverageByLevel": {
+      "1": 0.6408668730650154,
+      "2": 0.7770897832817337,
+      "3": 0.826625386996904,
+      "4": 0.8637770897832817,
+      "5": 0.9071207430340558,
+      "6": 0.9256965944272446,
+      "7": 0.978328173374613
+    },
+    "aboveLevel": [
+      "账号",
+      "冻结",
+      "得罪",
+      "与其",
+      "一目了然",
+      "报销",
+      "滋味",
+      "照常",
+      "捂",
+      "懒得",
+      "泄密",
+      "风波"
+    ],
+    "gradedAt": "2026-12-13T02:54:44.636Z"
+  }
+}

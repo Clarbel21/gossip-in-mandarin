@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-040",
+  "seriesId": "flat-01",
+  "episode": 40,
+  "level": 6,
+  "title": "一起吃顿饭",
+  "teaser": "房东搬进来第一顿饭，四个人的心里话，全在一锅汤里聊开了。",
+  "teaserEn": "At the new landlord's first shared dinner, everything gets talked out over one pot of soup.",
+  "previously": "半夜，小周撞见新房东小雨一个人坐在客厅里哭。三人决定，请她一起吃顿饭。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都到齐了吧？小雨说她马上到家了。小周，你买的鱼呢？",
+      "en": "Everyone here? Xiaoyu says she's almost home. Xiaozhou, where's the fish you bought?",
+      "tone": "hook",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "买了买了，鱼和虾都在袋子里。那个……饭桌上真能把这事儿聊开吗？我怕聊一半又吵起来。",
+      "en": "Bought them, fish and shrimp are all in the bag. Um... can we really talk things through at dinner? I'm scared we'll start arguing halfway.",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:liao-kai"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "聊开才好啊！憋着多难受。贴标签这事儿不能惯着，听明白了没？",
+      "en": "Talking it out is exactly right! It's awful to keep it bottled up. We can't let this labeling slide, you hear me?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liao-kai"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "好啦好啦，今天就好好吃饭嘛。没别的意思哈，我就是提醒一句，谁都别板着脸。",
+      "en": "Okay, okay, let's just enjoy the meal today. No offense meant, I'm just saying — nobody make a long face.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我跟你们说，她一坐下就叹气，说这一年一言难尽，然后就去盛汤了。你们懂的，那气氛，僵得跟冰箱似的。",
+      "en": "I'm telling you, she sat down and sighed, said this year has been a long story, then went to serve soup. You know, the mood was as frozen as the fridge.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-yan-nan-jin"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，都行都行，先喝汤还是先吃饭都行……要不……算了，当我没说。",
+      "en": "I think, whatever works — soup first or food first, either's fine... Or... never mind, forget I said anything.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我本来打算饭一吃完就发难的，结果你猜怎么着？她抢先开口了。",
+      "en": "I was planning to bring it up the second dinner ended, but guess what? She beat me to it.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ni-cai-zen-me-zhe"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "她说自己刚工作半年就被公司裁了，现在全靠这套房子的房租过日子。说到一半，就一句“一言难尽”，停了。",
+      "en": "She said she was laid off six months into her first job and now lives off the rent from this flat. Halfway through, she just said \"long story\" and stopped.",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yi-yan-nan-jin"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "其实……贴标签那事儿，我挺往心里去的。没别的意思哈，就是憋了好几天。",
+      "en": "Actually... about the labels, they did get to me. No offense meant, I'd just been holding it in for days.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wang-xin-li-qu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我说阿晴，几个标签至于吗？再想不开，我就把我那盒酸奶直接送她了。",
+      "en": "Come on Qing, it's a few labels — is that worth it? If you can't let it go, I'll just hand my yogurt box over to her.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:xiang-bu-kai",
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "行行行，我知道啦，我自己也想开点嘛。反正那排护肤品全编了号，跟超市货架似的，我已经无所谓了。",
+      "en": "Fine, fine, I get it, I'll let it go. My skincare row is all numbered like a supermarket shelf anyway; I don't care anymore.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……其实吃饭的时候她一直在聊天，说她老家是个小县城，家里一大家子人，热闹得很。",
+      "en": "Um… actually she chatted the whole meal. Said her hometown is a small county town, a big family, always lively.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "然后呢？她一个房东，跟咱们说这个干嘛？",
+      "en": "And then? Why's a landlord telling us that?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她说习惯了家里有人声，一个人住太安静了……然后她还问起咱们那只……那个……要不，算了。",
+      "en": "She said she's used to having voices at home, living alone is too quiet... and then she asked about our... that... or, never mind.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "哪只？小周，话说到一半咽回去，比不说还让人着急！",
+      "en": "Which what? Xiaozhou, swallowing a sentence halfway is worse than not saying it at all!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "猫……猫的事。可能是我想多了，但她真就问了一句。",
+      "en": "The... the cat. Maybe I'm overthinking, but she really did ask.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "不会吧……她还笑了一声，说将心比心，一个人过日子，也想屋里有点活气。",
+      "en": "No way... And she just laughed and said, putting herself in our shoes, living alone, she'd want the place to have a bit of life too.",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiang-xin-bi-xin"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "就这一句话，桌上那股僵劲儿全散了。我这人嘴硬，当时心里也咯噔了一下，说真的。",
+      "en": "With that one sentence, the stiffness at the table just melted away. I act tough, but my heart skipped a beat right then, honestly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "是嘛。有些话一聊开，人就不堵了。我还真没见过她笑呢，今天算头一回。",
+      "en": "Right. Once certain things are talked through, you stop feeling stuck. I honestly never saw her smile before — today was the first time.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liao-kai"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "话说回来，我这个月奖金没了，都没她难。人家被裁了还这么硬气。",
+      "en": "Then again, I lost my bonus this month and it's nothing compared to her. She got laid off and is still so tough.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我酸奶上还被标了'小周专属'呢，也没见我……哦对，那盒是大雨的，当我没说。",
+      "en": "My yogurt got labeled 'Xiaozhou's own' too, and you didn't see me... oh wait, that one was Dayu's, forget it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "那盒酸奶又不是喝不完的，喝完就没了，她防谁呢？楼下张叔要再来投诉噪音，我真想让他少管闲事。",
+      "en": "That yogurt's not bottomless — once it's gone, it's gone. Who's she guarding against? If old Zhang downstairs complains about noise again, I really want to tell him to mind his own business.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shao-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "所以说嘛，一场饭吃下来，小雨搬过来住，好像也没那么可怕了。",
+      "en": "See? After one dinner together, having Ms. Liu move in doesn't seem so scary after all.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "慢着，小雨最后慢悠悠补了一句：'猫可以留下，我搬进来第一天就知道。'",
+      "en": "Hold on — at the end, Ms. Liu added leisurely: 'The cat can stay. I knew from my first day moving in.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们懂的，这叫心照不宣。原来大家心里都有数，就装作不知道。",
+      "en": "You get it — that's what you call an unspoken understanding. So everyone knew all along, we just pretended not to.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-zhao-bu-xuan"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "筷子我都停在半空了……她第一天就知道，那这一个月，她到底在观察什么啊？",
+      "en": "My chopsticks froze midair... She knew from day one — so what exactly has she been observing this whole month?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？她早就把咱们当自己人了。",
+      "en": "Need you ask? She's thought of us as her own people all along.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:liao-kai",
+      "term": "聊开",
+      "pinyin": "liáo kāi",
+      "meaningEn": "to talk something through openly until it's no longer an issue",
+      "register": "spoken",
+      "example": "别在群里发消息了，这事咱们当面聊开。",
+      "exampleEn": "Stop messaging in the group chat — let's talk this out face to face.",
+      "meaningZh": "把心里的话说出来，把误会或疙瘩解开",
+      "usageNote": "Very common in daily life, usually about resolving a misunderstanding or bottled-up feelings. Neutral, warm tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiang-xin-bi-xin",
+      "term": "将心比心",
+      "pinyin": "jiāng xīn bǐ xīn",
+      "meaningEn": "to put yourself in someone else's shoes",
+      "register": "spoken",
+      "example": "你也当过实习生，将心比心，别怪他手生。",
+      "exampleEn": "You were an intern once too — put yourself in his shoes and don't blame him for being inexperienced.",
+      "meaningZh": "拿自己的心去比照别人的心，设身处地替别人想",
+      "usageNote": "Common four-character expression, used when asking someone to be more understanding. Neutral, slightly persuasive tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-zhao-bu-xuan",
+      "term": "心照不宣",
+      "pinyin": "xīn zhào bù xuān",
+      "meaningEn": "a tacit understanding; both sides know but nobody says it",
+      "register": "neutral",
+      "example": "加班有加班费这事公司从来不提，大家心照不宣。",
+      "exampleEn": "The company never mentions overtime pay — everyone tacitly understands.",
+      "meaningZh": "彼此心里明白，不用说出口",
+      "usageNote": "Describes situations where everyone secretly knows something. Neutral, often a bit knowing or playful.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-yan-nan-jin",
+      "term": "一言难尽",
+      "pinyin": "yī yán nán jìn",
+      "meaningEn": "it's a long story; too complicated to explain in a few words",
+      "register": "spoken",
+      "example": "问我为什么辞职？一言难尽，改天细说。",
+      "exampleEn": "Why did I quit? It's a long story — I'll tell you another day.",
+      "meaningZh": "事情复杂，一句话说不清楚",
+      "usageNote": "Used to dodge a question or signal there's more behind a situation. Neutral, often with a sigh.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-bu-kai",
+      "term": "想不开",
+      "pinyin": "xiǎng bu kāi",
+      "meaningEn": "to be unable to let something go; to obsess over something",
+      "register": "spoken",
+      "example": "不就是游戏输了嘛，你别想不开。",
+      "exampleEn": "You just lost a game, don't take it so hard.",
+      "meaningZh": "钻牛角尖，把一件事看得太重放不下",
+      "usageNote": "Casual, said to someone stuck on a problem. Mild — not usually about anything serious in daily chat.",
+      "level": 6
+    },
+    {
+      "id": "expr:wang-xin-li-qu",
+      "term": "往心里去",
+      "pinyin": "wǎng xīn lǐ qù",
+      "meaningEn": "to take something to heart; to be genuinely affected by a remark",
+      "register": "spoken",
+      "example": "我说话直，你别往心里去。",
+      "exampleEn": "I'm blunt when I talk — don't take it to heart.",
+      "meaningZh": "把别人的话或事放在心上，真的在意",
+      "usageNote": "Often in the negative: '别往心里去' means don't take offense. Very natural in daily conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-cai-zen-me-zhe",
+      "term": "你猜怎么着",
+      "pinyin": "nǐ cāi zěn me zhe",
+      "meaningEn": "guess what! (used to build suspense before a surprising reveal)",
+      "register": "slang",
+      "example": "你猜怎么着？那个面试我的经理是我小学同学。",
+      "exampleEn": "Guess what? The manager who interviewed me was my elementary school classmate.",
+      "meaningZh": "让你猜结果，其实是自己要讲一件意外的事",
+      "usageNote": "Very common storytelling hook among friends. Playful, adds drama before the punchline.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shao-guan-xian-shi",
+    "expr:zhi-yu-ma",
+    "expr:xiang-kai-dian"
+  ],
+  "mission": {
+    "question": "小雨早就知道猫的事却一直不说，你觉得她是嘴严留情面，还是在等一个拿捏大家的把柄？你站哪边？",
+    "questionEn": "The landlord knew about the cat from day one but never said anything — was she being discreet and kind, or waiting for leverage? Whose side are you on?",
+    "mustUse": [
+      "expr:xin-zhao-bu-xuan",
+      "expr:jiang-xin-bi-xin"
+    ],
+    "starter": "我觉得吧，她一直不说，其实是……",
+    "partnerRole": "aqing"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:05:56.963Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9391891891891891,
+    "challengeShare": 0.09612141652613827,
+    "coverageByLevel": {
+      "1": 0.6402027027027027,
+      "2": 0.793918918918919,
+      "3": 0.8513513513513513,
+      "4": 0.8885135135135135,
+      "5": 0.910472972972973,
+      "6": 0.9391891891891891,
+      "7": 0.9780405405405406
+    },
+    "aboveLevel": [
+      "虾",
+      "憋",
+      "标签",
+      "惯",
+      "盛",
+      "僵",
+      "要不",
+      "开口",
+      "裁",
+      "过日子",
+      "咽",
+      "说真的",
+      "标",
+      "哦",
+      "噪音",
+      "不知"
+    ],
+    "gradedAt": "2026-12-13T04:07:26.968Z"
+  }
+}

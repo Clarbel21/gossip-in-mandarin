@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-016",
+  "seriesId": "set-01",
+  "episode": 16,
+  "level": 6,
+  "title": "笔记本第一页",
+  "teaser": "老赵笔记本第一页写的居然是钱总的本名——原来二十年前他们是一个师父带出来的师兄弟。",
+  "teaserEn": "The first page of Lao Zhao's notebook turns out to be Boss Qian's real name — turns out twenty years ago they were apprentices under the same master.",
+  "previously": "老赵说这是他最后一个剧组，临走前把一本旧笔记本交给小七。小七翻开第一页，愣住了：第一行写着一个名字。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，快念，第一页写的什么？你念出来我就请你吃宵夜。",
+      "en": "Xiaoqi, quick, read me what's on the first page? Read it out and I'll buy you late-night food.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "钱总的本名……周、周建平？不会吧，老赵的本子里怎么会有一个制片人的名字？",
+      "en": "Boss Qian's real name... Zhou Jianping? No way, how would a producer's name end up in Lao Zhao's notebook?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天。周建平？你确定不是你本子拿混了？",
+      "en": "Oh my god. Zhou Jianping? You sure you didn't grab the wrong notebook?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "才没有呢，你才拿混了！这是老赵那本，封皮都磨破了，一直锁在他工具箱里的。",
+      "en": "No way, you're the one who'd mix things up! This is Lao Zhao's — the cover's all worn flat, it's always locked in his toolbox.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "那你快往后翻啊，这事儿比遮瑕都盖不住，得翻老底。",
+      "en": "Then flip forward, quick! This can't be covered up like a blemish — we've got to dig into his past.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-lao-di"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，我往后翻翻……有个名字反复出现，中间几页几乎都跟着这个日期，2004年、2005年……",
+      "en": "Wait, let me flip forward... a name keeps coming up, almost every page in the middle is tied to these dates. 2004, 2005...",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "念念念念，到底是什么？我跟你说，脸不会骗人，我倒想听听名字会不会骗人。",
+      "en": "Read it, read it! I'm telling you, faces don't lie — now let's see if names do.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "咳咳，我这么刨根问底合适吗？万一人家记的是私事……",
+      "en": "Ahem — is it really okay for me to dig this deep? What if he's recording private stuff?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "都翻到这儿了你还犹豫？念！",
+      "en": "You've already flipped this far and you're hesitating? Read it!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "写的是……2004年，借周建平八千，他说年底还，一直没还。",
+      "en": "It says... 2004, lent Zhou Jianping eight thousand, he said he'd repay by year end, never did.",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "八千？零几年那可是巨款啊。我好像想起来什么了……",
+      "en": "Eight thousand? Back in the 2000s that was a fortune. I feel like something's coming back to me...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "嘘——老赵打电话来了，我开免提。",
+      "en": "Shh — Lao Zhao's calling, I'll put him on speaker.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "赵老师！您那本子……我们没乱翻！",
+      "en": "Mr Zhao! Your notebook... we weren't snooping!",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）剧组嘛，什么事都有。本子先替我收着。",
+      "en": "(on the phone) On a set, anything happens. Keep the notebook for me for now.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵老赵，聊两句呗，你俩是不是早认识？我这不是套近乎，我是替历史记录历史。",
+      "en": "Lao Zhao, Lao Zhao, chat with us — you two knew each other before? I'm not trying to cozy up, I'm history recording history.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-jin-hu"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "少管闲事。灯架还没收呢，去，干活。",
+      "en": "Mind your own business. The light stands aren't packed yet. Go, get to work.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "行行行……哎不过我想起来了，二十年前钱总真在灯光组当过学徒，换了三个剧组才红的，当年就是个跟班的。",
+      "en": "Fine, fine... Oh wait, now I remember — twenty years ago Boss Qian really was a lighting apprentice. He went through three crews before he made it; back then he was just someone's lackey.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你是说……钱总和老赵是一个师父带出来的师兄弟？",
+      "en": "You're saying... Boss Qian and Lao Zhao were fellow apprentices under the same master?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "爆料都不敢爆这么狠。你看中间那几页，钱总落魄的时候，老赵前后借了他好几回，这叫做人情啊。",
+      "en": "Even I wouldn't dare leak a story this juicy. Look at those middle pages — when Qian was down and out, Lao Zhao lent him money again and again. That's doing someone a favor.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那钱总后来发达了，总得领个情吧？",
+      "en": "But once Qian made it big, surely he acknowledged the favor, right?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "嘿嘿，这正是悬乎的地方——他一回都没提过，老赵也从来不卖人情，俩人跟没发生过似的。",
+      "en": "Heh, that's exactly the fishy part — he's never mentioned it once, and Lao Zhao never trades on the favor. Like it never happened.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:mai-ren-qing",
+        "expr:xuan-hu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "怪不得他俩见面总是客客气气的，二十年了，谁也不提。",
+      "en": "No wonder they're always so polite with each other. Twenty years and neither mentions it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "一码归一码。帮我的人我记着，我帮的人我不记。",
+      "en": "One thing is one thing. Those who helped me, I remember. Those I helped, I don't.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "老赵你这么说我心里不是滋味，这些年你肯定憋屈吧，八千块钱，二十年。",
+      "en": "Lao Zhao, hearing that makes me feel bitter inside. You must have felt stifled all these years — eight thousand yuan, twenty years.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-qu",
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "小姑娘，少操心。我挂了啊。",
+      "en": "Young lady, don't worry about it. I'm hanging up.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等……最后一页还有字：欠他一个人情，还没还。这写的又是谁？",
+      "en": "Wait... there's writing on the last page: 'I owe him a favor — not yet repaid.' Who's this about?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，这到底是老赵欠钱总，还是……老赵欠别人？",
+      "en": "Oh my god — does this mean Lao Zhao owes Boss Qian, or... Lao Zhao owes someone else?",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fan-lao-di",
+      "term": "翻老底",
+      "pinyin": "fān lǎo dǐ",
+      "meaningEn": "to dig up someone's past, dredge up old history",
+      "register": "spoken",
+      "example": "相亲的时候最忌讳一上来就翻老底。",
+      "exampleEn": "On a blind date, the worst thing is digging up someone's past right off the bat.",
+      "meaningZh": "揭露某人过去的旧事或隐私",
+      "usageNote": "Casual, often playful but can feel invasive; used when someone brings up old history someone would rather keep buried.",
+      "level": 6
+    },
+    {
+      "id": "expr:mai-ren-qing",
+      "term": "卖人情",
+      "pinyin": "mài rén qíng",
+      "meaningEn": "to trade on a favor, milk a past favor for advantage",
+      "register": "spoken",
+      "example": "他就帮过一次忙，年年开会都要提，太会卖人情了。",
+      "exampleEn": "He helped once and brings it up at every meeting every year — he really knows how to milk a favor.",
+      "meaningZh": "利用曾经帮过别人这一点来换取好处",
+      "usageNote": "Slightly negative; implies someone keeps reminding others of favors they did to get something back.",
+      "level": 6
+    },
+    {
+      "id": "expr:zuo-ren-qing",
+      "term": "做人情",
+      "pinyin": "zuò rén qíng",
+      "meaningEn": "to do someone a favor, often to build goodwill",
+      "register": "spoken",
+      "example": "他把自己的名额让给同事，纯当做人情了。",
+      "exampleEn": "He gave his spot to a colleague, purely as a goodwill gesture.",
+      "meaningZh": "主动帮别人一个忙，让人欠自己一份情",
+      "usageNote": "Neutral to slightly strategic; suggests the favor also builds relationship credit.",
+      "level": 6
+    },
+    {
+      "id": "expr:xuan-hu",
+      "term": "悬乎",
+      "pinyin": "xuán hu",
+      "meaningEn": "fishy, risky, precarious",
+      "register": "spoken",
+      "example": "那条山路窄得很，骑电动车过去太悬乎了。",
+      "exampleEn": "That mountain road is really narrow — riding a scooter on it is way too risky.",
+      "meaningZh": "危险、不牢靠、说不清楚",
+      "usageNote": "Very colloquial northern-flavored but standard Mandarin; describes situations that seem unstable or hard to explain.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-qu",
+      "term": "憋屈",
+      "pinyin": "biē qu",
+      "meaningEn": "to feel wronged and unable to vent; stifled",
+      "register": "spoken",
+      "example": "明明是他迟到了，挨骂的却是我，太憋屈了。",
+      "exampleEn": "He was the one who was late, yet I got scolded — so frustrating.",
+      "meaningZh": "心里委屈、有气说不出",
+      "usageNote": "Very common colloquial word for feeling repressed or wronged with no outlet; mildly emotional but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:pao-gen-wen-di",
+      "term": "刨根问底",
+      "pinyin": "páo gēn wèn dǐ",
+      "meaningEn": "to dig to the root of something, keep probing for details",
+      "register": "neutral",
+      "example": "我妈一见我回家就刨根问底，工资多少、对象有没有。",
+      "exampleEn": "The moment I get home, my mom grills me — how's my salary, do I have a partner yet.",
+      "meaningZh": "追究事情的底细，追问不停",
+      "usageNote": "Common idiom; neutral but can imply being pushy with questions if used about someone's privacy.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tao-jin-hu",
+    "expr:yi-ma-gui-yi-ma",
+    "expr:xin-li-bu-shi-zi-wei"
+  ],
+  "mission": {
+    "question": "老赵帮了钱总那么大的忙，钱总却二十年不提，你说老赵心里憋不憋屈？如果你是老赵，你会去找钱总把这个人情要回来吗？",
+    "questionEn": "Lao Zhao did Boss Qian a huge favor, but Qian hasn't mentioned it in twenty years. Do you think Lao Zhao feels stifled? If you were him, would you go collect that favor?",
+    "mustUse": [
+      "expr:bie-qu",
+      "expr:mai-ren-qing"
+    ],
+    "starter": "要是我，我才不会去找他……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:11:02.284Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9385964912280702,
+    "challengeShare": 0.09868421052631579,
+    "coverageByLevel": {
+      "1": 0.6513157894736842,
+      "2": 0.7653508771929824,
+      "3": 0.8377192982456141,
+      "4": 0.8837719298245614,
+      "5": 0.9100877192982456,
+      "6": 0.9385964912280702,
+      "7": 0.9736842105263158
+    },
+    "aboveLevel": [
+      "制",
+      "遮",
+      "骗人",
+      "私事",
+      "免",
+      "剧组",
+      "哎",
+      "情",
+      "嘿",
+      "从来不",
+      "怪不得",
+      "操心",
+      "人情"
+    ],
+    "gradedAt": "2026-12-13T04:37:58.502Z"
+  }
+}

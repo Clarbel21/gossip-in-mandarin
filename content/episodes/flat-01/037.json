@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-037",
+  "seriesId": "flat-01",
+  "episode": 37,
+  "level": 6,
+  "title": "涨还是搬",
+  "teaser": "每人涨五百还是搬家？大雨决定去找新房东当面讨价还价。",
+  "teaserEn": "Pay 500 more each, or move? Dayu decides to bargain with the new landlord face to face.",
+  "previously": "新房东是刘阿姨刚毕业的外甥女小雨，一来就立了三条规矩。临走她还补了一句：下个月起，房租每人涨五百。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你们讲，刘阿姨前脚刚走，群里就蹦出条温馨提示，每人涨五百。",
+      "en": "Listen, Auntie Liu had barely left when a \"friendly reminder\" popped up in the group: 500 more each.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "这离谱程度都摸到天花板了。今晚咱仨必须坐下来好好算账。",
+      "en": "That's off the charts ridiculous. Tonight the three of us have to sit down and do the math.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:suan-zhang",
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说哈，搬家的车费、押金、中介费……算下来好像更划不来嘛。",
+      "en": "Just saying, moving costs, deposit, agent fees… it might actually be a worse deal.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-bu-lai"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "现在这行情就这样，房源又少，忍一忍也不是不行嘛，你们懂的。",
+      "en": "That's the market now, there aren't many places. We could just put up with it, you know.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "忍？这事儿不能惯着。每人涨五百，一年就是六千，拿去吃火锅不好吗？",
+      "en": "Put up with it? We can't let this slide. 500 more each is 6,000 a year — wouldn't that be better spent on hotpot?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我可能想多了啊，楼下中介刚才又带人来看房了。",
+      "en": "Um… maybe I'm overthinking, but the agent downstairs just showed the place to someone again.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "有新租客接手的话，我们说话是不是就硬气点，还能讨价还价一下？",
+      "en": "If there's a new tenant lined up, we'd have more leverage, right? We could try bargaining.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-jia-huan-jia"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "对喽！那还等啥，趁现在去跟房东当面谈，我这就去。",
+      "en": "Exactly! What are we waiting for? Go talk to the landlord face to face right now — I'm going.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎，语气温柔一点嘛，人家小雨刚毕业，别一上去就跟人翻脸。",
+      "en": "Hey, be gentle. Xiaoyu just graduated. Don't fall out with her the moment you start.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-lian"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "你倒好，在这儿和稀泥。当初不就是你们抹不开面子，才把阿豪他爸牵进来的？",
+      "en": "Look at you, playing peacemaker. Wasn't it you who couldn't say no and dragged A'hao's dad into this?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-dao-hao",
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "人情做到了涨租上头，还好意思说忍忍就过去了？",
+      "en": "The favor ended up as a rent hike, and you still have the nerve to say just tough it out?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hai-hao-yi-si-shuo"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "哟，多谢提醒哈。我就随口一说，没别的意思。",
+      "en": "Oh, thanks for the tip. I was just saying, no offence meant.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行……要不，咱们先冷静一下？",
+      "en": "Either works either works… how about we all calm down first?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "冷静个啥？小周你今天必须给个态度，听明白了没？",
+      "en": "Calm down what? Xiao Zhou, you have to pick a side today. Got it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，话说回来，搬走也不一定划算……",
+      "en": "I mean, then again, moving out isn't necessarily a win either…",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "新地方坐地铁通勤多四十分钟，下雨天还得一路小跑，想想就划不来。",
+      "en": "The new place adds forty minutes by subway, and in the rain you'd be trotting the whole way. Not worth it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hua-bu-lai"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "而且搬家多乱啊，我那只……算了，没什么。",
+      "en": "And moving is such chaos, my little… never mind, forget it.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "都行个啥？行就是不行，不行就是不行！",
+      "en": "What do you mean 'either works'? Yes is yes, no is no!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "好吧好吧，那大雨你去谈，谈崩了咱们再研究搬家的事，行嘛？",
+      "en": "Fine, fine. Dayu, you go negotiate. If it falls through, we'll look at moving. Okay?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "都晚上十点半了，我跟你说——成了！她答应不涨了。",
+      "en": "It's already ten thirty at night — guess what! She agreed not to raise the rent.",
+      "tone": "excited",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "但是……有个条件。",
+      "en": "But… there's one condition.",
+      "tone": "twist",
+      "pauseAfterMs": 1200
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:suan-zhang",
+      "term": "算账",
+      "pinyin": "suàn zhàng",
+      "meaningEn": "to settle accounts; to work out the money",
+      "register": "spoken",
+      "example": "月底了，咱们把房租水电一起算账吧。",
+      "exampleEn": "Month's end — let's settle the rent and utility bills together.",
+      "meaningZh": "计算花费、清算金钱问题",
+      "usageNote": "Both literally 'do the math on money' and figuratively 'settle a score'. Friendly tone here.",
+      "level": 5
+    },
+    {
+      "id": "expr:tao-jia-huan-jia",
+      "term": "讨价还价",
+      "pinyin": "tǎo jià huán jià",
+      "meaningEn": "to bargain; haggle over the price",
+      "register": "spoken",
+      "example": "在跳蚤市场买东西可以讨价还价，别不好意思。",
+      "exampleEn": "You can haggle at the flea market — don't be shy about it.",
+      "meaningZh": "买卖双方商量价格",
+      "usageNote": "Neutral, common. Often used for markets, rent, second-hand goods.",
+      "level": 5
+    },
+    {
+      "id": "expr:hua-bu-lai",
+      "term": "划不来",
+      "pinyin": "huá bu lái",
+      "meaningEn": "not worth it; a bad deal",
+      "register": "spoken",
+      "example": "打车过去要一百块，就为了省十分钟，太划不来了。",
+      "exampleEn": "A hundred yuan for a taxi just to save ten minutes? Totally not worth it.",
+      "meaningZh": "不合算，吃了亏",
+      "usageNote": "Very common spoken phrase for judging cost vs. benefit; casual and mild.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-dao-hao",
+      "term": "你倒好",
+      "pinyin": "nǐ dào hǎo",
+      "meaningEn": "well, look at you; and you have the nerve",
+      "register": "spoken",
+      "example": "我加班到半夜，你倒好，一觉睡到中午。",
+      "exampleEn": "I worked till midnight while you slept till noon. Nice.",
+      "meaningZh": "反讽，指责对方轻松或做得不对",
+      "usageNote": "Sarcastic and confrontational — it blames someone directly, so use carefully.",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-shuo-hui-lai",
+      "term": "话说回来",
+      "pinyin": "huà shuō huí lái",
+      "meaningEn": "then again; having said that",
+      "register": "spoken",
+      "example": "这家店是真贵，话说回来，味道确实没话说。",
+      "exampleEn": "This place is really pricey — then again, the food is honestly great.",
+      "meaningZh": "把话题拉回来，换个角度说",
+      "usageNote": "Discourse marker to shift perspective mid-conversation; neutral, very natural.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-lian",
+      "term": "翻脸",
+      "pinyin": "fān liǎn",
+      "meaningEn": "to fall out with someone suddenly; turn hostile",
+      "register": "spoken",
+      "example": "多年朋友因为借钱的事翻脸，太可惜了。",
+      "exampleEn": "Friends for years falling out over a loan — what a shame.",
+      "meaningZh": "突然变脸，对人态度变坏",
+      "usageNote": "Warns against or describes a sudden falling-out; slightly negative but common.",
+      "level": 5
+    },
+    {
+      "id": "expr:hai-hao-yi-si-shuo",
+      "term": "还好意思说",
+      "pinyin": "hái hǎo yìsi shuō",
+      "meaningEn": "and you have the nerve to say that",
+      "register": "spoken",
+      "example": "天天迟到的是你，还好意思说我们效率低？",
+      "exampleEn": "You're the one always late, and you dare call us inefficient?",
+      "meaningZh": "指责对方没资格说这种话",
+      "usageNote": "Sharp, confrontational comeback; implies the other person is shameless. Use with friends who can take it.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:li-pu",
+    "expr:mo-bu-kai-mian-zi"
+  ],
+  "mission": {
+    "question": "要是你，你会留下来跟房东讨价还价，还是直接搬走？涨三百你觉得划不来吗？",
+    "questionEn": "If it were you, would you stay and bargain with the landlord, or just move out? Is a ¥300 hike really not worth fighting?",
+    "mustUse": [
+      "expr:tao-jia-huan-jia",
+      "expr:hua-bu-lai"
+    ],
+    "starter": "要是我的话，我觉得……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:01:32.290Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9074074074074074,
+    "challengeShare": 0.12615384615384614,
+    "coverageByLevel": {
+      "1": 0.5771604938271605,
+      "2": 0.7283950617283951,
+      "3": 0.8117283950617284,
+      "4": 0.8395061728395061,
+      "5": 0.8858024691358025,
+      "6": 0.9074074074074074,
+      "7": 0.9537037037037037
+    },
+    "aboveLevel": [
+      "蹦",
+      "温馨",
+      "行情",
+      "惯",
+      "火锅",
+      "接手",
+      "趁",
+      "哎",
+      "语气",
+      "温柔",
+      "稀",
+      "人情",
+      "上头",
+      "要不",
+      "划算"
+    ],
+    "gradedAt": "2026-12-13T04:06:51.741Z"
+  }
+}

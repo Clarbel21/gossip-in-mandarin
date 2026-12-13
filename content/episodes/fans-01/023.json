@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-023",
+  "seriesId": "fans-01",
+  "episode": 23,
+  "level": 6,
+  "title": "磊哥突然不发了",
+  "teaser": "磊哥难得沉得住气，把黑料先递给林晚晚团队，结果回复让人傻眼：材料是假的，但寄的人，他们认识。",
+  "teaserEn": "Brother Lei, for once, holds back and sends the dossier to Lin Wanwan's team first. Their reply stuns everyone: the material is fake—but they know exactly who sent it.",
+  "previously": "磊哥手里的材料说江屿新剧的收视是买来的，付款人那一栏写着：林晚晚工作室。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "都坐好了啊，今晚十点整，我这儿要爆一条大料，全网首发，错过别哭。",
+      "en": "Everyone settled in? At ten sharp tonight, I'm dropping a big scoop—first release on the whole internet. Don't cry if you miss it.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "是不是哥哥的？是不是那个收视黑料？磊哥你说话啊，别一惊一乍的！",
+      "en": "Is it about our gege? The ratings smear? Lei, say something, stop being so dramatic!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先泼个冷水：那条消息跟空气似的，看不见摸不着，证据呢？",
+      "en": "Let me pour some cold water first—that tip is like air, invisible and untouchable. Where's the evidence?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "多谢提醒，我这号的信誉还用你操心？十点整，坐着就行。",
+      "en": "Thanks for the heads-up—as if my account's credibility needs your concern. Ten sharp, just sit tight.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:duo-xie-ti-xing"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "十点了啊……十点零五了！磊哥！你号呢？我刷了三遍了！",
+      "en": "It's ten... ten-oh-five! Lei! Where's the post? I've refreshed three times!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "别催了，我决定先不发。这料我直接寄给林晚晚工作室，让他们核实。",
+      "en": "Stop pushing—I've decided not to post. I'm sending the material straight to Lin Wanwan's studio to let them verify it.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tiantian",
+      "text": "啊？寄过去？你疯了吧，那不就是提醒人家提前公关吗！",
+      "en": "What? Send it over? Are you crazy? That's just tipping them off to do damage control early!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "你倒好，光想着爆，出了错谁背？我这回沉得住气，先核实再发。",
+      "en": "Look at you, only thinking about the explosion—who takes the blame if it's wrong? This time I can keep my cool: verify first, post later.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chen-de-zhu-qi",
+        "expr:ni-dao-hao"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！你平时抢发抢得跟抢跑似的，今天突然装深沉，绝对有事！",
+      "en": "No! Listen to me! You usually rush to post like a sprinter false-starting—suddenly playing mysterious today, something's definitely up!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "老实交代，是不是被谁收买了？收买你的人，是不是杰姐？",
+      "en": "Come clean — has someone bought you off? Was it Sister Jie?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细。我就说我洗心革面了，重新做号，不行吗？",
+      "en": "I can't go into detail. Let's just say I've turned over a new leaf—starting my account fresh. Is that not allowed?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xi-xin-ge-mian"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "洗心革面的人不会连夜改标题改七遍，你当我看不出来？",
+      "en": "Someone who's truly reformed doesn't rewrite their headline seven times overnight. You think I can't tell?",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xi-xin-ge-mian"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "不过话说回来，真料直接递给当事人，比喂营销号赚流量高级多了。",
+      "en": "That said, handing real material straight to the people involved beats feeding gossip accounts for clicks.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "小鱼你这句夸得我起鸡皮疙瘩，你这是夸他呢还是对他刮目相看啊？",
+      "en": "Xiaoyu, that compliment gives me goosebumps—are you praising him or actually impressed?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gua-mu-xiang-kan"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我拿不准他是长大了还是憋大招，跟一夜之间换了个人似的。",
+      "en": "I can't tell whether he's grown up or is plotting something big—like he turned into a different person overnight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:na-bu-zhun"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "哼，我才不稀罕他稳重。那……哥哥的收视到底说不说得清啊？",
+      "en": "Hmph, I don't care about his newfound maturity. So... can our gege's ratings actually be cleared up or not?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "评论区两边已经吵起来了，一半说数据造假，一半骂我们哥哥，我头都大了。",
+      "en": "Both sides of the comment section are already at war—half saying the data's faked, half attacking our gege. My head's spinning.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "所以这回我较真了，就等工作室官方回话，白纸黑字，谁也别糊弄我。",
+      "en": "That's why I'm getting serious this time—waiting for the studio's official reply, in black and white. Nobody's fooling me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-hu-nong-wo",
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "得亏没急着发，不然真发出去假数据，这锅我背不起。",
+      "en": "Good thing I didn't rush—if I'd posted fake data, I couldn't carry that blame.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "行了行了，微博早成营销号的天下了，咱没法管。哎，等下，我手机响了。",
+      "en": "Enough—Weibo's long been ruled by gossip accounts, we can't fix that. Oh wait, my phone's ringing.",
+      "tone": "setup",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "leige",
+      "text": "工作室回复了……你们听好：这批数据是伪造的，有人冒用他们名义。",
+      "en": "The studio replied... listen carefully: this batch of data is forged—someone used their name without permission.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我就说嘛！哥哥是清白的！那……然后呢？",
+      "en": "I knew it! Our gege is innocent! So... then what?",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "还有半句……他们说：但是寄材料的人，我们知道是谁。",
+      "en": "There's a second half... They said: but the person who sent the material—we know exactly who it is.",
+      "tone": "twist",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "tiantian",
+      "text": "谁？磊哥你倒是念完啊！别糊弄我！",
+      "en": "Who? Lei, finish the sentence! Don't mess with me!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-hu-nong-wo"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先别催。我倒觉得，这事没那么简单。",
+      "en": "Don't rush him. I think there's more to this.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chen-de-zhu-qi",
+      "term": "沉得住气",
+      "pinyin": "chén de zhù qì",
+      "meaningEn": "able to stay calm; to keep one's cool under pressure",
+      "register": "spoken",
+      "example": "面试等结果那两周，她真沉得住气，一天只查一次邮箱。",
+      "exampleEn": "During the two weeks waiting for interview results, she really kept her cool—checking her email only once a day.",
+      "meaningZh": "能忍耐、不急躁、沉住气不露声色",
+      "usageNote": "口语常用，夸人或反问都行，语气中性，不带贬义。",
+      "level": 6
+    },
+    {
+      "id": "expr:xi-xin-ge-mian",
+      "term": "洗心革面",
+      "pinyin": "xǐ xīn gé miàn",
+      "meaningEn": "to turn over a new leaf; thorough reform",
+      "register": "spoken",
+      "example": "他戒了奶茶一个星期，就到处宣布自己洗心革面了。",
+      "exampleEn": "He quit bubble tea for one week and announced everywhere that he'd turned over a new leaf.",
+      "meaningZh": "彻底改过自新",
+      "usageNote": "常带夸张或调侃语气，朋友之间说“我洗心革面了”多半是半开玩笑。",
+      "level": 6
+    },
+    {
+      "id": "expr:gua-mu-xiang-kan",
+      "term": "刮目相看",
+      "pinyin": "guā mù xiāng kàn",
+      "meaningEn": "to look at someone with new eyes; to be impressed by someone's change",
+      "register": "neutral",
+      "example": "他以前连煎蛋都糊，现在做了一桌菜，大家都刮目相看。",
+      "exampleEn": "He used to burn even fried eggs, but now he cooked a whole table of dishes—everyone was genuinely impressed.",
+      "meaningZh": "用新的眼光看待进步很大的人",
+      "usageNote": "多用于夸人进步明显，口语书面都可用，语气偏正面。",
+      "level": 6
+    },
+    {
+      "id": "expr:na-bu-zhun",
+      "term": "拿不准",
+      "pinyin": "ná bu zhǔn",
+      "meaningEn": "not sure; can't tell for certain",
+      "register": "spoken",
+      "example": "他那句话是玩笑还是认真的，我到现在还拿不准。",
+      "exampleEn": "Whether his comment was a joke or serious—I still can't tell for sure.",
+      "meaningZh": "不能确定、心里没底",
+      "usageNote": "非常口语，表示犹豫或不确定，任何场合都能用。",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-hu-nong-wo",
+      "term": "别糊弄我",
+      "pinyin": "bié hùnong wǒ",
+      "meaningEn": "don't fob me off; don't fool me",
+      "register": "spoken",
+      "example": "你说这道题你会，别糊弄我，你来解一遍。",
+      "exampleEn": "You say you know how to solve this—don't fob me off, solve it yourself once.",
+      "meaningZh": "别敷衍、别骗我",
+      "usageNote": "熟人之间用，语气直但不粗鲁，表示不相信对方的说法。",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-zhen",
+      "term": "较真",
+      "pinyin": "jiào zhēn",
+      "meaningEn": "to take things seriously; to insist on getting to the bottom of it",
+      "register": "spoken",
+      "example": "他跟快递员较真了三天，就为追回那件寄丢的毛衣。",
+      "exampleEn": "He argued with the courier for three days, just to track down that lost sweater.",
+      "meaningZh": "认真追究、非弄清楚不可",
+      "usageNote": "中性偏口语，可褒可贬：夸人认真或嫌人钻牛角尖都行。",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-dao-hao",
+      "term": "你倒好",
+      "pinyin": "nǐ dào hǎo",
+      "meaningEn": "look at you—(sarcastic) you've got it easy / you made it worse",
+      "register": "spoken",
+      "example": "我加班到半夜，你倒好，提前下班去吃饭了。",
+      "exampleEn": "I worked overtime till midnight, and look at you—knocked off early and went out to dinner.",
+      "meaningZh": "带讽刺地指责对方反而轻松或反而搞砸",
+      "usageNote": "反讽句式，抱怨或反驳时用，语气有点冲，熟人之间用。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:hua-shuo-hui-lai",
+    "expr:duo-xie-ti-xing"
+  ],
+  "mission": {
+    "question": "磊哥这次忍住不发、先找当事人核实，你觉得他是真的洗心革面，还是又在憋什么大招？",
+    "questionEn": "Do you think Brother Lei genuinely turned over a new leaf by holding the story and verifying with Lin Wanwan's team first—or is he scheming something bigger?",
+    "mustUse": [
+      "expr:xi-xin-ge-mian",
+      "expr:chen-de-zhu-qi"
+    ],
+    "starter": "我倒觉得磊哥这次……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:35:33.121Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9248826291079812,
+    "challengeShare": 0.1288056206088993,
+    "coverageByLevel": {
+      "1": 0.5845070422535211,
+      "2": 0.7394366197183099,
+      "3": 0.795774647887324,
+      "4": 0.852112676056338,
+      "5": 0.8849765258215962,
+      "6": 0.9248826291079812,
+      "7": 0.9859154929577465
+    },
+    "aboveLevel": [
+      "惊",
+      "信誉",
+      "操心",
+      "催",
+      "核实",
+      "公关",
+      "深沉",
+      "收买",
+      "连夜",
+      "当事人",
+      "销",
+      "流量",
+      "夸",
+      "疙瘩",
+      "憋",
+      "哼",
+      "稀罕",
+      "稳重",
+      "造假",
+      "哎",
+      "伪造"
+    ],
+    "gradedAt": "2026-12-13T04:37:56.992Z"
+  }
+}

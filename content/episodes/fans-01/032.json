@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-032",
+  "seriesId": "fans-01",
+  "episode": 32,
+  "level": 6,
+  "title": "甜甜翻车了？",
+  "teaser": "三年前的旧照被挂出来，甜甜没删帖，反而写了篇长文认错——评论区第一条，居然是林晚晚。",
+  "teaserEn": "Tiantian's old paparazzi photos get dug up. Instead of deleting, she posts a long apology — and the first comment is from Lin Wanwan herself.",
+  "previously": "场记的事上了热搜，评论一边倒支持她。可一个大号突然发文：甜甜当年也偷拍过，凭什么现在装好人？",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "你们快上线！语音房炸了，那个大号把我三年前追车的旧照全挂出来了，配文说我装好人，骂得特别不留情面。",
+      "en": "Get in the room, quick! It's blown up — that big account posted my three-year-old car-chasing photos, calling me a hypocrite, zero mercy in the wording.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-liu-qing-mian"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "我刚看到，标题起得真毒。这哪是批评，这是翻旧账翻到底了。",
+      "en": "Just saw it. That headline is vicious. This isn't criticism, they're digging up old dirt all the way.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先别急。帖子几点发的？截图存了吗？证据呢？",
+      "en": "Slow down. When was it posted? Did you screenshot? Where's the evidence?",
+      "tone": "deadpan",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！那是我刚入坑那会儿，什么都不懂，就追过那一次车。后来我知道错了，早就收手了！",
+      "en": "No! Listen! That was when I'd just become a fan, I didn't know anything, and I only chased a car that one time. Later I knew it was wrong and stopped long ago!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "行，那时间线能对上吗？收手有没有证据？别人不管这些的。",
+      "en": "Fine, but does the timeline hold up? Can you prove you stopped? Nobody else cares about that stuff.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "据我所知，这事掐得也太巧了，正好卡在风口浪尖上。我看八成是有人故意下绊子。",
+      "en": "Far as I know, the timing's way too perfect — right in the eye of the storm. I'd bet someone's sabotaging her on purpose.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xia-ban-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "下绊子的会是谁？你话别只说一半。",
+      "en": "Sabotaged by who, exactly? Don't leave your sentence half-finished.",
+      "tone": "teasing",
+      "pauseAfterMs": 100,
+      "targets": [
+        "expr:xia-ban-zi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "那个大号背后的人跟对家有点说不清的关系，具体的嘛……这个我不能说太细。",
+      "en": "The people behind that big account have some murky ties to the rival camp. As for the details… I can't go into that.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "又来了。每次到关键处就卡壳，你这线人怕不是菜市场门口听来的吧。",
+      "en": "Here we go again. Every time we get to the key part you stall. Did your source overhear it at the market gate?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "骂我可以，真的，我认。但他们最后一句非要扯我们哥哥，说我们哥哥粉丝都这样……我破防了。",
+      "en": "Insult me all you want, I'll take it. But that last line had to drag our gege into it — saying his fans are all like this… I'm shattered.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "至于吗？人家骂的是你，你现在最该先管好自己。",
+      "en": "Is that really worth falling apart over? They're attacking you — deal with yourself first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "其实我正打算写篇稿子替你帮腔，标题都想好了：站姐的三年之痛。流量肯定不错。",
+      "en": "Actually I was about to write a piece backing you up — headline ready: 'A Fansite Admin's Three Years of Pain.' Traffic would be great.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bang-qiang"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "磊哥，别写了。我想了一晚上，也不打算低调装死。我要发篇长文，当年的事全交代清楚，公开赔不是。",
+      "en": "Lei, don't write it. I thought about it all night — I'm not going to lie low and play dead. I'll post a long piece, own up to everything, and apologize publicly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:pei-bu-shi",
+        "expr:di-diao"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "等等，你不删帖反而认账？这操作我头一回见啊。",
+      "en": "Wait — instead of deleting, you're owning it? That's a first for me.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "……这次我不拆台。认错永远比洗白强。网上站队，看的从来就是态度。",
+      "en": "…For once I won't tear this apart. Admitting fault beats whitewashing every time. When people pick sides online, it all comes down to attitude.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhan-dui"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "唉，娱乐圈里说好话的人一抓一大把，真肯认错的一只手数得过来。这波处理，我猜有人会站你这边。",
+      "en": "Sigh — in showbiz, flatterers are everywhere, but people who genuinely admit fault you can count on one hand. Handled like this, I bet some will take your side.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-hao-hua"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "发出去……手在抖。三年前的事，写出来比我想的难受多了。",
+      "en": "It's out… my hands are shaking. Writing about three years ago hurt more than I expected.",
+      "tone": "confiding",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "刷新了吗？我看看评论……",
+      "en": "Did you refresh? Let me check the comments…",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "第一条……不会吧。是林晚晚的账号。她写的是：'我认识的甜甜，一直在变好。'",
+      "en": "The first comment… no way. It's Lin Wanwan's account. It says: 'The Tiantian I know keeps getting better.'",
+      "tone": "surprised",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "……我收回刚才所有冷话。这条的分量，比一百篇洗白稿都重。",
+      "en": "…I take back every cold remark. The weight of this beats a hundred whitewash articles.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "完了完了，我一激动手滑把她的截图转发出去了——这条今晚必上热搜，杰姐那边怕是要连夜开会了。",
+      "en": "Oh no, I got excited and my hand slipped and reposted her screenshot — this will trend tonight for sure. Jie-jie's team is probably holding an emergency meeting.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "甜甜，这回你做对了。今晚早点睡，明天还有的忙。",
+      "en": "Tiantian, you did the right thing this time. Sleep early tonight; tomorrow will be busy.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:di-diao"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fan-jiu-zhang",
+      "term": "翻旧账",
+      "pinyin": "fān jiù zhàng",
+      "meaningEn": "to dig up old grievances / bring up the past",
+      "register": "spoken",
+      "example": "都分手两年了，吵架还翻旧账，真没意思。",
+      "exampleEn": "We broke up two years ago and you still bring up old stuff every fight — so pointless.",
+      "meaningZh": "把以前的事重新拿出来说、追究",
+      "usageNote": "常带不满语气，抱怨对方拿陈年旧事来攻击自己。口语常用，不算粗鲁。",
+      "level": 5
+    },
+    {
+      "id": "expr:pei-bu-shi",
+      "term": "赔不是",
+      "pinyin": "péi bú shi",
+      "meaningEn": "to apologize (to make amends)",
+      "register": "spoken",
+      "example": "他意识到自己说错话了，赶紧跑过去给人赔不是。",
+      "exampleEn": "Realizing he'd said the wrong thing, he hurried over to apologize.",
+      "meaningZh": "向人道歉、认错",
+      "usageNote": "比'道歉'更口语、更接地气，常带一点低姿态。中性，不粗鲁。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-liu-qing-mian",
+      "term": "不留情面",
+      "pinyin": "bù liú qíng miàn",
+      "meaningEn": "to show no mercy; spare no feelings",
+      "register": "neutral",
+      "example": "老板在会上不留情面地指出方案的所有漏洞。",
+      "exampleEn": "The boss mercilessly pointed out every flaw in the proposal at the meeting.",
+      "meaningZh": "说话做事一点也不给人留面子",
+      "usageNote": "形容批评或拒绝非常直接、狠。中性偏负面，常形容别人太狠。",
+      "level": 5
+    },
+    {
+      "id": "expr:bang-qiang",
+      "term": "帮腔",
+      "pinyin": "bāng qiāng",
+      "meaningEn": "to chime in and back someone up",
+      "register": "spoken",
+      "example": "我们俩劝他别辞职，他老婆还在旁边帮腔。",
+      "exampleEn": "The two of us were telling him not to quit, and his wife kept chiming in from the side.",
+      "meaningZh": "帮别人说话、附和支持",
+      "usageNote": "常指在争论中替人搭话助威，略带'跟着起哄'的意味。口语。",
+      "level": 5
+    },
+    {
+      "id": "expr:zhan-dui",
+      "term": "站队",
+      "pinyin": "zhàn duì",
+      "meaningEn": "to pick a side; take sides",
+      "register": "spoken",
+      "example": "同事俩闹矛盾，谁都别急着站队，先搞清楚情况。",
+      "exampleEn": "The two coworkers are feuding — don't rush to pick a side before you know the facts.",
+      "meaningZh": "在争论或对立中表明自己支持哪一方",
+      "usageNote": "网络和日常都常用，常带'被迫表态'的意味。中性。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-hao-hua",
+      "term": "说好话",
+      "pinyin": "shuō hǎo huà",
+      "meaningEn": "to say nice things (often to please or flatter)",
+      "register": "spoken",
+      "example": "面试前他妈妈一直嘱咐他，见了领导多说好话。",
+      "exampleEn": "Before the interview his mom kept telling him to say flattering things to the boss.",
+      "meaningZh": "说讨人喜欢、捧人的话",
+      "usageNote": "可褒可贬：可能是真心夸，也可能指讨好、拍马屁。看语境。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:di-diao",
+    "expr:zhi-yu-ma",
+    "expr:xia-ban-zi"
+  ],
+  "mission": {
+    "question": "你觉得甜甜发长文认错是对的选择，还是低调装死等热度过去更聪明？如果你是甜甜，你会站哪一边？",
+    "questionEn": "Do you think Tiantian posting an apology was the right call, or would lying low and waiting out the storm be smarter? If you were her, which side would you pick?",
+    "mustUse": [
+      "expr:fan-jiu-zhang",
+      "expr:zhan-dui"
+    ],
+    "starter": "要是我的话，我肯定不会……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:38:01.537Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9360341151385928,
+    "challengeShare": 0.09168443496801706,
+    "coverageByLevel": {
+      "1": 0.6204690831556503,
+      "2": 0.7526652452025586,
+      "3": 0.8422174840085288,
+      "4": 0.8699360341151386,
+      "5": 0.9125799573560768,
+      "6": 0.9360341151385928,
+      "7": 0.9850746268656716
+    },
+    "aboveLevel": [
+      "文",
+      "帖子",
+      "截",
+      "坑",
+      "掐",
+      "浪",
+      "壳",
+      "菜市场",
+      "扯",
+      "粉丝",
+      "之",
+      "流量",
+      "删",
+      "认错",
+      "唉",
+      "抖",
+      "刷新",
+      "账号",
+      "分量",
+      "连夜"
+    ],
+    "gradedAt": "2026-12-13T03:44:39.504Z"
+  }
+}

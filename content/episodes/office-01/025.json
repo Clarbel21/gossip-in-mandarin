@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-025",
+  "seriesId": "office-01",
+  "episode": 25,
+  "level": 6,
+  "title": "丽丽找我谈了",
+  "teaser": "小林被HR单独叫去，回来时脸都白了——这次谈话，根本不是走形式那么简单。",
+  "teaserEn": "Xiaolin gets called into HR alone and comes back pale — this chat was anything but a formality.",
+  "previously": "裁员名单流出，周姐名字排第一，可丽丽说大家看到的不是真正的名单。小美走前留了一句'别信名单'，而现在HR单独约了小林。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了……你们俩快来，丽丽刚单独找我谈完，你看我手，现在还在抖。",
+      "en": "This is bad… come here, both of you — Lili just finished talking to me alone. Look at my hand, it's still shaking.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我本来以为就是走个形式，问几句裁员的事，结果她开口第一个问题就……",
+      "en": "I thought it'd just be a formality, a few questions about the layoffs. But her very first question was…",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "就什么？你倒是说完。",
+      "en": "Was what? Finish your sentence.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "她问我，昨天下午在小美工位附近看到了什么。语气温柔得吓人，内容可一点不温柔。",
+      "en": "She asked what I saw near Xiaomei's desk yesterday afternoon. Her voice was sweet — scarily sweet — but the content was anything but sweet.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "她还暗示那份计划书不该出现在那儿，希望我'配合'。配合什么啊？",
+      "en": "She also hinted that the plan document shouldn't have been there, and hoped I'd 'cooperate.' Cooperate with what?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……小朋友，这事儿没那么简单。说穿了，公司怀疑有人往外递消息。",
+      "en": "…Kids, this isn't that simple. To put it plainly, the company suspects someone's been leaking information.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "找你谈，不是查你，是想找个背锅的。",
+      "en": "They're not investigating you — they're looking for someone to take the fall.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不会吧！我就是路过扔了个咖啡杯，这也能算线索？",
+      "en": "No way! I just walked by to toss a coffee cup — how does that count as a clue?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "那为什么全公司不找别人，单找你？你品，你细品。",
+      "en": "Then why, out of the whole company, pick you? Think about it. Think carefully.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "别吓我……那我是说实话吗？说了算不算出卖小美？她会不会被……",
+      "en": "Don't scare me… So should I tell the truth? Would that count as selling Xiaomei out? Could she get…",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "冷静。这套谁先慌谁可疑的玩法，部队里抓内鬼都用，老掉牙了。",
+      "en": "Calm down. The 'whoever panics first is suspicious' trick — even the army uses it to catch moles. It's ancient stuff.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "再说Kevin，开会把公司比成一艘大船，自己是船长，说得天花乱坠。别学他。",
+      "en": "Besides, Kevin compares the company to a big ship in meetings, with himself as captain, talking it up endlessly. Don't be like him.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。一码归一码——你看到什么是事实，怎么说是你的分寸。",
+      "en": "Listen to me. Keep things separate — what you saw is fact; how you say it is your call.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "有人就想让这事儿一直悬乎着，大家越慌越好。",
+      "en": "Some people want this to stay up in the air — the more everyone panics, the better.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xuan-hu"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "丽丽找你不是要抓你。你自己心里有数就行。",
+      "en": "Lili isn't calling you in to trap you. Just keep your own read on things.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可我打心眼里不想害小美啊……她平时对我们多好。",
+      "en": "But deep down I really don't want to hurt Xiaomei… She's always been so good to us.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-xin-yan-li"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那就看着办，别被别人推着走。有人想借机抢新项目的主导权呢。",
+      "en": "Then play it by ear, and don't let anyone push you around. Someone wants to grab control of the new project over this.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "再说小美不是一直跟着Kevin跑前跑后吗？真要顺藤摸瓜，第一个被问的不该是你。",
+      "en": "And wasn't Xiaomei always running around after Kevin? If they really wanted to trace this to the source, you shouldn't be first in line.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shun-teng-mo-gua"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完——她走前留了句'别信名单'，走后门这些事儿她比我们清楚。",
+      "en": "No wait, hear me out — before she left she said 'don't trust the list.' She knows more about backdoor deals than any of us.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-hou-men"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧。反正现在全公司像盲人摸象，谁也说不清真假。",
+      "en": "Fine. Anyway the whole company's like blind men feeling an elephant — nobody can tell what's real.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "丽丽还问别的了吗？",
+      "en": "Did Lili ask you anything else?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "问了……她临走压低声音说，那份计划书上，王总的名字是手写加上去的。",
+      "en": "She did… Right before leaving, she lowered her voice and said the boss's name on that plan was handwritten on.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……王总可从来没亲自插手过新项目。这事儿，比裁员名单大得多。",
+      "en": "…The boss has never once personally stepped into a new project. This is far bigger than the layoff list.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那明天丽丽再叫我，我到底说还是不说啊？",
+      "en": "So if Lili calls me in again tomorrow, do I talk or not?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "说了怕背锅，不说又悬着……小林，这事儿还得你自己拿主意。",
+      "en": "Speak and you might take the blame; stay quiet and it hangs over you... Xiaolin, in the end it is your call.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:bei-guo"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bei-guo",
+      "term": "背锅",
+      "pinyin": "bēi guō",
+      "meaningEn": "to take the blame / be the scapegoat for something",
+      "register": "slang",
+      "example": "项目黄了，最后让实习生背锅，太不讲理了吧。",
+      "exampleEn": "The project failed and they made the intern take the blame — that's so unfair.",
+      "meaningZh": "替别人承担过错或责任",
+      "usageNote": "Very common workplace slang, informal but not rude. Often used in the pattern 替某人背锅 or 找个背锅的.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-chuan-le",
+      "term": "说穿了",
+      "pinyin": "shuō chuān le",
+      "meaningEn": "to put it plainly; when you get right down to it",
+      "register": "spoken",
+      "example": "说穿了他就是不想加班，才装病请假的。",
+      "exampleEn": "To put it plainly, he just didn't want to work overtime, so he faked being sick.",
+      "meaningZh": "把事情的本质直接点明",
+      "usageNote": "Used before revealing the real, often less flattering, truth of a situation. Conversational and slightly blunt.",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-you-shu",
+      "term": "心里有数",
+      "pinyin": "xīn lǐ yǒu shù",
+      "meaningEn": "to know what's really going on; have a clear idea in one's mind",
+      "register": "spoken",
+      "example": "老板没批评他，但我看老板心里有数。",
+      "exampleEn": "The boss didn't criticize him, but I could tell the boss knew exactly what was going on.",
+      "meaningZh": "对情况有清楚的了解和判断，不明说",
+      "usageNote": "Common and mild; often an instruction to quietly understand a situation without making it public.",
+      "level": 5
+    },
+    {
+      "id": "expr:kan-zhe-ban",
+      "term": "看着办",
+      "pinyin": "kàn zhe bàn",
+      "meaningEn": "to play it by ear; use your own judgment",
+      "register": "spoken",
+      "example": "钱就这么多，剩下的你看着办吧。",
+      "exampleEn": "This is all the money we have — figure out the rest yourself.",
+      "meaningZh": "根据情况自己决定怎么处理",
+      "usageNote": "Everyday phrase; can be trust ('I trust your judgment') or a hint of pressure depending on tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:xuan-hu",
+      "term": "悬乎",
+      "pinyin": "xuán hu",
+      "meaningEn": "uncertain, risky, up in the air",
+      "register": "spoken",
+      "example": "这么晚走山路有点悬乎，要不明天再回去？",
+      "exampleEn": "Taking the mountain road this late is a bit risky — maybe head back tomorrow?",
+      "meaningZh": "不确定、危险、悬而未决",
+      "usageNote": "Colloquial northern-flavored but widely understood; describes situations that feel shaky or borderline.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yī mǎ guī yī mǎ",
+      "meaningEn": "one thing is one thing; keep separate matters separate",
+      "register": "spoken",
+      "example": "我帮你忙是一码归一码，欠你的钱还是得还。",
+      "exampleEn": "Me helping you is one thing — the money you owe me still has to be paid back.",
+      "meaningZh": "两件不同的事要分开算，不能混在一起",
+      "usageNote": "Very common when separating facts from feelings or two unrelated issues. Casual, matter-of-fact tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shun-teng-mo-gua",
+    "expr:zou-hou-men",
+    "expr:da-xin-yan-li"
+  ],
+  "mission": {
+    "question": "要是丽丽叫你去HR'配合调查'，你会把在小美工位看到的事原原本本说出来吗？你想背锅还是想自保？",
+    "questionEn": "If HR asked you to 'cooperate' about what you saw at Xiaomei's desk, would you tell them everything? Would you take the fall or protect yourself?",
+    "mustUse": [
+      "expr:bei-guo",
+      "expr:xin-li-you-shu"
+    ],
+    "starter": "要是换了我，我肯定……因为说实话，这事儿说穿了就是……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:24:22.457Z",
+  "focus": {
+    "words": [
+      "盲人",
+      "船长"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9393203883495146,
+    "challengeShare": 0.08495145631067962,
+    "coverageByLevel": {
+      "1": 0.6092233009708737,
+      "2": 0.7694174757281553,
+      "3": 0.837378640776699,
+      "4": 0.8689320388349514,
+      "5": 0.9150485436893204,
+      "6": 0.9393203883495146,
+      "7": 0.9805825242718447
+    },
+    "aboveLevel": [
+      "抖",
+      "裁员",
+      "开口",
+      "语气",
+      "温柔",
+      "吓人",
+      "不算",
+      "出卖",
+      "可疑",
+      "艘",
+      "坠",
+      "分寸",
+      "真假",
+      "临",
+      "插手"
+    ],
+    "gradedAt": "2026-12-13T04:37:58.049Z"
+  }
+}

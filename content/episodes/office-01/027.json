@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-027",
+  "seriesId": "office-01",
+  "episode": 27,
+  "level": 6,
+  "title": "密码贴了三年",
+  "teaser": "泄密账号竟是周姐的？可她压根没开过那台电脑——登录记录指向凌晨两点。",
+  "teaserEn": "The leak traces back to Zhou-jie's account — but she never touched that computer, and the login was at 2 a.m.",
+  "previously": "小林把知道的都告诉了丽丽。丽丽最后说：往外递消息的人，用的是周姐的电脑。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "等一下等一下，先别泡咖啡了。丽丽那边又透出来了：泄密用的不光是周姐的电脑，还是周姐的工号。",
+      "en": "Wait, wait, forget the coffee. Lili let slip more: the leak used not just Sister Zhou's computer but her staff login too.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我知道你们第一反应跟我一样，我半天没缓过来，心里直犯嘀咕：周姐？她图什么啊？",
+      "en": "I know your first reaction is the same as mine — it took me ages to process. I kept wondering: Zhou-jie? What would she even gain?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "明摆着是有人找茬。就她那台电脑，密码贴显示器上三年了，谁路过都能登。",
+      "en": "Obviously someone's picking a fight. That computer of hers — the password's been stuck on the monitor for three years, anyone walking by could log in.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhao-cha",
+        "expr:ming-bai-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哎对！我上周还看见密码纸都卷边儿了。可是……一个干了八年的人，会大意成这样？我想不通。",
+      "en": "Right! I saw that password note with curled edges just last week. But... would someone with eight years here be that careless? I can't wrap my head around it.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，嗓门小点儿。系统里那些记录我是不懂，阿杰，麻烦你去IT那边查记录。",
+      "en": "You two, keep it down. I don't understand those system logs. A-jie, could you go to IT and check the records?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cha-ji-lu"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我可以打包票：昨天那台电脑，我压根没碰过。一秒都没有。",
+      "en": "I can guarantee you: yesterday, I never touched that computer. Not for one second.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐你还有心思喝茶呢！名单上你排第一，现在又背上这个，你倒是沉得住气啊？",
+      "en": "Zhou-jie, how are you still calmly drinking tea? You're first on the layoff list, and now this lands on you too — how are you so calm?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chen-de-zhu-qi"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "急有什么用。你越跳，人家越说你有问题。坐下，喝水。",
+      "en": "What's the use of panicking? The jumpier you are, the more they'll say something's off with you. Sit down. Have some water.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，我去。你们等着。",
+      "en": "Fine, I'll go. Wait here.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你说他这脸色……是没查到，还是查到了不敢说？",
+      "en": "That look on his face... did he find nothing, or find something he doesn't dare say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "查到了。IT那边说这是敏感操作，已经亮红灯了，HR那边也有人盯着。",
+      "en": "Found it. IT says it's flagged as a sensitive operation — red light — and HR's watching too.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:liang-hong-deng"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不会吧……然后呢？登录时间呢？",
+      "en": "No way... and then? What about the login time?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "搞了半天，登录时间不是上班时间。凌晨两点十七分。",
+      "en": "After all that, the login wasn't during work hours. 2:17 a.m.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "凌晨两点？谁会半夜溜进来用别人的电脑传文件啊，我越想越窝火，还有点发毛。",
+      "en": "Two in the morning? Who sneaks in at night to use someone else's computer? The more I think about it, the angrier I get — and a little spooked too.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那天晚上，办公室里加班到那个点的，只有一个人。",
+      "en": "That night, only one person in the office was working that late.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "Kevin？！",
+      "en": "Kevin?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。白天开会说得那么好听，谁买账啊？结果半夜自己用别人账号传文件。",
+      "en": "Think about it, really think. He talked so nicely in that daytime meeting — who buys it? Then at night he uses someone else's account to transfer files himself.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "太离谱了吧，我这就去找他当面问清楚！",
+      "en": "This is absurd — I'm going to confront him right now!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "站住。胳膊拧不过大腿，你是新来的小朋友，他是总监。没有实锤，别打草惊蛇。",
+      "en": "Stop right there. You can't win against someone more powerful — you're the new kid, he's a director. Without hard evidence, don't alert the snake.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "听她的。证据这东西，得让他自己递到王总面前才有意思。",
+      "en": "Listen to her. Evidence is only satisfying when he hands it to the boss himself.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "……好吧好吧，我忍。你们看，丽丽发消息了——王总想单独见我。这算什么意思啊？",
+      "en": "...Okay, okay, I'll hold it in. Look — Li-li just messaged: the boss wants to see me alone. What's that supposed to mean?",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单。阿杰，现在谁最沉得住气，谁就赢。",
+      "en": "This is more complicated than it looks. A-jie — whoever keeps their cool now wins.",
+      "tone": "hook",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chen-de-zhu-qi"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fan-di-gu",
+      "term": "犯嘀咕",
+      "pinyin": "fàn dígu",
+      "meaningEn": "to wonder privately; to have doubts nagging at you",
+      "register": "spoken",
+      "example": "他说周五一定还钱，我心里直犯嘀咕。",
+      "exampleEn": "He said he'd definitely pay me back on Friday, but I had my doubts.",
+      "meaningZh": "心里疑惑、拿不准，小声地怀疑",
+      "usageNote": "Very common in casual speech when you're quietly doubting something or someone. Neutral tone, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhao-cha",
+      "term": "找茬",
+      "pinyin": "zhǎo chá",
+      "meaningEn": "to pick a fight; to nitpick on purpose",
+      "register": "spoken",
+      "example": "他今天处处针对我，是不是故意找茬？",
+      "exampleEn": "He's been coming at me all day — is he picking a fight on purpose?",
+      "meaningZh": "故意挑毛病、故意为难人",
+      "usageNote": "Says the other person is deliberately creating trouble. Slightly confrontational but very common among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-bao-piao",
+      "term": "打包票",
+      "pinyin": "dǎ bāopiào",
+      "meaningEn": "to guarantee; to promise with full confidence",
+      "register": "spoken",
+      "example": "这家店的饺子好吃，我打包票。",
+      "exampleEn": "The dumplings at this place are great — I guarantee it.",
+      "meaningZh": "非常有把握地保证",
+      "usageNote": "Strong personal guarantee, often with 我 or 我可以 in front. Friendly, confident tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:chen-de-zhu-qi",
+      "term": "沉得住气",
+      "pinyin": "chén de zhù qì",
+      "meaningEn": "to stay calm; to keep your cool under pressure",
+      "register": "spoken",
+      "example": "面试官故意施压，他愣是沉得住气，一点没慌。",
+      "exampleEn": "The interviewer deliberately applied pressure, but he stayed completely calm.",
+      "meaningZh": "遇到大事不慌张、能忍住不露声色",
+      "usageNote": "Praise for someone who stays composed. The negative form 沉不住气 means someone panics easily. Very positive, everyday phrase.",
+      "level": 6
+    },
+    {
+      "id": "expr:cha-ji-lu",
+      "term": "查记录",
+      "pinyin": "chá jìlù",
+      "meaningEn": "to check records / logs",
+      "register": "neutral",
+      "example": "快递丢了没关系，先查记录看到哪儿了。",
+      "exampleEn": "No worries if the package is lost — check the records first to see where it got to.",
+      "meaningZh": "查看系统或书面记录、日志",
+      "usageNote": "Neutral verb phrase, works for login logs, chat records, medical records, etc.",
+      "level": 5
+    },
+    {
+      "id": "expr:liang-hong-deng",
+      "term": "亮红灯",
+      "pinyin": "liàng hóngdēng",
+      "meaningEn": "to flash a warning; to signal danger (literal or figurative)",
+      "register": "spoken",
+      "example": "这月才过一半，钱包就亮红灯了。",
+      "exampleEn": "Only half the month's gone and my wallet is already flashing red.",
+      "meaningZh": "发出危险信号；比喻出问题、事情不妙",
+      "usageNote": "Often figurative: a relationship, a project, or health 'flashing red' means trouble. Casual and vivid.",
+      "level": 6
+    },
+    {
+      "id": "expr:wo-huo",
+      "term": "窝火",
+      "pinyin": "wōhuǒ",
+      "meaningEn": "to be frustrated and angry but unable to vent",
+      "register": "spoken",
+      "example": "被他抢了功劳还不能说，心里别提多窝火了。",
+      "exampleEn": "He took credit for my work and I can't even say anything — so frustrating.",
+      "meaningZh": "有气没处发，憋在心里难受",
+      "usageNote": "Describes suppressed anger — you're upset but can't do anything about it. Very colloquial, often with 心里.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ming-bai-zhe",
+    "expr:mai-zhang",
+    "expr:gao-le-ban-tian"
+  ],
+  "mission": {
+    "question": "如果你是小林，王总单独找你谈话，你会把Kevin凌晨用周姐电脑的事直接说出来吗？还是先沉住气，等拿到实锤？",
+    "questionEn": "If you were Xiao-lin and the boss asked to see you privately, would you tell him about Kevin using Zhou-jie's computer at 2 a.m. — or hold your ground and wait for hard evidence?",
+    "mustUse": [
+      "expr:chen-de-zhu-qi",
+      "expr:da-bao-piao"
+    ],
+    "starter": "要是我的话，我肯定先……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:43:17.386Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9375,
+    "challengeShare": 0.0891891891891892,
+    "coverageByLevel": {
+      "1": 0.6413043478260869,
+      "2": 0.7989130434782609,
+      "3": 0.8586956521739131,
+      "4": 0.9021739130434783,
+      "5": 0.9266304347826086,
+      "6": 0.9375,
+      "7": 0.9836956521739131
+    },
+    "aboveLevel": [
+      "泄密",
+      "缓",
+      "显示器",
+      "哎",
+      "大意",
+      "心思",
+      "盯",
+      "凌晨",
+      "溜",
+      "账号",
+      "谱",
+      "当面",
+      "胳膊",
+      "拧",
+      "锤",
+      "惊"
+    ],
+    "gradedAt": "2026-12-13T04:37:58.195Z"
+  }
+}

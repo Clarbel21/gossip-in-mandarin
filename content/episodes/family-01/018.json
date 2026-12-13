@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-018",
+  "seriesId": "family-01",
+  "episode": 18,
+  "level": 6,
+  "title": "二舅回家的目的",
+  "teaser": "二舅说回老房子陪姥姥住几天，全家没人信，浩浩被派去盯着，结果半夜撞见了不该看的。",
+  "teaserEn": "Er Jiu says he's returning to the old house to keep Grandma company for a few days — nobody believes him, and Haohao gets assigned to keep an eye on him, only to catch him doing something he shouldn't.",
+  "previously": "上次姥姥瞒着三姨拉了个小群，三姨半夜打电话质问说到一半突然挂断。二舅又在群里发了张老房子照片，配了四个字：回家看看。全家怀疑他是冲拆迁款来的。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "浩浩，你看群了没？二舅那句回家看看，我看是醉翁之意不在酒，信他才怪。",
+      "en": "Haohao, have you checked the group chat? Er Jiu's 'just coming home for a visit' — that's not really about the visit, I don't buy it for a second.",
+      "tone": "hook",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-weng-zhi-yi-bu-zai-jiu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "真的假的？还配了张老房子照片，摆明了不是字面意思，跟拆迁公示前后脚发的。",
+      "en": "Seriously? He even posted a photo of the old house — obviously not what he says. It went up right around when the demolition notice came out.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我妈在隔壁，我小声点。她这几天长语音发个没完，耳朵都要起茧了。",
+      "en": "My mom's in the next room, let me keep it down. She's been sending endless long voice messages these days.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "她说二舅在外面搞建筑投资，手底下带着一帮民工，这回嘴上陪姥姥，万一姥姥有个三长两短谁负责？",
+      "en": "She says Er Jiu's been doing construction investments with a crew of workers under him. So this 'visiting Grandma' act — if anything happened to Grandma, who'd take responsibility?",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "她嘴上说不当回事，我看她心里没底，昨晚都在收拾行李了。",
+      "en": "She says she doesn't care, but she's clearly uneasy — she was packing last night.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-mei-di",
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "呵，收拾行李叫不当回事？行吧，那她这演技我给满分。",
+      "en": "Ha, packing while claiming she doesn't care? Fine, I give her acting a perfect score.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，王浩，我不是爱管闲事的人啊，不过你们俩背后嚼舌根，我可都听见了。",
+      "en": "Jiajia, Wang Hao — I'm not one to meddle, but I heard you two gossiping behind my back.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，我们哪是嚼舌根，我们这叫关心家庭大事，出发点可正了。",
+      "en": "Auntie, that wasn't gossip, that was caring about a family matter — very noble motives.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，你从哪儿听到的？我们私聊的，群里一个字都没提。",
+      "en": "Mom, how did you even find out? That was a private chat, we never mentioned it in the group.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，天下没有不透风的墙。以后有话当面说。",
+      "en": "You young people don't get it — walls have ears. From now on, say things to my face.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行行行。不过二舅这些年在外面，钱和人脉都不缺，真缺那点拆迁款吗？",
+      "en": "Fine, fine. But Er Jiu's built up money and connections out there over the years — would he really be short on demolition money?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "所以我周六回去。说是回去尽孝，其实是想挑挑刺，看他到底图什么。",
+      "en": "That's why I'm going back Saturday. Officially to be filial — really to poke around and see what he's after.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，你先回去，这几天跟着你二舅，他说什么做什么，你自己看着办。",
+      "en": "Wang Hao, you go back first. Stick close to your uncle these few days — what he says and does, handle it as you see fit.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "为什么又是我？我又不是警察，这差事我干不了。",
+      "en": "Why me again? I'm not the police, I can't do this job.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "他是我亲兄弟，可越是亲的，越不能一上来就撕破脸，你懂我意思吧。",
+      "en": "He's my own brother. But the closer the blood, the more you can't burn bridges right away. You get me?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "对啊浩浩，你反正闲着也是闲着，还顺便省了面试培训班的钱，多划算。",
+      "en": "Right, Haohao — you're free anyway, and it saves you the interview prep class fee. What a deal.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，这活儿比写申论还累。话又说回来，全家都防着他，谁也不肯先挑明。",
+      "en": "Unbelievable, this gig is more tiring than the civil service essay. Then again, the whole family is wary of him, yet nobody wants to confront him first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-zhe",
+        "expr:hua-you-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "姥姥心里明镜似的，说不定她早看明白了，就咱们瞎忙。",
+      "en": "Grandma sees everything clearly. Maybe she figured it out long ago and we're the only ones running around.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，我跟你说，周六晚上我溜到老房子，看见二舅半夜打着手电在屋里翻箱倒柜。",
+      "en": "Sis, listen, Saturday night I snuck over to the old house and saw Second Uncle rummaging through everything with a torch in the middle of the night.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "他嘴里一直念叨着找一本旧房产证，我就贴在窗户底下听。",
+      "en": "He kept muttering about looking for an old property deed. I was pressed right under the window listening.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "不会吧？房产证不是一直在姥姥那儿锁着吗？他找它干嘛？",
+      "en": "No way? Isn't the deed always locked up at Grandma's? Why would he look for it?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "我也纳闷。要么他不知道注销了，要么……他找的根本不是那一本。",
+      "en": "That's what I don't get. Either he doesn't know it was voided, or... the thing he's looking for isn't that deed at all.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "得，明早我就给三姨打电话。",
+      "en": "Right, I'll call Aunt first thing tomorrow.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zui-weng-zhi-yi-bu-zai-jiu",
+      "term": "醉翁之意不在酒",
+      "pinyin": "zuì wēng zhī yì bù zài jiǔ",
+      "meaningEn": "the drunkard's real interest isn't the wine — someone's stated purpose hides their true motive",
+      "register": "neutral",
+      "example": "他天天帮我带饭，我看是醉翁之意不在酒，想借我的会员账号。",
+      "exampleEn": "He brings me lunch every day — I think it's not really about lunch, he wants to borrow my streaming account.",
+      "meaningZh": "本意不在这儿，别有用心",
+      "usageNote": "Common set phrase for pointing out a hidden agenda; slightly playful, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-mei-di",
+      "term": "心里没底",
+      "pinyin": "xīn lǐ méi dǐ",
+      "meaningEn": "to feel uncertain or anxious; not to feel confident about something",
+      "register": "spoken",
+      "example": "明天面试，我简历都没好好改，心里一点底都没有。",
+      "exampleEn": "Interview's tomorrow and I never even fixed up my resume — I have zero confidence.",
+      "meaningZh": "心里没把握，不踏实",
+      "usageNote": "Very common in daily speech; describes nervousness before something uncertain happens.",
+      "level": 5
+    },
+    {
+      "id": "expr:tiao-ci",
+      "term": "挑刺",
+      "pinyin": "tiāo cì",
+      "meaningEn": "to nitpick; to deliberately find fault",
+      "register": "spoken",
+      "example": "他做菜的口味我不挑刺，能吃就行，你别老盯着盘子看。",
+      "exampleEn": "I don't nitpick his cooking — if it's edible it's fine, so stop staring at the plate.",
+      "meaningZh": "故意找毛病、找茬",
+      "usageNote": "Colloquial and slightly negative; often used when someone criticizes for no good reason.",
+      "level": 5
+    },
+    {
+      "id": "expr:kan-zhe-ban",
+      "term": "看着办",
+      "pinyin": "kàn zhe bàn",
+      "meaningEn": "to play it by ear; to handle it as you see fit",
+      "register": "spoken",
+      "example": "客户要是再砍价，你就看着办，别把单子丢了就行。",
+      "exampleEn": "If the client haggles again, play it by ear — just don't lose the deal.",
+      "meaningZh": "自己决定怎么处理，灵活应对",
+      "usageNote": "Neutral and very common; often said when delegating without giving exact instructions.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-she-gen",
+      "term": "嚼舌根",
+      "pinyin": "jiáo shé gēn",
+      "meaningEn": "to gossip behind someone's back",
+      "register": "spoken",
+      "example": "办公室里就那几个人，天天嚼舌根，说谁谁要跳槽了。",
+      "exampleEn": "It's just a few people in the office, gossiping all day about who's planning to job-hop.",
+      "meaningZh": "背后说人闲话、议论别人",
+      "usageNote": "Disapproving tone; used when criticizing people who gossip, usually about someone else's gossiping.",
+      "level": 5
+    },
+    {
+      "id": "expr:dang-hui-shi",
+      "term": "当回事",
+      "pinyin": "dàng huí shì",
+      "meaningEn": "to take something seriously; to treat it as important",
+      "register": "spoken",
+      "example": "医生说他再熬夜就得住院，他还不当回事，天天打游戏到两点。",
+      "exampleEn": "The doctor said one more stretch of late nights and he'd be hospitalized — he still doesn't take it seriously, gaming till 2 a.m. daily.",
+      "meaningZh": "重视、放在心上",
+      "usageNote": "Very common; usually in the negative 不当回事 meaning someone dismisses or ignores something.",
+      "level": 5
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to fall out openly; to turn hostile after hiding bad feelings",
+      "register": "spoken",
+      "example": "合伙做生意最怕撕破脸，钱谈不拢，朋友都做不成了。",
+      "exampleEn": "The worst thing about business partnerships is an open falling-out — money disagreements can end the friendship too.",
+      "meaningZh": "公开翻脸，不再维持表面和气",
+      "usageNote": "Describes relationships (family, friends, partners) turning openly hostile; implies things were previously kept civil.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:fang-zhe",
+    "expr:bai-ming-le",
+    "expr:hua-you-shuo-hui-lai"
+  ],
+  "mission": {
+    "question": "你觉得二舅回老房子到底是真孝顺，还是醉翁之意不在酒？如果换你是三姨，会直接挑明，还是继续挑刺暗中观察？",
+    "questionEn": "Do you think Er Jiu is genuinely being filial, or is there a hidden agenda? If you were Third Aunt, would you confront him openly or keep observing and nitpicking?",
+    "mustUse": [
+      "expr:zui-weng-zhi-yi-bu-zai-jiu",
+      "expr:tiao-ci"
+    ],
+    "starter": "我觉得二舅……",
+    "partnerRole": "jiajia"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:53:46.931Z",
+  "focus": {
+    "words": [
+      "建筑",
+      "民工"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9143518518518519,
+    "challengeShare": 0.11574074074074074,
+    "coverageByLevel": {
+      "1": 0.6180555555555556,
+      "2": 0.7407407407407407,
+      "3": 0.8078703703703703,
+      "4": 0.8541666666666666,
+      "5": 0.8912037037037037,
+      "6": 0.9143518518518519,
+      "7": 0.9560185185185185
+    },
+    "aboveLevel": [
+      "公示",
+      "呵",
+      "演技",
+      "出发点",
+      "当面",
+      "顺便",
+      "划算",
+      "活儿",
+      "不肯",
+      "瞎",
+      "溜",
+      "着手",
+      "产",
+      "闷",
+      "不知",
+      "注",
+      "销"
+    ],
+    "gradedAt": "2026-12-13T04:37:56.244Z"
+  }
+}

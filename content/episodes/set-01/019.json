@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-019",
+  "seriesId": "set-01",
+  "episode": 19,
+  "level": 6,
+  "title": "胖哥不对劲",
+  "teaser": "天天骂人的胖哥突然客客气气，全组都觉得这事有诈——直到大飞发现他每天收工都去医院。",
+  "teaserEn": "The director who yells all day is suddenly polite to everyone — until Dafei spots his scooter outside the hospital, three days in a row.",
+  "previously": "小七当导演第一天，全组没人听她的。散会前胖哥拖着行李箱进来，说要给小七当副导演。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，来来来，化妆间角落，我跟你说个事。胖哥今天见谁都客客气气，你信吗？",
+      "en": "Xiaoqi, come here, corner of the makeup room. I gotta tell you something — Pang was polite to everyone today. Can you believe it?",
+      "tone": "hook",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ke-ke-qi-qi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？道具组早上碰倒灯，他都没骂人？",
+      "en": "No way? Props knocked over a light this morning and he didn't even yell?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "一个字没说，还帮着扶。这事有诈，遮瑕都盖不住的那种。",
+      "en": "Didn't say a word, even helped pick it up. Something's fishy here — the kind of fishy even concealer can't cover.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:you-zha"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上记着呢。第一，今早他给我递了杯热水；第二，有人说戏拍错了，他说“再来一条，不急”。",
+      "en": "I've got it in my notebook. One: he handed me hot water this morning. Two: someone flubbed a take and he said, \"Let's go again, no rush.\"",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "搁以前早开骂了。这人我是真看不透，话到嘴边咽回去的那种看不透。",
+      "en": "He'd have been screaming before. I honestly can't read this guy — the kind of unreadable where you swallow your words halfway.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:kan-bu-tou"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "嘘——他过来了。少说话，笑。",
+      "en": "Shh — here he comes. Say less. Smile.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "（小声）他问我今天的通告能不能调整，还主动说状态可能不好，拍不好让大家多担待。",
+      "en": "(whispering) He asked if we could adjust today's schedule, and even warned us in advance he might not be at his best — asked everyone to bear with him.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他还给自己打预防针呢。以前从来只有别人给他打预防针的份儿。",
+      "en": "He's inoculating himself in advance. Before, he was always the one doing the warning, never the one being warned.",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-yu-fang-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "说实话我心里没底。一个天天骂人的突然这么客气，谁知道憋着什么。",
+      "en": "Honestly, I feel uneasy. A guy who yells every day suddenly this polite — who knows what he's holding back.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-mei-di"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）剧组嘛，人突然变客气，多半是心里有事。你坐了导演这把椅子，就得镇得住，别被客气吓住。",
+      "en": "(on the phone) On a set, when someone turns polite overnight, there's something on his mind. You're in the director's chair now — you've got to hold your authority, don't let the politeness scare you.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhen-de-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那我到底该问他，还是先等等？",
+      "en": "So should I ask him, or wait it out?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）看着办。该问就问，该等就等。",
+      "en": "(on the phone) Play it by ear. Ask when it's right, wait when it's right.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "哎对了，场务说胖哥昨晚放了制片方的鸽子，饭局都没去！",
+      "en": "Oh right — a set hand says Pang stood up the producers last night, didn't even show at the dinner!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我猜他是在外面接了别的大戏，在咱们这儿就是走个过场！要么就是憋着什么大招。",
+      "en": "My guess is he's taken another big project and is just going through the motions here! Or he's planning some big move.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "别糊弄我，这消息靠谱吗？场务嘴上没把门的，十句里八句是编的。",
+      "en": "Don't feed me nonsense — is this even reliable? Set hands can't keep their mouths shut; eight of every ten stories they tell are made up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-hu-nong-wo"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）剧组嘛，什么事都有。少说话，多干活。",
+      "en": "(on the phone) On a set, anything can happen. Talk less, work more.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "各单位准备，拍白露雨里追车这条——开机！",
+      "en": "All departments ready, Bai Lu chasing the car in the rain — action!",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "绝了，一条过！胖哥居然笑着说“好，过了”，还夸灯光打得好。",
+      "en": "Amazing, one take! Fatty actually smiled and said \"Good, that's a wrap on that,\" and even praised the lighting.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "全组都愣住了，你看看我，我看看你，谁也不敢先鼓掌。",
+      "en": "The whole crew froze, everyone looking at each other, nobody daring to clap first.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）戏越顺，人越有事。你要是压不住场，这组迟早散。",
+      "en": "(on the phone) The smoother the shoot, the more the man's hiding. If you can't command the room, this crew falls apart sooner or later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ya-bu-zhu-chang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "老赵这话说得我心里更毛了……",
+      "en": "Lao Zhao's words just made me more nervous...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "（发消息）收工我去药店买点东西——结果你猜我在医院门口看见谁了？",
+      "en": "(texting) After wrap I went to buy something at the pharmacy — guess who I saw at the hospital entrance?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "胖哥的电动车！车把上挂着他那个旧保温杯，我一眼就认出来了。",
+      "en": "Fatty's e-bike! His old thermos was hanging on the handlebar; I recognized it right away.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "医院？真的假的？他今天不是说状态不好吗——你打听了没？",
+      "en": "The hospital? Seriously? Didn't he say today he wasn't in good shape — did you ask around?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "我问了门口的保安，说他每天收工都来，一待就是一个多小时。",
+      "en": "I asked the guard at the gate. He said Fatty comes every day after wrap and stays over an hour.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "会不会是他家里有人生病，他陪着来检查，自己不好意思说？",
+      "en": "Maybe someone in his family is sick and he's here accompanying them for tests — too embarrassed to say.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "这已经是这周第三次了，他什么都不说。我的天，胖哥到底怎么了？",
+      "en": "That's the third time this week, and he's saying nothing. My god — what is going on with Pang?",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他要真出事了，咱们是直接去问，还是先装不知道？你说呢？",
+      "en": "If something's really wrong, do we ask him straight out, or pretend we don't know? What do you think?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ke-ke-qi-qi",
+      "term": "客客气气",
+      "pinyin": "kè ke qì qì",
+      "meaningEn": "very polite, overly courteous",
+      "register": "spoken",
+      "example": "他平时爱开玩笑，今天对老板却客客气气的，大家都觉得奇怪。",
+      "exampleEn": "He usually jokes around, but today he was super polite to the boss, which everyone found strange.",
+      "meaningZh": "形容对人非常客气、有礼貌",
+      "usageNote": "Reduplicated form of 客气, used casually to describe someone being noticeably polite — often with a hint that it's unusual or suspicious.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-zha",
+      "term": "有诈",
+      "pinyin": "yǒu zhà",
+      "meaningEn": "there's a catch; something fishy",
+      "register": "spoken",
+      "example": "商家说免费送手机还送话费？这里面肯定有诈。",
+      "exampleEn": "The shop says a free phone plus free credit? There's definitely a catch.",
+      "meaningZh": "其中有诡计，事情不对劲",
+      "usageNote": "Short, punchy way to say \"this is too good (or too strange) to be true.\" Informal but not rude; very common in daily speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:kan-bu-tou",
+      "term": "看不透",
+      "pinyin": "kàn bu tòu",
+      "meaningEn": "can't figure someone/something out",
+      "register": "spoken",
+      "example": "她笑着答应了，可我心里总看不透她到底想干什么。",
+      "exampleEn": "She agreed with a smile, but I still can't figure out what she really wants.",
+      "meaningZh": "无法理解、摸不清对方的真实想法",
+      "usageNote": "Used for people whose motives are hard to read. Neutral, very common in conversation.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-yu-fang-zhen",
+      "term": "打预防针",
+      "pinyin": "dǎ yùfángzhēn",
+      "meaningEn": "to warn someone in advance; to manage expectations",
+      "register": "spoken",
+      "example": "我先给你打个预防针，这次的加班费可能发得晚。",
+      "exampleEn": "Let me warn you in advance — this month's overtime pay might come late.",
+      "meaningZh": "提前打个招呼，让对方有心理准备",
+      "usageNote": "Metaphor from getting a vaccine shot. Used when someone prepares others for bad news or a change beforehand. Friendly, informal.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-mei-di",
+      "term": "心里没底",
+      "pinyin": "xīnli méi dǐ",
+      "meaningEn": "to feel unsure, uneasy, not confident",
+      "register": "spoken",
+      "example": "第一次一个人出差，我心里没底，提前把行程背了好几遍。",
+      "exampleEn": "It was my first solo business trip; I felt unsure and memorized the itinerary several times.",
+      "meaningZh": "心里没有把握，感到不安",
+      "usageNote": "Very common everyday phrase for lacking confidence about how things will go. Neutral in tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-hu-nong-wo",
+      "term": "别糊弄我",
+      "pinyin": "bié hùnong wǒ",
+      "meaningEn": "don't fob me off / don't mess with me",
+      "register": "spoken",
+      "example": "别糊弄我，这份报告的数据你自己核对过吗？",
+      "exampleEn": "Don't fob me off — did you even double-check the numbers in this report?",
+      "meaningZh": "别骗我、别随便应付我",
+      "usageNote": "Direct and a bit blunt; used when you suspect someone is giving you careless or made-up answers. Fine among friends, risky with superiors.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhen-de-zhu",
+    "expr:kan-zhe-ban",
+    "expr:ya-bu-zhu-chang"
+  ],
+  "mission": {
+    "question": "你觉得胖哥突然客客气气，是心里有事想求小七帮忙，还是真出事了？要是你，会直接去问他吗？",
+    "questionEn": "Do you think Pang's sudden politeness means he needs something from Xiaoqi, or that something's really wrong? Would you ask him directly?",
+    "mustUse": [
+      "expr:ke-ke-qi-qi",
+      "expr:you-zha"
+    ],
+    "starter": "我觉得这事……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:12:19.767Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9356136820925554,
+    "challengeShare": 0.09054325955734406,
+    "coverageByLevel": {
+      "1": 0.647887323943662,
+      "2": 0.7826961770623743,
+      "3": 0.8591549295774648,
+      "4": 0.8732394366197183,
+      "5": 0.9114688128772636,
+      "6": 0.9356136820925554,
+      "7": 0.9798792756539235
+    },
+    "aboveLevel": [
+      "化妆",
+      "角落",
+      "道具",
+      "遮",
+      "搁",
+      "咽",
+      "通告",
+      "担",
+      "谁知道",
+      "憋",
+      "剧组",
+      "哎",
+      "制",
+      "鸽子",
+      "谱",
+      "夸",
+      "愣",
+      "迟早",
+      "一眼",
+      "不知"
+    ],
+    "gradedAt": "2026-12-13T03:35:38.921Z"
+  }
+}

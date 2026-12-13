@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-035",
+  "seriesId": "neighbors-01",
+  "episode": 35,
+  "level": 6,
+  "title": "王奶奶把话说完了",
+  "teaser": "全楼包饺子，王奶奶终于把四十年前那句话说完了，老陈却留下一句让人心里没底的话。",
+  "teaserEn": "The whole building gathers to make dumplings, Grandma Wang finally finishes the sentence she started forty years ago, and Lao Chen leaves them with an unsettling remark.",
+  "previously": "孙大爷天天给王奶奶送饭，刘阿姨想撮合，小唐让她别添乱。结果王奶奶在食堂门口贴了张通知：本周六，请全楼吃饺子。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧老陈叔，你不是回老家了吗？怎么食堂里都有你？",
+      "en": "No way, Uncle Chen—didn't you go back to your hometown? How are you in the canteen already?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……车票赶巧，提前一天就订到了，我就回来了。",
+      "en": "Well... I just happened to snag a ticket a day early, so I came back.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qiao"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，别愣着，擀面杖拿着，今天谁也别想闲着，你说是不是？",
+      "en": "Xiao Tang, stop standing around. Take the rolling pin—nobody gets to slack off today, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。刘姨，你小点声，你刚才跟老陈叔咬耳朵说什么呢？",
+      "en": "...Fine. Auntie Liu, lower your voice—what were you whispering to Uncle Chen about?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，我原本打算这周六搞个业主活动，座位都排好了，王奶奶一张通知就把我的戏台占了。",
+      "en": "Let me reason with you: I was planning an owners' event this Saturday, seating all arranged, and Grandma Wang's notice stole my stage.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "这像话吗？她请大家吃饺子和我组织活动，那根本是两码事，我折腾半天图什么？",
+      "en": "Is that acceptable? Her treating everyone and my organizing an event are two totally different things—what did I go through all that trouble for?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-ma-shi",
+        "expr:zhe-teng-ban-tian"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "可不是嘛，你连广场舞都停了一周，就为了排菜谱，我掰着脚趾头算都算得出这买卖亏大了。",
+      "en": "Tell me about it—you even skipped square dancing for a week just to plan the menu. Even counting on my toes I can tell this deal is a total loss.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嘘——小点声，王奶奶端着面粉进来了，全楼都安静了。",
+      "en": "Shh—keep it down, Grandma Wang just walked in carrying flour, and the whole building went quiet.",
+      "tone": "hook",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我跟你们说，她当着所有人的面，把欠孙大爷那句话给补完了。",
+      "en": "You guys—right in front of everyone, she finished the sentence she'd owed Grandpa Sun all these years.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "她说这楼刚盖那年发大水，把俩人困在工地上，孙大爷把仅有的干粮全让给了她。",
+      "en": "She said the year this building was first built there was a flood that trapped the two of them on the site, and Grandpa Sun gave her all the food he had.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那声谢谢在她嗓子眼卡了四十年，后来一句都没说。今天她终于说出口了。",
+      "en": "That thank-you was stuck in her throat for forty years—she never said it all that time. Today she finally got it out.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-chu-kou"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "孙大爷红着眼圈，嘴硬说吃个饺子而已，让我别添乱，头都别过去了。",
+      "en": "Grandpa Sun's eyes went red, and he stubbornly muttered it was just dumplings, told me not to make a fuss—and turned his head away.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tian-luan"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我早怎么就没看出这俩人看对眼了呢？早知道我就撮合一下了，这像话吗，耽误四十年！",
+      "en": "How did I never notice those two had eyes for each other? If I'd known, I'd have set them up—forty years wasted, how is that acceptable?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-dui-yan",
+        "expr:cuo-he"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的，刘姨你还想当月老呢，人家俩人七十多了你撮合什么呀。",
+      "en": "Seriously? You want to play matchmaker now? They're both in their seventies, what's there to set up?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:cuo-he"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "这事儿就跟快递一样，包裹压在仓库四十年，今天总算有人签收了。",
+      "en": "This is just like a package—sat in the warehouse forty years, and today somebody finally signed for it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "说白了，有些话早晚都得说，憋着，才是最贵的运费。",
+      "en": "To put it plainly, some things have to be said sooner or later. Keeping them bottled up—that's the most expensive shipping fee.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-bai-le"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎，说到这个，老陈啊，你这次回来，还走吗？",
+      "en": "Speaking of which, Lao Chen, now that you're back, are you leaving again?",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……走，过两天就走。你们放心，驿站有小唐，我撂挑子也撂得踏实。",
+      "en": "Hmm… yes, in a couple of days. Don't worry, the station has Xiao Tang. I can walk away with peace of mind.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liao-tiao-zi"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "这回回来，就是想喘口气，吃顿饺子。别的不用你们管，也别问，问了我也不说。",
+      "en": "I came back just to catch my breath and eat some dumplings. Don't worry about the rest, and don't ask — I won't tell.",
+      "tone": "hook",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:chuan-kou-qi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。你听他这话里有话，谁敢接啊。",
+      "en": "I shouldn't have asked. Listen to him hinting — who'd dare follow that up?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "走了走了，饺子出锅了，先吃再说，天塌下来也得吃饱了再说。",
+      "en": "Come on, the dumplings are ready—eat first, deal with everything else on a full stomach.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "小唐，来门口一下。驿站交给你，我放心了。",
+      "en": "Xiao Tang, come to the door a second. The station—I'm leaving it to you. I trust you.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔……您放心，驿站我接着。您常回来吃饺子。",
+      "en": "Uncle Chen… don't worry, I'll take care of the station. Come back for dumplings often.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……我可什么都没说啊。",
+      "en": "Hmm… I didn't say anything.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:gan-qiao",
+      "term": "赶巧",
+      "pinyin": "gǎn qiǎo",
+      "meaningEn": "it just so happened; to coincide by chance",
+      "register": "spoken",
+      "example": "我本来赶不上这班车，赶巧同事开车路过，捎了我一段。",
+      "exampleEn": "I was going to miss the bus, but it just so happened a coworker drove by and gave me a lift.",
+      "meaningZh": "碰巧、正好赶上",
+      "usageNote": "口语常用，表示某事刚好凑巧发生，带点幸运或意外的语气，中性。",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-ma-shi",
+      "term": "两码事",
+      "pinyin": "liǎng mǎ shì",
+      "meaningEn": "two totally different things",
+      "register": "spoken",
+      "example": "帮你搬家和替你上班是两码事，别想让我顶班。",
+      "exampleEn": "Helping you move and covering your shift are two different things—don't expect me to fill in for you.",
+      "meaningZh": "两件完全不同的事，不能混为一谈",
+      "usageNote": "非常口语，用来强调两件事不能混在一起比较，语气明确但不粗鲁。",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-teng-ban-tian",
+      "term": "折腾半天",
+      "pinyin": "zhē teng bàn tiān",
+      "meaningEn": "to go through a lot of hassle for a long time",
+      "register": "spoken",
+      "example": "我在网上折腾半天抢票，结果候补失败了。",
+      "exampleEn": "I spent ages struggling to grab tickets online, and the waitlist still failed.",
+      "meaningZh": "费了好大劲、来回折腾了很久",
+      "usageNote": "口语高频，带点无奈或抱怨的语气，暗示努力没得到相应回报。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-bai-le",
+      "term": "说白了",
+      "pinyin": "shuō bái le",
+      "meaningEn": "to put it plainly; in plain terms",
+      "register": "spoken",
+      "example": "说白了，他不是没时间，就是不想来。",
+      "exampleEn": "To put it plainly, it's not that he has no time—he just doesn't want to come.",
+      "meaningZh": "直截了当地说、把话挑明",
+      "usageNote": "口语常用，用来引出直白的结论或真相，语气坦诚，不冒犯。",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-chu-kou",
+      "term": "说出口",
+      "pinyin": "shuō chū kǒu",
+      "meaningEn": "to say it out loud; to get the words out",
+      "register": "spoken",
+      "example": "道歉的话我练了一晚上，见了面还是没说出口。",
+      "exampleEn": "I rehearsed the apology all night, but face to face I still couldn't get it out.",
+      "meaningZh": "把心里的话终于讲出来",
+      "usageNote": "常用于想说却一直憋着的话，强调开口很难，语气偏感性。",
+      "level": 5
+    },
+    {
+      "id": "expr:liao-tiao-zi",
+      "term": "撂挑子",
+      "pinyin": "liào tiāo zi",
+      "meaningEn": "to throw down one's load; to quit in the middle of a job",
+      "register": "spoken",
+      "example": "项目最忙的时候他撂挑子走人，剩下的活全落到我头上。",
+      "exampleEn": "He quit right when the project got busiest, and all the remaining work fell on me.",
+      "meaningZh": "半路甩手不干、把责任丢下",
+      "usageNote": "口语惯用语，形容中途放弃责任，略带批评意味，用来自嘲也可以。",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-kou-qi",
+      "term": "喘口气",
+      "pinyin": "chuǎn kǒu qì",
+      "meaningEn": "to catch one's breath; to take a short break",
+      "register": "spoken",
+      "example": "这两个月连轴转，等交完稿我只想喘口气。",
+      "exampleEn": "I've been going nonstop these two months; once I turn in the draft I just want to catch my breath.",
+      "meaningZh": "短暂休息一下、缓一缓",
+      "usageNote": "口语高频，指忙里偷闲喘息片刻，语气轻松，也可以指压力缓解。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tian-luan",
+    "expr:kan-dui-yan",
+    "expr:cuo-he"
+  ],
+  "mission": {
+    "question": "老陈说'驿站交给你，我放心了'，你觉得他是想把驿站真的交给小唐，还是有什么事要瞒着我们？你会接下这个驿站吗？",
+    "questionEn": "Do you think Lao Chen really wants to hand the package station over to Xiao Tang, or is he hiding something? Would you take it over?",
+    "mustUse": [
+      "expr:liao-tiao-zi",
+      "expr:shuo-bai-le"
+    ],
+    "starter": "要我说，老陈这话说得……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:42:57.086Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9249448123620309,
+    "challengeShare": 0.09271523178807947,
+    "coverageByLevel": {
+      "1": 0.6291390728476821,
+      "2": 0.7814569536423841,
+      "3": 0.8322295805739515,
+      "4": 0.8631346578366446,
+      "5": 0.9094922737306843,
+      "6": 0.9249448123620309,
+      "7": 0.9646799116997793
+    },
+    "aboveLevel": [
+      "愣",
+      "姨",
+      "原本",
+      "业",
+      "主",
+      "可不是",
+      "谱",
+      "掰",
+      "面粉",
+      "当着",
+      "工地",
+      "嗓子",
+      "而已",
+      "耽误",
+      "憋",
+      "哎",
+      "塌"
+    ],
+    "gradedAt": "2026-12-13T03:46:39.275Z"
+  }
+}

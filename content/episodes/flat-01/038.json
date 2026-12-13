@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-038",
+  "seriesId": "flat-01",
+  "episode": 38,
+  "level": 6,
+  "title": "房东住进来了",
+  "teaser": "不涨房租的代价是——新房东小雨自己搬进来，当第四个室友！",
+  "teaserEn": "The price of no rent increase: the new landlord, Xiaoyu, moves in as the fourth flatmate!",
+  "previously": "大雨去跟新房东小雨谈房租，居然谈成了不涨，但小雨有个条件。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都坐好了啊，昨晚那个条件我现在补上——小雨说，她要搬进那间空房，当第四个室友。",
+      "en": "Everyone sit down. Here's last night's condition: Xiaoyu says she's moving into the empty room as our fourth flatmate.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "啊？耍我呢吧？不涨房租是这么个涨法？",
+      "en": "Wait, you're kidding me? So that's how rent doesn't go up?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shua-wo-ne"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，我当场就问她第二遍，人家说同一屋檐下，方便照顾我们。听见没，照顾。",
+      "en": "I asked her twice on the spot. She said living under one roof makes it easier to take care of us. Care, mind you.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "果不其然。中介上个月天天带人来看房，我就觉得不对劲嘛。",
+      "en": "Just as I suspected. The agent kept bringing people to view the place last month—something felt off.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:guo-bu-qi-ran"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "她那阵子每次来都东摸摸西看看，跟验房似的。人家哪里是怕房子租不出去，是早就相中了。",
+      "en": "She'd poke around every time like she was inspecting the place. She wasn't worried about renting it—she'd already picked it for herself.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "然后呢？她人现在到哪一步了？",
+      "en": "And then? Where's she at right now?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "群里刚发了六十秒语音，连发三条。最后一条还提醒我，阳台上衣服晾得规矩点，尤其内衣。",
+      "en": "She just sent three sixty-second voice messages in a row. In the last one she reminded me to hang laundry more neatly—especially underwear.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用她管？你一个成年人，晾个内衣还得房东批准？",
+      "en": "Since when is that her business? You're a grown adult—you need the landlord's approval to hang your underwear?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我回了个多谢提醒哈。你说我还能回什么嘛。",
+      "en": "I replied, thanks for the reminder. What else could I even say?",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:duo-xie-ti-xing"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我看你都憋屈坏了。为了省五百块，把自己活成受气包，这买卖划不来，搬！",
+      "en": "You look miserable. Turning yourself into a punching bag to save 500 — not worth it. Let's move!",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-qu",
+        "expr:hua-bu-lai"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……搬家要押金、中介费，还有空档期的房租，要不……算了。",
+      "en": "Uh... moving means deposit, agent fees, rent for the gap. Never mind.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "话说回来，人家话里话外都是同一个意思：房子是她的，咱们才是客人嘛。没别的意思哈。",
+      "en": "Then again, everything she says points one way: the place is hers, we're the guests. Just saying.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，都是鸡毛蒜皮的小事，晾衣服、语音长点儿，差不多得了，别闹僵。",
+      "en": "I think it's all trivial stuff—laundry, long voice messages. Let's not blow it up.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ji-mao-suan-pi",
+        "expr:cha-bu-duo-de-le"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "鸡毛蒜皮？今天晾内衣，明天就能管我几点回家。这事儿不能惯着。",
+      "en": "Trivial? Today it's laundry, tomorrow she'll dictate when I come home. We can't let this slide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ji-mao-suan-pi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "对了，咱们嫌房租贵这事，是谁嘴快告诉小雨的？听明白了没？我在问话。",
+      "en": "By the way, who blabbed to Xiaoyu that we think the rent is too high? Got it? I'm asking.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……是我说的。我知道我嘴不严。可某些人男朋友白住半年，还好意思说别人多管闲事？",
+      "en": "Uh... it was me. I know I can't keep quiet. But someone's boyfriend has lived here free for half a year—how's that person one to talk about meddling?",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:hai-hao-yi-si-shuo"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "行，随你怎么说哈。我就随口一提，这事儿翻篇。",
+      "en": "Fine, say whatever you like. Just a passing remark—let's drop it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "哟，她客气了，她客气了就是生气了，这你都不懂？",
+      "en": "Oh no, she's being polite. Polite means angry—how do you not know that?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行，先别吵，重点是今晚她行李就到门口了。我刚才一路跑回来报信的。",
+      "en": "Fine, fine, don't fight. Point is her luggage arrives tonight. I ran all the way back just to break the news.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "真的假的？说好下个月呢，这速度也太快了吧。",
+      "en": "Seriously? It was supposed to be next month—how is she this fast?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "而且你们发现没，她大学是辩论队的，最会拿捏人。跟咱们客气，都是演的嘛。",
+      "en": "And did you notice? She was on the debate team in college — she knows exactly how to handle people. Being polite to us is all an act.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！谈判那天她一句一句把我绕进去的，原来是受过职业训练的。",
+      "en": "I knew it! During the negotiation she reeled me in line by line—that was professional training.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那现在怎么办？人马上到了，我们仨先商量个统一口径呗。",
+      "en": "So what now? She's arriving soon—shouldn't we three agree on a united front first?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "统一口径？你先把昨晚聊天记录删了再说吧。",
+      "en": "United front? Delete last night's chat history first.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "省省吧，人已经到门口了——你们快看她手里那箱子……贴的什么？标签？",
+      "en": "Too late, she's at the door—look at that box she's carrying... what's on it? Labels?",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "冰箱……冰箱上贴满了打印的名字标签，每格一个名字，连鸡蛋上都标了她的名字。",
+      "en": "The fridge… it's covered in printed name labels, one name per shelf. Even the eggs have her name on them.",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "aqing",
+      "text": "一个鸡蛋都不放过……我人就麻了，你们懂的。",
+      "en": "Not even an egg is spared... I'm numb, you know what I mean.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "得，省五百块，换来一个管内衣的室友。这日子，有得过了。",
+      "en": "Well, we saved 500 and got a flatmate who polices our underwear. This is going to be some life.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shua-wo-ne",
+      "term": "耍我呢",
+      "pinyin": "shuǎ wǒ ne",
+      "meaningEn": "Are you kidding me? / Are you messing with me?",
+      "register": "slang",
+      "example": "打折券只能用一次？耍我呢吧！",
+      "exampleEn": "The coupon only works once? Are you kidding me?",
+      "meaningZh": "表示不敢相信、觉得对方在开玩笑或捉弄自己",
+      "usageNote": "Friends use it when hearing something unbelievable. It sounds blunt but is usually playful among people close to you.",
+      "level": 5
+    },
+    {
+      "id": "expr:guo-bu-qi-ran",
+      "term": "果不其然",
+      "pinyin": "guǒ bù qí rán",
+      "meaningEn": "just as expected; sure enough",
+      "register": "neutral",
+      "example": "他说明天一定早起，果不其然又睡到中午。",
+      "exampleEn": "He said he'd definitely get up early tomorrow—sure enough, he slept till noon again.",
+      "meaningZh": "事情的结果和预想的一样",
+      "usageNote": "Used when something you suspected turns out to be true, often with a slight 'I told you so' flavor. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-qu",
+      "term": "憋屈",
+      "pinyin": "biēqū",
+      "meaningEn": "to feel wronged and unable to vent; suppressed frustration",
+      "register": "spoken",
+      "example": "方案明明是我的，功劳却算在组长头上，太憋屈了。",
+      "exampleEn": "The plan was clearly mine, but the credit went to the team lead. So frustrating.",
+      "meaningZh": "受了委屈又说不出、发泄不了的那种堵得慌的感觉",
+      "usageNote": "Very common in daily complaints about unfair treatment. Mild, emotional, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:duo-xie-ti-xing",
+      "term": "多谢提醒",
+      "pinyin": "duō xiè tíxǐng",
+      "meaningEn": "thanks for the reminder (often said politely while actually annoyed)",
+      "register": "spoken",
+      "example": "他又提醒我周末要加班，我只好回了句多谢提醒。",
+      "exampleEn": "He reminded me again about working the weekend, so I just said, thanks for the reminder.",
+      "meaningZh": "表面客气地回应别人的提醒，常带一点不服气",
+      "usageNote": "Can be genuinely thankful, but in gossip it often carries an eye-roll tone. Safe to use anywhere.",
+      "level": 5
+    },
+    {
+      "id": "expr:ji-mao-suan-pi",
+      "term": "鸡毛蒜皮",
+      "pinyin": "jīmáo suànpí",
+      "meaningEn": "trivial matters; petty stuff",
+      "register": "spoken",
+      "example": "两口子别为谁洗碗这种鸡毛蒜皮的事吵半天。",
+      "exampleEn": "Don't fight all day over trivial stuff like whose turn it is to do the dishes.",
+      "meaningZh": "无关紧要的小事",
+      "usageNote": "Used to downplay a conflict, sometimes genuinely, sometimes to brush someone off. Neutral in tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:cha-bu-duo-de-le",
+      "term": "差不多得了",
+      "pinyin": "chàbuduō dé le",
+      "meaningEn": "that's enough, don't go too far; let it go",
+      "register": "spoken",
+      "example": "你已经赢了三把了，差不多得了，让我赢一把。",
+      "exampleEn": "You've won three rounds already, give it a rest—let me win one.",
+      "meaningZh": "劝人别太过分、见好就收",
+      "usageNote": "Casual and a bit blunt; tells someone to stop pushing. Fine among friends, slightly rude to a boss.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:hua-bu-lai",
+    "expr:hua-shuo-hui-lai",
+    "expr:hai-hao-yi-si-shuo"
+  ],
+  "mission": {
+    "question": "房东住进来但不涨房租，你忍还是搬？跟我说实话——这买卖到底划不划得来？",
+    "questionEn": "Landlord moves in but no rent hike: would you put up with it or move out? Is that deal worth it or not?",
+    "mustUse": [
+      "expr:bie-qu"
+    ],
+    "starter": "要是我，肯定……因为这也太憋屈了",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:02:33.522Z",
+  "focus": {
+    "words": [
+      "内衣"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9376146788990826,
+    "challengeShare": 0.12386156648451731,
+    "coverageByLevel": {
+      "1": 0.6220183486238532,
+      "2": 0.7339449541284404,
+      "3": 0.8146788990825689,
+      "4": 0.8678899082568807,
+      "5": 0.9009174311926605,
+      "6": 0.9376146788990826,
+      "7": 0.9688073394495413
+    },
+    "aboveLevel": [
+      "验",
+      "规矩",
+      "成年",
+      "要不",
+      "僵",
+      "惯",
+      "捏",
+      "受过",
+      "口径",
+      "删",
+      "标签",
+      "格",
+      "标",
+      "放过",
+      "麻"
+    ],
+    "gradedAt": "2026-12-13T04:07:26.632Z"
+  }
+}

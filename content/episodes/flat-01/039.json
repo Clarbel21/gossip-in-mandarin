@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-039",
+  "seriesId": "flat-01",
+  "episode": 39,
+  "level": 6,
+  "title": "冰箱标签大战升级",
+  "teaser": "标签越贴越多，三个人背地里吐槽得欢，可半夜客厅里那盏灯一亮，谁也笑不出来了。",
+  "teaserEn": "The fridge label war escalates and everyone complains behind her back — until a light comes on in the living room at midnight and nobody is laughing anymore.",
+  "previously": "不涨房租的条件是，新房东小雨要搬进来当第四个室友。她搬进来第一晚，冰箱上就贴满了写着名字的标签。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，我酸奶上贴了张'大雨专属，勿动'，还盖了个章——小雨审！我就纳闷了，这是我酸奶还是她的公文？",
+      "en": "I'm telling you, there's a label on my yogurt saying 'Dayu's property, don't touch,' with a stamp on it — inspected by Xiaoyu! I'm baffled — is this my yogurt or an official document?",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-jiu-na-men-le"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "你这算什么，我那排护肤品全贴了使用时限呢。多谢提醒哈，我三十岁用个面霜还得她批准。",
+      "en": "That's nothing — my entire skincare shelf got use-by labels. Thanks for the reminder, I guess — at thirty I need her approval for face cream now.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-xie-ti-xing"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "她还把语音转成文字贴背面，绝了。贴这么密，这是防什么啊？防我们喘气吗？这日子没法过了。",
+      "en": "She even transcribed her voice messages and stuck them on the back — unbelievable. What's all this protecting against, exactly? Us breathing? I can't live like this.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……就几张标签嘛，鸡毛蒜皮的事，撕了不就完了，都行都行。",
+      "en": "Um… they're just labels, trivial stuff. Tear them off and done, whatever works.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ji-mao-suan-pi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "鸡毛蒜皮？你猫粮柜上是不是也贴了'周（含宠物）'？嗯？说！",
+      "en": "Trivial? Is there a 'Zhou (pets included)' label on your cat food cabinet or not? Well?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ji-mao-suan-pi"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "……贴了。可能是我想多了，但我怎么觉得她在跟咱们较劲呢。",
+      "en": "…There is. Maybe I'm overthinking, but it kind of feels like she's competing with us.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这就叫较劲！标签就是她的领地宣言。果不其然，一天比一天多，她这是要一步步把冰箱占过去。",
+      "en": "That's exactly what competing is! The labels are her territorial declaration. As expected, more every day — she's taking over the fridge step by step.",
+      "tone": "hook",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-jin",
+        "expr:guo-bu-qi-ran"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我本来想在群里发个温馨提示的……没别的意思哈，就是……要不……算了。",
+      "en": "I was going to post a gentle reminder in the group chat… no offense meant, it's just… actually, never mind.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "其实……那个……你们猜怎么着，我这两天偷偷观察了小雨。",
+      "en": "Actually… um… guess what — I've been quietly observing Xiaoyu these past couple of days.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她每天一个人点外卖，一个人吃，一晚上没跟任何人说过一句话。刚毕业，一个人在这座城市，朋友都不在身边。",
+      "en": "Every day she orders takeout and eats alone, not saying a word to anyone all evening. Just graduated, alone in this city, no friends nearby.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "至于吗？贴个标签，至于跟孤单扯一块儿？……行吧，我刚才嗓门是大了点。",
+      "en": "Seriously? A few labels — and that connects to loneliness? …Fine, maybe I was a bit loud earlier.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "她上次拉着我说，好久没人陪她吃一顿饭了……听得我心里说不出的难受。",
+      "en": "Last time she told me it's been ages since anyone had a meal with her… it made me feel awful.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "唉。行，那咱也不能光在这儿吐槽人家。",
+      "en": "Ugh. Alright — we can't just sit here badmouthing her either.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tu-cao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "要我说，她家里那些事，咱们少管闲事，别刨根问底。可标签……你们懂的嘛。",
+      "en": "The way I see it, her family matters aren't our business — let's not dig. But the labels… you know what I mean.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shao-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "房子是咱仨租的，我直接找她谈，这事儿不能惯着。",
+      "en": "We three rent this place — I'll talk to her directly. This can't be indulged.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……咱先想开点，撕了标签，再请她一块儿吃顿饭？一顿饭，什么话都好说嘛。",
+      "en": "How about… we relax, take down the labels, and invite her to dinner? Over a meal, anything can be talked through.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "连鸡蛋上都贴了标签，我估计她是怕东西被人拿走……我就随口一说哈。",
+      "en": "Even the eggs have labels. I guess she's afraid people will take her things… just saying.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等等……就刚才，我起夜倒水，客厅灯亮着——小雨一个人坐沙发上，肩膀一抽一抽的，在哭。",
+      "en": "Wait… just now, when I got up for water, the living room light was on — Xiaoyu sitting alone on the sofa, shoulders shaking. She's crying.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "哭？她白天凶得跟门神似的……",
+      "en": "Crying? She was fierce as a temple door god this morning…",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "白天越凶的人，夜里越难熬。一个人的那种安静，咱们仨谁都没体会过，你们懂的。",
+      "en": "The fiercer someone is by day, the harder the nights. That kind of alone-quiet — none of us three has felt it, you know.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我现在僵在走廊里，进也不是退也不是。你说，我这儿递张纸巾合适吗？",
+      "en": "I'm frozen in the hallway — can't go forward, can't go back. Tell me, would handing her a tissue be weird right now?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "合适啊！人就在那儿哭呢，你还搁这儿开会？",
+      "en": "Of course it's fine! She's crying right there and you're holding a meeting in the hallway?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "那个……大雨，你先别冲，咱们仨一起？一个人突然出现，怕吓着她嘛。",
+      "en": "Um… Dayu, don't charge in — let's all three go together? One person popping up might startle her.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧……标签撕不撕的先放放，人比冰箱重要，都行都行，你们说了算。",
+      "en": "I think… whether we tear off the labels can wait. People matter more than the fridge. Whatever you two decide.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "走，一起出去。纸巾我拿，话你们俩说。",
+      "en": "Come on, let's go out together. I'll bring tissues, you two do the talking.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tu-cao",
+      "term": "吐槽",
+      "pinyin": "tǔcáo",
+      "meaningEn": "to complain about; to vent about (someone/something)",
+      "register": "spoken",
+      "example": "同事天天加班到半夜，群里全是吐槽老板的。",
+      "exampleEn": "Everyone works overtime till midnight, and the group chat is full of people complaining about the boss.",
+      "meaningZh": "抱怨、数落，带点发泄的意味",
+      "usageNote": "Very common in daily speech; light and casual, not rude. Often used for venting about annoying people or situations with friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-jin",
+      "term": "较劲",
+      "pinyin": "jiào jìn",
+      "meaningEn": "to compete; to lock horns; to keep butting heads over something",
+      "register": "spoken",
+      "example": "他跟隔壁部门较劲了大半年，方案改了十遍。",
+      "exampleEn": "He's been locking horns with the neighboring department for half a year and revised the proposal ten times.",
+      "meaningZh": "跟人暗暗比拼、互不相让，或跟自己过不去",
+      "usageNote": "Describes petty rivalry or stubbornness. Neutral tone, often slightly negative when said about someone else.",
+      "level": 5
+    },
+    {
+      "id": "expr:shao-guan-xian-shi",
+      "term": "少管闲事",
+      "pinyin": "shǎo guǎn xián shì",
+      "meaningEn": "mind your own business; stay out of things that don't concern you",
+      "register": "spoken",
+      "example": "人家的家务事，咱少管闲事吧。",
+      "exampleEn": "That's their family business — let's stay out of it.",
+      "meaningZh": "别管跟自己无关的事",
+      "usageNote": "Can be blunt or even rude said directly to someone; among friends it's often used about a third party, as advice to not pry.",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-jiu-na-men-le",
+      "term": "我就纳闷了",
+      "pinyin": "wǒ jiù nàmèn le",
+      "meaningEn": "I just don't get it; I was wondering (with a complaint undertone)",
+      "register": "spoken",
+      "example": "我就纳闷了，快递怎么三天了还在隔壁市转。",
+      "exampleEn": "I just don't get it — why has my package been circling the next city over for three days?",
+      "meaningZh": "表示不理解、想不通，带抱怨口气",
+      "usageNote": "Opens a complaint or puzzle; slightly exasperated but not rude. Very colloquial in northern-flavored standard speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhi-yu-ma",
+      "term": "至于吗",
+      "pinyin": "zhìyú ma",
+      "meaningEn": "is it really worth it? is that necessary? (implying someone's overreacting)",
+      "register": "spoken",
+      "example": "为一句评论吵成这样，至于吗？",
+      "exampleEn": "Getting into a fight over one comment — is it really worth it?",
+      "meaningZh": "质疑某事有没有必要，暗指反应过度",
+      "usageNote": "Slightly dismissive — it implies the other person is making too big a deal. Use carefully; said to their face it can sting.",
+      "level": 5
+    },
+    {
+      "id": "expr:xiang-kai-dian",
+      "term": "想开点",
+      "pinyin": "xiǎng kāi diǎn",
+      "meaningEn": "don't take it too hard; let it go; look on the bright side",
+      "register": "spoken",
+      "example": "工作丢了再找呗，想开点，身体要紧。",
+      "exampleEn": "Lost jobs can be found again — don't take it too hard, your health matters most.",
+      "meaningZh": "劝人别钻牛角尖，放宽心",
+      "usageNote": "A comforting phrase. Gentle, but can feel dismissive if someone's deeply upset — tone matters a lot.",
+      "level": 5
+    },
+    {
+      "id": "expr:guo-bu-qi-ran",
+      "term": "果不其然",
+      "pinyin": "guǒ bù qí rán",
+      "meaningEn": "just as expected; sure enough",
+      "register": "neutral",
+      "example": "他说要迟到，果不其然，会议都开完了他才到。",
+      "exampleEn": "He said he'd be late, and sure enough, he showed up after the meeting had already ended.",
+      "meaningZh": "事情果然像预料的那样发生了",
+      "usageNote": "Often used when a prediction comes true, sometimes with a smug or resigned tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:duo-xie-ti-xing",
+      "term": "多谢提醒",
+      "pinyin": "duōxiè tíxǐng",
+      "meaningEn": "thanks for the reminder (often polite on the surface, annoyed underneath)",
+      "register": "spoken",
+      "example": "您来得真准时，会议都散了——多谢提醒啊。",
+      "exampleEn": "You showed up right on time — after the meeting ended. Thanks so much for the heads-up.",
+      "meaningZh": "表面客气道谢，实际可能是不耐烦的反话",
+      "usageNote": "Literally polite, but with the right tone it's sarcasm — a classic face-saving jab. Depends entirely on delivery.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ji-mao-suan-pi"
+  ],
+  "mission": {
+    "question": "小雨贴标签其实是想刷存在感、怕被当成外人，你说咱们是该撕掉标签直接聊开，还是装没看见让她自己想通？",
+    "questionEn": "Xiaoyu's labels are really her way of saying 'notice me, don't treat me as an outsider' — should we tear them off and talk it out, or pretend not to see and let her figure it out herself?",
+    "mustUse": [
+      "expr:jiao-jin",
+      "expr:xiang-kai-dian"
+    ],
+    "starter": "我倒觉得……",
+    "partnerRole": "xiaozhou"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:04:41.447Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9153846153846154,
+    "challengeShare": 0.11923076923076924,
+    "coverageByLevel": {
+      "1": 0.6057692307692307,
+      "2": 0.725,
+      "3": 0.8057692307692308,
+      "4": 0.8576923076923076,
+      "5": 0.8884615384615384,
+      "6": 0.9153846153846154,
+      "7": 0.9788461538461538
+    },
+    "aboveLevel": [
+      "勿",
+      "审",
+      "文",
+      "限",
+      "霜",
+      "背面",
+      "喘",
+      "标签",
+      "撕",
+      "宣言",
+      "温馨",
+      "要不",
+      "孤单",
+      "扯",
+      "唉",
+      "刨",
+      "惯",
+      "好说",
+      "肩膀",
+      "熬",
+      "僵",
+      "走廊",
+      "搁"
+    ],
+    "gradedAt": "2026-12-13T04:07:26.784Z"
+  }
+}

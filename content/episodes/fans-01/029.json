@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-029",
+  "seriesId": "fans-01",
+  "episode": 29,
+  "level": 6,
+  "title": "场记小姑娘",
+  "teaser": "甜甜蹲到场记下班，结果蹲出来一个当年的自己。",
+  "teaserEn": "Tiantian stakes out the script girl — and finds a younger version of herself.",
+  "previously": "剧照还没官宣就泄露了，甜甜成了头号嫌疑人。小鱼却发现，那几张照片的角度，只有场记的位置拍得到。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "都进来没？跟你们说个事，凌晨还在片场的场记小姑娘，嫌疑最大，那几张图十有八九是她拍的。",
+      "en": "Everyone here? Let me tell you something — the script girl who was still on set at 2 a.m. is the prime suspect. Those leaked photos were almost certainly taken by her.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xian-yi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！那我现在就去工作室，当面把人指出来，省得我们哥哥背锅！",
+      "en": "No, listen to me! I'm going to the studio right now to point her out in person, so our guy stops taking the blame!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "坐下。人家只是嫌疑，你冲过去，那才叫多管闲事。证据呢？",
+      "en": "Sit down. She's only a suspect. Charging over there would just be you sticking your nose in. Where's the evidence?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-guan-xian-shi",
+        "expr:xian-yi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "小鱼说到点子上了。场记小陈的底细我摸过，这个我不能说太细，就一条——她最近总一个人坐末班地铁回家。",
+      "en": "Xiaoyu's got a point. I've looked into the script girl, Xiao Chen. Can't say much, just one thing — lately she always takes the last subway home alone.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那今晚我就去蹲她。路我认得，片场门口那站我闭着眼都能走。",
+      "en": "Then tonight I'm staking her out. I know the way — I could walk to the stop outside the set with my eyes closed.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你品。一个场记，天天坐末班地铁，这画面怎么看都不像泄密的人。",
+      "en": "Think about it. A script girl on the last subway every night doesn't look like someone leaking photos.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……跟上了！她出片场了，我远远跟着，保持距离，放心，我专业的。",
+      "en": "...Got her! She's out of the set. I'm following her from far away, keeping my distance — relax, I'm a professional.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "慢着，你跟到哪儿了？别越过小区门，再往前就不是蹲点了。",
+      "en": "Wait — how far have you followed her? Don't go past the complex gate; any further and it's stalking.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "晚了，她回头了，正瞪着我……她问：你跟着我干什么？我说这条路是我家的，我天天走。",
+      "en": "Too late, she turned around and she's staring at me... She asked: why are you following me? I said this road is basically mine, I walk it every day.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "路是你家的？就这？这借口连我都替你脸红。",
+      "en": "The road is yours? That's it? Even I'm embarrassed for you.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "她手机屏亮了一下……锁屏是我们哥哥。相册里全是蹲点拍的图，角度、修图，跟我当年一模一样。",
+      "en": "Her phone screen lit up... her lock screen is our guy. Her album is full of fan-taken photos — the angles, the retouching, exactly like mine back in the day.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我心里那叫一个一言难尽。我坐到她旁边，说我懂，我真的感同身受。后来我们俩就在路边聊开了。",
+      "en": "I didn't know what to feel. I sat down next to her and said I get it — I really do, I've been through the same. And after that the two of us just talked by the roadside.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-yan-nan-jin",
+        "expr:gan-tong-shen-shou"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "她哭着说照片不是她泄的。有人开价买她的图，不卖就要炒她，她憋屈了快两个月了。",
+      "en": "She cried and swore she never leaked the photos. Someone offered money for her shots, and if she didn't sell, they'd hype a scandal out of her. She's been swallowing it for nearly two months.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-qu"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "转账记录呢？嘴上说买图，没记录就等于没说。",
+      "en": "Where are the transfer records? Talk of buying photos without records is the same as saying nothing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "有，她给我看了。那点钱跟担的风险根本不成正比，她当然没卖，结果对方转头就发黑料，她气得整宿睡不着，说就是想不开，凭什么被人这么欺负。",
+      "en": "Yes, she showed me. The money was nothing compared to the risk, so of course she didn't sell, and then they posted dirt on her. She was so angry she couldn't sleep — she just can't get over being bullied like that.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiang-bu-kai"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "懂的都懂。这种空手套图的套路，圈内一年能见八回，我听着都窝火。",
+      "en": "You know how it goes. This whole trick of squeezing photos out of people for free — I see it eight times a year in the industry, and it makes my blood boil just hearing it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "重点来了。她抹掉眼泪说，付钱的是个新注册的号，她顺手查了下注册人——是瓜田李下手底下的工作室。",
+      "en": "Here's the key part. Wiping her tears, she said the buyer was a freshly registered account, and she looked up who registered it — it's a studio under Gua Tian Li Xia.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "leige",
+      "text": "换汤不换药嘛。被咱们抓过一次，换个号继续卖料，连套路都懒得改。",
+      "en": "Same wine, new bottle. We caught them once, so they just switched accounts and kept selling dirt — didn't even bother changing the playbook.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:huan-tang-bu-huan-yao"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你们等一下……那个号，今天早上也给我发过私信。",
+      "en": "Hang on... that account messaged me this morning too.",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "念。一个字都别删。",
+      "en": "Read it out. Don't leave out a single word.",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:duo-guan-xian-shi",
+      "term": "多管闲事",
+      "pinyin": "duō guǎn xián shì",
+      "meaningEn": "to meddle in other people's business",
+      "register": "spoken",
+      "example": "别人家吵架，你去劝什么，少多管闲事。",
+      "exampleEn": "Other families' arguments — why are you stepping in? Stop meddling.",
+      "meaningZh": "管了不该自己管的事",
+      "usageNote": "Common spoken phrase, mildly critical; often used to tell someone to back off, but not rude among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-qu",
+      "term": "憋屈",
+      "pinyin": "biē qu",
+      "meaningEn": "to feel wronged and unable to vent; suppressed frustration",
+      "register": "spoken",
+      "example": "明明是他迟到了，挨批的却是我，太憋屈了。",
+      "exampleEn": "He was the one who was late, but I got chewed out — so frustrating.",
+      "meaningZh": "心里委屈、有苦说不出",
+      "usageNote": "Very common in daily speech to describe feeling wronged with no outlet; informal, negative but not offensive.",
+      "level": 6
+    },
+    {
+      "id": "expr:wo-huo",
+      "term": "窝火",
+      "pinyin": "wō huǒ",
+      "meaningEn": "to feel angry inside but keep it bottled up",
+      "register": "spoken",
+      "example": "眼看他被冤枉还不敢吭声，我心里特别窝火。",
+      "exampleEn": "Watching him get wrongly blamed and not dare say anything made me seethe inside.",
+      "meaningZh": "有火气憋在心里，很生气又没法发作",
+      "usageNote": "Northern-flavored but widely understood; describes suppressed anger, casual tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-bu-kai",
+      "term": "想不开",
+      "pinyin": "xiǎng bu kāi",
+      "meaningEn": "to take something too hard; (in serious cases) to think of harming oneself",
+      "register": "spoken",
+      "example": "丢了工作而已，别想不开，办法总比困难多。",
+      "exampleEn": "It's just losing a job — don't take it too hard; there's always a way out.",
+      "meaningZh": "钻牛角尖，严重的指有轻生念头",
+      "usageNote": "Usually means 'can't let it go'; can also hint at self-harm, so use carefully — tone matters.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-yan-nan-jin",
+      "term": "一言难尽",
+      "pinyin": "yī yán nán jìn",
+      "meaningEn": "it's hard to explain in a few words; complicated feelings",
+      "register": "neutral",
+      "example": "问他这一年过得怎么样，他笑笑说一言难尽。",
+      "exampleEn": "Asked how his year went, he just smiled and said it's a long story.",
+      "meaningZh": "事情复杂，一句话说不清楚",
+      "usageNote": "Used when a situation or one's feelings are too complicated to summarize; works for both stories and emotions.",
+      "level": 6
+    },
+    {
+      "id": "expr:gan-tong-shen-shou",
+      "term": "感同身受",
+      "pinyin": "gǎn tóng shēn shòu",
+      "meaningEn": "to feel as if it happened to oneself; deep empathy",
+      "register": "neutral",
+      "example": "你说创业的苦，我是感同身受，毕竟我也栽过跟头。",
+      "exampleEn": "I truly feel what you went through starting a business — I've stumbled the same way.",
+      "meaningZh": "虽没亲身经历，但体会跟自己经历一样",
+      "usageNote": "Slightly formal but common when comforting someone; signals genuine empathy rather than polite sympathy.",
+      "level": 6
+    },
+    {
+      "id": "expr:huan-tang-bu-huan-yao",
+      "term": "换汤不换药",
+      "pinyin": "huàn tāng bù huàn yào",
+      "meaningEn": "same stuff in a new package; superficial change only",
+      "register": "spoken",
+      "example": "这家店改名重新开张，菜单还是原来那些，换汤不换药。",
+      "exampleEn": "The shop reopened under a new name, but the menu is the same — nothing really changed.",
+      "meaningZh": "表面变了，实质没变",
+      "usageNote": "A common idiom, mildly dismissive; often used about tricks, policies, or marketing that only changed the surface.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:xian-yi"
+  ],
+  "mission": {
+    "question": "小站姐被人花钱买图，不卖就要炒她。换你你怎么办：死扛到底，还是先妥协再想办法？说真的，你会站哪边？",
+    "questionEn": "The young fansite girl was offered money for her photos and threatened with a scandal if she refused — would you dig in, or compromise first and fight back later? Which side are you on?",
+    "mustUse": [
+      "expr:gan-tong-shen-shou",
+      "expr:huan-tang-bu-huan-yao"
+    ],
+    "starter": "如果是我，我肯定……",
+    "partnerRole": "tiantian"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:51:31.542Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9508547008547008,
+    "challengeShare": 0.09188034188034189,
+    "coverageByLevel": {
+      "1": 0.6474358974358975,
+      "2": 0.7735042735042735,
+      "3": 0.8675213675213675,
+      "4": 0.8974358974358975,
+      "5": 0.9209401709401709,
+      "6": 0.9508547008547008,
+      "7": 0.9850427350427351
+    },
+    "aboveLevel": [
+      "凌晨",
+      "当面",
+      "点子",
+      "着眼",
+      "泄密",
+      "跟上",
+      "越过",
+      "小区",
+      "瞪",
+      "借口",
+      "泄",
+      "担",
+      "抹",
+      "顺手",
+      "懒得",
+      "删"
+    ],
+    "gradedAt": "2026-12-13T02:55:47.367Z"
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-031",
+  "seriesId": "office-01",
+  "episode": 31,
+  "level": 6,
+  "title": "阿杰的offer",
+  "teaser": "王总突然让阿杰查系统漏洞，可阿杰手里还攥着别家的offer，接还是不接？",
+  "teaserEn": "The boss asks Ajie to investigate a system vulnerability—but Ajie is still holding another company's offer.",
+  "previously": "启动会上王总宣布新项目由Kevin负责，却点名周姐当副手。散会时，王总把阿杰单独留下了。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶你们俩快过来，周姐你也坐下。阿杰，散会王总单独叫你，到底说啥了？",
+      "en": "Hey you two, come here quick. Sister Zhou, sit down too. Ajie, the boss pulled you aside after the meeting—what did he say?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "他该不会是发现你偷偷投简历了吧？完了完了，是不是丽丽跟你说的？还是系统里有记录？",
+      "en": "He didn't find out you've been secretly applying elsewhere, did he? Oh no—is it Lili who told him? Or is there a record in the system?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "你先喘口气。他让我查公司系统的漏洞。",
+      "en": "Breathe first. He asked me to investigate a vulnerability in the company's system.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "查漏洞？还亲自找你说？这是考验你吧，想栽培你当技术负责人啊？",
+      "en": "A vulnerability? And he asked you personally? That's a test—he wants to groom you as tech lead!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "别糊弄我。他就是缺个干活的，还便宜。",
+      "en": "Don't kid me. He just needs someone to do the work—and cheap, at that.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-hu-nong-wo"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那你手里那份offer怎么办？明儿不是就到deadline了吗？",
+      "en": "Then what about that offer you're holding? Isn't the deadline tomorrow?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "对，明天中午前得答复。接王总这活儿，怕下家觉得我在吊着他们；直接走人，又怕王总记仇。真有点骑虎难下。",
+      "en": "Right, I have to answer by noon tomorrow. If I take this job, the other company might think I'm stringing them along; if I just leave, the boss might hold a grudge. I'm stuck between a rock and a hard place.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:qi-hu-nan-xia"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩先别急着下结论。王总葫芦里卖的什么药，姐大概知道。",
+      "en": "Don't rush to conclusions, you two. I have a pretty good idea what the boss is really up to.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:hu-lu-li-mai-de-shen-me-yao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊？周姐你知道？快说快说，别卖关子！",
+      "en": "What? You know, Sister Zhou? Tell us, don't hold out on us!",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "上头怀疑有人从系统里往外倒数据。查漏洞，说白了就是查人。这活儿，是个烫手山芋。",
+      "en": "Someone upstairs suspects data's been leaked out through the system. Investigating the vulnerability is really investigating a person. This job is a hot potato.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不会吧……那上头怎么知道的？周姐你怎么什么都知道啊，丽丽不是号称嘴严吗？",
+      "en": "No way... how does anyone upstairs know that? And Sister Zhou, how do you know everything? Isn't Lili supposed to be tight-lipped?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "她嘴严是嘴严，架不住我会套话。中午一起吃饭，聊着聊着就聊出来了。",
+      "en": "She is tight-lipped, but I know how to draw her out. We had lunch together, and it just slipped out mid-chat.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-yan",
+        "expr:tao-hua"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "还有一句，你听姐一句：系统这东西，关键时候最会掉链子。你查完的结论，就是将来背锅的证据。",
+      "en": "And one more thing—listen to me: systems love to fail at the worst moment. Whatever conclusion you write becomes the evidence you take the fall with.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:diao-lian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "对啊阿杰！上回凌晨那条登录记录，说不定就是从漏洞里钻进来的。",
+      "en": "Right, Ajie! That 2 a.m. login might have come in through a loophole.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "所以更麻烦。王总亲自开口，还当着丽丽的面，我当场真抹不开面子说不。",
+      "en": "Which makes it worse. The boss asked me personally, in front of Lili too—I just couldn't bring myself to say no on the spot.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那边给的钱不少吧？既然下家那么好，你干嘛还回去接这烂摊子？",
+      "en": "That other company pays well, right? If it's such a good offer, why go back and take on this mess?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "在这儿干了三年，说走就走，心里不是滋味。而且我也想知道到底是谁在往外倒数据。",
+      "en": "I've been here three years—leaving just like that doesn't sit right with me. Besides, I want to know who's been leaking the data.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那你到底打算怎么回人家？我都替你心里跟猫抓似的。",
+      "en": "So what are you going to tell them? I'm on pins and needles just watching you.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-li-gen-mao-zhua-shi-de"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "走一步看一步吧。先把漏洞查了再说。",
+      "en": "Take it one step at a time. Investigate the vulnerability first, then decide.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "不过刚才回来路上，我给对方发了条消息——那个offer，我推了。",
+      "en": "But on my way back just now, I messaged them—I turned that offer down.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啥？！你不是……行，你行。",
+      "en": "What?! Didn't you just... Okay. You've got guts.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单。姐把话放这儿：这一步走对走错，下个月见分晓。",
+      "en": "It's not that simple. Mark my words: whether this step was right or wrong, next month will tell.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "下个月怎么了？周姐你别只说一半啊！",
+      "en": "What happens next month? Sister Zhou, don't stop halfway!",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "下个月你们就知道了。阿杰，回头把你查到的东西，先跟姐说一声。",
+      "en": "You'll find out next month. Ajie, whatever you dig up, tell me first.",
+      "tone": "teasing",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，我是真没想到。换我手里攥着别家的offer，我可下不了这个决心。",
+      "en": "Wow, I really didn't see that coming. With another offer in my hand, I couldn't have made that call.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:qi-hu-nan-xia",
+      "term": "骑虎难下",
+      "pinyin": "qí hǔ nán xià",
+      "meaningEn": "riding a tiger and unable to get off—stuck in a situation where quitting is as risky as continuing",
+      "register": "spoken",
+      "example": "项目投了一半才发现预算不够，现在是骑虎难下。",
+      "exampleEn": "Halfway through the project we found out the budget isn't enough—now we can't go forward or back.",
+      "meaningZh": "比喻事情进行到一半，进退两难，停不下来",
+      "usageNote": "Used when someone is midway through a tricky situation and every option looks bad. Neutral tone, common in everyday talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:mo-bu-kai-mian-zi",
+      "term": "抹不开面子",
+      "pinyin": "mǒ bu kāi miàn zi",
+      "meaningEn": "unable to refuse because of embarrassment or face",
+      "register": "spoken",
+      "example": "同事让我周末帮他搬家，我抹不开面子就答应了。",
+      "exampleEn": "A coworker asked me to help him move this weekend—I couldn't say no out of embarrassment.",
+      "meaningZh": "碍于情面，不好意思拒绝或开口",
+      "usageNote": "Very common in daily conversation. Describes being too embarrassed to say no, usually to someone you know or a superior. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-yan",
+      "term": "嘴严",
+      "pinyin": "zuǐ yán",
+      "meaningEn": "tight-lipped; good at keeping secrets",
+      "register": "spoken",
+      "example": "放心跟他说吧，他嘴严，从来不传闲话。",
+      "exampleEn": "Feel free to tell him—he's tight-lipped and never spreads gossip.",
+      "meaningZh": "说话谨慎，不会随便把消息说出去",
+      "usageNote": "Describes a trustworthy person who doesn't gossip or leak information. Positive tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:tao-hua",
+      "term": "套话",
+      "pinyin": "tào huà",
+      "meaningEn": "to pump someone for information; to draw information out through casual conversation",
+      "register": "spoken",
+      "example": "我想知道裁员名单，就找HR喝咖啡套话去了。",
+      "exampleEn": "I wanted to know the layoff list, so I took the HR person out for coffee to pump her for info.",
+      "meaningZh": "用巧妙的问题从别人嘴里引出消息",
+      "usageNote": "Common in office and daily life. Slightly sly but not offensive—everyone admits to doing it.",
+      "level": 6
+    },
+    {
+      "id": "expr:diao-lian-zi",
+      "term": "掉链子",
+      "pinyin": "diào liàn zi",
+      "meaningEn": "to fail at a critical moment (originally a bike chain falling off)",
+      "register": "slang",
+      "example": "面试正答到一半，手机没电了，真是关键时候掉链子。",
+      "exampleEn": "Right in the middle of answering an interview question, my phone died—what a time to fail.",
+      "meaningZh": "关键时候出问题、不顶用",
+      "usageNote": "Very colloquial and vivid. Used for people or things that fail when it matters most. Mildly complaining tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-gen-mao-zhua-shi-de",
+      "term": "心里跟猫抓似的",
+      "pinyin": "xīn li gēn māo zhuā shì de",
+      "meaningEn": "feeling itchy and restless inside, like a cat scratching at your heart",
+      "register": "spoken",
+      "example": "成绩还没出来，我这几天心里跟猫抓似的。",
+      "exampleEn": "The results aren't out yet—these past few days I've been so restless I can barely stand it.",
+      "meaningZh": "形容心里着急、好奇、坐立不安",
+      "usageNote": "A vivid simile used when you're dying to know something or can't sit still. Playful, everyday tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-hu-nong-wo",
+      "term": "别糊弄我",
+      "pinyin": "bié hù nong wǒ",
+      "meaningEn": "don't feed me nonsense; don't fob me off",
+      "register": "spoken",
+      "example": "你说车坏了来不了？别糊弄我，我刚看见你朋友圈在打球。",
+      "exampleEn": "Your car broke down so you can't come? Don't feed me that—I just saw you playing ball on your feed.",
+      "meaningZh": "别骗我、别随便应付我",
+      "usageNote": "Said when you suspect someone is dodging or making things up. Blunt but casual, fine among friends.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:hu-lu-li-mai-de-shen-me-yao",
+    "expr:xin-li-bu-shi-zi-wei",
+    "expr:zou-yi-bu-kan-yi-bu"
+  ],
+  "mission": {
+    "question": "要是你是阿杰，手里攥着别家的offer，王总又亲自开口留你查漏洞，你会推掉offer接这个活儿吗？",
+    "questionEn": "If you were Ajie, holding another offer while the boss personally asks you to stay and investigate—would you turn the offer down and take the job?",
+    "mustUse": [
+      "expr:qi-hu-nan-xia",
+      "expr:diao-lian-zi"
+    ],
+    "starter": "要是我手里攥着offer，我肯定……",
+    "partnerRole": "xiaolin"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:46:40.795Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9333333333333333,
+    "challengeShare": 0.09738717339667459,
+    "coverageByLevel": {
+      "1": 0.6166666666666667,
+      "2": 0.7476190476190476,
+      "3": 0.8142857142857143,
+      "4": 0.8761904761904762,
+      "5": 0.9166666666666666,
+      "6": 0.9333333333333333,
+      "7": 0.969047619047619
+    },
+    "aboveLevel": [
+      "喘",
+      "口气",
+      "栽培",
+      "活儿",
+      "仇",
+      "上头",
+      "说白了",
+      "烫",
+      "号称",
+      "凌晨",
+      "开口",
+      "当着",
+      "摊"
+    ],
+    "gradedAt": "2026-12-13T02:54:58.775Z"
+  }
+}

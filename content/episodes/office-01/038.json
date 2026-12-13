@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-038",
+  "seriesId": "office-01",
+  "episode": 38,
+  "level": 6,
+  "title": "俩人吵翻天",
+  "teaser": "周姐放手不管了，小林和阿杰第一次自己扛项目，方案没吵完，电脑先崩了。",
+  "teaserEn": "Zhou Jie hands off the project, and Xiaolin and Ajie have to handle it alone — before they finish arguing, the computer crashes.",
+  "previously": "小林和阿杰担心周姐要走，想办法探口风，结果被一眼看穿。周姐说：我走不走，取决于你们俩。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "阿杰阿杰，大事！周姐真把新项目的方案整个丢给咱俩了，一周内独立交，一句指导都不给。",
+      "en": "Ajie, big news! Sister Zhou handed the whole new-project proposal to us. We hand it in on our own within a week, no guidance at all.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧。她这是要咱们独当一面，不然呢，她八年了还没放权？",
+      "en": "Fine. She wants us to fly solo. What else — eight years and she's never delegated once.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:du-dang-yi-mian"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你倒挺淡定？我心里一点底都没有。完了完了，这要是搞砸了……",
+      "en": "How are you so calm? I have zero confidence. If we botch this...",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "淡定啥，我也没底。分工吧，你想干嘛？",
+      "en": "Calm my foot, I'm nervous too. Let's split the work. What's your idea?",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我跟你说，咱搞个大的：直播带货，产地直采，全国各地的特产一网打尽！",
+      "en": "Listen, let's go big: livestream sales, direct sourcing, specialties from all over the country!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "物流成本你算过吗？别光画饼。",
+      "en": "Have you calculated logistics costs? Don't just make empty promises.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我不是画饼，我是有格局！你这人怎么一句话就抬杠？",
+      "en": "It's not pie in the sky, it's vision! Why do you have to bicker with every single thing I say?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "哟，聊上了？不掺和你们啊。我就是故意不给意见的，看你们俩能不能独当一面。",
+      "en": "Oh, deep in discussion? I won't interfere. I deliberately withheld advice — to see if you two can stand on your own.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:du-dang-yi-mian"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶周姐你别走啊，你就说一句——人没了？",
+      "en": "Hey, don't go, just give us one hint — and she's gone.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。她连路过的时机都挑好了。",
+      "en": "Think about it. Really think. Even the timing of her walk-by was chosen.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你！你干嘛偷偷改我的方案框架？这不是拆台吗？！",
+      "en": "You! Why did you secretly rewrite my plan framework? Isn't that undercutting me?!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:chai-tai"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "那叫优化。你这预算表才离谱，摆明了糊弄事儿，数字全是拍脑袋的。",
+      "en": "That's called optimizing. Your budget sheet is the joke — pure fudging, every number made up on the spot.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-nong-shir"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行行行，你优化我糊弄。算了，犯不着为这点事伤和气……哼。",
+      "en": "Fine, fine, I fudge and you optimize. Whatever, no point ruining our rapport over this... hmph.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小林，过来，听姐一句。你们俩都太较真了——方案是死的，搭档是活的。",
+      "en": "Xiaolin, come here, listen to me. You two are both too rigid — the plan is fixed, but your partnership is alive.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可那是我写的框架啊……我自己都舍不得让他动……",
+      "en": "But that framework was mine... I couldn't bear to let him touch it...",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:she-bu-de"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "他呢，钻牛角尖非要抠每个小数点。项目还没开始，先内耗上了。",
+      "en": "And he's obsessing over every decimal point. The project hasn't even started and you're already draining yourselves.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zuan-niu-jiao-jian"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "……行，我知道了。今晚就去找他。",
+      "en": "...Okay, I get it. I'll go find him tonight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "阿杰，框架你改得其实挺好，我认了。连夜赶完，明天交！",
+      "en": "Ajie, your rewrite was actually good, I'll admit it. Let's finish tonight and submit tomorrow!",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "早说嘛。数据我重新跑了一版，还真比三天前那版稳。",
+      "en": "Should've said so earlier. I reran the data — the new version's actually more solid than the three-day-old one.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "最后一页了，就差标题……诶？屏幕怎么黑了？",
+      "en": "Last page, just the title left... huh? Why did the screen go black?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了！系统崩了！文件全没了！这下好了，一夜白干！",
+      "en": "No no no! The system crashed! All the files are gone! Great, a whole night's work down the drain!",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zhe-xia-hao-le"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "别慌。这公司系统烂成这样，我早偷偷备份过一版……",
+      "en": "Don't panic. This company's system is so bad I secretly backed up a copy ages ago...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊？！你早备份了？快恢复快恢复！",
+      "en": "What?! You already backed it up? Restore it, restore it now!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不过……那是三天前的版本。今晚改的，全没了。",
+      "en": "But… that's the version from three days ago. Everything from tonight is gone.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "怎么，最后一步都没迈出去就摔了？说吧，接下来你们打算怎么办？",
+      "en": "What, you fell right before the last step? So tell me — what's your plan now?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:du-dang-yi-mian",
+      "term": "独当一面",
+      "pinyin": "dú dāng yī miàn",
+      "meaningEn": "to be able to handle things on one's own; to hold one's own independently",
+      "register": "spoken",
+      "example": "经理出差半年，她一个人把部门管得井井有条，真算独当一面了。",
+      "exampleEn": "The manager was away for six months, and she ran the whole department smoothly on her own.",
+      "meaningZh": "能够独立承担一个方面的工作",
+      "usageNote": "Praise for someone trusted to run something alone; positive tone, common in workplaces.",
+      "level": 6
+    },
+    {
+      "id": "expr:tai-gang",
+      "term": "抬杠",
+      "pinyin": "tái gàng",
+      "meaningEn": "to argue for the sake of arguing; to nitpick and bicker",
+      "register": "spoken",
+      "example": "他不是想讨论，就是爱跟人抬杠，你别往心里去。",
+      "exampleEn": "He doesn't want to discuss it; he just loves arguing for its own sake. Don't take it personally.",
+      "meaningZh": "故意唱反调、无谓地争辩",
+      "usageNote": "Casual, mildly reproachful — accuses someone of arguing just to argue, not seeking truth.",
+      "level": 5
+    },
+    {
+      "id": "expr:chai-tai",
+      "term": "拆台",
+      "pinyin": "chāi tái",
+      "meaningEn": "to undermine someone; to sabotage another person's effort",
+      "register": "spoken",
+      "example": "明天就要汇报了，你这时候提出反对，这不是拆台吗？",
+      "exampleEn": "The presentation is tomorrow and you raise objections now — aren't you just sabotaging me?",
+      "meaningZh": "故意让别人的计划进行不下去",
+      "usageNote": "Informal; strong accusation that someone is actively sabotaging you, but not vulgar.",
+      "level": 6
+    },
+    {
+      "id": "expr:shang-he-qi",
+      "term": "伤和气",
+      "pinyin": "shāng hé qi",
+      "meaningEn": "to hurt the harmony/relationship between people",
+      "register": "spoken",
+      "example": "买卖不成仁义在，何必为这点钱伤和气呢。",
+      "exampleEn": "If the deal doesn't work out, so be it — why ruin the friendship over a little money?",
+      "meaningZh": "破坏彼此的感情和关系",
+      "usageNote": "Common when smoothing over a quarrel; neutral, conciliatory tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-zhen",
+      "term": "较真",
+      "pinyin": "jiào zhēn",
+      "meaningEn": "to take things too seriously; to insist on being exact",
+      "register": "spoken",
+      "example": "开玩笑而已，你这么较真干嘛？",
+      "exampleEn": "It was just a joke — why are you taking it so seriously?",
+      "meaningZh": "过于认真，非要弄清楚不可",
+      "usageNote": "Often mildly critical — telling someone not to be so literal or stubborn over details.",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-nong-shir",
+      "term": "糊弄事儿",
+      "pinyin": "hù nong shìr",
+      "meaningEn": "to do a slapdash job just to get something over with",
+      "register": "slang",
+      "example": "这报告数据都是编的，一看就是糊弄事儿。",
+      "exampleEn": "The numbers in this report are all made up — clearly just a slapdash job.",
+      "meaningZh": "敷衍了事，随便应付一下",
+      "usageNote": "Colloquial, often northern flavor; accuses someone of low-effort fake work.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-xia-hao-le",
+      "term": "这下好了",
+      "pinyin": "zhè xià hǎo le",
+      "meaningEn": "'Now look what happened' — used sarcastically when things get worse",
+      "register": "spoken",
+      "example": "你非要现在说，这下好了，他把电话挂了。",
+      "exampleEn": "You insisted on telling him now — great, now he hung up on us.",
+      "meaningZh": "反话，表示事情闹大了、变糟了",
+      "usageNote": "Sarcastic exclamation after a mess; tone is exasperated, not rude.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:she-bu-de",
+    "expr:zuan-niu-jiao-jian"
+  ],
+  "mission": {
+    "question": "方案丢了三天的工作量，你说小林和阿杰该连夜补，还是如实告诉周姐出了事故？要是你搭档偷偷改了你的方案，你会觉得他拆台还是在帮你？",
+    "questionEn": "With three days of work lost, should Xiaolin and Ajie pull an all-nighter to redo it, or honestly tell Zhou Jie what happened? And if your teammate secretly rewrote your plan, is that undercutting you or helping you?",
+    "mustUse": [
+      "expr:chai-tai",
+      "expr:du-dang-yi-mian"
+    ],
+    "starter": "要是我，我肯定……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:03:05.867Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9238578680203046,
+    "challengeShare": 0.116751269035533,
+    "coverageByLevel": {
+      "1": 0.5634517766497462,
+      "2": 0.6979695431472082,
+      "3": 0.7563451776649747,
+      "4": 0.8223350253807107,
+      "5": 0.8908629441624365,
+      "6": 0.9238578680203046,
+      "7": 0.9796954314720813
+    },
+    "aboveLevel": [
+      "砸",
+      "产地",
+      "采",
+      "特产",
+      "物流",
+      "格局",
+      "掺",
+      "框架",
+      "优化",
+      "预算",
+      "谱",
+      "糊",
+      "哼",
+      "抠",
+      "耗",
+      "连夜",
+      "备份",
+      "迈"
+    ],
+    "gradedAt": "2026-12-13T04:05:55.537Z"
+  }
+}

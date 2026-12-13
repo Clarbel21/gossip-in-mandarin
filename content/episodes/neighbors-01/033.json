@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-033",
+  "seriesId": "neighbors-01",
+  "episode": 33,
+  "level": 6,
+  "title": "王奶奶那张纸条",
+  "teaser": "匿名纸条是王奶奶写的，可她嫌菜咸为什么不当面说？血压的事一瞒着，全楼的猜心游戏就开始了。",
+  "teaserEn": "The anonymous note was written by Grandma Wang — but why hide it? Her secret blood-pressure problem sets off a whole building's guessing game.",
+  "previously": "刘阿姨为了意见箱里的纸条气了一整天，非要查是谁写的。老陈在视频里一眼认出来：字迹是王奶奶的。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "liuayi",
+      "text": "老陈，你视频先别挂！你再看看，这字真是王姐的？",
+      "en": "Lao Chen, don't hang up! Look again — is this really Sister Wang's writing?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，人家匿名就是不想被人认出来，您这么一查，倒像是打小报告抓人现场了。",
+      "en": "Ayi, they went anonymous precisely so nobody would know. Investigating like this is basically a snitch stakeout.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "什么打小报告，这叫提意见！可提意见还不留名，这不是让大家对号入座吗？",
+      "en": "It's not snitching, it's feedback! But feedback with no name — isn't that just inviting everyone to think it's about them?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-xiao-bao-gao",
+        "expr:dui-hao-ru-zuo"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……这字我熟。不过这事儿透不透风，还得看人家的意思，我可什么都没说啊。",
+      "en": "(on video) Hmm… I know this handwriting. But whether to let it out depends on her. I didn't say anything.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈，你这话说一半留一半，比纸条还难猜。",
+      "en": "Lao Chen, you say half and hold back half. You're harder to figure out than the note.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "刚才王奶奶在驿站门口跟我说了，纸条是她写的。",
+      "en": "Grandma Wang just told me at the station door: she wrote the note.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……她血压高，医生让她吃低盐。上个月她就跟我提过。",
+      "en": "(on video) Hmm… she has high blood pressure, and the doctor told her to eat low-salt. She mentioned it to me last month.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "liuayi",
+      "text": "啊？那是她写的？那她瞒着我干什么！",
+      "en": "What? She wrote it? Then why on earth was she hiding it from me?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:man-zhe"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）食堂是您张罗的，她怕当面提意见驳了您的面子，只能瞒着，说是回头找医生商量商量，再缓一缓。",
+      "en": "(on video) You're the one who set up the canteen — she was afraid raising it face-to-face would hurt your pride, so she hid it, saying she'd talk it over with the doctor and ease things in slowly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:man-zhe",
+        "expr:mian-zi",
+        "expr:huan-yi-huan"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我的面子？我一张老脸值几个钱！血压高这么大的事，她一个人扛不住啊，怎么不早点告诉我？",
+      "en": "My pride? My old face isn't worth a dime! High blood pressure is serious — she can't handle that alone, so why didn't she tell me sooner?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mian-zi",
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "还好意思说怕驳我面子，这不是拿我当外人吗？这像话吗？",
+      "en": "And she has the nerve to say she was worried about offending me — that's treating me like a stranger! Is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mian-zi",
+        "expr:hai-hao-yi-si-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，您先别激动，血压的事儿她也不是不信任您……",
+      "en": "Ayi, calm down — it's not that she doesn't trust you...",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "行，那这样：食堂加个低盐窗口，专门做低盐菜，我明天就去买菜！",
+      "en": "Fine, here's the plan: the canteen adds a low-salt counter with low-salt dishes. I'll go shopping tomorrow!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，您这执行力，比外卖都快。",
+      "en": "...Fine. Your execution speed beats food delivery.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）这就跟快递一样，地址写清楚了，东西才送得到。话说开了，比什么都强。",
+      "en": "(on video) It's just like a package: only when the address is written clearly does it arrive. Once things are said openly, everything's better.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我倒觉得，王奶奶这一瞒，比纸条本身还讲究——都是不想让人为难。",
+      "en": "I'd actually say her hiding it was even more thoughtful than the note itself — she just didn't want anyone put in an awkward spot.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-dao-jue-de"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你这孩子，倒是会往好处想。行，这事儿翻篇！",
+      "en": "You kid, always looking on the bright side. Fine — case closed!",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wang-hao-chu-xiang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "欸，对了。中午孙大爷来打饭了，破天荒多要了一份低盐的。",
+      "en": "Oh, by the way. Old Sun came for lunch and, for the first time ever, ordered an extra low-salt portion.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "liuayi",
+      "text": "他不是说食堂的菜都是猪食吗？这会儿倒积极了。",
+      "en": "Didn't he say the canteen food was pig slop? Now he's keen.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他说两份都是他自己吃。可我远远看见，他端着饭，拐进了王奶奶住的那个单元……",
+      "en": "He says both portions are for him. But from a distance I saw him carry them into Grandma Wang's building entrance…",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……孙大爷血压也高？还是说，他俩之间也有什么瞒着大伙儿的事？",
+      "en": "(on video) Hmm... does Grandpa Sun have high blood pressure too? Or is there something else those two are hiding from everyone?",
+      "tone": "curious",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:man-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。下回您二位自己去楼道里蹲点吧。",
+      "en": "I knew I shouldn't have asked. Next time you two can go stake out the hallway yourselves.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "好了好了，先吃饭。这事儿，咱们看破不说破。",
+      "en": "OK, OK, let's eat. We see it, but we don't say it.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:man-zhe"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:man-zhe",
+      "term": "瞒着",
+      "pinyin": "mán zhe",
+      "meaningEn": "to keep something hidden from someone",
+      "register": "spoken",
+      "example": "他换工作的事一直瞒着爸妈，怕他们担心。",
+      "exampleEn": "He kept his job change hidden from his parents, afraid they'd worry.",
+      "meaningZh": "隐瞒着不告诉别人",
+      "usageNote": "Very common in daily speech, neutral tone; used when someone deliberately doesn't tell another person something.",
+      "level": 5
+    },
+    {
+      "id": "expr:mian-zi",
+      "term": "面子",
+      "pinyin": "miàn zi",
+      "meaningEn": "face; reputation; dignity in front of others",
+      "register": "spoken",
+      "example": "当着那么多同事批评他，也太不给人面子了。",
+      "exampleEn": "Criticizing him in front of all those coworkers really cost him face.",
+      "meaningZh": "体面、自尊，怕在别人面前难堪",
+      "usageNote": "Extremely common; often in phrases like 驳面子、给面子、丢面子. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:tou-feng",
+      "term": "透风",
+      "pinyin": "tòu fēng",
+      "meaningEn": "to let a secret slip out; to leak information",
+      "register": "spoken",
+      "example": "这事还没定，你千万别往外透风。",
+      "exampleEn": "This isn't decided yet — whatever you do, don't let it leak out.",
+      "meaningZh": "把不该说的消息透露出去",
+      "usageNote": "Casual, often about leaking news or secrets informally; also literally means 'draughty'.",
+      "level": 6
+    },
+    {
+      "id": "expr:kang-bu-zhu",
+      "term": "扛不住",
+      "pinyin": "káng bu zhù",
+      "meaningEn": "can't hold up under pressure; can't endure it",
+      "register": "spoken",
+      "example": "连着加班一个星期，我真的扛不住了。",
+      "exampleEn": "After a week of overtime in a row, I really can't take it anymore.",
+      "meaningZh": "支撑不住，承受不了",
+      "usageNote": "Very colloquial; describes pressure, workload, or physical strain becoming too much.",
+      "level": 5
+    },
+    {
+      "id": "expr:huan-yi-huan",
+      "term": "缓一缓",
+      "pinyin": "huǎn yi huǎn",
+      "meaningEn": "to take a pause; to ease up for a bit",
+      "register": "spoken",
+      "example": "项目刚上线，节奏太紧了，我们缓一缓再说。",
+      "exampleEn": "The project just launched and the pace is brutal — let's ease up for a bit.",
+      "meaningZh": "先停一下、放松一下，慢慢来",
+      "usageNote": "Casual and gentle; suggests slowing down temporarily rather than quitting.",
+      "level": 5
+    },
+    {
+      "id": "expr:hai-hao-yi-si-shuo",
+      "term": "还好意思说",
+      "pinyin": "hái hǎo yì si shuō",
+      "meaningEn": "how dare you even say that; you have the nerve to say",
+      "register": "spoken",
+      "example": "你天天迟到，还好意思说别人不积极？",
+      "exampleEn": "You're late every day, and you have the nerve to call others lazy?",
+      "meaningZh": "批评别人没自知之明，还好意思开口",
+      "usageNote": "Mildly reproachful, used between people who are close; can sound a bit sharp with strangers.",
+      "level": 6
+    },
+    {
+      "id": "expr:wang-hao-chu-xiang",
+      "term": "往好处想",
+      "pinyin": "wǎng hǎo chù xiǎng",
+      "meaningEn": "to look on the bright side; to think positively",
+      "register": "spoken",
+      "example": "航班取消了正好，往好处想，你能在家里多陪爸妈一天。",
+      "exampleEn": "The flight got cancelled anyway — look on the bright side, you get one more day with your parents.",
+      "meaningZh": "从积极的方面去考虑",
+      "usageNote": "Comforting, gentle phrase used to console someone or soften a judgment.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-xiao-bao-gao",
+    "expr:wo-dao-jue-de",
+    "expr:dui-hao-ru-zuo"
+  ],
+  "mission": {
+    "question": "王奶奶明明可以直接说，却宁可写匿名纸条、瞒着血压的事，说是怕驳了刘阿姨的面子——你觉得这种瞒着是好意，还是反而把事情搞复杂了？",
+    "questionEn": "Grandma Wang could have spoken up directly, but chose an anonymous note and hid her blood-pressure problem to protect Liu Ayi's face. Is hiding it out of kindness actually wise, or does it just complicate everything?",
+    "mustUse": [
+      "expr:man-zhe",
+      "expr:mian-zi"
+    ],
+    "starter": "要我说，王奶奶瞒着这件事……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:40:59.064Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9528535980148883,
+    "challengeShare": 0.06947890818858561,
+    "coverageByLevel": {
+      "1": 0.6550868486352357,
+      "2": 0.8039702233250621,
+      "3": 0.8535980148883374,
+      "4": 0.913151364764268,
+      "5": 0.9379652605459057,
+      "6": 0.9528535980148883,
+      "7": 0.9776674937965261
+    },
+    "aboveLevel": [
+      "匿名",
+      "血压",
+      "罗",
+      "当面",
+      "瞒",
+      "荒",
+      "这会儿"
+    ],
+    "gradedAt": "2026-12-13T03:46:05.523Z"
+  }
+}

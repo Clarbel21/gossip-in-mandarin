@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-016",
+  "seriesId": "neighbors-01",
+  "episode": 16,
+  "level": 6,
+  "title": "电梯开工，挖出个铁盒子",
+  "teaser": "围挡一拉，老陈生意掉一半，刘阿姨天天监工，结果施工队一铲子挖出个生锈的铁盒子。",
+  "teaserEn": "The elevator construction begins, Chen's business tanks, Aunt Liu plays supervisor daily — until the crew digs up a rusty iron box.",
+  "previously": "王奶奶终于在加装电梯的同意书上签了字，还加了一句：电梯装好那天，我要第一个坐。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laochen",
+      "text": "嗯……你瞧这铁皮板子一围，快递车进不来，我这生意算是没了。",
+      "en": "Hmm... look, with the metal barriers up, the delivery trucks can't get in. My business is basically dead.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，我取个画材的快递，也得绕到花园门口啊？这也太远了吧。",
+      "en": "Uncle Chen, I just want to pick up a package of art supplies, and I have to go all the way around to the garden gate? That's so far.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "这就跟快递一样，路一堵，再急的单子也得等。这两个月啊，大家只能将就。",
+      "en": "It's just like parcels—once the road's blocked, even urgent orders have to wait. These two months, everyone just has to make do.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiang-jiu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "将就？您一天少一半的生意，光将就哪够啊。赵经理那边没说法吗？",
+      "en": "Make do? You're losing half your business a day—just making do isn't enough. Did Manager Zhao say anything?",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:jiang-jiu"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "打了他三回电话，让我打物业热线。热线接通是录音，你听听，我心里能不窝火吗。",
+      "en": "I called three times; they told me to call the property hotline. The hotline connects to a recorded message. Tell me—how could I not be fuming?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就说嘛，他那官腔比物业热线还标准。哎，刘阿姨怎么搬着小马扎过来了？",
+      "en": "I knew it—his bureaucratic tone is even more polished than the hotline. Huh, why is Aunt Liu walking over with her little folding stool?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，来得正好！我跟你讲道理啊，这电梯是全楼的事，我天天来监工，谁也别想糊弄事儿。",
+      "en": "Xiao Tang, perfect timing! Let me tell you something—the elevator is everyone's business. I'm supervising every day, and nobody's going to slack off on the job.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-nong-shir"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "监工？阿姨，您这保温杯加马扎，装备比施工队还齐。",
+      "en": "Supervising? Auntie, with your thermos and folding stool, your gear is better than the construction crew's.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "赵经理昨天还请我喝茶呢，明摆着是想给我做人情，让我别到处挑毛病。这像话吗？我偏不吃这套。",
+      "en": "Manager Zhao even treated me to tea yesterday—obviously he was doing me a favor so I'd stop finding faults everywhere. Is that acceptable? Well, I'm not falling for it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ming-bai-zhe",
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊。不过人家一片心意，你说一点面子不给……",
+      "en": "I didn't say anything. But it was a kind gesture—refusing it completely might be a bit harsh...",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "面子？工期拖两个月，中午一点半工人就偷偷收工，这不是糊弄事儿是什么？",
+      "en": "Kind gesture? The schedule's already two months behind, and the workers sneak off at one-thirty for lunch break—what is that if not cutting corners?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-nong-shir"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。我就不该跟着来，一会儿赵经理来了我又得躲。",
+      "en": "...Fine. I shouldn't have come along—when Manager Zhao shows up I'll have to hide again.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "要我说，物业真在驿站门口留条通道，我就在业主群里帮着开绿灯说好话，不然我这心里不平衡。",
+      "en": "My take: if the property office really leaves a passage in front of my shop, I'll give the project the green light in the owners' group chat. Otherwise it just doesn't sit right with me.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kai-lv-deng"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨是不是想让我拿手机拍照取证？想得美，我这手机内存金贵着呢。",
+      "en": "Does Auntie want me to take photos as evidence? Dream on—my phone storage is precious.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐你说什么呢！再说那发电机吵得，站一会儿就跟在蒸笼里似的，连个空调都没有，谁受得了？",
+      "en": "Xiao Tang, what are you mumbling about! And that generator—it's so noisy, standing here feels like being in a steamer with no air conditioning at all. Who could stand it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "搞了半天，你监工是假的，避暑才是真的，是吧？",
+      "en": "So after all that, supervising is the excuse—hiding from the heat is the real goal, right?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "老陈你可别掉链子，回头群里投票你可得帮我说话。孙大爷来了，看他那张脸就知道没好事。",
+      "en": "Old Chen, don't bail on me—you'll back me up when the group votes. Oh, Grandpa Sun's coming. One look at his face and I know nothing good is coming.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:diao-lian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他刚才在群里说你'退休了比上班还忙'，阿姨您待会儿悠着点。",
+      "en": "He just said in the group that you're 'busier after retiring than when you had a job.' Auntie, go easy in a bit.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我忙怎么了我？我这是为全楼操心，他倒好，业委会的账三年没公开，还好意思说我？",
+      "en": "So what if I'm busy? I worry for the whole building—meanwhile he hasn't published the committee's accounts in three years, and he dares criticize me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎哎，扫码呢扫码呢……二位，二位，先喝口水，天儿热。",
+      "en": "Whoa whoa, I'm busy scanning packages here... you two, you two, have some water first, it's hot.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧，工地那边怎么突然安静了？",
+      "en": "Wait, why did the construction site suddenly go quiet?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "有人在喊……'挖到东西了'？你看那铁皮板外头，铲子边上探着个铁盒子。",
+      "en": "Someone's shouting... 'We dug something up'? Look outside the barrier—there's an iron box sticking out next to the shovel.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "锈成那样，起码埋了二十年吧……我这相机怎么刚好举着呢。",
+      "en": "That rusty? It must've been buried at least twenty years... and here I am with my camera already raised, of all things.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "都别挤！老陈你看着箱子，小唐拍照，我去看——这电梯还没装成，先挖出个老物件，你说巧不巧？",
+      "en": "Don't push, everyone! Old Chen, watch the box, Xiao Tang, take photos, I'll go check—the elevator's not even built yet and we've dug up an old object. What are the odds?",
+      "tone": "excited",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laochen",
+      "text": "……我猜啊，这盒子一开，这楼里的事，怕是要重新翻一遍旧账了。",
+      "en": "...My guess is, once that box opens, the old stories of this building are all going to get dug up again.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jiang-jiu",
+      "term": "将就",
+      "pinyin": "jiāng jiu",
+      "meaningEn": "to make do; to put up with something less than ideal",
+      "register": "spoken",
+      "example": "沙发旧是旧了，再将就两年，等攒够钱就换新的。",
+      "exampleEn": "The sofa is old, but we'll make do for two more years until we've saved enough to replace it.",
+      "meaningZh": "对不太满意的条件勉强接受、凑合着过",
+      "usageNote": "Very common in daily talk when conditions aren't ideal but you cope anyway. Neutral, slightly resigned tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-huo",
+      "term": "窝火",
+      "pinyin": "wō huǒ",
+      "meaningEn": "to feel frustrated and angry but keep it bottled up inside",
+      "register": "spoken",
+      "example": "方案改了五遍还被否，他心里窝火，脸上还得笑着说没事。",
+      "exampleEn": "After five revisions the proposal got rejected again—he was seething inside but had to smile and say it was fine.",
+      "meaningZh": "有委屈或气愤憋在心里发泄不出来",
+      "usageNote": "Describes suppressed frustration you can't vent. Mildly emotional, everyday use.",
+      "level": 6
+    },
+    {
+      "id": "expr:ming-bai-zhe",
+      "term": "明摆着",
+      "pinyin": "míng bǎi zhe",
+      "meaningEn": "obviously; it's plain to see",
+      "register": "spoken",
+      "example": "他连你生日都记不住，明摆着没把这段感情当回事。",
+      "exampleEn": "He can't even remember your birthday—it's obvious he doesn't take this relationship seriously.",
+      "meaningZh": "非常明显，一眼就能看出来",
+      "usageNote": "Points out something obvious, often with a slight accusation or eye-roll. Casual and common.",
+      "level": 5
+    },
+    {
+      "id": "expr:hu-nong-shir",
+      "term": "糊弄事儿",
+      "pinyin": "hù nong shìr",
+      "meaningEn": "to go through the motions; to do a half-hearted, sloppy job",
+      "register": "spoken",
+      "example": "这份报告数据都没核对，一看就是在糊弄事儿。",
+      "exampleEn": "The data in this report wasn't even checked—you can tell they just threw it together.",
+      "meaningZh": "做事不认真、应付了事",
+      "usageNote": "Colloquial, slightly critical; used when someone does work carelessly just to get it done.",
+      "level": 6
+    },
+    {
+      "id": "expr:kai-lv-deng",
+      "term": "开绿灯",
+      "pinyin": "kāi lǜ dēng",
+      "meaningEn": "to give the green light; to make things easier or remove obstacles for someone",
+      "register": "spoken",
+      "example": "公司对这个新项目开了绿灯，预算下周就能批下来。",
+      "exampleEn": "The company gave the green light to this new project—the budget should be approved next week.",
+      "meaningZh": "为某事提供方便、放行，不加阻拦",
+      "usageNote": "Metaphor from traffic lights; used for officially or publicly approving/helping something proceed.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-de-mei",
+      "term": "想得美",
+      "pinyin": "xiǎng de měi",
+      "meaningEn": "dream on; in your dreams; you wish",
+      "register": "slang",
+      "example": "想让我替你值周末的班？想得美，我也订了机票。",
+      "exampleEn": "You want me to cover your weekend shift? Dream on—I've booked a flight too.",
+      "meaningZh": "别痴心妄想，事情不会如你所愿",
+      "usageNote": "Playful or slightly sharp retort telling someone their wishful thinking won't happen. Not rude among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:diao-lian-zi",
+      "term": "掉链子",
+      "pinyin": "diào liàn zi",
+      "meaningEn": "to drop the ball; to fail someone at a crucial moment",
+      "register": "slang",
+      "example": "决赛你别掉链子啊，全队就指望你最后一个进球了。",
+      "exampleEn": "Don't choke in the final—the whole team is counting on your last goal.",
+      "meaningZh": "在关键时候出问题、不顶用",
+      "usageNote": "Vivid, casual; often used when telling someone not to fail when it matters, or complaining they did.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:zuo-ren-qing",
+    "expr:gao-le-ban-tian"
+  ],
+  "mission": {
+    "question": "刘阿姨天天去工地监工，你觉得她是真心为楼里好，还是就是闲不住想管事儿？要是赵经理给你做人情让你别挑毛病，你吃这套吗？",
+    "questionEn": "Is Aunt Liu supervising the construction out of genuine care, or just because she can't stand being idle? And if the manager offered you a favor to keep quiet, would you take it?",
+    "mustUse": [
+      "expr:ming-bai-zhe",
+      "expr:xiang-de-mei"
+    ],
+    "starter": "我觉得她是……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:59:51.315Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9206049149338374,
+    "challengeShare": 0.1339622641509434,
+    "coverageByLevel": {
+      "1": 0.6049149338374291,
+      "2": 0.7334593572778828,
+      "3": 0.8015122873345936,
+      "4": 0.8431001890359168,
+      "5": 0.8809073724007561,
+      "6": 0.9206049149338374,
+      "7": 0.9640831758034026
+    },
+    "aboveLevel": [
+      "接通",
+      "腔",
+      "哎",
+      "施工",
+      "心意",
+      "业",
+      "主",
+      "不平",
+      "内存",
+      "发电机",
+      "蒸",
+      "避暑",
+      "操心",
+      "码",
+      "口水",
+      "工地",
+      "铲子",
+      "探",
+      "锈"
+    ],
+    "gradedAt": "2026-12-13T04:37:57.606Z"
+  }
+}

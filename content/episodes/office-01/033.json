@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-033",
+  "seriesId": "office-01",
+  "episode": 33,
+  "level": 6,
+  "title": "又是小美",
+  "teaser": "离职的人还能登录公司系统？小林不敢信，直接拨了小美的电话。",
+  "teaserEn": "A departed intern can still log into the company system? Xiaolin can't believe it—and calls Xiaomei directly.",
+  "previously": "阿杰说出他留下的原因：泄密的事没查完。他翻出后台记录：凌晨那次登录，用的是小美的账号。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "行行行，我先声明，我今天不聊八卦，就一个问题——那个泄密的号，到底是谁的？",
+      "en": "Okay, okay, first: no gossip today, just one question — whose account was used for the leak?",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "你先说你听到什么了。",
+      "en": "You tell me what you've heard first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你这样就很难聊了，行，那我摊牌：我听说那个泄密的号，根本不是周姐的。",
+      "en": "You're impossible to talk to. Fine, I'll lay my cards on the table: I heard the leaked account wasn't Zhoujie's at all.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "……你消息倒是灵。日志里那个号，是小美的。",
+      "en": "...Your sources are fast. The account in the logs? It was Xiaomei's.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不会吧？她不是都离职一个月了吗？怎么可能？她怎么可能还登得进去？",
+      "en": "No way? Didn't she quit a month ago? How is that possible? How could she still log in?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "我还不愿相信呢，可日志不会撒谎。",
+      "en": "I couldn't believe it either, but the logs don't lie.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-yuan-xiang-xin"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "肯定是有人盗她的号！小美我带过，那孩子踏实得很，你别一上来就刨根问底，把人往坑里推啊。",
+      "en": "Someone must've stolen her account! I mentored Xiaomei—she's solid. Don't dig to the bottom of this right away and push her into a pit.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "我就纳闷了，一个离职的人，权限居然一直没关。这事你自己品，你细品。",
+      "en": "What puzzles me is: how did a departed person's access never get shut off? Think about that. Really think.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:wo-jiu-na-men-le"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，声音小点儿。听姐一句——知人知面不知心，她那段时间天天加班到半夜，谁知道在系统里动过什么。",
+      "en": "Keep it down, you two. Listen to me: you never really know what's in someone's heart. She was working late every night back then—who knows what she did in the system.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zhi-ren-zhi-mian-bu-zhi-xin"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐你别吓我，她加班是肯干啊，这也能当成证据？",
+      "en": "Don't scare me, Zhoujie. She stayed late because she was hardworking—that counts as evidence now?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我没说是她，我说的是这事儿没那么简单。这水很深，深处有什么，你们还没看见。",
+      "en": "I didn't say it was her. I said this isn't that simple. The water runs deep—and you haven't seen what's at the bottom.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "我猜是Kevin借她的号干的，用完了让她背锅？耍我呢。",
+      "en": "My guess: Kevin used her account, and now she takes the blame? Give me a break.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shua-wo-ne"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等会儿，Kevin怎么也扯进来了？你俩私下还聊这个？",
+      "en": "Wait, how is Kevin involved now? You two talk about this in private?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小朋友，见好就收。查到这一步够了，真撕破脸，第一个倒霉的是你们俩。",
+      "en": "Kids, quit while you're ahead. This is deep enough. If it turns into an open fight, you two go down first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jian-hao-jiu-shou",
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "周姐难得说人话。行吧，我闭嘴。",
+      "en": "Zhoujie finally talks sense. Fine, I'll shut up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "可我越想越闹心。小美要真被人当枪使了，咱就这么看着？我问不清楚，今晚睡不着。",
+      "en": "But the more I think, the more it eats at me. If Xiaomei was really used, are we just going to watch? If I don't get answers, I can't sleep tonight.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你要干嘛？别吧。",
+      "en": "What are you about to do? Don't.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "打电话。当着你们的面打，我没鬼。",
+      "en": "Calling her. Right in front of you both—I've got nothing to hide.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "哎哎你——",
+      "en": "Hey hey, you—",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "通了……接了？这才响两下吧？",
+      "en": "It's ringing... it picked up? That was like two rings?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "小美？是我，小林，我……",
+      "en": "Xiaomei? It's me, Xiaolin, I...",
+      "tone": "setup",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "……你们猜她说什么？她说她等我们这个电话，等了很久了。",
+      "en": "...Guess what she said? She said she's been waiting for this call from us—for a long time.",
+      "tone": "twist",
+      "pauseAfterMs": 1000
+    },
+    {
+      "speaker": "ajie",
+      "text": "……我就说嘛，这戏才刚开始。",
+      "en": "...See? The show's only just starting.",
+      "tone": "hook",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bu-yuan-xiang-xin",
+      "term": "不愿相信",
+      "pinyin": "bù yuàn xiāng xìn",
+      "meaningEn": "to be unwilling to believe; can't bring oneself to believe",
+      "register": "spoken",
+      "example": "成绩出来那天，我一直不愿相信，反复刷新了十遍页面。",
+      "exampleEn": "When the results came out, I kept refusing to believe it and refreshed the page ten times.",
+      "meaningZh": "心里不接受某个事实，宁可当它不是真的",
+      "usageNote": "Used when facing bad or shocking news; expresses emotional denial, softer than 不敢相信.",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-jiu-na-men-le",
+      "term": "我就纳闷了",
+      "pinyin": "wǒ jiù nàmèn le",
+      "meaningEn": "I've been wondering / no wonder I found it strange",
+      "register": "spoken",
+      "example": "我就纳闷了，冰箱里的蛋糕怎么少了一半，原来是你半夜吃的。",
+      "exampleEn": "I kept wondering why half the cake in the fridge was gone—turns out you ate it at midnight.",
+      "meaningZh": "表达一直觉得奇怪、想不通",
+      "usageNote": "Colloquial opener before pointing out something odd; slightly sarcastic tone possible.",
+      "level": 5
+    },
+    {
+      "id": "expr:shua-wo-ne",
+      "term": "耍我呢",
+      "pinyin": "shuǎ wǒ ne",
+      "meaningEn": "are you messing with me?",
+      "register": "slang",
+      "example": "让我加班还不给调休？耍我呢？",
+      "exampleEn": "Make me work overtime with no time off in return? Are you messing with me?",
+      "meaningZh": "觉得被戏弄、被当傻子时的质问",
+      "usageNote": "Casual and a bit confrontational; among friends it's fine, avoid with superiors.",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while you're ahead",
+      "register": "spoken",
+      "example": "股票涨了百分之十就该卖，见好就收，别贪。",
+      "exampleEn": "When the stock is up ten percent, sell—quit while you're ahead, don't get greedy.",
+      "meaningZh": "情况还不错时及时停手，不贪心",
+      "usageNote": "Common advice about gambling, investing, or pushing your luck; neutral, often well-meaning.",
+      "level": 6
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to fall out openly; to break off relations face-to-face",
+      "register": "spoken",
+      "example": "为了分家产，兄弟俩彻底撕破脸，过年都不来往了。",
+      "exampleEn": "Over dividing the family assets, the brothers openly fell out and stopped seeing each other even at New Year.",
+      "meaningZh": "公开翻脸，不再维持表面和气",
+      "usageNote": "Describes open conflict after a period of pretending things are fine; negative connotation.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-xin",
+      "term": "闹心",
+      "pinyin": "nàoxīn",
+      "meaningEn": "to feel vexed; upset; bothered",
+      "register": "spoken",
+      "example": "地铁挤了一路，到家还有一堆没洗的碗，真闹心。",
+      "exampleEn": "Packed subway all the way home, then a pile of unwashed dishes—so vexing.",
+      "meaningZh": "心里烦、不痛快",
+      "usageNote": "Very colloquial, common in daily complaints; mild, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhi-ren-zhi-mian-bu-zhi-xin",
+      "term": "知人知面不知心",
+      "pinyin": "zhī rén zhī miàn bù zhī xīn",
+      "meaningEn": "you may know a person's face but not their heart",
+      "register": "spoken",
+      "example": "他借完钱就拉黑了我，真是知人知面不知心。",
+      "exampleEn": "He blocked me right after borrowing money—you really can't know someone's heart from their face.",
+      "meaningZh": "认识一个人表面，却不知道他心里想什么",
+      "usageNote": "A proverb used when someone turns out different from expectations; cautionary, slightly ominous.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:pao-gen-wen-di",
+    "expr:tan-pai"
+  ],
+  "mission": {
+    "question": "换你是小林，会在电话里跟小美摊牌问个明白，还是听周姐的见好就收、先保自己？",
+    "questionEn": "If you were Xiaolin, would you confront Xiaomei on the phone and demand the truth, or take Zhoujie's advice, quit while you're ahead, and protect yourself first?",
+    "mustUse": [
+      "expr:jian-hao-jiu-shou",
+      "expr:zhi-ren-zhi-mian-bu-zhi-xin"
+    ],
+    "starter": "要是我的话，我肯定……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:57:38.012Z",
+  "focus": {
+    "words": [
+      "深处"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9340974212034384,
+    "challengeShare": 0.10028653295128939,
+    "coverageByLevel": {
+      "1": 0.6819484240687679,
+      "2": 0.7936962750716332,
+      "3": 0.833810888252149,
+      "4": 0.8567335243553008,
+      "5": 0.9054441260744985,
+      "6": 0.9340974212034384,
+      "7": 0.9828080229226361
+    },
+    "aboveLevel": [
+      "八卦",
+      "泄密",
+      "灵",
+      "离职",
+      "撒谎",
+      "盗",
+      "坑",
+      "限",
+      "谁知道",
+      "扯",
+      "私下",
+      "倒霉",
+      "当着",
+      "哎"
+    ],
+    "gradedAt": "2026-12-13T03:09:19.459Z"
+  }
+}

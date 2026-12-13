@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-034",
+  "seriesId": "neighbors-01",
+  "episode": 34,
+  "level": 6,
+  "title": "全楼都知道了",
+  "teaser": "孙大爷天天往食堂送饭，全楼心照不宣，只有刘阿姨非要捅破这层窗户纸。",
+  "teaserEn": "Grandpa Sun delivers food to the canteen every day — the whole building knows and nobody says a word, except Aunt Liu, who insists on poking through the paper window.",
+  "previously": "王奶奶血压高一直瞒着，写纸条是怕伤了刘阿姨的面子。食堂开始做低盐菜，孙大爷每天多打一份，其实都送到了王奶奶门口。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，您视频先别挂，我跟您小声说两句。",
+      "en": "Uncle Chen, don't hang up the video yet, let me tell you something quietly.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "您知道吗，孙大爷这星期天天中午拎着保温桶往王奶奶家跑，风风火火的。",
+      "en": "Did you know, this week Old Sun has been rushing over to Grandma Wang's every noon with a thermos lunchbox?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "连广场舞都停了排练，一群阿姨假装压腿，眼睛全往食堂瞟。",
+      "en": "Even the square dance team stopped rehearsing—a bunch of aunties pretending to stretch, eyes all drifting toward the canteen.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……我人不在楼里，这几天的事全靠你们说。",
+      "en": "(on video) Hmm… I'm not in the building, so I only know what you tell me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）这就跟快递一样。有的件不贴单子，可你一看地址，就知道是谁寄给谁的。",
+      "en": "(on video) It's just like parcels—some boxes have no label, but one glance at the address and you know who sent it to whom.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）他和王奶奶八成是心照不宣，四十年前那笔账，谁都不提，可谁也没忘。",
+      "en": "(on video) Him and Granny Wang probably have an unspoken understanding—nobody mentions that forty-year-old score, but neither has forgotten.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-zhao-bu-xuan"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "四十年？那是上个世纪的事了吧，比我的画龄长多了。",
+      "en": "Forty years? That's last century—longer than I've been drawing.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎呀，你们都在，我找你们半天了！小唐啊，正好，你也来参谋参谋。",
+      "en": "Oh, you're all here, I've been looking for you! Xiao Tang, good, help me think this through.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我决定了，这周六业主活动，我正式给孙大爷和王奶奶介绍对象！",
+      "en": "I've decided: at Saturday's owners' event, I'm officially setting Grandpa Sun up with Granny Wang!",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jie-shao-dui-xiang"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧阿姨，人家俩人都七十了，您这算哪门子介绍对象啊。",
+      "en": "No way, Auntie—they're both seventy; what kind of matchmaking is that supposed to be?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jie-shao-dui-xiang"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "怎么不算？活动上'偶遇'一下，我提前把座位排好，水到渠成！",
+      "en": "Why not? A little 'chance encounter' at the event, seats pre-arranged—the rest takes care of itself!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，人家俩人自己的事都没挑明，您这么一安排，不是添乱吗。",
+      "en": "Auntie, they haven't even clarified things themselves—arranging it like this is just stirring up trouble.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tian-luan"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "用不着你管！我教了三十年书，什么人什么性子我一眼就看穿。",
+      "en": "That's none of your business! I taught for thirty years—one look and I can read anyone.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yong-bu-zhao-ni-guan"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你说说，孙大爷平常多不合群，偏偏天天给食堂送饭，这像话吗？",
+      "en": "Think about it—Grandpa Sun's usually such a loner, yet he delivers food to the canteen daily. Does that make sense?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "还有王奶奶，纸条明摆着是她写的，还好意思说不是她，瞒得也太不专业了。",
+      "en": "And Granny Wang—the note is obviously hers, yet she has the nerve to deny writing it. Poor cover-up, honestly.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，按您这标准，全楼没一个专业的。我就不该问。",
+      "en": "Auntie, by your standards nobody in this building is professional. I shouldn't have asked.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）刘姐，这消息透风透得可快了，我人在外地，都有老街坊打电话跟我聊这个。",
+      "en": "(on video) Sister Liu, this news is leaking fast. I'm out of town and old neighbors are still calling me about it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）全楼其实都看出来他们俩看对眼了，就差有人点破那层窗户纸。",
+      "en": "(on video) Honestly, the whole building can see they've fallen for each other—all that's missing is someone saying it out loud.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:kan-dui-yan"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "对嘛！连你一个在外地的都看出来了，我实在扛不住不出手，再拖黄花菜都凉了！",
+      "en": "Right! Even you, out of town, can see it. I can't hold back any longer — wait any longer and it'll be too late!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "您瞧您激动得直拍柜台，陈叔都扛不住您这音量了。",
+      "en": "Look at you, slapping the counter in excitement—even Uncle Chen can't stand your volume.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我往好处想啊，两位老人处得来，自然会有下文，撮合这事真得缓一缓。",
+      "en": "Let's look on the bright side: if those two get along well, things will follow naturally—matchmaking like this really should wait.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chu-de-lai",
+        "expr:cuo-he",
+        "expr:wang-hao-chu-xiang"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）嗯……你说得在理。人家二老的事儿，讲究个火候，跟蒸馒头一样，急不得。",
+      "en": "(on video) Hmm… you've got a point. Elders' affairs take their own timing—like steaming buns, you can't rush them.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（视频里）哎，信号不好……我可什么都没说啊。",
+      "en": "(on video) Oh, bad signal… I didn't say anything.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我刚路过食堂，门口贴了张新通知，我拍下来发群里了。",
+      "en": "I just walked past the canteen. There's a new notice on the door; I took a photo and posted it in the group.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "（看手机）是王姐的字：本周六，请全楼吃饺子。落款没写名字，可这字谁不认得？",
+      "en": "(looking at her phone) It's Sister Wang's writing: \"This Saturday, dumplings for the whole building.\" No name signed, but who wouldn't recognize that handwriting?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "所以这算王奶奶答应了，还是提前把阿姨您的戏台给占了？",
+      "en": "So does that mean Grandma Wang said yes, or did she just steal your show in advance, Auntie?",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xin-zhao-bu-xuan",
+      "term": "心照不宣",
+      "pinyin": "xīn zhào bù xuān",
+      "meaningEn": "to have a tacit understanding; both know without saying it",
+      "register": "written",
+      "example": "面试前我俩谁都没提工资，但明显心照不宣，都想多要一点。",
+      "exampleEn": "Before the interview neither of us mentioned salary, but we clearly had a tacit understanding: both wanted more.",
+      "meaningZh": "心里明白，嘴上不说，彼此默契",
+      "usageNote": "Common in both speech and writing; neutral, often about secrets or shared understanding between two people or groups.",
+      "level": 6
+    },
+    {
+      "id": "expr:jie-shao-dui-xiang",
+      "term": "介绍对象",
+      "pinyin": "jièshào duìxiàng",
+      "meaningEn": "to introduce a potential romantic partner to someone",
+      "register": "spoken",
+      "example": "我妈一放假就要给我介绍对象，照片都发过来三张了。",
+      "exampleEn": "The moment my mom has free time she tries to set me up—she's already sent over three photos.",
+      "meaningZh": "给单身的人牵线，介绍男／女朋友",
+      "usageNote": "Everyday phrase, often used by relatives or neighbors; friendly but can feel intrusive to the person being set up.",
+      "level": 5
+    },
+    {
+      "id": "expr:tian-luan",
+      "term": "添乱",
+      "pinyin": "tiān luàn",
+      "meaningEn": "to make things worse; to add to the mess",
+      "register": "spoken",
+      "example": "厨房里本来就忙不过来，你就别进来添乱了，出去等着吃吧。",
+      "exampleEn": "The kitchen's already overwhelmed—don't come in and make things worse; just wait outside and eat.",
+      "meaningZh": "本来已经够乱了，还要插一脚让事情更麻烦",
+      "usageNote": "Direct and slightly accusatory; said to someone whose 'help' is actually unhelpful. Not polite in formal settings.",
+      "level": 5
+    },
+    {
+      "id": "expr:yong-bu-zhao-ni-guan",
+      "term": "用不着你管",
+      "pinyin": "yòng bu zháo nǐ guǎn",
+      "meaningEn": "it's none of your business; you don't need to interfere",
+      "register": "spoken",
+      "example": "我辞职换城市是我自己的事，用不着你管。",
+      "exampleEn": "Quitting my job and moving cities is my own business—it's none of yours.",
+      "meaningZh": "不需要你插手，你少管",
+      "usageNote": "Blunt and a bit harsh; used to shut someone down. Between close people it can sound half-joking depending on tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:kan-dui-yan",
+      "term": "看对眼",
+      "pinyin": "kàn duì yǎn",
+      "meaningEn": "to hit it off romantically; two people take a liking to each other",
+      "register": "spoken",
+      "example": "他们俩在同事聚餐上看对眼了，第二天就开始一块吃午饭。",
+      "exampleEn": "They hit it off at the office dinner, and the very next day started having lunch together.",
+      "meaningZh": "两个人互相看上了，来电了",
+      "usageNote": "Very colloquial and warm; often used by third parties commenting on a budding couple.",
+      "level": 5
+    },
+    {
+      "id": "expr:chu-de-lai",
+      "term": "处得来",
+      "pinyin": "chǔ de lái",
+      "meaningEn": "to get along well with someone",
+      "register": "spoken",
+      "example": "合租最重要的是处得来，房子差点都没关系。",
+      "exampleEn": "The key to sharing an apartment is getting along—the place itself can be a bit shabby.",
+      "meaningZh": "相处得舒服、合得来",
+      "usageNote": "Everyday phrase about relationships, couples, roommates, coworkers; neutral and common.",
+      "level": 5
+    },
+    {
+      "id": "expr:cuo-he",
+      "term": "撮合",
+      "pinyin": "cuōhé",
+      "meaningEn": "to matchmake; to bring two parties together",
+      "register": "neutral",
+      "example": "这次合作是我撮合的，两边公司谈了三个月终于签了。",
+      "exampleEn": "I brokered this deal—the two companies negotiated for three months before finally signing.",
+      "meaningZh": "从中牵线，促成两人（多为恋爱或合作）的关系",
+      "usageNote": "Slightly more formal than 介绍对象; can also be used for business deals. Neutral tone, no offense.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tou-feng",
+    "expr:wang-hao-chu-xiang",
+    "expr:kang-bu-zhu"
+  ],
+  "mission": {
+    "question": "刘阿姨非要给孙大爷和王奶奶撮合，王奶奶却贴通知请全楼吃饺子——你觉得这是她的回应还是回绝？要是你，会帮忙撮合还是别添乱？",
+    "questionEn": "Aunt Liu insists on matchmaking, but Granny Wang invites the whole building to dumplings — is that an answer or a brush-off? Would you help set them up or stay out of it?",
+    "mustUse": [
+      "expr:cuo-he",
+      "expr:tian-luan"
+    ],
+    "starter": "我觉得王奶奶这是……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:42:00.760Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9254658385093167,
+    "challengeShare": 0.11570247933884298,
+    "coverageByLevel": {
+      "1": 0.6128364389233955,
+      "2": 0.7515527950310559,
+      "3": 0.8240165631469979,
+      "4": 0.8881987577639752,
+      "5": 0.9089026915113871,
+      "6": 0.9254658385093167,
+      "7": 0.968944099378882
+    },
+    "aboveLevel": [
+      "拎",
+      "桶",
+      "排练",
+      "假装",
+      "哎呀",
+      "参谋",
+      "业",
+      "主",
+      "不算",
+      "一眼",
+      "偏偏",
+      "瞒",
+      "出手",
+      "柜台",
+      "文",
+      "缓",
+      "火候",
+      "蒸",
+      "哎"
+    ],
+    "gradedAt": "2026-12-13T03:46:39.125Z"
+  }
+}

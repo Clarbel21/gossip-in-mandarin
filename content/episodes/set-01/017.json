@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-017",
+  "seriesId": "set-01",
+  "episode": 17,
+  "level": 6,
+  "title": "欠的人情",
+  "teaser": "钱总一句“老赵不欠我”，反倒让小七翻出十年前那口黑锅。",
+  "teaserEn": "Boss Qian insists Lao Zhao owes him nothing—instead, Xiaoqi uncovers the blame Lao Zhao took for him ten years ago.",
+  "previously": "老赵的旧笔记本第一页写着钱总的本名，记着当年借给他的钱；最后一页却写着：欠他一个人情，还没还。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，重大消息——我约到钱总了，明天喝茶，当面套话！",
+      "en": "Xiaoqi, big news—I got a tea meeting with Boss Qian. I'll draw info out of him face to face!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "约到了？你哪来的本事？人家制片人凭啥见你一个化妆师。",
+      "en": "You got a meeting? How? Why would a producer see a makeup artist like you?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，我卖人情给他了，上回给他外甥化了个特别上镜的妆。你等着，我套不出真话不回来。",
+      "en": "I'll tell you—I did him a favor once—did his nephew's camera-ready makeup. Just wait, I won't come back empty-handed.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，你还真观察得细。行，明天的茶我先喝，喝了再跟你们汇报。",
+      "en": "Wow, you've got sharp eyes. Fine, I'll have the tea first, then report back.",
+      "tone": "setup",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "回来了回来了——你猜怎么着，钱总全程打官腔，一句实的没有。",
+      "en": "I'm back—guess what? Qian talked official talk the whole time, not one straight answer.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "然后呢？关于老赵他一个字都没提？",
+      "en": "And then? Not one word about Lao Zhao?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "提了，就一句——'老赵不欠我，倒是我欠他。'然后借口赶飞机，走了。",
+      "en": "He did—one line: 'Lao Zhao doesn't owe me; it's me who owes him.' Then he bolted, citing a flight.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "说得轻巧，欠什么？为什么欠？半句都不肯多说，这是守口如瓶啊。",
+      "en": "Easy for him to say. Owes what? Why? Won't give half a sentence more—that's a locked vault.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shou-kou-ru-ping",
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "所以嘛，此地无银三百两。真没事的人，不会说得这么含糊。",
+      "en": "Exactly—protesting too much. Someone with nothing to hide wouldn't be so vague.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "算了，我不猜了，我本子上记着呢——今晚接着刨根问底，直接翻那个笔记本。",
+      "en": "Forget guessing—it's all in my notebook. Tonight I keep digging and go straight to that notebook.",
+      "tone": "setup",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "大飞你过来！中间夹了一页发黄的剪报——十年前，某影视公司仓库起火，说是安全事故，当时闹得挺大。",
+      "en": "Dafei, come here! There's a yellowed news clipping tucked inside—a warehouse fire at a film company ten years ago; they called it a safety accident, and it was a big deal at the time.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "火灾？责任人一栏写的谁？该不会是……",
+      "en": "A fire? Whose name is in the 'responsible party' column? Don't tell me it's...",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不是钱总的本名，是老赵。我一开始还犯嘀咕，是不是重名，你看这日期——正好十年前。",
+      "en": "Not Qian's real name—Lao Zhao's. I doubted it at first, thought maybe just the same name, but look at the date here—exactly ten years ago.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天。老赵替他背黑锅，这得憋屈成什么样啊。",
+      "en": "Oh my god. Lao Zhao took the fall for him—how stifled must he have felt all these years.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo",
+        "expr:bie-qu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我捋一下：第一，当年钱总把锅甩给了灯光组；第二，老赵一声不吭认了；第三，钱总这些年一直请老赵进组，怕是心里有愧。",
+      "en": "Let me sort it out: one, back then Mr Qian pushed the blame onto the lighting crew; two, Lao Zhao took it without a word; three, Mr Qian has kept hiring Lao Zhao all these years, probably out of guilt.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我这就去剧组群爆料！这么大的瓜，藏着多难受——",
+      "en": "I'm posting this in the crew group right now! Such juicy gossip—keeping it in is torture—",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你给我坐下！你这张大嘴巴，明天全剧组都知道了。",
+      "en": "Sit down! With that big mouth of yours, the whole crew will know by tomorrow.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-zui-ba"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我就随便一说……好吧，你说得对，这种事不能瞎传。",
+      "en": "I was just saying... fine, you're right, this can't be spread around carelessly.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）听说你们在翻我那本子？少说话，多干活——陈年旧账翻出来，对谁都没好处。",
+      "en": "(on the phone) I hear you're going through my notebook? Talk less, work more — digging up old accounts does nobody any good.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "赵老师，那口黑锅，您到底知不知道——",
+      "en": "Teacher Zhao, that blame you took—do you actually know—",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laozhao",
+      "text": "我什么都不知道。记住了，知恩图报，不是这么个报法。",
+      "en": "I know nothing. Remember this—repaying kindness isn't done this way.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:zhi-en-tu-bao"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "这话听着像劝，怎么又像在点我们什么？",
+      "en": "That sounded like advice, but also like he was hinting at something?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "别想了……诶，我手机响了——屏幕上是'钱总'？！",
+      "en": "Stop overthinking... hey, my phone's ringing—it says 'Boss Qian'?!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "喂？……好，知道了。（挂断）他说，第三部，让我来当导演。",
+      "en": "Hello? ...Okay, got it. (hangs up) He said—for part three, I'm the director.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "不会吧？！你一个场记，直接当导演？他葫芦里到底卖的什么药？",
+      "en": "No way?! A script supervisor going straight to director? What's he really playing at?",
+      "tone": "hook",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tao-hua",
+      "term": "套话",
+      "pinyin": "tào huà",
+      "meaningEn": "to draw information out of someone slyly; to fish for information",
+      "register": "spoken",
+      "example": "他请我吃饭，其实就是想套话，问我年终奖发了多少。",
+      "exampleEn": "He treated me to dinner, but really he just wanted to fish for how big my year-end bonus was.",
+      "meaningZh": "用巧妙的方法从别人嘴里骗出或引出信息",
+      "usageNote": "Common in daily gossip and workplace talk. Neutral, slightly cunning tone—not rude, but implies the info isn't given willingly.",
+      "level": 6
+    },
+    {
+      "id": "expr:shou-kou-ru-ping",
+      "term": "守口如瓶",
+      "pinyin": "shǒu kǒu rú píng",
+      "meaningEn": "to keep one's mouth shut like a sealed bottle; tight-lipped",
+      "register": "neutral",
+      "example": "婚礼的惊喜策划了三个月，伴郎守口如瓶，新娘完全没察觉。",
+      "exampleEn": "The wedding surprise was planned for three months; the best man stayed tight-lipped and the bride never suspected a thing.",
+      "meaningZh": "说话谨慎，什么秘密都不往外说",
+      "usageNote": "A set phrase praising or describing someone's discretion. Slightly formal but usable in casual talk; never rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-de-qing-qiao",
+      "term": "说得轻巧",
+      "pinyin": "shuō de qīngqiǎo",
+      "meaningEn": "easy for you to say; you talk as if it's simple",
+      "register": "spoken",
+      "example": "让我一个月戒掉奶茶？说得轻巧，你先试试。",
+      "exampleEn": "Quit milk tea for a month? Easy for you to say—try it yourself first.",
+      "meaningZh": "反驳别人把事情说得太容易，自己没经历过",
+      "usageNote": "A retort used when someone downsizes a hard thing. Slightly sharp but normal among friends; not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-di-gu",
+      "term": "犯嘀咕",
+      "pinyin": "fàn dígū",
+      "meaningEn": "to have doubts; to wonder inwardly; to feel uneasy about something",
+      "register": "spoken",
+      "example": "他说病了来不了，我心里直犯嘀咕：刚才不还刷到他在打球吗？",
+      "exampleEn": "He said he was sick and couldn't come, but I kept wondering—didn't I just see a video of him playing ball?",
+      "meaningZh": "心里偷偷怀疑、拿不准，自己琢磨",
+      "usageNote": "Very colloquial, describes quiet inner doubt. Warm and everyday; never rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-hei-guo",
+      "term": "背黑锅",
+      "pinyin": "bēi hēiguō",
+      "meaningEn": "to take the blame for someone else's wrongdoing; to be a scapegoat",
+      "register": "spoken",
+      "example": "方案是组长改坏的，结果让实习生背了黑锅。",
+      "exampleEn": "It was the team lead who ruined the proposal, but the intern ended up taking the fall.",
+      "meaningZh": "替别人承担本不属于自己责任的过错",
+      "usageNote": "Extremely common idiom. Sympathetic toward the person who suffers; slightly informal, fine in any casual context.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-zui-ba",
+      "term": "大嘴巴",
+      "pinyin": "dà zuǐbā",
+      "meaningEn": "a blabbermouth; someone who can't keep secrets",
+      "register": "spoken",
+      "example": "这事千万别告诉小林，他是个大嘴巴，半天就传遍全公司。",
+      "exampleEn": "Don't tell Xiaolin about this—he's a blabbermouth; it'll spread through the whole company in half a day.",
+      "meaningZh": "管不住嘴、爱把消息乱说的人",
+      "usageNote": "Playful but mildly critical; okay between friends. Calling someone 大嘴巴 directly is teasing, not an insult.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhi-en-tu-bao",
+      "term": "知恩图报",
+      "pinyin": "zhī ēn tú bào",
+      "meaningEn": "to remember a kindness and repay it",
+      "register": "neutral",
+      "example": "当年师父免费教他手艺，他现在知恩图报，把店送给了师父的儿子。",
+      "exampleEn": "His master taught him the craft for free back then; now, to repay that kindness, he handed the shop to the master's son.",
+      "meaningZh": "知道别人对自己有恩，就想着回报",
+      "usageNote": "A four-character idiom with positive moral tone. Usable in speech and writing; often in advice or praise.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:pao-gen-wen-di",
+    "expr:mai-ren-qing",
+    "expr:bie-qu"
+  ],
+  "mission": {
+    "question": "老赵替钱总背了十年黑锅，现在钱总反过来把小七推上当导演——你觉得小七该接吗？接了是帮老赵还人情，还是被人当棋子使？",
+    "questionEn": "Lao Zhao took the blame for Boss Qian ten years ago, and now Qian is pushing Xiaoqi to direct part three—should she take it? Is it repaying a favor, or just being used as a pawn?",
+    "mustUse": [
+      "expr:bei-hei-guo",
+      "expr:zhi-en-tu-bao"
+    ],
+    "starter": "我觉得这导演……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:28:51.461Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9295454545454546,
+    "challengeShare": 0.12018140589569161,
+    "coverageByLevel": {
+      "1": 0.6227272727272727,
+      "2": 0.7659090909090909,
+      "3": 0.8363636363636363,
+      "4": 0.8704545454545455,
+      "5": 0.9113636363636364,
+      "6": 0.9295454545454546,
+      "7": 0.9659090909090909
+    },
+    "aboveLevel": [
+      "当面",
+      "制",
+      "化妆",
+      "全程",
+      "腔",
+      "借口",
+      "不肯",
+      "含糊",
+      "栏",
+      "甩",
+      "一声不吭",
+      "剧组",
+      "瞎",
+      "不知"
+    ],
+    "gradedAt": "2026-12-13T02:42:03.910Z"
+  }
+}

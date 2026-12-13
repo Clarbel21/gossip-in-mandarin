@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-030",
+  "seriesId": "family-01",
+  "episode": 30,
+  "level": 6,
+  "title": "佳佳的心事",
+  "teaser": "三姨头一回没催婚，只问她累不累——结果把佳佳问哭了。",
+  "teaserEn": "For the first time, Third Aunt doesn't push marriage—she just asks if Jiajia is tired. And that's what breaks her.",
+  "previously": "二舅说要把拆迁款里自己那份捐给老家小学，全家都不信。佳佳刚答应去打听，校长就打来电话：二舅三十年前欠学校一笔学费。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐？你居然主动给我打视频？太阳这是打西边出来了？",
+      "en": "Sis? You're actually video-calling me first? Did the sun rise in the west?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "怎么，不行吗？我就随口一问，你上班第一周怎么样？",
+      "en": "What, I can't? Just asking — how was your first week at work?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "haohao",
+      "text": "害，别提了。不过你这么客气，肯定有事。说吧，我听着。",
+      "en": "Ugh, don't ask. But you being this polite means something's up. Go ahead, I'm listening.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "公司让我接一个新App的项目，方案改到第八版了，甲方还在那儿变来变去。",
+      "en": "The company put me on a new app project. The proposal's on its eighth version and the client keeps changing their mind.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "第八版？他们到底想要什么样的？",
+      "en": "Eighth version? What do they actually want?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "他们自己也说不清，每次开会都把上一次的推翻。",
+      "en": "They can't say either. Every meeting overturns the last one.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "甲方不都这样吗？那问题在哪儿？",
+      "en": "Aren't all clients like that? So what's the problem?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "问题是我干了六年，头一回觉得自己撞上瓶颈了，这回是真栽跟头了。",
+      "en": "The problem is after six years in the job, for the first time I've hit a wall—I've really stumbled this time.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zai-gen-tou",
+        "expr:ping-jing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "服了，甲方那帮人是懂折磨人的。我妈还在隔壁，我小声点——其实她这两天老惦记你。",
+      "en": "Unbelievable, clients really know how to torture people. My mom's next door, let me lower my voice—actually she's been thinking about you these past two days.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "惦记我？她又想说我不结婚的事？",
+      "en": "Thinking about me? She wants to bring up me not being married again?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "不是，这回真不是催婚。她从你高中同学那儿听说你天天加班，夜里十一点还在改图。",
+      "en": "No, this time it's really not about marriage. She heard from your high-school classmate that you've been working late—still fixing designs at eleven at night.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:cui-hun"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我挺好的，好得不能再好了，用不着你们管。",
+      "en": "I'm fine—better than fine. You don't need to worry about me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐，你这话说得，我听着都替你累。你是不是已经扛不住了？",
+      "en": "Sis, hearing you say that makes me tired for you. Have you already hit your limit?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，跟谁打电话呢？——佳佳呀？佳佳你听姨说。",
+      "en": "Wang Hao, who are you calling?—Jiajia? Jiajia, listen to your auntie.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，你怎么突然……",
+      "en": "Third Aunt, why did you suddenly—",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "sanyi",
+      "text": "姨不是来催婚的。你有什么心事，跟姨说说，累了就缓一缓，钱姨不缺你挣。",
+      "en": "I'm not here to push marriage. Whatever's on your mind, tell your auntie. If you're tired, take a break—I don't need your money.",
+      "tone": "confiding",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:cui-hun",
+        "expr:xin-shi",
+        "expr:huan-yi-huan"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "……姨，项目黄了，房东又要涨租，我最近真的特别闹心。",
+      "en": "...Auntie, the project fell through, my landlord's raising rent again. I've been so stressed lately.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "项目黄了？！刚才不还好得不能再好吗？我就纳闷了，你朋友圈三天没更新了。",
+      "en": "The project fell through?! Weren't you just 'better than fine'? I was wondering why you hadn't posted anything in three days.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-jiu-na-men-le"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "行了浩浩，你少多管闲事……那同学还追我呢，可我连见面的力气都没有。",
+      "en": "Enough, Haohao, stop sticking your nose in... That classmate is still pursuing me, but I don't even have the energy to meet him.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "害，那不挺好的嘛……不是，我意思是，姐你先顾好自己。",
+      "en": "Well, that's kind of a good thing... I mean—you should take care of yourself first.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，别听你表弟瞎说。往好处想，天塌不下来。姨当年下岗不也缓过来了？",
+      "en": "Jiajia, don't listen to your cousin's nonsense. Look on the bright side—the sky isn't falling. I got through being laid off back then too, didn't I?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我知道……我就是觉得一个人在外面，硬撑太久了。",
+      "en": "I know... I just feel like I've been holding on alone out here for too long.",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐……",
+      "en": "Sis...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "其实……我想回常州了。",
+      "en": "Actually... I'm thinking of moving back to Changzhou.",
+      "tone": "twist",
+      "pauseAfterMs": 1000
+    },
+    {
+      "speaker": "haohao",
+      "text": "啊？",
+      "en": "Huh?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "回……回常州？那你在杭州这几年，不都白干了？",
+      "en": "Back... back to Changzhou? Then all those years in Hangzhou were for nothing?",
+      "tone": "surprised",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你们先别急着劝我，容我再想想。明天，我把我的决定告诉你们。",
+      "en": "Don't rush to talk me out of it—let me think it over. Tomorrow I'll tell you my decision.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "haohao",
+      "text": "好家伙，悬念还给咱留上了。妈，今晚你还睡得着吗？",
+      "en": "Wow, she's leaving us on a cliffhanger. Mom, are you going to sleep at all tonight?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zai-gen-tou",
+      "term": "栽跟头",
+      "pinyin": "zāi gēntou",
+      "meaningEn": "to take a fall; to suffer a setback",
+      "register": "spoken",
+      "example": "他第一次开店就栽了跟头，赔了不少钱。",
+      "exampleEn": "He took a fall on his first shop and lost quite a bit of money.",
+      "meaningZh": "遭受挫折或失败",
+      "usageNote": "Very common in spoken Chinese when someone fails after being confident. Casual, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:nao-xin",
+      "term": "闹心",
+      "pinyin": "nàoxīn",
+      "meaningEn": "to feel upset or vexed",
+      "register": "spoken",
+      "example": "最近事儿一件接一件，真闹心。",
+      "exampleEn": "Things keep piling up one after another lately—it's really getting to me.",
+      "meaningZh": "心里烦乱、不舒服",
+      "usageNote": "Common northern colloquial word for feeling bothered or upset. Friendly, everyday tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:ping-jing",
+      "term": "瓶颈",
+      "pinyin": "píngjǐng",
+      "meaningEn": "bottleneck; a point where progress stalls",
+      "register": "neutral",
+      "example": "他学琴学到中级就遇到瓶颈，怎么练都没进步。",
+      "exampleEn": "His piano learning hit a bottleneck at the intermediate stage—no progress no matter how he practiced.",
+      "meaningZh": "比喻事情进行中遇到的阻碍、停滞期",
+      "usageNote": "Used for work, study, skills hitting a plateau. Neutral, common in professional talk.",
+      "level": 5
+    },
+    {
+      "id": "expr:cui-hun",
+      "term": "催婚",
+      "pinyin": "cuīhūn",
+      "meaningEn": "to pressure someone to get married",
+      "register": "spoken",
+      "example": "一过年回家，我妈就开始催婚，烦死了。",
+      "exampleEn": "Every time I go home for New Year, my mom starts pressuring me to get married. So annoying.",
+      "meaningZh": "催促别人结婚（多指长辈对晚辈）",
+      "usageNote": "Extremely common among young Chinese talking about family pressure. Neutral, slightly self-deprecating tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-shi",
+      "term": "心事",
+      "pinyin": "xīnshì",
+      "meaningEn": "something weighing on one's mind; a worry",
+      "register": "neutral",
+      "example": "她这几天不太说话，好像有什么心事。",
+      "exampleEn": "She's been quiet these days—seems like something's weighing on her.",
+      "meaningZh": "心里放不下的事",
+      "usageNote": "Warm, caring word—often used when gently asking someone what's bothering them.",
+      "level": 5
+    },
+    {
+      "id": "expr:kang-bu-zhu",
+      "term": "扛不住",
+      "pinyin": "káng bu zhù",
+      "meaningEn": "can't hold up under pressure anymore",
+      "register": "spoken",
+      "example": "连加一个月的班，谁也扛不住啊。",
+      "exampleEn": "Working overtime for a month straight—nobody could hold up under that.",
+      "meaningZh": "承受不住压力或打击",
+      "usageNote": "Very colloquial; implies being at one's limit. Casual, sympathetic tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:huan-yi-huan",
+      "term": "缓一缓",
+      "pinyin": "huǎn yi huǎn",
+      "meaningEn": "to take a break; to slow down for a bit",
+      "register": "spoken",
+      "example": "别急着做决定，先缓一缓再说。",
+      "exampleEn": "Don't rush the decision—take a breather first.",
+      "meaningZh": "暂时停下来休息或放慢节奏",
+      "usageNote": "Gentle advice when someone is overwhelmed. Repeated verb makes it softer and more casual.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:duo-guan-xian-shi",
+    "expr:wo-jiu-na-men-le"
+  ],
+  "mission": {
+    "question": "你站哪边？佳佳该咬牙留在杭州熬过去，还是听三姨的回常州缓一缓？",
+    "questionEn": "Whose side are you on? Should Jiajia grit her teeth and stay in Hangzhou, or take Third Aunt's advice and go home to Changzhou for a breather?",
+    "mustUse": [
+      "expr:zai-gen-tou",
+      "expr:huan-yi-huan"
+    ],
+    "starter": "我觉得佳佳应该……因为她已经在杭州栽了跟头，要是回常州缓一缓的话……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:14:55.717Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9502369668246445,
+    "challengeShare": 0.08037825059101655,
+    "coverageByLevel": {
+      "1": 0.6753554502369669,
+      "2": 0.7938388625592417,
+      "3": 0.8459715639810427,
+      "4": 0.8791469194312796,
+      "5": 0.9289099526066351,
+      "6": 0.9502369668246445,
+      "7": 0.990521327014218
+    },
+    "aboveLevel": [
+      "别提了",
+      "推翻",
+      "折磨",
+      "惦记",
+      "姨",
+      "瞎",
+      "塌",
+      "下岗",
+      "缓",
+      "好家伙",
+      "悬念"
+    ],
+    "gradedAt": "2026-12-13T03:42:48.504Z"
+  }
+}

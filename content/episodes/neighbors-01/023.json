@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-023",
+  "seriesId": "neighbors-01",
+  "episode": 23,
+  "level": 6,
+  "title": "小唐开驿站第一周",
+  "teaser": "小唐接手驿站才一周，包裹堆成山，刘阿姨天天来帮倒忙。",
+  "teaserEn": "Xiao Tang's first week running the package station: chaos, mountains of parcels, and Aunt Liu's 'help'.",
+  "previously": "老陈说出实情：儿子在深圳添了孙女，他要过去帮忙带。小唐一冲动，说驿站她来接手。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，事到如今我才明白，那天我就多说了那一句话，怎么就走到这一步了。",
+      "en": "Uncle Chen, now that things have come to this, I get it—one careless sentence that day, and look where I ended up.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……你来的时候可没想过会这样吧？行，慢慢来。",
+      "en": "Hmm... you didn't expect all this when you showed up, huh? Take it slow.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我扫了一上午码，手忙脚乱的，感觉这批包裹就是专门来收拾我的。",
+      "en": "I've been scanning all morning, totally frazzled—this wave of packages showed up just to get back at me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shou-mang-jiao-luan"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这就跟画画一样，你也不可能一天就学会吧？熟能生巧，谁都栽过跟头。",
+      "en": "Hmm... it's just like drawing—you didn't learn it in one day either, did you? Practice makes perfect—everyone trips at first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shu-neng-sheng-qiao"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "道理我懂，可是这扫描枪它不听我的，我一按它就跟着快递员的心情走。",
+      "en": "I get the logic, but this scanner doesn't listen to me—it just goes wherever the courier's mood takes it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊！我把姐妹们都带来了，今天咱们把这些货架换个摆法，重新分分类！",
+      "en": "Xiao Tang! I brought the dance ladies over. Today we're rearranging the shelves and re-sorting everything!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧阿姨，这个……不用了吧？",
+      "en": "Uh, Auntie, really, you don't have to—",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，你一个人手忙脚乱能行吗？我们广场舞队可是有组织有纪律的！",
+      "en": "Let me be reasonable here—one frazzled person can't manage all this. My dance team is organized and disciplined!",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shou-mang-jiao-luan"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧。（小声）完了，五种快递全混在一格了，这分类法我没看懂。",
+      "en": "...Fine. (quietly) Great—five couriers' packages all mixed into one cubby. I can't follow this sorting system.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "王姐你把这箱搬到东边！小伙子们寄的东西都跟着快递单号走就行了，别那么讲究！",
+      "en": "Wang jie, move that box to the east side! Young folks' packages just follow the tracking number—no need to be so fussy!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。等一下，301的取件码怎么对应到502去了？",
+      "en": "I shouldn't have asked. Wait—why is 301's pickup code matched to 502?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎呀，小差错而已，看着办嘛……行行行，我这不就是热心帮倒忙嘛！你态度好一点！",
+      "en": "Oh, just a tiny slip—figure it out yourself... Fine, fine, I admit my enthusiasm backfired! Watch your attitude!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bang-dao-mang",
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这就跟快递一样，热心人都想补台，别着急。小唐，先给人家倒杯水。",
+      "en": "Hmm... just like packages—enthusiastic folks all want to patch things up. Don't rush, Xiao Tang. Pour her some water first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "你倒好，光会打比方。我看她扫得比我慢多了，这像话吗？",
+      "en": "Look at you, all you do is make comparisons. She scans slower than I do—is that acceptable?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-dao-hao"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，我腰都疼了……（小声）您这哪是帮忙，是给我添乱。",
+      "en": "Auntie, my back hurts... (quietly) This isn't helping, it's making more mess.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "都是自己人，别闹心。我这老家伙守了十年驿站，不也是这么吵过来的？",
+      "en": "We're all friends here, don't let it get to you. I ran this station ten years—we argued like this the whole way.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "谁闹心了？我看谁闹心了？我说两句都不行，这驿站又不是你家的！",
+      "en": "Who's upset? Who's upset?! Can't I even say two words? This station isn't yours!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "（假装扫码）扫我的码扫我的码……我可什么都没说啊。",
+      "en": "(pretends to scan) Scanning, scanning... I didn't say anything.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "不过呢，你扫这个码的时候顺便想想——王奶奶这几天老来打听那个铁盒子的事。",
+      "en": "Though... while you're scanning, think about this—Granny Wang's been coming around asking about that tin box.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。真的假的？她想知道什么？",
+      "en": "I shouldn't have asked. Really? What does she want to know?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "她比你想象的消息灵通。嗯……有些事，跟到门口就够了，别真跟进去。",
+      "en": "She's better informed than you think. Hmm... some things, following to the door is enough—don't actually follow inside.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "铁盒子算什么，我先把这箱402周先生的大包裹搬出去，占地方！",
+      "en": "Forget the tin box—first let me haul out Mr. Zhou's huge package from 402. It's taking up space!",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨轻点！那箱子——",
+      "en": "Auntie, careful! That box—",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎哟！这下好了，摔破了……怎么掉出来一封律师函？",
+      "en": "Ouch! Great, now it's torn open... why did a lawyer's letter fall out?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "律师函？周先生半夜搞出那么多动静，原来是……在跟人打官司？",
+      "en": "A lawyer's letter? All that noise from Mr. Zhou at night was... him fighting a lawsuit?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（压低声音）我扫了一眼抬头……这官司，告的就是咱们这栋楼里的人。",
+      "en": "(lowers voice) I glanced at the header... this lawsuit is against someone in our own building.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "不是吧……那到底是谁？陈叔你别又开始打哈哈！",
+      "en": "No way... who is it then? Uncle Chen, don't start dodging with jokes again!",
+      "tone": "curious",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-ha-ha"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……下回扫码的时候，你自己看。我先回去搬货了。",
+      "en": "Hmm... next time you're scanning, look for yourself. I'm heading back to move boxes.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shou-mang-jiao-luan",
+      "term": "手忙脚乱",
+      "pinyin": "shǒu máng jiǎo luàn",
+      "meaningEn": "flustered; in a frantic rush",
+      "register": "spoken",
+      "example": "第一次做饭招待客人，他在厨房手忙脚乱，盐都放成糖了。",
+      "exampleEn": "Cooking for guests for the first time, he was all over the kitchen and even swapped salt for sugar.",
+      "meaningZh": "形容做事慌乱，没有条理",
+      "usageNote": "Very common in daily speech; mild, self-deprecating or describing others losing composure under pressure.",
+      "level": 5
+    },
+    {
+      "id": "expr:bang-dao-mang",
+      "term": "帮倒忙",
+      "pinyin": "bāng dào máng",
+      "meaningEn": "to try to help but actually make things worse",
+      "register": "spoken",
+      "example": "我正整理文件，他非要帮我擦桌子，结果水洒了一电脑，真是帮倒忙。",
+      "exampleEn": "I was organizing files when he insisted on wiping my desk—and spilled water all over my computer. Talk about a helping hand backfiring.",
+      "meaningZh": "本想帮忙，结果反而添乱",
+      "usageNote": "Slightly critical but common and not rude; often said with a sigh about well-meaning people.",
+      "level": 5
+    },
+    {
+      "id": "expr:shu-neng-sheng-qiao",
+      "term": "熟能生巧",
+      "pinyin": "shú néng shēng qiǎo",
+      "meaningEn": "practice makes perfect; skill comes from familiarity",
+      "register": "neutral",
+      "example": "别怕切菜慢，天天做，熟能生巧，半年就快了。",
+      "exampleEn": "Don't worry about your slow chopping—do it daily and practice makes perfect; in six months you'll be quick.",
+      "meaningZh": "做得多了自然就熟练、灵巧了",
+      "usageNote": "Common idiomatic saying used to encourage beginners; warm, positive tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-tai",
+      "term": "补台",
+      "pinyin": "bǔ tái",
+      "meaningEn": "to smooth things over for someone; to cover for a colleague",
+      "register": "spoken",
+      "example": "开会时老板批评他，同事赶紧帮他补台，说数据其实没问题。",
+      "exampleEn": "When the boss criticized him in the meeting, a colleague quickly stepped in to smooth things over, saying the data was actually fine.",
+      "meaningZh": "替别人圆场、支持，让局面不垮",
+      "usageNote": "Workplace and everyday speech; positive, implies loyalty and teamwork. Opposite of 拆台.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-xin",
+      "term": "闹心",
+      "pinyin": "nào xīn",
+      "meaningEn": "upset; bothered; annoyed inside",
+      "register": "spoken",
+      "example": "房东突然要涨房租，我这一礼拜都闹心。",
+      "exampleEn": "My landlord suddenly raised the rent—I've been feeling rotten all week.",
+      "meaningZh": "心里烦乱、不舒服",
+      "usageNote": "Colloquial northern-flavored but widely understood; mild complaint tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-dao-hao",
+      "term": "你倒好",
+      "pinyin": "nǐ dào hǎo",
+      "meaningEn": "nice going, you / look at you, you're one to talk",
+      "register": "spoken",
+      "example": "你倒好，迟到了不说，还怪我订的餐厅太远。",
+      "exampleEn": "Nice going—you show up late and then blame me for booking a restaurant too far away.",
+      "meaningZh": "反讽用语，指责对方没做好却来挑剔别人",
+      "usageNote": "Sarcastic retort, mildly confrontational; between friends it can be teasing rather than angry.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-ha-ha",
+    "expr:kan-zhe-ban",
+    "expr:shi-dao-ru-jin"
+  ],
+  "mission": {
+    "question": "你觉得小唐该继续把驿站干下去，还是赶紧把老陈请回来？刘阿姨这种热心人到底是帮忙还是帮倒忙？",
+    "questionEn": "Should Xiao Tang keep running the station, or beg Lao Chen to come back? And is Aunt Liu's 'help' actually helping or making things worse?",
+    "mustUse": [
+      "expr:bang-dao-mang",
+      "expr:shu-neng-sheng-qiao"
+    ],
+    "starter": "我觉得小唐……",
+    "partnerRole": "laochen"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:07:23.605Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9365079365079365,
+    "challengeShare": 0.08531746031746032,
+    "coverageByLevel": {
+      "1": 0.6190476190476191,
+      "2": 0.7400793650793651,
+      "3": 0.7956349206349206,
+      "4": 0.8888888888888888,
+      "5": 0.9226190476190477,
+      "6": 0.9365079365079365,
+      "7": 0.9821428571428571
+    },
+    "aboveLevel": [
+      "慢慢来",
+      "码",
+      "栽",
+      "扫描",
+      "格",
+      "哎呀",
+      "差错",
+      "而已",
+      "家伙",
+      "假装",
+      "顺便",
+      "灵通",
+      "哎",
+      "动静",
+      "一眼",
+      "告",
+      "栋"
+    ],
+    "gradedAt": "2026-12-13T02:27:44.524Z"
+  }
+}

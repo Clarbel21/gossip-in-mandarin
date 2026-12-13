@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-037",
+  "seriesId": "uni-01",
+  "episode": 37,
+  "level": 6,
+  "title": "主席要让名额？",
+  "teaser": "主席突然要拱手让出奖学金名额，婷婷打听到原因，老王却嗅到了别的味道。",
+  "teaserEn": "The student council president suddenly offers to give up his scholarship slot — Tingting finds out why, but Laowang smells something fishy.",
+  "previously": "大刘请客，可学校里都在传主席让名额是作秀。表白墙上出现一条：谢谢主席，可你为什么要让？",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我说个事儿，主席让名额那事，表白墙底下吵翻了，都在问他到底图啥。",
+      "en": "Here's the thing: under that confession-wall post about the president giving up his spot, people are fighting, all asking what he's after.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "让都让了，无所谓啦，反正也轮不到我。",
+      "en": "It's done, whatever. It was never going to be me anyway.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "不会吧你一点不好奇？我觉得没那么简单。",
+      "en": "Seriously, you're not curious at all? I don't think it's that simple.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mei-na-me-jian-dan"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。讲道理啊，传话传两天就添油加醋，咱们得先把原委弄清楚。",
+      "en": "Hold on. Realistically, rumors get embellished after two days of retelling — let's get the facts first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "能有什么原委，人家家里有钱，看不上这点儿钱，小事儿。",
+      "en": "What's to figure out? His family's rich, he doesn't need the money. No big deal.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "我昨天专门去打听了一下，找了个学生会的人问了半天。",
+      "en": "I actually looked into it yesterday — asked someone from the student council for a while.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-ting"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "然后呢然后呢？他怎么说？",
+      "en": "And? What did they say?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "那人是出了名的嘴严，我变着法儿套话，套了半天，才漏出一句。",
+      "en": "That person is famously tight-lipped. I had to probe carefully forever before one thing slipped out.",
+      "tone": "setup",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tao-hua",
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "主席下学期要出国交换一年，家里条件也好，不缺这笔钱。",
+      "en": "The president is going abroad on exchange for a year next semester, and his family's well off. He doesn't need the money.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，人家出国，咱们吃食堂。",
+      "en": "LOL. He goes abroad, we eat in the canteen.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "别挑刺，人家让出来是好事。",
+      "en": "Don't nitpick. Him giving it up is a good thing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "好事是好事，可我总觉得还有别的原因。",
+      "en": "It's good, sure, but I still feel there's another reason.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "这挺好啊，他一让，我队友就上了名单。",
+      "en": "That's great though. He gave it up and my teammate got on the list.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我就说嘛，这哪是让，这是做顺水人情，名额反正白捡，落个好名声。",
+      "en": "See, told you. It's not giving, it's doing a favor for show — the slot was a freebie anyway, so he banks the good reputation.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shun-shui-ren-qing"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，人家要出国，名额让出来是双赢，他见好就收怎么了。",
+      "en": "Realistically, he's going abroad, so giving it up is win-win. What's wrong with quitting while he's ahead?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "话不能这么说，谁知道背后还有没有事儿，我得刨根问底。",
+      "en": "Not so fast — who knows what's behind it? I need to dig to the bottom of this.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "差不多得了，天天嚼舌根式推理，看谁都像有阴谋，累不累。",
+      "en": "Give it a rest. This conspiracy-style gossiping of yours, seeing schemes in everyone — exhausting.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，人家下学期都出国了，你还搁这儿分析呢。",
+      "en": "Exactly. He's going abroad next semester and you're still sitting here analyzing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我这不是关心集体吗……哎，等下。",
+      "en": "I'm just caring about the group… hey, wait.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "主席打来的，接一下。……喂？嗯……嗯？？",
+      "en": "It's the president calling. Taking it... Hello? Yeah... what??",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "他脸都白了，完了，肯定出事儿了。",
+      "en": "He's gone pale. Uh oh, something's up.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "他说让我……下届学生会主席，让我去竞选。这不是忽悠我吗？",
+      "en": "He said... I should run for student council president next term. Is he messing with me?",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，他不像忽悠你，他可能是认真的。",
+      "en": "Honestly, I don't think he's joking — he might be serious.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "老王你上啊，你天天在群里发通知，就差个头衔了。",
+      "en": "Go for it, Laowang — you post announcements all day, you just need the title.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "你们别起哄，让个名额转头拉我竞选，你们品，细品。",
+      "en": "Don't egg me on. Gives up a scholarship slot, then immediately recruits me — think about it, really think.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理，奖学金那点儿水不算深，主席这摊子，可比那深多了。",
+      "en": "Honestly, the scholarship pool isn't deep — this presidency thing runs way deeper.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "诶先别分析，换我我就接了，你到底去不去？",
+      "en": "Save the analysis — I'd take it if I were you. So are you running or not?",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "你们说，我要是接了，是捡了便宜，还是跳进更大的坑？",
+      "en": "You tell me — if I take it, am I grabbing a bargain, or jumping into a bigger hole?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:da-ting",
+      "term": "打听",
+      "pinyin": "dǎting",
+      "meaningEn": "to ask around; to make inquiries about someone or something",
+      "register": "spoken",
+      "example": "你去帮我打听一下那个公司招不招实习生。",
+      "exampleEn": "Go find out for me whether that company is hiring interns.",
+      "meaningZh": "暗中了解、询问消息",
+      "usageNote": "Common neutral word for quietly gathering information, often through other people. Not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-na-me-jian-dan",
+      "term": "没那么简单",
+      "pinyin": "méi nàme jiǎndān",
+      "meaningEn": "it's not that simple; there's more going on than it seems",
+      "register": "spoken",
+      "example": "他突然对你这么好，没那么简单，你留个心眼。",
+      "exampleEn": "He's suddenly being this nice to you — there's more to it, so keep your guard up.",
+      "meaningZh": "事情比表面看起来复杂",
+      "usageNote": "Very common when someone suspects hidden reasons behind an event. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:tao-hua",
+      "term": "套话",
+      "pinyin": "tào huà",
+      "meaningEn": "to trick someone into revealing information through clever questioning",
+      "register": "spoken",
+      "example": "你别直接问她工资，慢慢套话才行。",
+      "exampleEn": "Don't just ask her salary outright — you have to coax it out of her gradually.",
+      "meaningZh": "设计让对方不知不觉说出实情",
+      "usageNote": "Informal; describes gently extracting secrets without the person noticing. Playful or slightly sly.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-yan",
+      "term": "嘴严",
+      "pinyin": "zuǐ yán",
+      "meaningEn": "tight-lipped; good at keeping secrets",
+      "register": "spoken",
+      "example": "放心跟他说吧，他嘴严，不会传出去。",
+      "exampleEn": "Feel free to tell him — he's discreet, it won't get out.",
+      "meaningZh": "守口如瓶，不随便说出去",
+      "usageNote": "Usually a compliment — you can trust this person with secrets.",
+      "level": 5
+    },
+    {
+      "id": "expr:shun-shui-ren-qing",
+      "term": "顺水人情",
+      "pinyin": "shùn shuǐ rén qíng",
+      "meaningEn": "a favor that costs the giver nothing; an easy favor done to look good",
+      "register": "spoken",
+      "example": "东西反正要扔了，给他是做个顺水人情。",
+      "exampleEn": "He was going to throw it out anyway, so giving it to him was just an easy favor.",
+      "meaningZh": "顺便给人的好处，自己不费什么力",
+      "usageNote": "Often slightly critical: the favor was effortless, so the kindness is cheap.",
+      "level": 6
+    },
+    {
+      "id": "expr:hu-you",
+      "term": "忽悠",
+      "pinyin": "hūyou",
+      "meaningEn": "to fool, con, or sweet-talk someone",
+      "register": "slang",
+      "example": "商家说得天花乱坠，纯是忽悠你下单。",
+      "exampleEn": "The seller's pitch sounds amazing, but it's pure sweet-talk to get you to order.",
+      "meaningZh": "用话哄骗、糊弄人",
+      "usageNote": "Colloquial, from northeastern Mandarin but nationwide now. Playful to mildly negative.",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while you're ahead; to stop once things are going well",
+      "register": "spoken",
+      "example": "股票涨了百分之二十了，见好就收吧，别贪。",
+      "exampleEn": "Your stocks are up twenty percent — take the profit and get out, don't get greedy.",
+      "meaningZh": "情况好了就适可而止，不贪心",
+      "usageNote": "Often used as advice about money, gambling, or negotiations. Neutral, wise-sounding.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:jiao-she-gen",
+    "expr:tian-you-jia-cu",
+    "expr:tiao-ci"
+  ],
+  "mission": {
+    "question": "主席让出奖学金名额，你觉得是真心成全，还是像老王说的在卖顺水人情？他让完名额又拉着老王去竞选主席，这里面到底有没有猫腻？",
+    "questionEn": "Is the president genuinely giving up his scholarship slot, or making a generous gesture for show, as Laowang claims? And now he's pushing Laowang to run for council president — is there more to this?",
+    "mustUse": [
+      "expr:shun-shui-ren-qing",
+      "expr:mei-na-me-jian-dan"
+    ],
+    "starter": "我觉得吧，这事儿没那么简单，主席让名额其实是在……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:56:07.231Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9321608040201005,
+    "challengeShare": 0.1172069825436409,
+    "coverageByLevel": {
+      "1": 0.585427135678392,
+      "2": 0.7562814070351759,
+      "3": 0.8140703517587939,
+      "4": 0.8693467336683417,
+      "5": 0.9020100502512562,
+      "6": 0.9321608040201005,
+      "7": 0.9698492462311558
+    },
+    "aboveLevel": [
+      "表白",
+      "名声",
+      "双赢",
+      "谁知道",
+      "刨",
+      "推理",
+      "搁",
+      "哎",
+      "竞选",
+      "头衔",
+      "起哄",
+      "不算",
+      "摊",
+      "坑"
+    ],
+    "gradedAt": "2026-12-13T04:05:05.074Z"
+  }
+}

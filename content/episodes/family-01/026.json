@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-026",
+  "seriesId": "family-01",
+  "episode": 26,
+  "level": 6,
+  "title": "最后一场直播",
+  "teaser": "浩浩明天入职，单位却规定不能做直播，他决定今晚告别直播间。",
+  "teaserEn": "Haohao starts his new job tomorrow, but the unit bans livestreaming — so tonight is his farewell stream.",
+  "previously": "姥姥决定把拆迁款分给几个孩子，全家炸了锅。浩浩在群里发：姥姥，这钱我不要，我面试过了。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "haohao",
+      "text": "姐，三姨，都在吧？跟你们说个事，单位那边出事了。",
+      "en": "Sis, Auntie, you there? Something happened with the job.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "jiajia",
+      "text": "出事了？不是明天才报到吗，你先别吓我。",
+      "en": "Something happened? You only report tomorrow — don't scare me.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "王浩，怎么回事？出事了就是出事了，你说话别吞吞吐吐的。",
+      "en": "Wang Hao, what's going on? If something happened, say it straight, don't mumble.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "……通知下来了，明天九点报到。这就是你们说的'出事'。",
+      "en": "...The notice came through. I report at nine tomorrow. That's the 'incident.'",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "jiajia",
+      "text": "好家伙，这铺垫功夫可以考中戏了。就这么个事你憋着不说？",
+      "en": "Wow, with that buildup you could audition for drama school. And you kept us hanging over THIS?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我跟你们讲，这一天我可算盼来了。咱家熬了这么久，孩子终于有正经单位了！",
+      "en": "Let me tell you, I've been waiting for this day forever. After all this waiting, our kid finally has a proper job!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "回头我就在全家群里报喜，让你大舅妈也看看，咱家浩浩有正经工作了！",
+      "en": "I'll announce it in the family group later, let your aunt see — our Haohao has a proper job!",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈你先别激动。我小声点啊——我打听过，单位有规定，在职不能做直播。",
+      "en": "Mom, hold on. I'll keep it quiet — I found out the unit has a rule: no livestreaming while employed.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "带我的老同事还提醒我，最近风声紧，让我低调点，别撞在枪口上。",
+      "en": "The senior colleague mentoring me also warned me things are tight lately; keep a low profile and don't get caught out.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:feng-sheng-jin"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这有什么难的？我明天去单位找你们领导聊聊，都是乡里乡亲的，说个人情——",
+      "en": "What's the problem? Tomorrow I'll go talk to your boss — everyone knows everyone around here, I'll just ask as a favor—",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，您省省吧。体制内这套早就亮红灯了，谁敢给你开绿灯？",
+      "en": "Auntie, save it. That stuff is a hard no in the system these days — who'd dare give you the green light?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-hong-deng",
+        "expr:kai-lv-deng"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "到时候人家没通融成，倒把浩浩记上一笔，浩浩才吃不了兜着走呢。我不该多嘴，可这话不能不说。",
+      "en": "If it doesn't work out, they'll just make a note against Haohao instead — then he'll really be in hot water. Maybe I shouldn't butt in, but someone has to say it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，我就提个建议，你张嘴就往我头上扣'少管闲事'的帽子？",
+      "en": "Jiajia, I was just making a suggestion — why are you pinning 'mind your own business' on me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shao-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我什么时候说过这四个字？我说的是'您自己琢磨'。",
+      "en": "When did I ever say that? I said 'think it over yourself.'",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "行了行了，我帮谁都不对——您二位各让一步，别吵了。",
+      "en": "OK, OK, whoever I side with I'm wrong. You two meet halfway and stop arguing.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bang-qiang"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "其实我最纠结的不是规定。我的粉丝天南海北哪儿都有，这几年直播间就跟个家似的。",
+      "en": "Actually the rule isn't what bothers me most. My fans are from all over, and these years the stream has felt like home.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "haohao",
+      "text": "最后一场连个告别都没有，我心里过不去。",
+      "en": "If I don't even get a goodbye stream, I can't get over it.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-guo-bu-qu"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "我前阵子发了个考公经验视频，评论区全在问：你还播不播了？",
+      "en": "A while back I posted a video about the civil-service exam, and the comments were all asking: are you still streaming?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你的直播？我才懒得看。也就……每场都点开过，就当刷个背景音。",
+      "en": "Your streams? I can't be bothered. I just... opened every single one. As background noise, that's all.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我就说嘛！你每场都来还装没看，你记仇的功夫比看直播的功夫还深。",
+      "en": "I knew it! You watched every stream while pretending not to — you hold grudges better than you watch streams.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ji-chou"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "更闹心的是，有几个老粉天天来，跟家里人似的。我下播了，他们上哪儿找我去？",
+      "en": "What's worse, a few old fans come every day, like family. Once I stop, where will they find me?",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "你们年轻人不懂，单位的话一个字都不能当耳边风，人家说不能播就是不能播。",
+      "en": "You young people don't get it — don't treat the unit's words like they go in one ear and out the other. If they say no streaming, then no streaming.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:er-bian-feng"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "所以今晚十二点，最后一场。唱几首歌，聊聊这几年。就这一场，说完就收。",
+      "en": "So tonight at midnight, the last stream. A few songs, a chat about these years. Just this one, then it's done.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "sanyi",
+      "text": "今晚？！那要是让单位知道了呢？王浩，你想清楚！",
+      "en": "Tonight?! What if the unit finds out? Wang Hao, think this through!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "我半夜在自家屋里唱歌，单位还能监控我做梦？这也管，那规定不是耍我呢吧。",
+      "en": "I'm singing in my own room at midnight — is the unit going to monitor my dreams too? If they control even that, aren't they just messing with me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shua-wo-ne"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨您就当没这回事，反正我一个做设计的，才懒得管。你注意到没有，他都开始找借口了。",
+      "en": "Auntie, pretend you heard nothing. As a designer I can't be bothered anyway. Did you notice? He's already making excuses.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "haohao",
+      "text": "行了，到时候你们都来啊。下播之后，这个账号就……哎，挂了啊，十二点见！",
+      "en": "Right, you all come tonight. After the stream ends, this account will... anyway, gotta go — see you at midnight!",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "账号就怎么？喂？喂！他就这么挂了？三姨，他要是注销了，那帮老粉上哪儿找他去？",
+      "en": "The account will what? Hello? Hello! He just hung up? Auntie, if he deletes it, where will those old fans find him?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:feng-sheng-jin",
+      "term": "风声紧",
+      "pinyin": "fēng shēng jǐn",
+      "meaningEn": "things are strict right now; people are cracking down",
+      "register": "spoken",
+      "example": "最近查酒驾，风声紧，你别开车去吃饭了。",
+      "exampleEn": "They're cracking down on drunk driving lately — don't drive to dinner.",
+      "meaningZh": "最近查得严、管控很紧的时候",
+      "usageNote": "Used to warn someone a crackdown is happening and they should lie low. Neutral, common among coworkers.",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-hong-deng",
+      "term": "亮红灯",
+      "pinyin": "liàng hóng dēng",
+      "meaningEn": "to signal a clear stop; to forbid something",
+      "register": "spoken",
+      "example": "公司对新项目亮红灯，今年不批任何预算。",
+      "exampleEn": "The company put up a red light on new projects — no budgets approved this year.",
+      "meaningZh": "表示禁止、行不通",
+      "usageNote": "Metaphor from traffic lights: something is being blocked. Opposite of 开绿灯. Neutral.",
+      "level": 6
+    },
+    {
+      "id": "expr:kai-lv-deng",
+      "term": "开绿灯",
+      "pinyin": "kāi lǜ dēng",
+      "meaningEn": "to give the green light; to let something go through",
+      "register": "spoken",
+      "example": "领导给他开绿灯，他连面试都没参加就进公司了。",
+      "exampleEn": "The boss gave him the green light — he got in without even an interview.",
+      "meaningZh": "放行、批准、给特殊方便",
+      "usageNote": "Often implies bending rules for someone, sometimes slightly critical.",
+      "level": 6
+    },
+    {
+      "id": "expr:shao-guan-xian-shi",
+      "term": "少管闲事",
+      "pinyin": "shǎo guǎn xián shì",
+      "meaningEn": "mind your own business; stop poking your nose in",
+      "register": "spoken",
+      "example": "我俩吵架是自己的事，你少管闲事。",
+      "exampleEn": "Our argument is our business — mind your own.",
+      "meaningZh": "别插手跟自己无关的事",
+      "usageNote": "Blunt and can sound rude; usually between people who are close or arguing. Soften with tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:er-bian-feng",
+      "term": "耳边风",
+      "pinyin": "ěr biān fēng",
+      "meaningEn": "words that go in one ear and out the other",
+      "register": "spoken",
+      "example": "我提醒他带伞，他当耳边风，结果淋成落汤鸡。",
+      "exampleEn": "I told him to bring an umbrella, but it went in one ear and out the other — he got soaked.",
+      "meaningZh": "把别人的话不放在心上",
+      "usageNote": "Usually with 当: 当耳边风 means to ignore someone's advice. Often used by elders scolding.",
+      "level": 6
+    },
+    {
+      "id": "expr:shua-wo-ne",
+      "term": "耍我呢",
+      "pinyin": "shuǎ wǒ ne",
+      "meaningEn": "are you kidding me? / you're messing with me",
+      "register": "slang",
+      "example": "排了两小时队说没票了？这不是耍我呢吧。",
+      "exampleEn": "Two hours in line and now they say tickets are sold out? Are you kidding me?",
+      "meaningZh": "表示觉得对方在故意折腾、捉弄自己",
+      "usageNote": "Casual complaint, mild frustration. Common with 这不是……吧: 这不是耍我呢吧.",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-guo-bu-qu",
+      "term": "心里过不去",
+      "pinyin": "xīn lǐ guò bu qù",
+      "meaningEn": "to feel bad about something; can't let it go morally",
+      "register": "spoken",
+      "example": "借了朋友的钱拖了半年才还，我心里一直过不去。",
+      "exampleEn": "I took half a year to repay a friend's loan — it's been weighing on me.",
+      "meaningZh": "良心上觉得不安、过意不去",
+      "usageNote": "Describes guilt or an uneasy conscience. Very common in daily talk.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bang-qiang",
+    "expr:ji-chou"
+  ],
+  "mission": {
+    "question": "如果你是浩浩，你会乖乖听单位的规定注销账号，还是偷偷留着直播？规定和人情怀，你选哪头？",
+    "questionEn": "If you were Haohao, would you follow the unit's rules and shut down the account, or keep streaming in secret? Rules or fans — which side are you on?",
+    "mustUse": [
+      "expr:liang-hong-deng",
+      "expr:xin-li-guo-bu-qu"
+    ],
+    "starter": "要我说，浩浩还是……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:10:59.181Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9403508771929825,
+    "challengeShare": 0.1,
+    "coverageByLevel": {
+      "1": 0.6333333333333333,
+      "2": 0.7578947368421053,
+      "3": 0.8456140350877193,
+      "4": 0.8789473684210526,
+      "5": 0.9035087719298246,
+      "6": 0.9403508771929825,
+      "7": 0.987719298245614
+    },
+    "aboveLevel": [
+      "好家伙",
+      "垫",
+      "憋",
+      "盼",
+      "熬",
+      "正经",
+      "在职",
+      "低调",
+      "乡亲",
+      "情",
+      "体制",
+      "融",
+      "兜",
+      "琢磨",
+      "粉丝",
+      "懒得",
+      "粉",
+      "监控",
+      "借口",
+      "账号",
+      "哎",
+      "注",
+      "销"
+    ],
+    "gradedAt": "2026-12-13T03:42:28.448Z"
+  }
+}

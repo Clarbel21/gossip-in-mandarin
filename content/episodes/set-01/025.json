@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-025",
+  "seriesId": "set-01",
+  "episode": 25,
+  "level": 6,
+  "title": "杀青饭上老赵回来了",
+  "teaser": "第三部杀青宴，老赵拎着行李突然回来了，胖哥的病也有了下文，可饭还没吃完，钱总带来一个谁都没想到的消息。",
+  "teaserEn": "At the wrap party, Lao Zhao shows up with his suitcase, news about the director's health finally drops — and just as everyone settles in, the producer brings a bombshell nobody saw coming.",
+  "previously": "首映结束，片尾字幕放完，最后一排有人站了起来——是从老家赶回来的老赵。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，今天这顿饭我连妆都懒得卸，就想痛痛快快吃一回。",
+      "en": "I'm telling you, I didn't even bother removing my makeup today — I just want to eat this meal in peace.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "杀青饭耶，我第一回吃，要不要说点吉利话？",
+      "en": "A wrap party! It's my first one — are we supposed to say something lucky?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "等会儿，那个……门口那人，是老赵吧？",
+      "en": "Wait — that guy at the entrance... isn't that Lao Zhao?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，他不是回老家了吗？还拎着行李箱！",
+      "en": "No way, didn't he go back to his hometown? He's even carrying a suitcase!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "坐下，都坐下，看我干什么，我这不就是回来吃顿饭嘛。",
+      "en": "Sit, everyone sit. What are you staring at? I'm just back for a meal.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "那新灯光师呢？他到处说自己是您徒弟，这事总得有个说法吧。",
+      "en": "Then what about the new lighting guy? He's been going around telling everyone he's your apprentice — you've got to clear that up.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "哎，吃菜吃菜，这事说来话长，不提也罢。",
+      "en": "Ah, eat, eat. That story's a long one — better left untold.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-lai-hua-chang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "赵老师，我本子上记着呢：他三月十九进的组，就说是您徒弟。那后来呢？",
+      "en": "Mr. Zhao, I've got it in my notebook: he joined on March 19th and claimed he was your apprentice. And then?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "……你们呀，就是闲的。我回老家那阵子，天天在镇上钓鱼，不行吗？",
+      "en": "...You people just have too much free time. When I went home, I fished every day by the town. Isn't that enough?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，越不说我越好奇，这事儿遮瑕都盖不住啊。",
+      "en": "Oh my god, the less you say the more curious I get — concealer can't cover this one.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "先别管徒弟了，胖哥来了！他气色好多了，跟首映礼那天完全两个人。",
+      "en": "Forget the apprentice for a second — the director's here! He looks way better, totally different from the premiere day.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "他自己刚跟我们说了，医院查了半天，虚惊一场，之前是他自己吓自己。",
+      "en": "He just told us himself — after all those hospital tests, it was a false alarm. He'd been scaring himself.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xu-jing-yi-chang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "得亏去查了，不然咱们全组都往心里去，得多难受啊。",
+      "en": "Good thing he got checked — otherwise the whole crew would've taken it to heart and felt awful.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dei-kui",
+        "expr:wang-xin-li-qu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "可不是嘛。他刚才还说，平时骂大家骂得凶，碍于面子从来没道过歉，今天这杯算补上的。",
+      "en": "Exactly. He just said he's always yelled at everyone and was too proud to apologize, so this toast makes up for it.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ai-yu-mian-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他在医院躺了那些天，真是想开点了。大飞哥，他跟你说什么心里话了吗？",
+      "en": "After those days in the hospital, he's really learned to let things go. Dafei, did he share any true feelings with you?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiang-kai-dian",
+        "expr:xin-li-hua"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "说了，他说骂人就是因为急，怕耽误进度，其实心里把每个人都记着呢。",
+      "en": "He did. He said he yelled because he was anxious about the schedule — but deep down he remembers everyone fondly.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那我……我也说一句吧。这三个月，是我第一次跟组，谢谢大家没嫌我烦。",
+      "en": "Then let me say one too. These three months were my first on a crew — thank you all for putting up with me.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "谁嫌你烦，你那本子比我的提词板还全。",
+      "en": "Nobody found you annoying — your notebook is more thorough than my cue cards.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "来，我也举一杯。这三个月，功德圆满。剧组嘛，就是一条船，咱们都是船员，船到岸了，各走各的路。",
+      "en": "Let me raise a glass too. These three months — a job well done. A crew is like a ship: we're all crew members, and when the ship docks, everyone goes their own way.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:gong-de-yuan-man"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵，你这话说得，怎么有点像散伙饭啊？",
+      "en": "Lao Zhao, why does that sound like a farewell dinner?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "少说话，多干活。第四部要是真开，我徒弟得跟着。",
+      "en": "Talk less, work more. If a Season 4 really happens, my apprentice comes with me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等一下——你们看钱总，他什么时候站到咱桌边的？",
+      "en": "Hold on — look at Mr. Qian. When did he end up standing at our table?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "钱总说什么？大平台把咱们这部剧买了，要拍第四部？我的天，我杯子都停在半空了。",
+      "en": "What did Mr. Qian say? A big platform bought our show and wants a fourth season? Oh my god, my glass froze in midair.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我就说嘛，哪有杀青饭这么安静的，原来大家都在等这个。",
+      "en": "I knew it — no wonder the party went so quiet. Everyone was waiting for this.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "白露已经在问下部戏有没有她了，这船怕是散不了了。",
+      "en": "Bai Lu's already asking if she's in the next one. Looks like this boat isn't breaking up.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上得新开一页了：第四部。",
+      "en": "I'll have to start a new page in my notebook: Season Four.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "开就开，我这把老骨头，还能再扛一部。",
+      "en": "If it's on, it's on. These old bones can handle one more.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵，你刚才不还说船到岸了吗？变得也太快了！",
+      "en": "Lao Zhao, didn't you just say the boat had reached shore? That was a fast change!",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-lai-hua-chang",
+      "term": "说来话长",
+      "pinyin": "shuō lái huà cháng",
+      "meaningEn": "it's a long story",
+      "register": "spoken",
+      "example": "你问我为什么辞职？说来话长，改天慢慢跟你聊。",
+      "exampleEn": "You're asking why I quit? It's a long story — I'll tell you another day.",
+      "meaningZh": "事情复杂，一句话说不清楚",
+      "usageNote": "Neutral and very common. Signals the speaker doesn't want to explain right now.",
+      "level": 5
+    },
+    {
+      "id": "expr:xu-jing-yi-chang",
+      "term": "虚惊一场",
+      "pinyin": "xū jīng yī chǎng",
+      "meaningEn": "a false alarm",
+      "register": "neutral",
+      "example": "消防车都来了，结果是邻居烧糊了饭，虚惊一场。",
+      "exampleEn": "The fire trucks all came, but it turned out a neighbor just burnt their dinner — total false alarm.",
+      "meaningZh": "以为出了大事，结果什么都没有",
+      "usageNote": "Used when a scare turns out to be nothing. Usually carries relief.",
+      "level": 6
+    },
+    {
+      "id": "expr:dei-kui",
+      "term": "得亏",
+      "pinyin": "dékuī",
+      "meaningEn": "luckily; good thing that...",
+      "register": "spoken",
+      "example": "得亏我出门前看了眼天气预报，不然淋成落汤鸡了。",
+      "exampleEn": "Good thing I checked the weather before leaving — otherwise I'd have been soaked.",
+      "meaningZh": "多亏，幸好",
+      "usageNote": "Very colloquial northern-style spoken Chinese; means the same as 多亏 but more casual.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-kai-dian",
+      "term": "想开点",
+      "pinyin": "xiǎng kāi diǎn",
+      "meaningEn": "to let things go; to stop overthinking and be more at ease",
+      "register": "spoken",
+      "example": "工作丢了就丢了，你还年轻，想开点，下次再来。",
+      "exampleEn": "Losing the job is a loss, but you're still young — let it go and try again.",
+      "meaningZh": "别钻牛角尖，心态放宽一些",
+      "usageNote": "Common comfort phrase. Gentle, caring tone; said to someone who's upset or stressed.",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-hua",
+      "term": "心里话",
+      "pinyin": "xīnlǐhuà",
+      "meaningEn": "one's true feelings; what one really thinks",
+      "register": "spoken",
+      "example": "跟你说句心里话，我其实一直不太喜欢这份工作。",
+      "exampleEn": "To be honest with you, I've never really liked this job.",
+      "meaningZh": "真心话，不说客套话时的真实想法",
+      "usageNote": "Used when someone opens up sincerely, often in a serious or emotional moment.",
+      "level": 5
+    },
+    {
+      "id": "expr:gong-de-yuan-man",
+      "term": "功德圆满",
+      "pinyin": "gōngdé yuánmǎn",
+      "meaningEn": "a task successfully and completely accomplished",
+      "register": "neutral",
+      "example": "装修拖了半年，今天终于全弄完，功德圆满。",
+      "exampleEn": "The renovation dragged on for six months, but today it's finally all done — mission accomplished.",
+      "meaningZh": "事情圆满完成，功德全满",
+      "usageNote": "Originally Buddhist; now used jokingly or semi-seriously to mark the successful end of a big undertaking.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ai-yu-mian-zi",
+    "expr:wang-xin-li-qu"
+  ],
+  "mission": {
+    "question": "钱总说要拍第四部，你要是剧组里的人，你是高兴接着干，还是觉得该见好就收？说句心里话。",
+    "questionEn": "The boss says there'll be a Season 4 — if you were on this crew, would you be happy to keep going, or is it better to quit while you're ahead? Give me your honest feelings.",
+    "mustUse": [
+      "expr:xin-li-hua",
+      "expr:xiang-kai-dian"
+    ],
+    "starter": "说句心里话，我觉得……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:18:48.242Z",
+  "focus": {
+    "words": [
+      "船员"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9556451612903226,
+    "challengeShare": 0.0846774193548387,
+    "coverageByLevel": {
+      "1": 0.657258064516129,
+      "2": 0.7903225806451613,
+      "3": 0.8588709677419355,
+      "4": 0.8931451612903226,
+      "5": 0.9213709677419355,
+      "6": 0.9556451612903226,
+      "7": 0.9818548387096774
+    },
+    "aboveLevel": [
+      "懒得",
+      "卸",
+      "拎",
+      "哎",
+      "钓鱼",
+      "遮",
+      "气色",
+      "映",
+      "可不是",
+      "耽误",
+      "进度",
+      "剧组",
+      "扛"
+    ],
+    "gradedAt": "2026-12-13T03:36:28.262Z"
+  }
+}

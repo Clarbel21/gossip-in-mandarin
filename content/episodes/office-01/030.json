@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-030",
+  "seriesId": "office-01",
+  "episode": 30,
+  "level": 6,
+  "title": "周姐当副手？",
+  "teaser": "新项目启动会开完，王总竟点名周姐给Kevin当副手，散会时又单独留下了阿杰。",
+  "teaserEn": "After the kickoff meeting, the boss surprises everyone by naming Sister Zhou as Kevin's deputy—then asks Ajie to stay behind.",
+  "previously": "周姐说出八年前的事：她在老东家替人背了泄密的黑锅，那手法跟现在一模一样。Kevin在群里通知：明天上午十点，新项目启动会。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "快快快，把门带上。刚才那个会，劲爆得离谱，我得跟你们复盘一下。",
+      "en": "Quick, close the door. That meeting was insanely juicy, I have to walk you through it.",
+      "tone": "hook",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:fu-pan"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "不就是开个会吗，能有什么劲儿爆的。",
+      "en": "It's just a meeting. How juicy can it be?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行，那你自己搬椅子干嘛，搬得比我都快。",
+      "en": "Then why are you dragging your chair over, faster than me?",
+      "tone": "teasing",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "ajie",
+      "text": "……地板滑，稳一下而已。你快说。",
+      "en": "...The floor's slippery. Just stabilizing. Go on.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "王总先宣布：新项目，Kevin全权负责。然后Kevin讲了二十分钟愿景，满嘴英文单词。",
+      "en": "Mr Wang announced first: Kevin is fully in charge of the new project. Then Kevin spent twenty minutes on his vision, full of English words.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "又是那一套……然后呢？",
+      "en": "Same old routine... and then?",
+      "tone": "teasing",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "说什么要抓住城市年轻人的心，全公司面面相觑。讲到一半，他自己都卡壳了。",
+      "en": "He said we need to capture the hearts of young city people. Everyone just looked around at each other. Halfway through, even he got stuck.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "他的PPT我们部门上周就见过一版，内容换了，页数没变。",
+      "en": "Our department saw an early version of his slides last week. Content changed, page count didn't.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "重点在后头——王总当着全公司的面，点名周姐当他的副手！周姐你自己当时都愣了吧？事先知道吗知道吗？",
+      "en": "Here's the highlight—the boss named Sister Zhou as his deputy, in front of the whole company! Sister Zhou, you froze, right? Did you know beforehand? Did you?",
+      "tone": "twist",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fu-shou"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……当时才知道。小林，你一口气问四个问题，我答哪个？",
+      "en": "...I found out right then. Xiaolin, four questions in one breath—which one do I answer?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，Kevin这是给自己请了个监工，以后有得受了。",
+      "en": "Well, Kevin just hired his own supervisor. He's in for it now.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我猜啊，王总是想让周姐盯着Kevin，别让他乱来。你们觉得呢？",
+      "en": "My guess: the boss wants Sister Zhou to keep an eye on Kevin so he doesn't go off the rails. What do you two think?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "这步棋没谱儿。盯着？谁盯谁还不知道呢，别拍胸脯下结论。",
+      "en": "That move has no solid basis. Who's watching whom is unclear—don't pound your chest and jump to conclusions.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-pur",
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那王总图什么？",
+      "en": "So what's the boss after then?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，这事儿没那么简单。别猜王总葫芦里卖的什么药，猜也猜不着。",
+      "en": "Listen to me—this isn't that simple. Don't guess what the boss is really up to; you won't guess it.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hu-lu-li-mai-de-shen-me-yao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "话是这么说，可是……周姐，你脸色不太对啊。是不是心里不是滋味？明明你资历最老，却要给空降来的Kevin打下手。",
+      "en": "Fair, but... Sister Zhou, you don't look right. Does it sting a bit? You're the most senior, yet you're playing second fiddle to someone parachuted in.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "哈，怎么说呢。在一家公司待了八年，腰疼的日子都比高兴的日子多，早习惯了。走一步看一步呗。",
+      "en": "Ha, how to put it. After eight years here, I've had more days with a bad back than happy ones. I'm used to it. Take it one step at a time.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "周姐，我说句难听的：你就是那盘棋里最关键的一颗子，所以谁都想拿你用。",
+      "en": "Sister Zhou, frankly: you're the key piece on that board, so everyone wants to use you.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……你小子，嘴上没一句好话，话说回来，这句还算有点水平。",
+      "en": "...You kid, not one nice word from your mouth—but then again, that one actually had some substance.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "不过我真提醒你们俩：这阵子别在这儿嚼舌根。泄密的事还没完，多说多错。",
+      "en": "But seriously, you two: stop gossiping in here for a while. The leak case isn't over—the more you say, the more you can get wrong.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "啊？还没完？不是查到……",
+      "en": "Huh? It's not over? Didn't they trace it to...",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "查到什么？你看，话赶话就说出去了。闭嘴，喝茶。",
+      "en": "Trace it to what? See, one word leads to another and it's out. Shush. Drink your tea.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "……行吧。这次我听周姐的。",
+      "en": "...Fine. This time I'll listen to Sister Zhou.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那泄密案到底……",
+      "en": "So about the leak case, what exactly...",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等下，门口有人在喊——阿杰！散会的时候王总把你单独留下了，让你别走！",
+      "en": "Wait, someone's calling at the door—Ajie! When the meeting ended, the boss kept you behind specifically, told you not to leave!",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "……我？",
+      "en": "...Me?",
+      "tone": "surprised",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "对，就是你！王总留你干嘛？你是不是也偷偷投简历被发现了？完了完了。",
+      "en": "Yes, you! Why would the boss keep you? Did he find out you've been secretly sending out resumes? This is bad, this is bad.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "别脑补了……我得走了。你们俩，帮我看着点周姐。",
+      "en": "Stop imagining things... I have to go. You two, keep an eye on Sister Zhou for me.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "去吧去吧。不过阿杰——回来记得告诉我们，王总葫芦里这回又卖的什么药。",
+      "en": "Go, go. But Ajie—when you're back, tell us what the boss is up to this time.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fu-pan",
+      "term": "复盘",
+      "pinyin": "fù pán",
+      "meaningEn": "to review and debrief (a game, meeting, project)",
+      "register": "spoken",
+      "example": "项目结束后我们开个会复盘一下哪里做得不好。",
+      "exampleEn": "After the project ends, let's have a meeting to review what went wrong.",
+      "meaningZh": "对做过的事情进行回顾总结",
+      "usageNote": "Originally a chess term; very common in workplaces for reviewing a meeting or project. Neutral, professional but casual.",
+      "level": 6
+    },
+    {
+      "id": "expr:fu-shou",
+      "term": "副手",
+      "pinyin": "fù shǒu",
+      "meaningEn": "deputy; assistant; second-in-command",
+      "register": "neutral",
+      "example": "老板出差期间，一切事务由他的副手处理。",
+      "exampleEn": "While the boss is away on a business trip, his deputy handles everything.",
+      "meaningZh": "职位次于主要领导的人，帮忙打理事务",
+      "usageNote": "Neutral word for a deputy role. Saying someone '当副手' can subtly imply they're not the top person.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-pur",
+      "term": "没谱儿",
+      "pinyin": "méi pǔr",
+      "meaningEn": "unreliable; uncertain; no solid basis",
+      "register": "spoken",
+      "example": "天气预报说今天晴天，我看没谱儿，云都黑了。",
+      "exampleEn": "The forecast says sunny today, but I doubt it—the clouds are already dark.",
+      "meaningZh": "不靠谱、心里没底、不确定",
+      "usageNote": "Very colloquial. '这事儿没谱儿' means it's shaky or unlikely; '心里没谱儿' means you feel unsure. Casual, slightly dismissive.",
+      "level": 5
+    },
+    {
+      "id": "expr:hu-lu-li-mai-de-shen-me-yao",
+      "term": "葫芦里卖的什么药",
+      "pinyin": "hú lu li mài de shén me yào",
+      "meaningEn": "what someone is really up to; what their hidden agenda is",
+      "register": "spoken",
+      "example": "他突然对我这么好，我真不知道葫芦里卖的什么药。",
+      "exampleEn": "He's suddenly being so nice to me—I really don't know what he's after.",
+      "meaningZh": "猜不透对方真正的意图",
+      "usageNote": "Fixed idiom, often with 猜 or 知道. Curious or suspicious tone, not rude. Very common in daily gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-bu-shi-zi-wei",
+      "term": "心里不是滋味",
+      "pinyin": "xīn li bù shì zī wèi",
+      "meaningEn": "to feel bad; to feel a sour, uncomfortable feeling",
+      "register": "spoken",
+      "example": "看同学都买房了，我心里很不是滋味。",
+      "exampleEn": "Seeing all my classmates buy apartments, I felt pretty bad about myself.",
+      "meaningZh": "因为委屈、嫉妒或难过而心里不舒服",
+      "usageNote": "Describes mild sadness, jealousy, or hurt feelings without being dramatic. Sympathetic tone, very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-yi-bu-kan-yi-bu",
+      "term": "走一步看一步",
+      "pinyin": "zǒu yī bù kàn yī bù",
+      "meaningEn": "to take things one step at a time",
+      "register": "spoken",
+      "example": "房价以后涨还是跌不好说，先买着，走一步看一步。",
+      "exampleEn": "Hard to say whether housing prices will rise or fall—just buy now and take it one step at a time.",
+      "meaningZh": "不做过长打算，先做了再随机应变",
+      "usageNote": "Expresses flexibility or uncertainty about the future. Calm, accepting tone—people say it when they can't plan far ahead.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:pai-xiong-pu",
+    "expr:hua-shuo-hui-lai",
+    "expr:jiao-she-gen"
+  ],
+  "mission": {
+    "question": "你觉得王总为什么点名让周姐给Kevin当副手？是真器重她，还是在利用她？",
+    "questionEn": "Why do you think the boss named Sister Zhou as Kevin's deputy—does he really value her, or is he using her?",
+    "mustUse": [
+      "expr:hu-lu-li-mai-de-shen-me-yao",
+      "expr:xin-li-bu-shi-zi-wei"
+    ],
+    "starter": "我觉得王总葫芦里卖的什么药，可能是……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:45:49.746Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9379157427937915,
+    "challengeShare": 0.082039911308204,
+    "coverageByLevel": {
+      "1": 0.5942350332594235,
+      "2": 0.7849223946784922,
+      "3": 0.8381374722838137,
+      "4": 0.8802660753880266,
+      "5": 0.9201773835920177,
+      "6": 0.9379157427937915,
+      "7": 0.9711751662971175
+    },
+    "aboveLevel": [
+      "谱",
+      "而已",
+      "壳",
+      "当着",
+      "愣",
+      "盯",
+      "棋",
+      "不知",
+      "资历",
+      "下手",
+      "泄密"
+    ],
+    "gradedAt": "2026-12-13T04:37:58.345Z"
+  }
+}

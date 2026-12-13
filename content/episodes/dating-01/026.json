@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-026",
+  "seriesId": "dating-01",
+  "episode": 26,
+  "level": 6,
+  "title": "火锅店相亲角",
+  "teaser": "苏苏接手人才库，把火锅店开成了相亲角，结果第一桩好事的细节有点不对劲。",
+  "teaserEn": "Susu takes over mom's matchmaking database and turns the hotpot place into a matchmaking corner — but the first success story has a suspicious twist.",
+  "previously": "阿诚飞去成都的第二天，火锅店门口站着拖着行李箱的Coco——她调回深圳了，想给阿诚一个惊喜。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "等会儿，靠窗那桌坐的是谁啊？一男一女，我一个都不认识。",
+      "en": "Wait, who's that couple by the window? A guy and a girl — I don't know either of them.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我安排的第一对相亲。我妈把人才库交给我了，大权在我手里。",
+      "en": "My first matchmaking pair. My mom handed me the talent bank, so I'm in charge now.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "我还把每个人的情况做成了表格，收入、身高、爱好，一目了然。",
+      "en": "I even turned everyone's info into a spreadsheet — income, height, hobbies, all laid out.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的？太好玩了吧！我跟你们说，我申请当副手，专门给单身客人牵线！",
+      "en": "Really? That's so fun! I'm applying to be your deputy — I'll set up all the single customers!",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:qian-xian"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。你俩纯属看热闹不嫌事大。撮合这种事，迟早出事。",
+      "en": "Stop right there. You two just love drama. Meddling in people's love lives — something's bound to go wrong sooner or later.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:cuo-he",
+        "expr:chi-zao"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "哪能啊。那一桌的男生还是阿诚帮我打听一下才有的线索呢，现在终于有眉目了。",
+      "en": "No way. That guy over there — Acheng's the one who asked around and dug up the lead. And now it's finally coming together.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-mei-mu",
+        "expr:da-ting-yi-xia"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我就当替我妈做人情，帮客人省下相亲平台的年费，多好。",
+      "en": "I'm just doing a favor on Mom's behalf, saving customers a year's subscription fee. Win-win.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，你那表格的职业栏都写了什么？",
+      "en": "Just one question: what's in the 'occupation' column of your spreadsheet?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "可丰富了，有程序员，有医生，还有开奶茶店的。",
+      "en": "All kinds: programmers, doctors, even a bubble-tea shop owner.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的假的，这么大个人才市场？那能不能也给我一个机会？",
+      "en": "Seriously? Such a huge talent pool? Could I also get a shot?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你倒好，在成都待了一个礼拜就跑回来了。Coco那边怎么说？",
+      "en": "Look at you, back after one week in Chengdu. What does Coco say?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-dao-hao"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我们挺好的。她回深圳，我也回深圳，这次真的不一样。",
+      "en": "We're good. She's back in Shenzhen, so am I. It's really different this time.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "对了，这事在附近写字楼都传开了，今晚坐了七八个单身客人！",
+      "en": "Oh, word's spread through the office buildings nearby. Seven or eight single customers tonight!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-kai-le"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "苏苏像面试官一样打分，客人还互相打听对方条件，场面一度失控。",
+      "en": "Susu was scoring people like an interviewer, and the customers were asking about each other's background. It got out of hand.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "提醒一句，骗子上次那份旧资料删干净没？别拿假信息给人配对。",
+      "en": "One reminder: did you delete the scammer's old data? Don't match people with fake info.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "早删了。得亏我当时多看了一眼，不然又多一个受害者。",
+      "en": "Deleted ages ago. Good thing I took an extra look back then — otherwise there'd be another victim.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dei-kui"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "闲话别往心里去，配不上就当交个朋友嘛，单身朋友们总算能认识新人了。",
+      "en": "Don't take the gossip to heart — if it doesn't work out, it's just making friends. The singles finally get to meet new people.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wang-xin-li-qu"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "等会儿……你们先别涮了。李小姐刚给我发消息。真成了，第一对。",
+      "en": "Wait… stop eating for a second. Miss Li just messaged me. It actually worked — my first couple.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的？然后呢然后呢？",
+      "en": "Really? And then? And then?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "她发了请柬，下个月结婚……可这新郎的名字，怎么是王先生？",
+      "en": "She sent an invitation — wedding next month… but why is the groom's name Mr. Wang?",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧！就是那个被骗了钱的王先生？他缓过来了？",
+      "en": "No way! The Mr. Wang who got scammed? He's recovered?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，这封请柬，从头到尾谁核实过？",
+      "en": "Just one question: this invitation — who actually verified anything, start to finish?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "下周把新娘约出来，我得先见见。",
+      "en": "Set up a meeting with the bride next week. I need to meet her first.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:qian-xian",
+      "term": "牵线",
+      "pinyin": "qiān xiàn",
+      "meaningEn": "to play matchmaker; to pull strings to connect two people",
+      "register": "spoken",
+      "example": "我表姐给我和一个医生牵线，下周见面。",
+      "exampleEn": "My cousin is setting me up with a doctor — we're meeting next week.",
+      "meaningZh": "为双方介绍、搭桥，多指介绍对象",
+      "usageNote": "Very common in daily talk about introductions, especially romantic ones. Neutral and friendly.",
+      "level": 6
+    },
+    {
+      "id": "expr:cuo-he",
+      "term": "撮合",
+      "pinyin": "cuō he",
+      "meaningEn": "to matchmake; to bring two people together",
+      "register": "spoken",
+      "example": "他们俩最后能在一起，全靠同事从中撮合。",
+      "exampleEn": "They only ended up together thanks to a coworker who played matchmaker.",
+      "meaningZh": "从中介绍促成（多指婚姻或恋爱）",
+      "usageNote": "Neutral, slightly more formal than 牵线; often used when the result is questionable — '别乱撮合' sounds like meddling.",
+      "level": 6
+    },
+    {
+      "id": "expr:chi-zao",
+      "term": "迟早",
+      "pinyin": "chí zǎo",
+      "meaningEn": "sooner or later; sooner or later it will happen",
+      "register": "spoken",
+      "example": "你天天熬夜，身体迟早会抗议的。",
+      "exampleEn": "You stay up late every day — your body will protest sooner or later.",
+      "meaningZh": "早晚、总有一天会这样",
+      "usageNote": "Used for predictions, often with a warning tone: '迟早出事' '他迟早会后悔'.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-mei-mu",
+      "term": "有眉目",
+      "pinyin": "yǒu méi mu",
+      "meaningEn": "to have a clue; things are starting to take shape",
+      "register": "spoken",
+      "example": "找工作的事总算有点眉目了，下周去面试。",
+      "exampleEn": "The job search is finally taking shape — I have an interview next week.",
+      "meaningZh": "事情有了初步的头绪或进展",
+      "usageNote": "Casual and upbeat; used when a plan or search finally shows progress.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-kai-le",
+      "term": "传开了",
+      "pinyin": "chuán kāi le",
+      "meaningEn": "the news got around; it spread",
+      "register": "spoken",
+      "example": "他辞职的消息第二天就在公司传开了。",
+      "exampleEn": "Word of his resignation spread through the company by the next day.",
+      "meaningZh": "消息扩散开来，很多人知道了",
+      "usageNote": "Very natural for gossip or news spreading through a community; often with 已经 or 都.",
+      "level": 5
+    },
+    {
+      "id": "expr:zuo-ren-qing",
+      "term": "做人情",
+      "pinyin": "zuò rén qíng",
+      "meaningEn": "to do someone a favor (often to gain goodwill)",
+      "register": "spoken",
+      "example": "反正他有空票，就做人情送给我了。",
+      "exampleEn": "He had a spare ticket anyway, so he did me a favor and gave it to me.",
+      "meaningZh": "给人好处、顺手帮个忙，落个人情",
+      "usageNote": "Slightly worldly tone — the favor often costs the giver little but earns goodwill. Not rude, just knowing.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-ting-yi-xia",
+      "term": "打听一下",
+      "pinyin": "dǎ ting yí xià",
+      "meaningEn": "to ask around; to make inquiries",
+      "register": "spoken",
+      "example": "那个小区房租贵不贵？你帮我打听一下。",
+      "exampleEn": "Is rent high in that neighborhood? Help me ask around.",
+      "meaningZh": "向别人询问、了解情况",
+      "usageNote": "Everyday phrase; '打听一下' softens it into a casual request, while '打听' alone can hint at snooping.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:dei-kui",
+    "expr:wang-xin-li-qu",
+    "expr:ni-dao-hao"
+  ],
+  "mission": {
+    "question": "朋友撮合相亲这事，你觉得是做善事还是多管闲事？王先生混进了苏苏的牵线名单，这锅该苏苏背还是该她妈背？站个队。",
+    "questionEn": "Do you think matchmaking for friends is a kindness or meddling? And now that Mr. Wang slipped into Susu's list — is it Susu's fault or her mom's? Pick a side.",
+    "mustUse": [
+      "expr:qian-xian",
+      "expr:cuo-he"
+    ],
+    "starter": "我觉得给朋友牵线……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:18:36.028Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9159891598915989,
+    "challengeShare": 0.10569105691056911,
+    "coverageByLevel": {
+      "1": 0.6070460704607046,
+      "2": 0.7208672086720868,
+      "3": 0.8238482384823849,
+      "4": 0.8672086720867209,
+      "5": 0.8943089430894309,
+      "6": 0.9159891598915989,
+      "7": 0.967479674796748
+    },
+    "aboveLevel": [
+      "一目了然",
+      "单身",
+      "看热闹",
+      "栏",
+      "一度",
+      "失控",
+      "删",
+      "一眼",
+      "受害",
+      "闲话",
+      "涮",
+      "请柬",
+      "缓",
+      "从头",
+      "核实"
+    ],
+    "gradedAt": "2026-12-13T03:40:26.220Z"
+  }
+}

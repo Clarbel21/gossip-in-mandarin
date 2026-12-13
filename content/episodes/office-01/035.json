@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-035",
+  "seriesId": "office-01",
+  "episode": 35,
+  "level": 6,
+  "title": "风水轮流转",
+  "teaser": "Kevin终于被请走了，办公室像过年，可丽丽一句话又让周姐变了脸色。",
+  "teaserEn": "Kevin is finally out and the office celebrates — until Lily drops a name that makes Zhou-jie freeze.",
+  "previously": "小美说出了自己的身份：她是王总安排在Kevin身边收集证据的。证据已经交给丽丽，明天见分晓。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶你们猜怎么着，Kevin今天上午被丽丽请走了，工牌都收了。半小时不到，消息就在全公司传开了。",
+      "en": "Guess what — Lily escorted Kevin out this morning, took his badge and everything. The whole company knew within half an hour.",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:chuan-kai-le"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "不然呢？小美交的证据，今天见分晓了。王总亲自拍板的。",
+      "en": "Well, obviously. Xiaomei's evidence came out today — Wang made the call himself.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-fen-xiao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "丽丽呢？她怎么说？",
+      "en": "And what did Lily say?",
+      "tone": "curious",
+      "pauseAfterMs": 150
+    },
+    {
+      "speaker": "ajie",
+      "text": "就一句'请他配合调查'，然后客气地送到电梯。行吧，这也算给个说法了。",
+      "en": "Just 'please cooperate with the investigation,' then she politely walked him to the elevator. Fine, I guess that counts as an answer.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gei-ge-shuo-fa"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我跟你说，今天整个市场部都跟过年似的。我总算能扬眉吐气了——当初他把我那份方案打回来三次。",
+      "en": "I'm telling you, the whole marketing department feels like it's New Year's Day. I can finally hold my head up high — he sent my proposal back three times.",
+      "tone": "confiding",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:yang-mei-tu-qi"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你那算什么，他天天挑刺，谁的方案都过不了。",
+      "en": "Yours is nothing. He nitpicked everyone's work daily — nobody's proposal passed.",
+      "tone": "annoyed",
+      "pauseAfterMs": 250,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "对对对，还有他那个中英文夹杂，\"这个case我们要align一下\"——他说的到底是啥？",
+      "en": "Yes, and his mix of Chinese and English: \"we need to align on this case\" — what does he even mean?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "……就是\"这件事咱们对一下\"。你以为他在说什么高深的东西？",
+      "en": "...It just means \"let's go over this.\" Did you think it was something profound?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，我还以为是什么新流程。合着就这？",
+      "en": "Oh no, I thought it was some new procedure. That's all it was?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩，声音小点儿。——不过我正好有事说：王总让我接手新项目了。",
+      "en": "You two, keep it down. — Actually, I have news: Wang asked me to take over the new project.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "真的假的？周姐你升职了？！那必须庆祝啊！",
+      "en": "Seriously?! Zhou-jie, you got promoted?! We have to celebrate!",
+      "tone": "excited",
+      "pauseAfterMs": 150
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "先别急。听姐一句，风水轮流转，Kevin背后那家公司没那么简单，你们别笑得太早。",
+      "en": "Hold on. Listen to me — fortunes turn. The company behind Kevin isn't simple; don't celebrate too early.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:feng-shui-lun-liu-zhuan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等等，你早就知道他的来头？你什么时候知道的？怎么知道的？快说啊！",
+      "en": "Wait, you knew his background all along? Since when? How? Come on, spill!",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "哎呀，吃你们的瓜就行了，别打听我。",
+      "en": "Oh, just enjoy your own gossip and stop digging into me.",
+      "tone": "teasing",
+      "pauseAfterMs": 250
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。当年他当众翻脸把锅甩你头上，你一声没吭。是不是碍于面子？",
+      "en": "Think about it, really think. Back then he turned on you in public and dumped the blame on you — and you said nothing. Saving face?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-lian"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你少来。那时候说了有用吗？胳膊拧不过大腿。",
+      "en": "Oh, knock it off. Would saying anything have helped? You can't fight city hall.",
+      "tone": "annoyed",
+      "pauseAfterMs": 350
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "再说句公道话——小美那事儿，是她自己去找丽丽爆料的，顺势还做了个人情，替咱们所有人出了口气。",
+      "en": "And to be fair about Xiaomei — she went to Lily herself with the info, did everyone a favor, and vented on all our behalf.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "怪不得！她最后一天还敢把证据交上去，我还以为她真去打小报告了呢。",
+      "en": "No wonder! She still dared to hand over the evidence on her last day — I honestly thought she was snitching.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "那不叫打小报告，那叫爆料。性质差远了。",
+      "en": "That's not snitching, that's exposing. Totally different thing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bao-liao",
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "行了行了，下午各干各的——",
+      "en": "Alright, enough — back to work this afternoon—",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶丽丽怎么来了？",
+      "en": "Wait, why is Lily coming over here?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "（小声）丽丽，这么巧。",
+      "en": "(quietly) Lily. What a coincidence.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "丽丽？找我？",
+      "en": "Lily? You're looking for me?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "（压低声音）周姐，丽丽说王总让你三点去他办公室，见一个人。",
+      "en": "(whispering) Sister Zhou, Lili says Mr Wang wants you in his office at three to meet someone.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "（压低声音）谁啊？",
+      "en": "(hushed) Who?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "（压低声音）就四个字：'当年那位'。",
+      "en": "(hushed) Just four words: 'The one from back then.'",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……他已经到了？",
+      "en": "...He's already here?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐？你脸色怎么变了？周姐你到底认识谁啊？！",
+      "en": "Zhou-jie? Why did your face just change? Who on earth do you know?!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别问她了。这事儿啊，越想越有意思。",
+      "en": "Don't ask her. The more you think about this, the more interesting it gets.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chuan-kai-le",
+      "term": "传开了",
+      "pinyin": "chuán kāi le",
+      "meaningEn": "(news) has spread around",
+      "register": "spoken",
+      "example": "他俩分手的消息第二天就在朋友圈传开了。",
+      "exampleEn": "News of their breakup spread around their social circle the next day.",
+      "meaningZh": "消息散播到很多人那里",
+      "usageNote": "Used to say news or gossip has spread widely. Neutral, very common in daily talk.",
+      "level": 5
+    },
+    {
+      "id": "expr:gei-ge-shuo-fa",
+      "term": "给个说法",
+      "pinyin": "gěi ge shuōfǎ",
+      "meaningEn": "to give an explanation / an official answer",
+      "register": "spoken",
+      "example": "快递丢了一个星期了，客服总得给我个说法吧。",
+      "exampleEn": "My package has been lost for a week — customer service owes me an explanation.",
+      "meaningZh": "给一个交代或正式的解释",
+      "usageNote": "Common when someone demands accountability. Can sound like a demand; not rude but firm.",
+      "level": 5
+    },
+    {
+      "id": "expr:yang-mei-tu-qi",
+      "term": "扬眉吐气",
+      "pinyin": "yáng méi tǔ qì",
+      "meaningEn": "to finally feel proud after long suppression; to hold one's head high",
+      "register": "spoken",
+      "example": "球队连输五年，今年终于夺冠，球迷们都扬眉吐气了。",
+      "exampleEn": "The team lost for five straight years; winning the title this year finally let the fans hold their heads high.",
+      "meaningZh": "长期受气之后终于痛快了",
+      "usageNote": "Chengyu, but used casually when someone finally gets vindicated. Positive, triumphant tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ci",
+      "term": "挑刺",
+      "pinyin": "tiāo cì",
+      "meaningEn": "to nitpick; to find fault on purpose",
+      "register": "spoken",
+      "example": "我妈做饭再好吃，我爸也总能挑出刺来。",
+      "exampleEn": "No matter how well my mom cooks, my dad can always find something to nitpick.",
+      "meaningZh": "故意找毛病、刁难人",
+      "usageNote": "Very common complaint about a picky boss or critical person. Slightly negative toward the nitpicker.",
+      "level": 5
+    },
+    {
+      "id": "expr:feng-shui-lun-liu-zhuan",
+      "term": "风水轮流转",
+      "pinyin": "fēngshuǐ lún liú zhuǎn",
+      "meaningEn": "fortune comes and goes in turns; luck shifts over time",
+      "register": "spoken",
+      "example": "别看他们现在风光，风水轮流转，谁知道明年谁家旺。",
+      "exampleEn": "They may be riding high now, but fortunes turn — who knows who's on top next year.",
+      "meaningZh": "运气、形势会轮流变化，不会一直偏向一方",
+      "usageNote": "Proverb used as a reminder not to gloat, or to note that someone's luck has changed. Neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-lian",
+      "term": "翻脸",
+      "pinyin": "fān liǎn",
+      "meaningEn": "to turn on someone suddenly; to fall out",
+      "register": "spoken",
+      "example": "合作谈了半年，一涉及分钱他就翻脸了。",
+      "exampleEn": "We negotiated for six months, but the moment money came up he turned on us.",
+      "meaningZh": "突然变脸、与人闹翻",
+      "usageNote": "Describes someone suddenly becoming hostile. Often with 陌生人 or 关系破裂 contexts; negative but neutral register.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:jian-fen-xiao",
+    "expr:bao-liao",
+    "expr:da-xiao-bao-gao"
+  ],
+  "mission": {
+    "question": "Kevin走了你爽不爽？你觉得周姐跟'当年那家公司的老板'见面，是好事还是坏事？你会站哪边？",
+    "questionEn": "Kevin's gone — are you celebrating? And do you think Zhou-jie meeting the old boss is good news or bad news? Whose side are you on?",
+    "mustUse": [
+      "expr:yang-mei-tu-qi",
+      "expr:feng-shui-lun-liu-zhuan"
+    ],
+    "starter": "说实话，知道Kevin被请走的那一刻，我真的觉得……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:59:21.838Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9365482233502538,
+    "challengeShare": 0.10075566750629723,
+    "coverageByLevel": {
+      "1": 0.6269035532994924,
+      "2": 0.7791878172588832,
+      "3": 0.8654822335025381,
+      "4": 0.8959390862944162,
+      "5": 0.9289340101522843,
+      "6": 0.9365482233502538,
+      "7": 0.9720812182741116
+    },
+    "aboveLevel": [
+      "拍板",
+      "夹杂",
+      "流程",
+      "接手",
+      "哎呀",
+      "当众",
+      "甩",
+      "胳膊",
+      "拧",
+      "公道",
+      "顺势",
+      "情",
+      "口气",
+      "怪不得"
+    ],
+    "gradedAt": "2026-12-13T03:09:35.919Z"
+  }
+}

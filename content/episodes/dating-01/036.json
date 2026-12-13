@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-036",
+  "seriesId": "dating-01",
+  "episode": 36,
+  "level": 6,
+  "title": "体测那天",
+  "teaser": "苏苏去阿诚那儿做体测，仪器一分钟就出了分；小雅敷着面膜在视频里看热闹，最后却被Coco一句话噎住。",
+  "teaserEn": "Susu gets a body scan at Acheng's gym and the machine scores her in a minute. Xiaoya watches over video in a face mask—until one line from Coco leaves her speechless.",
+  "previously": "三人第一次认真讨论以后周五还能不能聚，最后约好：不管在哪儿，每月最后一个周五，必须回这家火锅店。小雅说，下次她也带一个人来。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "苏苏，站上去，脚踩在这两块金属片上，手握住把手，别动啊。",
+      "en": "Susu, step on, feet on these two metal plates, hold the handles, don't move.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "这是什么仪器啊？看着跟体重秤似的，怎么还要握手？",
+      "en": "What machine is this? Looks like a scale—why do I have to hold handles?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "体成分分析仪，测体脂、肌肉、水分，一分钟出结果，数据直接传输到你手机上。",
+      "en": "A body composition analyzer: body fat, muscle, water. Results in one minute, and the data goes straight to your phone.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（视频里）我就问一句，苏苏，你确定要当着我们的面测？",
+      "en": "(On video) Just one question, Susu: are you sure you want to do this in front of us?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "小雅，你敷着面膜还笑我，你那张脸白得像要去唱戏。",
+      "en": "Xiaoya, you're laughing at me with a face mask on—your face is white like you're about to go on stage at the opera.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（视频里）面膜是我的工作，你的体测是我的娱乐。",
+      "en": "(On video) The face mask is my job; your body scan is my entertainment.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "好了！我跟你们说，体脂率百分之二十八，肌肉量偏低。",
+      "en": "Done! OK, body fat 28 percent, muscle mass on the low side.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "二十八？你们帮我分析分析，这算什么水平？综合评分几分？",
+      "en": "Twenty-eight? Help me analyze this—what level is that? Overall score out of ten?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "女性一般二十到二十五比较好，男性还要再低一点。你嘛，六分吧，不算差。",
+      "en": "For women, about 20 to 25 is good; for men, a bit lower. You're... a six, I'd say. Not bad.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "六分？那不是我上次给相亲对象打的分吗？这报应来得也太快了。",
+      "en": "A six? That's the score I gave my last blind date! Karma came quick.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-ying"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（视频里）打住，你又自己笑场了。阿诚，说重点，她该怎么减。",
+      "en": "(On video) Stop, you're cracking yourself up again. Acheng, get to the point—how does she lose weight?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-chang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "很简单，每天吃进去的热量总量，要小于消耗的。两边相等，体重就不变；吃多了，就长肉。",
+      "en": "Simple. Your total calories eaten each day must be less than what you burn. If they're equal, your weight stays the same; eat more, and you gain.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "这不就是我们理财说的收支平衡嘛。花的比赚的少，才攒得下钱。",
+      "en": "That's just balancing income and spending, like in wealth management. Spend less than you earn, and you can save.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的！你这个比方比我的还好，我回头讲给学员听。",
+      "en": "Exactly! Your analogy's better than mine—I'll use it with my clients.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（视频里）那要练多久？一天两个小时，她肯定坚持不了。",
+      "en": "(On video) How long does she have to train? Two hours a day, she'll never keep it up.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "时间长短不是重点，关键是强度。二十分钟练到位，比在跑步机上走一个小时有用。",
+      "en": "How long isn't the point—intensity is. Twenty minutes done properly beats walking on a treadmill for an hour.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "那我练什么？上次我自己办了卡，天天骑单车，骑了一个月，一斤没掉。",
+      "en": "Then what do I do? Last time I got a membership myself and rode the bike every day for a month—didn't lose a single jin.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你身体早适应了。动作得经常变换，今天练腿，明天练背，让肌肉猜不到你要干嘛。",
+      "en": "Your body adapted long ago. You need to switch exercises often: legs today, back tomorrow—keep your muscles guessing.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（视频里）跟谈恋爱一个道理，太好猜了，对方就没新鲜感了。",
+      "en": "(On video) Same as dating: too predictable and the other person gets bored.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "律师大人，你现在什么事都能扯到谈恋爱上。看来那位大学老师……",
+      "en": "Your Honor the lawyer, everything leads back to dating with you now. So that university teacher...",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（视频里）打住。时间线对不上，我们才吃了三次饭。",
+      "en": "(On video) Stop. The timeline doesn't add up—we've only had three dinners.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "还有，练完第二天肌肉酸是正常的，但要是关节那种扎着的疼痛，必须马上停，别硬撑。",
+      "en": "One more thing: sore muscles the next day are normal, but if it's a sharp pain in a joint, stop right away—don't tough it out.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ying-cheng"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "说实话，我那些富人客户，家家都请私教，一节课八百，我以前觉得他们是钱多烧的。",
+      "en": "Honestly, my wealthy clients all have personal trainers at 800 a session. I used to think they had more money than sense.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qian-duo-shao-de"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我这儿可没那么贵啊。你们怎么这样，把我跟那种私教比。",
+      "en": "I'm not that expensive! How could you compare me to those trainers?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "不是说你贵。我是说，好教练就那么几个，供给少，价格自然高。你的课以后肯定涨价，我得趁现在多买几节。",
+      "en": "I'm not calling you pricey. I mean good trainers are few—low supply, so the price is naturally high. Your classes will go up for sure, so I should buy a bunch now.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（视频里）苏苏，你买个课都要先做市场分析。",
+      "en": "(On video) Susu, you do a market analysis before buying a class.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "说真的，我从成都回来重新带课，最捧场的就是你们俩。",
+      "en": "Seriously, since I came back from Chengdu and started coaching again, you two have been my biggest supporters.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "行了行了，再说我要哭了，一哭体脂率都得涨。",
+      "en": "OK, OK, say any more and I'll cry—and crying will push my body fat up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（视频里）对了，我刚把那位老师的照片发给Coco了，想让她下次见面先认认人。",
+      "en": "(On video) Oh, I just sent that teacher's photo to Coco, so she'd recognize him next time.",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "Coco怎么说？",
+      "en": "What did Coco say?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（视频里）她就回了一句：这不是我大学的论文导师吗？",
+      "en": "(On video) She replied with one line: Isn't that my thesis supervisor from college?",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xiao-chang",
+      "term": "笑场",
+      "pinyin": "xiào chǎng",
+      "meaningEn": "to crack up (when you're supposed to stay serious)",
+      "register": "spoken",
+      "example": "他讲到一半自己先笑场了，大家都没听清结尾。",
+      "exampleEn": "He cracked up halfway through, and no one caught the ending.",
+      "meaningZh": "在不该笑的时候忍不住笑出来",
+      "usageNote": "From theater; used for anyone who can't keep a straight face.",
+      "level": 6
+    },
+    {
+      "id": "expr:ying-cheng",
+      "term": "硬撑",
+      "pinyin": "yìng chēng",
+      "meaningEn": "to force yourself to keep going; tough it out (unwisely)",
+      "register": "spoken",
+      "example": "发烧了就请假，别硬撑着上班。",
+      "exampleEn": "If you have a fever, take the day off—don't drag yourself to work.",
+      "meaningZh": "勉强坚持，不肯放弃",
+      "usageNote": "Usually as advice: 别硬撑.",
+      "level": 6
+    },
+    {
+      "id": "expr:qian-duo-shao-de",
+      "term": "钱多烧的",
+      "pinyin": "qián duō shāo de",
+      "meaningEn": "have more money than sense",
+      "register": "slang",
+      "example": "一杯水卖一百块还有人买，真是钱多烧的。",
+      "exampleEn": "People pay 100 yuan for a glass of water—more money than sense.",
+      "meaningZh": "钱太多了没地方花，才做这种事",
+      "usageNote": "Mocking; use about others, not to their face.",
+      "level": 6
+    },
+    {
+      "id": "expr:bao-ying",
+      "term": "报应",
+      "pinyin": "bào yìng",
+      "meaningEn": "karma; payback",
+      "register": "spoken",
+      "example": "昨天笑他迟到，今天我自己就迟到了，真是报应。",
+      "exampleEn": "Yesterday I laughed at him for being late, today I'm late—karma.",
+      "meaningZh": "做了什么事就得到相应的结果",
+      "usageNote": "In chat, usually a joke about small payback.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "你有没有坚持过一项运动？是什么让你坚持下来，或者放弃的？",
+    "questionEn": "Have you ever stuck with a sport or workout? What kept you going, or made you quit?",
+    "mustUse": [
+      "expr:xiao-chang",
+      "expr:ying-cheng"
+    ],
+    "starter": "我以前练过……",
+    "partnerRole": "acheng"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T05:02:15.607Z",
+  "grading": {
+    "knownCoverage": 0.9448275862068966,
+    "challengeShare": 0.10172413793103448,
+    "coverageByLevel": {
+      "1": 0.6137931034482759,
+      "2": 0.7517241379310344,
+      "3": 0.7982758620689655,
+      "4": 0.8293103448275863,
+      "5": 0.8982758620689655,
+      "6": 0.9448275862068966,
+      "7": 0.9775862068965517
+    },
+    "aboveLevel": [
+      "金属",
+      "把手",
+      "秤",
+      "当着",
+      "敷",
+      "率",
+      "之",
+      "不算",
+      "收支",
+      "攒",
+      "到位",
+      "感",
+      "扯",
+      "关节",
+      "趁",
+      "说真的",
+      "捧场",
+      "导师"
+    ],
+    "gradedAt": "2026-12-13T05:02:15.629Z"
+  }
+}

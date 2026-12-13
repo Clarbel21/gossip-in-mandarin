@@ -77,7 +77,11 @@ async function main([seriesId, nArg, ...extra]) {
   // The story's difficulty follows the coverage phase: HSK 5 until it's mostly covered, then 6.
   const level = Math.min(focusLevel(coverage), Number(process.env.GEN_MAX_LEVEL || 6));
   console.log(`Writing at HSK ${level} (focus on HSK ${level} words and grammar)`);
-  const focus = pickFocus(coverage, { level, seed: `${seriesId}-${n}` });
+  // Every HSK 5–6 word is already in the app (stories + drills), and the words still missing
+  // from stories are the hard-to-use ones (军舰, 首相…), which made the writer force them in.
+  // So by default no focus words; set GEN_FOCUS_WORDS=N to ask for N again.
+  const focusCount = Number(process.env.GEN_FOCUS_WORDS || 0);
+  const focus = pickFocus(coverage, { level, seed: `${seriesId}-${n}`, words: { [level]: focusCount } });
   const episode = await generateEpisode({
     series,
     n,

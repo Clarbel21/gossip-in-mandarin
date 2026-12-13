@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-030",
+  "seriesId": "set-01",
+  "episode": 30,
+  "level": 6,
+  "title": "谁装的灯",
+  "teaser": "摔人的黑手查出来了，小七第一次发火停工，可钱总一个电话就把水搅浑了。",
+  "teaserEn": "The culprit behind the broken light is exposed—Xiaoqi loses her temper and halts the shoot, until one phone call from the producer turns everything upside down.",
+  "previously": "上一集新来的灯光师夜里从梯子上摔下来，老赵半夜冲到灯架前问\"这灯谁装的\"，全场没人敢接话。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，进来进来，把门关上。我有小道消息。",
+      "en": "Xiaoqi, come in, close the door. I've got an inside tip.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "又怎么了？我先说啊，我本子上记着呢，今天排得满满的。",
+      "en": "What now? Just so you know, it's all in my notebook—my day is packed.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "你猜怎么着？道具组翻出一张旧采购单——那个灯架是十年前的旧货，为了省钱又拿出来用的。",
+      "en": "Guess what? The props team dug up an old purchase list—that light stand is ten-year-old equipment, pulled back out to save money.",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等一下。第一，这灯架报修过两次，我记着日期呢；第二，采购单上签字的是道具组长。",
+      "en": "Hold on. First, this stand had two repair reports—I noted the dates. Second, the one who signed the purchase form was the props team leader.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "对，可他一直喊冤，说是钱总把预算压得死死的，不批钱买新的他能怎么办。这事儿遮瑕都盖不住。",
+      "en": "Right, but he keeps crying innocence, saying Mr. Qian squeezed the budget to the bone—without approval for new ones, what could he do? This can't be covered up with concealer.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "离谱。摔的是人，他省的是几个灯架的钱。",
+      "en": "That's outrageous. Someone got hurt, and what he saved was the cost of a couple of light stands.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:li-pu"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "我跟你们说一句：那灯的钢丝早就亮红灯了，报修单我看过。剧组嘛，谁心里没数。",
+      "en": "Let me tell you: the wire on that lamp was a red flag long ago. I've seen the repair requests. On a set, everyone knows.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:liang-hong-deng"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "哎哎，道具组长来了，脸黑得跟锅底似的——",
+      "en": "Hey, the props chief is here, face black as the bottom of a pot—",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "张哥，你先别急着走，我有话问你。",
+      "en": "Zhang, don't rush off, I have questions for you.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "他瞪我呢，说我嘴快，把采购单的事全捅出去了。还说你倒好，坐在监视器后面，管不着他死活。",
+      "en": "He's glaring at me, says I've got a big mouth and leaked the purchase order. And he says you've got it easy, sitting behind the monitor, it's none of your business what happens to him.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-dao-hao"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "张哥，你还好意思说？人从梯子上摔下来，疼成那样，你还有脸喊冤？",
+      "en": "Zhang, you've got the nerve to say that? Someone fell off a ladder and is in that much pain, and you're crying unfair?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hai-hao-yi-si-shuo"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "他不吭声了，嘴里还嘟囔：停工一天，工期谁负责？",
+      "en": "He's gone quiet, still muttering: if we stop for a day, who's responsible for the schedule?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "今天停工，所有器材全面检查，一个灯架都不许漏。安全的事，没得商量。",
+      "en": "We stop work today. Every piece of equipment gets a full check—not one stand gets skipped. When it's safety, there's nothing to negotiate.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laozhao",
+      "text": "小七说得对。剧组嘛，安全是头一位。灯是用来照戏的，不是砸人的，该停就停。",
+      "en": "Xiaoqi's right. On a set, safety comes first. Lamps are for lighting scenes, not for falling on people. Stop if you need to.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "外面有人嘀咕呢，说至于吗，耽误一天工期多少钱。你说说，可真行。",
+      "en": "People outside are muttering—is it really necessary? How much does a day's delay cost? Honestly, some nerve.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ke-zhen-xing",
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "随他们说。省下来的钱又进不了他们口袋，急什么。",
+      "en": "Let them talk. The money saved doesn't go into their pockets—why the rush?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "最绝的是胖哥。搁以前他早跳起来喊再来一条了，今天一句\"早干嘛去了\"，扭头就走。我的天，我头一回见。",
+      "en": "The most amazing thing was Fatty the director. Before, he'd have jumped up yelling \"one more take.\" Today he just said \"why didn't you do this earlier,\" turned and left. My god, first time I've ever seen that.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他心里有数。真出了大事，他比谁都清楚后果。",
+      "en": "He knows what's what. If something serious really happened, he understands the consequences better than anyone.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "哎你手机——钱总？接啊。",
+      "en": "Hey, your phone—it's Mr. Qian? Answer it.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "（学钱总的腔调）“平台说了，停工一天，扣一天的钱。”——就这一句，挂了。",
+      "en": "(imitating Mr. Qian) \"The platform says every day you stop, they dock a day's pay.\" That's all, then he hung up.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "……好啊。我为了安全停工，倒成了我的错？",
+      "en": "…Great. I stop work for safety, and somehow it's my fault?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "他这就是冲你来的。上次你拆他台，他一直没忘呢。",
+      "en": "He's got it in for you. He never forgot the time you called him out.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "这不是自作自受，这分明是记仇。他记的是我，不是灯架。",
+      "en": "This isn't me getting what I asked for—this is him holding a grudge. What he remembers is me, not the light stands.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zi-zuo-zi-shou",
+        "expr:ji-chou"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "那接下来呢？他真敢扣，你还敢再停吗？",
+      "en": "So what now? Does he really dare dock your pay—and would you dare stop the shoot again?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "要停还得停。钱的事我去跟平台谈，安全的事，我一步都不让。",
+      "en": "If we have to stop, we stop. I'll talk money with the platform, but on safety I won't give an inch.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:liang-hong-deng",
+      "term": "亮红灯",
+      "pinyin": "liàng hóng dēng",
+      "meaningEn": "to raise a red flag; to signal a warning that something is going wrong",
+      "register": "spoken",
+      "example": "医生说我最近熬夜太多，身体亮红灯了。",
+      "exampleEn": "The doctor said I've been staying up too late lately—my health is waving a red flag.",
+      "meaningZh": "发出危险的警报，预示要出问题",
+      "usageNote": "Often used figuratively for problems in work, health, relationships. Neutral, very common in speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-dao-hao",
+      "term": "你倒好",
+      "pinyin": "nǐ dào hǎo",
+      "meaningEn": "sarcastic \"nice going, you\" / \"look at you\" — blames someone for being comfortably uninvolved",
+      "register": "spoken",
+      "example": "我加班到半夜，你倒好，睡得香得很。",
+      "exampleEn": "I'm working overtime till midnight, and you—you're sleeping like a baby.",
+      "meaningZh": "反话，指责对方轻松自在、事不关己",
+      "usageNote": "Sarcastic, mildly confrontational. Used when someone affected by a problem acted carefree about it.",
+      "level": 6
+    },
+    {
+      "id": "expr:hai-hao-yi-si-shuo",
+      "term": "还好意思说",
+      "pinyin": "hái hǎo yìsi shuō",
+      "meaningEn": "\"and you have the nerve to say that?\" — calling out someone's shamelessness",
+      "register": "spoken",
+      "example": "作业全让我帮你写的，你还还好意思说考砸了怪我？",
+      "exampleEn": "I wrote your homework for you, and you dare blame me for your bad grade?",
+      "meaningZh": "指责对方没脸说这种话",
+      "usageNote": "Direct and confrontational; shows anger or contempt at someone's hypocrisy.",
+      "level": 6
+    },
+    {
+      "id": "expr:ke-zhen-xing",
+      "term": "可真行",
+      "pinyin": "kě zhēn xíng",
+      "meaningEn": "sarcastic \"oh, that's really something\" — expressing disbelief at someone's behavior",
+      "register": "spoken",
+      "example": "借我的车还回来油箱是空的，你可真行。",
+      "exampleEn": "You borrowed my car and returned it with an empty tank—really something.",
+      "meaningZh": "反话，讽刺对方的行为离谱",
+      "usageNote": "Sarcastic. Can be light teasing or real contempt depending on tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhi-yu-ma",
+      "term": "至于吗",
+      "pinyin": "zhìyú ma",
+      "meaningEn": "\"is it really worth it?\" / \"does it have to come to that?\"",
+      "register": "spoken",
+      "example": "不就是输了一局游戏吗，气成这样，至于吗？",
+      "exampleEn": "You lost one round of a game and you're this angry? Seriously?",
+      "meaningZh": "质疑对方反应过度，不值得这样",
+      "usageNote": "Very common; mild pushback against someone overreacting. Not rude, but can sting.",
+      "level": 5
+    },
+    {
+      "id": "expr:zi-zuo-zi-shou",
+      "term": "自作自受",
+      "pinyin": "zì zuò zì shòu",
+      "meaningEn": "to reap what you sow; to suffer the consequences of your own actions",
+      "register": "neutral",
+      "example": "他非要熬夜打游戏，第二天头疼，那不是自作自受嘛。",
+      "exampleEn": "He insisted on staying up all night gaming and got a headache the next day—that's what he gets.",
+      "meaningZh": "自己做的事情，后果自己承担",
+      "usageNote": "Common idiom, judgmental tone—implies the person deserved what happened. Use carefully.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:li-pu",
+    "expr:dang-hui-shi",
+    "expr:ji-chou"
+  ],
+  "mission": {
+    "question": "小七停工整改到底对不对？安全第一，可平台一天扣一天的钱——你要是小七，你停不停？",
+    "questionEn": "Was Xiaoqi right to shut down production over the faulty equipment? Safety first—but the platform docks a day's pay for every day stopped. If you were her, would you stop the shoot?",
+    "mustUse": [
+      "expr:zhi-yu-ma",
+      "expr:zi-zuo-zi-shou"
+    ],
+    "starter": "要我说，这事可真行，我觉得……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:30:44.172Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.918918918918919,
+    "challengeShare": 0.13814432989690723,
+    "coverageByLevel": {
+      "1": 0.5738045738045738,
+      "2": 0.7442827442827443,
+      "3": 0.83991683991684,
+      "4": 0.8648648648648649,
+      "5": 0.9002079002079002,
+      "6": 0.918918918918919,
+      "7": 0.9708939708939709
+    },
+    "aboveLevel": [
+      "道具",
+      "冤",
+      "预算",
+      "遮",
+      "钢",
+      "丝",
+      "剧组",
+      "哎",
+      "瞪",
+      "捅",
+      "监视",
+      "梯子",
+      "器材",
+      "砸",
+      "耽误",
+      "搁",
+      "扭头",
+      "腔",
+      "分明"
+    ],
+    "gradedAt": "2026-12-13T03:38:38.660Z"
+  }
+}

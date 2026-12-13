@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-024",
+  "seriesId": "neighbors-01",
+  "episode": 24,
+  "level": 6,
+  "title": "402被告了？",
+  "teaser": "402周先生被人起诉，全楼传得沸沸扬扬，结果真相一句就把大家说懵了。",
+  "teaserEn": "Mr. Zhou from 402 is being sued — rumors fly through the building until one sentence leaves everyone stunned.",
+  "previously": "小唐接手驿站第一周手忙脚乱，刘阿姨帮倒忙摔破了402周先生的包裹，里面掉出来一封律师函。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，出大事了——业主群炸了，有人拍了张法院传票的照片，说是402的周先生被人告了。",
+      "en": "Chen, something huge happened — the owners' group chat exploded. Someone posted a photo of a court summons. They say it's Mr. Zhou from 402, and he's being sued.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "何止炸了！从王奶奶把照片发进群那一刻起，我这嗓子都喊哑了。这像话吗？",
+      "en": "Exploded? It's been on fire! Ever since Granny Wang posted that photo, I've been shouting myself hoarse. Is that acceptable?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，你那二十条语音都能剪成一期电台节目了，一条接一条，跟机关枪扫射似的。",
+      "en": "Those twenty voice messages of yours could be cut into a whole radio show — one after another, like machine-gun fire.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，现在全楼都在传闲话，有说他半夜吵人的，有说他欠钱不还的，越传越离谱。",
+      "en": "Let me be reasonable here. The whole building is gossiping now — some say he makes noise at night, some say he owes money. It keeps getting wilder.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-xian-hua"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "现在群里猜测和八卦全搅在一起了，谣言一天能变出三个版本，再传都能写小说了。",
+      "en": "The guesses and gossip have all gotten mixed together. The rumor changes version three times a day — keep this up and it'll be a novel.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……法院要找你，直接打你登记的手机就行，用不着满楼贴信儿。消息捂得这么严，是谁走漏的风声呢？",
+      "en": "Hmm... if the court wants you, they just dial the phone number on file. No need to spread word through the whole building. It was kept so tight — who leaked it?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "这儿前几天还来过一个盖红章的大信封——这算内部消息了，我可什么都没说啊。",
+      "en": "A big envelope with a red seal came through here a few days ago — but that's insider information now. I didn't say a thing.",
+      "tone": "confiding",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:nei-bu-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，'内部消息'四个字都说出口了，还什么都没说呢？",
+      "en": "Chen, you literally just said the words 'insider information' — how is that saying nothing?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nei-bu-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "依我看，八成是欠债，要不就是物业费——你说是不是？",
+      "en": "The way I see it, it's probably a debt issue, or maybe unpaid property fees — don't you think?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "要是为点鸡毛蒜皮的事闹上法庭，那不是小题大做嘛。",
+      "en": "If it's gone to court over trivial stuff, isn't that making a mountain out of a molehill?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-shang-fa-ting",
+        "expr:xiao-ti-da-zuo"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，人家关起门的事你了解多少就下结论？你这是看热闹不嫌事大。",
+      "en": "Xiao Tang, how much do you actually know about what goes on behind their closed door? You're just enjoying the drama.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这就跟快递一样，地址写错一个字，件就送不到。兄弟俩能走到这一步，件件都有前因。",
+      "en": "Hmm... it's just like parcels. One wrong character in the address and it never arrives. Two brothers getting to this point — every piece has its backstory.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "可不嘛，听说兄弟俩早就翻脸了，好几年不来往，家里提一嘴都不行。",
+      "en": "Exactly — I heard the brothers fell out with each other ages ago. Years without contact; the family can't even mention it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-lian"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "哟，你这消息比我还灵通？",
+      "en": "Oh? You're better informed than I am?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "唉，家丑不可外扬，闹到这一步，谁看了不闹心哟。",
+      "en": "Sigh... family shame shouldn't be aired outside. Seeing it come to this, who wouldn't feel awful?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jia-chou-bu-ke-wai-yang",
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "嘘——说曹操曹操到，周先生本人这就来了，就在驿站门口取件……",
+      "en": "Shh — speak of the devil. Mr. Zhou himself is walking up right now, picking up a parcel at the station door...",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "完了完了，他冷笑一声，冲我们一句：'你们倒好，猜了一上午。'然后自己说：告他的是他亲哥。",
+      "en": "Oh no. He sneered at us: 'Nice going — you spent all morning guessing.' Then he said it himself: the one suing him is his own older brother.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "liuayi",
+      "text": "亲哥？！不会吧，我猜了半天，方向全错了？",
+      "en": "His own brother?! No way — I guessed all morning and got the direction completely wrong?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他还让我们别瞎传、别帮倒忙。可传票都送到家门口了，这忙我们怎么帮啊。",
+      "en": "He also told us to stop spreading it and to stop 'helping.' But the summons is already at his front door — how exactly are we supposed to help?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bang-dao-mang"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……亲兄弟对簿公堂，我在这儿干了十年，还真是头一回碰上。",
+      "en": "Hmm... brothers facing each other in court — in ten years here, that's honestly a first for me.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "要我说多半是房子的事。你看孙大爷，为了抢业委会那点权力，跟我斗了多少年——亲情碰上利益，硬气不了。",
+      "en": "If you ask me, it's probably about the apartment. Look at Uncle Sun — he fought me for years over that little bit of power on the owners' committee. Family bonds don't stand up to money.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……以前一封信走半个月，如今一句话一秒钟就传遍全楼。咱们看热闹归看热闹，别添乱。",
+      "en": "Hmm... a letter used to take half a month; now one sentence spreads round the building in a second. Watch the drama if you like, but don't add to the mess.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……我就不该问。亲哥告亲弟，这里头到底藏着什么？越想越睡不着。",
+      "en": "...I shouldn't have asked. A brother suing his own brother — what on earth is hidden in there? The more I think about it, the less I can sleep.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chuan-xian-hua",
+      "term": "传闲话",
+      "pinyin": "chuán xián huà",
+      "meaningEn": "to gossip; to spread idle talk about others",
+      "register": "spoken",
+      "example": "她最爱在楼道里跟邻居传闲话，谁家的事她都知道。",
+      "exampleEn": "She loves gossiping with the neighbors in the hallway — she knows everything about everyone.",
+      "meaningZh": "在背后议论、传播别人的私事",
+      "usageNote": "Very common in daily speech, slightly disapproving but mild. Often used about neighbors or colleagues.",
+      "level": 6
+    },
+    {
+      "id": "expr:nei-bu-xiao-xi",
+      "term": "内部消息",
+      "pinyin": "nèibù xiāoxi",
+      "meaningEn": "inside information; insider news",
+      "register": "spoken",
+      "example": "他总有内部消息，新款手机什么时候发布，他比官网说得还准。",
+      "exampleEn": "He always has inside info — he knows when the new phone drops more accurately than the official site.",
+      "meaningZh": "只有内部人知道的、没公开的消息",
+      "usageNote": "Common and casual, often said with a hint of pride or mystery. In serious financial contexts it can be legally sensitive.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-shang-fa-ting",
+      "term": "闹上法庭",
+      "pinyin": "nào shàng fǎtíng",
+      "meaningEn": "to end up in court; to take a dispute to court",
+      "register": "spoken",
+      "example": "两家为了半堵墙的拆迁款，最后居然闹上了法庭。",
+      "exampleEn": "The two families ended up in court over the compensation for half a wall's demolition.",
+      "meaningZh": "矛盾升级到打官司的地步",
+      "usageNote": "Implies the conflict escalated beyond normal resolution; carries a sense of 'things got ugly.' Common in gossip and news talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-ti-da-zuo",
+      "term": "小题大做",
+      "pinyin": "xiǎo tí dà zuò",
+      "meaningEn": "to make a mountain out of a molehill",
+      "register": "spoken",
+      "example": "不就迟到了两分钟吗，经理非要开会检讨，真是小题大做。",
+      "exampleEn": "He was just two minutes late, and the manager insisted on a whole review meeting — talk about making a big deal of nothing.",
+      "meaningZh": "把小事当大事来处理，反应过度",
+      "usageNote": "Everyday idiom, mildly critical. Use it when someone overreacts to something trivial; not rude but can offend the person you're describing.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-lian",
+      "term": "翻脸",
+      "pinyin": "fān liǎn",
+      "meaningEn": "to fall out with someone; to turn hostile suddenly",
+      "register": "spoken",
+      "example": "合作三年，因为一笔账没算清，他俩说翻脸就翻脸。",
+      "exampleEn": "Three years of cooperation, and over one unsettled bill they turned on each other just like that.",
+      "meaningZh": "突然跟人闹掰、变得敌对",
+      "usageNote": "Very common. Often used with 跟/和: '跟朋友翻了脸'. Emphasizes the suddenness of the break.",
+      "level": 6
+    },
+    {
+      "id": "expr:jia-chou-bu-ke-wai-yang",
+      "term": "家丑不可外扬",
+      "pinyin": "jiā chǒu bù kě wài yáng",
+      "meaningEn": "family shame should not be aired outside; don't wash dirty linen in public",
+      "register": "spoken",
+      "example": "两口子吵架关起门解决就行，闹到公司去，家丑不可外扬啊。",
+      "exampleEn": "If a couple fights, settle it behind closed doors — don't drag it to the office. Family shame shouldn't go public.",
+      "meaningZh": "家里不好的事不应该让外人知道",
+      "usageNote": "A traditional saying, still very much alive in daily talk. Often used when elders urge family members to keep disputes private.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:nao-xin",
+    "expr:bang-dao-mang"
+  ],
+  "mission": {
+    "question": "亲哥把亲弟告上法庭，你觉得是兄弟能有什么深仇大恨，还是外人根本不该插手、让他们自己解决？站哪边？",
+    "questionEn": "A brother suing his own brother — do you think there must be some deep grudge, or should outsiders just stay out of it? Which side are you on?",
+    "mustUse": [
+      "expr:jia-chou-bu-ke-wai-yang",
+      "expr:xiao-ti-da-zuo"
+    ],
+    "starter": "我倒觉得……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:08:59.975Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9110671936758893,
+    "challengeShare": 0.13043478260869565,
+    "coverageByLevel": {
+      "1": 0.5731225296442688,
+      "2": 0.7075098814229249,
+      "3": 0.7747035573122529,
+      "4": 0.8320158102766798,
+      "5": 0.8774703557312253,
+      "6": 0.9110671936758893,
+      "7": 0.9683794466403162
+    },
+    "aboveLevel": [
+      "业",
+      "主",
+      "告",
+      "嗓子",
+      "哑",
+      "谱",
+      "八卦",
+      "搅",
+      "谣言",
+      "捂",
+      "走漏",
+      "依",
+      "要不",
+      "蒜",
+      "看热闹",
+      "灵通",
+      "唉",
+      "冷笑",
+      "瞎",
+      "堂",
+      "碰上",
+      "斗",
+      "亲情"
+    ],
+    "gradedAt": "2026-12-13T04:37:57.751Z"
+  }
+}

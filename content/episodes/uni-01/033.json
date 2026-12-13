@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-033",
+  "seriesId": "uni-01",
+  "episode": 33,
+  "level": 6,
+  "title": "半夜三点睡不着",
+  "teaser": "老王失眠到天亮，婷婷连夜整理证据，阿凯劝他别连累队友——大刘突然发来一条消息。",
+  "teaserEn": "Lao Wang can't sleep, Tingting preps the evidence overnight, Akai warns about dragging teammates in — then Daliu texts out of nowhere.",
+  "previously": "线索指向学生会副主席。主席说他早有怀疑，还当面问老王：会上，你能不能站出来当证人？",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，我睡不着，翻来覆去俩小时了，满脑子都是主席那句\"你到底当不当证人\"。",
+      "en": "Guys, I can't sleep. Tossed and turned for two hours — all I can think about is the chairman asking me whether I'll testify.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我一直在犯嘀咕，他那句话听着不像问我，像是……警告我别乱站队。",
+      "en": "I keep having this nagging feeling — that didn't sound like a question, more like a warning not to pick the wrong side.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "老王你能不能别凌晨三点发语音，我被吵醒了，索性打开电脑。",
+      "en": "Lao Wang, stop sending voice messages at 3 a.m. You woke me up, so I just opened my laptop.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理，材料我昨晚就整理好了。时间线、聊天记录，一二三列得清清楚楚，这事才能往下查。",
+      "en": "Honestly, I finished sorting the materials last night. Timeline, chat logs — laid out clearly one by one. That's the only way this can move forward.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "婷婷，你大半夜爬起来帮我弄这个，我都不好意思了。",
+      "en": "Tingting, you got up in the middle of the night for this — I feel embarrassed.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "你别多想，我就是顺手帮个忙，反正我也睡不着。",
+      "en": "Don't overthink it. I just helped out in passing — couldn't sleep anyway.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "哎，都在呢？我压低点儿声啊，我跟我篮球队那哥们儿喝了顿酒，有点事。",
+      "en": "Hey, everyone's here? Let me keep my voice down — I had drinks with my teammate, and something's up.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "他摆明了是被人拿来当挡箭牌的，自己都不知道名单上为什么排在大刘后面。",
+      "en": "He was clearly being used as a shield — he has no idea why he's ranked right after Daliu on the list.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "所以我劝你，老王，别去作证。万一输了，会连累整个队，往后谁也别想安稳。",
+      "en": "So my advice, Lao Wang: don't testify. If we lose, it'll drag the whole team down, and nobody gets any peace afterwards.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:lian-lei"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，现在不是拆台的时候。你打感情牌，我讲证据，两边根本不冲突。",
+      "en": "Honestly, now is not the time to undermine each other. You play the sympathy card, I present evidence — they don't conflict.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-tai"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "你们俩一个往东一个往西，我心里特别憋屈。不作证，大刘白背锅；作证，队伍遭殃。",
+      "en": "You two are pulling in opposite directions and I feel so stuck. If I don't testify, Daliu takes the blame for nothing. If I do, the team suffers.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-qu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正怎么选都是错，你说我图什么呢？",
+      "en": "Either way I'm wrong — so what's the point?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "那你能拍胸脯打包票，说主席不会秋后算账吗？你敢吗？",
+      "en": "Then can you pound your chest and guarantee the chairman won't settle scores later? Do you dare?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-bao-piao",
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "没人能打包票，这我承认。话说回来，怕这怕那，奖学金的黑幕就永远捂着了。",
+      "en": "No one can guarantee that, fine. But then again — if we keep being scared of this and that, the scandal stays buried forever.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:da-bao-piao",
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "……算了，我豁出去了，明天一早直接去找陈老师。",
+      "en": "…Fine. I'm going all in — first thing tomorrow, straight to Teacher Chen.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:huo-chu-qu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "行吧，你是班长，你说了算。",
+      "en": "Fine, you're the monitor, it's your call.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "真到那一步，我陪你一起去补台，别一个人逞英雄。",
+      "en": "If it comes to that, I'll go with you and back you up. Don't play the lone hero.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "哎，等等，手机震了……是大刘？就是那个从来不回消息的大刘？",
+      "en": "Wait — my phone buzzed… It's Daliu? The Daliu who never replies?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "他说：\"奖学金我不要了，你们别为我闹了。\"",
+      "en": "He says: \"I don't want the scholarship. Stop making a fuss for my sake.\"",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tingting",
+      "text": "不会吧，一个星期不回消息，半夜三点突然认怂？这不合常理。",
+      "en": "No way. Silent for a week, then suddenly backing down at 3 a.m.? That doesn't add up.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，你们猜他是真想通了，还是有人给他递话了？",
+      "en": "Hilarious. So did he genuinely see the light, or did someone pass him a message?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "总之他肯定知道点什么。明天，咱们得先去找大刘。",
+      "en": "Anyway, he definitely knows something. Tomorrow we go to Daliu first.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:lian-lei",
+      "term": "连累",
+      "pinyin": "lián lěi",
+      "meaningEn": "to drag someone else into trouble; to implicate",
+      "register": "spoken",
+      "example": "你别替他撒谎，小心连累自己。",
+      "exampleEn": "Don't lie for him — you might get dragged into it yourself.",
+      "meaningZh": "因自己的事让别人跟着受损失或麻烦",
+      "usageNote": "Common everyday word; used when warning that one's actions will hurt others. Neutral tone, slightly serious.",
+      "level": 5
+    },
+    {
+      "id": "expr:huo-chu-qu",
+      "term": "豁出去",
+      "pinyin": "huō chu qu",
+      "meaningEn": "to go all in; to throw caution to the wind",
+      "register": "spoken",
+      "example": "为了过面试，我豁出去了，天天练到半夜。",
+      "exampleEn": "To pass the interview I went all in, practicing until midnight every day.",
+      "meaningZh": "不顾一切，下定决心冒险做某事",
+      "usageNote": "Very common spoken phrase for a decisive, risky move. Energetic, slightly dramatic tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:chai-tai",
+      "term": "拆台",
+      "pinyin": "chāi tái",
+      "meaningEn": "to undermine someone; to sabotage their plan",
+      "register": "spoken",
+      "example": "我正跟老板谈加薪呢，你别在旁边拆台。",
+      "exampleEn": "I'm negotiating a raise with the boss — don't undermine me.",
+      "meaningZh": "故意拆别人的台，让事情办不成",
+      "usageNote": "Informal; used when someone's action ruins another's effort, often within a group. Mildly accusatory.",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-ming-le",
+      "term": "摆明了",
+      "pinyin": "bǎi míng le",
+      "meaningEn": "clearly; obviously; making no attempt to hide it",
+      "register": "spoken",
+      "example": "他摆明了不想去，就别勉强他了。",
+      "exampleEn": "He clearly doesn't want to go — stop pushing him.",
+      "meaningZh": "明摆着，态度或事实非常明显",
+      "usageNote": "Very common in spoken Chinese, often with slight annoyance or certainty about someone's intentions.",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-qu",
+      "term": "憋屈",
+      "pinyin": "biē qu",
+      "meaningEn": "to feel wronged and unable to vent; frustrated",
+      "register": "spoken",
+      "example": "明明是他迟到，挨批的却是我，太憋屈了。",
+      "exampleEn": "He was the one late, but I got scolded — so unfair.",
+      "meaningZh": "心里有委屈或不满，说不出来",
+      "usageNote": "Very common emotional word; describes pent-up frustration when treated unfairly. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-bao-piao",
+      "term": "打包票",
+      "pinyin": "dǎ bāopiào",
+      "meaningEn": "to guarantee; to give one's firm assurance",
+      "register": "spoken",
+      "example": "这事能不能成，我可不敢打包票。",
+      "exampleEn": "I can't guarantee this will work out.",
+      "meaningZh": "对事情的结果作出肯定的保证",
+      "usageNote": "Often used in the negative (没人能打包票) to say nobody can be sure. Conversational.",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-shuo-hui-lai",
+      "term": "话说回来",
+      "pinyin": "huà shuō huí lái",
+      "meaningEn": "but then again; on the other hand",
+      "register": "spoken",
+      "example": "这房子贵是贵，话说回来，位置确实好。",
+      "exampleEn": "The place is pricey — but then again, the location is great.",
+      "meaningZh": "换一个角度再说，用于转折",
+      "usageNote": "Common discourse marker to bring the conversation back or add a contrasting point. Neutral.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:pai-xiong-pu",
+    "expr:fan-di-gu",
+    "expr:bu-tai"
+  ],
+  "mission": {
+    "question": "阿凯怕连累队友，婷婷说该豁出去查到底——换你，你会劝老王作证还是劝他算了？",
+    "questionEn": "Akai fears dragging his teammates in, Tingting says they should go all in — would you tell Lao Wang to testify or to let it go?",
+    "mustUse": [
+      "expr:lian-lei",
+      "expr:huo-chu-qu"
+    ],
+    "starter": "我觉得吧，老王应该……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:00:12.804Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9368421052631579,
+    "challengeShare": 0.11052631578947368,
+    "coverageByLevel": {
+      "1": 0.5921052631578947,
+      "2": 0.7447368421052631,
+      "3": 0.8342105263157895,
+      "4": 0.8789473684210526,
+      "5": 0.9105263157894737,
+      "6": 0.9368421052631579,
+      "7": 0.9815789473684211
+    },
+    "aboveLevel": [
+      "翻来覆去",
+      "证人",
+      "凌晨",
+      "索性",
+      "顺手",
+      "哎",
+      "不知",
+      "安稳",
+      "遭殃",
+      "算账",
+      "幕",
+      "捂",
+      "一早",
+      "震",
+      "从来不",
+      "常理"
+    ],
+    "gradedAt": "2026-12-13T02:29:50.415Z"
+  }
+}

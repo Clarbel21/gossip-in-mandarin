@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-020",
+  "seriesId": "dating-01",
+  "episode": 20,
+  "level": 6,
+  "title": "阿诚要走",
+  "teaser": "阿诚为了Coco要离开深圳，可他一走，火锅店的三成股份怎么办？三个人第一次为钱红了脸。",
+  "teaserEn": "Acheng announces he's moving to Coco's city—but what happens to his stake in the hotpot shop? For the first time, the three friends argue about money.",
+  "previously": "阿诚和Coco异地两个月，人瘦了一圈。他把健身房的私教课全退了，下周五的机票也选好了。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "锅都还没开呢，但我实在憋不住了，我跟你们说个事。",
+      "en": "The pot's not even boiling yet, but I can't hold it in anymore—let me tell you guys something.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我订了下周五的机票，搬去Coco那个城市。这次真的不一样。",
+      "en": "I booked a ticket for next Friday. I'm moving to Coco's city. This time it's really different.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "等等，搬过去？合着你是要离开深圳了？",
+      "en": "Wait, moving there? So you're leaving Shenzhen?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "都谈好了！Coco在一所中文培训机构当老师，那边还要建新校区，正缺人。",
+      "en": "It's all settled! Coco teaches at a Chinese-language training school, and they're building a new campus—short on staff.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。我就问一句——股份呢？",
+      "en": "Hold it. One question—what about your shares?",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "呃……股份这个事，我这不是还没来得及说嘛。",
+      "en": "Uh... about the shares, I just... haven't gotten around to mentioning it yet.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？机票都订好了，股份的事你一个字没提。时间线对不上。",
+      "en": "Where's the evidence? The ticket's booked, but you never said a word about the shares. The timeline doesn't add up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "我想着先说好消息嘛。哎呀，先吃菜先吃菜。",
+      "en": "I wanted to share the good news first. Come on, let's just eat for now.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "你们帮我分析分析：店里流水刚回暖，阿诚占三成，他一走，资金链多悬。",
+      "en": "Help me run the numbers: the shop's revenue just recovered, Acheng holds thirty percent—if he leaves, our cash flow is hanging by a thread.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "亲兄弟明算账。越是朋友，越要现在把数算清楚。",
+      "en": "Even brothers keep clear accounts. The closer the friends, the more we need to settle the numbers now.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:qin-xiong-di-ming-suan-zhang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样？我人还没走呢，就跟我算钱，太伤和气了吧！",
+      "en": "How can you two be like this? I haven't even left yet and you're already splitting the money—this really hurts the friendship!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我这不叫较真，是怕你吃亏！三成股份放着不管，回头谁管？",
+      "en": "This isn't me being nitpicky—I'm afraid you'll get the short end! Thirty percent left hanging, who deals with it later?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "行了行了，我说一句你们顶一句，我连说话的份儿都没有了？",
+      "en": "Okay, okay! Every time I speak you two gang up on me—do I not even get a say anymore?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "一个钻牛角尖，一个太较真。话说回来，钱的事，真拖不得。",
+      "en": "One's going down a rabbit hole, the other's too nitpicky. That said, the money thing really can't wait.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "再吵下去我可要翻脸了啊，我今天本来是想好好告别的。",
+      "en": "Keep this up and I'm actually going to lose my temper—I came here planning a nice goodbye.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fan-lian"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "好，不吵。其实我听到风声了——老板好像有意思把店重新盘回去一部分。",
+      "en": "Okay, no fighting. Actually I've heard — the boss seems interested in buying back part of the shop.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ting-dao-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "要不你干脆把股份卖给老板？好聚好散，拿着现金走人多痛快。",
+      "en": "Why not just sell your shares to the boss? Part on good terms, walk away with cash—clean and simple.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hao-ju-hao-san"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "苏苏，你今天怎么这么积极？该不会是在老板面前卖人情吧？",
+      "en": "Susu, why are you so eager today? Don't tell me you're doing the boss a favor here?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "少给我扣帽子！我是真为你着想。",
+      "en": "Don't pin that on me! I'm genuinely thinking of you.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "都别吵了。按规矩来，协议我今晚拟，给两边三十天考虑。",
+      "en": "Stop arguing. We do it properly: I'll draft an agreement tonight and give both sides thirty days to think.",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "连协议都拟好了？你们俩是早有预谋啊。",
+      "en": "The agreement's already getting drafted? You two planned this all along.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "对了，那个大学老师又约我了，一坐下就跟我辩论吃饭该不该AA，饭都吃不安生。",
+      "en": "Oh, and that lecturer asked me out again. The moment we sat down he started debating whether to split the bill — I couldn't eat in peace.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "他还老想把话题往那边带，可惜我不接招。",
+      "en": "He kept trying to steer the conversation that way. Too bad I didn't take the bait.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "你的恋爱哲学是不是就是“先查完证据再动筷子”？",
+      "en": "Is your dating philosophy basically 'verify all the evidence before picking up your chopsticks'?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我的哲学是：先保住钱，再谈感情。你俩学着点。",
+      "en": "My philosophy is: protect the money first, feelings second. You two could learn a thing.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "等等，我手机响了……是……苏苏，是你妈？",
+      "en": "Wait, my phone's ringing... it's... Susu, it's your mom?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "她说……“阿诚那三成股份，别卖给外人，我买。”",
+      "en": "She said... 'Acheng, those thirty percent shares—don't sell to an outsider. I'll buy them.'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "susu",
+      "text": "我妈连火锅店都要掺和？你们说，阿诚该卖老板，还是卖我妈？",
+      "en": "My mom is getting into the hotpot business now? So tell us—should Acheng sell to the boss, or to my mom?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:qin-xiong-di-ming-suan-zhang",
+      "term": "亲兄弟明算账",
+      "pinyin": "qīn xiōngdì míng suàn zhàng",
+      "meaningEn": "even close brothers should keep clear accounts",
+      "register": "spoken",
+      "example": "咱们合伙开店，亲兄弟明算账，合同还是得签。",
+      "exampleEn": "We're opening the shop together—even between close friends, accounts must be clear, so we still need to sign a contract.",
+      "meaningZh": "关系再亲，钱也要算清楚",
+      "usageNote": "Very common when discussing money between family or close friends; it justifies being strict about money, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:shang-he-qi",
+      "term": "伤和气",
+      "pinyin": "shāng héqi",
+      "meaningEn": "to hurt the harmony/friendship",
+      "register": "spoken",
+      "example": "借钱这种事最好一开始说清楚，不然容易伤和气。",
+      "exampleEn": "It's best to be clear about lending money from the start, or it easily hurts the friendship.",
+      "meaningZh": "破坏彼此之间的友好关系",
+      "usageNote": "Used when money or conflict might damage a relationship; often in '别伤和气' or '太伤和气了'.",
+      "level": 6
+    },
+    {
+      "id": "expr:hao-ju-hao-san",
+      "term": "好聚好散",
+      "pinyin": "hǎo jù hǎo sàn",
+      "meaningEn": "to part on good terms",
+      "register": "spoken",
+      "example": "既然都不想干了，咱们好聚好散，别互相为难。",
+      "exampleEn": "Since neither of us wants to continue, let's part on good terms and not make things hard for each other.",
+      "meaningZh": "在一起时好好相处，分开时也客客气气",
+      "usageNote": "Often used about breakups, resignations, or ending partnerships; carries a wish for a clean, friendly exit.",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-zhen",
+      "term": "较真",
+      "pinyin": "jiàozhēn",
+      "meaningEn": "to take things too seriously; to insist on precision",
+      "register": "spoken",
+      "example": "合同里的数字你就得较真，差一个零都是大事。",
+      "exampleEn": "You should be strict about the numbers in a contract—one missing zero is a big deal.",
+      "meaningZh": "认真得过头，非要争个清楚明白",
+      "usageNote": "Can be mildly critical ('你太较真了') or neutral-positive ('这种事就得较真'). Tone depends on context.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-lian",
+      "term": "翻脸",
+      "pinyin": "fān liǎn",
+      "meaningEn": "to suddenly turn hostile; to fall out",
+      "register": "spoken",
+      "example": "就是一句玩笑话，他居然翻脸了。",
+      "exampleEn": "It was just a joke, but he actually got mad and turned on me.",
+      "meaningZh": "突然变脸，跟人闹翻",
+      "usageNote": "Describes an abrupt switch from friendly to angry; often in '翻脸不认人' or '差点翻脸'.",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-ren-qing",
+      "term": "卖人情",
+      "pinyin": "mài rénqíng",
+      "meaningEn": "to do someone a favor for personal gain; to trade on favors",
+      "register": "spoken",
+      "example": "他帮你约那个客户，可不单纯，明摆着是在卖人情。",
+      "exampleEn": "Him setting up that client meeting for you isn't innocent—he's clearly trading favors.",
+      "meaningZh": "故意帮人忙，好让对方欠自己人情",
+      "usageNote": "Slightly cynical; implies the favor isn't free. Often in accusations like '你是不是在卖人情'.",
+      "level": 6
+    },
+    {
+      "id": "expr:ting-dao-feng-sheng",
+      "term": "听到风声",
+      "pinyin": "tīngdào fēngshēng",
+      "meaningEn": "to hear rumors; to get wind of something",
+      "register": "spoken",
+      "example": "我听到风声说公司要搬家，也不知道是真是假。",
+      "exampleEn": "I heard a rumor that the company is moving offices—no idea if it's true.",
+      "meaningZh": "听到消息或传闻（还没被正式确认）",
+      "usageNote": "Neutral, everyday phrase for secondhand news; often followed by checking if it's true.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-bu-zhu",
+      "term": "憋不住",
+      "pinyin": "biē bu zhù",
+      "meaningEn": "unable to hold something in (a secret, words, laughter)",
+      "register": "spoken",
+      "example": "这个笑话太好笑了，我根本憋不住。",
+      "exampleEn": "This joke is too funny—I just can't hold in my laughter.",
+      "meaningZh": "忍不住，藏不住了",
+      "usageNote": "Very colloquial; used for secrets, laughter, or things you just have to say.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "阿诚该把股份卖给老板换现金，还是卖给苏苏妈妈？你觉得朋友之间谈钱到底伤不伤和气？",
+    "questionEn": "Should Acheng sell his shares to the boss for cash, or to Susu's mom? And do you think money talks really hurt friendship?",
+    "mustUse": [
+      "expr:qin-xiong-di-ming-suan-zhang",
+      "expr:shang-he-qi"
+    ],
+    "starter": "要是我的话，我肯定选……因为亲兄弟明算账",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:34:01.523Z",
+  "focus": {
+    "words": [
+      "哲学"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9452054794520548,
+    "challengeShare": 0.10022779043280182,
+    "coverageByLevel": {
+      "1": 0.6415525114155252,
+      "2": 0.7671232876712328,
+      "3": 0.867579908675799,
+      "4": 0.8972602739726028,
+      "5": 0.9223744292237442,
+      "6": 0.9452054794520548,
+      "7": 0.9817351598173516
+    },
+    "aboveLevel": [
+      "股份",
+      "哎呀",
+      "流水",
+      "吃亏",
+      "要不",
+      "着想",
+      "规矩",
+      "拟",
+      "火锅",
+      "掺"
+    ],
+    "gradedAt": "2026-12-13T04:37:55.746Z"
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-024",
+  "seriesId": "fans-01",
+  "episode": 24,
+  "level": 6,
+  "title": "今晚反将一军",
+  "teaser": "寄假料的人浮出水面，三人决定反将一军，让瓜田李下自己跳进坑里。",
+  "teaserEn": "The person who leaked the fake materials is exposed, and the trio decides to fight back—letting GuaTianLiXia walk right into their trap.",
+  "previously": "林晚晚团队回复磊哥：那份收视材料是伪造的，但寄材料的人，他们知道是谁。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "人来了啊？坐稳了，线人刚把寄料那位的名字发我了，全网现在就我一个人知道。",
+      "en": "You're here? Sit tight—the informant just sent me the name of whoever mailed the fake materials. Right now I'm the only one who knows.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！你先别卖关子了，名字呢？快念啊，我都快急死了！",
+      "en": "No, listen to me! Stop stalling—where's the name? Just say it, I'm dying here!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "别糊弄我。你不是号称圈里有人吗，一句话的事，念。",
+      "en": "Don't fob me off. Weren't you the one with connections? Just say the name.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-hu-nong-wo"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "急什么，你猜怎么着？寄材料的就是“瓜田李下”背后的老板本人。",
+      "en": "What's the rush? Guess what—the person who mailed it is the guy behind GuaTianLiXia himself.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:ni-cai-zen-me-zhe"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "他自己？！那他图什么啊，我们哥哥又没惹他！",
+      "en": "Himself?! Then what's his game? Our gege never did anything to him!",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "他跟我挑明了：想把林晚晚搞臭，再借我这号把料发出去，懂的都懂。",
+      "en": "He was upfront with me: he wants to ruin Lin Wanwan and use my account to publish it. You know how it is.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tiao-ming"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "这不就是借刀杀人吗。他自己一个字不发，脏水全让别人的号背。",
+      "en": "So he's getting someone else to do his dirty work. He won't post a word himself—all the mess lands on someone else's account.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "得亏磊哥嘴上爱吹牛，关键时刻没手滑发出去，不然今天就全完了。",
+      "en": "Thank goodness Leige loves to brag but didn't slip and hit send, or today everything would be ruined.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dei-kui"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "喂，什么叫嘴上爱吹牛？我这叫职业素养好吗。",
+      "en": "Hey, what do you mean I love to brag? That's professional integrity, thank you.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "行行行。那这么说虚惊一场？可我怎么越想越窝火，他拿我们哥哥炒作啊！",
+      "en": "Fine, fine. So it was a false alarm? But the more I think about it, the angrier I get—he's using our gege for clout!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "说正事。他还在等我回邮件，我现在拿不准要不要钓他一下，风险不小。",
+      "en": "Back to business. He's still waiting for my reply, and I can't decide whether to dangle the hook—there's real risk.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:na-bu-zhun"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "就这？平时八卦满天飞，这回你倒是较真一回啊。",
+      "en": "That's it? Usually you can't get enough gossip—time for you to take one thing seriously.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "……行，你激我是吧，那你出主意。",
+      "en": "...Fine, you're provoking me on purpose. Then you come up with the plan.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "简单。你回邮件说“料可以发，但我得先核实剧情细节”，让他自己补一个故事。",
+      "en": "Simple. Reply saying, 'I can publish it, but I need to verify the plot details first,' and let him invent the story himself.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我们喂他一个根本不存在的细节：就说林晚晚工作室付款，走的是一个叫\"星河传媒\"的账户。",
+      "en": "We feed him a detail that doesn't exist: say Lin Wanwan's studio paid through an account called \"Xinghe Media.\"",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "这公司是我瞎编的，网上一个字都查不到。他要是拿去发，一查就露馅。",
+      "en": "I made that company up, there's nothing about it online. If he publishes it, it falls apart the moment anyone checks.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:xiao-dao-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "懂了！他只要把这个假公司当小道消息写进爆料，就是自投罗网——一查全是编的。",
+      "en": "Got it! The moment he writes that fake company into his scoop as gossip, he walks right into the trap — one check and it's all made up.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zi-tou-luo-wang",
+        "expr:xiao-dao-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "哎，会不会太复杂了？他会不会看出来啊，我有点慌。",
+      "en": "Wait, isn't this too complicated? What if he sees through it—I'm a little nervous.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "放心，这叫反将一军。鱼饵越香，鱼咬得越狠。",
+      "en": "Relax, this is turning the tables. The sweeter the bait, the harder the fish bites.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-jiang-yi-jun"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "专业点讲，这叫引蛇出洞，我干了八年小编，这手熟。",
+      "en": "Professionally speaking, it's luring the snake out of its hole. Eight years as an editor—I've done this before.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yin-she-chu-dong"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "别高兴太早。他万一不咬钩呢？到时候竹篮打水，还打草惊蛇。",
+      "en": "Don't celebrate too early. What if he doesn't take the bait? Then it's all for nothing and we've tipped him off.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不会的不会的，发吧发吧，我倒要看看他能编出什么来。",
+      "en": "He will, he will—just send it. I want to see what kind of story he invents.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "leige",
+      "text": "发出去了。三，二，一……等着收网。",
+      "en": "Sent. Three, two, one... now we wait to reel him in.",
+      "tone": "excited",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tiantian",
+      "text": "他回了！秒回！一条语音——哇，他笑得好开心啊？",
+      "en": "He replied! Instantly! It's a voice message—wait, why does he sound so happy?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "他说……\"这鱼饵，是不是你们仨一块儿做的？\"还叫出了甜甜的真名。仨人当场都没吭声。",
+      "en": "He said... \"Did the three of you make this bait together?\" And he used Tiantian's real name. None of us said a word.",
+      "tone": "twist",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "……他到底是谁？这回必须查到底。",
+      "en": "...Who is he? This time we have to get to the bottom of it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:yin-she-chu-dong",
+      "term": "引蛇出洞",
+      "pinyin": "yǐn shé chū dòng",
+      "meaningEn": "to lure the snake out of its hole; to draw the enemy out of hiding",
+      "register": "spoken",
+      "example": "他一直不承认，我们只好装作不知道，引蛇出洞。",
+      "exampleEn": "He kept refusing to admit it, so we pretended not to know, hoping to lure him out.",
+      "meaningZh": "想办法把躲着的人引出来，露出真面目",
+      "usageNote": "Strategy talk—used when you deliberately provoke someone into revealing themselves. Neutral, a bit playful in daily gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:zi-tou-luo-wang",
+      "term": "自投罗网",
+      "pinyin": "zì tóu luó wǎng",
+      "meaningEn": "to walk right into a trap; to throw oneself into the net",
+      "register": "neutral",
+      "example": "骗子还主动打来电话，真是自投罗网，警察直接把他带走了。",
+      "exampleEn": "The scammer even called back on his own—walking right into the trap. The police took him away immediately.",
+      "meaningZh": "自己主动掉进别人设好的圈套里",
+      "usageNote": "Describes someone unknowingly delivering themselves into a trap. Neutral, often with a hint of satisfaction.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-jiang-yi-jun",
+      "term": "反将一军",
+      "pinyin": "fǎn jiāng yī jūn",
+      "meaningEn": "to turn the tables; to counterattack and put the opponent in check",
+      "register": "spoken",
+      "example": "对方说我抄袭，我直接甩出原稿时间，反将一军。",
+      "exampleEn": "They accused me of copying, so I posted my draft's timestamp—turning the tables on them.",
+      "meaningZh": "本来处于被动，反过来将对方的军，扭转局面",
+      "usageNote": "From chess; used when someone being attacked strikes back smartly. Confident, slightly proud tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-dao-xiao-xi",
+      "term": "小道消息",
+      "pinyin": "xiǎo dào xiāo xi",
+      "meaningEn": "hearsay; word on the street; unofficial information",
+      "register": "spoken",
+      "example": "小道消息说公司年底要裁员，也不知道真假。",
+      "exampleEn": "Word on the street is the company will lay people off at year's end—no idea if it's true.",
+      "meaningZh": "非官方渠道传来的消息，不一定可靠",
+      "usageNote": "Everyday word for gossip or unverified info; the speaker usually adds a disclaimer that it might not be true.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ming",
+      "term": "挑明",
+      "pinyin": "tiǎo míng",
+      "meaningEn": "to lay it all out; to say something openly instead of hinting",
+      "register": "spoken",
+      "example": "同事之间有矛盾，最好当面挑明，别憋着。",
+      "exampleEn": "If coworkers have a conflict, it's better to lay it out face to face instead of bottling it up.",
+      "meaningZh": "把本来没说透的事直接说清楚",
+      "usageNote": "Used when someone stops beating around the bush and states things plainly. Neutral, often about sensitive topics.",
+      "level": 6
+    },
+    {
+      "id": "expr:dei-kui",
+      "term": "得亏",
+      "pinyin": "děi kuī",
+      "meaningEn": "luckily; thankfully (something bad was avoided)",
+      "register": "spoken",
+      "example": "得亏我出门前看了眼天气预报，不然淋成落汤鸡。",
+      "exampleEn": "Good thing I checked the weather before leaving, or I'd have been soaked.",
+      "meaningZh": "幸好、多亏，多用于躲过了坏事",
+      "usageNote": "Very colloquial northern-flavored but standard; expresses relief that a near-miss didn't happen.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-cai-zen-me-zhe",
+      "term": "你猜怎么着",
+      "pinyin": "nǐ cāi zěn me zhe",
+      "meaningEn": "guess what; you'll never guess what happened",
+      "register": "spoken",
+      "example": "你猜怎么着？我上个月买的彩票居然中了五百块。",
+      "exampleEn": "Guess what? The lottery ticket I bought last month actually won five hundred yuan.",
+      "meaningZh": "卖关子时的口头语，引出一个意外的消息",
+      "usageNote": "Classic storytelling opener before revealing a surprise. Very natural and friendly.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bie-hu-nong-wo",
+    "expr:na-bu-zhun",
+    "expr:jiao-zhen"
+  ],
+  "mission": {
+    "question": "对方一眼识破了你们的鱼饵，还知道磊哥的真名——你觉得接下来是该继续斗下去引蛇出洞，还是赶紧收手别惹麻烦？",
+    "questionEn": "The other side saw through your bait instantly and even knows Leige's real name—do you think they should keep going and lure the snake out of its hole, or back off before things get dangerous?",
+    "mustUse": [
+      "expr:yin-she-chu-dong",
+      "expr:fan-jiang-yi-jun"
+    ],
+    "starter": "我觉得该继续引蛇出洞，因为……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:36:27.944Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9402985074626866,
+    "challengeShare": 0.08955223880597014,
+    "coverageByLevel": {
+      "1": 0.603411513859275,
+      "2": 0.7739872068230277,
+      "3": 0.8507462686567164,
+      "4": 0.8805970149253731,
+      "5": 0.9168443496801706,
+      "6": 0.9402985074626866,
+      "7": 0.976545842217484
+    },
+    "aboveLevel": [
+      "号称",
+      "惹",
+      "吹牛",
+      "素养",
+      "虚",
+      "惊",
+      "窝",
+      "八卦",
+      "出主意",
+      "核实",
+      "剧情",
+      "付款",
+      "瞎",
+      "哎",
+      "钩"
+    ],
+    "gradedAt": "2026-12-13T02:28:49.188Z"
+  }
+}

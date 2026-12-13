@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-022",
+  "seriesId": "dating-01",
+  "episode": 22,
+  "level": 6,
+  "title": "老周又来了",
+  "teaser": "老周再婚三个月就回头找小雅打听离婚，这瓜越滚越大。",
+  "teaserEn": "Lao Zhou, remarried for just three months, comes back asking Xiaoya about divorce—and the drama snowballs.",
+  "previously": "大学老师来火锅店跟小雅吵了一晚上，结果小雅的前夫老周推门进来，看见他们俩，愣在了门口。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "都凑近点，我爆料个大的——老周再婚才三个月，昨天偷偷约小雅出来，说要随便聊聊。",
+      "en": "Come closer, I've got big gossip—Lao Zhou, only three months into his remarriage, secretly asked Xiaoya out yesterday for a 'casual chat.'",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "聊什么？",
+      "en": "Chat about what?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "离婚。他原话是'想请教专业人士'。",
+      "en": "Divorce. His exact words were 'I'd like to consult a professional.'",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？",
+      "en": "Where's the evidence?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "微信截图我亲眼看的！你当时怎么回的？",
+      "en": "I saw the WeChat screenshot myself! How did you reply?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我打哈哈，说最近案子排满了，就这么过去了。",
+      "en": "I dodged it with vague pleasantries, said my caseload was full, and let it slide.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-ha-ha"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "等等，我给这事儿建个表：离异、再婚、三个月、回头找前妻——综合评分，负二。",
+      "en": "Hold on, let me spreadsheet this: divorced, remarried, three months, circles back to the ex-wife—overall score: minus two.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们别急着打分！真的，我总觉得这里面有种奇妙的缘分——",
+      "en": "Don't rush to score it! Honestly, I feel there's some wonderful fate at work here—",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "人家妻子结婚才三个月，缘分什么缘分？",
+      "en": "His wife's been married three months—what fate?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。",
+      "en": "Stop.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "小雅，听我一句，这种事千万别掺和。清官难断家务事，何况是你前夫的家务事。",
+      "en": "Xiaoya, listen to me: stay out of this. Even officials can't settle family disputes—let alone your ex-husband's.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qing-guan-nan-duan-jia-wu-shi",
+        "expr:chan-huo"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，你们俩谁懂离婚法？他不找我找谁？",
+      "en": "Just one question: which of you two knows divorce law? If not me, who's he going to ask?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "那是……可人家没准真有事想聊嘛。",
+      "en": "Well... maybe he genuinely has something he wants to talk about.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "阿诚，那不叫请教，那叫套话。万一他将来要离，先摸清我这边的路数。",
+      "en": "Acheng, that's not consulting—that's fishing for information. If he ever divorces, he wants to scope out my playbook first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "而且我得避嫌。今天接了他这单，明天他妻子找谁都不合适。",
+      "en": "And I have to avoid conflicts of interest. If I take his case today, it'd be awkward no matter who his wife hires tomorrow.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bi-xian"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，人家可能就是想叙叙旧嘛。",
+      "en": "Why are you two like this? Maybe he just wants to catch up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "叙旧？他老周那嘴有把门的吗？放心，我嘴严，绝对不会外传。",
+      "en": "Catch up? Since when does Lao Zhou keep his mouth shut? Relax, I'm tight-lipped, I'd never spread it around.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你嘴严？你上周还把我相亲评分表发到家庭群。",
+      "en": "You're tight-lipped? You sent my dating scorecard to the family group chat last week.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "那个……我是想让大家帮我算平均值嘛，哈哈。",
+      "en": "That... I wanted everyone to help me calculate the average, haha.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "话说回来，老周这人惯会泼脏水，当年把责任推得干干净净。我是不当回事，但这次得留个心眼。",
+      "en": "That said, Lao Zhou loves smearing people—back then he shifted all the blame spotlessly. I didn't take it seriously, but this time I'll keep my guard up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:po-zang-shui",
+        "expr:hua-shuo-hui-lai",
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "所以他约你，其实醉翁之意不在酒啊。",
+      "en": "So his invite wasn't really about the chat at all.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "我就说嘛，做表果然没做错，负二分还算高了。",
+      "en": "See, I told you the spreadsheet was right—minus two was generous.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "行了行了，先涮菜。哎小雅，你手机响了，律所打来的。",
+      "en": "OK, OK, let's eat. Hey Xiaoya, your phone's ringing — it's the law firm.",
+      "tone": "setup",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "（挂了电话）前台说，有位陈女士下午去过律所，点名要我当她离婚案的律师。",
+      "en": "(hanging up) Reception says a Ms. Chen came by this afternoon and asked for me by name to handle her divorce.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "susu",
+      "text": "姓陈？老周那个新老婆，是不是就姓陈？",
+      "en": "Chen? Isn't Lao Zhou's new wife named Chen?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧……所以前夫上午约你，下午老婆就上门？",
+      "en": "No way... so the ex-husband asks you out in the morning, and the wife shows up in the afternoon?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这时间线，对得也太整齐了。",
+      "en": "This timeline lines up way too neatly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "锅还开着呢，怎么谁都没心思涮了……",
+      "en": "The pot's still boiling, and none of us feels like eating anymore...",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这单，我得好好想想。",
+      "en": "I'll have to think hard about this case.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:qing-guan-nan-duan-jia-wu-shi",
+      "term": "清官难断家务事",
+      "pinyin": "qīng guān nán duàn jiā wù shì",
+      "meaningEn": "even a fair official can't settle family disputes—family matters are too tangled to judge",
+      "register": "spoken",
+      "example": "他们兄妹俩吵架，你别去评理，清官难断家务事。",
+      "exampleEn": "Don't go judging their sibling fight—even a fair official can't settle family matters.",
+      "meaningZh": "再公正的人也很难评判别人家里的纠纷",
+      "usageNote": "A common saying used when someone wisely declines to get involved in other people's family drama. Neutral, often used to justify staying out.",
+      "level": 6
+    },
+    {
+      "id": "expr:chan-huo",
+      "term": "掺和",
+      "pinyin": "chān huo",
+      "meaningEn": "to get involved or mixed up in something",
+      "register": "spoken",
+      "example": "同事之间的是非，你最好别掺和。",
+      "exampleEn": "You'd best stay out of the gossip between coworkers.",
+      "meaningZh": "插手、参与别人的事",
+      "usageNote": "Very colloquial, slightly negative—implies meddling where you don't belong. Casual tone, not rude among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:bi-xian",
+      "term": "避嫌",
+      "pinyin": "bì xián",
+      "meaningEn": "to avoid suspicion; to steer clear of anything that could look improper",
+      "register": "neutral",
+      "example": "他弟弟也在竞聘，所以这次面试他主动避嫌了。",
+      "exampleEn": "His younger brother was also applying, so he recused himself from the interviews.",
+      "meaningZh": "主动避开可能引起嫌疑或误会的事",
+      "usageNote": "Used in both work and personal contexts, e.g. recusing yourself from a case or a decision. Neutral, slightly formal but common in speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:tao-hua",
+      "term": "套话",
+      "pinyin": "tào huà",
+      "meaningEn": "to fish for information; to trick someone into revealing things",
+      "register": "spoken",
+      "example": "面试官看着挺客气，其实一直在套话。",
+      "exampleEn": "The interviewer seemed polite, but he was actually fishing for information the whole time.",
+      "meaningZh": "用话引出对方不想说的信息",
+      "usageNote": "Colloquial and a bit wary in tone—accusing someone of indirectly extracting secrets. Not rude, but pointed.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-yan",
+      "term": "嘴严",
+      "pinyin": "zuǐ yán",
+      "meaningEn": "tight-lipped; good at keeping secrets",
+      "register": "spoken",
+      "example": "你放心跟她说，她嘴严，从不传闲话。",
+      "exampleEn": "Feel free to tell her—she's tight-lipped and never passes on gossip.",
+      "meaningZh": "口风紧，不随便往外说",
+      "usageNote": "A compliment when describing someone trustworthy. The opposite is 嘴碎 or 大嘴巴.",
+      "level": 5
+    },
+    {
+      "id": "expr:po-zang-shui",
+      "term": "泼脏水",
+      "pinyin": "pō zāng shuǐ",
+      "meaningEn": "to smear someone; to sling mud",
+      "register": "spoken",
+      "example": "项目黄了他就往别人身上泼脏水，谁不烦他？",
+      "exampleEn": "Once the project flopped he started slinging mud at others—who wouldn't find that annoying?",
+      "meaningZh": "故意污蔑、败坏别人的名声",
+      "usageNote": "Vivid colloquial metaphor, mildly negative—describes unfair blame-shifting or defamation.",
+      "level": 6
+    },
+    {
+      "id": "expr:hua-shuo-hui-lai",
+      "term": "话说回来",
+      "pinyin": "huà shuō huí lái",
+      "meaningEn": "that said; having said that; but then again",
+      "register": "spoken",
+      "example": "他确实抠门，不过话说回来，账记得比谁都清楚。",
+      "exampleEn": "He is stingy, but then again, he keeps better books than anyone.",
+      "meaningZh": "换个角度再说，转折回话题",
+      "usageNote": "A natural spoken transition to bring up a contrasting point. Neutral and very common in conversation.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-ha-ha",
+    "expr:dang-hui-shi"
+  ],
+  "mission": {
+    "question": "前夫回头找你打听离婚的事，接还是不接？你说这算套话，还是真有事想聊？",
+    "questionEn": "If your ex-husband came back asking about divorce, would you take the meeting? Is he fishing for information, or genuinely wants to talk?",
+    "mustUse": [
+      "expr:tao-hua",
+      "expr:bi-xian"
+    ],
+    "starter": "要是我，我肯定先避嫌，因为……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:12:45.026Z",
+  "focus": {
+    "words": [
+      "奇妙"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9172932330827067,
+    "challengeShare": 0.13283208020050125,
+    "coverageByLevel": {
+      "1": 0.5614035087719298,
+      "2": 0.6942355889724311,
+      "3": 0.7969924812030075,
+      "4": 0.849624060150376,
+      "5": 0.8671679197994987,
+      "6": 0.9172932330827067,
+      "7": 0.949874686716792
+    },
+    "aboveLevel": [
+      "凑",
+      "截",
+      "缘分",
+      "何况",
+      "惯",
+      "之",
+      "涮",
+      "哎",
+      "前台",
+      "心思"
+    ],
+    "gradedAt": "2026-12-13T03:39:35.936Z"
+  }
+}

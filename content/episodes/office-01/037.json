@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-037",
+  "seriesId": "office-01",
+  "episode": 37,
+  "level": 6,
+  "title": "周姐要走？",
+  "teaser": "周姐被一个神秘人约见后态度大变，小林和阿杰想尽办法探口风，结果一句话没套出来，反被周姐看得明明白白。",
+  "teaserEn": "After a mysterious meeting, Zhou Jie turns cold. Xiaolin and Ajie try everything to pry out a hint — and end up being the ones read like open books.",
+  "previously": "当年那家公司的老板来见周姐，开价翻倍请她去当合伙人。周姐只说了一句：给我一周时间考虑。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，你先放下代码，我跟你说个事儿，你别往外传啊。",
+      "en": "Hey hey, put your code down first. I've gotta tell you something — don't spread it around.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐今天跟门口那位老板聊了半个多小时，回来一句话没说，午饭都没吃。",
+      "en": "Zhou Jie talked with that boss at the door for over half an hour today. Came back without saying a word, didn't even eat lunch.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "ajie",
+      "text": "绝了，人家不吃午饭，你就能推出她要跳槽？",
+      "en": "Amazing. She skips one lunch and you've already concluded she's jumping ship?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完！那是她以前那家公司的老板，专门来一趟，不是挖人是干嘛？",
+      "en": "No, hear me out! That's the boss from her old company, he came all the way here — if not to poach her, then what?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "我听丽丽提过一句，那家公司这几年不算好过。",
+      "en": "Lili mentioned that company hasn't had an easy time these past few years.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那更说明有问题啊！老板亲自跑来一趟，还开价翻倍，绝了。",
+      "en": "That makes it even more suspicious! The boss comes himself and offers double — unbelievable.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧。但你忘了上回裁员的事？你这大嘴巴，传得隔壁部门都知道了。",
+      "en": "Fine. But did you forget the layoff thing? With that big mouth of yours, even the next department knew.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-zui-ba"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那次是意外！这次我保证，嘴缝上，行了吧？",
+      "en": "That was an accident! This time I promise — mouth zipped. Happy?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别保证，做。想套话别硬闯，装成请教工作，自然点。",
+      "en": "Don't promise, just do it. And don't barge in asking — pretend you need work advice. Act natural.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "姐，那个方案我想请教一下……对了，您最近是不是要高就啊？",
+      "en": "Jie, I wanted to ask about this proposal... oh right, are you moving on to a better job soon?",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "请教方案用了三十秒，高就倒是张口就来。小朋友，你这是想探口风吧？",
+      "en": "The proposal took you thirty seconds, but the 'better job' jumped right out. Kid, you're fishing for hints, aren't you?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tan-kou-feng"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "没有没有……好吧，姐，你一眼就看穿我了？",
+      "en": "No no... okay fine. Jie, you saw right through me at a glance?",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kan-chuan"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "你们俩一进茶水间，脑袋凑一块儿嘀嘀咕咕的，谁看不出来。",
+      "en": "The moment you two walk into the pantry and huddle up whispering, who couldn't tell?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "那您倒是给个准话，要走吗？",
+      "en": "Then just give us a straight answer — are you leaving or not?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "那位老板啊，是旧相识。中间的恩恩怨怨，一言难尽。",
+      "en": "That boss is an old acquaintance. All the history between us — it's a long, complicated story.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:yi-yan-nan-jin"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "然后呢然后呢？什么恩怨？快说快说！",
+      "en": "And then? And then? What history? Come on, tell us!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "急什么。倒要问问，你们俩是多管闲事，管到我头上了？",
+      "en": "What's the rush? Though let me ask — is sticking your noses into other people's business now extended to me?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是闲事！姐，我们是真舍不得你。你要走了，谁罩着我们啊？",
+      "en": "It's not meddling! Jie, we honestly can't bear to see you go. If you leave, who's got our backs?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:she-bu-de"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "呵，话都说到这份上了。听姐一句，有些旧账，翻了也没意思。",
+      "en": "Ha, now you've said your piece. Listen to me — some old scores aren't worth reopening.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。她这是打哈哈呢，等于什么都没说。",
+      "en": "Think about it. Think carefully. She's just deflecting — that meant nothing at all.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-ha-ha"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那也不能眼看着她走啊，要不我们写封联名信？",
+      "en": "We can't just watch her leave. Should we write a joint letter?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别吧。姐，我说句真的：新项目才刚起头，全公司就您压得住场面，别为旧事想不开。",
+      "en": "Please don't. Jie, one sincere thing: the new project just started, and you're the only one who can hold the room. Don't let the past eat at you.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:xiang-bu-kai"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "哟。平时嘴毒心冷是装的？小阿杰，这话姐领了。",
+      "en": "Oh? So the sharp tongue and cold heart were an act? Ajie, I'll take those words to heart.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "行，我下午还有个会。你们俩别钻牛角尖了啊。",
+      "en": "Alright, I have a meeting this afternoon. And you two, don't tie yourselves in knots over this.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuan-niu-jiao-jian"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，姐您怎么站起来收拾东西了？等一下，这话什么意思啊？",
+      "en": "Hey hey, wait, why are you packing up already? Hold on — what do you mean by that?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "没什么意思。我走不走，取决于你们俩。想想再回答我。",
+      "en": "Nothing. Whether I leave depends on you two. Think it over, then answer me.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "完了完了，这算答应还是拒绝？阿杰，她是不是在给我们机会？",
+      "en": "Oh no, oh no — is that a yes or a no? Ajie, is she giving us a chance?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不是给咱们俩，是给你。她等的是你的答案，别再理解错了。",
+      "en": "Not for both of us — for you. She's waiting on your answer. Don't misread it again.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你也会说人话了。要是我，就直说一句：姐，我们真的舍不得你，你留下吧。你呢？",
+      "en": "Look at you, speaking like a human. If it were me, I'd just say it straight: Jie, we really can't bear to lose you — please stay. What about you?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:she-bu-de"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tan-kou-feng",
+      "term": "探口风",
+      "pinyin": "tàn kǒufēng",
+      "meaningEn": "to sound someone out; to try to pry hints out of them",
+      "register": "spoken",
+      "example": "面试完他一直给我爸妈打电话，想探口风看我有没有谈对象。",
+      "exampleEn": "After the interview he kept calling my parents, trying to sound me out about whether I'm dating anyone.",
+      "meaningZh": "想办法试探别人的态度或消息",
+      "usageNote": "Very common in office and daily gossip. Neutral, often a little playful — implies you're being indirect on purpose.",
+      "level": 6
+    },
+    {
+      "id": "expr:kan-chuan",
+      "term": "看穿",
+      "pinyin": "kànchuān",
+      "meaningEn": "to see through someone; to see through a pretense",
+      "register": "neutral",
+      "example": "我假装不紧张，可我妈一眼就看穿了。",
+      "exampleEn": "I pretended I wasn't nervous, but my mom saw right through me in a second.",
+      "meaningZh": "一下子识破对方的想法或伪装",
+      "usageNote": "Common everyday word. Often used when someone's act or hidden intention is instantly exposed.",
+      "level": 5
+    },
+    {
+      "id": "expr:she-bu-de",
+      "term": "舍不得",
+      "pinyin": "shěbudé",
+      "meaningEn": "to hate to part with; can't bear to lose",
+      "register": "spoken",
+      "example": "搬到新城市那天，我特别舍不得我家那只猫。",
+      "exampleEn": "The day I moved to the new city, I really couldn't bear to leave my cat behind.",
+      "meaningZh": "对离开的人或东西放不下、不愿意",
+      "usageNote": "Warm, everyday word. Use for people, things, even money you don't want to spend.",
+      "level": 4
+    },
+    {
+      "id": "expr:yi-yan-nan-jin",
+      "term": "一言难尽",
+      "pinyin": "yīyán nán jìn",
+      "meaningEn": "it's a long story; too complicated to explain in a few words",
+      "register": "spoken",
+      "example": "你问我跟前任怎么分的？一言难尽，改天再说吧。",
+      "exampleEn": "You're asking how my ex and I broke up? It's a long story — let's talk another day.",
+      "meaningZh": "事情复杂，一句话说不清楚",
+      "usageNote": "Polite way to dodge a full explanation. Signals 'I'd rather not get into it' without being rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-zui-ba",
+      "term": "大嘴巴",
+      "pinyin": "dàzuǐbā",
+      "meaningEn": "big mouth; someone who can't keep secrets",
+      "register": "slang",
+      "example": "跟他说秘密之前先想清楚，他是个大嘴巴。",
+      "exampleEn": "Think twice before telling him a secret — he's a total big mouth.",
+      "meaningZh": "藏不住话、到处乱说的人",
+      "usageNote": "Casual and teasing, slightly critical but usually said between friends, not formal settings.",
+      "level": 5
+    },
+    {
+      "id": "expr:duo-guan-xian-shi",
+      "term": "多管闲事",
+      "pinyin": "duō guǎn xiánshì",
+      "meaningEn": "to meddle in other people's business",
+      "register": "spoken",
+      "example": "我几点睡觉是我的事，你少多管闲事。",
+      "exampleEn": "What time I go to bed is my business — stop meddling.",
+      "meaningZh": "管了不该管、跟自己无关的事",
+      "usageNote": "Mildly reproachful. Often said as a rhetorical question when someone pokes into your affairs.",
+      "level": 5
+    },
+    {
+      "id": "expr:zuan-niu-jiao-jian",
+      "term": "钻牛角尖",
+      "pinyin": "zuān niújiāojiān",
+      "meaningEn": "to get stuck on one narrow idea; to obsess over a dead-end thought",
+      "register": "spoken",
+      "example": "考砸一次不代表你不行，别钻牛角尖了。",
+      "exampleEn": "Bombing one exam doesn't mean you're no good — stop obsessing over it.",
+      "meaningZh": "钻进死胡同，反复想一个想不通的问题",
+      "usageNote": "Common advice word — someone tells you to stop overthinking a point that leads nowhere. Not offensive.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-ha-ha",
+    "expr:xiang-bu-kai"
+  ],
+  "mission": {
+    "question": "周姐说'我走不走取决于你们俩'，你觉得她是在给小林和阿杰机会，还是已经决定了要走？你会怎么留住她？",
+    "questionEn": "Zhou Jie said 'whether I leave depends on you two' — do you think she's giving them a chance, or has she already decided to go? How would you try to keep her?",
+    "mustUse": [
+      "expr:tan-kou-feng",
+      "expr:she-bu-de"
+    ],
+    "starter": "我觉得周姐……",
+    "partnerRole": "xiaolin"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:02:14.947Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9442148760330579,
+    "challengeShare": 0.08471074380165289,
+    "coverageByLevel": {
+      "1": 0.6756198347107438,
+      "2": 0.7954545454545454,
+      "3": 0.8553719008264463,
+      "4": 0.8863636363636364,
+      "5": 0.9235537190082644,
+      "6": 0.9442148760330579,
+      "7": 0.9752066115702479
+    },
+    "aboveLevel": [
+      "码",
+      "跳槽",
+      "不算",
+      "裁员",
+      "缝",
+      "一眼",
+      "凑",
+      "相识",
+      "恩怨",
+      "罩",
+      "呵",
+      "没意思",
+      "要不",
+      "取决于"
+    ],
+    "gradedAt": "2026-12-13T04:05:55.395Z"
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-034",
+  "seriesId": "dating-01",
+  "episode": 34,
+  "level": 6,
+  "title": "老板回来，苏苏两难",
+  "teaser": "老板带着开新店的邀请回来了，苏苏第一次不知道怎么选。",
+  "teaserEn": "The boss is back with an offer to open a new restaurant together — and for the first time, Susu has no idea what to choose.",
+  "previously": "大学老师的妈妈来火锅店吃了一顿，吃完说：这姑娘，我放心了。可她转头就问苏苏：你有对象吗？",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "你们猜谁今天下午出现在店里了？老板！就在后厨，穿着围裙帮忙切菜呢。",
+      "en": "Guess who showed up at the restaurant this afternoon? The boss! Right in the kitchen, wearing an apron and helping chop vegetables.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。他不是回老家了吗？让他说清楚，躲什么。",
+      "en": "Stop. Didn't he go back to his hometown? Make him explain. What's he hiding?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "他支支吾吾半天，一杯茶续了三回水，最后才说正事。",
+      "en": "He hemmed and hawed forever, refilled his tea three times, and only finally got to the point.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "折腾半天。我就问一句，他要干嘛？",
+      "en": "All that runaround. I'll just ask one thing: what does he want?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-teng-ban-tian"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "说白了，他想去成都开新店，拉苏苏一起干！",
+      "en": "Bottom line: he wants to open a new place in Chengdu and bring Susu in on it!",
+      "tone": "excited",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:shuo-bai-le"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "等一下，我人还坐在这儿呢，商量我的事都不带问我的？",
+      "en": "Hold on, I'm sitting right here. You're discussing my life without even asking me?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "而且……我那个相亲角刚有起色，客户都排到下个月了。",
+      "en": "And… my matchmaking corner is just taking off. Clients are booked into next month.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:you-qi-se"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "现在一边是店，一边是库，真成两难了。",
+      "en": "Now it's the restaurant on one side, the database on the other. A genuine dilemma.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liang-nan"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "说正经的，投入多少？股权怎么分？她去了算合伙人还是打工？",
+      "en": "Seriously though: how much is he investing? How's the equity split? If she joins, is she a partner or an employee?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-zheng-jing-de"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "呃……这些他还没细说，但我感觉这次真的不一样，他是认真的。",
+      "en": "Uh... he hasn't gone into details yet, but I can feel it, this time is really different. He means it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？感觉又不是合同。",
+      "en": "Where's the evidence? A feeling isn't a contract.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样！反正我先站队老板，成都多好啊，火锅之都！",
+      "en": "Why are you guys like this! Anyway, I'm siding with the boss. Chengdu is great — the hotpot capital!",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhan-dui"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "又不是你的人生，你站队站得挺起劲。",
+      "en": "It's not your life, yet you're so eager to pick a side.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhan-dui"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "行行行，先别逼我拿主意，让我消化一下。",
+      "en": "Okay okay, don't push me to decide yet. Let me digest this.",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:na-zhu-yi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "不过话说回来，要是真去成都……哈哈哈我居然已经在想店名叫什么了。",
+      "en": "But then again, if I really did move to Chengdu... hahaha, I'm already brainstorming the restaurant name.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这不就得了，嘴上说没倾向，心里早飞成都了。",
+      "en": "See? You say you have no preference, but your heart already flew to Chengdu.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-bu-jiu-de-le"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我就是没把话说死嘛，做人总得给自己留余地。",
+      "en": "I just didn't want to commit. A person should keep some wiggle room.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liu-yu-di"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "哎对了，我刚把这事发到咱们群里了——",
+      "en": "Oh right, I just posted about this in our group chat—",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "哪个群？！",
+      "en": "Which group?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "……有阿姨在的那个群。我嘴快了。",
+      "en": "…The one your mom is in. I blabbed.",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "susu",
+      "text": "阿诚！我妈要传闲话能传一整年，现在全家族都知道了！",
+      "en": "Acheng! Once my mom starts spreading gossip it goes on for a whole year — now the entire family knows!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-xian-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "她电话来了。接，开免提，我们听着。",
+      "en": "She's calling. Answer it, put it on speaker, we're listening.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "喂？妈，那个……你先别激动，事情不是你想的那样——",
+      "en": "Hello? Mom, um... don't get worked up, it's not what you think—",
+      "tone": "confiding",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "susu",
+      "text": "她说完了。就一句：别问我，问你自己。",
+      "en": "She's done. One line only: don't ask me, ask yourself.",
+      "tone": "surprised",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……你妈这一手，比律师函还狠。",
+      "en": "...Your mom's move there hits harder than a cease-and-desist letter.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "不是，怎么感觉不太对劲啊，阿姨这次居然不讲长篇大论了？我反而慌了。",
+      "en": "Wait, something feels off — why didn't your mom lecture at length this time? Now I'm even more scared.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "电话还举着呢，挂了挂了……你们说，我这算被批准了，还是被将了一军？",
+      "en": "I'm still holding the phone, okay okay hung up... So tell me, did I just get her blessing, or did she just outmaneuver me?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "被将了一军。这题，只能你自己答。",
+      "en": "You've been put in check. Only you can answer this one.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:you-qi-se",
+      "term": "有起色",
+      "pinyin": "yǒu qǐsè",
+      "meaningEn": "to show signs of improvement; to pick up",
+      "register": "spoken",
+      "example": "他坚持晨跑三个月，体检指标终于有起色了。",
+      "exampleEn": "After three months of morning runs, his health check numbers finally started to improve.",
+      "meaningZh": "情况开始好转，有了起色",
+      "usageNote": "常用于生意、身体、感情等慢慢变好的情况，语气积极。",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-nan",
+      "term": "两难",
+      "pinyin": "liǎngnán",
+      "meaningEn": "a dilemma; caught between two difficult choices",
+      "register": "neutral",
+      "example": "加班就没时间陪孩子，不加班又怕丢工作，真让人两难。",
+      "exampleEn": "Working overtime means no time with the kids, but not doing it risks the job — a real dilemma.",
+      "meaningZh": "两边都难，不好选择",
+      "usageNote": "常用搭配\"进退两难\"\"陷入两难\"，描述两边都不好选的局面。",
+      "level": 6
+    },
+    {
+      "id": "expr:na-zhu-yi",
+      "term": "拿主意",
+      "pinyin": "ná zhǔyi",
+      "meaningEn": "to make a decision; to decide",
+      "register": "spoken",
+      "example": "装修风格我实在选不出来，你帮我拿个主意吧。",
+      "exampleEn": "I really can't pick a renovation style — help me make the call.",
+      "meaningZh": "做决定，拿定主意",
+      "usageNote": "口语常用，常和\"帮……拿主意\"\"自己拿主意\"搭配。",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-teng-ban-tian",
+      "term": "折腾半天",
+      "pinyin": "zhēteng bàntiān",
+      "meaningEn": "to mess around / go back and forth for a long time without result",
+      "register": "spoken",
+      "example": "在群里折腾半天，最后发现文件根本没发出去。",
+      "exampleEn": "We messed around in the group chat forever, only to find the file never even got sent.",
+      "meaningZh": "忙活或反复弄了很长时间，效果不大",
+      "usageNote": "带一点不耐烦的语气，形容浪费时间、白忙一场。",
+      "level": 5
+    },
+    {
+      "id": "expr:zhan-dui",
+      "term": "站队",
+      "pinyin": "zhàn duì",
+      "meaningEn": "to pick a side; to take sides",
+      "register": "spoken",
+      "example": "同事俩吵起来了，别问我站谁，我谁都不站。",
+      "exampleEn": "Two coworkers are fighting — don't ask me whose side I'm on. I'm on nobody's side.",
+      "meaningZh": "选择站在某一方，表明立场",
+      "usageNote": "常用于争论或矛盾中选边，有时带调侃语气。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-bai-le",
+      "term": "说白了",
+      "pinyin": "shuō báile",
+      "meaningEn": "to put it plainly; in plain terms",
+      "register": "spoken",
+      "example": "说白了，他就是不想还钱。",
+      "exampleEn": "To put it plainly, he just doesn't want to pay the money back.",
+      "meaningZh": "直白地说，把话说透",
+      "usageNote": "用在把委婉的话变成直话之前，类似 to put it bluntly。",
+      "level": 5
+    },
+    {
+      "id": "expr:zhe-bu-jiu-de-le",
+      "term": "这不就得了",
+      "pinyin": "zhè bù jiù déle",
+      "meaningEn": "See? That's it; there you go",
+      "register": "spoken",
+      "example": "你把话说清楚不就没误会了？这不就得了。",
+      "exampleEn": "If you'd just explained things clearly there'd be no misunderstanding — see, there you go.",
+      "meaningZh": "表示问题解决了或真相明了，带一点\"早就如此\"的语气",
+      "usageNote": "口语，语气轻松，常带点得意，相当于 \"See? There you go.\"",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-zheng-jing-de",
+    "expr:chuan-xian-hua",
+    "expr:liu-yu-di"
+  ],
+  "mission": {
+    "question": "如果你是苏苏，你站哪边：跟老板去成都开新店，还是留下来把人才库做大了再说？",
+    "questionEn": "If you were Susu, which side would you pick: go to Chengdu to open the new restaurant with the boss, or stay and grow her matchmaking business first?",
+    "mustUse": [
+      "expr:liang-nan",
+      "expr:na-zhu-yi"
+    ],
+    "starter": "要我说的话，我倾向……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:40:21.987Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9458762886597938,
+    "challengeShare": 0.08740359897172237,
+    "coverageByLevel": {
+      "1": 0.6391752577319587,
+      "2": 0.8015463917525774,
+      "3": 0.865979381443299,
+      "4": 0.8969072164948454,
+      "5": 0.9278350515463918,
+      "6": 0.9458762886597938,
+      "7": 0.9716494845360825
+    },
+    "aboveLevel": [
+      "穿着",
+      "续",
+      "合伙",
+      "火锅",
+      "之",
+      "起劲",
+      "哎",
+      "家族",
+      "免",
+      "一手"
+    ],
+    "gradedAt": "2026-12-13T03:44:02.408Z"
+  }
+}

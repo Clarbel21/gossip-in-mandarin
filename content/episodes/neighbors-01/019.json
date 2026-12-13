@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-019",
+  "seriesId": "neighbors-01",
+  "episode": 19,
+  "level": 6,
+  "title": "王奶奶的回信",
+  "teaser": "铁盒里的信写给王奶奶，小唐替她写回信，孙大爷看完第一行就红了眼圈。",
+  "teaserEn": "The letter in the iron box is addressed to Grandma Wang. Xiaotang ghostwrites her reply — and Grandpa Sun's eyes go red after the first line.",
+  "previously": "电梯里挖出的铁盒子终于打开了，里面是一枚没送出去的戒指和一封旧信，收信人竟然是住一楼的王奶奶——王秀兰。这封信到底该不该亲手交出去，大家还在吵。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，这封信在我包里揣了一上午了，您倒是给句话，送还是不送啊？",
+      "en": "Uncle Chen, I've been carrying this letter around all morning. Give me an answer—do we deliver it or not?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这事儿吧，就跟快递一样，有些件儿，你越催，越不敢签收。",
+      "en": "Hmm... this is just like packages. Some parcels, the more you push, the scarier it is to sign for them.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "您这个比方打了八百遍了，能不能给个痛快话，我都替王奶奶急。",
+      "en": "You've used that analogy eight hundred times already. Just give me a straight answer, I'm anxious on her behalf.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "我……唉，算了，我先扫几个件儿。这话没法接。",
+      "en": "I... ugh, forget it, let me scan a few packages first. There's nothing I can say to that.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，你站这儿半天了，是不是出什么事儿了？我就随口一问啊。",
+      "en": "Xiaotang, you've been standing here forever. Did something happen? Just asking in passing.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "看什么看，我这人嘴严得很，我就是路过问问。",
+      "en": "What are you looking at? I can keep a secret, I was just passing by and asking.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "你们别猜了，跟你们说吧——刚才王奶奶自己拄着拐来了，盯着那封信看了半天，一句话没有。",
+      "en": "Stop guessing, I'll just tell you—Grandma Wang came by herself on her cane just now, stared at the letter forever without a word.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "最后就叹了一句，哎呀，一言难尽啊。然后拉着我的手，让我帮她写回信。",
+      "en": "In the end she just sighed, 'Ah, it's a long story.' Then she grabbed my hand and asked me to write the reply for her.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-yan-nan-jin"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "真的假的？她肯收这封信？我还以为她这辈子都想不开，不会认呢。",
+      "en": "Really? She'd accept the letter? I thought she'd never get over it and would refuse to acknowledge it her whole life.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-bu-kai"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我试探着问四十年前到底怎么回事，她摆摆手，就说了三个字：不提也罢。",
+      "en": "I gently asked what actually happened forty years ago. She waved her hand and said just three words: better left unsaid.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-ti-ye-ba"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "她那会儿的表情，像心里压着一块石头，一压就是四十年，我在旁边看着都难受。",
+      "en": "Her face then, like there's been a stone on her heart for forty years. It hurt just watching.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……四十年，信封都黄透了。站在这个门口，物是人非啊。",
+      "en": "Hmm... forty years, the envelope's gone completely yellow. Standing at this same door—everything's the same, but the people have changed.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wu-shi-ren-fei"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我刚才多问了两句，被老人家一句少管闲事顶回来，弄得我怪难为情的。",
+      "en": "I asked a couple more questions and got shut down with 'mind your own business.' I was so embarrassed.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……您还真敢问啊。她在那儿憋屈了四十年，我一个外人听着心里都不好受。",
+      "en": "...You actually dared to ask. She's been holding it in for forty years—even as an outsider I felt awful for her.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-qu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "行，我认。我跟你讲道理啊，咱们以后真别在外头嚼舌根了，老人家的事，别往心里去才好。",
+      "en": "Fine, my bad. Let me be reasonable here—we really should stop gossiping out here. What the old lady's been through, she's better off not dwelling on it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wang-xin-li-qu",
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "这就跟快递一样，压得越久越沉。她那心事啊，咱们站在外头，看不见底的。",
+      "en": "It's like a parcel: the longer it sits, the heavier it gets. Her worries — from outside, we can't see the bottom.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "还有更绝的。孙大爷在陈叔您门口转了一下午，买了三回水，就是不走。",
+      "en": "And here's the best part. Grandpa Sun paced around your door all afternoon, bought water three times, just wouldn't leave.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯，我瞧见了。嘴上说就是来取件的，可好几次欲言又止。",
+      "en": "Yeah, I saw. He claimed he just came to pick up packages, but several times he started to speak and held back.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yu-yan-you-zhi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我看他那副放不下的样儿，索性把王奶奶的回信给他了，想着都四十年的事儿了。",
+      "en": "Seeing him so unable to let go, I just handed him Grandma Wang's reply. Figured it's been forty years already.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "结果他就看了第一行，眼圈唰地就红了，站在那儿半天没动。我心里咯噔一下。",
+      "en": "Turns out he read just the first line and his eyes instantly went red. He stood there frozen. My heart skipped a beat.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laochen",
+      "text": "哎哟，这就都对上了。这两位心照不宣，四十年的账，原来一直记在彼此心里。",
+      "en": "Oh my, then it all adds up. Those two understood each other without saying a word—forty years of debt, each keeping it in their heart all along.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xin-zhao-bu-xuan"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我就说嘛！前阵子孙大爷打听王奶奶，我还当是老邻居闹矛盾，原来另有一段。",
+      "en": "I knew it! When Grandpa Sun was asking about Grandma Wang a while back, I thought it was just a neighbor spat—turns out there's a whole other story.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "现在好了，两头的心事全砸我手里了。我就不该问，更不该自作主张送信。",
+      "en": "Great, now both of their burdens have landed in my hands. I never should have asked, let alone delivered the letter on my own.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "我可什么都没说啊。往后的路怎么走，得他们自己签收。",
+      "en": "You didn't hear any of this from me. How they go from here—they have to sign for it themselves.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那下一步呢？是让他们俩自己见一面，还是咱们彻底别掺和了？",
+      "en": "So what next? Let the two of them meet on their own, or do we stay out of it completely?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:yu-yan-you-zhi",
+      "term": "欲言又止",
+      "pinyin": "yù yán yòu zhǐ",
+      "meaningEn": "to be about to speak but stop oneself; to hesitate to speak",
+      "register": "spoken",
+      "example": "他看了我好几眼，欲言又止，最后什么也没说就走了。",
+      "exampleEn": "He glanced at me several times, about to speak but holding back, and finally left without saying anything.",
+      "meaningZh": "想说又不说，话到嘴边又咽回去",
+      "usageNote": "Describes someone hesitating mid-sentence, often because the topic is sensitive. Neutral, common in daily talk.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-zhao-bu-xuan",
+      "term": "心照不宣",
+      "pinyin": "xīn zhào bù xuān",
+      "meaningEn": "a tacit mutual understanding; both know but nobody says it",
+      "register": "neutral",
+      "example": "一提到加班费，全组人心照不宣地互相看了看，谁都没接话。",
+      "exampleEn": "The moment overtime pay came up, the whole team exchanged a knowing look—nobody said a word.",
+      "meaningZh": "彼此心里明白，不用说破",
+      "usageNote": "Used when two or more people silently share an understanding. Neutral, slightly literary but common in conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-yan-nan-jin",
+      "term": "一言难尽",
+      "pinyin": "yī yán nán jìn",
+      "meaningEn": "it's hard to explain in a few words; it's a long story",
+      "register": "spoken",
+      "example": "问我这几年在外面过得怎么样？一言难尽，改天慢慢聊。",
+      "exampleEn": "You're asking how I've been these past few years out there? It's a long story—let's talk another time.",
+      "meaningZh": "事情复杂，一句话说不清楚",
+      "usageNote": "A polite way to dodge explaining something complicated or painful. Neutral tone, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-ti-ye-ba",
+      "term": "不提也罢",
+      "pinyin": "bù tí yě bà",
+      "meaningEn": "better left unsaid; let's not bring it up",
+      "register": "spoken",
+      "example": "那次旅行被取消了？唉，不提也罢，一说起来就闹心。",
+      "exampleEn": "That trip got canceled? Ugh, better left unsaid—thinking about it just upsets me.",
+      "meaningZh": "事情不愉快或没必要，别再说了",
+      "usageNote": "Said to close a painful or pointless topic. Can sound resigned or a bit hurt, but it's polite.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-qu",
+      "term": "憋屈",
+      "pinyin": "biē qu",
+      "meaningEn": "to feel wronged and unable to vent; suppressed frustration",
+      "register": "spoken",
+      "example": "明明是他迟到了，挨说的却是我，你说憋屈不憋屈？",
+      "exampleEn": "He was the one who was late, but I got the scolding. Tell me, isn't that infuriating?",
+      "meaningZh": "心里委屈、有气说不出",
+      "usageNote": "Very common spoken word for feeling wronged with no outlet. Informal, emotionally strong but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:wang-xin-li-qu",
+      "term": "往心里去",
+      "pinyin": "wǎng xīn lǐ qù",
+      "meaningEn": "to take something to heart; to dwell on it",
+      "register": "spoken",
+      "example": "他那句话就是随口一说，你别往心里去。",
+      "exampleEn": "What he said was just offhand—don't take it to heart.",
+      "meaningZh": "把别人的话或事放在心上，反复想",
+      "usageNote": "Often negative: 别往心里去 means 'don't take it to heart,' a common way to comfort someone.",
+      "level": 5
+    },
+    {
+      "id": "expr:xiang-bu-kai",
+      "term": "想不开",
+      "pinyin": "xiǎng bù kāi",
+      "meaningEn": "unable to let go; unable to see a way out of something",
+      "register": "spoken",
+      "example": "都过去三年了，你还在为那笔钱想不开？",
+      "exampleEn": "It's been three years—are you still hung up on that money?",
+      "meaningZh": "对某事放不下、钻牛角尖",
+      "usageNote": "Describes someone stuck on something mentally. Can be light ('still hung up on that?') or serious; context matters.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zui-yan",
+    "expr:jiao-she-gen",
+    "expr:wu-shi-ren-fei"
+  ],
+  "mission": {
+    "question": "你觉得孙大爷和王奶奶之间的事，是应该趁热摊开说清楚，还是就让它'不提也罢'？要是你，你送这封信吗？",
+    "questionEn": "Should Grandpa Sun and Grandma Wang finally air what happened forty years ago, or leave it unsaid? Would you have delivered that letter?",
+    "mustUse": [
+      "expr:bu-ti-ye-ba",
+      "expr:yu-yan-you-zhi"
+    ],
+    "starter": "要是我啊，我可能就……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:03:11.778Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.939047619047619,
+    "challengeShare": 0.09904761904761905,
+    "coverageByLevel": {
+      "1": 0.6285714285714286,
+      "2": 0.7828571428571428,
+      "3": 0.8266666666666667,
+      "4": 0.8723809523809524,
+      "5": 0.9085714285714286,
+      "6": 0.939047619047619,
+      "7": 0.9714285714285714
+    },
+    "aboveLevel": [
+      "揣",
+      "催",
+      "唉",
+      "拄",
+      "盯",
+      "哎呀",
+      "试探",
+      "老人家",
+      "难为情",
+      "心事",
+      "索性",
+      "哎",
+      "砸",
+      "一面",
+      "掺"
+    ],
+    "gradedAt": "2026-12-13T02:27:33.290Z"
+  }
+}

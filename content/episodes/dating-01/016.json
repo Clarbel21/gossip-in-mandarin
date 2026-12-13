@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-016",
+  "seriesId": "dating-01",
+  "episode": 16,
+  "level": 6,
+  "title": "老板回来了",
+  "teaser": "老板第一次以男朋友身份进火锅店，饭桌打分大会刚开场，一个消息让苏苏脸都绿了。",
+  "teaserEn": "The boss shows up as Susu's boyfriend for the first time—but right after he leaves, a bombshell drops.",
+  "previously": "苏苏终于向老板表白，对方说这句话他等了三年。火锅店重新开张那晚，苏苏收到消息：老板下周回深圳。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，今晚老板要来店里吃饭——这可是他头一回以男朋友的身份来。",
+      "en": "Guys, the boss is coming to dinner tonight—this is his first time coming as her boyfriend.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。他到底知不知道，你们仨每周在这儿嚼舌根复盘他？",
+      "en": "Stop. Does he actually know you three gossip about him here every week?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "这我哪知道？反正他笑起来挺自然的，是真心的。",
+      "en": "How would I know? Anyway his smile looks natural, it's genuine.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "我妈又来了……发消息说今晚是正式见面，等于提前见家长，你们明白这个分量吧。",
+      "en": "Ugh, my mom again… She texted that tonight is a formal meeting—basically meeting the parents early. You get the weight of that, right?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jian-jia-zhang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "放心！我拍胸脯保证，绝不说漏嘴，一个字都不提复盘的事。",
+      "en": "Relax! I swear on my life I won't let anything slip—not one word about our debriefs.",
+      "tone": "confiding",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你上次也这么保证，十分钟后穿帮了。",
+      "en": "You made the same promise last time—and spilled everything ten minutes later.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-bang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，那是我对象逼问的，不算！",
+      "en": "How can you be like this? My girlfriend interrogated me—that doesn't count!",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "他来了。注意看，一进门就四处打量，怎么还摆起架子来了？",
+      "en": "He's here. Look, he's eyeing the place the moment he walks in — is he putting on airs?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "没有没有，他是老主人，回来看看自己当年的店，你们别瞎解读。我帮他打个圆场啊。",
+      "en": "No, no, he's the old owner, back to see the shop he used to run. Don't over-read it. Let me smooth things over.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "这店咱们重新装修过，他看半天菜单也正常嘛。",
+      "en": "We redid the place, so it's normal he studies the menu for ages.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "行，那我问你，他给你倒水是周到，还是逢场作戏？证据呢？",
+      "en": "Fine. Then tell me—was pouring your water politeness, or just for show? Where's the evidence?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "证据是我恋爱的综合评分涨到八分了，行了吧，你们再挑刺我翻脸了啊。",
+      "en": "The evidence is my relationship score rose to eight. Happy? Keep nitpicking and I'll flip.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "对啊，笑得不自然怎么了，人家第一次见女强人律师，换我也紧张！",
+      "en": "Right, so what if his smile's a bit stiff? First time meeting a tough lawyer — I'd be nervous too!",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你少来，你们俩恋爱脑，属于同一类患者，治不好的。",
+      "en": "Spare me. You two love-struck types are the same kind of patient—incurable.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "说着说着我自己都笑了，搞了半天，今晚最紧张的是我本人。",
+      "en": "I'm laughing at myself here—after all that, the most nervous person tonight was me.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，感情就像练深蹲，姿势先别追求标准，稳住核心最重要。",
+      "en": "Guys, love is like squats—don't chase perfect form first; keep your core steady.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "时间线对不上的，他追你三年，你暧昧半年，谁稳谁慌一目了然。",
+      "en": "Your timeline doesn't add up—he chased you three years, you waffled six months. Who's calm is obvious.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "好啦，我们现在还在磨合，走一步看一步吧。",
+      "en": "Okay, we're still getting used to each other. One step at a time.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "磨合好啊，正好让他帮你挡挡你妈那本人才库，功德无量。",
+      "en": "Getting used to each other is good. He can shield you from your mum's talent pool — a good deed.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "acheng",
+      "text": "诶对了，老板去洗手间的时候，他朋友跟我透了点风，说他这次回深圳，想把当年的火锅老配方要回去。",
+      "en": "Oh, by the way, when he went to the loo his friend tipped me off: he's back in Shenzhen wanting to take back the old hotpot recipe.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "susu",
+      "text": "不会吧？那他今天来，是看店还是看我？",
+      "en": "No way? So was he here to see the shop—or me?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句：配方现在在谁手里？",
+      "en": "Just one question: who's holding the recipe right now?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "在咱们手里啊，转让的时候他亲手交给我们的，就锁在后厨柜子里。",
+      "en": "We've got it. He handed it over himself when he sold us the place. It's locked in the kitchen cupboard.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "他今天把菜单翻了三轮，我就问：他是来找茬的，还是来找配方的？",
+      "en": "He went through the menu three times today—so my question is: is he here to pick a fight, or here for the recipe?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你们帮我分析分析，他是真念旧，还是提前给自己铺路？这题我今晚睡不着了。",
+      "en": "Help me analyze this—is he genuinely nostalgic, or paving his own way early? I won't sleep tonight over this.",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jian-jia-zhang",
+      "term": "见家长",
+      "pinyin": "jiàn jiāzhǎng",
+      "meaningEn": "to meet the parents (a serious step in dating)",
+      "register": "spoken",
+      "example": "他们才交往三个月就要见家长，是不是有点快？",
+      "exampleEn": "They've only been dating three months and they're already meeting the parents—isn't that a bit fast?",
+      "meaningZh": "恋爱中正式拜访对方父母，关系进入严肃阶段",
+      "usageNote": "Used when a relationship gets serious; implies commitment. Neutral, common among young people.",
+      "level": 5
+    },
+    {
+      "id": "expr:tiao-ci",
+      "term": "挑刺",
+      "pinyin": "tiāo cì",
+      "meaningEn": "to nitpick; to find fault deliberately",
+      "register": "spoken",
+      "example": "我妈总能从我朋友圈里挑刺，连照片角度都不放过。",
+      "exampleEn": "My mom can always nitpick my social media posts—she won't even let the photo angle slide.",
+      "meaningZh": "故意找毛病、挑小缺点",
+      "usageNote": "Casual, slightly negative but often used jokingly among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhao-cha",
+      "term": "找茬",
+      "pinyin": "zhǎo chá",
+      "meaningEn": "to pick a fight; to look for trouble on purpose",
+      "register": "spoken",
+      "example": "他今天心情不好，谁都敢找茬，你别搭理他。",
+      "exampleEn": "He's in a bad mood today and picking fights with everyone—just ignore him.",
+      "meaningZh": "故意为难人、找碴儿挑起事端",
+      "usageNote": "Stronger than 挑刺; implies deliberately provoking someone. Can be playful among close friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-she-gen",
+      "term": "嚼舌根",
+      "pinyin": "jiáo shégēn",
+      "meaningEn": "to gossip; to chatter about people behind their backs",
+      "register": "spoken",
+      "example": "办公室里最爱嚼舌根的就是茶水间那几位。",
+      "exampleEn": "The biggest gossips in the office are the ones hanging around the water cooler.",
+      "meaningZh": "背后议论、说别人闲话",
+      "usageNote": "Slightly negative; often used self-deprecatingly when admitting you gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-yi-bu-kan-yi-bu",
+      "term": "走一步看一步",
+      "pinyin": "zǒu yī bù kàn yī bù",
+      "meaningEn": "to take things one step at a time",
+      "register": "spoken",
+      "example": "房子先租着，以后买不买，走一步看一步吧。",
+      "exampleEn": "Let's just rent for now—as for buying later, we'll take it one step at a time.",
+      "meaningZh": "先做眼前的事，之后再随机应变",
+      "usageNote": "Very common when you have no long-term plan; relaxed, pragmatic tone, not rude.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:pai-xiong-pu",
+    "expr:gao-le-ban-tian",
+    "expr:chuan-bang"
+  ],
+  "mission": {
+    "question": "老板想拿回老配方，你觉得他是真的念旧，还是提前给自己留后路？如果你是苏苏，你会帮着挑刺还是劝他走一步看一步？",
+    "questionEn": "The boss wants his old hotpot recipe back—nostalgia, or is he covering his options? If you were Susu, would you help scrutinize him, or tell her to take it one step at a time?",
+    "mustUse": [
+      "expr:tiao-ci",
+      "expr:zou-yi-bu-kan-yi-bu"
+    ],
+    "starter": "我觉得配方这件事，得看他是不是……",
+    "partnerRole": "susu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:28:00.659Z",
+  "focus": {
+    "words": [
+      "患者"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9241071428571429,
+    "challengeShare": 0.11160714285714286,
+    "coverageByLevel": {
+      "1": 0.625,
+      "2": 0.7276785714285714,
+      "3": 0.8058035714285714,
+      "4": 0.8616071428571429,
+      "5": 0.8995535714285714,
+      "6": 0.9241071428571429,
+      "7": 0.9732142857142857
+    },
+    "aboveLevel": [
+      "以",
+      "不知",
+      "哪知道",
+      "真心",
+      "分量",
+      "不算",
+      "打量",
+      "架子",
+      "瞎",
+      "解读",
+      "周到",
+      "逢",
+      "姿势",
+      "暧昧",
+      "一目了然",
+      "磨合",
+      "功",
+      "德",
+      "火锅",
+      "亲手",
+      "铺路"
+    ],
+    "gradedAt": "2026-12-13T02:42:03.922Z"
+  }
+}

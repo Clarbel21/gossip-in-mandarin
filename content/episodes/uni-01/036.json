@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-036",
+  "seriesId": "uni-01",
+  "episode": 36,
+  "level": 6,
+  "title": "这顿饭吃得有点悬",
+  "teaser": "大刘请客了，可全学校都在传：主席让名额是作秀？",
+  "teaserEn": "Daliu treats everyone to dinner — but the whole school is saying the student council president gave up his spot just for show.",
+  "previously": "陈老师按规定重新评选。公示名单出来了：大刘和那个队友都在上面，因为主席把自己的名额让了出来。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，我跟你们说个事儿，大刘今晚在食堂请客，消息已经传开了，说他奖学金稳了。",
+      "en": "Guys, listen up — Daliu's treating everyone at the canteen tonight. Word's already spread that his scholarship is in the bag.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chuan-kai-le",
+        "expr:qing-ke"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "请客？好事啊，我中午没吃饱，正好，我饿得能吃下一头牛。",
+      "en": "A free meal? Great. I barely ate at lunch — I could eat a whole cow.",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:qing-ke"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，讲道理啊，消息传这么快，中间肯定有人添油加醋，吃完再下结论。",
+      "en": "Hold on. Honestly, when news spreads this fast, someone's definitely spiced it up along the way. Let's eat first, judge later.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正我听到的版本已经三个了，一个比一个悬，跟侦探小说似的。",
+      "en": "I've already heard three versions, each crazier than the last. Reads like a detective novel.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，走，听说今天小炒窗口出了个新菜，让他点。",
+      "en": "Whatever, let's go. I hear the stir-fry counter has a new dish today — let him order it.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "好家伙，这一桌子菜，比过年还丰盛，他这是把奖学金提前花了啊。",
+      "en": "Wow, this spread is fancier than New Year's dinner. He's spending that scholarship before he's even got it.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥，大刘，外头好些人说主席让名额是作秀，你咋看？",
+      "en": "So hey, Daliu — lots of people out there are saying the president giving up his spot was just for show. What do you think?",
+      "tone": "curious",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zuo-xiu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，你这也太直接了吧，人家筷子还没放下呢。",
+      "en": "Whoa, could you be any more direct? The guy hasn't even put his chopsticks down.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "说真的，班里有人天天嚼舌根，风言风语纯属捕风捉影，我听着都烦。",
+      "en": "Honestly, some people in our class gossip all day — it's all baseless rumor-chasing. I'm sick of hearing it.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-she-gen",
+        "expr:bu-feng-zhuo-ying"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我的建议是别跟人撕破脸，点到为止，见好就收，你赢了道理输了朋友，不值。",
+      "en": "My advice: don't burn bridges. Make your point, then stop. Winning the argument but losing friends isn't worth it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，有人就是爱挑刺，随大溜说两句风凉话，多省事儿。",
+      "en": "Lol, some people just love nitpicking. Going with the crowd and tossing out a snarky comment? Way easier.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tiao-ci",
+        "expr:sui-da-liu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "省事儿是省事儿，可传到最后，连人家宿舍几点熄灯都编出来了，离谱不离谱？",
+      "en": "Sure it's easy, but by the end they're even making up what time his dorm turns the lights off. Ridiculous, right?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "所以说查宿舍那次之后，什么小道消息都来了，一传十十传百。",
+      "en": "Right — ever since that dorm inspection, every piece of gossip has come crawling out. One person tells ten, ten tell a hundred.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "诶对了，大刘刚才小声跟我说，主席私下找他道过歉，那个态度，不像装的。",
+      "en": "Oh right — Daliu just told me quietly that the president apologized to him in private. That attitude didn't seem fake at all.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "要我说，人家就是想得开，佛系嘛，得失心不重。",
+      "en": "If you ask me, he's just easygoing — very zen, doesn't care much about winning or losing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我猜啊，主席是不是要竞选连任，才这么大方地做个人情？",
+      "en": "My guess: maybe he's running for re-election, so he's being generous to win goodwill?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "想得美，学生会主席又不是什么大官，一个连任值得让出奖学金？你剧本写多了。",
+      "en": "Dream on. Student-union president isn't some big official. Worth giving up a scholarship for re-election? You've written too many scripts.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，我倒是好奇我那队友，名单上排大刘后面那个，他咋一句话不说。",
+      "en": "Speaking of which, I'm more curious about my teammate — the one ranked right after Daliu on the list. Why hasn't he said a word?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "他呀，跟小孙一个毛病，小组作业里也从来不出声，随大溜惯了。",
+      "en": "Him? Same issue as Xiaosun — never speaks up in group projects either. Born to go with the flow.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:sui-da-liu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "你们别说，他昨天来训练，一路都在刷奖学金的帖子，我看见了。",
+      "en": "Actually, yesterday on his way to practice he was scrolling scholarship posts the whole time. I saw it.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等，你们先别聊，我刷到表白墙新帖了……",
+      "en": "Wait, hold that thought — there's a new post on the confession wall...",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "\"谢谢主席，可你为什么要让？\"落款没写名字，就一句话。",
+      "en": "\"Thank you, President — but why did you give it up?\" No name signed. Just that one line.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "不会吧，谢人家还带质问的？这帖是谢谢还是挑事儿啊？",
+      "en": "No way — thanking someone with a challenge attached? Is this post gratitude or provocation?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，这帖子发的时间太巧了，偏偏在饭桌上被人看见。",
+      "en": "Honestly, the timing is too perfect — it just happened to surface right in the middle of dinner.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "诶今天食堂这个鱼做得是真不错……你们俩干嘛这么看着我？",
+      "en": "Hey, this fish they made today is actually really good... Why are you two staring at me like that?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "别打岔！阿凯，我问你，你队友今天是不是一直没来吃饭？",
+      "en": "Don't change the subject! Akai — did your teammate skip dinner today, yes or no?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "这个……他确实说食堂人多不想来，我当时还觉得挺正常。",
+      "en": "Well... he did say the canteen was too crowded so he'd skip it. I thought nothing of it at the time.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，一条帖子说明不了什么，可如果真是他发的，那这局就有意思了。",
+      "en": "Slow down — one post proves nothing. But if it really is him, this whole situation just got interesting.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "所以这帖子到底是谁发的？我今晚非得查出来不可。",
+      "en": "So who posted it? I'm finding out tonight, no matter what.",
+      "tone": "invite",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:jiao-she-gen",
+        "expr:tiao-ci"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zuo-xiu",
+      "term": "作秀",
+      "pinyin": "zuò xiù",
+      "meaningEn": "to put on a show; to grandstand for publicity",
+      "register": "slang",
+      "example": "他每次捐款都要拍照发朋友圈，同事们私下都说他是在作秀。",
+      "exampleEn": "He photographs every donation and posts it on WeChat Moments — coworkers privately say he's just putting on a show.",
+      "meaningZh": "为了给别人看而故意表演、做样子",
+      "usageNote": "常带贬义，指责某人的善举或表态是装样子、博眼球。口语中很常用。",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-kai-le",
+      "term": "传开了",
+      "pinyin": "chuán kāi le",
+      "meaningEn": "(news) has spread around",
+      "register": "spoken",
+      "example": "他们俩分手的事儿，第二天就在整个公司传开了。",
+      "exampleEn": "By the next day, news of their breakup had spread through the whole company.",
+      "meaningZh": "消息扩散开，很多人都知道了",
+      "usageNote": "中性说法，表示消息已经不胫而走，常和\"消息\"\"事情\"搭配。",
+      "level": 5
+    },
+    {
+      "id": "expr:qing-ke",
+      "term": "请客",
+      "pinyin": "qǐng kè",
+      "meaningEn": "to treat someone (to a meal)",
+      "register": "spoken",
+      "example": "他升职了，说这周五请客，全组人都在等。",
+      "exampleEn": "He got promoted and says he's treating the whole team this Friday — everyone's waiting.",
+      "meaningZh": "自己花钱请别人吃饭",
+      "usageNote": "非常日常的说法，也可以反问对方\"谁请客？\"来确认谁买单。",
+      "level": 4
+    },
+    {
+      "id": "expr:tian-you-jia-cu",
+      "term": "添油加醋",
+      "pinyin": "tiān yóu jiā cù",
+      "meaningEn": "to embellish a story; to add dramatic details when retelling",
+      "register": "spoken",
+      "example": "这事本来很小，经他一转述，添油加醋的，变得特别吓人。",
+      "exampleEn": "It was a tiny matter at first, but his retelling was so embellished it sounded terrifying.",
+      "meaningZh": "转述事情时故意夸大、增加细节",
+      "usageNote": "贬义，形容传话的人把事实讲得比原来更夸张，常和\"传话\"\"转述\"搭配。",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-she-gen",
+      "term": "嚼舌根",
+      "pinyin": "jiáo shégēn",
+      "meaningEn": "to gossip behind people's backs",
+      "register": "spoken",
+      "example": "办公室里总有人爱嚼舌根，谁的私事都往外传。",
+      "exampleEn": "There are always people in the office who love gossiping — they spread everyone's private business.",
+      "meaningZh": "背后说人闲话、议论别人是非",
+      "usageNote": "贬义，说别人嚼舌根时语气不耐烦，有点粗但不脏。",
+      "level": 6
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to fall out openly; to break off relations with someone",
+      "register": "spoken",
+      "example": "为了分家产，兄弟俩撕破脸了，现在见面都不说话。",
+      "exampleEn": "Fighting over the inheritance, the two brothers fell out completely — they don't even speak now.",
+      "meaningZh": "当面翻脸，关系公开闹僵",
+      "usageNote": "形容关系彻底破裂，常在劝人别闹僵时用：\"别撕破脸\"。",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ci",
+      "term": "挑刺",
+      "pinyin": "tiāo cì",
+      "meaningEn": "to nitpick; to deliberately find fault",
+      "register": "spoken",
+      "example": "新来的主管特别爱挑刺，报告改了五遍还嫌不行。",
+      "exampleEn": "The new supervisor loves nitpicking — he's had the report revised five times and still isn't satisfied.",
+      "meaningZh": "故意找别人的毛病、吹毛求疵",
+      "usageNote": "口语贬义，\"爱挑刺\"形容那种总看不惯别人的人。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bu-feng-zhuo-ying",
+    "expr:xiang-de-mei",
+    "expr:sui-da-liu"
+  ],
+  "mission": {
+    "question": "你觉得主席让出奖学金名额，是真大方还是作秀？要是别人背后嚼舌根，你会当面挑刺还是装不知道？",
+    "questionEn": "Do you think the president gave up his scholarship spot out of genuine generosity, or just for show? And if people gossip behind his back, would you confront them or pretend not to notice?",
+    "mustUse": [
+      "expr:zuo-xiu",
+      "expr:jiao-she-gen"
+    ],
+    "starter": "我觉得吧，主席让名额……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:55:16.793Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.908203125,
+    "challengeShare": 0.14007782101167315,
+    "coverageByLevel": {
+      "1": 0.564453125,
+      "2": 0.7265625,
+      "3": 0.7890625,
+      "4": 0.853515625,
+      "5": 0.8828125,
+      "6": 0.908203125,
+      "7": 0.955078125
+    },
+    "aboveLevel": [
+      "一头",
+      "侦探",
+      "好家伙",
+      "丰盛",
+      "说真的",
+      "谱",
+      "私下",
+      "得失",
+      "竞选",
+      "连任",
+      "情",
+      "惯",
+      "别说",
+      "帖子",
+      "表白",
+      "质问",
+      "偏偏",
+      "打岔",
+      "非得"
+    ],
+    "gradedAt": "2026-12-13T04:05:04.900Z"
+  }
+}

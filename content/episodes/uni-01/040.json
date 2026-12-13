@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-040",
+  "seriesId": "uni-01",
+  "episode": 40,
+  "level": 6,
+  "title": "投票那天",
+  "teaser": "结果没出，阿凯先给小雨打电话了？",
+  "teaserEn": "While everyone waits for the vote results, Akai finally calls Xiaoyu.",
+  "previously": "竞选前夜，有人在背后说老王当证人是为了出风头。小雨在表白墙上发了一条长文，替老王说话。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说，投票刚结束，群里就有人背后说我拉票，说得有鼻子有眼的。",
+      "en": "Listen, voting just ended and someone in the group is already saying I bought votes, with all kinds of convincing details.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hou-shuo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，别往心里去，这种话听听就算了，等结果出来再说。",
+      "en": "Don't panic, don't take it to heart. Just let it go and wait for the results.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wang-xin-li-qu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "道理我懂，可我一口气看了三条，心里还是发凉。",
+      "en": "I get it, but I just read three posts in a row and I still feel a chill.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，选个主席搞得跟打仗似的。",
+      "en": "LOL, electing a president like it's a war.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "你少说两句，老王这会儿心里正打鼓呢。",
+      "en": "Say less. Lao Wang is nervous enough right now.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，等结果呗。我手心倒是比他还湿。",
+      "en": "Whatever, we wait for the result. My palms are sweatier than his, though.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "想得美。对了，我爆料个事，主席昨天私下找我打过预防针。",
+      "en": "Keep dreaming. Oh right, I've got some news—the chair privately gave me a heads-up yesterday.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "什么预防针？",
+      "en": "What heads-up?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "tingting",
+      "text": "他说评选可能有\"小动作\"，让我们别小题大做。你们品品，这话本身就有问题。",
+      "en": "He said there might be \"backstage moves\" in the evaluation and told us not to blow things out of proportion. Read between the lines—something's off.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xiao-ti-da-zuo"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "诶不对劲啊。听说有人想抢主席那个位置，他才提前打招呼的？",
+      "en": "Yeah, that's fishy. Did he warn people early because someone's trying to grab his chair position?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "不好说，说来一言难尽。",
+      "en": "Hard to say. It's a long story.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-yan-nan-jin"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正我觉得，学生会手里这点权力，真能左右奖学金评选。",
+      "en": "Anyway, I think the little power the student council holds can really sway the scholarship decisions.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "别扯这些了，我实在憋不住，得刨根问底一回：大刘的名字怎么排在名单前面的？",
+      "en": "Forget that—I can't hold it in any longer, I've gotta dig into this: how come Dalin's name is ahead on the shortlist?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-bu-zhu",
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我就知道这么多，再多我也不能瞎猜。想开点，先等投票结果。",
+      "en": "That's all I know—I'm not going to gossip beyond that. Look on the bright side, let's just wait for the results.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-kai-dian"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等，阿凯，你掏手机干嘛？",
+      "en": "Wait—Akai, why are you pulling out your phone?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥，结果出不出无所谓，我今天要干件大事，给小雨打电话。",
+      "en": "Uh, whether the results come out or not doesn't matter—I've got bigger business today. I'm calling Xiaoyu.",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，来真的？小雨现在可是表白墙上的红人，追她的人能排到楼下。",
+      "en": "Whoa, for real? Xiaoyu is the star of the confession wall now; her admirers line up down the stairs.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "我鼓起勇气把号都拨了，还怕什么。你们小声点，别让我紧张。",
+      "en": "I've screwed up my courage and already dialed—what's left to be scared of? Keep it down, don't make me nervous.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gu-qi-yong-qi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "接了接了！接了就说话啊，你怎么支支吾吾的。",
+      "en": "She picked up! Say something! Why are you stammering?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "我……那个，你、你好……不是，小雨你好，我是阿凯。",
+      "en": "I... um, hi, you... no wait—hi Xiaoyu, it's Akai.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "等等，她提表白墙那篇长文了？你脸怎么红到脖子根了。",
+      "en": "Wait, she brought up that long post on the confession wall? Your face is red down to your neck.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "她说……她写那篇长文，一半是因为我。行了行了，回头再说，我先挂了。",
+      "en": "She said… half the reason she wrote that post was me. OK, OK, more later, I'm hanging up.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "呼，结果出来了，我差三票，落选了。",
+      "en": "Whew, the results are out—I lost by three votes.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "哎，没事儿，明年再来呗。",
+      "en": "Aw, it's fine. Just run again next year.",
+      "tone": "teasing",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "laowang",
+      "text": "别小题大做，其实我松了口气，这下总算清净了。",
+      "en": "Don't make a big deal of it—I actually feel relieved. Things can finally quiet down.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:song-le-kou-qi",
+        "expr:xiao-ti-da-zuo"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊。主席是不是早就跟你透底了？你这\"松了口气\"也来得太顺了。",
+      "en": "Be honest. Did the chair tip you off long ago? That \"relief\" came a little too smoothly.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:song-le-kou-qi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "……你这会儿倒学会刨根问底了。",
+      "en": "...Oh, so now you've learned to grill people for answers.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我是真想开了。真的。……好吧，也有那么一点点难受。",
+      "en": "I really am over it. Really. …OK, maybe a tiny bit sad.",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:gu-qi-yong-qi",
+      "term": "鼓起勇气",
+      "pinyin": "gǔ qǐ yǒng qì",
+      "meaningEn": "to summon up one's courage",
+      "register": "neutral",
+      "example": "他鼓起勇气跟老板提了加薪的事，居然当场就答应了。",
+      "exampleEn": "He worked up the courage to ask his boss for a raise, and the boss agreed on the spot.",
+      "meaningZh": "把勇气调动起来，去做让自己紧张的事",
+      "usageNote": "Neutral and very common. Used before doing something scary like confessing feelings or speaking up in public. No negative tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:song-le-kou-qi",
+      "term": "松了口气",
+      "pinyin": "sōng le kǒu qì",
+      "meaningEn": "to heave a sigh of relief",
+      "register": "spoken",
+      "example": "交完论文的最后一稿，我才总算松了口气。",
+      "exampleEn": "Only after submitting the final draft of my thesis did I finally breathe a sigh of relief.",
+      "meaningZh": "紧张过后放松下来，感到放心",
+      "usageNote": "Very common in speech. Often used after a stressful thing ends, sometimes with 有种/总算. Light, everyday tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:xiao-ti-da-zuo",
+      "term": "小题大做",
+      "pinyin": "xiǎo tí dà zuò",
+      "meaningEn": "to make a big fuss over a small matter",
+      "register": "neutral",
+      "example": "不就是迟到了五分钟吗，至于开个会讨论吗，真是小题大做。",
+      "exampleEn": "You were only five minutes late—do we really need a whole meeting about it? Talk about making a mountain out of a molehill.",
+      "meaningZh": "把小事当成大事来处理，夸张化",
+      "usageNote": "Common idiom, slightly critical. Often used to tell someone to calm down, or ironically to deflect attention. Mild, not offensive.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-bu-zhu",
+      "term": "憋不住",
+      "pinyin": "biē bu zhù",
+      "meaningEn": "unable to hold it in (a secret, laughter, curiosity)",
+      "register": "spoken",
+      "example": "这个八卦我憋不住了，你必须先听我说完。",
+      "exampleEn": "I can't hold this gossip in—you have to hear me out first.",
+      "meaningZh": "忍不住，非要说出来或表现出来",
+      "usageNote": "Very colloquial. Used for secrets you can't keep, laughter, or curiosity. Casual and friendly, no negative tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:pao-gen-wen-di",
+      "term": "刨根问底",
+      "pinyin": "páo gēn wèn dǐ",
+      "meaningEn": "to dig for every last detail; to grill someone with questions",
+      "register": "neutral",
+      "example": "我妈一听说我谈恋爱了，就追着我刨根问底，连对方家庭情况都问了。",
+      "exampleEn": "As soon as my mom heard I was dating someone, she grilled me for every detail, down to their family situation.",
+      "meaningZh": "追问事情的根源和细节，不问清楚不罢休",
+      "usageNote": "Common idiom. Describes someone who keeps asking why until they get to the bottom. Can be slightly pushy but usually not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-yan-nan-jin",
+      "term": "一言难尽",
+      "pinyin": "yī yán nán jìn",
+      "meaningEn": "it's a long, complicated story; hard to explain in a few words",
+      "register": "spoken",
+      "example": "你问我这一年过得怎么样？唉，一言难尽。",
+      "exampleEn": "You're asking how my year has been? Ugh, it's a long story.",
+      "meaningZh": "事情复杂，一句话说不清楚",
+      "usageNote": "Very common when someone wants to dodge explaining a messy situation. Often said with a sigh. Neutral, sometimes signals reluctance to talk.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:bei-hou-shuo",
+    "expr:xiang-kai-dian",
+    "expr:wang-xin-li-qu"
+  ],
+  "mission": {
+    "question": "老王落选了还\"松了口气\"，你觉得他是真想开了，还是其实早被打过预防针、事到如今只能嘴硬？",
+    "questionEn": "Lao Wang lost by three votes but says he's relieved — is he genuinely fine, or did he already get the heads-up and is just saving face?",
+    "mustUse": [
+      "expr:song-le-kou-qi"
+    ],
+    "starter": "我觉得老王是……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:01:08.933Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9402597402597402,
+    "challengeShare": 0.12694300518134716,
+    "coverageByLevel": {
+      "1": 0.5974025974025974,
+      "2": 0.7662337662337663,
+      "3": 0.8155844155844156,
+      "4": 0.8597402597402597,
+      "5": 0.8935064935064935,
+      "6": 0.9402597402597402,
+      "7": 0.9792207792207792
+    },
+    "aboveLevel": [
+      "打仗",
+      "这会儿",
+      "私下",
+      "打招呼",
+      "好说",
+      "扯",
+      "瞎",
+      "表白",
+      "拨",
+      "文",
+      "脖子",
+      "哎"
+    ],
+    "gradedAt": "2026-12-13T04:05:30.432Z"
+  }
+}
