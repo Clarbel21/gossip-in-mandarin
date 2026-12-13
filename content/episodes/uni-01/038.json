@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-038",
+  "seriesId": "uni-01",
+  "episode": 38,
+  "level": 6,
+  "title": "老王硬着头皮上",
+  "teaser": "老王被架上去竞选，婷婷当军师阿凯拉票，结果对手一公布，三个人都傻了。",
+  "teaserEn": "Lao Wang gets pushed into a student council race; Tingting strategizes, Akai campaigns — then the rival is announced and all three freeze.",
+  "previously": "上次主席放话要让出奖学金名额，老王纠结接不接，婷婷提醒他学生会那潭水更深。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，救命，陈老师非让我代表学院去竞选学生会委员，我这人一辈子没出过头，你们说怎么办吧。",
+      "en": "Guys, help! Teacher Chen insists I run for student council for our college. I've never put myself out there in my life — what do I do?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，这好事儿啊，混个头衔多体面，换成我早答应了。",
+      "en": "Ha, that's a good thing! A title like that looks great. I'd have said yes ages ago.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，你是不是抹不开面子才答应的？你自己想不想上啊。",
+      "en": "Hold on — did you only agree because you couldn't refuse? Do you actually want to run?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我就是当面拒绝不了老师，现在天天对着镜子练演讲，练得我妈以为我中邪了。",
+      "en": "I just couldn't say no to her face. Now I practice my speech in the mirror every day — my mom thinks I'm possessed.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "行，那我当军师。第一，搞清楚委员是干嘛的；第二，稿子自己写；第三，形象得稳。",
+      "en": "Fine, I'll be your strategist. One: find out what the role actually does. Two: write your own speech. Three: keep your image steady.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我稿子都写好了，你们听听——我愿化作一座桥梁，照耀全体同学，给予大家前进的力量。",
+      "en": "My speech is done, listen — \"I shall become a bridge, shining upon all students, granting everyone the strength to move forward.\"",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "等会儿，照耀？给予？你这是竞选学生会还是去国会演讲啊？下一个是不是要代表政党发言了？",
+      "en": "Wait — \"shining upon\"? \"Granting\"? Are you running for student council or addressing Congress? Are you about to speak on behalf of a political party next?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，照这个写法，台下同学第一句就得睡着，全删了。",
+      "en": "Honestly, with lines like that you'd put the whole audience to sleep by sentence one. Delete it all.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "可我背了三天啊……",
+      "en": "But I spent three days memorizing it...",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "那我给你打个预防针：演讲当天最怕忘词掉链子，你准备三个版本，长的、短的、实在不行能脱口而出的。",
+      "en": "Then let me warn you in advance: the worst thing on speech day is blanking out. Prepare three versions — long, short, and one you can rattle off no matter what.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:diao-lian-zi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "拉票的事儿包在我身上，篮球队三十多号人，一人投一票稳稳的，你就放心吧。",
+      "en": "Leave the vote-canvassing to me. The basketball team's got thirty-plus guys — one vote each, guaranteed. Relax.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:la-piao"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "就你？你上学期帮小雨占座都能把人领错教室，我半信半疑啊。",
+      "en": "You? Last semester you helped Xiaoyi grab a seat and led her to the wrong classroom. I'm skeptical.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "诶今天食堂吃啥来着……反正票的事你甭管。哦对，我在食堂还真套出个消息。",
+      "en": "Hey, what's for lunch today anyway... don't worry about the votes. Oh right — I actually dug something up at the canteen.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "啥消息？快说。",
+      "en": "What? Come on, spit it out.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "我给你们爆个料：对手定了，是学生会副主席的室友。这名额让出来就是顺水人情，就等着你往里跳呢。",
+      "en": "Here's the scoop: the rival's already decided — it's the vice president's roommate. Handing over the seat was just a costless favor. They're waiting for you to jump in.",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:shun-shui-ren-qing"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "不会吧！难怪好好一个名额说让就让，这不是忽悠我上去当炮灰吗？我去！",
+      "en": "No way! So that's why the seat got handed over so readily — they're conning me into being cannon fodder?! Unbelievable!",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hu-you"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "你先冷静。这话里有话：主席让名额是做给所有人看的姿态，真推上来的人早内定了。",
+      "en": "Calm down first. There's a subtext: giving up the seat was a gesture for everyone to see. The person they actually want was decided long ago.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "那我上去不就纯陪跑？我图啥啊？",
+      "en": "So if I run, I'm just there to lose? What's the point for me?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，都答应陈老师了，现在退出多丢人，硬着头皮干一场呗，输了也不亏。",
+      "en": "Whatever. You already said yes to Teacher Chen — quitting now would be embarrassing. Just grit your teeth and go for it; even a loss isn't a total loss.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ying-zhe-tou-pi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，这条消息真假还两说呢，从阿凯嘴里出来的东西，水分一向不小。",
+      "en": "Honestly, this intel might not even be true. Whatever comes out of Akai's mouth usually has a lot of exaggeration in it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "对，先别慌，我稿子还没撕……那到底上不上啊，你们给个准话。",
+      "en": "Right, don't panic — I haven't torn up my speech yet... But seriously, do I run or not? Give me a straight answer.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "等下，我手机响了……诶，对手本人加我好友了，备注写着：想聊聊老王。",
+      "en": "Hold on, my phone's buzzing... Whoa — the rival himself just added me as a friend. His note says: \"Want to chat about Lao Wang.\"",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "laowang",
+      "text": "想聊聊我？他加你不加我，这什么意思啊？",
+      "en": "\"Chat about me\"? He adds you, not me — what's that supposed to mean?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "我不知道啊，他就发来一句：问你愿不愿意私下见一面。",
+      "en": "Beats me. He just sent one line: asking whether you'd be willing to meet him privately.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "家人们，这事越想越不对劲——要是你，这面你去还是不去？",
+      "en": "Guys, this is feeling more and more off. If it were you, would you take that meeting or not?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:mo-bu-kai-mian-zi",
+      "term": "抹不开面子",
+      "pinyin": "mǒ bu kāi miàn zi",
+      "meaningEn": "to find it hard to refuse someone for the sake of face; too embarrassed to say no",
+      "register": "spoken",
+      "example": "他其实不想借钱给同事，可抹不开面子，最后还是转了五百。",
+      "exampleEn": "He didn't really want to lend his coworker money, but he couldn't say no and ended up transferring 500 yuan.",
+      "meaningZh": "碍于情面不好意思拒绝",
+      "usageNote": "很地道的口语，形容因为面子问题不好拒绝别人。语气轻松，不带攻击性。",
+      "level": 6
+    },
+    {
+      "id": "expr:diao-lian-zi",
+      "term": "掉链子",
+      "pinyin": "diào liàn zi",
+      "meaningEn": "to fail at a critical moment; to drop the ball",
+      "register": "slang",
+      "example": "比赛最后关头他罚球掉链子，球队就这样输了。",
+      "exampleEn": "He choked on his free throws at the last moment, and the team lost just like that.",
+      "meaningZh": "关键时刻出岔子、不给力",
+      "usageNote": "很口语的说法，带一点责怪意味，常用于批评人在重要时刻出错。",
+      "level": 6
+    },
+    {
+      "id": "expr:la-piao",
+      "term": "拉票",
+      "pinyin": "lā piào",
+      "meaningEn": "to canvass for votes; to campaign for votes",
+      "register": "neutral",
+      "example": "她竞选社团会长那几天，天天在群里拉票。",
+      "exampleEn": "In the days when she ran for club president, she canvassed for votes in the group chat every day.",
+      "meaningZh": "动员别人给自己或某人投票",
+      "usageNote": "选举语境常用词，中性。朋友帮忙拉票也可以用。",
+      "level": 5
+    },
+    {
+      "id": "expr:ying-zhe-tou-pi",
+      "term": "硬着头皮",
+      "pinyin": "yìng zhe tóu pí",
+      "meaningEn": "to brace oneself and do something reluctantly; to grit one's teeth and push through",
+      "register": "spoken",
+      "example": "我完全不会跳舞，但还是硬着头皮上台跳了一段。",
+      "exampleEn": "I can't dance at all, but I gritted my teeth and went on stage anyway.",
+      "meaningZh": "硬撑着、不情愿也得做",
+      "usageNote": "非常常用的口语表达，形容虽然害怕或不愿意但还是去做。语气中性偏自嘲。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shun-shui-ren-qing",
+    "expr:hu-you"
+  ],
+  "mission": {
+    "question": "要是你，知道对手是内定的还硬着头皮上吗？还是直接退出省得栽跟头？",
+    "questionEn": "If you knew your rival was already the insider pick, would you still go through with the campaign, or just drop out to avoid a crushing defeat?",
+    "mustUse": [
+      "expr:ying-zhe-tou-pi"
+    ],
+    "starter": "换我的话，我肯定……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:57:01.235Z",
+  "focus": {
+    "words": [
+      "照耀",
+      "国会",
+      "桥梁",
+      "政党",
+      "给予"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9224652087475149,
+    "challengeShare": 0.13320079522862824,
+    "coverageByLevel": {
+      "1": 0.5825049701789264,
+      "2": 0.7296222664015904,
+      "3": 0.7992047713717694,
+      "4": 0.8429423459244533,
+      "5": 0.8667992047713717,
+      "6": 0.9224652087475149,
+      "7": 0.9701789264413518
+    },
+    "aboveLevel": [
+      "竞选",
+      "委员",
+      "过头",
+      "头衔",
+      "体面",
+      "换成",
+      "当面",
+      "邪",
+      "删",
+      "脱口而出",
+      "半信半疑",
+      "哦",
+      "难怪",
+      "灰",
+      "姿态",
+      "丢人",
+      "真假",
+      "撕",
+      "注",
+      "不知",
+      "私下",
+      "一面"
+    ],
+    "gradedAt": "2026-12-13T03:57:01.241Z"
+  }
+}
