@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-027",
+  "seriesId": "uni-01",
+  "episode": 27,
+  "level": 6,
+  "title": "举报信是谁写的",
+  "teaser": "老王从食堂二楼回来，带回来的不是好消息：有人实名举报大刘，而写举报信的人，可能天天跟大刘待在一起。",
+  "teaserEn": "Lao Wang returns from meeting the student council president with bad news: someone filed a real-name complaint about Da Liu — and whoever wrote it seems to know his schedule a little too well.",
+  "previously": "上集大刘终于回消息了，说自己送外卖是为了攒补贴；老王鼓起勇气回复了主席，今晚七点被约去食堂二楼见面。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说个事儿，你们先把手里东西放下。",
+      "en": "Guys, I've got something to tell you — put down what you're holding first.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "你在门口端着饭碗站了半分钟了，有话快说。",
+      "en": "You've been standing at the door holding your rice bowl for half a minute. Out with it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "看这表情，比挂科还难受？不会吧。",
+      "en": "That look on your face is worse than failing a class. No way.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "主席约我不是聊天。有人实名举报大刘违规领补助，评选材料要重新核实。",
+      "en": "The president didn't invite me to chat. Someone filed a real-name complaint that Da Liu illegally claimed a subsidy. His application materials are being re-checked.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tingting",
+      "text": "实名举报？谁写的，主席说了吗？",
+      "en": "A real-name complaint? Did the president say who wrote it?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "只透露是个男性，本班的。而且我感觉，他这是在卖人情，暗示我这个班长帮忙查。",
+      "en": "All he'd say was it's a male from our class. And I got the feeling he was doing me a favor on purpose — hinting that I, as class monitor, should help look into it.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。给予补助本来就该公示，有人较真也不奇怪。",
+      "en": "Hold on. Subsidies are supposed to be publicized anyway, so it's not strange that someone took it seriously.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，大刘送外卖攒钱多正常一事，他家在高原上，来回路费多贵啊。",
+      "en": "Who cares — of course Da Liu delivers food to save money. His family's up on the plateau; round-trip tickets cost a fortune.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "上周降温那几天他都在外面跑单。重点是，我瞄到举报信里写了他的具体时间段。",
+      "en": "He was out delivering even during last week's cold snap. Here's the thing — I glimpsed the complaint, and it listed his exact delivery time slots.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "写的时间跟我知道的一模一样，精确到中午广播放完国歌他就出门。",
+      "en": "The times matched what I've seen exactly — down to him heading out right after the national anthem plays on the noon broadcast.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "等会儿，一般人谁盯得这么细？合着写举报信的人，天天跟大刘待一块儿。",
+      "en": "Wait, who'd watch him that closely? So the person who wrote it is around Da Liu every single day.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "敢情不是外人，是自己人。",
+      "en": "Oh, so it's not some stranger — it's one of us.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，我列一下：一，知道他跑单时间的；二，跟评选沾边的；三，跟他天天见面的。",
+      "en": "Let's be logical. One: someone who knows his delivery schedule. Two: someone connected to the award selection. Three: someone who sees him daily.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "那你这么一列，半个班都符合。",
+      "en": "By that list, half the class qualifies.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "我总觉得这是有人往大刘身上泼脏水。他连追都市剧的时间都拿去跑单了，碍着谁了？",
+      "en": "I really think someone's slinging mud at Da Liu. He gave up even his drama-watching time to deliver food — who did that hurt?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:po-zang-shui"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，打个工而已，还谈上人权了。别瞎猜了，猜来猜去也猜不出来。",
+      "en": "Ha, it's just a part-time job, no need to bring human rights into it. Stop guessing — you won't figure it out by guessing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "你别在这儿说风凉话，这可是你朋友的事。",
+      "en": "Don't stand there making snide remarks — this is your friend we're talking about.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-feng-liang-hua"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "要不我直接去问陈老师？反正我认识他。",
+      "en": "Maybe I should just go ask Teacher Chen? I know him anyway.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "够呛。找辅导员八成被踢皮球，学生会推学院，学院推老师，最后走过场核一遍材料就完了。",
+      "en": "Doubtful. Go to the counselor and it'll get kicked around like a ball — student council pushes it to the college, the college to the teacher, and in the end they just go through the motions and re-check the file.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-guo-chang",
+        "expr:ti-pi-qiu",
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，万一当面问，那人穿帮了多下不来台，保不齐还得撕破脸。",
+      "en": "Exactly — if you confront them and they get caught out, they'll lose face, and odds are it'd blow up into a falling-out.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-bu-qi",
+        "expr:chuan-bang"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "所以我才纠结，问也不是，不问也不是，心里七上八下的。",
+      "en": "That's exactly why I can't decide — ask or not, either way I'm all on edge.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "这样，今晚七点半，宿舍楼下偶遇大刘，随便聊两句试探一下。",
+      "en": "Here's the plan: tonight at seven thirty, we 'run into' Da Liu downstairs and casually feel him out.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "行啊，就说顺路去买水，完美。",
+      "en": "Sure, we'll say we were just on our way to buy water. Perfect cover.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "等一下……你们过来。大刘回来了。",
+      "en": "Wait a second… come here. Da Liu's back.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "正好，提前偶遇，省得等七点半了。",
+      "en": "Even better — an early run-in, no need to wait for seven thirty.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "问题是……他旁边还跟着一个人，就是小组里那个从来不说话的。",
+      "en": "The problem is… there's someone walking right beside him. The quiet one from our group — the one who never says a word.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tingting",
+      "text": "……先别急。你们说，是该直接问大刘，还是先悄悄查清楚举报信到底是谁写的？",
+      "en": "…Hold on. So what do you all think — confront Da Liu directly, or quietly figure out who actually wrote that complaint?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shuo-feng-liang-hua",
+      "term": "说风凉话",
+      "pinyin": "shuō fēngliánghuà",
+      "meaningEn": "to make snide, unhelpful remarks from the sidelines",
+      "register": "spoken",
+      "example": "你在那儿说风凉话，有本事你来试试。",
+      "exampleEn": "You're just making snarky comments from the sidelines — if you're so capable, try it yourself.",
+      "meaningZh": "在旁边说不负责任的、看热闹的话",
+      "usageNote": "Used when criticizing someone who stays out of the trouble but comments carelessly. Mildly reproachful, common among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:mai-ren-qing",
+      "term": "卖人情",
+      "pinyin": "mài rénqíng",
+      "meaningEn": "to deliberately do someone a favor in order to gain leverage or gratitude",
+      "register": "spoken",
+      "example": "他帮你抢到票，明摆着是在卖人情，后面肯定有事找你。",
+      "exampleEn": "He grabbed the ticket for you — clearly doing you a favor on purpose; he'll definitely ask for something later.",
+      "meaningZh": "故意给人好处，让对方欠自己人情",
+      "usageNote": "Suggests the favor isn't entirely selfless — the giver wants something back. Neutral to slightly critical tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:he-zhe",
+      "term": "合着",
+      "pinyin": "hézhe",
+      "meaningEn": "so it turns out...; so actually... (realizing something unpleasant)",
+      "register": "slang",
+      "example": "合着你早就知道了，就瞒着我一个人？",
+      "exampleEn": "So you knew all along and kept it from just me?",
+      "meaningZh": "表示恍然大悟，常带不满情绪",
+      "usageNote": "Very colloquial northern spoken Chinese; expresses a slightly annoyed realization. Often starts a sentence.",
+      "level": 6
+    },
+    {
+      "id": "expr:bao-bu-qi",
+      "term": "保不齐",
+      "pinyin": "bǎobuqí",
+      "meaningEn": "there's no guarantee; quite possibly",
+      "register": "spoken",
+      "example": "周末商场人多，保不齐排队得排一小时。",
+      "exampleEn": "The mall will be packed this weekend — the line could easily take an hour.",
+      "meaningZh": "说不定，有可能",
+      "usageNote": "Casual way to say something might well happen, often with a negative outcome implied. Very common in daily speech.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-guo-chang",
+      "term": "走过场",
+      "pinyin": "zǒu guòchǎng",
+      "meaningEn": "to go through the motions; a token gesture without substance",
+      "register": "spoken",
+      "example": "领导来检查就是走过场，看两眼照片就走了。",
+      "exampleEn": "The leaders' inspection was just for show — they glanced at a few photos and left.",
+      "meaningZh": "做事只做表面，敷衍了事",
+      "usageNote": "Criticizes procedures done for show rather than substance. Common when talking about inspections, meetings, evaluations.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-bang",
+      "term": "穿帮",
+      "pinyin": "chuānbāng",
+      "meaningEn": "to be exposed; to have one's act fall apart",
+      "register": "spoken",
+      "example": "他谎称在家，结果朋友圈发了海边照片，当场穿帮。",
+      "exampleEn": "He claimed he was home, but then posted beach photos — busted on the spot.",
+      "meaningZh": "露馅儿，被拆穿",
+      "usageNote": "Originally about mistakes visible in films; now widely used when a lie or trick gets exposed. Casual, a bit humorous.",
+      "level": 6
+    },
+    {
+      "id": "expr:ti-pi-qiu",
+      "term": "踢皮球",
+      "pinyin": "tī píqiú",
+      "meaningEn": "to pass the buck; to keep shirking responsibility back and forth",
+      "register": "spoken",
+      "example": "想退押金跑了一星期，两个部门互相踢皮球。",
+      "exampleEn": "I spent a week trying to get my deposit back while two departments kept passing the buck.",
+      "meaningZh": "互相推卸责任，谁也不管",
+      "usageNote": "Vivid metaphor for bureaucratic buck-passing. Mildly critical, very common when complaining about offices or institutions.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:gan-qing",
+    "expr:po-zang-shui",
+    "expr:gou-qiang"
+  ],
+  "mission": {
+    "question": "你觉得该不该当面问大刘，还是先悄悄查清楚谁写的举报信？要是猜错了人，可就伤和气了——你会怎么选？",
+    "questionEn": "Should they confront Da Liu directly, or quietly figure out who wrote the complaint first? If they guess wrong, it could ruin friendships — what would you do?",
+    "mustUse": [
+      "expr:bao-bu-qi",
+      "expr:chuan-bang"
+    ],
+    "starter": "要我说，还是先别问，因为保不齐……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:25:47.889Z",
+  "focus": {
+    "words": [
+      "高原",
+      "男性",
+      "人权",
+      "给予",
+      "都市",
+      "国歌"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9251700680272109,
+    "challengeShare": 0.13151927437641722,
+    "coverageByLevel": {
+      "1": 0.6122448979591837,
+      "2": 0.7573696145124716,
+      "3": 0.8163265306122449,
+      "4": 0.8616780045351474,
+      "5": 0.8888888888888888,
+      "6": 0.9251700680272109,
+      "7": 0.9750566893424036
+    },
+    "aboveLevel": [
+      "饭碗",
+      "举报",
+      "核实",
+      "公示",
+      "攒",
+      "精确",
+      "盯",
+      "沾",
+      "而已",
+      "瞎",
+      "要不",
+      "辅导",
+      "核",
+      "当面",
+      "撕",
+      "试探",
+      "顺路",
+      "从来不"
+    ],
+    "gradedAt": "2026-12-13T01:25:47.900Z"
+  }
+}

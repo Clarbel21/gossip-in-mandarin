@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-026",
+  "seriesId": "uni-01",
+  "episode": 26,
+  "level": 6,
+  "title": "食堂二楼见主席",
+  "teaser": "老王赴约见学生会主席，一句话没说对差点下不来台，回来还带回一个大瓜。",
+  "teaserEn": "Laowang meets the student council president at the canteen—and comes back with way more gossip than he bargained for.",
+  "previously": "上集大刘终于回消息了，说自己送外卖是为了攒补贴；老王鼓起勇气回复了主席，今晚七点被约去食堂二楼见面。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "来了来了，学生会主席大驾光临，咱们班的名声就靠今晚了。",
+      "en": "He's coming! His highness graces us with his presence—the reputation of our class depends on tonight.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，一个学生会主席，你紧张成这样，跟见校长似的。",
+      "en": "LOL, it's just the student council president. You're more nervous than if you were meeting the principal.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，人家主动约你，肯定是想谈事儿，不是来找茬的。",
+      "en": "Calm down. If he asked to meet you, he clearly wants to talk business, not pick a fight.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，他到了！都别说话，看我眼神行事。",
+      "en": "Oh no, he's here! Nobody talk—just follow my lead.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "行行行，船长你开船，我们当船员就行。",
+      "en": "Fine, fine, captain—you steer the ship, we'll just be the crew.",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "结果你们猜怎么着，他坐下第一句话就是：先给你放个风，今年奖学金名额要缩。",
+      "en": "Guess what—he sat down and his first words were: 'Let me give you a heads-up, scholarship slots are getting cut this year.'",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "等等，先给你放风？这意思是不想让你到时候太意外吧。",
+      "en": "Wait, he tipped you off first? That means he didn't want you blindsided later, right?",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:fang-feng"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我当时就急了，问他是不是早有人内定，他说'流程会照走'，一个劲儿打太极。",
+      "en": "I got worked up and asked if someone had already been picked. He just said 'the process will be followed,' dodging the whole time.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-tai-ji"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，说了半天等于没说呗。",
+      "en": "So basically he said a lot while saying nothing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "我脑子一热，来了句：合着评选就是走形式呗。他脸一下就挂不住了。",
+      "en": "I blurted out: 'So the whole selection is just a formality?' His face froze on the spot.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zou-xing-shi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，这话当着面说，谁都得下不来台。幸亏我反应快，赶紧给他打圆场。",
+      "en": "Honestly, saying that to his face—anyone would be left unable to save face. Luckily I reacted fast and smoothed things over.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-bu-lai-tai",
+        "expr:da-yuan-chang"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我说同学们不怕流程多，就怕不公平，他这才顺着台阶下来了。",
+      "en": "I told him students don't mind procedure, they just fear unfairness. That's when he let himself off the hook.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "然后话锋一转，他主动提起大刘，说有匿名举报，大刘家里盖了三层楼房，根本不困难。",
+      "en": "Then he switched gears and brought up Daliu—someone anonymously reported his family built a three-story building and isn't poor at all.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去，这不是往人身上泼脏水吗？他妈住院，医药费愁得天天睡不着！",
+      "en": "No way—that's just slinging mud at him! His mom's in the hospital and he can't sleep over the medical bills!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:po-zang-shui"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "谁这么缺德啊，举报就举报，编瞎话干嘛。",
+      "en": "Who's so nasty? Report him if you want, but why make stuff up?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "他还意味深长地补了句：举报的事我也压不住，他能不能过审，够呛。",
+      "en": "And then he added meaningfully: 'I can't suppress the report. Whether he passes review—doubtful.'",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，我觉得吧，大刘自己都瞒着，咱们要是嚷嚷出去，他不一定领情。",
+      "en": "Hold on. I think if Daliu's hiding it himself and we go shouting about it, he might not even appreciate it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "对，人家死要面子。你可别得寸进尺硬替人做主，回头他还不领情。",
+      "en": "Right, he's proud. Don't overstep and insist on deciding things for him—he won't appreciate it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:de-cun-jin-chi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正我不能眼看着好人背黑锅，这事儿不能就这么算了。",
+      "en": "Either way, I can't watch an innocent guy take the blame and just let it slide.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "最绝的是他走之前压低声音说：那份举报材料是从院办流出来的。",
+      "en": "The wildest part—right before leaving he lowered his voice: 'That report leaked out of the college office.'",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tingting",
+      "text": "院办？敢情院里早就有人知道大刘的事，还主动递话给咱们？",
+      "en": "The college office? So someone there already knew about Daliu and deliberately passed us the message?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-qing"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "也就是说，院里还有人不想让大刘背黑锅，特意给你递信儿？笑死，这瓜保熟吗？",
+      "en": "So someone at the college office doesn't want Daliu to take the blame and deliberately tipped you off? LOL—is this gossip even legit?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bei-hei-guo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我越想越不对，这到底是提醒，还是警告啊？",
+      "en": "The more I think about it, the weirder it feels. Is this a warning, or a heads-up?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "而且招生季刚过就出这种举报，时机也太巧了，我不信是巧合。",
+      "en": "And this report pops up right after enrollment season—too well-timed. I don't buy that it's a coincidence.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "诶别聊了别聊了，再聊饭都凉了，大刘那边……明天再愁吧。",
+      "en": "Okay okay, enough talk—the food's getting cold. Daliu can wait till tomorrow.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "吃吃吃，就知道吃。行，你们说，咱们该不该替他把窗户纸捅破？",
+      "en": "Eat, eat, that's all you do. Fine—so tell me, should we be the ones to break the silence for him?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fang-feng",
+      "term": "放风",
+      "pinyin": "fàng fēng",
+      "meaningEn": "to leak information on purpose; to float a rumor to test reactions",
+      "register": "spoken",
+      "example": "有人在公司群里放风说年底要裁员，搞得人心惶惶。",
+      "exampleEn": "Someone floated a rumor in the company group chat that there'd be layoffs at year-end, and everyone panicked.",
+      "meaningZh": "故意透露消息，试探反应",
+      "usageNote": "Casual, often implies the info is deliberately leaked, sometimes to gauge reactions. Neutral in tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-xing-shi",
+      "term": "走形式",
+      "pinyin": "zǒu xíngshì",
+      "meaningEn": "to go through the motions; a process that's just for show",
+      "register": "spoken",
+      "example": "面试基本是走形式，内定的人早就定了。",
+      "exampleEn": "The interview is basically just for show—the person they wanted was decided long ago.",
+      "meaningZh": "只做表面功夫，流程只是走过场",
+      "usageNote": "Cynical but common; implies the outcome is already decided. Slightly critical, use carefully in front of the people running the process.",
+      "level": 6
+    },
+    {
+      "id": "expr:xia-bu-lai-tai",
+      "term": "下不来台",
+      "pinyin": "xià bu lái tái",
+      "meaningEn": "to be stuck unable to save face; caught in an awkward position",
+      "register": "spoken",
+      "example": "他被当众拆穿数据是编的，当场就下不来台了。",
+      "exampleEn": "He was exposed in public for making up the numbers and couldn't save face at all.",
+      "meaningZh": "陷入尴尬境地，面子上下不来",
+      "usageNote": "Describes someone embarrassed publicly, especially after being contradicted or teased. Not rude, just descriptive.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-yuan-chang",
+      "term": "打圆场",
+      "pinyin": "dǎ yuánchǎng",
+      "meaningEn": "to smooth over an awkward situation; to mediate and ease tension",
+      "register": "spoken",
+      "example": "俩人吵起来的时候，经理赶紧过来打圆场。",
+      "exampleEn": "When the two of them started arguing, the manager rushed over to smooth things over.",
+      "meaningZh": "调解尴尬局面，给人台阶下",
+      "usageNote": "Positive, helpful action; the person who 打圆场 is usually liked. Very common in daily conversation.",
+      "level": 5
+    },
+    {
+      "id": "expr:po-zang-shui",
+      "term": "泼脏水",
+      "pinyin": "pō zāngshuǐ",
+      "meaningEn": "to sling mud at someone; to smear someone with false accusations",
+      "register": "spoken",
+      "example": "他明明按时交货，你却说质量有问题，这不是泼脏水吗？",
+      "exampleEn": "He delivered on time and you claim the quality's bad—isn't that just slinging mud?",
+      "meaningZh": "造谣中伤，故意败坏别人的名声",
+      "usageNote": "Strongly negative; implies deliberate slander. Use it when defending someone unfairly attacked.",
+      "level": 6
+    },
+    {
+      "id": "expr:gan-qing",
+      "term": "敢情",
+      "pinyin": "gǎnqing",
+      "meaningEn": "so it turns out...; oh, so that's what's going on (realization)",
+      "register": "slang",
+      "example": "你天天加班，敢情是为了躲着做家务啊。",
+      "exampleEn": "You've been working late every day—turns out it's just to dodge housework.",
+      "meaningZh": "原来如此，表示恍然大悟",
+      "usageNote": "Northern colloquial; expresses sudden realization, often with slight irony. Very natural in spoken Chinese.",
+      "level": 6
+    },
+    {
+      "id": "expr:gou-qiang",
+      "term": "够呛",
+      "pinyin": "gòuqiàng",
+      "meaningEn": "doubtful; a long shot; unlikely to happen",
+      "register": "spoken",
+      "example": "天气预报说明天放晴？我看够呛。",
+      "exampleEn": "The forecast says sunny tomorrow? I doubt it.",
+      "meaningZh": "很难成功，希望不大",
+      "usageNote": "Very common casual way to say something probably won't work out. Can also mean 'rough/tough' as in '这活儿够呛'.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-tai-ji",
+    "expr:bei-hei-guo",
+    "expr:de-cun-jin-chi"
+  ],
+  "mission": {
+    "question": "大刘自己藏着掖着，我们到底该不该替他把窗户纸捅破——直接找陈老师说明情况帮他保住助学金，还是装作不知道、等他自己开口？",
+    "questionEn": "Daliu is hiding his family's situation—should we break the silence for him and tell the counselor to protect his financial aid, or pretend we know nothing and wait for him to speak up?",
+    "mustUse": [
+      "expr:po-zang-shui",
+      "expr:gou-qiang"
+    ],
+    "starter": "我觉得吧，要是真有人泼脏水，那咱不吭声的话……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:24:37.592Z",
+  "focus": {
+    "words": [
+      "招生",
+      "船长",
+      "船员",
+      "医药",
+      "楼房"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.911504424778761,
+    "challengeShare": 0.13495575221238937,
+    "coverageByLevel": {
+      "1": 0.5685840707964602,
+      "2": 0.7190265486725663,
+      "3": 0.8053097345132744,
+      "4": 0.8429203539823009,
+      "5": 0.8783185840707964,
+      "6": 0.911504424778761,
+      "7": 0.9756637168141593
+    },
+    "aboveLevel": [
+      "驾",
+      "名声",
+      "眼神",
+      "缩",
+      "流程",
+      "一个劲儿",
+      "当着",
+      "幸亏",
+      "顺着",
+      "匿名",
+      "举报",
+      "德",
+      "瞎",
+      "审",
+      "瞒",
+      "嚷",
+      "情",
+      "做主",
+      "也就是说",
+      "巧合",
+      "捅"
+    ],
+    "gradedAt": "2026-12-13T01:24:37.603Z"
+  }
+}

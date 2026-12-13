@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-029",
+  "seriesId": "uni-01",
+  "episode": 29,
+  "level": 6,
+  "title": "五分钟后到食堂",
+  "teaser": "阿凯手机上那条神秘消息的主人现身了，老王这顿饭吃得一头雾水。",
+  "teaserEn": "The mystery person who texted Ah Kai shows up at the canteen — and Lao Wang's dinner turns into total confusion.",
+  "previously": "上集大刘终于回消息了，说自己送外卖是为了攒补贴；老王鼓起勇气回复了主席，约好今晚七点食堂二楼见面，结果散伙前有人给阿凯发消息说五分钟后到食堂。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我跟你们说个事儿——你刚上楼的时候，安静得跟进了图书馆似的，肯定憋着事吧？",
+      "en": "Guys, something's up — you were so quiet coming upstairs, like you'd walked into a library. You're definitely hiding something.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "小事儿，值得你跑这么急吗。",
+      "en": "It's nothing. Why'd you sprint back like that?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，你这笑得跟偷了鸡似的，还是说吧。",
+      "en": "Ah Kai, you're grinning like a cat that stole a chicken. Just spit it out.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "那啥……发消息的是小雨。但她约的不是我。",
+      "en": "So, uh... the message was from Xiaoyu. But she wasn't asking for me.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "不会吧，那约的谁？",
+      "en": "No way. Then who was it for?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "约的你。她让我先给你打个预防针，省得你到时候下不来台。",
+      "en": "For you. She asked me to give you a heads-up first, so you don't lose face later.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去！跟你较了半天劲，合着拿我当挡箭牌呢？",
+      "en": "Are you kidding me? After all that back-and-forth, I was just your shield?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "是她让我转达的，具体咋回事儿我真不知道啊。",
+      "en": "She just told me to pass it along. The details? I honestly have no idea.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。我捋一下啊——那表白墙本来就面向全校，帖子又没指名道姓。",
+      "en": "Hold on. Let me sort this out — that confession wall is open to the whole school, and the post didn't name anyone.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "我看那描述，十有八九说的不是你，别自己往坑里跳。",
+      "en": "Going by the description, I'd say nine times out of ten it's not you. Don't jump into the pit yourself.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "少来！那个戴眼镜的写的明明是你，全校谁不知道你才戴眼镜！",
+      "en": "Come off it! The glasses guy in the post is clearly you — everyone knows you're the one who wears glasses!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "第一，你七点还要见主席，别把两件事搅一起。",
+      "en": "One: you're meeting the chairman at seven. Don't mix the two things up.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "第二，阿凯摆明了心里有鬼，小雨一问他就慌，还想让你顶包。",
+      "en": "Two: Ah Kai clearly has a guilty conscience. One question from Xiaoyu and he panicked, then tried to make you take the fall.",
+      "tone": "setup",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "第三，这事儿得他自己了断，别人插嘴只会越描越黑。",
+      "en": "Three: he has to sort this out himself. Anyone else stepping in just makes it murkier.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "你们少管闲事行不行，我说没事儿就是没事儿。",
+      "en": "Can you two mind your own business? I said it's nothing, so it's nothing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shao-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "哟，你那脸皮厚得连仪器都测不出来，还怕小雨问两句？",
+      "en": "Oh? Your skin is so thick no instrument could measure it — afraid of two questions from Xiaoyu?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正今晚你得自己去把话说开，别躲。",
+      "en": "Either way, you have to go clear things up tonight. No hiding.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，就一个破帖子，至于吗。",
+      "en": "Whatever. It's just one lousy post. Is it that serious?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "至于？作业堆成山，你倒真是不慌不忙。",
+      "en": "Serious? With homework piled up like a mountain, you sure are calm.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "上次大刘装死，是谁连夜给你补的台？",
+      "en": "Last time Daliu went silent, who stayed up all night covering for you?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "别以为我一直会买账。这次，自己的账自己还。",
+      "en": "Don't think I'll keep buying it. This time, your own debt, you repay yourself.",
+      "tone": "teasing",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "……那，走一步看一步呗。",
+      "en": "...Fine. I'll just play it by ear.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "行，走，去食堂蹲点，再磨蹭晚饭都凉了。",
+      "en": "Alright, let's go stake out the canteen. Keep dawdling and dinner's cold.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "你跑这么急，赶着上天开飞船啊？",
+      "en": "Why are you running like you're rushing off to pilot a spaceship?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "二楼！小雨旁边坐的那不是……大刘吗？",
+      "en": "Second floor! The guy next to Xiaoyu — isn't that... Daliu?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "耍我呢？说好只约我一个，大刘怎么也在？",
+      "en": "Are they messing with me? It was supposed to be just me — why is Daliu there too?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shua-wo-ne"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我看后面这事儿，恐怕比咱们想的复杂。走，操场那头开阔，正好盯二楼。",
+      "en": "I think this is about to get more complicated than we thought. Come on, the open end of the field is perfect for watching the second floor.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正这饭吃得我一头雾水。学校就这么大点儿，这俩人怎么凑一块的？你们说。",
+      "en": "This dinner has left me totally confused. The school's tiny — how did those two end up together? What do you all think?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shi-you-ba-jiu",
+      "term": "十有八九",
+      "pinyin": "shí yǒu bā jiǔ",
+      "meaningEn": "nine times out of ten; most likely",
+      "register": "spoken",
+      "example": "他这个点儿还没回消息，十有八九是又睡着了。",
+      "exampleEn": "He still hasn't replied at this hour — nine times out of ten he fell asleep again.",
+      "meaningZh": "非常有可能，绝大部分情况",
+      "usageNote": "Used when making a confident guess. Casual and common; no negative tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-ming-le",
+      "term": "摆明了",
+      "pinyin": "bǎimíng le",
+      "meaningEn": "clearly; obviously (often with a slightly critical tone)",
+      "register": "spoken",
+      "example": "他摆明了不想来，你就别再约他了。",
+      "exampleEn": "He clearly doesn't want to come, so stop inviting him.",
+      "meaningZh": "明摆着，很明显（常带一点不满）",
+      "usageNote": "Very common in speech when pointing out something obvious, often criticizing someone's intention. Slightly blunt but not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:shua-wo-ne",
+      "term": "耍我呢",
+      "pinyin": "shuǎ wǒ ne",
+      "meaningEn": "are you messing with me? / is this a joke?",
+      "register": "spoken",
+      "example": "约好了九点你十二点才到，耍我呢？",
+      "exampleEn": "We agreed on nine and you show up at noon — are you messing with me?",
+      "meaningZh": "你是拿我开玩笑、捉弄我吗",
+      "usageNote": "Expresses annoyance when feeling tricked. Informal and a bit blunt; fine among friends, avoid with strangers or superiors.",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-zhang",
+      "term": "买账",
+      "pinyin": "mǎi zhàng",
+      "meaningEn": "to buy it; to accept or be persuaded by something",
+      "register": "spoken",
+      "example": "经理说了半天好话，客户还是不买账。",
+      "exampleEn": "The manager sweet-talked for ages, but the client still wouldn't buy it.",
+      "meaningZh": "接受、认可对方的说法或做法",
+      "usageNote": "Often in the negative: 不买账. Casual, everyday; used when someone refuses to be won over.",
+      "level": 6
+    },
+    {
+      "id": "expr:shao-guan-xian-shi",
+      "term": "少管闲事",
+      "pinyin": "shǎo guǎn xiánshì",
+      "meaningEn": "mind your own business",
+      "register": "spoken",
+      "example": "我跟谁交朋友是我的事，你少管闲事。",
+      "exampleEn": "Who I hang out with is my business — mind your own.",
+      "meaningZh": "别管跟自己无关的事",
+      "usageNote": "Blunt and can sound rude; usually said when annoyed. Among close friends it's often half-joking.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-yi-bu-kan-yi-bu",
+      "term": "走一步看一步",
+      "pinyin": "zǒu yī bù kàn yī bù",
+      "meaningEn": "to take things one step at a time; play it by ear",
+      "register": "spoken",
+      "example": "先投简历试试，能不能进面试走一步看一步吧。",
+      "exampleEn": "Send the resume first — whether I get an interview, I'll take it one step at a time.",
+      "meaningZh": "先做着看，以后的事以后再说",
+      "usageNote": "Very common when you have no clear plan yet. Neutral, no negative tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [],
+  "mission": {
+    "question": "阿凯把老王当挡箭牌，你觉得他是讲义气替小雨传话，还是心里有鬼想让老王替他顶包？要是你，你会先跟小雨把话说开，还是走一步看一步？",
+    "questionEn": "Ah Kai used Lao Wang as a shield — was that loyalty or is he hiding something? Would you clear things up with Xiaoyu first, or play it by ear?",
+    "mustUse": [
+      "expr:bai-ming-le",
+      "expr:zou-yi-bu-kan-yi-bu"
+    ],
+    "starter": "我觉得吧，阿凯摆明了是……",
+    "partnerRole": "laowang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:28:47.883Z",
+  "focus": {
+    "words": [
+      "仪器",
+      "面向",
+      "飞船"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9181141439205955,
+    "challengeShare": 0.12623762376237624,
+    "coverageByLevel": {
+      "1": 0.5955334987593052,
+      "2": 0.7518610421836228,
+      "3": 0.826302729528536,
+      "4": 0.8709677419354839,
+      "5": 0.8933002481389578,
+      "6": 0.9181141439205955,
+      "7": 0.9602977667493796
+    },
+    "aboveLevel": [
+      "憋",
+      "转达",
+      "不知",
+      "表白",
+      "帖子",
+      "坑",
+      "搅",
+      "插嘴",
+      "连夜",
+      "蹭",
+      "开阔",
+      "盯",
+      "一头",
+      "雾",
+      "凑"
+    ],
+    "gradedAt": "2026-12-13T01:28:47.893Z"
+  }
+}
