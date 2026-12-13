@@ -7,7 +7,7 @@
   "title": "清明回老家",
   "teaser": "全家站在拆迁的空地上忆童年，佳佳当场拍板要回常州，三姨却憋了句让人心痒的话。",
   "teaserEn": "The family gathers on the soon-to-be-demolished old plot, Jiajia decides on the spot to move back to Changzhou, and Sanyi drops a mysterious hint.",
-  "previously": "佳佳刚答应二舅去打听欠学费的事，还透露了想回常州的念头。",
+  "previously": "二舅在老家小学当了门卫，天天在群里发孩子们的照片。姥姥说：明年清明，全家回老家给姥爷上坟，二舅带路。",
   "cast": [
     {
       "id": "jiajia",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "haohao",
-      "text": "姐，你到哪了？我们车刚上高架，正常行驶得四十分钟，照现在这速度得俩小时。",
-      "en": "Sis, where are you? We just got on the expressway—it should take forty minutes, but at this speed it'll take two hours.",
+      "text": "姐，你到哪了？我们车刚上高架，平时开四十分钟，照现在这速度得俩小时。",
+      "en": "Sis, where are you? We just got on the overpass. Normally it's forty minutes; at this speed it'll be two hours.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "哪儿都拆了，我小时候追着跑的那条巷子，现在好似一片废墟。",
-      "en": "Everything's torn down. The alley I used to chase people through as a kid—it's like a pile of rubble now.",
+      "text": "哪儿都拆了，我小时候追着跑的那条巷子，现在就剩一片空地了。",
+      "en": "Everything's demolished. The alley I used to run around in as a kid is just empty ground now.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -104,15 +104,15 @@
     },
     {
       "speaker": "haohao",
-      "text": "服了。哎你们看，屋顶上那个太阳能热水器的架子还挂着呢。",
-      "en": "Unbelievable. Hey look—that old solar water heater's frame is still hanging on the roof.",
+      "text": "服了。哎你们看，那边墙上那个旧门牌还挂着呢。",
+      "en": "Wow. Hey look, that old house-number plate is still hanging on that wall.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "sanyi",
-      "text": "那机器用了十几年，仍旧没坏，比你现在买的结实多了。",
-      "en": "That thing ran for over ten years and still never broke. Way sturdier than what you buy nowadays.",
+      "text": "那门牌是你姥爷亲手钉的，几十年了都没掉，比现在的东西结实多了。",
+      "en": "Your grandpa nailed that plate up himself. Decades and it never fell off — sturdier than anything today.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -200,36 +200,36 @@
     },
     {
       "speaker": "sanyi",
-      "text": "佳佳，你过来一下……其实你想回来这个事，十年前我就……",
-      "en": "Jiajia, come here a second... The truth is, about you coming back—ten years ago I already...",
+      "text": "佳佳，你过来一下……其实那个陈之远啊，是我十年前就看中的。",
+      "en": "Jiajia, come here a sec… actually, that Chen Zhiyuan — I had my eye on him for you ten years ago.",
       "tone": "confiding",
       "pauseAfterMs": 800
     },
     {
       "speaker": "haohao",
-      "text": "然后呢？被谁打断了？",
-      "en": "And then? Who cut her off?",
+      "text": "什么？！妈，你连这个都提前布局了？",
+      "en": "What?! Mom, you planned even that in advance?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "jiajia",
-      "text": "姥姥。她刚学会发语音，一高兴连发三条，全是三十秒的。",
-      "en": "Grandma. She just learned to send voice messages and fired off three in a row, thirty seconds each.",
+      "text": "三姨！合着你十年前就开始下这盘棋了？",
+      "en": "Auntie! So you started this chess game ten years ago?",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "sanyi",
-      "text": "哎，下集，下集我接着说，这事我心里有数。",
-      "en": "Ah, next time. Next time I'll finish—this whole thing, I've had it planned in my head.",
+      "text": "哎，我可什么都没说，你们俩别瞎传啊。",
+      "en": "Hey, I didn't say anything. Don't you two go spreading it.",
       "tone": "hook",
       "pauseAfterMs": 300
     },
     {
-      "speaker": "jiajia",
-      "text": "行了行了，都别猜了。你说，她十年前到底看中了什么？你来评论区给我个答案。",
-      "en": "Alright, alright, stop guessing. So—what on earth did she have her eye on ten years ago? Come to the comments and give me your theory.",
+      "speaker": "haohao",
+      "text": "服了。姐，这下你回常州，到底是回家，还是掉进我妈挖的坑？",
+      "en": "Unbelievable. Sis, so moving back to Changzhou — are you going home, or falling into the pit my mom dug?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -342,43 +342,43 @@
   },
   "createdAt": "2026-12-13T03:50:29.124Z",
   "focus": {
-    "words": [
-      "行驶",
-      "仍旧",
-      "好似",
-      "太阳能"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9347258485639687,
-    "challengeShare": 0.1171875,
+    "knownCoverage": 0.9196891191709845,
+    "challengeShare": 0.11658031088082901,
     "coverageByLevel": {
-      "1": 0.618798955613577,
-      "2": 0.7493472584856397,
-      "3": 0.8224543080939948,
-      "4": 0.8616187989556136,
-      "5": 0.8929503916449086,
-      "6": 0.9347258485639687,
-      "7": 0.9869451697127938
+      "1": 0.6269430051813472,
+      "2": 0.7435233160621761,
+      "3": 0.8212435233160622,
+      "4": 0.8652849740932642,
+      "5": 0.8886010362694301,
+      "6": 0.9196891191709845,
+      "7": 0.9844559585492227
     },
     "aboveLevel": [
       "慢慢来",
       "哎",
       "巷",
-      "废墟",
+      "空地",
       "枣",
       "香味",
-      "屋顶",
-      "架子",
+      "姥爷",
+      "亲手",
+      "钉",
       "懒得",
       "操心",
       "琢磨",
       "漂",
       "谁知道",
       "清明",
-      "看中"
+      "之",
+      "布局",
+      "棋",
+      "瞎",
+      "坑"
     ],
-    "gradedAt": "2026-12-13T03:50:29.132Z"
+    "gradedAt": "2026-12-13T04:00:33.138Z"
   }
 }

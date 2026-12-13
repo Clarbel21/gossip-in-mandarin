@@ -7,7 +7,7 @@
   "title": "咖啡店来旧同学",
   "teaser": "追过佳佳的高中同学在常州开了咖啡店，三姨一开口，全家的雷达都亮了。",
   "teaserEn": "A high school classmate who once chased Jiajia just opened a coffee shop in Changzhou — and the moment Auntie San opens her mouth, the whole family's radar lights up.",
-  "previously": "佳佳刚答应二舅去打听欠学费的事，转头就跟浩浩说了句惊人的话：她想回常州。全家都在等她今天给个准话。",
+  "previously": "佳佳想辞职回常州，浩浩帮她算账，三姨嘴上欢迎心里打鼓。辞职信写好了，她却迟迟没点发送。",
   "cast": [
     {
       "id": "jiajia",
@@ -141,8 +141,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "我跟你们讲，当年他没追成你，是家里送他去海军当兵，此后就断了联系。",
-      "en": "Let me tell you two — back then he didn't win you over because his family sent him off to serve in the navy, and after that you two lost touch.",
+      "text": "我跟你们讲，当年他没追成你，后来家里送他去当兵了，这才断了联系。",
+      "en": "Let me tell you: back then he didn't win you over, then his family sent him into the army, and that's how you lost touch.",
       "tone": "setup",
       "pauseAfterMs": 600,
       "targets": [
@@ -151,8 +151,8 @@
     },
     {
       "speaker": "sanyi",
-      "text": "话说回来，咱家老房子那边的城镇规划，前两天好像又……",
-      "en": "Speaking of which, about the town planning around our old house — the other day it seemed like...",
+      "text": "话说回来，咱家老房子拆迁那边，前两天好像又……",
+      "en": "Speaking of which, our old house's demolition — the other day it seems…",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -182,8 +182,8 @@
     },
     {
       "speaker": "jiajia",
-      "text": "他那咖啡豆是从云南一个山谷直接供货的，全常州独一份，我是真去学的。",
-      "en": "His coffee beans are supplied straight from a valley in Yunnan — the only source like it in all of Changzhou. I genuinely went to learn.",
+      "text": "他那咖啡豆是从云南直接进的货，全常州独一份，我是真去学的。",
+      "en": "He buys his coffee beans straight from Yunnan — the only place in Changzhou that does. I really did go to learn.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -206,8 +206,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "真的假的？姐，你辞职信还没发呢，我那炒鱿鱼的笑话还没用上，机会就先来了？",
-      "en": "Seriously? Sis, you haven't even sent your resignation letter — before I get to make my 'getting fired' joke, the opportunity shows up first?",
+      "text": "真的假的？姐，你辞职信还没发，机会就先找上门了？",
+      "en": "Seriously? Sis, you haven't even sent your resignation letter and the opportunity found you first?",
       "tone": "surprised",
       "pauseAfterMs": 400,
       "targets": [
@@ -223,8 +223,8 @@
     },
     {
       "speaker": "haohao",
-      "text": "要我说，反正我考公也悬。姐，你那边缺个试菜的没？",
-      "en": "If you ask me, my civil service exam isn't looking great anyway. Sis, does your shop need a taste tester?",
+      "text": "要我说，反正我周末有空。姐，你那边缺个试喝的没？",
+      "en": "If you ask me, I'm free on weekends anyway. Sis, do you need a taste tester?",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
@@ -343,25 +343,20 @@
   },
   "createdAt": "2026-12-13T03:46:37.616Z",
   "focus": {
-    "words": [
-      "此后",
-      "海军",
-      "城镇",
-      "山谷"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.946611909650924,
-    "challengeShare": 0.08811475409836066,
+    "knownCoverage": 0.9472573839662447,
+    "challengeShare": 0.08,
     "coverageByLevel": {
-      "1": 0.6570841889117043,
-      "2": 0.7802874743326489,
-      "3": 0.8459958932238193,
-      "4": 0.893223819301848,
-      "5": 0.919917864476386,
-      "6": 0.946611909650924,
-      "7": 0.9774127310061602
+      "1": 0.6561181434599156,
+      "2": 0.7869198312236287,
+      "3": 0.8544303797468354,
+      "4": 0.9050632911392406,
+      "5": 0.9282700421940928,
+      "6": 0.9472573839662447,
+      "7": 0.9767932489451476
     },
     "aboveLevel": [
       "之",
@@ -371,11 +366,10 @@
       "哦",
       "鸽子",
       "懒得",
-      "供",
       "独",
       "当面",
       "合伙"
     ],
-    "gradedAt": "2026-12-13T03:46:37.625Z"
+    "gradedAt": "2026-12-13T04:00:07.042Z"
   }
 }
