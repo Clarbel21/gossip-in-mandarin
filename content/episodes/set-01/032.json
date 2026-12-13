@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-032",
+  "seriesId": "set-01",
+  "episode": 32,
+  "level": 6,
+  "title": "换导演风波",
+  "teaser": "平台嫌小七压不住场要换导演，全组站队，陆铭一句话把事闹大了。",
+  "teaserEn": "The platform wants to replace Xiaoqi as director — and Lu Ming just made it personal.",
+  "previously": "新灯光师摔伤后老赵认定有人下绊子，小七顶着压力停工整改。没想到刚整改完，平台就放出风声：导演要换人。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，你先别补妆了，我有个消息，小道消息啊。",
+      "en": "Xiaoqi, put down the touch-up kit for a sec. I've got news — just a rumor, though.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiao-dao-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "什么消息？你先说清楚，别耍我。",
+      "en": "What news? Tell me straight, don't mess with me.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "平台监制嫌你年轻，想换个听话的导演，省得天天出幺蛾子。",
+      "en": "The platform supervisor thinks you're too young and wants a more obedient director, so they'll have fewer headaches.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧。第一，停工是为了安全；第二，平台要的是按时杀青，换人反而耽误。",
+      "en": "No way. One, we stopped work for safety. Two, the platform wants wrap on schedule — replacing me would only delay things.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "道理是这个道理，可你得先把位置保住啊！",
+      "en": "Sure, that's the logic — but first you have to keep your job!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-zhu"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）剧组嘛，换导演跟换灯泡似的，年年有。",
+      "en": "(On the phone) It's a film set — swapping directors is like changing light bulbs, happens every year.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "关键看钱总肯不肯松口，他一句话顶咱一百句。",
+      "en": "The key is whether Boss Qian softens. One word from him beats a hundred from us.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:song-kou"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "巧了，钱总电话来了，小七你接。",
+      "en": "Speak of the devil — Boss Qian is calling. Pick up, Xiaoqi.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "……他说上面有上面的考虑，让我先别多想。这什么意思？",
+      "en": "...He said the higher-ups have their own considerations, told me not to overthink. What does that mean?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "意思是让你做好撂挑子的准备！这不把人晾着吗！",
+      "en": "It means get ready to be dropped! Leaving you hanging like that!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liao-tiao-zi"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）话不好听也得听，再急下去你那胳膊又要疼了。",
+      "en": "(On the phone) Even if it stings, take it in. Get worked up and that arm will hurt again.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我胳膊早好了。就是心里堵，我这顶着压力整改，转脸就要炒鱿鱼？",
+      "en": "My arm healed ages ago. It just feels awful — I held the line on the fixes, and now they want to fire me?",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chao-you-yu",
+        "expr:ding-zhe-ya-li"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "说正经的，少说话，多干活，站稳了自然有人站你这边。",
+      "en": "Seriously though — talk less, work more, and people will naturally stand behind you.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-zheng-jing-de"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵你这也太保守了。我给几个主演挨个发消息，看看谁肯站队。",
+      "en": "Lao Zhao, you're way too cautious. I'll message the leads one by one and see who'll take a side.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhan-dui"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "胳膊拧不过大腿。不过你跑断腿我也不拦，我托人打听打听。",
+      "en": "An arm can't twist a thigh. But run yourself ragged if you want — I'll ask around quietly too.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "有回音了。白露回得最快：不掺和导演的事。她这是划清界限，怕火烧到自己。",
+      "en": "Got replies. Bailu answered fastest: 'not getting involved in director stuff.' She's distancing herself, afraid the fire might spread to her.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:hua-qing-jie-xian"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我倒觉得她也有难处，她第一次演戏，得罪平台多不划算。",
+      "en": "I actually think she has her reasons. It's her first show — crossing the platform costs her a lot.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "倒是有个意外的——周野偷偷给钱总发了长消息，夸你镇得住场。",
+      "en": "But here's a surprise — Zhou Ye secretly sent Boss Qian a long message, saying you can hold the set together.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "周野？他跟我没几句交情啊，他哥哥还是替身……这事我得记本子上。",
+      "en": "Zhou Ye? We barely know each other, and his brother's a stand-in... I'm writing this one down.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，快看手机！陆铭刚发了一句——换导演，我也走。",
+      "en": "My god, check your phone! Lu Ming just posted — 'if they change the director, I'm leaving too.'",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "绝了，他公开站队了。他不是最想翻红吗？这得多大的风险。",
+      "en": "Unbelievable — he's taken a side publicly. Isn't he the one desperate for a comeback? That's a huge risk.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhan-dui"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）这下钱总端不住了，得下来看看沙漠有多大。",
+      "en": "(On the phone) Now Boss Qian can't keep up his act — he'll have to come down and see how big this desert really is.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "对，下个月不还拍沙漠那场射击戏嘛，正好让他来探班。",
+      "en": "Right — we shoot that desert firefight scene next month. Perfect time for him to visit the set.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）他要是真来了，你们说话注意点，剧组嘛，墙都长耳朵。",
+      "en": "(On the phone) If he really comes, watch your words. On a set, even the walls have ears.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "要真是换人，你们俩怎么办？跟着走还是留下？",
+      "en": "If they really replace me, what about you two? Leave with me or stay?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhan-dui",
+      "term": "站队",
+      "pinyin": "zhàn duì",
+      "meaningEn": "to take sides; to pick a camp",
+      "register": "spoken",
+      "example": "公司两个领导闹矛盾，谁都不敢随便站队。",
+      "exampleEn": "Two executives at the company are feuding, and nobody dares pick a side.",
+      "meaningZh": "表明自己支持哪一方",
+      "usageNote": "Used for workplace or social conflicts where people must choose a side; neutral but implies group conflict.",
+      "level": 6
+    },
+    {
+      "id": "expr:bao-zhu",
+      "term": "保住",
+      "pinyin": "bǎo zhù",
+      "meaningEn": "to keep from losing; to hang on to",
+      "register": "spoken",
+      "example": "他到处求人，就为了保住那份工作。",
+      "exampleEn": "He begged everyone he could, just to keep that job.",
+      "meaningZh": "设法使不被失去或破坏",
+      "usageNote": "Common and neutral; used for jobs, positions, reputations, anything you fight to keep.",
+      "level": 5
+    },
+    {
+      "id": "expr:liao-tiao-zi",
+      "term": "撂挑子",
+      "pinyin": "liào tiāo zi",
+      "meaningEn": "to quit halfway; to abandon one's duty",
+      "register": "spoken",
+      "example": "项目最忙的时候他撂挑子了，全组都乱了。",
+      "exampleEn": "He quit right when the project was busiest, and the whole team fell apart.",
+      "meaningZh": "中途丢下工作不管了",
+      "usageNote": "Vivid spoken idiom; slightly critical, used when someone abandons responsibility, whether by choice or not.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiao-dao-xiao-xi",
+      "term": "小道消息",
+      "pinyin": "xiǎo dào xiāo xi",
+      "meaningEn": "hearsay; word on the grapevine",
+      "register": "spoken",
+      "example": "小道消息说公司年底要裁员，我也没核实过。",
+      "exampleEn": "The grapevine says there'll be layoffs at year-end — I haven't verified it.",
+      "meaningZh": "非正式渠道传来的消息，不一定可靠",
+      "usageNote": "Neutral; signals the info is unofficial and might be wrong, so listeners should take it with a grain of salt.",
+      "level": 5
+    },
+    {
+      "id": "expr:chao-you-yu",
+      "term": "炒鱿鱼",
+      "pinyin": "chǎo yóu yú",
+      "meaningEn": "to fire someone; to get fired",
+      "register": "slang",
+      "example": "他上班天天迟到，最后被老板炒鱿鱼了。",
+      "exampleEn": "He was late for work every day and finally got canned by the boss.",
+      "meaningZh": "被解雇（口语说法）",
+      "usageNote": "Casual, mildly humorous slang for being fired; fine among friends, avoid in formal writing.",
+      "level": 5
+    },
+    {
+      "id": "expr:hua-qing-jie-xian",
+      "term": "划清界限",
+      "pinyin": "huà qīng jiè xiàn",
+      "meaningEn": "to draw a clear line; to distance oneself",
+      "register": "neutral",
+      "example": "丑闻一出，他马上发声明划清界限。",
+      "exampleEn": "As soon as the scandal broke, he immediately issued a statement to distance himself.",
+      "meaningZh": "明确表示跟某人某事没有关系",
+      "usageNote": "Used when someone publicly separates themselves from trouble or a person; slightly serious tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ding-zhe-ya-li",
+    "expr:song-kou",
+    "expr:shuo-zheng-jing-de"
+  ],
+  "mission": {
+    "question": "陆铭公开发声，白露却急着划清界限——如果是你，你会站队保住小七，还是像老赵说的少说话多干活？",
+    "questionEn": "Lu Ming spoke up publicly, but Bailu distanced herself. Would you take a side to keep Xiaoqi, or play it safe like Lao Zhao says?",
+    "mustUse": [
+      "expr:zhan-dui",
+      "expr:bao-zhu"
+    ],
+    "starter": "要是我，我肯定……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:52:17.197Z",
+  "focus": {
+    "words": [
+      "射击",
+      "沙漠"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.926208651399491,
+    "challengeShare": 0.13636363636363635,
+    "coverageByLevel": {
+      "1": 0.5852417302798982,
+      "2": 0.7430025445292621,
+      "3": 0.8244274809160306,
+      "4": 0.8575063613231552,
+      "5": 0.8880407124681934,
+      "6": 0.926208651399491,
+      "7": 0.9847328244274809
+    },
+    "aboveLevel": [
+      "耍",
+      "制",
+      "听话",
+      "耽误",
+      "剧组",
+      "灯泡",
+      "不肯",
+      "胳膊",
+      "主演",
+      "拧",
+      "拦",
+      "掺",
+      "难处",
+      "演戏",
+      "得罪",
+      "划算",
+      "夸",
+      "交情",
+      "替身",
+      "探"
+    ],
+    "gradedAt": "2026-12-13T03:52:17.200Z"
+  }
+}

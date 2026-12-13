@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-033",
+  "seriesId": "set-01",
+  "episode": 33,
+  "level": 6,
+  "title": "陆铭上热搜了",
+  "teaser": "陆铭一句表态冲上热搜，平台骑虎难下，小七却气得摔了场记板。",
+  "teaserEn": "Lu Ming's public statement goes viral, leaving the platform stuck—but Xiao Qi is furious at being used as a bargaining chip.",
+  "previously": "新灯光师摔伤，老赵认定有人下绊子，小七顶压力停工整改，结果平台放出风声要换导演。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "都闪开都闪开，出大事了！陆铭昨晚发微博，公开表态支持咱们停工整改，热搜第一！",
+      "en": "Move over, move over, huge news! Lu Ming posted on Weibo last night, publicly backing our work stoppage—number one trending!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:biao-tai"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你少来，别耍我呢，我本子上记着呢，他这几天连组都没来过。",
+      "en": "Oh knock it off, don't mess with me. It's in my notebook—he hasn't even been to set these past few days.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-shao-lai"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "骗你干嘛！你看，热搜截图，两百万转发。我的天，这热度蹿得，聚光灯都没这么快。",
+      "en": "Why would I lie? Look, screenshot of the trending page, two million reposts. My god, this heat spread faster than a spotlight.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "……还真是。评论区说什么？",
+      "en": "...It's real. What are the comments saying?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "夸他仗义的占一半，还有人说他偷偷捐赠了一部分片酬，给停工期的剧组人员。",
+      "en": "Half of them praise him as loyal. Others say he secretly donated part of his salary to the crew during the shutdown.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，我翻一下时间线……他发博是昨天晚上八点四十。",
+      "en": "Wait, let me check the timeline... he posted at 8:40 last night.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "平台放换导演的风声是六点半。两小时后他就表态了——巧得我都想拆穿了。",
+      "en": "The rumor about replacing the director got out at 6:30. He spoke up just two hours later—it's so convenient I'm dying to call it out.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:biao-tai",
+        "expr:chai-chuan"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "你就是爱钻牛角尖，人家帮咱说话你还挑理？",
+      "en": "You just love splitting hairs—the man spoke up for us and you're still finding fault?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuan-niu-jiao-jian"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "大飞，他是拿我当筹码跟平台叫板。把我停工的决定包装成给他撑腰，懂吗？",
+      "en": "Dafei, he's using me as a bargaining chip against the platform. Packaging my shutdown decision as him backing me up, get it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chou-ma"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "话也不能这么说嘛，他再怎么算计，方向起码是向着咱们的——",
+      "en": "Well, whatever his calculations, at least he's on our side—",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "行了行了，不用劝，我心里有数。",
+      "en": "Okay, okay, spare me the lecture—I know what I'm doing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "行行行。哎，要不问问老赵？他电话里肯定有说法。",
+      "en": "Fine, fine. Hey, why not ask Lao Zhao? He'll have something to say on the phone.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）剧组嘛，什么事都有。平台现在骑虎难下，钱总不敢动陆铭，也不敢动小七，两头都得端着。",
+      "en": "(On the phone) Well, anything can happen on a set. The platform is stuck now—they don't dare touch Lu Ming or Xiao Qi, so they have to play both sides carefully.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:qi-hu-nan-xia"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "赵叔，那我呢？就这么被架上去当人情？",
+      "en": "Uncle Zhao, so what about me? Just left hanging as someone's favor?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）少说话，多干活。等着看谁先低头呗。",
+      "en": "(On the phone) Talk less, work more. Just wait and see who gives in first.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "说正经的，我本子上记着两条。第一，他发博之前没跟我打过一个招呼。",
+      "en": "Seriously though, I've got two notes in my book. First: he never said a word to me before posting.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-zheng-jing-de"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第二，他那篇小作文里，字里行间都在给平台留台阶。这种施舍式的保护，我不稀罕。",
+      "en": "Second, his little essay is full of exit ramps for the platform between the lines. That kind of charity-case protection? I don't want it.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我要的是自己站得住，不是被人写在热搜上。",
+      "en": "What I want is to stand on my own, not to be written onto a trending page.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "那你想怎么样，跟他划清界限？小道消息可都传遍了，你们俩现在是绑在一起的。",
+      "en": "So what, you want to draw a line between you two? The grapevine says you're already tied together in everyone's eyes.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-dao-xiao-xi",
+        "expr:hua-qing-jie-xian"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "绳子我来解。今晚收工我请他吃饭，当面说。",
+      "en": "I'll untie the rope myself. When we wrap tonight, I'm treating him to dinner—I'll say it face to face.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "（打电话）陆铭，今晚七点，老地方。菜单你说了算，地方我定。",
+      "en": "(On the phone) Lu Ming, seven tonight, usual place. You can have your say on the menu, but I pick the venue.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ni-shuo-le-suan"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "（压低声音）她接电话了……耳朵贴门缝……",
+      "en": "(Whispering) She's on the call... ear to the door crack...",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "（对着电话）我不需要你保我。",
+      "en": "(Into the phone) I don't need you protecting me.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dafei",
+      "text": "绝了，这顿饭，绝对有戏。你们猜陆铭会怎么接？",
+      "en": "Incredible—this dinner is going to be something. Guess how Lu Ming's going to respond?",
+      "tone": "excited",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:qi-hu-nan-xia",
+      "term": "骑虎难下",
+      "pinyin": "qí hǔ nán xià",
+      "meaningEn": "to be riding a tiger and unable to get off; stuck in a situation you can't back out of",
+      "register": "spoken",
+      "example": "装修队干到一半要加价，我们骑虎难下，只好答应。",
+      "exampleEn": "The renovation crew demanded extra money halfway through; we had no way out, so we had to agree.",
+      "meaningZh": "比喻事情做到中途，迫于形势无法停止，进退两难",
+      "usageNote": "Very common in daily speech and workplace talk; neutral, slightly vivid. Used when someone has committed to a risky course and can't retreat without cost.",
+      "level": 6
+    },
+    {
+      "id": "expr:chou-ma",
+      "term": "筹码",
+      "pinyin": "chóu mǎ",
+      "meaningEn": "bargaining chip; leverage",
+      "register": "neutral",
+      "example": "他拿跳槽当筹码跟老板谈加薪，结果老板直接批了。",
+      "exampleEn": "He used a job offer as leverage to negotiate a raise with his boss—and the boss just approved it.",
+      "meaningZh": "原指赌桌上的筹码，引申为谈判中可以拿来讨价还价的条件或人物",
+      "usageNote": "Common in news and gossip about negotiations. Saying a person is someone's 筹码 implies they're being used, often with a critical tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:biao-tai",
+      "term": "表态",
+      "pinyin": "biǎo tài",
+      "meaningEn": "to make one's position known; to state where one stands publicly",
+      "register": "neutral",
+      "example": "部门出了争议，经理一直不表态，大家都等着。",
+      "exampleEn": "When the dispute broke out in the department, the manager kept avoiding taking a stand, and everyone was waiting.",
+      "meaningZh": "公开表明自己的态度或立场",
+      "usageNote": "Frequently used about public figures or in workplaces. 发微博表态 means stating a position publicly on social media.",
+      "level": 6
+    },
+    {
+      "id": "expr:zuan-niu-jiao-jian",
+      "term": "钻牛角尖",
+      "pinyin": "zuān niú jiǎo jiān",
+      "meaningEn": "to obsess over an insignificant detail; to get stuck in an unproductive line of thinking",
+      "register": "spoken",
+      "example": "别钻牛角尖了，这道题出错了，换个思路吧。",
+      "exampleEn": "Stop obsessing—this problem was written wrong, just try a different approach.",
+      "meaningZh": "比喻固执地往一个死胡同里想问题，不知变通",
+      "usageNote": "Mildly critical but friendly; often said to someone overthinking. Used to urge someone to let it go or see the bigger picture.",
+      "level": 6
+    },
+    {
+      "id": "expr:chai-chuan",
+      "term": "拆穿",
+      "pinyin": "chāi chuān",
+      "meaningEn": "to expose; to see through and call out a lie or pretense",
+      "register": "spoken",
+      "example": "他编的借口两分钟就被同事拆穿了。",
+      "exampleEn": "His made-up excuse was exposed by a coworker within two minutes.",
+      "meaningZh": "揭穿谎言、伪装或把戏",
+      "usageNote": "Neutral, everyday verb. Often used about exposing excuses, tricks, or fake behavior, usually with satisfaction.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-shao-lai",
+      "term": "你少来",
+      "pinyin": "nǐ shǎo lái",
+      "meaningEn": "oh, cut it out / don't give me that",
+      "register": "slang",
+      "example": "你少来，上次你也说请客，最后还是我掏的钱。",
+      "exampleEn": "Oh cut it out—you said you'd treat me last time too, and I still ended up paying.",
+      "meaningZh": "口语里表示不相信对方的话，让对方别再说这种话，带点嗔怪或调侃",
+      "usageNote": "Very colloquial, used between people who know each other well. Playful or mildly annoyed depending on tone; not rude among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-shuo-le-suan",
+      "term": "你说了算",
+      "pinyin": "nǐ shuō le suàn",
+      "meaningEn": "you call the shots; it's up to you",
+      "register": "spoken",
+      "example": "去哪儿吃你说了算，我随便。",
+      "exampleEn": "Where we eat is up to you—I'm easy.",
+      "meaningZh": "表示听对方的、由对方做主",
+      "usageNote": "Very common in daily conversation. Can be genuinely yielding or slightly sarcastic depending on context and tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-zheng-jing-de",
+    "expr:xiao-dao-xiao-xi",
+    "expr:hua-qing-jie-xian"
+  ],
+  "mission": {
+    "question": "陆铭没打招呼就发博把小七架上去，你觉得他是真仗义，还是把她当筹码跟平台讨价还价？站哪边？",
+    "questionEn": "Lu Ming posted support for Xiao Qi without asking her first—does that make him genuinely loyal, or is he using her as a bargaining chip against the platform? Whose side are you on?",
+    "mustUse": [
+      "expr:chou-ma",
+      "expr:qi-hu-nan-xia"
+    ],
+    "starter": "我觉得陆铭……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:53:17.498Z",
+  "focus": {
+    "words": [
+      "捐赠"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9195121951219513,
+    "challengeShare": 0.13381995133819952,
+    "coverageByLevel": {
+      "1": 0.6195121951219512,
+      "2": 0.7341463414634146,
+      "3": 0.8073170731707318,
+      "4": 0.8390243902439024,
+      "5": 0.8853658536585366,
+      "6": 0.9195121951219513,
+      "7": 0.9585365853658536
+    },
+    "aboveLevel": [
+      "工整",
+      "耍",
+      "截",
+      "夸",
+      "剧组",
+      "叫板",
+      "算计",
+      "向着",
+      "哎",
+      "人情",
+      "稀罕",
+      "绑",
+      "绳子",
+      "当面",
+      "缝"
+    ],
+    "gradedAt": "2026-12-13T03:53:17.506Z"
+  }
+}

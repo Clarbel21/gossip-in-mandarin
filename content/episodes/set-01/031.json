@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-031",
+  "seriesId": "set-01",
+  "episode": 31,
+  "level": 6,
+  "title": "停工的风声",
+  "teaser": "剧组停工整改，钱总急得团团转，可第二天平台派来的监制一开口就要换导演。",
+  "teaserEn": "The production shuts down for a safety overhaul, and just when everyone thinks it's back to work, the platform's new supervisor drops a bombshell: the director must go.",
+  "previously": "新灯光师夜里摔下灯架，老赵认定灯是被人为动了手脚，小七说安全的事一步不让，还停就得停。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，今天全组停工一天，整改！",
+      "en": "I'm telling you — the whole crew's shut down today for a safety overhaul!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？我本子上记着呢，今天三十多个镜头。",
+      "en": "No way? It's in my notebook — we had thirty-plus shots scheduled today.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，钱总在办公室急得团团转，电话一个接一个。",
+      "en": "I'm telling you, Producer Qian is pacing circles in his office, phone ringing nonstop.",
+      "tone": "hook",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tuan-tuan-zhuan"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那后来呢？平台那边怎么说？",
+      "en": "Then what? What did the platform say?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "风声紧啊。平台天天打电话催进度，可前晚刚出事，谁敢让你开工？",
+      "en": "Things are tense. The platform calls every day pushing the schedule, but after what happened the other night, who'd dare let you start shooting?",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:feng-sheng-jin"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "钱总今天一早找我，劝我先松口，说赶紧复工，整改以后慢慢来。",
+      "en": "Producer Qian found me first thing this morning, telling me to soften my stance and resume shooting, deal with the safety fixes slowly later.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:song-kou"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "那你答应了吗？",
+      "en": "So did you agree?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "没答应。我顶着压力也得办：第一是灯架，第二是电线，一样都不能少。",
+      "en": "No. Even under this pressure, these things have to get done: first the light stands, second the wiring. Not one can be skipped.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ding-zhe-ya-li"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "绝了，一个场记，敢跟钱总这么掰。",
+      "en": "Amazing — a script supervisor standing up to Producer Qian like that.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）小七啊，剧组嘛，什么事都有。那天灯架是有人下绊子，你留个心眼。",
+      "en": "(On the phone) Xiaoqi, on a film set, anything can happen. Someone sabotaged that light stand. Keep your eyes open.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-ban-zi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "赵老师，您是说……有人公报私仇？",
+      "en": "Master Zhao, you mean… someone's settling a personal grudge through their position?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gong-bao-si-chou"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "不好说。停工这阵子，说不定有人借机给你穿小鞋。少说话，多干活。",
+      "en": "Can't say for sure. During this shutdown, someone might use the chance to make things hard for you. Talk less, work more.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "行，赵老师，我记本子上了。",
+      "en": "Okay, Master Zhao, noted in my notebook.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "说回来，我带道具组连夜换器材，累得半死。你倒好，一句话，全组歇一天。",
+      "en": "Anyway, I took the props team to swap out equipment all night, dead tired. And you — one sentence from you and the whole crew gets a day off.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-dao-hao"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "至于吗？我告诉你，安全真出了事，那才叫自作自受。",
+      "en": "Is it really worth complaining? Let me tell you — if someone actually got hurt, that'd be reaping what you sowed.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhi-yu-ma",
+        "expr:zi-zuo-zi-shou"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "行行行，这事儿遮瑕都盖不住，确实得彻底弄。对了，钱总昨晚还偷偷给平台那边——",
+      "en": "Fine, fine — this one even concealer can't cover, it does need a thorough fix. Oh, and Producer Qian last night secretly gave the platform people a…",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "说正经的，只要整改到位，平台也不敢真拿剧组怎么样。",
+      "en": "Seriously though — as long as the fixes are done right, the platform won't dare really do anything to the production.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-zheng-jing-de"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "话是这么说。凌晨两点，器材总算全换完了，每颗螺丝都是我亲手拧的。",
+      "en": "True enough. By 2 a.m. the equipment was finally all replaced — I tightened every screw myself.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那明天总能开工了吧？",
+      "en": "So tomorrow we can finally start shooting, right?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "第二天一早，平台派来的监制到了。",
+      "en": "First thing next morning, the supervisor sent by the platform arrived on set.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "然后呢？他说什么了？",
+      "en": "Then what? What did he say?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "他一开口，全场都静了——这部戏，导演得换。",
+      "en": "The moment he opened his mouth, the whole set went silent — this show needs a new director.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我的天。刚整改完就换导演？钱总这下还能坐得住吗？",
+      "en": "Oh my god. Replace the director right after the overhaul? Can Producer Qian even sit still through this?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "我倒是想问你：平台真要换人，你那口气，咽还是不咽？",
+      "en": "Well, I'd rather ask you: if the platform really forces a swap, do you swallow it or not?",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tuan-tuan-zhuan",
+      "term": "团团转",
+      "pinyin": "tuán tuán zhuàn",
+      "meaningEn": "to run around in circles; to be frantic and at a loss",
+      "register": "spoken",
+      "example": "孩子一生病，新手爸妈急得团团转。",
+      "exampleEn": "When the kid got sick, the new parents were running around in circles.",
+      "meaningZh": "形容着急得来回打转、手忙脚乱",
+      "usageNote": "Very common colloquial phrase for someone so busy or anxious they can't think straight. Mild, often slightly humorous.",
+      "level": 5
+    },
+    {
+      "id": "expr:feng-sheng-jin",
+      "term": "风声紧",
+      "pinyin": "fēng shēng jǐn",
+      "meaningEn": "things are tense; scrutiny is high right now",
+      "register": "spoken",
+      "example": "最近查酒驾风声紧，你还是打车吧。",
+      "exampleEn": "They're cracking down hard on drunk driving lately, just take a cab.",
+      "meaningZh": "指最近查得严、盯得紧，形势紧张",
+      "usageNote": "Used when supervision or pressure is intense at the moment, so people act carefully. Neutral, common in workplace gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:song-kou",
+      "term": "松口",
+      "pinyin": "sōng kǒu",
+      "meaningEn": "to soften one's stance; to give in and agree",
+      "register": "spoken",
+      "example": "老板催了三次，房东终于松口，同意降五百块房租。",
+      "exampleEn": "After the landlord was pressed three times, he finally caved and agreed to cut the rent by 500.",
+      "meaningZh": "不再坚持原来的立场，点头答应",
+      "usageNote": "Everyday phrase for finally agreeing after refusing. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:ding-zhe-ya-li",
+      "term": "顶着压力",
+      "pinyin": "dǐng zhe yā lì",
+      "meaningEn": "to hold one's ground under pressure",
+      "register": "spoken",
+      "example": "她顶着家里人的压力，还是辞了工作去学画画。",
+      "exampleEn": "Despite her family's pressure, she still quit her job to study painting.",
+      "meaningZh": "在外界施压的情况下坚持做某事",
+      "usageNote": "Describes persisting in a decision despite opposition. Neutral, often admiring.",
+      "level": 5
+    },
+    {
+      "id": "expr:xia-ban-zi",
+      "term": "下绊子",
+      "pinyin": "xià bàn zi",
+      "meaningEn": "to trip someone up; to secretly sabotage",
+      "register": "spoken",
+      "example": "同事在方案里偷偷改了数据，这不是明摆着下绊子吗？",
+      "exampleEn": "A colleague secretly changed the numbers in the proposal — isn't that clearly sabotage?",
+      "meaningZh": "暗中使坏、暗算别人",
+      "usageNote": "Strong accusation of deliberate behind-the-scenes sabotage. Informal, negative but not vulgar.",
+      "level": 6
+    },
+    {
+      "id": "expr:gong-bao-si-chou",
+      "term": "公报私仇",
+      "pinyin": "gōng bào sī chóu",
+      "meaningEn": "to abuse one's official position to settle a personal grudge",
+      "register": "neutral",
+      "example": "他迟到就被开除，大家都说领导是公报私仇。",
+      "exampleEn": "He got fired just for being late — everyone says the boss was settling a personal score.",
+      "meaningZh": "借职务之便报复私人恩怨",
+      "usageNote": "Set phrase for using authority for personal revenge. Serious accusation; use when there's real suspicion.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-zheng-jing-de",
+      "term": "说正经的",
+      "pinyin": "shuō zhèng jīng de",
+      "meaningEn": "seriously though; jokes aside",
+      "register": "spoken",
+      "example": "行，说正经的，这个月的房租你打算怎么分？",
+      "exampleEn": "Okay, jokes aside — how are we splitting this month's rent?",
+      "meaningZh": "从玩笑或闲聊切回正题",
+      "usageNote": "Very common conversation pivot to signal you're about to say something sincere or important. Casual, friendly.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ni-dao-hao",
+    "expr:zhi-yu-ma",
+    "expr:zi-zuo-zi-shou"
+  ],
+  "mission": {
+    "question": "平台要换导演，你说小七该顶住还是该松口？要是你的组，你敢顶着压力停工吗？",
+    "questionEn": "The platform wants to replace the director. Should Xiaoqi hold the line or back down? Would you dare shut down production under that kind of pressure?",
+    "mustUse": [
+      "expr:ding-zhe-ya-li",
+      "expr:song-kou"
+    ],
+    "starter": "我倒觉得，小七应该……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:45:33.225Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8810975609756098,
+    "challengeShare": 0.14939024390243902,
+    "coverageByLevel": {
+      "1": 0.573170731707317,
+      "2": 0.7408536585365854,
+      "3": 0.8079268292682927,
+      "4": 0.823170731707317,
+      "5": 0.8536585365853658,
+      "6": 0.8810975609756098,
+      "7": 0.9664634146341463
+    },
+    "aboveLevel": [
+      "催",
+      "进度",
+      "开工",
+      "一早",
+      "慢慢来",
+      "电线",
+      "掰",
+      "剧组",
+      "好说",
+      "穿小鞋",
+      "道具",
+      "连夜",
+      "器材",
+      "遮",
+      "到位",
+      "凌晨",
+      "螺丝",
+      "亲手",
+      "拧",
+      "制",
+      "开口",
+      "口气",
+      "咽"
+    ],
+    "gradedAt": "2026-12-13T03:45:33.232Z"
+  }
+}

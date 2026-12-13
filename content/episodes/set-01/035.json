@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-035",
+  "seriesId": "set-01",
+  "episode": 35,
+  "level": 6,
+  "title": "提前杀青了",
+  "teaser": "一百集赶完了，杀青宴上老赵宣布这是他最后一部戏，还把那本子交给了小七。",
+  "teaserEn": "The crew wraps early and everyone's exhausted — at the wrap party, Lao Zhao announces it's his last show, and hands his notebook to Xiaoqi.",
+  "previously": "新灯光师摔伤后，小七顶住平台压力停工整改，胖哥为了保住导演位置放话：这个月不睡觉也要把戏拍完。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "都别补妆了！你猜怎么着，胖哥刚拍板，今晚最后一条，提前杀青！",
+      "en": "Stop touching up your makeup! Guess what — Director Pang just decided: last take tonight, we wrap early!",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ni-cai-zen-me-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，我本子上记着呢，还剩七场，一个礼拜能拍完？",
+      "en": "No way — it's in my notebook, seven scenes left. How can they finish in a week?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "连轴转的赶工呗，天天熬到天亮，你就等着喘口气都难。",
+      "en": "Nonstop crunch, pulling all-nighters till dawn — you'll barely get a moment to breathe.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-gong",
+        "expr:chuan-kou-qi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那后来呢？一百集真赶得出来？",
+      "en": "And then? Can they really push out a hundred episodes?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "dafei",
+      "text": "废话不多说，收拾东西，收尾戏现在就拍，军舰都开进外景地了！",
+      "en": "Long story short — pack up, the final scenes shoot now, they've even sailed a warship onto the location!",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fei-hua-bu-duo-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "外景地那么宽阔，道具军舰停在水面上，还真像那么回事。",
+      "en": "The location's so wide, with the prop warship on the water — it actually looks legit.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "烟火那边在调气体，赶巧今天横店机动车堵成一条龙，灯位我先摆，你们别催我，腰疼得厉害。",
+      "en": "The pyrotechnics guys are setting up gas — and of course today traffic's jammed with motor vehicles, so I'm setting the lights first. Don't rush me, my back's killing me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:gan-qiao"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "赵老师你别硬撑，腰疼你就坐着指挥。",
+      "en": "Zhao, don't push through it — if your back hurts, just direct from a chair.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "剧组嘛，哪天不疼。这场一条过，灯光组的活儿就算交待了。",
+      "en": "Well, in this business something always hurts. One clean take and the lighting crew's job is done.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "杀青宴上我跟你们说个事——外头有人传陆铭在别的剧组出事了，越传越离谱，连他吸毒都编出来了。",
+      "en": "At the wrap party let me tell you something — people were spreading rumors that Lu Ming had an incident on another set, and it got wilder and wilder — they even made up that he was doing drugs.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "真的假的？他看着不像那种人。",
+      "en": "Seriously? He doesn't seem like the type.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "纯谣传！人家就是演了个飞行员，天天吃感冒药防着，硬扛着拍夜戏而已。",
+      "en": "Total rumor! He just plays a pilot, popping cold medicine to keep from getting sick and pushing through night shoots. That's it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我就说嘛。那胖哥呢？他怎么突然不端着了，跟平台说和了？",
+      "en": "I knew it. And what about Director Pang? Why'd he suddenly drop the act and make peace with the platform?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duan-zhe"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "他敬酒的时候说漏了半句：我就是替你们碰运气……运气居然真让我碰上了。",
+      "en": "He let half of it slip over a toast: 'I was just taking a gamble for you all... and the gamble actually paid off.'",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:peng-yun-qi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "替我们？那后半句呢？他到底撞上了什么？",
+      "en": "For us? What's the other half? What did he run into?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "少问，喝酒。有些话，胖哥自己不说，谁也替不了他。",
+      "en": "Ask less, drink more. If Pang doesn't say it himself, nobody can say it for him.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laozhao",
+      "text": "来，我举个杯。这部戏拍完，我功成身退，回老家了。灯光组交接给我徒弟，你们放宽心。",
+      "en": "Come on, a toast. Once this show wraps, I'm retiring on a high note and heading back home. My apprentice takes over the lighting crew — don't worry.",
+      "tone": "setup",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:gong-cheng-shen-tui",
+        "expr:fang-kuan-xin"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，二十多年了你说走就走？那你那本写满人情的笔记呢？总得有个下落吧？",
+      "en": "My god, twenty-plus years and you're just leaving? What about that notebook full of all your connections? It has to go somewhere, right?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laozhao",
+      "text": "有些事，不提也罢。都是老黄历了，翻出来对谁都不好。",
+      "en": "Some things are better left unmentioned. Old history — digging it up helps no one.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "大飞，我早上听制片组的人说，钱总那边好像有眉目了，跟第二部的周野有点关系。",
+      "en": "Dafei, I heard the production people this morning — something about Qian taking shape, something to do with Zhou Ye from season two.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:you-mei-mu"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "难怪老赵要躲，这事儿遮瑕都盖不住。",
+      "en": "No wonder Lao Zhao's dodging — no concealer could cover this one.",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "小七，过来。废话不多说，本子给你，该你记的了。",
+      "en": "Xiaoqi, come here. No more words — the notebook's yours now. Your turn to keep the record.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:fei-hua-bu-duo-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我……赵老师，你等等——",
+      "en": "I— Teacher Zhao, wait—",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他走了。我翻开第一页……上面写着钱总的名字，还有我停工那天的日期。",
+      "en": "He's gone. I opened the first page... Qian's name is written there, along with the date I shut down production.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天。小七，第一页后面还写了什么？快念！",
+      "en": "My god. Xiaoqi, what's after the first page? Read it, quick!",
+      "tone": "excited",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "要是你的话，你敢往下翻吗？",
+      "en": "If it were you — would you dare turn the page?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:gan-gong",
+      "term": "赶工",
+      "pinyin": "gǎn gōng",
+      "meaningEn": "to rush work; to work overtime to finish something quickly",
+      "register": "spoken",
+      "example": "装修公司为了年前交房，天天赶工，周末都不休息。",
+      "exampleEn": "The renovation crew is rushing to finish before the new year, working even on weekends.",
+      "meaningZh": "赶时间加班加点把活干完",
+      "usageNote": "Neutral, very common on the job. Implies rushed, compressed schedule, sometimes with quality risk.",
+      "level": 5
+    },
+    {
+      "id": "expr:chuan-kou-qi",
+      "term": "喘口气",
+      "pinyin": "chuǎn kǒu qì",
+      "meaningEn": "to catch one's breath; to get a moment of relief",
+      "register": "spoken",
+      "example": "交完这个项目，我终于能喘口气了。",
+      "exampleEn": "After handing in this project, I can finally catch my breath.",
+      "meaningZh": "忙里偷闲，稍微休息一下",
+      "usageNote": "Very natural in speech, often with 都难 or 再 to stress how busy or relieved someone is.",
+      "level": 5
+    },
+    {
+      "id": "expr:fei-hua-bu-duo-shuo",
+      "term": "废话不多说",
+      "pinyin": "fèihuà bù duō shuō",
+      "meaningEn": "enough with the small talk; long story short",
+      "register": "spoken",
+      "example": "废话不多说，咱们现在就出发，晚了赶不上末班车了。",
+      "exampleEn": "Enough chit-chat, let's head out now or we'll miss the last bus.",
+      "meaningZh": "不绕弯子，直接说重点或直接行动",
+      "usageNote": "Casual but energetic; used to cut to the point before doing or revealing something.",
+      "level": 5
+    },
+    {
+      "id": "expr:duan-zhe",
+      "term": "端着",
+      "pinyin": "duān zhe",
+      "meaningEn": "to put on airs; to keep up a stiff, formal front",
+      "register": "spoken",
+      "example": "他明明想道歉，还端着，等别人先开口。",
+      "exampleEn": "He clearly wants to apologize, but he keeps up the act, waiting for the other person to speak first.",
+      "meaningZh": "摆架子，故意保持矜持或高姿态",
+      "usageNote": "Mildly critical but not rude; describes someone pretending to be more aloof or dignified than they feel.",
+      "level": 6
+    },
+    {
+      "id": "expr:peng-yun-qi",
+      "term": "碰运气",
+      "pinyin": "pèng yùnqì",
+      "meaningEn": "to take one's chances; to try one's luck",
+      "register": "spoken",
+      "example": "没预约，我打算直接去店里碰碰运气，说不定有退票的。",
+      "exampleEn": "I didn't book — I'll just try my luck at the store, maybe someone cancelled.",
+      "meaningZh": "抱着侥幸心理试着做，成不成都不知道",
+      "usageNote": "Neutral; admits you're not sure of success and are just gambling on it.",
+      "level": 5
+    },
+    {
+      "id": "expr:gan-qiao",
+      "term": "赶巧",
+      "pinyin": "gǎnqiǎo",
+      "meaningEn": "as luck would have it; to happen at just the right (or wrong) moment",
+      "register": "spoken",
+      "example": "我出门就赶巧下雨，伞还落在公司了。",
+      "exampleEn": "As luck would have it, it started raining the moment I left — and I'd left my umbrella at the office.",
+      "meaningZh": "恰好赶上，时机凑巧",
+      "usageNote": "Very colloquial; often ironic when the coincidence makes things harder, not easier.",
+      "level": 6
+    },
+    {
+      "id": "expr:gong-cheng-shen-tui",
+      "term": "功成身退",
+      "pinyin": "gōng chéng shēn tuì",
+      "meaningEn": "to retire after accomplishing one's mission; to bow out on a high note",
+      "register": "written",
+      "example": "他把公司交给年轻人，自己功成身退，去环游世界了。",
+      "exampleEn": "He handed the company over to the young people, bowed out on a high note, and went traveling around the world.",
+      "meaningZh": "事情办成功之后就退出，不再参与",
+      "usageNote": "Originally from classical Chinese, but common in praise of someone stepping down gracefully. Respectful, slightly formal tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:ni-cai-zen-me-zhe",
+    "expr:fang-kuan-xin",
+    "expr:you-mei-mu"
+  ],
+  "mission": {
+    "question": "老赵干了二十多年，选在这时候功成身退，你觉得他是真想歇了，还是那本笔记里有什么事，他是躲回老家去的？",
+    "questionEn": "After twenty years in the business, Lao Zhao picks this exact moment to retire. Do you think he's genuinely done, or is there something in that notebook he's running back home to avoid?",
+    "mustUse": [
+      "expr:gong-cheng-shen-tui",
+      "expr:gan-gong"
+    ],
+    "starter": "我跟你说，我觉得老赵这时候……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:55:04.927Z",
+  "focus": {
+    "words": [
+      "气体",
+      "宽阔",
+      "飞行员",
+      "机动车",
+      "吸毒",
+      "军舰"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9225512528473804,
+    "challengeShare": 0.1275626423690205,
+    "coverageByLevel": {
+      "1": 0.5968109339407744,
+      "2": 0.7198177676537585,
+      "3": 0.7927107061503417,
+      "4": 0.8382687927107062,
+      "5": 0.8815489749430524,
+      "6": 0.9225512528473804,
+      "7": 0.9681093394077449
+    },
+    "aboveLevel": [
+      "拍板",
+      "熬",
+      "道具",
+      "水面",
+      "烟火",
+      "催",
+      "剧组",
+      "活儿",
+      "谱",
+      "扛",
+      "而已",
+      "敬酒",
+      "碰上",
+      "交接",
+      "人情",
+      "下落",
+      "制",
+      "难怪",
+      "遮"
+    ],
+    "gradedAt": "2026-12-13T03:55:04.934Z"
+  }
+}
