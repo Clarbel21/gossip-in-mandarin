@@ -114,7 +114,7 @@ jobs:
           fi
           echo "Plan:$jobs"
           # Budget: at most 5 GLM calls per planned episode, and stop everything on a quota error.
-          export LLM_DAILY_LIMIT=$(( $(echo $jobs | wc -w) * 8 ))
+          export LLM_DAILY_LIMIT=$(( $(echo $jobs | wc -w) * 12 ))
           export LLM_USAGE_FILE="$RUNNER_TEMP/llm-usage.json"
           echo "GLM call budget for this run: $LLM_DAILY_LIMIT"
           quota=0
@@ -125,10 +125,16 @@ jobs:
             n=$(node scripts/next-episode.js "$s")
             if [ -z "$n" ]; then echo "$s: all episodes exist"; skip="$skip$s "; continue; fi
             ok=0
-            for attempt in 1 2; do
+            tries=0
+            for attempt in 1 2 3 4 5; do
               if node scripts/generate.js "$s" "$n" 2>&1 | tee "$RUNNER_TEMP/out.txt"; test "${PIPESTATUS[0]}" = 0; then ok=1; break; fi
-              # A timeout or a failed difficulty gate is often a one-off: try the same episode once more.
+              if grep -q '"1302"' "$RUNNER_TEMP/out.txt"; then
+                # Zhipu rate limit (too many requests at once), not the quota: wait and try again.
+                echo "rate limited; waiting 2 minutes"; sleep 120; continue
+              fi
               grep -qE 'HTTP 429|daily AI limit|quota' "$RUNNER_TEMP/out.txt" && break
+              # A timeout or a failed difficulty gate is often a one-off: try the same episode once more.
+              tries=$((tries+1)); [ "$tries" -ge 2 ] && break
               echo "retrying $s episode $n"
             done
             if [ "$ok" = 1 ]; then
