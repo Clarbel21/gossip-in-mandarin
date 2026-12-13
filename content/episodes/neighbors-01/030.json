@@ -7,7 +7,7 @@
   "title": "兄弟俩谈崩了？",
   "teaser": "周先生和他哥在驿站当面谈判，小唐全程目击，老陈一句话点醒所有人。",
   "teaserEn": "Mr. Zhou and his brother face off at the courier station. Xiao Tang witnesses it all, and Lao Chen's one sentence changes everything.",
-  "previously": "402的周先生半夜总在楼道里搬东西，原来他跟十几年没联系的哥哥为楼里那套一楼空房打起了官司。",
+  "previously": "402周先生和亲哥哥为一楼空房打了官司，刘阿姨想当和事佬，兄弟俩终于同意在驿站见一面。",
   "cast": [
     {
       "id": "laochen",
@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "xiaotang",
-      "text": "陈叔，刘阿姨，你们猜怎么着，周先生和他哥刚刚就在这儿，当着我的面吵起来了！",
-      "en": "Uncle Chen, Auntie Liu, guess what—Mr. Zhou and his brother just had it out right here, in front of me!",
+      "text": "陈叔您先别挂视频！刘阿姨，周先生和他哥刚才就在这儿，当着我的面吵起来了！",
+      "en": "Uncle Chen, don't hang up the video! Auntie Liu, Mr. Zhou and his brother were right here just now, arguing in front of me!",
       "tone": "hook",
       "pauseAfterMs": 400
     },
     {
       "speaker": "laochen",
-      "text": "嗯……我扫着码呢，就听见这边嗓门一路往上走。",
-      "en": "Hmm... I was scanning packages and just heard the volume climbing higher and higher.",
+      "text": "（视频里）嗯……我在屏幕这头都猜得到，一开始肯定谁也不让谁。",
+      "en": "(on video) Hmm… even from here I can guess nobody gave an inch at first.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "这就跟快递一样，面单贴得再漂亮，里头装什么才是关键。",
-      "en": "It's just like a package—the shipping label can be pretty, but what's inside is what matters.",
+      "text": "（视频里）这就跟快递一样，面单贴得再漂亮，里头装什么才是关键。",
+      "en": "(on video) It's like a parcel: however nice the label, what's inside is what matters.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -89,29 +89,22 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "弟弟当场甩了脸色站起来要走，后面的话我都没听清，人就往门口去了。",
-      "en": "The younger brother got up to leave on the spot, face like thunder. I couldn't catch what he said after that—he just headed for the door.",
+      "text": "弟弟当场甩了脸色站起来要走，可走到门口又停下了，嘟囔了一句：“手头紧，也不代表我要白拿我哥的。”",
+      "en": "The younger one pulled a face and got up to leave, but stopped at the door and muttered: \"Being short on money doesn't mean I want handouts from my brother.\"",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "laochen",
-      "text": "慢着，他出门前我听见他嘟囔了一句，'手头紧不代表我可以白拿哥的钱'。",
-      "en": "Hold on—before he left, I heard him mutter something: 'Being short on money doesn't mean I can take my brother's money for free.'",
-      "tone": "twist",
-      "pauseAfterMs": 600
-    },
-    {
-      "speaker": "xiaotang",
-      "text": "等等，所以他不是恨他哥给钱？",
-      "en": "Wait—so he's not resentful about the money itself?",
+      "speaker": "liuayi",
+      "text": "等等，所以他不是恨他哥？",
+      "en": "Wait, so he doesn't hate his brother?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laochen",
-      "text": "我一句话点醒你们吧，你们年轻人闹别扭是一回事，房子是另一回事，他气的是没被问过一声。",
-      "en": "Let me wake you up with one sentence: young folks' sulking is one thing, the house is another. What he's mad about is never being asked.",
+      "text": "（视频里）我一句话点醒你们：这哪是争房子，是哥俩闹别扭闹了十几年。当年那房子怎么分，谁也没问过他一声。",
+      "en": "(on video) Let me put it in one sentence: this isn't about the flat, the brothers have been sulking at each other for over ten years. Back then nobody even asked him how the flat should be divided.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -152,9 +145,9 @@
       "pauseAfterMs": 200
     },
     {
-      "speaker": "laochen",
-      "text": "说正经的，兄弟俩散场时都没走，在门口站了半个多小时。哥哥做水产品批发的，这些年一直管着市场的供货。",
-      "en": "Seriously though, neither left after things ended—they stood talking at the door for over half an hour. The older brother's in seafood wholesale, he's been managing supply for the market all these years.",
+      "speaker": "xiaotang",
+      "text": "说正经的，兄弟俩散场以后都没走，在门口站了半个多小时。",
+      "en": "Seriously though, after it broke up neither of them left; they stood at the door for over half an hour.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -162,30 +155,30 @@
       ]
     },
     {
-      "speaker": "xiaotang",
-      "text": "真的假的？那他那套房子……",
-      "en": "Seriously? Then what about that apartment of his...",
+      "speaker": "liuayi",
+      "text": "然后呢？那套房子到底怎么说？",
+      "en": "Then what? What about the flat?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
-      "speaker": "laochen",
-      "text": "他后来往业主群里发消息，说一楼那套房他愿意捐赠出来给大家公用，不要一分钱。",
-      "en": "He later posted in the owners' group: he's willing to donate that first-floor apartment for everyone's use, not asking for a cent.",
+      "speaker": "xiaotang",
+      "text": "后来哥哥在业主群里发了条消息，说一楼那套房不卖了，借给全楼办邻里食堂，一分钱不要。",
+      "en": "Later the brother posted in the owners' group: the ground-floor flat won't be sold, it'll be lent to the whole building for a neighborhood canteen, free.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
     {
-      "speaker": "xiaotang",
-      "text": "不是吧，捐出来？条件就一个，让弟弟点头？这人……",
-      "en": "No way—donate it? And the only condition is getting his brother to say yes? This guy...",
+      "speaker": "liuayi",
+      "text": "真的假的？那我的食堂……能办了？",
+      "en": "Really? So my canteen… can go ahead?",
       "tone": "excited",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "liuayi",
-      "text": "你看，话说到这个份上，这不就得了，下周再调解一次全解……",
-      "en": "See? Things said this plainly, problem solved—just one more mediation next week and...",
+      "speaker": "xiaotang",
+      "text": "条件就一个，弟弟得点头。结果五分钟以后，弟弟回了一个字：“行。”",
+      "en": "Just one condition: the younger brother has to agree. Five minutes later he replied with one word: \"OK.\"",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -194,23 +187,23 @@
       ]
     },
     {
-      "speaker": "laochen",
-      "text": "先别高兴，弟弟那边到现在没下文，还听说他打算把官司打到底。",
-      "en": "Don't celebrate yet—no word from the younger brother, and word is he plans to see the lawsuit through to the end.",
+      "speaker": "liuayi",
+      "text": "你看，各让一步，这不就得了！",
+      "en": "See? Each gives a little, and there you go!",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
     {
-      "speaker": "xiaotang",
-      "text": "哥的包裹都送到门口了，他非说要自己一步一步走过去。唉，我就不该问。",
-      "en": "His brother's package is already at the door, but he insists on walking every step there himself. Ugh, I shouldn't have asked.",
+      "speaker": "laochen",
+      "text": "（视频里）嗯……哥给台阶，弟就下。这顿饭啊，我人在外地也得回来吃。",
+      "en": "(on video) Hmm… the elder brother offered a way out and the younger took it. Even from out of town, I'll have to come back for that meal.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "liuayi",
-      "text": "你们说，下周那场调解，弟弟到底会不会点头？换成你，你点头吗？",
-      "en": "What do you all think—will the younger brother say yes at next week's mediation? If it were you, would you?",
+      "speaker": "xiaotang",
+      "text": "行吧，房子有了，下一步就是谁来掌勺……阿姨，您别看我，我连泡面都能煮糊。",
+      "en": "OK, we've got the flat; next question is who cooks… Auntie, don't look at me, I can burn instant noodles.",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -325,27 +318,23 @@
   },
   "createdAt": "2026-12-13T03:08:00.645Z",
   "focus": {
-    "words": [
-      "水产品",
-      "捐赠"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9216152019002375,
-    "challengeShare": 0.1391509433962264,
+    "knownCoverage": 0.9325,
+    "challengeShare": 0.12158808933002481,
     "coverageByLevel": {
-      "1": 0.6104513064133017,
-      "2": 0.7410926365795725,
-      "3": 0.8194774346793349,
-      "4": 0.8646080760095012,
-      "5": 0.8978622327790974,
-      "6": 0.9216152019002375,
-      "7": 0.9809976247030879
+      "1": 0.6075,
+      "2": 0.73,
+      "3": 0.805,
+      "4": 0.8625,
+      "5": 0.9125,
+      "6": 0.9325,
+      "7": 0.9775
     },
     "aboveLevel": [
       "当着",
-      "码",
       "牵头",
       "流程",
       "开口",
@@ -353,20 +342,15 @@
       "窝",
       "甩",
       "手头",
-      "一回事",
       "哦",
       "眼神",
       "委屈",
       "非得",
-      "批发",
-      "供",
       "业",
       "主",
-      "公用",
-      "文",
-      "唉",
-      "换成"
+      "别看",
+      "糊"
     ],
-    "gradedAt": "2026-12-13T03:08:00.655Z"
+    "gradedAt": "2026-12-13T03:12:07.374Z"
   }
 }

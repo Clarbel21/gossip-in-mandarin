@@ -7,7 +7,7 @@
   "title": "一楼的空房",
   "teaser": "402的官司原来争的是一楼那套空房，刘阿姨想当和事佬，兄弟俩居然同意见面——地点定在驿站。",
   "teaserEn": "The 402 lawsuit turns out to be about the empty first-floor apartment. Auntie Liu wants to play peacemaker—and shockingly, the brothers agree to meet... at the courier station.",
-  "previously": "402周先生半夜总在楼道里搬东西，原来他跟十几年没联系的哥哥打起了官司，而这场官司跟楼里那套一楼空房有关。",
+  "previously": "刘阿姨要在一楼空房办邻里食堂，赵经理却说那房子得房主同意，房主是402周先生十几年没来往的亲哥哥。",
   "cast": [
     {
       "id": "laochen",
@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "xiaotang",
-      "text": "陈叔，我的画材到了没？物流上写着今天送达。",
-      "en": "Uncle Chen, did my painting supplies arrive? The tracking says delivery today.",
+      "text": "今天驿站就我一个人，件多得要命……哎，这箱寄件人姓周？",
+      "en": "I'm alone at the station today and swamped with parcels… Hey, the sender on this box is named Zhou?",
       "tone": "curious",
       "pauseAfterMs": 200
     },
     {
       "speaker": "laochen",
-      "text": "嗯……到了到了。不过你猜怎么着，402那位今天来退了一堆法律书。",
-      "en": "Yeah, it's here. But guess what—the guy in 402 just returned a whole stack of law books.",
+      "text": "（视频里）嗯……402那位？你猜怎么着，我昨晚刷群，看见他把一堆法律书挂二手了。",
+      "en": "(on video) Hmm… the guy in 402? Guess what, scrolling the group last night I saw him selling a pile of law books second-hand.",
       "tone": "setup",
       "pauseAfterMs": 500,
       "targets": [
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "单子上寄件人姓周。我可什么都没说啊。",
-      "en": "The sender's surname is Zhou. I didn't say anything, okay.",
+      "text": "（视频里）没准是书看完了，也没准是心凉了。我可什么都没说啊。",
+      "en": "(on video) Maybe he finished reading them, maybe he's lost heart. I didn't say anything.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -85,9 +85,9 @@
       ]
     },
     {
-      "speaker": "laochen",
-      "text": "嗯……那楼是九十年代建造的，那套本来就是回迁房，一直空着。",
-      "en": "Mm... that building was built in the nineties; that unit was a resettlement apartment, empty all along.",
+      "speaker": "xiaotang",
+      "text": "那套我知道，听说是早年分的回迁房，一直空着，窗户上全是灰。",
+      "en": "I know that one. I heard it was a resettlement flat handed out years ago; it's been empty forever, the windows are covered in dust.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "这就跟快递一样，单子看着正常，里头早破了。兄弟俩十几年前断了联系。",
-      "en": "It's like a parcel—the label looks fine, but inside it's broken long ago. The brothers cut off contact over a decade ago.",
+      "text": "（视频里）这就跟快递一样，单子看着正常，里头早破了。兄弟俩十几年前就断了联系。",
+      "en": "(on video) It's like a parcel: the label looks fine but inside it broke long ago. The brothers cut off contact over ten years ago.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -140,8 +140,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "嗯……这就跟分快递似的，手一偏就是拉偏架，到时候两头都埋怨你。",
-      "en": "Mm... it's like handing out parcels—tilt your hand one way and you've taken a side, and both will blame you.",
+      "text": "（视频里）嗯……刘姐，这就跟分快递似的，手一偏就是拉偏架，到时候两头都埋怨你。",
+      "en": "(on video) Hmm… Sister Liu, it's like sorting parcels: tilt your hand and you're taking sides, and then both of them blame you.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -200,30 +200,30 @@
       "pauseAfterMs": 600
     },
     {
-      "speaker": "laochen",
-      "text": "嗯……指定要我在场？他手里有当年分房的证据……",
-      "en": "Mm... he insists I be there? He says I have the old apartment-splitting records...",
+      "speaker": "liuayi",
+      "text": "还有，他点名要小唐在场，说驿站的人谁也不偏。",
+      "en": "And he specifically wants Xiao Tang there; he says station people don't take sides.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
     {
       "speaker": "xiaotang",
-      "text": "陈叔，你那扫码的手怎么停了？",
-      "en": "Uncle Chen, why did your scanning hand just stop?",
+      "text": "我？我就是个看驿站的，怎么又把我拖下水了？",
+      "en": "Me? I just mind the station, how did I get dragged into this again?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laochen",
-      "text": "……我可什么都没说啊。",
-      "en": "...I didn't say anything, okay.",
+      "text": "（视频里）嗯……我在驿站守了这么多年，这种事见多了。你就听着，别插嘴。",
+      "en": "(on video) Hmm… I ran that station for years and saw plenty of this. Just listen, don't butt in.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaotang",
-      "text": "要是换你，亲兄弟闹成这样，你还敢管吗？说说呗。",
-      "en": "If it were you—brothers at war like this—would you dare get involved? Come on, tell us.",
+      "text": "行吧，明天下午三点，驿站见。我先把柜台擦干净。",
+      "en": "Fine, tomorrow at three, at the station. I'll wipe down the counter first.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -335,27 +335,28 @@
   },
   "createdAt": "2026-12-13T03:07:02.755Z",
   "focus": {
-    "words": [
-      "建造"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.918918918918919,
-    "challengeShare": 0.11559139784946236,
+    "knownCoverage": 0.9200968523002422,
+    "challengeShare": 0.11325301204819277,
     "coverageByLevel": {
-      "1": 0.5864864864864865,
-      "2": 0.7027027027027027,
-      "3": 0.7783783783783784,
-      "4": 0.8675675675675676,
-      "5": 0.9,
-      "6": 0.918918918918919,
-      "7": 0.9621621621621622
+      "1": 0.6029055690072639,
+      "2": 0.7070217917675545,
+      "3": 0.7796610169491526,
+      "4": 0.864406779661017,
+      "5": 0.9007263922518159,
+      "6": 0.9200968523002422,
+      "7": 0.9685230024213075
     },
     "aboveLevel": [
-      "物流",
+      "要命",
+      "哎",
       "灵",
+      "早年",
       "迁",
+      "灰",
       "怪不得",
       "打招呼",
       "憋",
@@ -366,10 +367,10 @@
       "好意",
       "业",
       "主",
-      "哎",
       "一面",
-      "码"
+      "插嘴",
+      "柜台"
     ],
-    "gradedAt": "2026-12-13T03:07:02.764Z"
+    "gradedAt": "2026-12-13T03:12:07.367Z"
   }
 }

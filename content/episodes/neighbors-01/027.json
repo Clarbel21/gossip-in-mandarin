@@ -7,7 +7,7 @@
   "title": "王奶奶拆包裹",
   "teaser": "包裹压在驿站三天没人拆，刘阿姨猜疯了，结果王奶奶一来，当场就哭了。",
   "teaserEn": "The mystery package sits unopened for three days; Aunt Liu guesses herself crazy — until Grandma Wang opens it and bursts into tears.",
-  "previously": "王奶奶寄了个只写'少儿图书'的神秘包裹，老陈回老家，小唐临时看驿站，包裹一直压着没人动。",
+  "previously": "孙大爷出门第一件事，就是来驿站寄了个包裹，收件人写的是王奶奶。小唐一个人守着驿站，包裹一直没人来取。",
   "cast": [
     {
       "id": "laochen",
@@ -95,8 +95,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "我可什么都没说啊，就是系统里查了下：收件人王秀兰，寄件地址是孙大爷老家那个村子，四十年都没变过。",
-      "en": "I said nothing, okay — I just checked the system: recipient Wang Xiulan, sender address is Grandpa Sun's home village. It hasn't changed in forty years.",
+      "text": "我可什么都没说啊，就是系统里查了下：寄件人那栏，写的是孙大爷年轻时的小名，四十年没人这么叫过他了。",
+      "en": "I said nothing, mind — I just looked it up in the system: the sender is Grandpa Sun's childhood nickname. Nobody's called him that in forty years.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -119,15 +119,15 @@
     },
     {
       "speaker": "liuayi",
-      "text": "四十年前啊……那年发大水，村里遭了灾，村小学就是大家凑钱盖起来的，孙大爷还当过空军，后来才转业回来。",
-      "en": "Forty years ago... that was the year of the big flood — the village was hit hard, and everyone chipped in to build the village school. Grandpa Sun had been in the air force before he came back.",
+      "text": "四十年前啊……那会儿他俩在一个厂里，孙大爷是厂里最年轻的技术员。",
+      "en": "Forty years ago... they were at the same factory then. Grandpa Sun was the youngest technician there.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
     {
       "speaker": "xiaotang",
-      "text": "停停停，阿姨，我这工资是看驿站的，不是破悬案的。再说您上回猜502囤的是内衣，结果人家开网店的。",
-      "en": "Stop, stop — Auntie, my salary is for watching a package station, not solving cold cases. Besides, last time you guessed 502 was hoarding underwear, and he turned out to run an online shop.",
+      "text": "停停停，阿姨，我是看驿站的，不是破悬案的。再说您上回猜502箱子里是什么，结果人家是救猫的。",
+      "en": "Stop, stop, Auntie, I run the station, I don't solve mysteries. And last time you guessed what was in 502's boxes, he turned out to be rescuing cats.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -164,15 +164,15 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "没敢开口？开口说什么呀？奶奶，您倒是说完啊——",
-      "en": "Didn't dare say what? Say what, exactly? Grandma, you have to finish—",
+      "text": "她说……当年她也有一句话，一直没敢开口。奶奶，您倒是说完啊——",
+      "en": "She says... back then she also had something she never dared to say. Grandma, please finish —",
       "tone": "hook",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaotang",
-      "text": "行吧。各位听众，你们说我这半句话憋得难受不难受？换你们，你们猜她当年到底没敢说什么？",
-      "en": "Fine. Listeners — doesn't that half-sentence drive you crazy? If it were you, what do you think she never dared to say back then?",
+      "text": "行吧……这半句话，憋得我比她还难受。",
+      "en": "Okay... that half-sentence is torturing me more than her.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -258,23 +258,20 @@
   },
   "createdAt": "2026-12-13T02:59:13.102Z",
   "focus": {
-    "words": [
-      "内衣",
-      "空军"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9207920792079208,
-    "challengeShare": 0.09900990099009901,
+    "knownCoverage": 0.931758530183727,
+    "challengeShare": 0.08398950131233596,
     "coverageByLevel": {
-      "1": 0.599009900990099,
-      "2": 0.7252475247524752,
-      "3": 0.7896039603960396,
-      "4": 0.8589108910891089,
-      "5": 0.900990099009901,
-      "6": 0.9207920792079208,
-      "7": 0.9628712871287128
+      "1": 0.6299212598425197,
+      "2": 0.7506561679790026,
+      "3": 0.8083989501312336,
+      "4": 0.8740157480314961,
+      "5": 0.916010498687664,
+      "6": 0.931758530183727,
+      "7": 0.9711286089238845
     },
     "aboveLevel": [
       "截",
@@ -283,13 +280,13 @@
       "哎",
       "凑",
       "瞎",
+      "栏",
       "虚",
-      "业",
       "可不是",
       "要不",
       "开口",
       "憋"
     ],
-    "gradedAt": "2026-12-13T02:59:13.109Z"
+    "gradedAt": "2026-12-13T03:10:00.339Z"
   }
 }

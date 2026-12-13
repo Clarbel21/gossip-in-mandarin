@@ -7,7 +7,7 @@
   "title": "刘阿姨要办食堂",
   "teaser": "电梯的事刚完，刘阿姨又要张罗邻里食堂，全楼立刻分成两派——赵经理一句话，把402也拖下了水。",
   "teaserEn": "The elevator saga just ended, but Liu Ayi is already rallying everyone to open a community canteen—until word from the property manager drops a bombshell about 402.",
-  "previously": "王奶奶寄来的神秘包裹藏着一段四十年的心事，她刚开口说到",
+  "previously": "王奶奶在驿站门口拆开孙大爷寄来的包裹，当场哭了。她说当年她也有一句话没敢开口，可话只说了一半。",
   "cast": [
     {
       "id": "laochen",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaotang",
-      "text": "我就下楼买张卡纸……刘阿姨，您怎么又在驿站门口等着我？",
-      "en": "I just came down to buy some cardstock... Liu Ayi, why are you waiting for me at the delivery station again?",
+      "text": "刘阿姨，驿站刚开门，您怎么就来了？今天没您的快递啊。",
+      "en": "Auntie Liu, the station just opened, what are you doing here already? There's no package for you today.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
@@ -45,8 +45,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "嗯……这话就跟快递一样，看着就一个箱子，里头件件都得签收。",
-      "en": "Hmm... it's just like packages—looks like one box, but every single item needs a signature.",
+      "text": "（视频里）嗯……我人不在楼里了，群里的消息可一条没落下。刘姐，又有新动静？",
+      "en": "(on video) Hmm… I'm not in the building anymore, but I haven't missed a single message in the group. Sister Liu, something new again?",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -82,8 +82,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "真的假的？两条消息我就看见楼道两侧全贴上您的通知了。",
-      "en": "Really? All I saw was your notices posted on both sides of the hallway.",
+      "text": "真的假的？我说楼道两边怎么全贴上您的通知了。",
+      "en": "Really? So that's why your notices are all over both sides of the stairwell.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -99,15 +99,15 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "您嗓门比公鸡还亮，群里谁看不见……哎，我爆个料啊，王奶奶私下说过，那空房租不出去，放着可惜。",
-      "en": "Your voice is louder than a rooster's—nobody in the group could miss it... Oh, let me spill some tea: Grandma Wang said privately that room can't be rented out and it's a waste sitting empty.",
+      "text": "您嗓门那么大，群里谁看不见……哎，我爆个料啊，王奶奶私下说过，那间空房一直空着，放着可惜。",
+      "en": "You're so loud, who could miss it… Hey, here's some gossip: Grandma Wang said privately that the empty flat has sat unused for ages and it's a waste.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laochen",
-      "text": "嗯……502那小伙子团购生意早做起来了。倒是有的人，就他端着，不肯坐下来商量。",
-      "en": "Hmm... that kid in 502 already built up his group-buying business. Meanwhile someone—just him—puts on airs and won't sit down to talk.",
+      "text": "（视频里）嗯……我看反对的也不全是嫌麻烦。孙大爷那人，就是爱端着，心里想去吃，嘴上不肯说。",
+      "en": "(on video) Hmm… I don't think everyone against it just finds it a hassle. Old Sun likes to keep up appearances: he'd love to eat there but won't say so.",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -137,8 +137,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "孙大爷每天六点还放国歌当闹钟呢，我上哪说理去……行吧。我就不该问。",
-      "en": "Sun Daye plays the national anthem at six a.m. as his alarm—where am I supposed to take that complaint... Fine. I shouldn't have asked.",
+      "text": "孙大爷那脾气，谁劝得动啊……行吧，我试试。我就不该问。",
+      "en": "With Old Sun's temper, who could talk him round… Fine, I'll try. I shouldn't have asked.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -151,22 +151,22 @@
     },
     {
       "speaker": "laochen",
-      "text": "他还慢悠悠补了一句，你猜怎么着——那间空房，得房主点头才行。",
-      "en": "And he added one thing, all leisurely—guess what—that empty room needs the owner's approval.",
+      "text": "（视频里）他是不是还补了一句——那间空房，得房主点头才行？",
+      "en": "(on video) Did he also add that the empty flat needs the owner's OK?",
       "tone": "twist",
       "pauseAfterMs": 600
     },
     {
       "speaker": "xiaotang",
-      "text": "房主不就是王奶奶吗？她自己都同意了呀。",
-      "en": "Isn't the owner Grandma Wang? She already agreed herself.",
+      "text": "房主？那房子空了这么多年，我还以为是物业的呢。",
+      "en": "The owner? It's been empty so many years, I thought it belonged to property management.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
-      "speaker": "laochen",
-      "text": "房主是402周先生的哥哥。后来人就没露过面，可这房一直没过户。",
-      "en": "The owner is Mr. Zhou from 402's older brother. He hasn't shown up since, but the property was never transferred.",
+      "speaker": "liuayi",
+      "text": "赵经理说了，房主是402周先生的哥哥。人一直没露过面，可房子在他名下。",
+      "en": "Manager Zhao said the owner is the brother of Mr. Zhou in 402. He's never shown his face, but the flat is in his name.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -179,8 +179,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "嗯……人心这东西，比变天还快。我扫个码啊，我可什么都没说。",
-      "en": "Hmm... people's hearts change faster than the weather. Let me scan these—I said nothing, okay?",
+      "text": "（视频里）嗯……怪不得402最近脸色那么难看。反正我人都走了，我可什么都没说啊。",
+      "en": "(on video) Hmm… no wonder 402 has looked so grim lately. I've left anyway, I didn't say a thing.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -200,8 +200,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "办啊，饭还没吃上，房子先打起来了。哎，要是你，你敢去找那位十几年没联系的哥哥开口吗？",
-      "en": "Of course—food hasn't even started and the property fight broke out first. Hey, if it were you, would you dare go ask that brother nobody's talked to in years?",
+      "text": "办啊，饭还没吃上，房子先成了问题。要去找那位十几年没露面的哥哥开口……这活儿可别落到我头上。",
+      "en": "Of course. We haven't even eaten yet and the flat's already a problem. Going to ask that brother who hasn't shown up in over ten years… please don't let that land on me.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -312,26 +312,24 @@
   },
   "createdAt": "2026-12-13T03:00:53.991Z",
   "focus": {
-    "words": [
-      "公鸡",
-      "国歌",
-      "两侧"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9265658747300216,
-    "challengeShare": 0.11827956989247312,
+    "knownCoverage": 0.9252136752136753,
+    "challengeShare": 0.1023454157782516,
     "coverageByLevel": {
-      "1": 0.6220302375809935,
-      "2": 0.7516198704103672,
-      "3": 0.8250539956803455,
-      "4": 0.8768898488120951,
-      "5": 0.8984881209503239,
-      "6": 0.9265658747300216,
-      "7": 0.9719222462203023
+      "1": 0.6217948717948718,
+      "2": 0.7606837606837606,
+      "3": 0.8247863247863247,
+      "4": 0.8675213675213675,
+      "5": 0.9038461538461539,
+      "6": 0.9252136752136753,
+      "7": 0.9743589743589743
     },
     "aboveLevel": [
+      "没落",
+      "动静",
       "凑",
       "独",
       "真心",
@@ -340,15 +338,15 @@
       "膝盖",
       "哎",
       "私下",
-      "购",
       "不肯",
       "说白了",
       "码",
       "主",
       "怪不得",
-      "动静",
-      "开口"
+      "露面",
+      "开口",
+      "活儿"
     ],
-    "gradedAt": "2026-12-13T03:00:53.996Z"
+    "gradedAt": "2026-12-13T03:12:07.350Z"
   }
 }
