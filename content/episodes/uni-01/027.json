@@ -7,7 +7,7 @@
   "title": "举报信是谁写的",
   "teaser": "老王从食堂二楼回来，带回来的不是好消息：有人实名举报大刘，而写举报信的人，可能天天跟大刘待在一起。",
   "teaserEn": "Lao Wang returns from meeting the student council president with bad news: someone filed a real-name complaint about Da Liu — and whoever wrote it seems to know his schedule a little too well.",
-  "previously": "上集大刘终于回消息了，说自己送外卖是为了攒补贴；老王鼓起勇气回复了主席，今晚七点被约去食堂二楼见面。",
+  "previously": "上集主席告诉老王，有人举报大刘家里根本不困难，举报材料是从院办流出来的。",
   "cast": [
     {
       "id": "laowang",
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "主席约我不是聊天。有人实名举报大刘违规领补助，评选材料要重新核实。",
-      "en": "The president didn't invite me to chat. Someone filed a real-name complaint that Da Liu illegally claimed a subsidy. His application materials are being re-checked.",
+      "text": "主席今天又找我了。说那封举报是实名的，评选材料要重新核实。",
+      "en": "The president came to me again today. He says the report was signed with a real name, and the application has to be re-checked.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -66,8 +66,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "只透露是个男性，本班的。而且我感觉，他这是在卖人情，暗示我这个班长帮忙查。",
-      "en": "All he'd say was it's a male from our class. And I got the feeling he was doing me a favor on purpose — hinting that I, as class monitor, should help look into it.",
+      "text": "只透露是个男生，本班的。而且我感觉，他这是在卖人情，暗示我这个班长帮忙查。",
+      "en": "He only let slip it's a guy, from our class. And I feel like he's doing me a favour, hinting that I, as class monitor, should help look into it.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -76,15 +76,15 @@
     },
     {
       "speaker": "tingting",
-      "text": "先别急。给予补助本来就该公示，有人较真也不奇怪。",
-      "en": "Hold on. Subsidies are supposed to be publicized anyway, so it's not strange that someone took it seriously.",
+      "text": "先别急。补助本来就要公示，有人较真也不奇怪。",
+      "en": "Hold on. Grants are publicly announced anyway; it's not strange that someone's being picky.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
     {
       "speaker": "akai",
-      "text": "无所谓啦，大刘送外卖攒钱多正常一事，他家在高原上，来回路费多贵啊。",
-      "en": "Who cares — of course Da Liu delivers food to save money. His family's up on the plateau; round-trip tickets cost a fortune.",
+      "text": "无所谓啦，大刘送外卖攒钱多正常的事，他家里本来就困难。",
+      "en": "Whatever, Daliu delivering food to save money is totally normal. His family's genuinely struggling.",
       "tone": "deadpan",
       "pauseAfterMs": 200
     },
@@ -97,8 +97,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "写的时间跟我知道的一模一样，精确到中午广播放完国歌他就出门。",
-      "en": "The times matched what I've seen exactly — down to him heading out right after the national anthem plays on the noon broadcast.",
+      "text": "写的时间跟我知道的一模一样，精确到每天中午十二点他就出门。",
+      "en": "The times match exactly what I know — down to him leaving at noon every day.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -138,8 +138,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "我总觉得这是有人往大刘身上泼脏水。他连追都市剧的时间都拿去跑单了，碍着谁了？",
-      "en": "I really think someone's slinging mud at Da Liu. He gave up even his drama-watching time to deliver food — who did that hurt?",
+      "text": "我总觉得这是有人往大刘身上泼脏水。他连追剧的时间都拿去跑单了，碍着谁了？",
+      "en": "I really think someone's smearing Daliu. He even spends his TV time on deliveries — who's he bothering?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -148,8 +148,8 @@
     },
     {
       "speaker": "akai",
-      "text": "笑死，打个工而已，还谈上人权了。别瞎猜了，猜来猜去也猜不出来。",
-      "en": "Ha, it's just a part-time job, no need to bring human rights into it. Stop guessing — you won't figure it out by guessing.",
+      "text": "笑死，打个工而已，搞得跟查案似的。别瞎猜了，猜来猜去也猜不出来。",
+      "en": "LOL, it's just a part-time job, and you're treating it like a criminal case. Stop guessing, we'll never figure it out.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -351,27 +351,20 @@
   },
   "createdAt": "2026-12-13T01:25:47.889Z",
   "focus": {
-    "words": [
-      "高原",
-      "男性",
-      "人权",
-      "给予",
-      "都市",
-      "国歌"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9251700680272109,
-    "challengeShare": 0.13151927437641722,
+    "knownCoverage": 0.9214780600461894,
+    "challengeShare": 0.12240184757505773,
     "coverageByLevel": {
-      "1": 0.6122448979591837,
-      "2": 0.7573696145124716,
-      "3": 0.8163265306122449,
-      "4": 0.8616780045351474,
-      "5": 0.8888888888888888,
-      "6": 0.9251700680272109,
-      "7": 0.9750566893424036
+      "1": 0.6235565819861432,
+      "2": 0.7736720554272517,
+      "3": 0.8290993071593533,
+      "4": 0.8775981524249422,
+      "5": 0.8983833718244804,
+      "6": 0.9214780600461894,
+      "7": 0.9722863741339491
     },
     "aboveLevel": [
       "饭碗",
@@ -393,6 +386,6 @@
       "顺路",
       "从来不"
     ],
-    "gradedAt": "2026-12-13T01:25:47.900Z"
+    "gradedAt": "2026-12-13T01:51:47.513Z"
   }
 }

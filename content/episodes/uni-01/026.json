@@ -52,15 +52,15 @@
     },
     {
       "speaker": "laowang",
-      "text": "我去，他到了！都别说话，看我眼神行事。",
-      "en": "Oh no, he's here! Nobody talk—just follow my lead.",
+      "text": "我去，他发消息说到了！我先下去了，回来跟你们汇报。",
+      "en": "Whoa, he just texted that he's here! I'm heading down, I'll report back.",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
     {
       "speaker": "akai",
-      "text": "行行行，船长你开船，我们当船员就行。",
-      "en": "Fine, fine, captain—you steer the ship, we'll just be the crew.",
+      "text": "行行行，班长你去吧，我们等你消息。",
+      "en": "Sure, sure, go on, monitor, we'll wait to hear from you.",
       "tone": "teasing",
       "pauseAfterMs": 600
     },
@@ -135,8 +135,8 @@
     },
     {
       "speaker": "laowang",
-      "text": "我去，这不是往人身上泼脏水吗？他妈住院，医药费愁得天天睡不着！",
-      "en": "No way—that's just slinging mud at him! His mom's in the hospital and he can't sleep over the medical bills!",
+      "text": "我去，这不是往人身上泼脏水吗？他爸妈炒股亏了那么多，他天天跑外卖才撑得住！",
+      "en": "Whoa, isn't that smearing him? His parents lost so much on stocks, he only gets by delivering food every day!",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -223,8 +223,8 @@
     },
     {
       "speaker": "tingting",
-      "text": "而且招生季刚过就出这种举报，时机也太巧了，我不信是巧合。",
-      "en": "And this report pops up right after enrollment season—too well-timed. I don't buy that it's a coincidence.",
+      "text": "而且评奖学金之前突然冒出这种举报，时机也太巧了，我不信是巧合。",
+      "en": "And a report like this pops up right before the scholarship decision — the timing's too convenient. I don't believe it's a coincidence.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -352,30 +352,25 @@
   "createdAt": "2026-12-13T01:24:37.592Z",
   "focus": {
     "words": [
-      "招生",
-      "船长",
-      "船员",
-      "医药",
       "楼房"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.911504424778761,
-    "challengeShare": 0.13495575221238937,
+    "knownCoverage": 0.9150326797385621,
+    "challengeShare": 0.13071895424836602,
     "coverageByLevel": {
-      "1": 0.5685840707964602,
-      "2": 0.7190265486725663,
-      "3": 0.8053097345132744,
-      "4": 0.8429203539823009,
-      "5": 0.8783185840707964,
-      "6": 0.911504424778761,
-      "7": 0.9756637168141593
+      "1": 0.5642701525054467,
+      "2": 0.7145969498910676,
+      "3": 0.8061002178649237,
+      "4": 0.8474945533769063,
+      "5": 0.8823529411764706,
+      "6": 0.9150326797385621,
+      "7": 0.9760348583877996
     },
     "aboveLevel": [
       "驾",
       "名声",
-      "眼神",
       "缩",
       "流程",
       "一个劲儿",
@@ -395,6 +390,6 @@
       "巧合",
       "捅"
     ],
-    "gradedAt": "2026-12-13T01:24:37.603Z"
+    "gradedAt": "2026-12-13T01:51:47.505Z"
   }
 }
