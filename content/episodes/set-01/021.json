@@ -66,8 +66,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "不会吧？口气这么大。老赵带过多少徒弟，人家收徒的时候都比你谦虚。",
-      "en": "No way? That's a big mouth. Lao Zhao's trained tons of apprentices — even he was more humble than this when taking on students.",
+      "text": "不会吧？口气这么大。老赵干了三十年，都不敢说自己学会了。",
+      "en": "No way? What big talk. Lao Zhao's done it thirty years and still won't say he's mastered it.",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
@@ -157,8 +157,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "我跟你说，我给小七讲这事儿的时候稍微添油加醋了一点，你还真当这小子能青出于蓝啊？",
-      "en": "I admit I spiced things up a bit when I told Xiao Qi the story — you really think this kid could surpass his master?",
+      "text": "行吧，我承认我刚才说得有点添油加醋。可你还真觉得这小子能青出于蓝啊？",
+      "en": "OK, I admit I exaggerated a bit just now. But do you really think this kid could outdo his teacher?",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -181,23 +181,16 @@
       "pauseAfterMs": 300
     },
     {
-      "speaker": "xiaoqi",
-      "text": "我忍不住了，我直接去问他。都别说话啊。",
-      "en": "I can't help it, I'm going to ask him straight. Everyone quiet.",
+      "speaker": "dafei",
+      "text": "你去问？行，我在这儿等着，我倒要看看他怎么编。",
+      "en": "You'll ask him? Fine, I'll wait here. I want to see what story he comes up with.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoqi",
-      "text": "那个……你简历上推荐人怎么是空的？谁推荐你来的？",
-      "en": "Um… why is the reference line on your résumé empty? Who recommended you here?",
-      "tone": "curious",
-      "pauseAfterMs": 800
-    },
-    {
-      "speaker": "xiaoqi",
-      "text": "你猜他说什么？他说他就是老赵的徒弟，老赵亲自推荐来的。",
-      "en": "Guess what he said? He said he's Lao Zhao's apprentice — Lao Zhao recommended him personally.",
+      "text": "（回来）我问了。你猜他说什么？他说他是老赵的徒弟，是老赵亲自推荐他来的。",
+      "en": "(coming back) I asked. Guess what he said? He's Lao Zhao's apprentice, and Lao Zhao personally recommended him.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -326,16 +319,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9207708779443254,
-    "challengeShare": 0.11965811965811966,
+    "knownCoverage": 0.9276315789473685,
+    "challengeShare": 0.11159737417943107,
     "coverageByLevel": {
-      "1": 0.6638115631691649,
-      "2": 0.7773019271948608,
-      "3": 0.8372591006423983,
-      "4": 0.8779443254817987,
-      "5": 0.8950749464668094,
-      "6": 0.9207708779443254,
-      "7": 0.9764453961456103
+      "1": 0.6754385964912281,
+      "2": 0.7872807017543859,
+      "3": 0.8464912280701754,
+      "4": 0.8881578947368421,
+      "5": 0.9035087719298246,
+      "6": 0.9276315789473685,
+      "7": 0.9802631578947368
     },
     "aboveLevel": [
       "憋",
@@ -358,6 +351,6 @@
       "栏",
       "瞒"
     ],
-    "gradedAt": "2026-12-13T03:14:20.961Z"
+    "gradedAt": "2026-12-13T03:35:38.936Z"
   }
 }

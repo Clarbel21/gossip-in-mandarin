@@ -7,7 +7,7 @@
   "title": "首映这晚",
   "teaser": "全组挤在放映厅看首映，胖哥居然从医院请假来了，片尾字幕一放完，最后一排有人站了起来——是老赵。",
   "teaserEn": "The whole crew packs into the screening room for the premiere — even Pangge shows up on leave from the hospital. And when the credits roll, someone stands up in the back row... it's Lao Zhao.",
-  "previously": "上一集，新来的灯光师自称是老赵推荐的徒弟，可老赵一个字没提过，大家都在猜他在瞒什么。",
+  "previously": "陆铭要用替身小姑娘父亲没发表的曲子写主题曲，小姑娘说：歌可以用，但署名必须写她爸的名字。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -55,22 +55,15 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "所以钱总是真想把这剧推出去，面向全国的市场。",
-      "en": "So Qian really wants to push this show out and take it to the national market.",
+      "text": "所以钱总是真想把这剧推出去。",
+      "en": "So Mr. Qian really wants to push this show.",
       "tone": "curious",
       "pauseAfterMs": 0
     },
     {
       "speaker": "dafei",
-      "text": "对，路子比以前宽阔多了。胖哥平时不把宣传当回事，这回可躲不掉了。",
-      "en": "Right — the scope is way broader than before. Pangge never took publicity seriously, but this time he can't dodge it.",
-      "tone": "setup",
-      "pauseAfterMs": 0
-    },
-    {
-      "speaker": "xiaoqi",
-      "text": "钱总今天这么给面子，胖哥还不领情？",
-      "en": "Qian's being so gracious today — Pangge better appreciate it.",
+      "text": "对。钱总请了一圈媒体，胖哥平时最烦宣传，可这回他也只能领情。",
+      "en": "Right. Mr. Qian invited a whole bunch of media. Fatty normally hates publicity, but this time he has to accept the favor.",
       "tone": "teasing",
       "pauseAfterMs": 200,
       "targets": [
@@ -117,15 +110,15 @@
     },
     {
       "speaker": "dafei",
-      "text": "片尾曲是陆铭翻唱的那首老歌，他唱得跟换了个人似的，比当年还有味道。",
-      "en": "The closing song is Lu Ming's cover of that old hit. He sings like a different person — even better than back in the day.",
+      "text": "片尾曲就是陆铭那首新歌，字幕上作曲那栏，写的是小姑娘她爸的名字。",
+      "en": "The end song is Lu Ming's new one, and under \"composer\" the credits show the girl's dad's name.",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
       "speaker": "xiaoqi",
-      "text": "钱总上台了，致辞说感谢全组给予的支持，署名那事儿一个字没提。",
-      "en": "Qian's on stage. His speech thanks the whole crew for the support they gave — and doesn't mention the credit dispute at all.",
+      "text": "钱总上台致辞，感谢了一圈人。署名那事儿，他一个字都没提。",
+      "en": "Mr. Qian gave a speech and thanked everyone. He didn't say a word about the credit.",
       "tone": "curious",
       "pauseAfterMs": 300,
       "targets": [
@@ -151,8 +144,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "他就打个哈哈说剧组嘛什么事都有，其实心里全往心里去了。",
-      "en": "He just brushed it off with a 'crew life, anything goes' — but you know it all got to him.",
+      "text": "他就打个哈哈说剧组嘛什么事都有，其实他全往心里去了。",
+      "en": "He just laughed it off — \"film crews, anything can happen\" — but actually he took it all to heart.",
       "tone": "confiding",
       "pauseAfterMs": 0,
       "targets": [
@@ -354,35 +347,33 @@
   "createdAt": "2026-12-13T03:17:48.245Z",
   "focus": {
     "words": [
-      "面向",
-      "给予",
-      "宽阔",
       "变换"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9449760765550239,
-    "challengeShare": 0.12171837708830549,
+    "knownCoverage": 0.9378109452736318,
+    "challengeShare": 0.11910669975186104,
     "coverageByLevel": {
-      "1": 0.6244019138755981,
-      "2": 0.7751196172248804,
-      "3": 0.8277511961722488,
-      "4": 0.8660287081339713,
-      "5": 0.9138755980861244,
-      "6": 0.9449760765550239,
-      "7": 0.9880382775119617
+      "1": 0.6417910447761194,
+      "2": 0.7736318407960199,
+      "3": 0.8258706467661692,
+      "4": 0.8681592039800995,
+      "5": 0.9104477611940298,
+      "6": 0.9378109452736318,
+      "7": 0.9875621890547264
     },
     "aboveLevel": [
       "核对",
       "拦",
       "映",
-      "路子",
       "开场",
       "剧情",
       "熬夜",
       "夸",
       "曲",
+      "字幕",
+      "栏",
       "致辞",
       "哎",
       "剧组",
@@ -393,6 +384,6 @@
       "溜",
       "骗人"
     ],
-    "gradedAt": "2026-12-13T03:17:48.253Z"
+    "gradedAt": "2026-12-13T03:37:03.147Z"
   }
 }

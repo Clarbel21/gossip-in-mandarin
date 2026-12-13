@@ -7,7 +7,7 @@
   "title": "胖哥不对劲",
   "teaser": "天天骂人的胖哥突然客客气气，全组都觉得这事有诈——直到大飞发现他每天收工都去医院。",
   "teaserEn": "The director who yells all day is suddenly polite to everyone — until Dafei spots his scooter outside the hospital, three days in a row.",
-  "previously": "钱总突然打来电话，说第三部让场记小七来当导演，大飞和小七都摸不透他葫芦里卖的什么药。",
+  "previously": "小七当导演第一天，全组没人听她的。散会前胖哥拖着行李箱进来，说要给小七当副导演。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -143,8 +143,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "我猜他是跳槽去别的大剧组，抢男二的位置了！要么就是跑海边度假，等新戏上门呢。",
-      "en": "I bet he jumped ship to another big production to grab the second male lead! Or he's off vacationing by the seaside, waiting for a new gig.",
+      "text": "我猜他是在外面接了别的大戏，在咱们这儿就是走个过场！要么就是憋着什么大招。",
+      "en": "My guess is he's taken another big project and is just going through the motions here! Or he's planning some big move.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -167,15 +167,15 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "各单位准备，拍白露追马车跑步这条——开机！",
-      "en": "All departments ready — the shot of Bailu running after the carriage. Roll camera!",
+      "text": "各单位准备，拍白露雨里追车这条——开机！",
+      "en": "All departments ready, Bai Lu chasing the car in the rain — action!",
       "tone": "setup",
       "pauseAfterMs": 500
     },
     {
       "speaker": "dafei",
-      "text": "绝了，一条过！胖哥还夸灯光打得好，把他照得特别有精神。",
-      "en": "Amazing — one take and done! And Pang praised the lighting, said it made him look extra sharp.",
+      "text": "绝了，一条过！胖哥居然笑着说“好，过了”，还夸灯光打得好。",
+      "en": "Amazing, one take! Fatty actually smiled and said \"Good, that's a wrap on that,\" and even praised the lighting.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -205,29 +205,29 @@
     },
     {
       "speaker": "dafei",
-      "text": "（发消息）收工我去还粉底，顺便把夏天那批货挪到阴凉的地方放着——结果你猜我看见谁了？",
-      "en": "(texting) After wrap I went to return the foundation, and moved the summer stock somewhere cool — guess who I saw?",
+      "text": "（发消息）收工我去药店买点东西——结果你猜我在医院门口看见谁了？",
+      "en": "(texting) After wrap I went to buy something at the pharmacy — guess who I saw at the hospital entrance?",
       "tone": "twist",
       "pauseAfterMs": 600
     },
     {
       "speaker": "dafei",
-      "text": "医院门口停着胖哥的电动车！路上电动车来来回回，就他那辆我一眼认出来了。",
-      "en": "Pang's scooter parked right at the hospital entrance! Scooters going back and forth, but I picked his out at a glance.",
+      "text": "胖哥的电动车！车把上挂着他那个旧保温杯，我一眼就认出来了。",
+      "en": "Fatty's e-bike! His old thermos was hanging on the handlebar; I recognized it right away.",
       "tone": "excited",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoqi",
-      "text": "医院？真的假的？他今天不是说状态不好吗——我去打听打听。",
-      "en": "The hospital? For real? He did say he wasn't at his best today — let me ask around.",
+      "text": "医院？真的假的？他今天不是说状态不好吗——你打听了没？",
+      "en": "The hospital? Seriously? Didn't he say today he wasn't in good shape — did you ask around?",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
     {
       "speaker": "dafei",
-      "text": "我问了前台的护士，说他每天收工都来，估计是去做检查，往仪器跟前那么一躺。",
-      "en": "I asked the reception nurse — he's been coming every day after wrap. Probably for tests, lying there next to those machines.",
+      "text": "我问了门口的保安，说他每天收工都来，一待就是一个多小时。",
+      "en": "I asked the guard at the gate. He said Fatty comes every day after wrap and stays over an hour.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -349,22 +349,20 @@
   },
   "createdAt": "2026-12-13T03:12:19.767Z",
   "focus": {
-    "words": [
-      "仪器"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9251968503937008,
-    "challengeShare": 0.10236220472440945,
+    "knownCoverage": 0.9356136820925554,
+    "challengeShare": 0.09054325955734406,
     "coverageByLevel": {
-      "1": 0.6141732283464567,
-      "2": 0.7578740157480315,
-      "3": 0.8307086614173228,
-      "4": 0.860236220472441,
-      "5": 0.8996062992125984,
-      "6": 0.9251968503937008,
-      "7": 0.9822834645669292
+      "1": 0.647887323943662,
+      "2": 0.7826961770623743,
+      "3": 0.8591549295774648,
+      "4": 0.8732394366197183,
+      "5": 0.9114688128772636,
+      "6": 0.9356136820925554,
+      "7": 0.9798792756539235
     },
     "aboveLevel": [
       "化妆",
@@ -381,20 +379,13 @@
       "哎",
       "制",
       "鸽子",
-      "跳槽",
-      "度假",
       "谱",
       "夸",
       "愣",
       "迟早",
-      "粉",
-      "顺便",
-      "挪",
-      "来回",
       "一眼",
-      "前台",
       "不知"
     ],
-    "gradedAt": "2026-12-13T03:12:19.775Z"
+    "gradedAt": "2026-12-13T03:35:38.921Z"
   }
 }

@@ -25,8 +25,8 @@
   "lines": [
     {
       "speaker": "dafei",
-      "text": "我的天！怎么全黑了？！发电机呢？谁去问问供给怎么回事？",
-      "en": "Oh my god! Why is everything dark?! Where's the generator? Can someone ask what happened to the power supply?",
+      "text": "我的天！怎么全黑了？！发电机呢？谁去看看电闸？",
+      "en": "Oh my god! Why's everything dark?! Where's the generator? Someone check the breaker!",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -39,8 +39,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "听见没，胖哥都吼上了，明天再停电，他能把线缆啃了。",
-      "en": "You hear that? Pang-ge is already roaring. One more blackout tomorrow and he'll chew through the cables.",
+      "text": "听见没，胖哥都急了，今晚这场夜戏要是拍不完，进度全得往后推。",
+      "en": "Hear that? Even Fatty's panicking. If we can't finish tonight's night scene, the whole schedule slips.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
@@ -115,8 +115,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "我的天……胖哥当场就喊'再来一条'，这心情转得比灯还快。",
-      "en": "Oh my god... Pang-ge is already shouting 'again from the top.' His mood flips faster than the lights.",
+      "text": "我的天……全场都在鼓掌，连胖哥都吹了声口哨。",
+      "en": "Oh my god… everyone's clapping, even Fatty whistled.",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
@@ -157,8 +157,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "你去他八成抹不开面子，还是我去，我顺手把本子带过去，让他签个名。",
-      "en": "If you go, he'll probably feel too awkward to accept. I'll go instead — I'll bring my notebook along and get his autograph.",
+      "text": "你去他八成抹不开面子，还是我去，顺便谢谢他救场。",
+      "en": "If you go he'll probably be too embarrassed. I'll go, and thank him for saving the night.",
       "tone": "excited",
       "pauseAfterMs": 600,
       "targets": [
@@ -167,8 +167,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "诶，你等会儿……刚才黑着的时候，我好像听见他打电话，喊了一声'师父'。",
-      "en": "Hey, wait a second... during the blackout I think I heard him on the phone call someone 'master.'",
+      "text": "诶，你等会儿……刚才黑着的时候，我好像听见他打电话，喊了一声“师父”。",
+      "en": "Hey, wait… when it was dark, I think I heard him on the phone, saying \"Master.\"",
       "tone": "hook",
       "pauseAfterMs": 500
     },
@@ -187,16 +187,16 @@
       "pauseAfterMs": 400
     },
     {
-      "speaker": "xiaoqi",
-      "text": "诶，别卖关子了——他到底是不是老赵的徒弟啊？",
-      "en": "Hey, quit stalling — is he actually Lao Zhao's apprentice or not?",
+      "speaker": "dafei",
+      "text": "小七，你手机响了……是老赵！",
+      "en": "Xiaoqi, your phone's ringing… it's Lao Zhao!",
       "tone": "curious",
       "pauseAfterMs": 0
     },
     {
-      "speaker": "dafei",
-      "text": "你要真想知道，你也猜猜——你觉得谁是他电话里那位？",
-      "en": "If you really want to know, take a guess yourself — who do you think was on the other end of that call?",
+      "speaker": "xiaoqi",
+      "text": "（接起电话）喂，赵师傅？……他第一句就问：“那孩子，你们没欺负他吧？”",
+      "en": "(answering) Hello, Master Zhao? …The first thing he asks: \"You lot haven't been picking on that kid, have you?\"",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -308,37 +308,36 @@
   },
   "createdAt": "2026-12-13T03:15:13.859Z",
   "focus": {
-    "words": [
-      "供给"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9324324324324325,
-    "challengeShare": 0.11590296495956873,
+    "knownCoverage": 0.9194444444444444,
+    "challengeShare": 0.13019390581717452,
     "coverageByLevel": {
-      "1": 0.6513513513513514,
-      "2": 0.7783783783783784,
-      "3": 0.8432432432432433,
-      "4": 0.8621621621621621,
-      "5": 0.9027027027027027,
-      "6": 0.9324324324324325,
-      "7": 0.972972972972973
+      "1": 0.6305555555555555,
+      "2": 0.7611111111111111,
+      "3": 0.8277777777777777,
+      "4": 0.8472222222222222,
+      "5": 0.8888888888888888,
+      "6": 0.9194444444444444,
+      "7": 0.9638888888888889
     },
     "aboveLevel": [
       "发电机",
+      "闸",
       "哎",
-      "吼",
-      "停电",
-      "啃",
+      "进度",
       "好歹",
       "推荐",
       "着手",
       "夸",
       "嗓子",
-      "顺手",
+      "吹了",
+      "口哨",
+      "顺便",
       "剧组"
     ],
-    "gradedAt": "2026-12-13T03:15:13.866Z"
+    "gradedAt": "2026-12-13T03:37:02.841Z"
   }
 }

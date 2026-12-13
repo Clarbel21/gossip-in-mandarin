@@ -7,7 +7,7 @@
   "title": "杀青饭上老赵回来了",
   "teaser": "第三部杀青宴，老赵拎着行李突然回来了，胖哥的病也有了下文，可饭还没吃完，钱总带来一个谁都没想到的消息。",
   "teaserEn": "At the wrap party, Lao Zhao shows up with his suitcase, news about the director's health finally drops — and just as everyone settles in, the producer brings a bombshell nobody saw coming.",
-  "previously": "上一集首映礼上，胖哥拖着病体神秘现身，一句话不多说。新来的灯光师自称老赵的徒弟，可老赵那边一直没个说法。",
+  "previously": "首映结束，片尾字幕放完，最后一排有人站了起来——是从老家赶回来的老赵。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -59,8 +59,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "坐下，都坐下，看我干什么，我这不当回来吃顿饭。",
-      "en": "Sit down, everyone. Why are you staring at me? I just came back for a meal.",
+      "text": "坐下，都坐下，看我干什么，我这不就是回来吃顿饭嘛。",
+      "en": "Sit, everyone sit. What are you staring at? I'm just back for a meal.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -132,8 +132,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "可不是嘛。他还让带话，说平时骂大家骂得凶，碍于面子从来没道过歉，今天这杯算补上的。",
-      "en": "Exactly. And he asked me to pass on a message: he yelled at everyone a lot, and out of pride never apologized — this drink is to make up for it.",
+      "text": "可不是嘛。他刚才还说，平时骂大家骂得凶，碍于面子从来没道过歉，今天这杯算补上的。",
+      "en": "Exactly. He just said he's always yelled at everyone and was too proud to apologize, so this toast makes up for it.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -205,8 +205,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "钱总！大平台把剧买了，第四部立项了，胖哥还接着导？我的天，我杯子都停在半空了。",
-      "en": "Mr. Qian! A major platform bought the show, Season 4 is greenlit, and the director stays on? My god — my glass is frozen midair.",
+      "text": "钱总说什么？大平台把咱们这部剧买了，要拍第四部？我的天，我杯子都停在半空了。",
+      "en": "What did Mr. Qian say? A big platform bought our show and wants a fourth season? Oh my god, my glass froze in midair.",
       "tone": "twist",
       "pauseAfterMs": 600
     },
@@ -219,29 +219,29 @@
     },
     {
       "speaker": "dafei",
-      "text": "白露听说下部戏想演飞行员，陆铭还想接着搭档，这船怕是散不了了。",
-      "en": "I hear Bailu wants to play a pilot in the next one, and Lu Ming wants to keep co-starring — this ship isn't docking anytime soon.",
+      "text": "白露已经在问下部戏有没有她了，这船怕是散不了了。",
+      "en": "Bai Lu's already asking if she's in the next one. Looks like this boat isn't breaking up.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoqi",
-      "text": "要真拍第四部，取景听说在山里，山谷里搭景，比城里麻烦多了。",
-      "en": "If Season 4 really happens, I hear they're shooting in the mountains — building sets in a valley is way more trouble than the city.",
+      "text": "我本子上得新开一页了：第四部。",
+      "en": "I'll have to start a new page in my notebook: Season Four.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laozhao",
-      "text": "麻烦怕什么，回老家的城镇拍也行，我天天坐电车过去，比谁都熟。",
-      "en": "So what if it's trouble? We could shoot in the small towns back home — I take the tram there every day, I know it better than anyone.",
+      "text": "开就开，我这把老骨头，还能再扛一部。",
+      "en": "If it's on, it's on. These old bones can handle one more.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dafei",
-      "text": "行行行，那你说，第四部要是真定了，你是想接着干，还是趁这势头收手？",
-      "en": "Fine, fine. So tell me — if Season 4 is confirmed, would you stay on, or quit while you're ahead?",
+      "text": "老赵，你刚才不还说船到岸了吗？变得也太快了！",
+      "en": "Lao Zhao, didn't you just say the boat had reached shore? That was a fast change!",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -342,25 +342,21 @@
   "createdAt": "2026-12-13T03:18:48.242Z",
   "focus": {
     "words": [
-      "船员",
-      "城镇",
-      "电车",
-      "山谷",
-      "飞行员"
+      "船员"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9539347408829175,
-    "challengeShare": 0.09596928982725528,
+    "knownCoverage": 0.9556451612903226,
+    "challengeShare": 0.0846774193548387,
     "coverageByLevel": {
-      "1": 0.6391554702495201,
-      "2": 0.7754318618042226,
-      "3": 0.8445297504798465,
-      "4": 0.8809980806142035,
-      "5": 0.9097888675623801,
-      "6": 0.9539347408829175,
-      "7": 0.980806142034549
+      "1": 0.657258064516129,
+      "2": 0.7903225806451613,
+      "3": 0.8588709677419355,
+      "4": 0.8931451612903226,
+      "5": 0.9213709677419355,
+      "6": 0.9556451612903226,
+      "7": 0.9818548387096774
     },
     "aboveLevel": [
       "懒得",
@@ -375,9 +371,8 @@
       "耽误",
       "进度",
       "剧组",
-      "趁",
-      "势头"
+      "扛"
     ],
-    "gradedAt": "2026-12-13T03:18:48.251Z"
+    "gradedAt": "2026-12-13T03:36:28.262Z"
   }
 }

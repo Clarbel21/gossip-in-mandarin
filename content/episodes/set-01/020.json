@@ -7,7 +7,7 @@
   "title": "这事瞒不住",
   "teaser": "胖哥的检查结果出来了，小七和大飞拿不定主意：这事到底要不要让全组知道？",
   "teaserEn": "The test results are out. Xiaoqi and Dafei can't decide: should they tell the whole crew?",
-  "previously": "钱总突然打电话，说第三部让小七当导演，大家猜不透他葫芦里卖的什么药。上一集结尾，胖哥一周三次进出医院，什么都不肯说。",
+  "previously": "胖哥突然对谁都客客气气，全组觉得有诈。大飞发现他这周三次收工后去医院，什么都不肯说。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dafei",
-      "text": "小七，你先别声张。我刚从胖哥助理那儿套出来的——这周他去医院不是陪家人，是查自己，脸色好似纸一样白。",
-      "en": "Xiaoqi, don't tell anyone yet. I just got it out of Pangzi's assistant—he's been going to the hospital for himself, not for family. His face was white as paper.",
+      "text": "小七，你先别声张。我刚从胖哥助理那儿套出来的——他去医院不是陪家人，是查自己。助理说他脸白得跟纸一样。",
+      "en": "Xiaoqi, keep this quiet. I just got it out of Fatty's assistant — he's not at the hospital with family, he's getting himself checked. The assistant says he's white as a sheet.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "第一，身体不对；第二，情绪不对。越想越觉得有诈——不对，是真有事，他就是在硬撑，怕耽误剧组。",
-      "en": "One, his body's off. Two, his mood's off. The more I think, the more it smells fishy—no wait, it IS something real. He's just toughing it out, afraid of holding up the shoot.",
+      "text": "第一，身体不对；第二，情绪不对。他就是在硬撑，怕耽误剧组。",
+      "en": "One, his health is off; two, his mood is off. He's just forcing himself to hold on so he won't hold up the crew.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -170,29 +170,29 @@
     },
     {
       "speaker": "dafei",
-      "text": "剧组嘛，就跟海洋似的，海底有什么，你在岸上哪看得见。",
-      "en": "Crews are like the ocean—who on the shore can see what's at the bottom?",
+      "text": "剧组嘛，水深着呢，底下有什么，站在岸上哪看得见。",
+      "en": "A film crew runs deep. Whatever's down there, you can't see it from the shore.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoqi",
-      "text": "行，那就先装不知道。第一，照常干活；第二，谁问都说没事。下午不是还有王后游行的戏吗？",
-      "en": "Fine, then we play dumb. One, work as usual. Two, anyone asks—nothing's wrong. Isn't there that queen's street procession scene this afternoon?",
+      "text": "行，那就先装不知道。第一，照常干活；第二，谁问都说没事。下午不是还有场群戏吗？",
+      "en": "Fine, we pretend we don't know. One, work as usual; two, if anyone asks, everything's fine. Don't we have a crowd scene this afternoon?",
       "tone": "setup",
       "pauseAfterMs": 400
     },
     {
       "speaker": "dafei",
-      "text": "对，布告上写了，戏拍完之前，此处机动车禁停。先干活，八卦散场再说。",
-      "en": "Right, the notice says motor vehicles can't park here until the shoot's done. Work first, gossip after wrap.",
+      "text": "对，几百个群演等着呢。先干活，八卦收工再说。",
+      "en": "Right, a few hundred extras are waiting. Work first, gossip after wrap.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoqi",
-      "text": "对了，明天妇女节，组里女同胞能歇半天，场记板我就少打几下了。",
-      "en": "Oh right, tomorrow's Women's Day—the women on the crew get a half day off. Fewer claps on the clapperboard for me.",
+      "text": "走吧，再磨蹭，胖哥又要客客气气地来催我了。",
+      "en": "Let's go. If I dawdle any longer, Fatty will come and politely hurry me again.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -364,28 +364,20 @@
   },
   "createdAt": "2026-12-13T03:13:25.149Z",
   "focus": {
-    "words": [
-      "好似",
-      "妇女",
-      "此处",
-      "机动车",
-      "游行",
-      "海洋",
-      "王后"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9170731707317074,
-    "challengeShare": 0.1435523114355231,
+    "knownCoverage": 0.907928388746803,
+    "challengeShare": 0.1326530612244898,
     "coverageByLevel": {
-      "1": 0.5975609756097561,
-      "2": 0.7292682926829268,
-      "3": 0.8097560975609757,
-      "4": 0.8365853658536585,
-      "5": 0.8658536585365854,
-      "6": 0.9170731707317074,
-      "7": 0.9707317073170731
+      "1": 0.6086956521739131,
+      "2": 0.7391304347826086,
+      "3": 0.8286445012787724,
+      "4": 0.8491048593350383,
+      "5": 0.8772378516624041,
+      "6": 0.907928388746803,
+      "7": 0.9667519181585678
     },
     "aboveLevel": [
       "掐",
@@ -401,14 +393,15 @@
       "塌",
       "不知",
       "照常",
-      "告",
       "八卦",
+      "蹭",
+      "催",
       "震",
       "拎",
       "走廊",
       "迎面",
       "假装"
     ],
-    "gradedAt": "2026-12-13T03:13:25.156Z"
+    "gradedAt": "2026-12-13T03:35:38.928Z"
   }
 }
