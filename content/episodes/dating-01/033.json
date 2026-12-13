@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-033",
+  "seriesId": "dating-01",
+  "episode": 33,
+  "level": 6,
+  "title": "阿姨驾到，全员如临大敌",
+  "teaser": "老师的妈妈突然驾到火锅店，三个老朋友瞬间如临大敌，结果最后被盘问的居然是苏苏？",
+  "teaserEn": "The teacher's mom shows up at the hotpot, and everyone braces for battle — until the mom turns her sights on Susu?",
+  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟老周撞了个正着，小雅还被曝周末要见老师的父母。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "坐下坐下，锅都凉了。今天阿姨来店里这一出，我得从头给你们捋一遍。",
+      "en": "Sit down, the pot's gone cold. I need to walk you through today's aunt incident from the beginning.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，阿姨一进门那个阵仗，跟首相出访似的，我汗毛全立起来了。",
+      "en": "I'm telling you, when the aunt walked in, it was like a prime minister on a state visit — my hair stood on end.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "这架势也就跟国会听证差不多吧。如临大敌的是你们俩，我就坐在那儿。",
+      "en": "More like a congressional hearing. You two were the ones braced for battle — I just sat there.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ru-lin-da-di"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你们帮我分析分析，她那句“听说你们每周五都在这儿”，到底什么意思？",
+      "en": "Help me analyze this: her line 'I hear you're here every Friday' — what did she mean by that?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "意思就是人家早蹲点了！咱这每周的火锅跟宗教似的，可我当时紧张得只想擦桌子表现一下。",
+      "en": "It means she'd been staking the place out! Our weekly hotpot is like a religion — but I was so nervous I just started wiping the table to look good.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:biao-xian"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "你那不叫表现，叫心虚。",
+      "en": "That wasn't making a good impression, that was guilt.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:biao-xian"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "我情报还没汇报完，人家直接落座点菜，虾滑蟹肉全点了，比我熟多了。",
+      "en": "Before I even finished briefing, she sat down and ordered shrimp paste and crab — she knew the menu better than me.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "那盘水产品最后全让她一人夺取了，我们连筷子都没伸过去！",
+      "en": "She seized the whole seafood platter for herself — we didn't even get our chopsticks in!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "一个退休的小学老师，点水产品比你们这帮火锅老手还专业，正常吗？",
+      "en": "A retired elementary school teacher ordering seafood more expertly than you hotpot veterans — is that normal?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "重点是她后面那句。她轻描淡写来了一句：儿子饭桌上，有人打小报告了。",
+      "en": "The key was what she said next. Super casually: 'Someone snitched at the dinner table that my son has a girlfriend.'",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我当时嘴快，脱口就问“谁传的闲话啊”，结果小雅一眼瞪过来。",
+      "en": "I blurted out 'who's been spreading gossip?' and Xiaoya shot me a glare.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句，瞪你有意见？",
+      "en": "Just one question: got a problem with me glaring?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "susu",
+      "text": "然后阿诚疯狂倒茶，夸阿姨比照片还年轻，我在旁边拉偏架帮腔。",
+      "en": "Then Acheng went crazy pouring tea and complimenting her looks, while I took his side and backed him up.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:la-pian-jia"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，我这叫基本礼貌。",
+      "en": "How can you two be like this? That's just basic politeness.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。说正经的，我直接问了阿姨：您今天是来查岗，还是来讲和的？",
+      "en": "Hold it. Seriously though, I just asked her straight up: are you here to check on us, or to make peace?",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-zheng-jing-de",
+        "expr:jiang-he"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "阿姨说“那还用说，当然讲和”，还说她儿子现在还每天提“那个很厉害的律师”。",
+      "en": "She said 'what do you think — of course peace,' and added that her son still brings up 'that brilliant lawyer' every day.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:na-hai-yong-shuo",
+        "expr:jiang-he"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "她还嘱咐儿子，跟人说话要留余地，别老不留情面怼人。这话信息量很大。",
+      "en": "She also told her son to leave room when talking to people and stop tearing into them without mercy. That's a lot of information.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:liu-yu-di",
+        "expr:bu-liu-qing-mian"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "小雅嘴上说“阿姨您别被传闲话的人带偏”，手里的筷子可是停了三秒。",
+      "en": "Xiaoya said 'Auntie, don't let the gossips mislead you' — but her chopsticks froze for three seconds.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-xian-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "时间线记得真清楚啊你。行，我承认，心跳是有点快。",
+      "en": "You remember the timeline suspiciously well. Fine, I admit it — my heart did skip a bit.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "我以为这就圆满结束了，结果阿姨吃完一抹嘴，转头就盯着苏苏——",
+      "en": "I thought we were in the clear, but then the aunt wiped her mouth and turned straight to Susu—",
+      "tone": "setup",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "susu",
+      "text": "“这姑娘挺会算账的，你有对象吗？”我一口汤直接呛住。",
+      "en": "'This girl's good with numbers — do you have a boyfriend?' I choked on my soup on the spot.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "查岗查半天，最后把苏苏给查进去了。我说阿姨，这题换我问好了。",
+      "en": "All that checking and she ended up catching Susu instead. I said, Auntie, let me take this question instead.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "所以苏苏，要是我，我肯定先糊弄过去。你真打算说实话啊？",
+      "en": "So Susu — if it were me, I'd definitely dodge first. Are you really planning to tell the truth?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "你们说，我是该实话实说老板的事，还是先拿传闲话那套糊弄过去？",
+      "en": "So what do you say — should I come clean about the boss, or dodge it with some gossip-level deflection?",
+      "tone": "invite",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:chuan-xian-hua"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ru-lin-da-di",
+      "term": "如临大敌",
+      "pinyin": "rú lín dà dí",
+      "meaningEn": "as if facing a great enemy; to be on high alert",
+      "register": "spoken",
+      "example": "公司只是换了个新打卡系统，大家搞得如临大敌。",
+      "exampleEn": "The company just changed the clock-in system and everyone reacted like it was a crisis.",
+      "meaningZh": "形容把小事当成大事，非常紧张警惕",
+      "usageNote": "Slightly humorous exaggeration for overreacting nervously to a minor situation; not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:biao-xian",
+      "term": "表现",
+      "pinyin": "biǎoxiàn",
+      "meaningEn": "to try to make a good impression, to show off (in hopes of approval)",
+      "register": "spoken",
+      "example": "他一见领导来检查，立马开始表现，扫地比谁都积极。",
+      "exampleEn": "The moment the boss came to inspect, he started performing — sweeping more eagerly than anyone.",
+      "meaningZh": "故意做出好样子给人看，希望得到认可",
+      "usageNote": "Everyday word; often slightly teasing when someone is obviously trying too hard.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-zheng-jing-de",
+      "term": "说正经的",
+      "pinyin": "shuō zhèngjīng de",
+      "meaningEn": "seriously though; joking aside",
+      "register": "spoken",
+      "example": "行了别笑了，说正经的，你打算什么时候还我钱？",
+      "exampleEn": "Okay, quit laughing — seriously though, when are you paying me back?",
+      "meaningZh": "把话题从玩笑拉回严肃内容时的过渡语",
+      "usageNote": "Very common conversational pivot; signals you're about to say something sincere.",
+      "level": 5
+    },
+    {
+      "id": "expr:la-pian-jia",
+      "term": "拉偏架",
+      "pinyin": "lā piān jià",
+      "meaningEn": "to 'break up a fight' while actually taking sides",
+      "register": "spoken",
+      "example": "你们俩吵架他来劝，其实是拉偏架，全程帮着你嫂子说话。",
+      "exampleEn": "He came to 'mediate' your argument, but he was taking sides the whole time, backing your sister-in-law.",
+      "meaningZh": "表面上劝架，实际上帮着其中一方",
+      "usageNote": "Playfully accuses someone of fake neutrality; mildly teasing, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:liu-yu-di",
+      "term": "留余地",
+      "pinyin": "liú yúdì",
+      "meaningEn": "to leave room, to keep some leeway; not to corner oneself or others",
+      "register": "neutral",
+      "example": "拒绝offer的时候留点余地，万一后悔还有得谈。",
+      "exampleEn": "When turning down an offer, leave some room — in case you change your mind, there's still room to negotiate.",
+      "meaningZh": "说话做事不把话说死、不把事做绝",
+      "usageNote": "Often advice about communication or decisions; neutral to positive tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:chuan-xian-hua",
+      "term": "传闲话",
+      "pinyin": "chuán xiánhuà",
+      "meaningEn": "to spread gossip",
+      "register": "spoken",
+      "example": "办公室最怕的就是那种爱传闲话的人。",
+      "exampleEn": "What an office fears most is the type who loves spreading gossip.",
+      "meaningZh": "把别人的私事、闲话到处说",
+      "usageNote": "Disapproving but common; the gossip itself is usually minor social talk, not anything vulgar.",
+      "level": 5
+    },
+    {
+      "id": "expr:na-hai-yong-shuo",
+      "term": "那还用说",
+      "pinyin": "nà hái yòng shuō",
+      "meaningEn": "that goes without saying; obviously",
+      "register": "spoken",
+      "example": "他请客你还不去？那还用说，肯定去啊。",
+      "exampleEn": "He's treating — and you're asking if you'll go? Obviously you're going.",
+      "meaningZh": "表示答案显而易见，不用问",
+      "usageNote": "Confident, slightly playful dismissal of an obvious question; very common in chat.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-xiao-bao-gao",
+    "expr:jiang-he",
+    "expr:bu-liu-qing-mian"
+  ],
+  "mission": {
+    "question": "阿姨突然问你有对象没有，你是实话实说“有个暧昧的老板”，还是先传闲话级别地糊弄过去？你会怎么接？",
+    "questionEn": "The aunt suddenly asks if you have a boyfriend — do you admit you're seeing someone, or dodge it? How would you answer?",
+    "mustUse": [
+      "expr:chuan-xian-hua",
+      "expr:na-hai-yong-shuo"
+    ],
+    "starter": "要是我，我肯定先……",
+    "partnerRole": "susu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:39:32.215Z",
+  "focus": {
+    "words": [
+      "水产品",
+      "宗教",
+      "出访",
+      "国会",
+      "夺取",
+      "首相"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9311163895486936,
+    "challengeShare": 0.09501187648456057,
+    "coverageByLevel": {
+      "1": 0.5771971496437055,
+      "2": 0.7553444180522565,
+      "3": 0.8171021377672208,
+      "4": 0.8764845605700713,
+      "5": 0.9121140142517815,
+      "6": 0.9311163895486936,
+      "7": 0.9809976247030879
+    },
+    "aboveLevel": [
+      "从头",
+      "架势",
+      "火锅",
+      "虚",
+      "情报",
+      "虾",
+      "闲话",
+      "一眼",
+      "瞪",
+      "夸",
+      "腔",
+      "嘱咐",
+      "抹",
+      "盯",
+      "算账",
+      "呛",
+      "糊",
+      "实话实说"
+    ],
+    "gradedAt": "2026-12-13T03:39:32.225Z"
+  }
+}

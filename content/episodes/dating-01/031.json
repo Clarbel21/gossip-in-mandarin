@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-031",
+  "seriesId": "dating-01",
+  "episode": 31,
+  "level": 6,
+  "title": "见家长前的兵荒马乱",
+  "teaser": "毒舌律师小雅居然紧张了：见家长穿什么？群里轰炸三天，阿诚的建议差点害死人。",
+  "teaserEn": "The sharp-tongued lawyer Xiaoya is actually nervous: what to wear to meet his parents? Three days of group-chat panic, and Acheng's advice nearly kills her.",
+  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟门口的老周撞了个正着。散场时小雅被曝出周末要见老师的父母。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "锅还没开呢，我先念个数据：小雅，三天，四十七条群消息，全在问穿什么、带什么。",
+      "en": "The pot's not even boiling yet, but let me read out some data first: Xiaoya, three days, forty-seven group messages, all asking what to wear and what to bring.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "紧张兮兮的？等等，这说的是小雅？全深圳最毒的那张嘴，也会为穿什么失眠？",
+      "en": "All jittery? Wait, are we talking about Xiaoya? The sharpest tongue in Shenzhen loses sleep over outfits?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jin-zhang-xi-xi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。我只是在做前期调查，穿搭属于风险控制，律师的基本操作。",
+      "en": "Hold it. I was just doing preliminary research. Outfit choice is risk management — basic lawyer procedure.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "前期调查？我还给你做了个Excel，礼物打了分，连内衣备两套换洗都写进去了。",
+      "en": "Preliminary research? I made you an Excel — gifts scored, even two sets of underwear for changing noted in there.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "至于吗？见家长而已，我随便穿穿就行，难不成还要走流程？",
+      "en": "Is that necessary? It's just meeting his parents — I'll throw something on, it's not like I need a formal procedure.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jian-jia-zhang",
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你三天发四十七条消息，至于吗？见家里人这一步，可比你接案子隆重多了。",
+      "en": "Forty-seven messages in three days — was that necessary? Meeting the family is a much bigger deal than taking on a case.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhi-yu-ma",
+        "expr:jian-jia-li-ren"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "说到这个我就问一句——老师他妈怎么知道我是'火锅店的'？有人走漏风声了吧？",
+      "en": "Speaking of which, just one question — how does his mom know I'm 'the hotpot girl'? Someone leaked it, didn't they?",
+      "tone": "curious",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zou-lou-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那个……上周跟我妈视频我嘴快，提了一嘴。我真不是故意的，就是没忍住。",
+      "en": "Um... last week during a video call with my mom I let it slip. I really didn't do it on purpose, I just couldn't hold it back.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？——算了，看你这个表情，罪名已经成立了。",
+      "en": "Where's the evidence? ...Never mind. Looking at that face, the verdict's already in.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "早知道这样我不去了，去了就变成'火锅店吵架姑娘事迹汇报会'。",
+      "en": "If I'd known, I wouldn't go at all. The whole visit would turn into a report on 'the girl who argued at the hotpot place.'",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "别撂挑子，谁没翻过车。阿姨爱吃什么我可都有内部消息，你听我的就行。",
+      "en": "Don't bail — everyone's botched it before. I've got inside info on what his mom likes to eat, just listen to me.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nei-bu-xiao-xi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，带两只鸡！一只公鸡一只母鸡，老师爸妈在老家，肯定喜欢活的！",
+      "en": "Listen, bring two chickens! One rooster, one hen — his parents live in the countryside, they'd definitely love live ones!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "阿诚，阿姨信佛教，吃素，你这不是送鸡，是帮倒忙。",
+      "en": "Acheng, his mom's Buddhist and eats vegetarian. That's not a gift, that's sabotage.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bang-dao-mang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样……我上次去高原徒步都没这么紧张，替她想得这么周到还挨骂。",
+      "en": "How can you two be like this... I wasn't even this nervous hiking on the plateau. I thought it all through for her and I still get yelled at.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "说来话长。不是怕两位老人，是我这次是认真的，搞砸了就没余地了。",
+      "en": "It's a long story. It's not that I'm scared of the two of them — I'm serious this time, and if I blow it there's no second chance.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-lai-hua-chang"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "懂了。那我给你个说好话三件套：夸儿子、夸房子、夸菜咸淡正好。",
+      "en": "Got it. Here's my three-step good-word package: praise the son, praise the apartment, praise the food's seasoning.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-hao-hua"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我见过全深圳最难缠的法官，还怕夸两位老人？",
+      "en": "I've faced the most difficult judges in Shenzhen. You think I'm afraid of complimenting two nice old people?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "法官可不用你夸他家儿子。话题清单我也列好了：房价、养生，千万别聊政治。",
+      "en": "The judges don't require you to praise their son. I've made the topic list too: housing prices, health tips — absolutely no politics.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "要是阿姨让你表演节目，记住，千万别唱国歌。其实我现在手心都冒汗了，替你紧张的。",
+      "en": "If his mom asks you to perform something, remember — do not sing the national anthem. Actually my palms are sweating right now. I'm nervous on your behalf.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "紧张的人是你吗？可真行。",
+      "en": "You're the one who's nervous? Wow, aren't you something.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ke-zhen-xing"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "结果你们猜怎么着。周末门一开，阿姨笑眯眯地说：你就是那个在火锅店吵架的姑娘吧？",
+      "en": "And guess what happened. On the weekend, the door opens, and his mom smiles: 'So you're the girl who argued at the hotpot place?'",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "那个……要不我现在先去阳台躲一躲？",
+      "en": "Um... should I maybe go hide on the balcony now?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "阿诚，你给我站住。各位说说，这种场面，我是该先接阿姨的话，还是先收拾他？",
+      "en": "Acheng, you stay right there. Everyone — in a moment like that, should I respond to his mom first, or deal with him first?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jian-jia-zhang",
+      "term": "见家长",
+      "pinyin": "jiàn jiāzhǎng",
+      "meaningEn": "to meet one's partner's parents (a big step in a relationship)",
+      "register": "spoken",
+      "example": "他们才交往三个月就要见家长，也太快了吧。",
+      "exampleEn": "They've only been dating three months and they're already meeting each other's parents? That's fast.",
+      "meaningZh": "恋爱中拜见对方的父母",
+      "usageNote": "Very common in dating talk; implies the relationship is getting serious. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:jin-zhang-xi-xi",
+      "term": "紧张兮兮",
+      "pinyin": "jǐnzhāng xīxī",
+      "meaningEn": "jittery, all nervous (often in a slightly funny way)",
+      "register": "spoken",
+      "example": "面试前一晚他紧张兮兮地一直在背自我介绍。",
+      "exampleEn": "The night before the interview he kept nervously rehearsing his self-introduction.",
+      "meaningZh": "形容非常紧张的样子，带点好笑的语气",
+      "usageNote": "Describes someone visibly nervous; the reduplication makes it sound a bit teasing, not harsh.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhi-yu-ma",
+      "term": "至于吗",
+      "pinyin": "zhìyú ma",
+      "meaningEn": "Is it really that serious? / Is it worth it? (is it necessary to go that far?)",
+      "register": "spoken",
+      "example": "不就是输了局游戏吗，至于吗，摔手机？",
+      "exampleEn": "You lost one game — was it worth throwing your phone over?",
+      "meaningZh": "表示不值得做到这个程度，带质疑",
+      "usageNote": "Rhetorical question implying someone is overreacting. Can sound mildly dismissive; use with friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:zou-lou-feng-sheng",
+      "term": "走漏风声",
+      "pinyin": "zǒulòu fēngshēng",
+      "meaningEn": "the news got leaked; word slipped out",
+      "register": "spoken",
+      "example": "生日派对本来是惊喜，结果有人走漏风声，她全知道了。",
+      "exampleEn": "The birthday party was supposed to be a surprise, but someone leaked it and she found out everything.",
+      "meaningZh": "消息不小心被泄露出去",
+      "usageNote": "Used when secret information spreads unintentionally; slightly dramatic but common in daily gossip.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-lai-hua-chang",
+      "term": "说来话长",
+      "pinyin": "shuō lái huà cháng",
+      "meaningEn": "it's a long story",
+      "register": "spoken",
+      "example": "你问我为什么辞职？说来话长，下次喝酒的时候讲。",
+      "exampleEn": "You're asking why I quit? It's a long story — I'll tell you next time we grab drinks.",
+      "meaningZh": "事情复杂，一句话说不清楚",
+      "usageNote": "Standard way to dodge explaining something complicated; can invite follow-up questions.",
+      "level": 5
+    },
+    {
+      "id": "expr:bang-dao-mang",
+      "term": "帮倒忙",
+      "pinyin": "bāng dào máng",
+      "meaningEn": "to try to help but actually make things worse",
+      "register": "spoken",
+      "example": "你越劝他俩越吵，纯属帮倒忙。",
+      "exampleEn": "The more you tried to mediate, the more they fought — you were just making things worse.",
+      "meaningZh": "本想帮忙，结果反而添乱",
+      "usageNote": "Slightly reproachful but usually light-hearted; said to someone with good intentions who messed up.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuo-hao-hua",
+      "term": "说好话",
+      "pinyin": "shuō hǎohuà",
+      "meaningEn": "to say nice things (to please someone, often deliberately)",
+      "register": "spoken",
+      "example": "想跟老板请假，你得先在会上多说几句好话。",
+      "exampleEn": "If you want to ask the boss for leave, you'd better say a few nice things at the meeting first.",
+      "meaningZh": "说讨人喜欢的话、奉承或夸奖",
+      "usageNote": "Common in family and workplace contexts; can be practical advice or slight flattery, neutral tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:jian-jia-li-ren",
+    "expr:nei-bu-xiao-xi",
+    "expr:ke-zhen-xing"
+  ],
+  "mission": {
+    "question": "你觉得见家长该完全做自己，还是提前准备、见机说好话？小雅选了做自己，你站她还是站苏苏？",
+    "questionEn": "Should you just be yourself when meeting the parents, or prepare in advance and put in a good word? Xiaoya chose 'be yourself' — whose side are you on?",
+    "mustUse": [
+      "expr:bang-dao-mang",
+      "expr:shuo-hao-hua"
+    ],
+    "starter": "我觉得见家长的时候……",
+    "partnerRole": "susu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:37:27.633Z",
+  "focus": {
+    "words": [
+      "高原",
+      "内衣",
+      "公鸡",
+      "佛教",
+      "国歌",
+      "母鸡"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9300225733634312,
+    "challengeShare": 0.10609480812641084,
+    "coverageByLevel": {
+      "1": 0.6027088036117382,
+      "2": 0.7291196388261851,
+      "3": 0.8103837471783296,
+      "4": 0.8600451467268623,
+      "5": 0.9029345372460497,
+      "6": 0.9300225733634312,
+      "7": 0.9887133182844243
+    },
+    "aboveLevel": [
+      "失眠",
+      "前期",
+      "而已",
+      "流程",
+      "隆重",
+      "火锅",
+      "事迹",
+      "素",
+      "徒步",
+      "周到",
+      "砸",
+      "余地",
+      "夸",
+      "缠",
+      "清单",
+      "养生",
+      "眯",
+      "要不"
+    ],
+    "gradedAt": "2026-12-13T03:37:27.644Z"
+  }
+}

@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-035",
+  "seriesId": "dating-01",
+  "episode": 35,
+  "level": 6,
+  "title": "周五还吃火锅吗",
+  "teaser": "三人都忙起来了，第一次认真讨论：这顿周五的火锅，还要不要继续吃下去？",
+  "teaserEn": "For the first time, the three friends seriously ask: are our Friday hotpot nights coming to an end?",
+  "previously": "上集阿姨突袭火锅店查岗，王先生被证实是人才库里的骗子，苏苏纠结要不要把老板的事向妈妈实话实说。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "抱歉抱歉，地铁挤死了！快给我下虾滑，我跟你们说个事——我以后周五晚上，可能要陪Coco上她那边的课，来不了了。",
+      "en": "Sorry, sorry, the subway was packed! Get the shrimp paste going—I've got something to tell you: Friday nights I might have to attend Coco's classes, so I can't come anymore.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "等一下，什么课？你们连视频都没通过，你陪谁上课啊？",
+      "en": "Hold on, what class? You two have never even video-called—who are you accompanying?",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "人家现在叫我honey了，你们不懂。总之周五我可能缺席，你们俩怎么都不说话？",
+      "en": "She calls me honey now, you two wouldn't get it. Anyway, I might miss Fridays—why are you both so quiet?",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我在想怎么问你。证据呢？这Coco长什么样、干什么的，你一问三不知。",
+      "en": "I was deciding how to question you. Where's the evidence? What Coco looks like, what she does—you know nothing.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "行了别为难他。不过说来也巧，我升了团队主管，周五基本要加班到九点，回家瘫着都不想动。",
+      "en": "Leave him alone. But funny enough, I got promoted to team lead—Fridays I work till nine, then collapse at home.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我新接了个案子，周五约了客户吃饭。第一次，我们仨凑不齐一个周五。",
+      "en": "I took on a new case; I meet the client Friday. For the first time, the three of us can't find a Friday.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧……就这么散了？我们吃了四年了啊，就因为忙？",
+      "en": "No way... it just ends? We've eaten together for four years—because of being busy?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。谁说散了？",
+      "en": "Stop. Nobody said we're done.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "我是想说，与其大家扛不住还硬撑，要不……改成每月一次？",
+      "en": "I just meant, instead of struggling to keep it up, how about... once a month?",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……多谢提醒。",
+      "en": "...Thanks so much for the reminder.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "完了，我嘴快了是不是？我就知道不该开的口，当我没说！",
+      "en": "Oh no, I spoke too fast, didn't I? I knew I shouldn't have opened my mouth—forget I said it!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-kuai"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样！我又没说不见面，我就是……你们俩怎么一个个跟要闹掰似的？",
+      "en": "How can you two be like this! I never said no more meetups, I just... why do you both sound like we're about to break apart?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-bai"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "没人跟你闹掰。异地恋你都能撑，朋友吃个饭你就慌了？",
+      "en": "Nobody's breaking up with you. Long-distance love you can manage, but a dinner with friends scares you?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-bai"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的，我跟你们说，异地恋那种都熬得过去，我们仨凭什么熬不过去？我不服。",
+      "en": "Really, listen—people survive long distance; there's no reason the three of us can't. I refuse to accept it.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……我跟你们交个底。我离婚那年，就是靠每周五这顿锅撑过来的。真要断了联系，我第一个扛不住。",
+      "en": "...Let me be honest with you. The year of my divorce, it was this Friday hotpot that got me through. If we truly lost touch, I'd be the first to fall apart.",
+      "tone": "confiding",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:kang-bu-zhu",
+        "expr:duan-le-lian-xi"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "小雅……我第一次听你说这么软的话。",
+      "en": "Xiaoya... first time I've heard you say something this soft.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "说到底，不是火锅的事。人是怕散的，怕走着走着，就真的各奔东西了。",
+      "en": "At the end of the day, it's not about hotpot. People fear drifting—walking along until one day we've each gone our separate ways.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ge-ben-dong-xi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那我们就不散！谁也不许提散字，提了罚两盘肥牛。",
+      "en": "Then we won't scatter! Nobody says the word 'done'—if you do, you buy two plates of beef.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "等等，我做了个表格——每月最后一个周五，固定回这家店，出勤率、锅底偏好、缺席次数，全部量化……",
+      "en": "Wait, I made a spreadsheet—the last Friday of each month, back at this place, attendance, broth preferences, absences, all quantified...",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。约朋友吃饭，你折腾半天搞什么仪式感，吃了四年也没见你做成过别的表格。",
+      "en": "Stop. It's just dinner with friends—you go back and forth making some ritual, and in four years you've never turned a spreadsheet into anything real.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-teng-ban-tian"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "行行行，撕了撕了。每月最后一个周五，就这一条，简单点。",
+      "en": "Fine, fine, tearing it up. Last Friday of each month—that's the one rule. Keep it simple.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "这不就得了！来来来，碰一下——谁放鸽子，谁请一个月的锅底！",
+      "en": "There we go! Come on, cheers—whoever ghosts pays for the broth for a whole month!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "成交。这样谁都放宽心，忙的时候不用愧疚，来了就好好吃。",
+      "en": "Deal. That way everyone can relax—no guilt when busy, and when we show up, we eat well.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fang-kuan-xin"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "说得好。我妈那边我也打算实话实说了，反正王先生那条线，不提也罢。",
+      "en": "Well said. I plan to be straight with my mom too—that Mr. Wang chapter, better left unmentioned.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-ti-ye-ba"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "诶，那……Coco哪周能带来吗？给你们介绍，我保证这次真的不一样。",
+      "en": "Hey, so... can I bring Coco one of these weeks? Let me introduce her—I swear this time is really different.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "行——不过老周要是哪天也回来，这张桌子，坐得下吗？",
+      "en": "Fine—but if Old Zhou ever shows up too, would this table even fit us all?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "susu",
+      "text": "……先加锅，先加锅。",
+      "en": "...More broth first. More broth first.",
+      "tone": "invite",
+      "pauseAfterMs": 300
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:kang-bu-zhu",
+      "term": "扛不住",
+      "pinyin": "káng bu zhù",
+      "meaningEn": "can't hold up; can't withstand",
+      "register": "spoken",
+      "example": "连着加班一个星期，我真的扛不住了，明天必须请假。",
+      "exampleEn": "After a week of nonstop overtime, I really can't take it anymore—I have to take tomorrow off.",
+      "meaningZh": "支撑不住，顶不住",
+      "usageNote": "Very common colloquial phrase for being unable to cope with pressure or fatigue; casual and neutral in tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:zui-kuai",
+      "term": "嘴快",
+      "pinyin": "zuǐ kuài",
+      "meaningEn": "to speak before thinking; quick-tongued",
+      "register": "spoken",
+      "example": "都是我嘴快，把惊喜提前说漏了，你别生气。",
+      "exampleEn": "It was my big mouth—I accidentally spoiled the surprise early. Don't be mad.",
+      "meaningZh": "说话太快，没过脑子就说出来了",
+      "usageNote": "Used self-deprecatingly or to gently call someone out; light, not offensive.",
+      "level": 6
+    },
+    {
+      "id": "expr:nao-bai",
+      "term": "闹掰",
+      "pinyin": "nào bāi",
+      "meaningEn": "to fall out; to break up (with friends or a partner)",
+      "register": "spoken",
+      "example": "他俩去年合伙开店闹掰了，现在见面都不说话。",
+      "exampleEn": "They opened a shop together last year and had a falling out—now they don't even talk.",
+      "meaningZh": "关系破裂，闹翻",
+      "usageNote": "Casual way to say a relationship fell apart; slightly stronger than 'having a quarrel'.",
+      "level": 6
+    },
+    {
+      "id": "expr:duan-le-lian-xi",
+      "term": "断了联系",
+      "pinyin": "duàn le liánxì",
+      "meaningEn": "to lose touch with someone",
+      "register": "neutral",
+      "example": "毕业以后忙，我跟好几个老同学都断了联系。",
+      "exampleEn": "After graduation I got busy and lost touch with quite a few old classmates.",
+      "meaningZh": "不再联络，失去联系",
+      "usageNote": "Neutral phrase for losing contact, often with a hint of regret about old friends or family.",
+      "level": 6
+    },
+    {
+      "id": "expr:ge-ben-dong-xi",
+      "term": "各奔东西",
+      "pinyin": "gè bèn dōng xī",
+      "meaningEn": "each goes their own way; drift apart",
+      "register": "neutral",
+      "example": "宿舍六个人毕业后各奔东西，只有过年才能聚齐一次。",
+      "exampleEn": "After graduation the six roommates each went their own way; only at New Year can we all gather.",
+      "meaningZh": "各自走向不同的方向，分开",
+      "usageNote": "A set phrase describing people separating after being together, often for work or life reasons; slightly wistful tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-ti-ye-ba",
+      "term": "不提也罢",
+      "pinyin": "bù tí yě bà",
+      "meaningEn": "better left unmentioned; let's not bring it up",
+      "register": "spoken",
+      "example": "那段工作经历不提也罢，提起来全是心酸。",
+      "exampleEn": "That work experience is better left unmentioned—it's all bitterness if I do.",
+      "meaningZh": "不值得说，还是别提了",
+      "usageNote": "Said with a sigh or a wave of the hand when a topic is unpleasant or pointless; mild, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:fang-kuan-xin",
+      "term": "放宽心",
+      "pinyin": "fàng kuān xīn",
+      "meaningEn": "to relax; stop worrying",
+      "register": "spoken",
+      "example": "手术很小的，你放宽心，我陪你妈在医院等着。",
+      "exampleEn": "The surgery is minor—don't worry; I'll wait at the hospital with your mom.",
+      "meaningZh": "别担心，安心",
+      "usageNote": "Warm, reassuring phrase used to comfort someone; friendly in tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhe-teng-ban-tian"
+  ],
+  "mission": {
+    "question": "你说，朋友之间是应该死守'每周必须见'的约定，还是接受'各奔东西但心还在'？说白了，你站哪边？",
+    "questionEn": "Should friendship mean strictly keeping a weekly ritual, or accepting that everyone drifts apart while the bond stays? Which side are you on?",
+    "mustUse": [
+      "expr:ge-ben-dong-xi",
+      "expr:kang-bu-zhu"
+    ],
+    "starter": "我觉得吧，朋友之间……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:41:11.856Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.938,
+    "challengeShare": 0.09940357852882704,
+    "coverageByLevel": {
+      "1": 0.668,
+      "2": 0.78,
+      "3": 0.836,
+      "4": 0.874,
+      "5": 0.92,
+      "6": 0.938,
+      "7": 0.976
+    },
+    "aboveLevel": [
+      "虾",
+      "缺席",
+      "不知",
+      "瘫",
+      "凑",
+      "与其",
+      "要不",
+      "熬",
+      "不服",
+      "说到底",
+      "火锅",
+      "率",
+      "感",
+      "撕",
+      "鸽子",
+      "实话实说"
+    ],
+    "gradedAt": "2026-12-13T03:41:11.866Z"
+  }
+}

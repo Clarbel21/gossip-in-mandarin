@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-032",
+  "seriesId": "dating-01",
+  "episode": 32,
+  "level": 6,
+  "title": "阿姨早就刷到我了",
+  "teaser": "小雅见家长翻车了：老师妈妈网上早就刷到过她，第一印象直接负分。",
+  "teaserEn": "Xiaoya's meet-the-parents goes sideways: the teacher's mom had already seen her online — and the first impression is bad.",
+  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟门口的老周撞了个正着。散场时小雅被曝出周末要见老师的父母。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "先声明啊，今天这顿我请，但条件是：小雅，周末见家长的事，你欠我们一个全程汇报。",
+      "en": "First, I'm paying today — but the condition is Xiaoya owes us a full report on meeting the parents.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "不提也罢。",
+      "en": "Let's not bring it up.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "哎哎哎，坐下坐下，菜还没上呢。我跟你们说，我已经搬好小板凳了。",
+      "en": "Hey hey, sit down, food's not here yet. I've got my little stool ready.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "行吧。我提前四十分钟抵达，连阿姨爱喝什么茶都打听好了，结果门一开——",
+      "en": "Fine. I arrived forty minutes early, even found out what tea she likes — then the door opened—",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "susu",
+      "text": "然后呢？别卖关子，我这心跳都跟着你的时间线走了。",
+      "en": "And then? Don't tease — my heartbeat's following your timeline.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "阿姨笑眯眯来一句：你就是那个在火锅店吵架的姑娘吧。全屋空气瞬间凝固。",
+      "en": "She smiled and said: you're that girl who argued at the hotpot place. The whole room froze.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧！人家老师不是在教堂办婚礼那事之后对你印象挺好的吗？",
+      "en": "No way! Didn't the teacher think well of you after the church wedding thing?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "第一印象这东西，我以为自己是满分入场，人家早就在网上刷到我了。",
+      "en": "First impressions — I thought I walked in with full marks, but she'd already seen me online.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:di-yi-yin-xiang",
+        "expr:shua-dao"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "刷到？刷到什么了？证据呢？",
+      "en": "Seen you? Seen what? Where's the evidence?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shua-dao"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我在火锅店拍桌子的照片，配的文案还挺文艺。我就问一句：消息怎么走漏风声的？",
+      "en": "A photo of me slamming the table, with a very poetic caption. One question: how did word leak out?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-lou-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那个……我可能，在我们健身群，提过一嘴小雅周末见家长……",
+      "en": "So... I may have mentioned in my gym group chat that Xiaoya was meeting the parents...",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "susu",
+      "text": "阿诚！你还好意思说？人家阿姨娘家是司法系统的吧，这情报网比你健身房的体测数据还全。",
+      "en": "Acheng! And you have the nerve to say that? Her family's in the justice system — her intel network beats your gym's fitness stats.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样！我又没说坏话，这不算打小报告吧？我就是……分享生活。",
+      "en": "How can you two! I said nothing bad — that's not tattling, right? I was just... sharing life.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。下次我家里的事，你这个分享欲能不能捐给需要的人？",
+      "en": "Stop. Next time, donate that urge to share to someone who needs it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "我出个方案：想扭转第一印象，先找共同点聊，敏感话题这段时期都别碰，一个字都别提。",
+      "en": "My plan: to turn the first impression around, start with common ground — no sensitive topics for now, not even a word.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:di-yi-yin-xiang",
+        "expr:niu-zhuan"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "下周我陪你去！我嘴甜，阿姨们最喜欢我这种阳光大男孩。",
+      "en": "I'll go with you next week! I'm sweet-talking — aunties love a sunny guy like me.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "上次你那个叫帮倒忙。你一开口，王先生差点被你劝得当场退婚。",
+      "en": "Last time that was called making things worse. You nearly talked Mr. Wang out of the whole thing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bang-dao-mang"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "那不是给苏苏帮忙吗……好吧，我承认，我每次都是好心办坏事。",
+      "en": "That was helping Susu... okay, I admit it, I keep doing bad things with good intentions.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "反正那位阿姨记仇，说话又不留情面，我这回是……",
+      "en": "Anyway, that auntie holds grudges and pulls no punches, so this time I...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bu-liu-qing-mian",
+        "expr:ji-chou"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "你话说到一半就停了？至于吗，人家儿子都站你这边，阿姨再难搞也是一个人对你们俩。",
+      "en": "You stopped halfway? Is it that serious? Her son's on your side — even a tough auntie is one against two.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "……我就是怕搞砸，行了吧。这话说出去我可就完了，你们都给我咽下去。",
+      "en": "...I'm just scared of messing up, okay? If this gets out I'm done — swallow it, both of you.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "放心，我嘴最严了。哎，毛肚好了毛肚好了，我先捞了啊。",
+      "en": "Relax, my lips are sealed. Hey, the tripe's ready — I'm grabbing it first.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "等一下，我手机……阿姨发微信了：周五你们那家火锅店，我也想去看看。",
+      "en": "Wait — my phone... the auntie messaged: Friday, your hotpot place, I want to go take a look.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "acheng",
+      "text": "小声问一句啊……这算讲和的信号，还是来验收的？",
+      "en": "Quietly asking... is this a peace signal, or an inspection?",
+      "tone": "curious",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:jiang-he"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "综合评分五五开。小雅，你打算怎么接？",
+      "en": "I'd call it fifty-fifty. Xiaoya, how are you going to reply?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "先涮完这盘毛肚再想。你们说，我回什么能把姿态摆得又大方又不输？",
+      "en": "Let me finish this tripe first. What should I reply to look graceful without losing face?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:di-yi-yin-xiang",
+      "term": "第一印象",
+      "pinyin": "dì yī yìnxiàng",
+      "meaningEn": "first impression",
+      "register": "neutral",
+      "example": "面试的时候，第一印象很重要，穿得干净利落点。",
+      "exampleEn": "At interviews, first impressions matter — dress neat and sharp.",
+      "meaningZh": "第一次见面给人留下的印象",
+      "usageNote": "Very common in everyday talk about meeting people, interviews, dates. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:niu-zhuan",
+      "term": "扭转",
+      "pinyin": "niǔzhuǎn",
+      "meaningEn": "to turn around (a situation), to reverse",
+      "register": "neutral",
+      "example": "球队下半场连进两球，扭转了落后局面。",
+      "exampleEn": "The team scored twice in the second half and turned the game around.",
+      "meaningZh": "把不好的局面改成好的",
+      "usageNote": "Used with 局面、印象、局势. Slightly formal but fine in chat when discussing strategy.",
+      "level": 6
+    },
+    {
+      "id": "expr:shua-dao",
+      "term": "刷到",
+      "pinyin": "shuā dào",
+      "meaningEn": "to scroll past / come across something on a feed",
+      "register": "slang",
+      "example": "我昨晚刷到你前同事的视频了，他还真去开面包店了。",
+      "exampleEn": "Last night I scrolled past a video of your former coworker — he really opened a bakery.",
+      "meaningZh": "在手机上刷内容时偶然看到",
+      "usageNote": "Very current internet speech. Perfectly casual, no rudeness.",
+      "level": 6
+    },
+    {
+      "id": "expr:da-xiao-bao-gao",
+      "term": "打小报告",
+      "pinyin": "dǎ xiǎobàogào",
+      "meaningEn": "to tattle, to snitch (like a kid telling the teacher)",
+      "register": "spoken",
+      "example": "他在领导面前打小报告，说我们组加班少。",
+      "exampleEn": "He snitched to the boss that our team doesn't work much overtime.",
+      "meaningZh": "私下向有权的人告发别人，带贬义",
+      "usageNote": "Mildly negative but playful among friends. Often used defensively: 我这不算打小报告.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-liu-qing-mian",
+      "term": "不留情面",
+      "pinyin": "bù liú qíngmiàn",
+      "meaningEn": "to show no mercy, not spare someone's feelings",
+      "register": "neutral",
+      "example": "评委不留情面，当场指出她方案里的三个漏洞。",
+      "exampleEn": "The judges showed no mercy, pointing out three flaws in her proposal on the spot.",
+      "meaningZh": "说话做事不给人留面子",
+      "usageNote": "Describes someone blunt or harsh. Neutral to slightly negative.",
+      "level": 6
+    },
+    {
+      "id": "expr:ji-chou",
+      "term": "记仇",
+      "pinyin": "jì chóu",
+      "meaningEn": "to hold a grudge",
+      "register": "spoken",
+      "example": "他嘴上说不记仇，三年前的账还翻出来算呢。",
+      "exampleEn": "He says he doesn't hold grudges, yet still brings up a bill from three years ago.",
+      "meaningZh": "把别人对自己的不好记在心里",
+      "usageNote": "Casual, often joking. 我不记仇 / 他可记仇了 both common.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiang-he",
+      "term": "讲和",
+      "pinyin": "jiǎng hé",
+      "meaningEn": "to make peace, to reconcile",
+      "register": "neutral",
+      "example": "吵完架谁也不理谁，最后还是他先低头讲和的。",
+      "exampleEn": "After the fight neither spoke to the other — in the end he swallowed his pride and made peace first.",
+      "meaningZh": "停止争执，恢复和气",
+      "usageNote": "Everyday word for ending a fight, between people or countries.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhi-yu-ma",
+    "expr:zou-lou-feng-sheng",
+    "expr:bang-dao-mang"
+  ],
+  "mission": {
+    "question": "阿姨说要来我们火锅店'看看'，你觉得她是想讲和，还是来查岗的？帮小雅出出主意：第一印象这么差，还能扭转吗？",
+    "questionEn": "The mom says she wants to 'check out' the hotpot place — is she making peace or coming to inspect? Can Xiaoya turn that first impression around?",
+    "mustUse": [
+      "expr:niu-zhuan",
+      "expr:di-yi-yin-xiang"
+    ],
+    "starter": "我觉得阿姨其实是想……",
+    "partnerRole": "susu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:38:22.079Z",
+  "focus": {
+    "words": [
+      "教堂",
+      "抵达",
+      "时期"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9219409282700421,
+    "challengeShare": 0.10736842105263159,
+    "coverageByLevel": {
+      "1": 0.6118143459915611,
+      "2": 0.7468354430379747,
+      "3": 0.8227848101265823,
+      "4": 0.8818565400843882,
+      "5": 0.9092827004219409,
+      "6": 0.9219409282700421,
+      "7": 0.9789029535864979
+    },
+    "aboveLevel": [
+      "全程",
+      "哎",
+      "眯",
+      "火锅",
+      "瞬间",
+      "凝固",
+      "入场",
+      "文",
+      "娘",
+      "司法",
+      "情报",
+      "不算",
+      "开口",
+      "好心",
+      "坏事",
+      "砸",
+      "咽",
+      "捞",
+      "验收",
+      "涮",
+      "姿态"
+    ],
+    "gradedAt": "2026-12-13T03:38:22.089Z"
+  }
+}
