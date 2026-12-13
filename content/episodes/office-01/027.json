@@ -7,7 +7,7 @@
   "title": "密码贴了三年",
   "teaser": "泄密账号竟是周姐的？可她压根没开过那台电脑——登录记录指向凌晨两点。",
   "teaserEn": "The leak traces back to Zhou-jie's account — but she never touched that computer, and the login was at 2 a.m.",
-  "previously": "裁员名单流出，周姐名字排第一，可丽丽说大家看到的不是真正的名单。王总亲自插手新项目，小林把知道的都告诉了丽丽，可周姐说自己压根没开过那台电脑——有人可能在栽赃她。",
+  "previously": "小林把知道的都告诉了丽丽。丽丽最后说：往外递消息的人，用的是周姐的电脑。",
   "cast": [
     {
       "id": "xiaolin",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "xiaolin",
-      "text": "等一下等一下，先别泡咖啡了，这事儿比咖啡急。丽丽那边刚透出来，泄密的账号，是周姐的工号。",
-      "en": "Wait, wait — hold off on the coffee, this is more urgent. Li-li just let it slip: the account in the leak is Zhou-jie's employee ID.",
+      "text": "等一下等一下，先别泡咖啡了。丽丽那边又透出来了：泄密用的不光是周姐的电脑，还是周姐的工号。",
+      "en": "Wait, wait, forget the coffee. Lili let slip more: the leak used not just Sister Zhou's computer but her staff login too.",
       "tone": "hook",
       "pauseAfterMs": 600
     },
@@ -117,8 +117,8 @@
     },
     {
       "speaker": "ajie",
-      "text": "查到了。IT那边说是敏感操作，已经亮红灯了，HR和国外那边都有人盯着。",
-      "en": "Found it. IT says it flagged as a sensitive operation — red alert already, HR and the overseas side are both watching.",
+      "text": "查到了。IT那边说这是敏感操作，已经亮红灯了，HR那边也有人盯着。",
+      "en": "Found it. IT says it's flagged as a sensitive operation — red light — and HR's watching too.",
       "tone": "twist",
       "pauseAfterMs": 500,
       "targets": [
@@ -213,13 +213,6 @@
       "targets": [
         "expr:chen-de-zhu-qi"
       ]
-    },
-    {
-      "speaker": "ajie",
-      "text": "所以，如果你是小林，进去第一句话，你说什么？",
-      "en": "So — if you were Xiao-lin, what would your first sentence be when you walk in?",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -336,20 +329,19 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9342105263157895,
-    "challengeShare": 0.0968586387434555,
+    "knownCoverage": 0.9375,
+    "challengeShare": 0.0945945945945946,
     "coverageByLevel": {
-      "1": 0.6342105263157894,
-      "2": 0.7947368421052632,
-      "3": 0.85,
-      "4": 0.8921052631578947,
-      "5": 0.9184210526315789,
-      "6": 0.9342105263157895,
-      "7": 0.9815789473684211
+      "1": 0.6385869565217391,
+      "2": 0.7961956521739131,
+      "3": 0.8532608695652174,
+      "4": 0.8967391304347826,
+      "5": 0.9211956521739131,
+      "6": 0.9375,
+      "7": 0.9836956521739131
     },
     "aboveLevel": [
       "泄密",
-      "账号",
       "缓",
       "显示器",
       "哎",
@@ -358,6 +350,7 @@
       "盯",
       "凌晨",
       "溜",
+      "账号",
       "谱",
       "当面",
       "胳膊",
@@ -365,6 +358,6 @@
       "锤",
       "惊"
     ],
-    "gradedAt": "2026-12-13T02:43:17.392Z"
+    "gradedAt": "2026-12-13T02:54:27.634Z"
   }
 }

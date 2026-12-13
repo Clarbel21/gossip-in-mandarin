@@ -7,7 +7,7 @@
   "title": "八年前那口锅",
   "teaser": "周姐终于开口了：八年前那家公司，她也是这么被算计的。",
   "teaserEn": "Zhou Jie finally opens up: eight years ago, she got framed the exact same way.",
-  "previously": "泄密账号查出来是周姐的工号，可周姐说自己压根没开过那台电脑。王总还要单独见周姐，丽丽暗示大家看到的不是真正的名单。",
+  "previously": "周姐终于说出，她和Kevin八年前在另一家公司共事过，还说了一句：他以前，也这么干过一次。",
   "cast": [
     {
       "id": "xiaolin",
@@ -120,29 +120,29 @@
     },
     {
       "speaker": "ajie",
-      "text": "我看过。国内读的书，海军退役，会射击会开车。写得挺全。",
-      "en": "I've seen it. Studied in China, navy veteran, knows how to shoot and drive. Pretty complete.",
+      "text": "我看过。海归，名校毕业，履历写得挺漂亮。",
+      "en": "I've seen it. Studied abroad, top university, a very pretty résumé.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaolin",
-      "text": "丽丽还跟我说过，他服役时受过伤，一到阴天旧伤就疼。这么能吃苦的人会泄密？",
-      "en": "Lili told me he got injured in service and the old wound still acts up on rainy days. Would someone that tough really leak secrets?",
+      "text": "丽丽还说过，他在国外拿过好几个大奖。这么优秀的人会泄密？",
+      "en": "Lili said he won several big awards abroad. Would someone that accomplished leak secrets?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "ajie",
-      "text": "能吃苦跟人品是两回事。你品，你细品。",
-      "en": "Being tough and being decent are two different things. Think about it. Think about it carefully.",
+      "text": "能力跟人品是两回事。你品，你细品。",
+      "en": "Ability and character are two different things. Think about it.",
       "tone": "teasing",
       "pauseAfterMs": 500
     },
     {
       "speaker": "zhoujie",
-      "text": "网上还有人传他吸毒呢，也传得有鼻子有眼。传闻这种东西，别全信。",
-      "en": "Online there are even rumors he used drugs, told just as vividly. With rumors, don't believe everything.",
+      "text": "网上还有人传他学历是买的呢，也传得有鼻子有眼。传闻这种东西，别全信。",
+      "en": "People online even say he bought his degree, with all the details. Don't believe everything you hear.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -199,13 +199,6 @@
       "pauseAfterMs": 400
     },
     {
-      "speaker": "zhoujie",
-      "text": "苦海无边，回头是岸。你们俩还是先想想明天怎么自保吧。",
-      "en": "The sea of suffering is boundless — turn back and there's shore. You two should think about protecting yourselves tomorrow first.",
-      "tone": "thoughtful",
-      "pauseAfterMs": 300
-    },
-    {
       "speaker": "xiaolin",
       "text": "完了完了，手机响了。Kevin在群里发通知：明天上午十点，新项目启动会，王总亲自到场。",
       "en": "Oh no, my phone's buzzing. Kevin posted in the group: tomorrow ten a.m., new project kickoff, the boss attending in person.",
@@ -220,9 +213,9 @@
       "pauseAfterMs": 300
     },
     {
-      "speaker": "xiaolin",
-      "text": "所以我问你，如果是你，明天开会之前你会怎么做？",
-      "en": "So let me ask you — if it were you, what would you do before tomorrow's meeting?",
+      "speaker": "ajie",
+      "text": "所以明天开会之前，咱们得先想好怎么办。",
+      "en": "So before the meeting tomorrow, we'd better work out what to do.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -298,36 +291,29 @@
   },
   "createdAt": "2026-12-13T02:44:52.437Z",
   "focus": {
-    "words": [
-      "射击",
-      "海军",
-      "吸毒",
-      "无边"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9214285714285714,
-    "challengeShare": 0.11611374407582939,
+    "knownCoverage": 0.9183673469387755,
+    "challengeShare": 0.1116751269035533,
     "coverageByLevel": {
-      "1": 0.6047619047619047,
-      "2": 0.7452380952380953,
-      "3": 0.8047619047619048,
-      "4": 0.8476190476190476,
-      "5": 0.8952380952380953,
-      "6": 0.9214285714285714,
-      "7": 0.9785714285714285
+      "1": 0.6045918367346939,
+      "2": 0.7576530612244898,
+      "3": 0.8086734693877551,
+      "4": 0.8571428571428571,
+      "5": 0.9005102040816326,
+      "6": 0.9183673469387755,
+      "7": 0.9719387755102041
     },
     "aboveLevel": [
       "泄",
       "栽",
       "槽",
       "委屈",
-      "退役",
-      "受过",
-      "吃苦",
       "泄密",
       "人品",
+      "学历",
       "传闻",
       "唉",
       "滋味",
@@ -342,6 +328,6 @@
       "呵",
       "表态"
     ],
-    "gradedAt": "2026-12-13T02:44:52.444Z"
+    "gradedAt": "2026-12-13T02:54:44.650Z"
   }
 }

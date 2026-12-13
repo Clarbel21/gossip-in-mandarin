@@ -7,7 +7,7 @@
   "title": "周姐认识Kevin",
   "teaser": "Kevin为什么半夜用周姐的电脑？周姐一句话，把三个人的下巴都说掉了。",
   "teaserEn": "Why was Kevin on Zhoujie's computer at midnight? One line from Zhoujie drops everyone's jaw.",
-  "previously": "泄密账号查出来是周姐的工号，可周姐说自己压根没开过那台电脑。王总还要单独见周姐，丽丽暗示大家看到的不是真正的名单。",
+  "previously": "IT查到，用周姐工号登录的时间是凌晨两点十七分——那天晚上加班到那个点的，只有Kevin。",
   "cast": [
     {
       "id": "xiaolin",
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "已经见过了。他让我这几天先别声张，我仍旧照常上班，该干嘛干嘛。",
-      "en": "Already met him. He told me to keep quiet for now, so I'm still working as usual.",
+      "text": "已经见过了。他让我这几天先别声张，还是照常上班，该干嘛干嘛。",
+      "en": "I've already seen him. He told me to keep quiet for now and come to work as usual, do my job.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -117,8 +117,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "有个数。我跟Kevin，五年前在另一家公司共事过。",
-      "en": "I do. Kevin and I worked at the same company five years ago.",
+      "text": "有个数。我跟Kevin，八年前在另一家公司共事过。",
+      "en": "I have an idea. Kevin and I worked together at another company eight years ago.",
       "tone": "twist",
       "pauseAfterMs": 800,
       "targets": [
@@ -141,8 +141,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "五年前？！那他面试的时候怎么不提？当年不是还聊过认不认识谁吗？",
-      "en": "Five years ago?! Why didn't he mention it in his interview? Didn't they even chat back then about who they knew?",
+      "text": "八年前？！那他面试的时候怎么不提？当年不是还聊过认不认识谁吗？",
+      "en": "Eight years ago?! Why didn't he mention it at the interview? Didn't they ask whether he knew anyone here?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -206,16 +206,6 @@
       "en": "Listen to me. This thing isn't that simple — he's done this once before.",
       "tone": "twist",
       "pauseAfterMs": 800
-    },
-    {
-      "speaker": "xiaolin",
-      "text": "那你们觉得，周姐到底该不该把Kevin的前科直接捅给王总？换你，你忍得住吗？",
-      "en": "So what do you think — should Zhoujie tell the boss about Kevin's track record right away? Could you hold back in her place?",
-      "tone": "invite",
-      "pauseAfterMs": 0,
-      "targets": [
-        "expr:qian-ke"
-      ]
     }
   ],
   "targets": [
@@ -313,22 +303,20 @@
   },
   "createdAt": "2026-12-13T02:43:57.525Z",
   "focus": {
-    "words": [
-      "仍旧"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9271137026239067,
-    "challengeShare": 0.09037900874635568,
+    "knownCoverage": 0.9256965944272446,
+    "challengeShare": 0.09287925696594428,
     "coverageByLevel": {
-      "1": 0.6326530612244898,
-      "2": 0.7755102040816326,
-      "3": 0.8279883381924198,
-      "4": 0.8629737609329446,
-      "5": 0.9096209912536443,
-      "6": 0.9271137026239067,
-      "7": 0.9795918367346939
+      "1": 0.6408668730650154,
+      "2": 0.7770897832817337,
+      "3": 0.826625386996904,
+      "4": 0.8637770897832817,
+      "5": 0.9071207430340558,
+      "6": 0.9256965944272446,
+      "7": 0.978328173374613
     },
     "aboveLevel": [
       "账号",
@@ -342,9 +330,8 @@
       "捂",
       "懒得",
       "泄密",
-      "风波",
-      "捅"
+      "风波"
     ],
-    "gradedAt": "2026-12-13T02:43:57.530Z"
+    "gradedAt": "2026-12-13T02:54:44.636Z"
   }
 }

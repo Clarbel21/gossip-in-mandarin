@@ -7,7 +7,7 @@
   "title": "阿杰的offer",
   "teaser": "王总突然让阿杰查系统漏洞，可阿杰手里还攥着别家的offer，接还是不接？",
   "teaserEn": "The boss asks Ajie to investigate a system vulnerability—but Ajie is still holding another company's offer.",
-  "previously": "泄密账号查到周姐工号，她却说没碰过那台电脑。散会时王总突然把阿杰单独叫住了。",
+  "previously": "启动会上王总宣布新项目由Kevin负责，却点名周姐当副手。散会时，王总把阿杰单独留下了。",
   "cast": [
     {
       "id": "xiaolin",
@@ -141,8 +141,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "对啊阿杰！我看后台日志那天，异常流量还不到平时的一半，储存的数据明显被人动过手脚。",
-      "en": "Exactly, Ajie! When I checked the backend logs, the abnormal traffic was less than half the usual—the stored data was clearly tampered with.",
+      "text": "对啊阿杰！上回凌晨那条登录记录，说不定就是从漏洞里钻进来的。",
+      "en": "Right, Ajie! That 2 a.m. login might have come in through a loophole.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -230,8 +230,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "诶诶我是真没想到，换我手里攥着别家的offer，王总又亲自开口留我，我可下不了这个决心。你说是不是？",
-      "en": "Hey, I really didn't expect that. If it were me—holding another offer while the boss personally asks me to stay—I could never make that call. Am I right?",
+      "text": "诶诶，我是真没想到。换我手里攥着别家的offer，我可下不了这个决心。",
+      "en": "Wow, I really didn't see that coming. With another offer in my hand, I couldn't have made that call.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -344,22 +344,20 @@
   },
   "createdAt": "2026-12-13T02:46:40.795Z",
   "focus": {
-    "words": [
-      "储存"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9267734553775744,
-    "challengeShare": 0.1050228310502283,
+    "knownCoverage": 0.9333333333333333,
+    "challengeShare": 0.09738717339667459,
     "coverageByLevel": {
-      "1": 0.6178489702517163,
-      "2": 0.7482837528604119,
-      "3": 0.8146453089244852,
-      "4": 0.8718535469107551,
-      "5": 0.9084668192219679,
-      "6": 0.9267734553775744,
-      "7": 0.9679633867276888
+      "1": 0.6166666666666667,
+      "2": 0.7476190476190476,
+      "3": 0.8142857142857143,
+      "4": 0.8761904761904762,
+      "5": 0.9166666666666666,
+      "6": 0.9333333333333333,
+      "7": 0.969047619047619
     },
     "aboveLevel": [
       "喘",
@@ -371,13 +369,11 @@
       "说白了",
       "烫",
       "号称",
-      "后台",
-      "流量",
-      "手脚",
+      "凌晨",
       "开口",
       "当着",
       "摊"
     ],
-    "gradedAt": "2026-12-13T02:46:40.802Z"
+    "gradedAt": "2026-12-13T02:54:58.775Z"
   }
 }

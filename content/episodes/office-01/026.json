@@ -7,7 +7,7 @@
   "title": "小林说实话了",
   "teaser": "小林照实说了一切，结果丽丽最后那句话，让周姐的脸一下就变了。",
   "teaserEn": "Xiaolin decides to tell HR the truth — but Lili's last line makes Zhou Jie's face change instantly.",
-  "previously": "裁员名单流出，周姐名字排第一，可丽丽说大家看到的不是真正的名单。王总居然亲自插手新项目，丽丽约小林今天再谈一次。",
+  "previously": "丽丽单独找小林谈完，小林脸都白了：公司怀疑有人往外递消息，那份计划书上，王总的名字是手写加上去的。",
   "cast": [
     {
       "id": "xiaolin",
@@ -113,8 +113,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "新项目我知道。要收购一家做招生的教育公司，往下面的城镇扩张。",
-      "en": "I know about the new project. They're acquiring an education company that does student recruitment, expanding into smaller towns.",
+      "text": "新项目我知道。要收购一家做培训的公司，往外地扩张。",
+      "en": "I know about the new project. They're buying a training company to expand into other cities.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -248,8 +248,8 @@
     },
     {
       "speaker": "xiaolin",
-      "text": "那要是有人想栽赃周姐……这事咱们报不报？你们说，报给谁？",
-      "en": "Then if someone's trying to frame Zhou Jie... do we report this? Tell me — report to whom?",
+      "text": "那要是有人想栽赃周姐……这事咱们报不报？报给谁？",
+      "en": "So if someone's trying to frame Sister Zhou... do we report it? To whom?",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -374,23 +374,20 @@
   },
   "createdAt": "2026-12-13T02:42:25.881Z",
   "focus": {
-    "words": [
-      "招生",
-      "城镇"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9644670050761421,
-    "challengeShare": 0.08629441624365482,
+    "knownCoverage": 0.9640102827763496,
+    "challengeShare": 0.08483290488431877,
     "coverageByLevel": {
-      "1": 0.6192893401015228,
-      "2": 0.7791878172588832,
-      "3": 0.8578680203045685,
-      "4": 0.8908629441624365,
-      "5": 0.9365482233502538,
-      "6": 0.9644670050761421,
-      "7": 0.9873096446700508
+      "1": 0.6195372750642674,
+      "2": 0.781491002570694,
+      "3": 0.8586118251928021,
+      "4": 0.8946015424164524,
+      "5": 0.9383033419023136,
+      "6": 0.9640102827763496,
+      "7": 0.987146529562982
     },
     "aboveLevel": [
       "瞒",
@@ -403,6 +400,6 @@
       "审",
       "栽"
     ],
-    "gradedAt": "2026-12-13T02:42:25.887Z"
+    "gradedAt": "2026-12-13T02:54:27.609Z"
   }
 }
