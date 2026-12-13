@@ -5,9 +5,9 @@
   "episode": 37,
   "level": 6,
   "title": "涨还是搬",
-  "teaser": "涨三百还是搬家？大雨决定去找新房东当面讨价还价。",
-  "teaserEn": "Rent hike or move out? Dayu goes to bargain with the new landlord face to face.",
-  "previously": "上集阿豪他爸说不买房了，可中介又带真正的买家来看房，刘阿姨还上门送果篮。",
+  "teaser": "每人涨五百还是搬家？大雨决定去找新房东当面讨价还价。",
+  "teaserEn": "Pay 500 more each, or move? Dayu decides to bargain with the new landlord face to face.",
+  "previously": "新房东是刘阿姨刚毕业的外甥女小雨，一来就立了三条规矩。临走她还补了一句：下个月起，房租每人涨五百。",
   "cast": [
     {
       "id": "dayu",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "我跟你们讲，刘阿姨前脚刚走，群里就蹦出条温馨提示，涨三百。",
-      "en": "Listen, Liu Ayi just left, and a 'gentle reminder' pops up in the group: rent's going up three hundred.",
+      "text": "我跟你们讲，刘阿姨前脚刚走，群里就蹦出条温馨提示，每人涨五百。",
+      "en": "Listen, Auntie Liu had barely left when a \"friendly reminder\" popped up in the group: 500 more each.",
       "tone": "hook",
       "pauseAfterMs": 300
     },
@@ -59,15 +59,15 @@
     },
     {
       "speaker": "aqing",
-      "text": "现在这行情就这样，房源又少，供给还紧，忍一忍也不是不行嘛，你们懂的。",
-      "en": "That's just the market these days, listings are scarce and supply is tight. Sucking it up is an option, you know.",
+      "text": "现在这行情就这样，房源又少，忍一忍也不是不行嘛，你们懂的。",
+      "en": "That's the market now, there aren't many places. We could just put up with it, you know.",
       "tone": "confiding",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dayu",
-      "text": "忍？这事儿不能惯着。涨三百，一年三千六，拿去吃火锅不好吗？",
-      "en": "Suck it up? We can't let this slide. Three hundred a month is 3,600 a year — that's hotpot money!",
+      "text": "忍？这事儿不能惯着。每人涨五百，一年就是六千，拿去吃火锅不好吗？",
+      "en": "Put up with it? We can't let this slide. 500 more each is 6,000 a year — wouldn't that be better spent on hotpot?",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -97,8 +97,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "哎，语气温柔一点嘛，人家刘阿姨也是好意，别一上去就跟人翻脸。",
-      "en": "Hey, keep it gentle. Liu Ayi meant well — don't turn on her the second you walk in.",
+      "text": "哎，语气温柔一点嘛，人家小雨刚毕业，别一上去就跟人翻脸。",
+      "en": "Hey, be gentle. Xiaoyu just graduated. Don't fall out with her the moment you start.",
       "tone": "teasing",
       "pauseAfterMs": 300,
       "targets": [
@@ -310,22 +310,20 @@
   },
   "createdAt": "2026-12-13T04:01:32.290Z",
   "focus": {
-    "words": [
-      "供给"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9037267080745341,
-    "challengeShare": 0.13312693498452013,
+    "knownCoverage": 0.9074074074074074,
+    "challengeShare": 0.12615384615384614,
     "coverageByLevel": {
-      "1": 0.5807453416149069,
-      "2": 0.7298136645962733,
-      "3": 0.8074534161490683,
-      "4": 0.8322981366459627,
-      "5": 0.8788819875776398,
-      "6": 0.9037267080745341,
-      "7": 0.953416149068323
+      "1": 0.5771604938271605,
+      "2": 0.7283950617283951,
+      "3": 0.8117283950617284,
+      "4": 0.8395061728395061,
+      "5": 0.8858024691358025,
+      "6": 0.9074074074074074,
+      "7": 0.9537037037037037
     },
     "aboveLevel": [
       "蹦",
@@ -338,13 +336,12 @@
       "哎",
       "语气",
       "温柔",
-      "好意",
       "稀",
       "人情",
       "上头",
       "要不",
       "划算"
     ],
-    "gradedAt": "2026-12-13T04:01:32.299Z"
+    "gradedAt": "2026-12-13T04:06:51.741Z"
   }
 }

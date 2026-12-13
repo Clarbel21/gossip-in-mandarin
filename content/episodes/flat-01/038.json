@@ -5,9 +5,9 @@
   "episode": 38,
   "level": 6,
   "title": "房东住进来了",
-  "teaser": "不涨房租的代价是——刘阿姨自己搬进来当第四个室友！",
-  "teaserEn": "The price of no rent hike: Auntie Liu herself moves in as the fourth roommate!",
-  "previously": "上集大雨硬着头皮去跟刘阿姨谈房租，居然谈成了不涨，但她留了个条件没说完。",
+  "teaser": "不涨房租的代价是——新房东小雨自己搬进来，当第四个室友！",
+  "teaserEn": "The price of no rent increase: the new landlord, Xiaoyu, moves in as the fourth flatmate!",
+  "previously": "大雨去跟新房东小雨谈房租，居然谈成了不涨，但小雨有个条件。",
   "cast": [
     {
       "id": "dayu",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "dayu",
-      "text": "都坐好了啊，昨晚那个条件我现在补上——刘阿姨说，她要搬进那间空房，当第四个室友。",
-      "en": "Everyone seated? Let me finish last night's condition—Auntie Liu wants to move into the empty room as our fourth roommate.",
+      "text": "都坐好了啊，昨晚那个条件我现在补上——小雨说，她要搬进那间空房，当第四个室友。",
+      "en": "Everyone sit down. Here's last night's condition: Xiaoyu says she's moving into the empty room as our fourth flatmate.",
       "tone": "hook",
       "pauseAfterMs": 600
     },
@@ -103,8 +103,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "我看你都憋屈坏了。为了省三百块，把自己活成受气包，这买卖划不来，搬！",
-      "en": "You must be dying inside. Saving three hundred yuan to live like a doormat isn't worth it. Let's move!",
+      "text": "我看你都憋屈坏了。为了省五百块，把自己活成受气包，这买卖划不来，搬！",
+      "en": "You look miserable. Turning yourself into a punching bag to save 500 — not worth it. Let's move!",
       "tone": "excited",
       "pauseAfterMs": 400,
       "targets": [
@@ -152,8 +152,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "对了，咱们嫌房租贵这事，是谁嘴快告诉刘阿姨的？听明白了没？我在问话。",
-      "en": "By the way, who blabbed to Auntie Liu that we thought rent was too high? I'm asking.",
+      "text": "对了，咱们嫌房租贵这事，是谁嘴快告诉小雨的？听明白了没？我在问话。",
+      "en": "By the way, who blabbed to Xiaoyu that we think the rent is too high? Got it? I'm asking.",
       "tone": "hook",
       "pauseAfterMs": 600
     },
@@ -197,8 +197,8 @@
     },
     {
       "speaker": "aqing",
-      "text": "而且你们发现没，她以前是大学招生办的，面试了多少学生，最会拿捏人。跟咱们客气，都是演的嘛。",
-      "en": "Also—did you notice she used to work in university admissions? Interviewed countless students, a master at reading people. Her politeness is all an act.",
+      "text": "而且你们发现没，她大学是辩论队的，最会拿捏人。跟咱们客气，都是演的嘛。",
+      "en": "And did you notice? She was on the debate team in college — she knows exactly how to handle people. Being polite to us is all an act.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -232,8 +232,8 @@
     },
     {
       "speaker": "xiaozhou",
-      "text": "冰箱……冰箱上贴满了打印的名字标签，每格一个名字，连鸡蛋都标了刘。",
-      "en": "The fridge... it's covered in printed name labels, one for each shelf—even the eggs say Liu.",
+      "text": "冰箱……冰箱上贴满了打印的名字标签，每格一个名字，连鸡蛋上都标了她的名字。",
+      "en": "The fridge… it's covered in printed name labels, one name per shelf. Even the eggs have her name on them.",
       "tone": "surprised",
       "pauseAfterMs": 700
     },
@@ -246,8 +246,8 @@
     },
     {
       "speaker": "dayu",
-      "text": "好了，问题抛给你们：省三百块，换来房东同吃同住管你内衣，这买卖你做不做？",
-      "en": "Okay, over to you: save three hundred yuan, and in exchange the landlord lives with you policing your laundry. Deal or no deal?",
+      "text": "得，省五百块，换来一个管内衣的室友。这日子，有得过了。",
+      "en": "Well, we saved 500 and got a flatmate who polices our underwear. This is going to be some life.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -348,22 +348,21 @@
   "createdAt": "2026-12-13T04:02:33.522Z",
   "focus": {
     "words": [
-      "招生",
       "内衣"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.936247723132969,
-    "challengeShare": 0.12839059674502712,
+    "knownCoverage": 0.9376146788990826,
+    "challengeShare": 0.12386156648451731,
     "coverageByLevel": {
-      "1": 0.6174863387978142,
-      "2": 0.726775956284153,
-      "3": 0.8069216757741348,
-      "4": 0.8597449908925319,
-      "5": 0.8961748633879781,
-      "6": 0.936247723132969,
-      "7": 0.9690346083788707
+      "1": 0.6220183486238532,
+      "2": 0.7339449541284404,
+      "3": 0.8146788990825689,
+      "4": 0.8678899082568807,
+      "5": 0.9009174311926605,
+      "6": 0.9376146788990826,
+      "7": 0.9688073394495413
     },
     "aboveLevel": [
       "验",
@@ -380,9 +379,8 @@
       "格",
       "标",
       "放过",
-      "麻",
-      "抛"
+      "麻"
     ],
-    "gradedAt": "2026-12-13T04:02:33.534Z"
+    "gradedAt": "2026-12-13T04:07:26.632Z"
   }
 }
