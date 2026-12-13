@@ -7,7 +7,7 @@
   "title": "原来是表姐",
   "teaser": "杰姐的身份曝光了，全网风向一夜大变，可磊哥手里那份匿名材料才是真正的炸弹。",
   "teaserEn": "Jie Jie's true identity is exposed and public opinion flips overnight—but Lei Ge's anonymous file is the real bomb.",
-  "previously": "昨晚三人查出“瓜田李下”挂在晚星文化名下，法人竟是林晚晚，线人撂话要找的人就在杰姐公司上班。结果杰姐先辞职了，小鱼直说这一步太巧。",
+  "previously": "杰姐辞职后，江屿工作室乱成一锅粥。江屿发了条微博，没有文字，只有一张他和杰姐十年前的合影。",
   "cast": [
     {
       "id": "tiantian",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "leige",
-      "text": "我先说啊，自从传出杰姐要来的消息，网上扒她背景的帖子一夜之间盖了几千楼。",
-      "en": "First off—ever since word got out that Jie Jie was coming, posts digging into her background got thousands of replies overnight.",
+      "text": "我先说啊，江屿那张合影一发，网上扒杰姐背景的帖子一夜之间盖了几千楼。",
+      "en": "Let me start: as soon as Jiang Yu posted that photo, threads digging into Sister Jie's background got thousands of replies overnight.",
       "tone": "setup",
       "pauseAfterMs": 200
     },
@@ -106,8 +106,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "有些话不能明说啊！当着司长那样的人物，哪个经纪人敢把家务事写进声明？",
-      "en": "Some things can't be said openly! With bigwigs around, what manager would write family matters into a statement?",
+      "text": "有些话不能明说啊！哪个经纪人敢把家务事写进声明？",
+      "en": "Some things can't be said outright! What manager would put family matters in a statement?",
       "tone": "annoyed",
       "pauseAfterMs": 200
     },
@@ -133,8 +133,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "那你说，江屿辞职后脚就发的那组旧照，怎么解释？驾驶座上那张，一看就是杰姐拍的。",
-      "en": "Then explain the old photos Jiang Yu posted right after she quit. The one in the driver's seat—that was clearly taken by Jie Jie.",
+      "text": "那你说，杰姐前脚辞职，他后脚就发旧照，怎么解释？",
+      "en": "Then explain this: Sister Jie resigns and right after, he posts an old photo?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
@@ -158,27 +158,6 @@
         "expr:feng-xiang-bian-le",
         "expr:sui-da-liu"
       ]
-    },
-    {
-      "speaker": "tiantian",
-      "text": "我刷到有人在剧组附近拍到他们，说是低温天气还拍了夜戏，在山谷里……",
-      "en": "I saw someone spotted them near the set—filming night scenes despite the freezing weather, out in some mountain valley...",
-      "tone": "curious",
-      "pauseAfterMs": 300
-    },
-    {
-      "speaker": "xiaoyu",
-      "text": "就这？拍个夜戏也值得上热搜？",
-      "en": "That's it? Filming a night scene is worth a trending topic now?",
-      "tone": "deadpan",
-      "pauseAfterMs": 200
-    },
-    {
-      "speaker": "leige",
-      "text": "别说，他们前阵子拍升旗奏国歌那场戏，导演据说当场发怒重拍了五遍。",
-      "en": "Well, when they filmed that flag-raising anthem scene recently, the director reportedly got furious and made them redo it five times.",
-      "tone": "curious",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "leige",
@@ -334,29 +313,24 @@
   "createdAt": "2026-12-13T01:33:33.586Z",
   "focus": {
     "words": [
-      "驾驶",
-      "国歌",
-      "司长",
-      "楼房",
-      "山谷",
-      "低温",
-      "发怒"
+      "楼房"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9223946784922394,
-    "challengeShare": 0.12195121951219512,
+    "knownCoverage": 0.9155672823218998,
+    "challengeShare": 0.11873350923482849,
     "coverageByLevel": {
-      "1": 0.5587583148558758,
-      "2": 0.6962305986696231,
-      "3": 0.8048780487804879,
-      "4": 0.844789356984479,
-      "5": 0.8824833702882483,
-      "6": 0.9223946784922394,
-      "7": 0.9711751662971175
+      "1": 0.5778364116094987,
+      "2": 0.7255936675461742,
+      "3": 0.820580474934037,
+      "4": 0.8601583113456465,
+      "5": 0.8865435356200527,
+      "6": 0.9155672823218998,
+      "7": 0.9683377308707124
     },
     "aboveLevel": [
+      "合影",
       "扒",
       "帖子",
       "经",
@@ -365,18 +339,15 @@
       "眼神",
       "可不是",
       "雇佣",
-      "当着",
       "辞",
       "哎",
       "真假",
       "垫",
-      "剧组",
-      "别说",
       "说真的",
       "匿名",
       "瞎",
       "偏偏"
     ],
-    "gradedAt": "2026-12-13T01:33:33.594Z"
+    "gradedAt": "2026-12-13T02:28:23.502Z"
   }
 }

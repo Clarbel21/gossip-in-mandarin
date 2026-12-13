@@ -7,7 +7,7 @@
   "title": "笔记本第一页",
   "teaser": "老赵笔记本第一页写的居然是钱总的本名——原来二十年前他们是一个师父带出来的师兄弟。",
   "teaserEn": "The first page of Lao Zhao's notebook turns out to be Boss Qian's real name — turns out twenty years ago they were apprentices under the same master.",
-  "previously": "杀青夜大家正高兴，大飞却翻出一本老赵从不让人碰的旧笔记本，第一页写着一个让人愣住的名字。",
+  "previously": "老赵说这是他最后一个剧组，临走前把一本旧笔记本交给小七。小七翻开第一页，愣住了：第一行写着一个名字。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "写的是……2004年，借周建平八千，他说年底还，不曾还。",
-      "en": "It says... 2004: lent Zhou Jianping eight thousand. He said he'd repay by year's end — never did.",
+      "text": "写的是……2004年，借周建平八千，他说年底还，一直没还。",
+      "en": "It says... 2004, lent Zhou Jianping eight thousand, he said he'd repay by year end, never did.",
       "tone": "curious",
       "pauseAfterMs": 600
     },
@@ -113,23 +113,23 @@
       "pauseAfterMs": 500
     },
     {
-      "speaker": "laozhao",
-      "text": "你们俩围着谁的本子呢？",
-      "en": "Whose notebook are you two huddled around?",
+      "speaker": "dafei",
+      "text": "嘘——老赵打电话来了，我开免提。",
+      "en": "Shh — Lao Zhao's calling, I'll put him on speaker.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoqi",
-      "text": "赵老师！这个……它自己掉出来的！",
-      "en": "Lao Zhao! This... it fell out on its own!",
+      "text": "赵老师！您那本子……我们没乱翻！",
+      "en": "Mr Zhao! Your notebook... we weren't snooping!",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
       "speaker": "laozhao",
-      "text": "剧组嘛，什么事都有。本子给我。",
-      "en": "It's a film set — anything can happen. Give me the notebook.",
+      "text": "（电话里）剧组嘛，什么事都有。本子先替我收着。",
+      "en": "(on the phone) On a set, anything happens. Keep the notebook for me for now.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -194,8 +194,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "怪不得人家说人情是把双刃剑，写在本子上，反倒像隔了层膜，一隔就是二十年。",
-      "en": "No wonder they say favors are a double-edged sword — written down in a notebook, it's like a film between people, twenty years thick.",
+      "text": "怪不得他俩见面总是客客气气的，二十年了，谁也不提。",
+      "en": "No wonder they're always so polite with each other. Twenty years and neither mentions it.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -222,17 +222,10 @@
     },
     {
       "speaker": "laozhao",
-      "text": "小姑娘，你脸上敷的什么膜就少操心什么事儿。",
-      "en": "Young lady — worry only about whatever mask you've got on your face.",
+      "text": "小姑娘，少操心。我挂了啊。",
+      "en": "Young lady, don't worry about it. I'm hanging up.",
       "tone": "teasing",
       "pauseAfterMs": 500
-    },
-    {
-      "speaker": "dafei",
-      "text": "他要真急了，能把大飞都扁一顿，你信不信？",
-      "en": "If he really got mad, he could beat up even Dafei — believe it or not?",
-      "tone": "teasing",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoqi",
@@ -247,13 +240,6 @@
       "en": "Oh my god — does this mean Lao Zhao owes Boss Qian, or... Lao Zhao owes someone else?",
       "tone": "hook",
       "pauseAfterMs": 600
-    },
-    {
-      "speaker": "xiaoqi",
-      "text": "所以别光听我们猜，你觉得这个还没还的人情，是欠钱总的吗？",
-      "en": "So don't just listen to us guess — do you think this unrepaid favor is owed to Boss Qian?",
-      "tone": "invite",
-      "pauseAfterMs": 0
     }
   ],
   "targets": [
@@ -353,41 +339,37 @@
   "createdAt": "2026-12-13T02:11:02.284Z",
   "focus": {
     "words": [
-      "不曾",
-      "剑",
-      "膜",
       "扁"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9378757515030061,
-    "challengeShare": 0.1062124248496994,
+    "knownCoverage": 0.9385964912280702,
+    "challengeShare": 0.10087719298245613,
     "coverageByLevel": {
-      "1": 0.6452905811623246,
-      "2": 0.7575150300601202,
-      "3": 0.8296593186372746,
-      "4": 0.87374749498998,
-      "5": 0.9018036072144289,
-      "6": 0.9378757515030061,
-      "7": 0.9759519038076152
+      "1": 0.6513157894736842,
+      "2": 0.7653508771929824,
+      "3": 0.8355263157894737,
+      "4": 0.881578947368421,
+      "5": 0.9078947368421053,
+      "6": 0.9385964912280702,
+      "7": 0.9736842105263158
     },
     "aboveLevel": [
       "制",
       "遮",
       "骗人",
       "私事",
+      "免",
       "剧组",
       "哎",
       "情",
       "嘿",
       "从来不",
       "怪不得",
-      "人情",
-      "反倒",
-      "敷",
-      "操心"
+      "操心",
+      "人情"
     ],
-    "gradedAt": "2026-12-13T02:11:02.295Z"
+    "gradedAt": "2026-12-13T02:29:03.678Z"
   }
 }

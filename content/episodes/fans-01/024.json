@@ -7,7 +7,7 @@
   "title": "今晚反将一军",
   "teaser": "寄假料的人浮出水面，三人决定反将一军，让瓜田李下自己跳进坑里。",
   "teaserEn": "The person who leaked the fake materials is exposed, and the trio decides to fight back—letting GuaTianLiXia walk right into their trap.",
-  "previously": "昨晚三人查出“瓜田李下”挂在晚星文化名下，法人竟是林晚晚，线人撂话要找的人就在杰姐公司上班。结果杰姐先辞职了，小鱼直说这一步太巧。",
+  "previously": "林晚晚团队回复磊哥：那份收视材料是伪造的，但寄材料的人，他们知道是谁。",
   "cast": [
     {
       "id": "tiantian",
@@ -147,15 +147,15 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "我们喂他一部根本不存在的古装剧：深宫里，王后藏在宫殿最深处，外面的小村庄和小城镇都传遍了她的传说。",
-      "en": "We feed him a costume drama that doesn't exist: a queen hidden deep inside the palace, her legend spreading through little villages and towns outside.",
+      "text": "我们喂他一个根本不存在的细节：就说林晚晚工作室付款，走的是一个叫\"星河传媒\"的账户。",
+      "en": "We feed him a detail that doesn't exist: say Lin Wanwan's studio paid through an account called \"Xinghe Media.\"",
       "tone": "setup",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoyu",
-      "text": "再说取景地就选在河两侧，城镇正对着老街，还塞一份给少儿基金会的假捐赠流水。就说这是我从小道消息听来的。",
-      "en": "Say the filming locations sit on both sides of a river, the town directly faces an old street, and toss in fake donation records to a children's charity. Say it's something you heard through the grapevine.",
+      "text": "这公司是我瞎编的，网上一个字都查不到。他要是拿去发，一查就露馅。",
+      "en": "I made that company up, there's nothing about it online. If he publishes it, it falls apart the moment anyone checks.",
       "tone": "confiding",
       "pauseAfterMs": 600,
       "targets": [
@@ -164,21 +164,14 @@
     },
     {
       "speaker": "leige",
-      "text": "懂了！他只要把这些假细节当小道消息写进爆料，就是自投罗网——一查全是编的，一查一个准。",
-      "en": "Got it! The moment he writes those fake details into his exposé as 'insider info,' he walks right into the trap—one check and every single thing is proven made-up.",
+      "text": "懂了！他只要把这个假公司当小道消息写进爆料，就是自投罗网——一查全是编的。",
+      "en": "Got it! The moment he writes that fake company into his scoop as gossip, he walks right into the trap — one check and it's all made up.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
         "expr:zi-tou-luo-wang",
         "expr:xiao-dao-xiao-xi"
       ]
-    },
-    {
-      "speaker": "tiantian",
-      "text": "我再加一句台词：让林晚晚在剧里替王后喊冤——这样她看起来就更冤了，好保住自己。",
-      "en": "I'll add one line of dialogue: have Lin Wanwan in the drama speak up for the wronged queen—that way she looks more innocent herself and can protect her own position.",
-      "tone": "excited",
-      "pauseAfterMs": 300
     },
     {
       "speaker": "tiantian",
@@ -237,27 +230,17 @@
     },
     {
       "speaker": "leige",
-      "text": "他说……“这鱼饵，是不是你们仨一块儿做的？”还叫了我真名。仨人当场都没吭声。",
-      "en": "He said... 'Did the three of you make this bait together?' And he called me by my real name. None of us said a word.",
+      "text": "他说……\"这鱼饵，是不是你们仨一块儿做的？\"还叫出了甜甜的真名。仨人当场都没吭声。",
+      "en": "He said... \"Did the three of you make this bait together?\" And he used Tiantian's real name. None of us said a word.",
       "tone": "twist",
       "pauseAfterMs": 900
     },
     {
       "speaker": "xiaoyu",
-      "text": "……他到底是谁？下一集，必须查到底。",
-      "en": "...Who on earth is he? Next episode, we dig all the way down.",
+      "text": "……他到底是谁？这回必须查到底。",
+      "en": "...Who is he? This time we have to get to the bottom of it.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
-    },
-    {
-      "speaker": "leige",
-      "text": "你说，接下来是该接着引蛇出洞，还是赶紧收手别惹麻烦？",
-      "en": "So tell me—should we keep luring the snake out of its hole, or back off before we get in real trouble?",
-      "tone": "invite",
-      "pauseAfterMs": 0,
-      "targets": [
-        "expr:yin-she-chu-dong"
-      ]
     }
   ],
   "targets": [
@@ -368,28 +351,20 @@
   },
   "createdAt": "2026-12-13T01:36:27.944Z",
   "focus": {
-    "words": [
-      "深处",
-      "少儿",
-      "村庄",
-      "两侧",
-      "王后",
-      "捐赠",
-      "城镇"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9454887218045113,
-    "challengeShare": 0.10526315789473684,
+    "knownCoverage": 0.9402985074626866,
+    "challengeShare": 0.08955223880597014,
     "coverageByLevel": {
-      "1": 0.5733082706766918,
-      "2": 0.7518796992481203,
-      "3": 0.8383458646616542,
-      "4": 0.8646616541353384,
-      "5": 0.900375939849624,
-      "6": 0.9454887218045113,
-      "7": 0.9830827067669173
+      "1": 0.603411513859275,
+      "2": 0.7739872068230277,
+      "3": 0.8507462686567164,
+      "4": 0.8805970149253731,
+      "5": 0.9168443496801706,
+      "6": 0.9402985074626866,
+      "7": 0.976545842217484
     },
     "aboveLevel": [
       "号称",
@@ -403,12 +378,11 @@
       "出主意",
       "核实",
       "剧情",
-      "宫殿",
-      "流水",
-      "冤",
+      "付款",
+      "瞎",
       "哎",
       "钩"
     ],
-    "gradedAt": "2026-12-13T01:36:27.954Z"
+    "gradedAt": "2026-12-13T02:28:49.188Z"
   }
 }
