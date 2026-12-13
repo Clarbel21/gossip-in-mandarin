@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-036",
+  "seriesId": "office-01",
+  "episode": 36,
+  "level": 6,
+  "title": "旧老板来了",
+  "teaser": "周姐的老老板突然出现，开价翻倍挖人，茶水间偷听的俩人慌了。",
+  "teaserEn": "Zhou Jie's old boss shows up offering double pay — the two eavesdroppers in the pantry are panicking.",
+  "previously": "小美说出自己身份，证据交给丽丽，Kevin被收了工牌。可散会之后，周姐一看到门口来的人，脸色就变了——他到底是谁？",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶，快快快，先别刷手机。门口那位跟周姐聊天的，我认出来了，是周姐当年那家公司的老板！",
+      "en": "Hey hey, put your phone down. That guy talking to Zhou Jie at the entrance — I recognize him, it's her old boss from her previous company!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "你怎么什么人都认识？",
+      "en": "How do you know every single face?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完——他刚才在电梯口跟丽丽说话，说要订包间请周姐吃饭！包间！",
+      "en": "No wait, let me finish — I just heard him tell Lili he booked a private room to treat Zhou Jie to dinner. A private room!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧。那跟你有什么关系？",
+      "en": "Fine. And why is that your business?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "包间在隔壁，他们约的是三点，现在水台后面没人。走走走，我们去偷听。",
+      "en": "The room's right next door, they're meeting at three, and no one's behind the counter. Come on, let's go eavesdrop.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-ting"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "幼稚。这招我小学以后就没用过。",
+      "en": "Childish. I haven't done that since primary school.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那你耳朵贴这么近干嘛？",
+      "en": "Then why is your ear glued to the door?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "我测隔音。行吧，小声点，别像坐电车一样晃来晃去。",
+      "en": "Testing soundproofing. Fine, keep it down, stop wiggling like a trolleybus.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "哎哎，他说什么？开价翻倍？！还给合伙人头衔？！",
+      "en": "Wait, what's he saying? He's offering double pay?! Plus a partner title?!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-jia"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "翻倍。你品，你细品。",
+      "en": "Double. Let that sink in.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "还有一句，'咱们之间不曾红过脸，何必伤和气'——哎哟，这话说得，谁听了不领情啊？",
+      "en": "And that line — 'we've never fallen out, why spoil the relationship' — who could turn that down?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ling-qing"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "周姐呢？",
+      "en": "And Zhou Jie?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "一直在打哈哈，'喝茶喝茶''回头再说'……急死我了，她到底走不走啊？",
+      "en": "She keeps deflecting — 'have some tea,' 'we'll talk later'... it's killing me, is she leaving or not?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-ha-ha"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "风水轮流转啊。上回咱们围着吃瓜，这回瓜是周姐的。",
+      "en": "How times change. Last time we were all watching the show, and now the show is Zhou Jie.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:feng-shui-lun-liu-zhuan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那她要真被挖墙脚了怎么办？她走了市场部谁撑着？我绩效谁给我打？",
+      "en": "What if she really does get poached? Who holds up the marketing team? Who scores my performance review?",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wa-qiang-jiao"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "先关心自己，很好，很真实。",
+      "en": "Worried about yourself first. Honest. I respect it.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "嘘——他说到以前的事了，说当年有人专门给周姐挑刺，她一声不吭全扛下来了。",
+      "en": "Shh — he's bringing up the past, saying some people used to nitpick her on purpose back then, and she took it all without a word.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "……这我倒没想到。她平时骂我们归骂我们，真有事的时候，顶在前面的从来没换过人。",
+      "en": "...I didn't know that. She grumbles at us all day, but whenever something real happens, she's the one standing in front. Always.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "所以她要真走了，我们俩跑前跑后背锅的日子，也就到头了？",
+      "en": "So if she really goes, our days of running around and catching the blame are over too?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不是。是没人替我们说话了。",
+      "en": "No. It means nobody speaks up for us anymore.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等一下，门……",
+      "en": "Wait, the door—",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "偷听完了吗？",
+      "en": "Done eavesdropping?",
+      "tone": "deadpan",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:tou-ting"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐！我们不是——我们是来接水的！水台！",
+      "en": "Zhou Jie! We weren't — we came to get water! The counter!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "嗯，接了半个多小时。小朋友，慌什么，我又没说你们想不开，非要偷听。",
+      "en": "Mm, for over half an hour. Relax, kids, I didn't say you'd lost it so badly you had to eavesdrop.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tou-ting",
+        "expr:xiang-bu-kai"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "周姐，那您……到底怎么想的？",
+      "en": "Zhou Jie, so... what are you actually thinking?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事说来话长。你们俩该干嘛干嘛去。",
+      "en": "It's a long story. You two, go do your jobs.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shuo-lai-hua-chang"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不行，您总得给我们个说法吧？您要是走了我们连个知道的人都没有！",
+      "en": "Come on, at least give us an answer! If you leave, we won't have anyone who knows anything!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "行。听姐一句——给我一周时间。",
+      "en": "Fine. Trust me on this — give me one week.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wa-qiang-jiao",
+      "term": "挖墙脚",
+      "pinyin": "wā qiángjiǎo",
+      "meaningEn": "to poach someone (from a company or relationship)",
+      "register": "spoken",
+      "example": "他们公司最近被同行挖墙脚，走了三个技术骨干。",
+      "exampleEn": "Their company just had three key engineers poached by a competitor.",
+      "meaningZh": "把别家的人或东西抢过来，多指挖走别人公司的员工",
+      "usageNote": "Very common in workplace gossip, mildly informal, not rude. Often used with 被/把.",
+      "level": 5
+    },
+    {
+      "id": "expr:kai-jia",
+      "term": "开价",
+      "pinyin": "kāijià",
+      "meaningEn": "to quote a price; to name an offer",
+      "register": "spoken",
+      "example": "卖家开价八千，我觉得还能再砍砍。",
+      "exampleEn": "The seller quoted eight thousand; I think I can bargain it down.",
+      "meaningZh": "报出价格或条件",
+      "usageNote": "Used for both bargaining and job offers. Neutral tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:tou-ting",
+      "term": "偷听",
+      "pinyin": "tōutīng",
+      "meaningEn": "to eavesdrop",
+      "register": "spoken",
+      "example": "隔着墙我偷听到了他们在商量给我办生日会。",
+      "exampleEn": "Through the wall I overheard them planning a birthday party for me.",
+      "meaningZh": "偷偷听别人说话",
+      "usageNote": "Common word, slightly negative but often used jokingly among friends.",
+      "level": 4
+    },
+    {
+      "id": "expr:da-ha-ha",
+      "term": "打哈哈",
+      "pinyin": "dǎ hāha",
+      "meaningEn": "to deflect with jokes or pleasantries; to dodge a real answer",
+      "register": "spoken",
+      "example": "我一问他涨薪的事，他就跟我打哈哈。",
+      "exampleEn": "Every time I ask him about the raise, he just deflects with jokes.",
+      "meaningZh": "用玩笑或客套话敷衍，不正面回答问题",
+      "usageNote": "Very colloquial. Implies someone is deliberately avoiding the point — mildly critical but not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:ling-qing",
+      "term": "领情",
+      "pinyin": "lǐngqíng",
+      "meaningEn": "to accept and appreciate someone's kindness or offer",
+      "register": "spoken",
+      "example": "我请他吃饭他还不领情，说没空。",
+      "exampleEn": "I offered to treat him to dinner and he wouldn't even take it — said he was busy.",
+      "meaningZh": "接受别人的好意并表示感谢",
+      "usageNote": "Usually used in the negative: 不领情 means refusing someone's goodwill.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-lai-hua-chang",
+      "term": "说来话长",
+      "pinyin": "shuō lái huà cháng",
+      "meaningEn": "it's a long story",
+      "register": "spoken",
+      "example": "你问我为什么换工作？说来话长，改天慢慢讲。",
+      "exampleEn": "Why did I change jobs? It's a long story — I'll tell you another time.",
+      "meaningZh": "事情复杂，一句话说不清楚",
+      "usageNote": "Standard phrase for dodging a full explanation; can be genuine or an excuse.",
+      "level": 5
+    },
+    {
+      "id": "expr:xiang-bu-kai",
+      "term": "想不开",
+      "pinyin": "xiǎng bu kāi",
+      "meaningEn": "to be unable to let something go; to obsess over something unwise",
+      "register": "spoken",
+      "example": "为了这点钱跟朋友闹翻，你说你是不是想不开？",
+      "exampleEn": "Falling out with a friend over this little bit of money — are you out of your mind?",
+      "meaningZh": "想不通、放不下，或做出不理智的事",
+      "usageNote": "Colloquial, often half-joking. In serious contexts it can imply emotional distress — watch the tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:feng-shui-lun-liu-zhuan",
+    "expr:tiao-ci"
+  ],
+  "mission": {
+    "question": "如果你是周姐，老老板开价翻倍来挖墙脚，你会留下还是走人？",
+    "questionEn": "If you were Zhou Jie, your old boss offering double pay to poach you — would you stay or go?",
+    "mustUse": [
+      "expr:wa-qiang-jiao",
+      "expr:xiang-bu-kai"
+    ],
+    "starter": "要是我，我肯定……毕竟人家开价翻倍来挖墙脚，不走是不是想不开？",
+    "partnerRole": "xiaolin"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:00:22.409Z",
+  "focus": {
+    "words": [
+      "不曾",
+      "电车"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.949468085106383,
+    "challengeShare": 0.08488063660477453,
+    "coverageByLevel": {
+      "1": 0.6569148936170213,
+      "2": 0.7659574468085106,
+      "3": 0.8324468085106383,
+      "4": 0.8882978723404256,
+      "5": 0.925531914893617,
+      "6": 0.949468085106383,
+      "7": 0.9813829787234043
+    },
+    "aboveLevel": [
+      "幼稚",
+      "晃",
+      "哎",
+      "合伙",
+      "头衔",
+      "何必",
+      "和气",
+      "一声不吭",
+      "扛"
+    ],
+    "gradedAt": "2026-12-13T04:00:22.417Z"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-040",
+  "seriesId": "office-01",
+  "episode": 40,
+  "level": 6,
+  "title": "周姐拒绝了？",
+  "teaser": "王总当众夸人，周姐爆料拒了旧老板的邀请，最后丽丽一句话让所有人傻眼。",
+  "teaserEn": "The boss praises them publicly, Zhou-jie reveals she turned down her old boss — then Lili drops a bombshell about who's taking over.",
+  "previously": "方案数据被删，阿杰掏出三天前的备份救场，但今晚改的全没了。周姐提醒：王总这反应，没那么简单。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶你们俩都在呢？我跟你说，刚才王总当众夸我了，还夸了阿杰，说我俩临危不乱，绝了。",
+      "en": "Hey hey, you're both here? Listen, the boss just praised me in front of everyone — me and Ajie. Said we stayed calm under pressure. Amazing.",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:dang-zhong"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "不然呢？通宵一晚，总得换句好话吧。",
+      "en": "Well, what else? We pulled an all-nighter; the least he could do is say something nice.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，重点不是夸，是数据被删那事儿他根本没提追责，就轻轻带过去了，你不觉得奇怪吗？",
+      "en": "No no, the point isn't the praise — he didn't mention holding anyone accountable for the deleted files at all. Doesn't that strike you as odd?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "得亏我有备份，不然那现场就是灾害级的，夸两句就想翻篇？想得美。",
+      "en": "Good thing I had a backup, or that scene would've been disaster-level. Two compliments and he wants to move on? Dream on.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dei-kui"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。这个时期公司要的是稳人心，当众夸你们，其实是给整个部门做人情。",
+      "en": "Listen to me. Right now the company needs to keep morale steady — praising you publicly is really a favor to the whole department.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dang-zhong",
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那他是不是已经知道是谁删的，故意不……",
+      "en": "So does he already know who deleted it and is deliberately not—",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "行了，那些猜想不提也罢。该干什么干什么，别自己吓自己。",
+      "en": "Enough — those theories are better left unsaid. Do your work, don't scare yourselves.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bu-ti-ye-ba"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶对了，你猜怎么着？我听说你旧公司想请你回去当二把手，就等你点头！",
+      "en": "Oh right — guess what? I heard your old company wants you back as their number two. They're just waiting for you to say yes!",
+      "tone": "hook",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ni-cai-zen-me-zhe"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "路都铺好了吧，就差点头那一步了？行吧，消息是哪儿来的，可靠吗？",
+      "en": "The road's all paved, just missing your nod? Fine — where'd you get this, is it reliable?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "超可靠！所以周姐你答应了？不会吧，你该不会拒绝了？",
+      "en": "Super reliable! So Zhou-jie, did you take it? No way — don't tell me you turned it down?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ju-jue"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "拒绝高薪？你信吗。小林，这不会是哪个小道消息吧。",
+      "en": "Turn down a big salary? You believe that? Xiaolin, isn't that just some rumor?",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ju-jue"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "是真拒绝了。这边有我想带的人，事到如今，我说这话不亏心。",
+      "en": "It's true, I turned it down. There are people here I want to mentor — and at this point, I can say that with a clear conscience.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:ju-jue",
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "呜，这不是雪中送炭吗？周姐你就是我们的守护神！那裁员是不是虚惊一场？",
+      "en": "Aww, that's like bringing charcoal in a snowstorm! Zhou-jie, you're our guardian angel! So were the layoffs all just a false alarm?",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xue-zhong-song-tan"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我只能说到这儿：你们跟着我，姐不会让你们白干。",
+      "en": "All I can say is: stick with me, and I won't let your work go unrewarded.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我就说嘛！我就说周姐肯定会留——",
+      "en": "I knew it! I knew Zhou-jie would definitely stay—",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "绝……绝了。等等，那拒绝旧公司是……",
+      "en": "Ama... amazing. Wait — so turning down the old company was...",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ju-jue"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "你品，你细品。当众夸人，做人情，一环扣一环。",
+      "en": "Think about it. Really think. Public praise, favors to the department — it all connects, step by step.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:dang-zhong",
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "（笑）这事儿没那么简单。咖啡凉了，你们俩，该回去干活了。",
+      "en": "(smiling) This matter isn't that simple. Coffee's gone cold — you two, back to work.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "周姐你先别说！你到底是先拒绝再接任，还是早知道要接任才拒绝的？",
+      "en": "Zhou-jie, don't dodge! Did you refuse first and then get promoted, or did you refuse because you already knew?",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ju-jue",
+        "expr:jie-ren"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "行了，她一个字都不会说的。不过说真的——换成你，你会怎么选？",
+      "en": "Save it, she won't say a word. But seriously — if it were you, what would you choose?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "如果是你，留还是走？来，评论区聊聊，我看看你们是不是都嘴硬。",
+      "en": "If it were you — stay or go? Come chat in the comments; let's see if you're all just pretending to be tough.",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ni-cai-zen-me-zhe",
+      "term": "你猜怎么着",
+      "pinyin": "nǐ cāi zěn me zhe",
+      "meaningEn": "guess what! (used to introduce surprising news)",
+      "register": "spoken",
+      "example": "你猜怎么着，我今天在地铁上碰到我小学班主任了。",
+      "exampleEn": "Guess what — I ran into my elementary school teacher on the subway today.",
+      "meaningZh": "用来引出令人意外的消息",
+      "usageNote": "口语开场白，带一点得意和悬念，朋友间分享八卦时常用，很自然。",
+      "level": 5
+    },
+    {
+      "id": "expr:dang-zhong",
+      "term": "当众",
+      "pinyin": "dàngzhòng",
+      "meaningEn": "in public; in front of everyone",
+      "register": "neutral",
+      "example": "老师当众表扬了他，他脸都红了。",
+      "exampleEn": "The teacher praised him in front of everyone and he blushed.",
+      "meaningZh": "在众人面前",
+      "usageNote": "表示在很多人面前公开做某事，可褒可贬，如当众表扬、当众出丑。",
+      "level": 5
+    },
+    {
+      "id": "expr:ju-jue",
+      "term": "拒绝",
+      "pinyin": "jùjué",
+      "meaningEn": "to refuse; to turn down",
+      "register": "neutral",
+      "example": "他拒绝了那家公司开出的双倍工资。",
+      "exampleEn": "He turned down the double salary that company offered.",
+      "meaningZh": "不接受对方的请求、提议或邀请",
+      "usageNote": "比'不要'正式，但日常也常用；语气取决于搭配，如婉拒更委婉。",
+      "level": 4
+    },
+    {
+      "id": "expr:zuo-ren-qing",
+      "term": "做人情",
+      "pinyin": "zuò rénqíng",
+      "meaningEn": "to do someone a favor (often to win goodwill)",
+      "register": "spoken",
+      "example": "反正用不上，就做人情送给他了。",
+      "exampleEn": "I didn't need it anyway, so I gave it to him as a favor.",
+      "meaningZh": "给人好处或方便，让对方欠自己一份情",
+      "usageNote": "指顺水推舟地给人好处，有时暗含'顺手卖好'的意味，语气可轻可重。",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-ti-ye-ba",
+      "term": "不提也罢",
+      "pinyin": "bù tí yě bà",
+      "meaningEn": "might as well not mention it; better left unsaid",
+      "register": "spoken",
+      "example": "那次旅行有多倒霉，不提也罢。",
+      "exampleEn": "How unlucky that trip was — better not to get into it.",
+      "meaningZh": "这件事不值得说或说了也没用，就不说了",
+      "usageNote": "表示把话题轻轻放下，常带无奈或回避的语气，不想展开时用。",
+      "level": 6
+    },
+    {
+      "id": "expr:jie-ren",
+      "term": "接任",
+      "pinyin": "jiērèn",
+      "meaningEn": "to take over a position from someone",
+      "register": "neutral",
+      "example": "老经理退休后，由副总经理接任他的位置。",
+      "exampleEn": "After the old manager retired, the deputy took over his position.",
+      "meaningZh": "接替别人担任某个职位",
+      "usageNote": "较正式，多用于工作职位交接，如接任经理、接任主席。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:xue-zhong-song-tan",
+    "expr:dei-kui",
+    "expr:shi-dao-ru-jin"
+  ],
+  "mission": {
+    "question": "周姐拒绝旧老板、留下来带他们，你站哪边：留下是人情，还是她早知道要接任、在下一盘大棋？",
+    "questionEn": "Zhou-jie turned down her old boss to stay and mentor the team — whose side are you on: was it loyalty, or did she already know she's about to be promoted and it's all strategy?",
+    "mustUse": [
+      "expr:ju-jue",
+      "expr:zuo-ren-qing"
+    ],
+    "starter": "我倒觉得，周姐拒绝回去不是因为人情，而是……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:05:23.618Z",
+  "focus": {
+    "words": [
+      "灾害",
+      "时期"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9178470254957507,
+    "challengeShare": 0.14689265536723164,
+    "coverageByLevel": {
+      "1": 0.6260623229461756,
+      "2": 0.7563739376770539,
+      "3": 0.8385269121813032,
+      "4": 0.8640226628895185,
+      "5": 0.8895184135977338,
+      "6": 0.9178470254957507,
+      "7": 0.9745042492917847
+    },
+    "aboveLevel": [
+      "夸",
+      "临",
+      "通宵",
+      "删",
+      "备份",
+      "猜想",
+      "把手",
+      "守护",
+      "裁员",
+      "虚",
+      "惊",
+      "别说",
+      "说真的",
+      "换成"
+    ],
+    "gradedAt": "2026-12-13T04:05:23.625Z"
+  }
+}

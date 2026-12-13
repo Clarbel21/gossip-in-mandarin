@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-039",
+  "seriesId": "office-01",
+  "episode": 39,
+  "level": 6,
+  "title": "凌晨四点的办公室",
+  "teaser": "阿杰通宵救数据，小林赶工重写方案，丽丽半夜神神秘秘送来夜宵。",
+  "teaserEn": "Ajie pulls an all-nighter to rescue the data, Xiaolin rewrites the proposal overnight, and Lili mysteriously shows up with midnight snacks.",
+  "previously": "方案数据全被删了，阿杰最后掏出手机说他早就偷偷备份过——但那是三天前的版本，今晚改的全没了。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "ajie",
+      "text": "数据就剩三天前的版本了，今晚改的全没了。只能通宵，电脑我抱着呢。",
+      "en": "Only the three-days-ago version is left. Everything from tonight is gone. We're pulling an all-nighter. I've got my laptop.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-xiao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是吧？！你倒好，一句话就把我整个晚上判死刑了，我还约了人吃饭呢！",
+      "en": "No way?! Nice of you to just sentence my whole evening to death with one sentence. I had dinner plans!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-dao-hao"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "少感慨。方案明早要，现在开始赶工，你写方案我救数据，一人一半，公平吧。",
+      "en": "Save the sighing. The proposal's due tomorrow morning. We start now—you write, I rescue the data. Fifty-fifty. Fair, right?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gan-gong"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "公平什么呀，我那部分今晚改的全没了！这下好了，从头再来，我容易吗我。",
+      "en": "Fair my foot. My whole section from tonight is gone! Great, now look what happened—starting from scratch. Do I get any sympathy?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-xia-hao-le"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "较什么真，较真数据又不会自己长回来。坐下，十分钟后我要看见你敲键盘。",
+      "en": "Why so serious? Nitpicking won't make the data grow back. Sit down. Keyboard in ten minutes.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行，事到如今我也认了……先从哪儿下手，你给个顺序。",
+      "en": "Fine, at this point I'll take it. Where do I start? Give me an order.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "数据部分这儿是空的，我标了黄色，你照着旧版先补，别自作主张。",
+      "en": "The data section here is blank—I've flagged it yellow. Fill it in from the old version first. No freelancing.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶你听，走廊有动静……是丽丽！她抱着两袋夜宵站在茶水间，说是'路过'。这个点谁路过公司啊？",
+      "en": "Hey hey, listen—something in the hallway... It's Lili! Standing in the break room with two bags of snacks, saying she 'happened to pass by.' Who passes by the office at this hour?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "夜宵都送到工位上了，这叫顺路？你品，你细品。",
+      "en": "Delivered right to our desks, and that's 'passing by'? Think about it. Think carefully.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句。丽丽这人，嘴上什么都不说，事上什么都做。大半夜的，这叫雪中送炭。",
+      "en": "Take my word. Lili never says anything, but she does everything. Midnight snacks like this—that's charcoal in a snowstorm.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xue-zhong-song-tan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "得亏她来了，不然我饿着肚子写到一半就哭了。周姐，你怎么群里回得这么快？",
+      "en": "Thank goodness she came—I'd have cried halfway through on an empty stomach. Zhou-jie, how did you reply in the group so fast?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dei-kui"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我没睡，顺手看着你们俩呢。妇女能顶半边天，你们俩今晚顶一整晚就行。",
+      "en": "I wasn't asleep—kept an eye on you two. Women hold up half the sky; you two just need to hold up one whole night.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不是，你听我说完——数据到底怎么丢的？你是不是又乱动我文件了？",
+      "en": "No no, hear me out—how did the data get deleted in the first place? Did you mess with my files again?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "我要是乱动，还能只留三天前的？原因就摆在日志里，这不就得了，别再问了。",
+      "en": "If I'd touched it, would only the three-days-ago version survive? The cause is right there in the logs. There, mystery solved. Stop asking.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-bu-jiu-de-le"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "行行行。就是这晚上真难熬，感觉像在无边的大海里划船，方向还全在你手里。",
+      "en": "Fine, fine. But this night is brutal—like rowing across a boundless sea, with the direction entirely in your hands.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "别海了。英国首相通宵开会也没你话多。第七页，继续。",
+      "en": "Enough with the ocean metaphors. Even the UK Prime Minister all-nighters weren't this talkative. Page seven. Keep going.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tong-xiao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你听外面，垃圾车都来了。连楼下那只公鸡都比咱们起得晚，咱们算什么啊？",
+      "en": "Listen outside—the garbage truck's already out. Even the rooster downstairs gets up later than us. What does that make us?",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "算军队里的夜班哨兵。少感慨，快看周姐刚发的修改意见。",
+      "en": "Night-shift sentries in an army. Less philosophizing—check the revision notes Zhou-jie just sent.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我看看……绝了，她这几条一改，方案直接活了。她不会一直盯着咱们文档吧？",
+      "en": "Let me see... Incredible. With these few edits, the proposal just came alive. She hasn't been watching our doc the whole time, has she?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "不然呢？她的批注时间，凌晨一点四十。你品。",
+      "en": "What do you think? Her comments are timestamped 1:40 a.m. Think about it.",
+      "tone": "twist",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等等——文档里这几段根本不是我写的！逻辑严得跟去教堂忏悔似的，一句废话都没有。谁干的？",
+      "en": "Wait—these paragraphs aren't mine! The logic is as airtight as a confession booth—zero filler. Who wrote these?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "我顺手搭的架构。反正数据是我备份的，架构顺手搭了，省得你写歪。",
+      "en": "I built the structure while I was at it. I backed up the data anyway—figured I'd save you from writing it crooked.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你这人，嘴上说'别吧'，手上全干完了。说，明天早饭要几个包子？",
+      "en": "You say 'nah, don't' with your mouth while finishing everything with your hands. Tell me—how many buns do you want for breakfast tomorrow?",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "交了交了！发出去才一小时，王总秘书突然拉了个会！完了完了，是不是哪儿出问题了？",
+      "en": "Submitted, submitted! One hour after sending it, the boss's secretary suddenly called a meeting! We're done for—did something go wrong?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "王总就看了封面一眼，抬头问了一句：这是谁做的？",
+      "en": "The boss glanced at the cover once, looked up, and asked: who made this?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "这事儿没那么简单。他要问罪，不会只看一眼；要问功，不会拉全部门。你们俩稳住。",
+      "en": "This isn't so simple. If he wanted to blame someone, he wouldn't stop at one glance; if he wanted to praise, he wouldn't call the whole department. Stay calm, you two.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "那他到底想干嘛啊？我这心跳得比通宵还累。",
+      "en": "Then what does he actually want? My heart's racing harder than the all-nighter tired me out.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tong-xiao"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "说真的，要是你的活儿半夜塌了，我会雪中送炭还是让你自己扛？换你，你怎么选？",
+      "en": "Honestly—if your work collapsed in the middle of the night, would I bring charcoal in a snowstorm, or let you carry it alone? You tell me: what would you pick?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:xue-zhong-song-tan"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tong-xiao",
+      "term": "通宵",
+      "pinyin": "tōng xiāo",
+      "meaningEn": "to stay up all night; all-nighter",
+      "register": "spoken",
+      "example": "为了赶论文，他连着通宵了三天，眼睛都熬红了。",
+      "exampleEn": "To finish his thesis, he pulled three all-nighters in a row—his eyes were bloodshot.",
+      "meaningZh": "整夜不睡",
+      "usageNote": "Very common for work or study; neutral, slightly complaining tone. Often with 连轴转 or 通宵达旦 for emphasis.",
+      "level": 5
+    },
+    {
+      "id": "expr:gan-gong",
+      "term": "赶工",
+      "pinyin": "gǎn gōng",
+      "meaningEn": "to rush work to meet a deadline",
+      "register": "spoken",
+      "example": "客户提前要货，厂里这几天都在赶工。",
+      "exampleEn": "The client moved up the delivery date, so the factory has been rushing to get everything done.",
+      "meaningZh": "抓紧时间把活儿做完",
+      "usageNote": "Neutral, everyday. Used when time is short and work must be finished fast; no negative judgment.",
+      "level": 5
+    },
+    {
+      "id": "expr:xue-zhong-song-tan",
+      "term": "雪中送炭",
+      "pinyin": "xuě zhōng sòng tàn",
+      "meaningEn": "to send charcoal in a snowstorm; to give help exactly when it's most needed",
+      "register": "neutral",
+      "example": "我刚失业交不起房租，老同学二话不说借我五千，真是雪中送炭。",
+      "exampleEn": "I'd just lost my job and couldn't pay rent—an old classmate lent me five thousand without a word. True help in a snowstorm.",
+      "meaningZh": "在别人最困难的时候给予帮助",
+      "usageNote": "Warmly positive, a set idiom. Praise for timely help; often contrasted with 锦上添花.",
+      "level": 6
+    },
+    {
+      "id": "expr:dei-kui",
+      "term": "得亏",
+      "pinyin": "děi kuī",
+      "meaningEn": "fortunately; good thing that... (colloquial 幸亏)",
+      "register": "spoken",
+      "example": "得亏你提醒我带伞，不然今天淋成落汤鸡了。",
+      "exampleEn": "Good thing you reminded me to take an umbrella, or I'd have been soaked today.",
+      "meaningZh": "幸亏、多亏",
+      "usageNote": "Very colloquial northern flavor but understood everywhere; expresses relief. Usually starts a clause: 得亏……不然……",
+      "level": 6
+    },
+    {
+      "id": "expr:shi-dao-ru-jin",
+      "term": "事到如今",
+      "pinyin": "shì dào rú jīn",
+      "meaningEn": "now that things have come to this; at this point",
+      "register": "neutral",
+      "example": "事到如今，只能先道歉，再想办法补救了。",
+      "exampleEn": "At this point, all we can do is apologize first, then figure out how to fix it.",
+      "meaningZh": "情况已经变成这样了",
+      "usageNote": "Signals acceptance or resignation before a decision; slightly heavier than 现在, fine in speech.",
+      "level": 6
+    },
+    {
+      "id": "expr:ni-dao-hao",
+      "term": "你倒好",
+      "pinyin": "nǐ dào hǎo",
+      "meaningEn": "'nice going, you' — mild sarcasm calling out someone's behavior",
+      "register": "spoken",
+      "example": "大家都在加班，你倒好，提前请假去海边度假了。",
+      "exampleEn": "Everyone's working overtime, and you—nice going—took leave early for a beach holiday.",
+      "meaningZh": "带点埋怨地指责对方（你反而/你却……）",
+      "usageNote": "Mildly reproachful but usually playful among friends; stress falls on 倒. Not rude unless tone is harsh.",
+      "level": 6
+    },
+    {
+      "id": "expr:zhe-bu-jiu-de-le",
+      "term": "这不就得了",
+      "pinyin": "zhè bú jiù dé le",
+      "meaningEn": "'there, see? solved' — used when an answer or solution was obvious",
+      "register": "spoken",
+      "example": "你直接打电话问他不就知道了？这不就得了。",
+      "exampleEn": "Just call and ask him directly—there, see? Done.",
+      "meaningZh": "问题解决了/答案很明白，表示'这不就解决了嘛'",
+      "usageNote": "Casual, slightly smug. Used after settling a question or pointing out an obvious answer; friendly tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:jiao-zhen",
+    "expr:zhe-xia-hao-le"
+  ],
+  "mission": {
+    "question": "通宵救方案这种事，你觉得是同事之间雪中送炭，还是本来就该各管各的、用不着互相搭手？",
+    "questionEn": "When a coworker's work implodes, is pulling an all-nighter to help them 'charcoal in a snowstorm', or should everyone just mind their own work?",
+    "mustUse": [
+      "expr:xue-zhong-song-tan",
+      "expr:ni-dao-hao"
+    ],
+    "starter": "我倒觉得……",
+    "partnerRole": "ajie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T04:04:27.662Z",
+  "focus": {
+    "words": [
+      "教堂",
+      "公鸡",
+      "妇女",
+      "首相",
+      "军队",
+      "无边"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9173838209982789,
+    "challengeShare": 0.1153184165232358,
+    "coverageByLevel": {
+      "1": 0.6041308089500861,
+      "2": 0.7349397590361446,
+      "3": 0.8037865748709122,
+      "4": 0.8605851979345955,
+      "5": 0.8864027538726333,
+      "6": 0.9173838209982789,
+      "7": 0.9707401032702238
+    },
+    "aboveLevel": [
+      "感慨",
+      "从头",
+      "下手",
+      "标",
+      "走廊",
+      "动静",
+      "顺路",
+      "顺手",
+      "半边天",
+      "熬",
+      "夜班",
+      "哨",
+      "盯",
+      "文",
+      "注",
+      "凌晨",
+      "废话",
+      "备份",
+      "歪",
+      "封面",
+      "一眼",
+      "功",
+      "说真的",
+      "活儿",
+      "塌",
+      "扛"
+    ],
+    "gradedAt": "2026-12-13T04:04:27.673Z"
+  }
+}
