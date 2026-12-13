@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-026",
+  "seriesId": "fans-01",
+  "episode": 26,
+  "level": 6,
+  "title": "天上掉馅饼了",
+  "teaser": "江屿工作室邀请甜甜进组拍剧照，是好事还是坑？磊哥说赚翻了，小鱼让你先想想人家图什么。",
+  "teaserEn": "Jiang Yu's studio invites Tiantian on set to shoot official photos — dream gig or a trap? Leige says jackpot, Xiaoyu says think about what they want from you.",
+  "previously": "昨晚三人放饵反将“瓜田李下”一军，对方反咬一口，还叫出了甜甜的真名。散会前，甜甜收到江屿工作室的邀请——九点前要回复。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "等等等等，都别说话，我先宣布一个事，你们坐稳了。",
+      "en": "Wait wait, everyone shut up for a second — I have an announcement, hold onto your seats.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "江屿工作室正式邀请我进组，给他们拍官方剧照！这不是天上掉馅饼吗？",
+      "en": "Jiang Yu's studio officially invited me on set to shoot the official photos! Isn't this like a free lunch falling from the sky?",
+      "tone": "excited",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tian-shang-diao-xian-bing",
+        "expr:jin-zu"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "等一下，官方邀请？不是你自己脑补的那种？",
+      "en": "Hold on — an official invite? Not the kind you made up in your head?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "工作室账号直接私信我的！配了公章图！我们哥哥的脸就在海报上！",
+      "en": "The studio account DMed me directly! With an official seal and everything! Our gege's face was right on the poster!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "据我所知，这种机会多少站姐抢破头都拿不到，工作室给你开绿灯，",
+      "en": "As far as I know, tons of fan photographers fight tooth and nail for this and never get it. The studio is rolling out the green light for you —",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-lv-deng"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "你进组之后就是圈里吃得开的摄影大姐，接单接到手软，懂吧？",
+      "en": "Once you're on set, you'll be the photographer everyone in the industry wants to know — commissions galore, get it?",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jin-zu",
+        "expr:chi-de-kai"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "而且不瞒你说，我上周就听说他们在物色粉丝摄影师，这事早有眉目了。",
+      "en": "And honestly, I heard last week they were scouting fan photographers — I had a hunch this was coming.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:you-mei-mu"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "吹牛皮。你上周还在传他俩分手呢，眉目呢？",
+      "en": "Bragging again. Last week you were saying they broke up — where was your hunch then?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chui-niu-pi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "甜甜，先冷静。他们新剧面向的就是粉丝群体，你高质量的照片，等于白给人家搭了一座宣传的桥梁。",
+      "en": "Tiantian, calm down first. Their new drama targets exactly the fan community — your high-quality photos basically build them a free promo bridge.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "说白了，你小心被利用。合同呢？报酬呢？证据呢？",
+      "en": "Simply put, watch out for being used. Where's the contract? The pay? The proof?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bei-li-yong"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！我们哥哥不是那种人，杰姐更不可能算计一个粉丝！",
+      "en": "No! Listen to me! Our gege isn't that kind of person, and his manager would never scheme against a fan!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "还好意思说，上回是谁偷偷存了我们哥哥的剧照，还设成手机壁纸？",
+      "en": "And you have the nerve to talk — who was it that secretly saved his stills and set them as her wallpaper?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hai-hao-yi-si-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "想得美。看剧和追人是两码事，我才不追星。",
+      "en": "Keep dreaming. Watching a drama and worshipping a person are two different things — I don't stan anyone.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "行了行了，甜甜你要问我，这就是白捡的宣传资源，赶紧答应，",
+      "en": "Okay okay, Tiantian, if you ask me, this is free promo material — accept it ASAP,",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细，反正跟你讲，抢到就是赚到。",
+      "en": "I can't go into detail, but trust me — grabbing this means you win.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……唉。其实我也纠结了一晚上。",
+      "en": "...Sigh. Honestly, I've been torn about it all night.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "工作室就发了一句话，报酬只字没提，还限九点前回复。我怕我根本没把这风险当回事。",
+      "en": "The studio only sent one line, didn't mention pay at all, and wants a reply before nine. I'm scared I never took the risks seriously.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:dang-hui-shi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你总算上道了。先把条件问清楚，别急着点头。",
+      "en": "Finally you get it. Ask for the terms first, don't rush to say yes.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "天上掉的馅饼，先看看馅是什么做的。",
+      "en": "When a free lunch falls from the sky, first check what the filling is made of.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……我决定了。为了我们哥哥，我要去。已回复，发过去了。",
+      "en": "...I've decided. For our gege, I'm going. Replied — sent.",
+      "tone": "excited",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "leige",
+      "text": "好！回头给我搞点独家素材，咱号下一篇十万加就靠你了。",
+      "en": "Yes! Get me some exclusive material — my page's next 100k-viewer article depends on you.",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你品，你自己都能捞着好处，就甜甜一个人白干？",
+      "en": "Think about it — even you get something out of this, and Tiantian's the only one working for free?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "（第二天）我进组第一天，刚把器材放下，就看见一个背影……是杰姐。",
+      "en": "(Next day) First day on set — I'd just put my gear down when I spotted a familiar figure... it was Jie-jie.",
+      "tone": "surprised",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:jin-zu"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我正要发消息给你们，她忽然回头，冲我笑了一下。你们说，这笑是什么意思？",
+      "en": "I was just about to message you two when she suddenly turned around and smiled at me. What do you think that smile meant?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tian-shang-diao-xian-bing",
+      "term": "天上掉馅饼",
+      "pinyin": "tiān shàng diào xiànbǐng",
+      "meaningEn": "a free lunch falling from the sky; an unexpectedly lucky windfall",
+      "register": "spoken",
+      "example": "工资翻倍还不用加班？哪有这么好的事，别信天上掉馅饼。",
+      "exampleEn": "Double pay and no overtime? Nothing's that good — don't believe in free lunches falling from the sky.",
+      "meaningZh": "比喻不劳而获的好事从天而降",
+      "usageNote": "Common casual idiom; often used with doubt or irony — people may add \"哪有这种好事\" to show suspicion. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bei-li-yong",
+      "term": "被利用",
+      "pinyin": "bèi lìyòng",
+      "meaningEn": "to be used; to be taken advantage of",
+      "register": "spoken",
+      "example": "他只是想借你的人脉办事，你可别被利用了。",
+      "exampleEn": "He just wants to use your connections — don't let yourself be used.",
+      "meaningZh": "被人当作工具达到目的，自己没得到好处",
+      "usageNote": "Neutral to negative; a warning phrase used when someone suspects another person is being exploited. Common in daily talk.",
+      "level": 5
+    },
+    {
+      "id": "expr:jin-zu",
+      "term": "进组",
+      "pinyin": "jìn zǔ",
+      "meaningEn": "to join a film/TV production crew on set",
+      "register": "spoken",
+      "example": "听说那位新演员下个月进组拍古装剧了。",
+      "exampleEn": "I heard that new actor joins the costume drama's crew next month.",
+      "meaningZh": "加入剧组，开始参与拍摄",
+      "usageNote": "Entertainment-industry slang, widely used by fans and media when talking about actors joining a project. Casual, no negative tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:kai-lv-deng",
+      "term": "开绿灯",
+      "pinyin": "kāi lǜdēng",
+      "meaningEn": "to give the green light; to make things easy for someone",
+      "register": "spoken",
+      "example": "公司对他的创业项目开了绿灯，批得特别快。",
+      "exampleEn": "The company gave his startup project the green light and approved it unusually fast.",
+      "meaningZh": "为某人提供方便、放行、不设障碍",
+      "usageNote": "Common metaphor from traffic lights; often used for authorities or companies making exceptions for someone. Neutral tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:chi-de-kai",
+      "term": "吃得开",
+      "pinyin": "chī de kāi",
+      "meaningEn": "to be well-liked or successful in a certain circle; to get along easily",
+      "register": "spoken",
+      "example": "他嘴甜会来事儿，在哪儿都吃得开。",
+      "exampleEn": "He's sweet-tongued and good with people — he gets along anywhere.",
+      "meaningZh": "在某个人群或环境里受欢迎、有影响力",
+      "usageNote": "Very colloquial; often used about someone popular in an industry or place. The negative form 吃不开 also exists. Casual and friendly.",
+      "level": 6
+    },
+    {
+      "id": "expr:hai-hao-yi-si-shuo",
+      "term": "还好意思说",
+      "pinyin": "hái hǎo yìsi shuō",
+      "meaningEn": "and you have the nerve to say that; look who's talking",
+      "register": "spoken",
+      "example": "你天天熬夜还劝我早睡？还好意思说。",
+      "exampleEn": "You stay up late every day and you're telling me to sleep early? Look who's talking.",
+      "meaningZh": "讽刺对方自己也有同样的问题，没资格批评别人",
+      "usageNote": "Sharp but everyday retort between friends or family; mildly accusatory, playful among close people.",
+      "level": 5
+    },
+    {
+      "id": "expr:xiang-de-mei",
+      "term": "想得美",
+      "pinyin": "xiǎng de měi",
+      "meaningEn": "dream on; in your dreams",
+      "register": "slang",
+      "example": "想让我替你值日？想得美，你自己写作业自己交。",
+      "exampleEn": "You want me to do your class duty? Dream on — do and hand in your own homework.",
+      "meaningZh": "对方想得太天真，不可能实现",
+      "usageNote": "Very common playful put-down among friends; light and teasing, rarely offensive. Often used as a standalone reply.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:dang-hui-shi",
+    "expr:you-mei-mu",
+    "expr:chui-niu-pi"
+  ],
+  "mission": {
+    "question": "甜甜要去进组了，你站哪边？工作室这种天上掉馅饼的邀请，你觉得是好事还是坑？",
+    "questionEn": "Tiantian's going on set — whose side are you on? An offer that seems like a free lunch like this: is it a golden opportunity or a trap?",
+    "mustUse": [
+      "expr:tian-shang-diao-xian-bing",
+      "expr:bei-li-yong"
+    ],
+    "starter": "我倒觉得……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:47:49.779Z",
+  "focus": {
+    "words": [
+      "面向",
+      "桥梁"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.928395061728395,
+    "challengeShare": 0.10864197530864197,
+    "coverageByLevel": {
+      "1": 0.5851851851851851,
+      "2": 0.7061728395061728,
+      "3": 0.8074074074074075,
+      "4": 0.8567901234567902,
+      "5": 0.8962962962962963,
+      "6": 0.928395061728395,
+      "7": 0.9703703703703703
+    },
+    "aboveLevel": [
+      "账号",
+      "瞒",
+      "粉丝",
+      "说白了",
+      "报酬",
+      "算计",
+      "设",
+      "码",
+      "唉",
+      "限",
+      "独家",
+      "素材",
+      "捞",
+      "器材"
+    ],
+    "gradedAt": "2026-12-13T02:47:49.788Z"
+  }
+}

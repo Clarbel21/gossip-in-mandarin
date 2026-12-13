@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-028",
+  "seriesId": "fans-01",
+  "episode": 28,
+  "level": 6,
+  "title": "甜甜成嫌疑人了",
+  "teaser": "剧照没官宣就泄露，粉丝群里第一个被@的居然是站姐甜甜——一夜之间，她成了头号内鬼嫌疑人。",
+  "teaserEn": "Unreleased stills leak overnight, and the first person fans @ is Tiantian, the fansite photographer. Suddenly she's suspect number one.",
+  "previously": "昨晚三人放饵反将“瓜田李下”一军，对方反咬一口还叫出甜甜真名。散会前甜甜收到江屿工作室的邀请，九点前要回复。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！凌晨两点剧照泄露，粉丝群第一个@的就是我，这不是耍我呢吗！",
+      "en": "No, listen to me! The stills leaked at 2 a.m. and the first person the fan groups @-ed was me. Are they messing with me or what!",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shua-wo-ne"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先冷静。那几张照片，是在哪儿、什么角度拍的？",
+      "en": "Calm down first. Where were those photos taken, and from what angle?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "沙漠里！哥哥穿飞行员制服那张，帅到我直接破防，还有他乘坐马车的路透……",
+      "en": "In the desert! The one of our bro in a pilot uniform nearly killed me, plus there's a candid of him riding in a horse cart...",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "所以剧是拍祖国航天史的？前半段坐马车，后半段开飞机？",
+      "en": "So the drama is a history of the nation's aerospace program? Horse cart in the first half, airplanes in the second?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "重点不是剧情！问题是我前天才进组探班，那个机位我根本进不去！",
+      "en": "That's not the point! I only visited the set the day before yesterday—I can't even get near that camera position!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "据我所知，剧组早就在查内鬼了，查到哪一步嘛……这个我不能说太细。",
+      "en": "As far as I know, the production's been hunting a mole for a while. How far they've gotten... I can't go into detail.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nei-gui"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "就这？你十分钟前还不知道吧，现查的也敢装深沉。",
+      "en": "That's it? You didn't know any of this ten minutes ago. Googling and then acting mysterious.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "我刚打听了一下，还真有新情况：工作室里有人打小报告，把你账号的截图直接交上去了。",
+      "en": "I just asked around and there IS news: someone inside the studio reported you—handed over screenshots of your account directly.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "什么？！说我嘴快、爱发现场照片？我才没那么傻，原图我从来不带出组的！",
+      "en": "What?! They said I blurt things out and love posting set photos? I'm not that dumb—I never take originals off set!",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-kuai"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "所以是有人记仇，趁机公报私仇？",
+      "en": "So someone's holding a grudge and using this to settle a personal score?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gong-bao-si-chou",
+        "expr:ji-chou"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "八成就是上次被我拆穿那个！记仇记到现在，故意下绊子！",
+      "en": "It's almost certainly the one I exposed last time! They've been holding it against me all this while—now they're deliberately tripping me up!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ji-chou"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "顺带一提，营销号今早还造谣哥哥沾毒品，那种瓜我看一眼都懒得转。",
+      "en": "By the way, the gossip accounts also spread a rumor this morning that her idol was into drugs. I couldn't even be bothered to repost that nonsense.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？光在这儿生气没用，你得洗清嫌疑。",
+      "en": "Where's the evidence? Getting angry here is useless—you need to clear your name.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xi-qing",
+        "expr:xian-yi"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "对，而且别小题大做，先自证。你昨天早上到底在干嘛？",
+      "en": "Right, and don't blow this out of proportion. First, prove yourself. What were you doing yesterday morning?",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-ti-da-zuo"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "十点在拍宣传物料！原图连时间地点都在，凌晨两点我不可能在场！",
+      "en": "Shooting promo material at ten! The original files have the time and location embedded—there's no way I was there at 2 a.m.!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "那就把原图元数据发出去，别只发截图，截图谁都能改。",
+      "en": "Then send out the original files' metadata. Not just screenshots—anyone can doctor a screenshot.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "原图说话，稳。我再去打听是谁交的那张截图。",
+      "en": "Let the originals do the talking. And I'll ask around about who submitted that screenshot.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "还有个事……杰姐半夜给我发消息，说相信我，还要替我在工作室里说好话。",
+      "en": "One more thing... Jie Jie messaged me in the middle of the night saying she believes me, and she'll speak up for me inside the studio.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "懂的都懂，这大概率是在安抚你，先稳住你这张嘴。",
+      "en": "You know how these things work—she's probably just keeping you calm, keeping you quiet.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我都不知道这算帮忙还是钓鱼……她说得可真诚了。",
+      "en": "I honestly can't tell if that's help or bait... She sounded so sincere.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "如果她真信你，截图为什么会从工作室里流出去？你品。",
+      "en": "If she really trusted you, why did the screenshot leak out of the studio itself? Think about it.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……破防了。护了三年，头一个怀疑我的居然是自己人。无语。",
+      "en": "...I'm shattered. Three years of defending them, and the first to suspect me is one of our own. Unbelievable.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "等等，我盯着照片看了一会儿——这个仰角不对，机位高度小于一米五，只有场记那个位置拍得到。",
+      "en": "Wait, I've been staring at these photos—the upward angle is off. The camera height is under 1.5 meters; only the script supervisor's spot could get this shot.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "剧组里能站到场记位上的，不超过五个人吧？",
+      "en": "There can't be more than five people on the crew who'd be standing at the script supervisor's position, right?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不会吧……他角色后期腿残疾了，好多戏坐轮椅拍，场记天天跟着，可这不代表……",
+      "en": "No way... His character ends up disabled, tons of wheelchair scenes, so the script supervisor follows him daily—but that doesn't mean...",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "再说个更狠的：那五个人里，有一个昨天刚跟杰姐单独吃了饭。",
+      "en": "Here's the chilling part: one of those five just had a one-on-one meal with Jie Jie yesterday.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不行，我现在就去问！",
+      "en": "That's it, I'm going to ask right now!",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "坐下。你还是我们仨里最容易打草惊蛇的那个。换你，你会第一时间公开自证，还是先低调等真相？",
+      "en": "Sit down. You're still the most likely of us three to spook them. So what about you—would you clear your name publicly right away, or keep a low profile and wait for the truth?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:nei-gui",
+      "term": "内鬼",
+      "pinyin": "nèi guǐ",
+      "meaningEn": "mole; traitor from within (an organization)",
+      "register": "spoken",
+      "example": "公司方案老是被竞争对手提前知道，大家怀疑有内鬼。",
+      "exampleEn": "The company's plans keep reaching competitors early, so everyone suspects there's a mole.",
+      "meaningZh": "组织内部暗中进行破坏或泄密的人",
+      "usageNote": "Common in workplace, company, or fandom gossip. Strongly negative but everyday; not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:xi-qing",
+      "term": "洗清",
+      "pinyin": "xǐ qīng",
+      "meaningEn": "to clear (someone's name); to wash away (suspicion, a charge)",
+      "register": "neutral",
+      "example": "他花了半年时间才洗清被偷东西的冤枉。",
+      "exampleEn": "It took him half a year to clear himself of being accused of theft.",
+      "meaningZh": "除去别人对自己的怀疑或指控",
+      "usageNote": "Usually paired with 嫌疑 or 冤屈. Neutral, used in both casual talk and news.",
+      "level": 5
+    },
+    {
+      "id": "expr:xian-yi",
+      "term": "嫌疑",
+      "pinyin": "xián yí",
+      "meaningEn": "suspicion",
+      "register": "neutral",
+      "example": "门没锁，家里每个人都脱不了嫌疑。",
+      "exampleEn": "The door wasn't locked, so no one at home can escape suspicion.",
+      "meaningZh": "被怀疑的可能性",
+      "usageNote": "Very common: 有嫌疑、嫌疑最大、洗清嫌疑. Neutral in tone.",
+      "level": 4
+    },
+    {
+      "id": "expr:da-xiao-bao-gao",
+      "term": "打小报告",
+      "pinyin": "dǎ xiǎo bàogào",
+      "meaningEn": "to tattle; to snitch to a superior",
+      "register": "spoken",
+      "example": "他上班摸鱼被抓，全靠同事打小报告。",
+      "exampleEn": "He got caught slacking off at work because a coworker ratted him out.",
+      "meaningZh": "私下向上级告发同事或同学",
+      "usageNote": "Mildly disapproving but very common in offices and schools. Not obscene.",
+      "level": 5
+    },
+    {
+      "id": "expr:gong-bao-si-chou",
+      "term": "公报私仇",
+      "pinyin": "gōng bào sī chóu",
+      "meaningEn": "to abuse one's official position to settle a personal grudge",
+      "register": "spoken",
+      "example": "他天天给那个部门派最累的活，谁都知道是公报私仇。",
+      "exampleEn": "He assigns that department the toughest work every day—everyone knows it's revenge dressed up as business.",
+      "meaningZh": "借职务或公事的名义报复私人恩怨",
+      "usageNote": "Four-character idiom. Used when accusing someone of mixing private revenge into official matters; accusing tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:ji-chou",
+      "term": "记仇",
+      "pinyin": "jì chóu",
+      "meaningEn": "to hold a grudge",
+      "register": "spoken",
+      "example": "都过去五年了你还记仇呢？请我吃饭吧。",
+      "exampleEn": "It's been five years and you're still holding a grudge? Buy me dinner then.",
+      "meaningZh": "把别人对自己的得罪记在心里，伺机报复",
+      "usageNote": "Everyday and casual; can be teasing. Often '我可没记仇' or '他就爱记仇'.",
+      "level": 5
+    },
+    {
+      "id": "expr:shua-wo-ne",
+      "term": "耍我呢",
+      "pinyin": "shuǎ wǒ ne",
+      "meaningEn": "are you kidding me / are you messing with me?",
+      "register": "slang",
+      "example": "排队两小时，到我这儿就说卖完了？耍我呢？",
+      "exampleEn": "I queued for two hours and you tell me it's sold out when it's my turn? Are you kidding me?",
+      "meaningZh": "表示觉得被戏弄、被愚弄，带不满",
+      "usageNote": "Spoken, informal, mildly annoyed but not vulgar. Used when something feels like a prank or an insult.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:xiao-ti-da-zuo",
+    "expr:zui-kuai"
+  ],
+  "mission": {
+    "question": "甜甜被冤枉成内鬼，你觉得该第一时间公开自证洗清嫌疑，还是先低调等真相？你会站哪边？",
+    "questionEn": "Tiantian got framed as the mole. Should she immediately clear her name publicly, or stay low and wait for the truth? Which side are you on?",
+    "mustUse": [
+      "expr:xi-qing",
+      "expr:xian-yi"
+    ],
+    "starter": "我倒觉得，她应该先……",
+    "partnerRole": "leige"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:50:37.170Z",
+  "focus": {
+    "words": [
+      "乘坐",
+      "沙漠",
+      "残疾",
+      "毒品",
+      "小于",
+      "飞行员",
+      "祖国",
+      "马车"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9155470249520153,
+    "challengeShare": 0.1401151631477927,
+    "coverageByLevel": {
+      "1": 0.5585412667946257,
+      "2": 0.6948176583493282,
+      "3": 0.8119001919385797,
+      "4": 0.8445297504798465,
+      "5": 0.8733205374280231,
+      "6": 0.9155470249520153,
+      "7": 0.9769673704414588
+    },
+    "aboveLevel": [
+      "凌晨",
+      "泄露",
+      "粉丝",
+      "制服",
+      "航天",
+      "剧情",
+      "探",
+      "剧组",
+      "不知",
+      "深沉",
+      "账号",
+      "截",
+      "从来不",
+      "趁机",
+      "销",
+      "沾",
+      "一眼",
+      "懒得",
+      "概率",
+      "安抚",
+      "钓鱼",
+      "盯",
+      "后期",
+      "惊",
+      "低调"
+    ],
+    "gradedAt": "2026-12-13T02:50:37.183Z"
+  }
+}
