@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-034",
+  "seriesId": "fans-01",
+  "episode": 34,
+  "level": 6,
+  "title": "金主换人洗白？",
+  "teaser": "三个人连夜查金主底细，结果查出个新老板，还约甜甜见面。",
+  "teaserEn": "The trio digs into the money behind it all and finds a new boss — who just invited Tiantian to meet.",
+  "previously": "甜甜蹲到买图的小号，反被人翻出三年前追车偷拍的旧照，她手滑转了截图，杰姐那边怕要连夜开会。林晚晚工作室还请她进组拍纪录片，两边背后疑似同一个金主。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "都先别刷手机了，我刚扒到几张工商信息的截图，你们绝对想不到。",
+      "en": "Stop scrolling, everyone. I just dug up some business registration screenshots — you won't believe this.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！买图骂我的号和请我进组的公司，能有什么关系？",
+      "en": "No no, listen to me! The account that bought my photos to trash me, and the company that invited me on set — how could they be connected?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "往上翻三层，两家背后是同一家投资方。截图我发群里了，自己看。",
+      "en": "Go up three layers, and both of them trace back to the same investor. Screenshots are in the group — see for yourselves.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "……还真是。所以今晚别睡了，咱们把这家投资方的底细查清楚。",
+      "en": "...It's true. So no sleeping tonight — let's dig up everything about this investor.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:di-xi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我们哥哥不可能跟这种钱扯上关系！他连综艺都要挑好几个月！",
+      "en": "Our gege would never get mixed up with money like that! He spends months just picking variety shows!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "你先看股权图，别急着破防，钱又不长在他脸上。",
+      "en": "Look at the equity chart first, don't melt down yet. The money isn't written on his face.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "这个我不能说太细……欸，不对。等等，这家投资方三个月前刚被人收购了。",
+      "en": "I can't go into too much detail on this... wait, hold on. This investor got acquired three months ago.",
+      "tone": "surprised",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shou-gou"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "被谁收购的？",
+      "en": "Acquired by whom?",
+      "tone": "curious",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:shou-gou"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "一家新公司，老板查不到什么背景。我就纳闷了，怎么突然冒出来个接盘的？",
+      "en": "A brand-new company, the boss has no traceable background. I was puzzled — where did this buyer suddenly come from?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:wo-jiu-na-men-le"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我顺着新公司往下挖了。这人发家史说不清，最近却老给佛教寺庙捐赠，还出资建造寺院。",
+      "en": "I dug into the new company. His rise is murky, but lately he keeps donating to Buddhist temples and even funding the construction of one.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "废话不多说，通稿我看了，全是\"慈悲无边\"那一套，写得跟首相出访似的。",
+      "en": "Cutting to the chase — I saw the PR pieces, all \"boundless compassion,\" written like a prime minister on a state visit.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fei-hua-bu-duo-shuo"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "无语，一座庙是多大规模啊，需要堆这么多钱进去？",
+      "en": "Unbelievable. How big does a temple need to be to swallow that much money?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "leige",
+      "text": "这就是典型的洗白流程：先捐钱修庙，再买一轮通稿，名声就回来了。",
+      "en": "That's the classic image-laundering playbook: donate to build a temple, buy a round of PR, and your reputation comes back.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xi-bai"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "可他以前抠得很。做两岸生意起家，灾区闹灾害那会儿，他连通稿都舍不得买。",
+      "en": "But he used to be stingy. He made his money in cross-strait trade, and back when disaster hit those areas, he wouldn't even buy PR coverage.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "对，旧新闻我就找到一句，提完灾区就没下文了。抠成这样，如今倒一掷千金了。",
+      "en": "Right, in old news I found just one line about the disaster zone, then nothing. Someone that stingy suddenly spending millions now.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "通稿里那些夸他的话，看得我太阳穴一突一突地疼。",
+      "en": "Reading all that praise about him in the PR pieces, my temples are literally throbbing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "白花冤枉钱！通稿买得再多，口碑也扛不住网友的显微镜。",
+      "en": "Money down the drain! No matter how much PR he buys, his reputation can't survive netizens' magnifying glasses.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:kang-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "说正经的，请甜甜进组、买图黑她，可能都是新老板试探站姐、顺便炒作的一步棋。",
+      "en": "Seriously though — inviting Tiantian on set and buying photos to smear her might both be moves by the new boss to test the fansite admin and stir up buzz.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-zheng-jing-de"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "你往好处想，这说明你拍的图值钱，人家都盯上你了。",
+      "en": "Look on the bright side — it means your photos are valuable. They've got their eyes on you.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:wang-hao-chu-xiang"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那还用说！我拍的图，整个站子第一。……我才没被吓到，谁被吓到了？",
+      "en": "Obviously! My photos are the best in the whole fandom. ...I'm not scared. Who said anything about being scared?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:na-hai-yong-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "就这？你声音都抖了。",
+      "en": "Sure you're not? Your voice is shaking.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "等……等我一下，我手机响了。有人给我发短信，自称新老板的助理。",
+      "en": "W-wait, my phone's buzzing. Someone texted me, claiming to be the new boss's assistant.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "leige",
+      "text": "念！他到底说了什么？",
+      "en": "Read it out! What did he say exactly?",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "约我明天单独见面，就回了一句：",
+      "en": "He's asking me to meet him alone tomorrow. The text just says—",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "地址呢？快说。",
+      "en": "Which address? Come on.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "我念一下……这家酒店……甜甜，这不是你三年前第一次蹲到我们哥哥的那家吗？",
+      "en": "Let me read it... this hotel... Tiantian, isn't this where you first caught our gege three years ago?",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "换你，敢不敢去碰运气？是能挖出大料，还是自己往坑里跳？",
+      "en": "If it were you, would you risk it? Dig up a huge scoop, or jump straight into the trap?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:peng-yun-qi"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:di-xi",
+      "term": "底细",
+      "pinyin": "dǐxì",
+      "meaningEn": "the inside details; the full background (of a person or thing)",
+      "register": "spoken",
+      "example": "新同事看着挺可靠，可谁也摸不清他的底细。",
+      "exampleEn": "The new colleague seems reliable, but nobody can figure out his real background.",
+      "meaningZh": "人或事情的详细内情、真实背景",
+      "usageNote": "Common when talking about investigating someone's real background. Neutral tone; often with verbs like 查、摸、打听.",
+      "level": 6
+    },
+    {
+      "id": "expr:shou-gou",
+      "term": "收购",
+      "pinyin": "shōugòu",
+      "meaningEn": "to acquire; to buy out (a company)",
+      "register": "neutral",
+      "example": "听说那家奶茶品牌被一家大公司收购了。",
+      "exampleEn": "I heard that bubble tea brand was acquired by a big company.",
+      "meaningZh": "买下别的公司或其股份",
+      "usageNote": "Standard business word; used in casual chat too when discussing companies. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:xi-bai",
+      "term": "洗白",
+      "pinyin": "xǐ bái",
+      "meaningEn": "to whitewash; to clean up one's (tarnished) image",
+      "register": "slang",
+      "example": "他出轨的新闻才过去半年，就靠一档综艺洗白了。",
+      "exampleEn": "Only half a year after the cheating scandal, he already whitewashed his image with a variety show.",
+      "meaningZh": "通过手段把坏名声或负面形象弄干净",
+      "usageNote": "Very common in entertainment gossip. Slightly cynical tone — implies the good image isn't genuine.",
+      "level": 6
+    },
+    {
+      "id": "expr:wo-jiu-na-men-le",
+      "term": "我就纳闷了",
+      "pinyin": "wǒ jiù nàmèn le",
+      "meaningEn": "I just couldn't figure it out; it puzzled me",
+      "register": "spoken",
+      "example": "我就纳闷了，这店这么难吃，怎么天天排队？",
+      "exampleEn": "I just don't get it — the food here is terrible, so why is there a line every day?",
+      "meaningZh": "表示对某事一直想不明白",
+      "usageNote": "Colloquial filler expressing confusion, often slightly complaining. Casual and light.",
+      "level": 6
+    },
+    {
+      "id": "expr:peng-yun-qi",
+      "term": "碰运气",
+      "pinyin": "pèng yùnqì",
+      "meaningEn": "to try one's luck; to take a gamble",
+      "register": "spoken",
+      "example": "没抢到票，我们打算去现场碰碰运气。",
+      "exampleEn": "We didn't get tickets, so we're planning to try our luck at the venue.",
+      "meaningZh": "抱着侥幸心理试试，结果不一定",
+      "usageNote": "Neutral, everyday. Suggests the outcome depends on luck, not skill or certainty.",
+      "level": 5
+    },
+    {
+      "id": "expr:fei-hua-bu-duo-shuo",
+      "term": "废话不多说",
+      "pinyin": "fèihuà bù duō shuō",
+      "meaningEn": "enough talk; let's get straight to the point",
+      "register": "spoken",
+      "example": "废话不多说，菜都凉了，赶紧动筷子吧！",
+      "exampleEn": "Enough talk — the food's getting cold, let's dig in!",
+      "meaningZh": "不浪费时间，直接说重点",
+      "usageNote": "Energetic and casual; used to move things along, often before announcing something or starting action.",
+      "level": 5
+    },
+    {
+      "id": "expr:kang-bu-zhu",
+      "term": "扛不住",
+      "pinyin": "káng bu zhù",
+      "meaningEn": "can't hold up under; can't withstand (pressure, attack)",
+      "register": "spoken",
+      "example": "连着加班一周，我真的扛不住了。",
+      "exampleEn": "After a week of overtime in a row, I really can't take it anymore.",
+      "meaningZh": "承受不了、抵挡不住",
+      "usageNote": "Very colloquial. Used for pressure, criticism, tiredness. Not rude.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-zheng-jing-de",
+    "expr:na-hai-yong-shuo",
+    "expr:wang-hao-chu-xiang"
+  ],
+  "mission": {
+    "question": "如果你是甜甜，敢不敢去那家酒店见新老板的人？去了是碰运气挖大料，还是自己往坑里跳？",
+    "questionEn": "If you were Tiantian, would you go meet the new boss's people at that hotel — roll the dice for a big scoop, or jump into a trap?",
+    "mustUse": [
+      "expr:peng-yun-qi",
+      "expr:xi-bai"
+    ],
+    "starter": "要是我，我就……",
+    "partnerRole": "leige"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:40:49.204Z",
+  "focus": {
+    "words": [
+      "灾害",
+      "两岸",
+      "建造",
+      "佛教",
+      "捐赠",
+      "无边",
+      "出访",
+      "首相"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9077568134171907,
+    "challengeShare": 0.1401673640167364,
+    "coverageByLevel": {
+      "1": 0.5555555555555556,
+      "2": 0.6981132075471698,
+      "3": 0.790356394129979,
+      "4": 0.8385744234800838,
+      "5": 0.870020964360587,
+      "6": 0.9077568134171907,
+      "7": 0.960167714884696
+    },
+    "aboveLevel": [
+      "扒",
+      "截",
+      "扯",
+      "顺着",
+      "寺庙",
+      "出资",
+      "庙",
+      "流程",
+      "名声",
+      "抠",
+      "文",
+      "夸",
+      "冤枉",
+      "口碑",
+      "试探",
+      "顺便",
+      "棋",
+      "值钱",
+      "盯",
+      "抖",
+      "自称",
+      "坑"
+    ],
+    "gradedAt": "2026-12-13T03:40:49.209Z"
+  }
+}

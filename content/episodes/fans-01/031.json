@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-031",
+  "seriesId": "fans-01",
+  "episode": 31,
+  "level": 6,
+  "title": "场记上热搜了",
+  "teaser": "甜甜一夜爆红，采访邀请接到手软——可热搜第一的位置，从来都坐不稳。",
+  "teaserEn": "Tiantian goes viral overnight with interview offers flooding in — but the top spot on hot search never stays safe for long.",
+  "previously": "甜甜蹲到了场记小姑娘，发现有人花钱买她的图，付钱的号是瓜田李下手下的。对方还给她发私信威胁：敢多管闲事就把她真名挂出去。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "leige",
+      "text": "来了来了！快刷新微博——场记那事上热搜第一了！",
+      "en": "I'm in, I'm in! Refresh Weibo right now — that scene-recordist thing is number one on hot search!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！我刚看了，评论一边倒，全在骂买图的那伙人！",
+      "en": "No wait, listen to me! I just checked — the comments are all one-sided, everyone's slamming the people buying the photos!",
+      "tone": "excited",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:yi-bian-dao"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "热闹程度，比菜市场吵架还热闹。评论区两边吵翻了天，但全在站场记这边。",
+      "en": "It's even livelier than a market argument. The comment section is in a total uproar, but everyone's on the scene-recordist's side.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我念一条啊：“小姑娘被吓哭那晚，想到她我胃都疼。”我也一样！我们支持的是良心！",
+      "en": "Let me read one: 'The night that girl was scared to tears, my stomach hurts just thinking about it.' Same here! We're supporting decency!",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "行了行了，眼睛都红了还嘴硬。",
+      "en": "Okay okay, your eyes are red and you're still pretending you're fine.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tiantian",
+      "text": "我才没难过！对了，好多家媒体私信我要采访我，截图都打包发我了。",
+      "en": "I'm NOT upset! Oh right, tons of media DMed me wanting interviews — they even bundled the screenshots and sent them over.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "那必须趁热打铁，今天就接！顺便到我号上做个专访，懂了吧。",
+      "en": "Then you have to strike while the iron is hot — accept today! And by the way, do an exclusive on my page first. You get it.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chen-re-da-tie"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你少来！合着绕半天是想给自己引流呢？",
+      "en": "Oh save it! So all that was just you fishing for traffic for your own page?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ni-shao-lai"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "我说句实话啊，越红越该低调。现在一边倒，是因为大家还不知道她是谁。",
+      "en": "Let me be honest — the redder you get, the more you should keep a low profile. It's one-sided now because nobody knows who she is yet.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-bian-dao",
+        "expr:di-diao"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "等“挂真名”那事一发酵，风向一翻，两侧比谁都快。说话留点余地，别把话讲死。",
+      "en": "Once the 'real name' thing blows up, the wind flips and both sides switch faster than anyone. Leave yourself some room — don't speak in absolutes.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tiantian",
+      "text": "用不着你管！你又不追星，追星对我们来说跟宗教差不多，你不懂。",
+      "en": "You don't need to manage me! You don't even follow celebs — for us it's almost like a religion, you wouldn't get it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "至于吗，我说一句你就炸。",
+      "en": "Really? Is that necessary? One sentence from me and you explode.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhi-yu-ma"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "哎哎，两位别吵，甜甜也有她的道理嘛，小鱼也别——",
+      "en": "Hey hey, stop it you two. Tiantian has her point too, and Xiaoyu, don't—",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你少来！你这是拉偏架，明明帮着他说话。",
+      "en": "Save it! You're taking sides while pretending to mediate — clearly you're backing him up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ni-shao-lai",
+        "expr:la-pian-jia"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "冤枉啊！行行行，我先撤，我去楼下买条鱼炖汤，眼不见为净。",
+      "en": "I'm wrongly accused! Fine, fine, I'm out — going downstairs to buy a fish for soup, out of sight out of mind.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……唉，其实小鱼你说得对。那号以前就爱传闲话，还专门给别人下绊子。",
+      "en": "...Sigh, fine, Xiaoyu, you're right. That account always spreads gossip and specifically trips people up.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xia-ban-zi",
+        "expr:chuan-xian-hua"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "我人还没走远呢！据我所知啊——这个我不能说太细——那个号手头紧，就缺热度。",
+      "en": "I hadn't gone far yet! As far as I know — can't go into too much detail — that account is strapped for cash and desperate for clout.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "证据呢？",
+      "en": "Where's the evidence?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "懂的都懂！他们连少儿频道的账号都买过流量，那操作可真行。",
+      "en": "Those who know, know! They've even bought traffic on kids' channel accounts — that's really something.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ke-zhen-xing"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "整天买流量搞这些，我又不是好惹的，凭什么被他们威胁？对了，还有个号传杰姐是司长家亲戚，编得跟真的似的。",
+      "en": "Buying traffic and pulling stunts like that? I'm not one to mess with — why should they get to threaten me? Oh, and there's an account claiming Jie-jie is some bureau chief's relative, written like it's real.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "就这？你们圈子的剧本，少儿频道都不敢这么演。",
+      "en": "That's it? Your circle's scripts — even a kids' channel wouldn't dare air them.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tiantian",
+      "text": "少看热闹。哎不对，磊哥你别走，快帮我刷新，我看评论区怎么突然安静了？",
+      "en": "Stop enjoying the show. Wait — Leige, don't leave, refresh it for me, why did the comments suddenly go quiet?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "leige",
+      "text": "……完了。一个大号刚发文：“甜甜当年也偷拍过，凭什么装好人？”配图是她三年前的旧图。",
+      "en": "...We're done for. A big account just posted: 'Tiantian also secretly took photos back then — how does she get to play the good guy?' With photos of her from three years ago.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那是我拍我们哥哥的第一年……语音房怎么全跑了，你们俩说话啊！",
+      "en": "That was the first year I photographed our gege... Why did everyone just bail from the voice room? Say something, you two!",
+      "tone": "surprised",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:chen-re-da-tie",
+      "term": "趁热打铁",
+      "pinyin": "chèn rè dǎ tiě",
+      "meaningEn": "to strike while the iron is hot; seize the moment",
+      "register": "spoken",
+      "example": "他刚拿了比赛冠军，教练让他趁热打铁多接几个代言。",
+      "exampleEn": "He'd just won the championship, so his coach urged him to strike while the iron was hot and take on more endorsements.",
+      "meaningZh": "抓住有利时机马上行动",
+      "usageNote": "Common everyday idiom, friendly and motivating. Use when urging someone to act before an opportunity cools down.",
+      "level": 5
+    },
+    {
+      "id": "expr:yi-bian-dao",
+      "term": "一边倒",
+      "pinyin": "yì biān dǎo",
+      "meaningEn": "one-sided; everyone taking the same side",
+      "register": "spoken",
+      "example": "比赛刚开场就一边倒了，客队完全没还手之力。",
+      "exampleEn": "The match became completely one-sided right after kickoff — the away team had no chance to fight back.",
+      "meaningZh": "意见或形势完全倾向一方",
+      "usageNote": "Very common when describing comment sections, votes, or matches. Neutral tone, no rudeness.",
+      "level": 5
+    },
+    {
+      "id": "expr:di-diao",
+      "term": "低调",
+      "pinyin": "dī diào",
+      "meaningEn": "to keep a low profile; low-key",
+      "register": "spoken",
+      "example": "他中了五百万，家里人劝他先低调一段时间再说。",
+      "exampleEn": "He won five million in the lottery, and his family told him to keep a low profile for a while first.",
+      "meaningZh": "不张扬、不引人注意",
+      "usageNote": "Everyday word, often used as advice. Saying someone should 低调 can be friendly or slightly critical depending on tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-shao-lai",
+      "term": "你少来",
+      "pinyin": "nǐ shǎo lái",
+      "meaningEn": "oh, cut it out; save it (dismissing someone's excuse or tease)",
+      "register": "spoken",
+      "example": "“我今天加班所以忘了买礼物。”“你少来，你就是忘了。”",
+      "exampleEn": "'I forgot your gift because of overtime.' 'Cut it out — you just forgot.'",
+      "meaningZh": "别来这套，我不信你的话",
+      "usageNote": "Casual and a bit blunt, but usually between close friends who are teasing each other. Not seriously rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:ke-zhen-xing",
+      "term": "可真行",
+      "pinyin": "kě zhēn xíng",
+      "meaningEn": "wow, that's really something (sarcastic)",
+      "register": "spoken",
+      "example": "借我的车开还把我油箱抽空，你可真行。",
+      "exampleEn": "You borrowed my car and drained the tank — wow, that's really something.",
+      "meaningZh": "反话，表示不满或讽刺",
+      "usageNote": "Sarcastic, mildly annoyed. Use it when someone does something shameless or ridiculous. Not offensive among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhi-yu-ma",
+      "term": "至于吗",
+      "pinyin": "zhì yú ma",
+      "meaningEn": "is it really necessary? is it worth it? (questioning an overreaction)",
+      "register": "spoken",
+      "example": "排队三小时买杯奶茶？至于吗。",
+      "exampleEn": "Queueing three hours for a cup of milk tea? Is it really worth it?",
+      "meaningZh": "表示觉得对方反应过度",
+      "usageNote": "Casual, slightly deflating. Use when someone's reaction seems disproportionate. Can sound dismissive if said coldly.",
+      "level": 5
+    },
+    {
+      "id": "expr:xia-ban-zi",
+      "term": "下绊子",
+      "pinyin": "xià bàn zi",
+      "meaningEn": "to secretly trip someone up; sabotage behind the scenes",
+      "register": "spoken",
+      "example": "他表面跟你称兄道弟，背地里专门给你下绊子。",
+      "exampleEn": "He acts like your best friend to your face while secretly setting traps for you behind your back.",
+      "meaningZh": "暗中使坏，让人栽跟头",
+      "usageNote": "Vivid spoken expression, mildly negative. Describes hidden sabotage, often in competitive situations.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:chuan-xian-hua",
+    "expr:la-pian-jia"
+  ],
+  "mission": {
+    "question": "要是你收到一堆采访邀请，你会趁热打铁接了，还是学小鱼低调处理？站个队，说说你的道理。",
+    "questionEn": "If you suddenly got a flood of interview requests, would you strike while the iron is hot, or keep a low profile like Xiaoyu? Pick a side and explain.",
+    "mustUse": [
+      "expr:chen-re-da-tie",
+      "expr:di-diao"
+    ],
+    "starter": "我站……这边，因为趁热打铁的话……",
+    "partnerRole": "leige"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:37:03.406Z",
+  "focus": {
+    "words": [
+      "司长",
+      "宗教",
+      "两侧",
+      "少儿"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9234338747099768,
+    "challengeShare": 0.12211981566820276,
+    "coverageByLevel": {
+      "1": 0.5707656612529002,
+      "2": 0.7192575406032483,
+      "3": 0.8120649651972158,
+      "4": 0.8445475638051044,
+      "5": 0.8979118329466357,
+      "6": 0.9234338747099768,
+      "7": 0.9837587006960556
+    },
+    "aboveLevel": [
+      "刷新",
+      "菜市场",
+      "良心",
+      "截",
+      "顺便",
+      "实话",
+      "不知",
+      "发酵",
+      "余地",
+      "哎",
+      "冤枉",
+      "撤",
+      "炖",
+      "唉",
+      "手头",
+      "账号",
+      "流量",
+      "惹",
+      "亲戚",
+      "圈子",
+      "看热闹",
+      "文"
+    ],
+    "gradedAt": "2026-12-13T03:37:03.416Z"
+  }
+}
