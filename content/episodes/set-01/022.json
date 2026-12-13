@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-022",
+  "seriesId": "set-01",
+  "episode": 22,
+  "level": 6,
+  "title": "停电之夜",
+  "teaser": "全场黑灯瞎火，最被看不起的新灯光师摸黑把电接回来了，大飞当场服气。",
+  "teaserEn": "A blackout hits during the night shoot — the rookie electrician everyone doubted restores power alone, and Dafei finally admits he was wrong.",
+  "previously": "上一集，新来的灯光师自称是老赵亲自推荐的徒弟，可老赵一个字都没跟大家提过，大飞他们都在猜他到底在瞒什么。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "我的天！怎么全黑了？！发电机呢？谁去问问供给怎么回事？",
+      "en": "Oh my god! Why is everything dark?! Where's the generator? Can someone ask what happened to the power supply?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "别挤别挤，我手机呢……哎，谁踩我脚了！",
+      "en": "Don't push, don't push... where's my phone... hey, someone stepped on my foot!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "听见没，胖哥都吼上了，明天再停电，他能把线缆啃了。",
+      "en": "You hear that? Pang-ge is already roaring. One more blackout tomorrow and he'll chew through the cables.",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你小点声。哎，我一直想问，新灯光师那事儿，你不是拍胸脯说他肯定糊弄事儿吗？",
+      "en": "Keep it down. Hey, I've been meaning to ask — about the new electrician, didn't you swear up and down he'd just be going through the motions?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:pai-xiong-pu",
+        "expr:hu-nong-shir"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "对啊，你猜怎么着，我看他连配电箱都不敢碰，八成是走关系混进来的。",
+      "en": "Exactly, guess what — he doesn't even dare touch the distribution box. Nine out of ten, he got in through connections.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "可万一是你捕风捉影呢？老赵好歹推荐过他。",
+      "en": "But what if you were just chasing rumors? Lao Zhao did recommend him, after all.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-feng-zhuo-ying"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "推荐？老赵嘴比保险柜还严。反正我就是觉得，这小子看着就没谱儿。",
+      "en": "Recommended? Lao Zhao's mouth is tighter than a safe. Anyway, I just feel this kid looks like he doesn't know what he's doing.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:mei-pur"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "哎，你看那边，就他一个人不慌，打着手电往配电箱走。",
+      "en": "Hey, look over there — he's the only one not panicking. He's heading to the box with a flashlight.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我跟你说，他一步一步排查，连顺序都不乱。这不就叫临危不乱吗？我都记本子上了。",
+      "en": "Honestly, he's checking line by line, perfectly in order. Isn't this exactly 'calm in a crisis'? I wrote it down in my notebook.",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:lin-wei-bu-luan"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "先别夸，十五分钟了，他要是修不好，咱俩都得赔胖哥的嗓子。",
+      "en": "Don't praise him yet. It's been fifteen minutes — if he can't fix it, we'll both pay for Pang-ge's ruined throat.",
+      "tone": "teasing",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "亮了！灯全亮了！",
+      "en": "It's on! All the lights are on!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天……胖哥当场就喊'再来一条'，这心情转得比灯还快。",
+      "en": "Oh my god... Pang-ge is already shouting 'again from the top.' His mood flips faster than the lights.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我就说嘛，人家第一是懂行，第二是真冷静。",
+      "en": "See, I told you. First, he knows his stuff; second, he's genuinely calm.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "这小子，还真有两下子。我服气了，行了吧？",
+      "en": "This kid's actually got real skills. I admit I was wrong, okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:you-liang-xia-zi",
+        "expr:fu-qi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "果不其然吧？我本子上还记着你上午的原话呢，要不要我念一遍？",
+      "en": "Just as I predicted, right? I still have your exact words from this morning in my notebook. Want me to read them out?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:guo-bu-qi-ran"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "别念别念！我这人就是嘴硬，心里早服了。你说我要不要买瓶水赔个不是？",
+      "en": "Don't read it! I'm all talk — I was already convinced deep down. Should I buy him a drink to apologize?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你去他八成抹不开面子，还是我去，我顺手把本子带过去，让他签个名。",
+      "en": "If you go, he'll probably feel too awkward to accept. I'll go instead — I'll bring my notebook along and get his autograph.",
+      "tone": "excited",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:mo-bu-kai-mian-zi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "诶，你等会儿……刚才黑着的时候，我好像听见他打电话，喊了一声'师父'。",
+      "en": "Hey, wait a second... during the blackout I think I heard him on the phone call someone 'master.'",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "师父？剧组里谁当得起他叫师父？",
+      "en": "Master? Who on this crew could be his master?",
+      "tone": "curious",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "我也没听清。明儿……不，今晚收工我就去套话。",
+      "en": "I couldn't hear clearly either. Tomorrow... no, tonight after wrap, I'll go fish for answers.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "诶，别卖关子了——他到底是不是老赵的徒弟啊？",
+      "en": "Hey, quit stalling — is he actually Lao Zhao's apprentice or not?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "dafei",
+      "text": "你要真想知道，你也猜猜——你觉得谁是他电话里那位？",
+      "en": "If you really want to know, take a guess yourself — who do you think was on the other end of that call?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:lin-wei-bu-luan",
+      "term": "临危不乱",
+      "pinyin": "lín wēi bù luàn",
+      "meaningEn": "to stay calm in a crisis",
+      "register": "spoken",
+      "example": "面试官追问刁钻问题时，她临危不乱，答案一条一条说得很清楚。",
+      "exampleEn": "When the interviewer pressed her with tricky questions, she stayed calm and answered each one clearly.",
+      "meaningZh": "遇到危险或紧急情况时保持镇定，不慌乱",
+      "usageNote": "四字成语，口语和书面都可用，多带赞赏语气，形容人在紧急关头冷静可靠。",
+      "level": 6
+    },
+    {
+      "id": "expr:you-liang-xia-zi",
+      "term": "有两下子",
+      "pinyin": "yǒu liǎng xiàzi",
+      "meaningEn": "to actually have real skills; to be pretty capable",
+      "register": "spoken",
+      "example": "别看小王刚来一个月，修电脑还真有两下子。",
+      "exampleEn": "Xiao Wang's only been here a month, but he's actually pretty good at fixing computers.",
+      "meaningZh": "确实有本事、有真功夫",
+      "usageNote": "口语夸人常用，多用于之前低估了对方、现在承认对方有本事的时候，语气亲切带点惊讶。",
+      "level": 5
+    },
+    {
+      "id": "expr:fu-qi",
+      "term": "服气",
+      "pinyin": "fú qi",
+      "meaningEn": "to concede; to genuinely admit someone is better",
+      "register": "spoken",
+      "example": "他做的红烧肉比我妈的还好吃，我是真服气了。",
+      "exampleEn": "His braised pork is even better than my mom's — I genuinely have to hand it to him.",
+      "meaningZh": "真心佩服、认输",
+      "usageNote": "口语常用，表示心服口服地承认对方比自己强，常出现在打赌、较劲之后。",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-pur",
+      "term": "没谱儿",
+      "pinyin": "méi pǔr",
+      "meaningEn": "unreliable; not dependable; no certainty",
+      "register": "spoken",
+      "example": "约好八点他十点才到，这人做事太没谱儿了。",
+      "exampleEn": "We agreed on eight and he showed up at ten — this guy is so unreliable.",
+      "meaningZh": "不靠谱、心里没把握或说话做事让人不放心",
+      "usageNote": "北方口语，很常用，评价人不可靠或事情没把握，带一点轻视，熟人之间说没关系。",
+      "level": 5
+    },
+    {
+      "id": "expr:guo-bu-qi-ran",
+      "term": "果不其然",
+      "pinyin": "guǒ bù qí rán",
+      "meaningEn": "just as expected; sure enough",
+      "register": "neutral",
+      "example": "天气预报说有雨，果不其然，出门十分钟就下起来了。",
+      "exampleEn": "The forecast said rain, and sure enough, it started pouring ten minutes after I left.",
+      "meaningZh": "事情果然和预料的一样",
+      "usageNote": "略带书面的口语，用在事情印证了之前的猜测时，常带一点得意或感慨。",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-feng-zhuo-ying",
+      "term": "捕风捉影",
+      "pinyin": "bǔ fēng zhuō yǐng",
+      "meaningEn": "to chase rumors with no solid basis; to make groundless accusations",
+      "register": "neutral",
+      "example": "你别听办公室那些人瞎说，他们全是捕风捉影。",
+      "exampleEn": "Don't listen to the office gossip — none of it has any basis.",
+      "meaningZh": "说话做事没有根据，只凭一点风声就乱猜",
+      "usageNote": "成语，用来批评别人乱传消息、瞎猜测，语气偏否定，朋友间也可以半开玩笑地用。",
+      "level": 6
+    },
+    {
+      "id": "expr:mo-bu-kai-mian-zi",
+      "term": "抹不开面子",
+      "pinyin": "mǒ bu kāi miànzi",
+      "meaningEn": "to feel too embarrassed to do something; unable to get past one's pride or awkwardness",
+      "register": "spoken",
+      "example": "他明明想借车，就是抹不开面子，最后也没开口。",
+      "exampleEn": "He clearly wanted to borrow the car, but he was too embarrassed to ask.",
+      "meaningZh": "因为不好意思、碍于情面，不好意思开口或接受",
+      "usageNote": "非常口语，形容因为顾及脸面而不好意思做某事，比如拒绝别人、道歉或接受道歉。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:pai-xiong-pu",
+    "expr:hu-nong-shir"
+  ],
+  "mission": {
+    "question": "大飞听到新灯光师在电话里喊'师父'——你觉得那位师父是谁？用'果不其然'或者'有两下子'说说你的猜测。",
+    "questionEn": "Dafei heard the rookie call someone 'master' on the phone — who do you think it is? Share your guess using 'guǒ bù qí rán' or 'yǒu liǎng xiàzi.'",
+    "mustUse": [
+      "expr:guo-bu-qi-ran",
+      "expr:you-liang-xia-zi"
+    ],
+    "starter": "果不其然，他肯定是……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:15:13.859Z",
+  "focus": {
+    "words": [
+      "供给"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9324324324324325,
+    "challengeShare": 0.11590296495956873,
+    "coverageByLevel": {
+      "1": 0.6513513513513514,
+      "2": 0.7783783783783784,
+      "3": 0.8432432432432433,
+      "4": 0.8621621621621621,
+      "5": 0.9027027027027027,
+      "6": 0.9324324324324325,
+      "7": 0.972972972972973
+    },
+    "aboveLevel": [
+      "发电机",
+      "哎",
+      "吼",
+      "停电",
+      "啃",
+      "好歹",
+      "推荐",
+      "着手",
+      "夸",
+      "嗓子",
+      "顺手",
+      "剧组"
+    ],
+    "gradedAt": "2026-12-13T03:15:13.866Z"
+  }
+}

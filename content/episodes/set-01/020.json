@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-020",
+  "seriesId": "set-01",
+  "episode": 20,
+  "level": 6,
+  "title": "这事瞒不住",
+  "teaser": "胖哥的检查结果出来了，小七和大飞拿不定主意：这事到底要不要让全组知道？",
+  "teaserEn": "The test results are out. Xiaoqi and Dafei can't decide: should they tell the whole crew?",
+  "previously": "钱总突然打电话，说第三部让小七当导演，大家猜不透他葫芦里卖的什么药。上一集结尾，胖哥一周三次进出医院，什么都不肯说。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "小七，你先别声张。我刚从胖哥助理那儿套出来的——这周他去医院不是陪家人，是查自己，脸色好似纸一样白。",
+      "en": "Xiaoqi, don't tell anyone yet. I just got it out of Pangzi's assistant—he's been going to the hospital for himself, not for family. His face was white as paper.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上记着呢。他这一周就是不对劲：饭不吃，烟掐了，连'再来一条'都少喊了一半。",
+      "en": "I've got it in my notebook. He's been off all week: no food, quit smoking, and he's shouting 'one more take' half as much.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "所以这事根本瞒不住，早晚得传开。",
+      "en": "So there's no hiding this. It'll get out sooner or later.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:man-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第一，身体不对；第二，情绪不对。越想越觉得有诈——不对，是真有事，他就是在硬撑，怕耽误剧组。",
+      "en": "One, his body's off. Two, his mood's off. The more I think, the more it smells fishy—no wait, it IS something real. He's just toughing it out, afraid of holding up the shoot.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ying-cheng",
+        "expr:you-zha"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "要不我去探望一趟？",
+      "en": "Maybe I should go pay him a visit?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你？胖哥嘴严得很，你一去问，他八成打哈哈糊弄过去。",
+      "en": "You? Pangzi's tight-lipped as it gets. You ask, he'll just chuckle and dodge it.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "行吧……那回头他还得嫌咱们小题大做。",
+      "en": "Fine... he'd probably just say we're making a mountain out of a molehill.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:xiao-ti-da-zuo"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "对。咱要是再添油加醋，等这事传开了才叫麻烦。说吧怕伤他面子，不说吧万一真出事呢……",
+      "en": "Exactly. And if we start adding fuel to the flames and it spreads, that's even worse. Tell people—we hurt his pride. Stay quiet—what if it's serious?",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chuan-kai-le",
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "哎，大飞，你说组里别人真一点没察觉？",
+      "en": "Hey, Dafei, are you sure nobody else in the crew has noticed anything?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "这就是我憋不住要跟你说的——道具组老李他们已经在嘀咕了。你再想想钱总那步棋：突然让你当第三部导演，说不定就是提前打预防针。",
+      "en": "That's exactly why I can't hold it in—old Li from props is already whispering. And think about Qian's move: suddenly making you director of Part Three. Maybe it's a heads-up in advance.",
+      "tone": "setup",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bie-bu-zhu",
+        "expr:da-yu-fang-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "钱总葫芦里卖的什么药，我到现在也看不透。……不行，我先问问老赵。",
+      "en": "I still can't see through whatever Qian is up to.... Okay, let me call Lao Zhao first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-bu-tou"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "老赵，胖哥的事，你听说没？",
+      "en": "Lao Zhao, have you heard about Pangzi?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）剧组嘛，什么事都有。这种事，得他自己摊牌。你们别急着挑明。",
+      "en": "(on the phone) Film crews—anything can happen. For this kind of thing, he has to come clean himself. Don't rush to spell it out.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那万一出事怎么办？",
+      "en": "But what if something actually happens?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）万一？少说话，多干活，天塌不下来。",
+      "en": "(on the phone) What if? Talk less, work more. The sky isn't falling.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "挂了。就这几句，我反而更纠结了。",
+      "en": "Okay, hung up. That's all he said, and now I'm even more torn.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "剧组嘛，就跟海洋似的，海底有什么，你在岸上哪看得见。",
+      "en": "Crews are like the ocean—who on the shore can see what's at the bottom?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "行，那就先装不知道。第一，照常干活；第二，谁问都说没事。下午不是还有王后游行的戏吗？",
+      "en": "Fine, then we play dumb. One, work as usual. Two, anyone asks—nothing's wrong. Isn't there that queen's street procession scene this afternoon?",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "对，布告上写了，戏拍完之前，此处机动车禁停。先干活，八卦散场再说。",
+      "en": "Right, the notice says motor vehicles can't park here until the shoot's done. Work first, gossip after wrap.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "对了，明天妇女节，组里女同胞能歇半天，场记板我就少打几下了。",
+      "en": "Oh right, tomorrow's Women's Day—the women on the crew get a half day off. Fewer claps on the clapperboard for me.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "（手机一震）我的天。",
+      "en": "(phone buzzes) Oh my god.",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "怎么了？你脸色跟刚才说胖哥似的。",
+      "en": "What? Your face looks exactly like when you told me about Pangzi.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "组群里有人发照片——白露拎着果篮，站在医院走廊，迎面……",
+      "en": "Someone posted a photo in the crew group—Bailu, holding a fruit basket in the hospital corridor, walking straight toward...",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，正好跟胖哥打了个照面？",
+      "en": "No way—she ran right into Pangzi face to face?",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "胖哥嘴严没用喽，这回撞上的是白露。",
+      "en": "Pangzi's tight lips are useless now—this time it's Bailu he ran into.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我就说嘛，这事瞒不住。要是你现在是小七，你是假装没看见，还是赶紧追过去问问？",
+      "en": "See? Told you—there's no hiding this. If you were me right now, would you pretend you saw nothing, or hurry over and ask?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:man-bu-zhu"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:man-bu-zhu",
+      "term": "瞒不住",
+      "pinyin": "mán bu zhù",
+      "meaningEn": "can't keep it hidden; the secret will get out",
+      "register": "spoken",
+      "example": "这消息一天之内传遍全公司，根本瞒不住。",
+      "exampleEn": "The news spread through the whole company within a day—there was no hiding it.",
+      "meaningZh": "隐瞒不住，事情迟早会暴露",
+      "usageNote": "Very common and neutral. Use when you believe a secret will inevitably come out; no rude tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:ying-cheng",
+      "term": "硬撑",
+      "pinyin": "yìng chēng",
+      "meaningEn": "to force oneself to hold on; to tough it out",
+      "register": "spoken",
+      "example": "他都发烧三十九度了还硬撑着上班。",
+      "exampleEn": "He had a 39-degree fever but still forced himself to go to work.",
+      "meaningZh": "明明撑不住了还勉强坚持",
+      "usageNote": "Used when someone pushes through illness or trouble instead of admitting weakness; slightly caring or critical tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-yan",
+      "term": "嘴严",
+      "pinyin": "zuǐ yán",
+      "meaningEn": "tight-lipped; good at keeping secrets",
+      "register": "spoken",
+      "example": "放心跟她说，她嘴严，从不往外传。",
+      "exampleEn": "Tell her freely—she's discreet and never spreads things around.",
+      "meaningZh": "不随便把事情说出去",
+      "usageNote": "A compliment when describing someone trustworthy; often used with 很.",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-bu-zhu",
+      "term": "憋不住",
+      "pinyin": "biē bu zhù",
+      "meaningEn": "can't hold it in; bursting to say something",
+      "register": "spoken",
+      "example": "这个秘密我憋不住了，必须找人说一说。",
+      "exampleEn": "I can't keep this secret in anymore—I have to tell someone.",
+      "meaningZh": "心里的话忍不住要说出来",
+      "usageNote": "Very colloquial, often about secrets or laughter that can't be contained.",
+      "level": 5
+    },
+    {
+      "id": "expr:chuan-kai-le",
+      "term": "传开了",
+      "pinyin": "chuán kāi le",
+      "meaningEn": "it has spread; word got around",
+      "register": "spoken",
+      "example": "他俩分手的事在朋友圈里传开了。",
+      "exampleEn": "Word that they broke up spread through the whole friend circle.",
+      "meaningZh": "消息扩散开了，很多人都知道了",
+      "usageNote": "Neutral, describes news spreading through a group or community.",
+      "level": 5
+    },
+    {
+      "id": "expr:xiao-ti-da-zuo",
+      "term": "小题大做",
+      "pinyin": "xiǎo tí dà zuò",
+      "meaningEn": "to make a mountain out of a molehill",
+      "register": "spoken",
+      "example": "不就是迟到五分钟嘛，用得着开会批评？真是小题大做。",
+      "exampleEn": "So he was five minutes late—did you really need a meeting about it? That's overdoing it.",
+      "meaningZh": "把小事当成大事来处理",
+      "usageNote": "Slightly critical, used when someone overreacts to something minor.",
+      "level": 6
+    },
+    {
+      "id": "expr:tian-you-jia-cu",
+      "term": "添油加醋",
+      "pinyin": "tiān yóu jiā cù",
+      "meaningEn": "to embellish and exaggerate when retelling",
+      "register": "spoken",
+      "example": "他把那点小事说得天花乱坠，全是他添油加醋。",
+      "exampleEn": "He blew that tiny incident way up—total embellishment on his part.",
+      "meaningZh": "转述时故意夸张、加料",
+      "usageNote": "Critical but not rude; describes gossip getting distorted as it spreads.",
+      "level": 6
+    },
+    {
+      "id": "expr:tan-pai",
+      "term": "摊牌",
+      "pinyin": "tān pái",
+      "meaningEn": "to lay one's cards on the table; to come clean",
+      "register": "spoken",
+      "example": "再拖下去没意思，今晚我跟他们摊牌。",
+      "exampleEn": "Dragging it on is pointless—tonight I'll lay my cards on the table.",
+      "meaningZh": "把真实的想法或底细公开说出来",
+      "usageNote": "Used both in conflicts and for revealing hidden facts; fairly strong.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:you-zha",
+    "expr:kan-bu-tou",
+    "expr:da-yu-fang-zhen"
+  ],
+  "mission": {
+    "question": "如果你是小七，胖哥的身体出问题了，你会直接找他挑明，还是装不知道等他自己摊牌？",
+    "questionEn": "If you were Xiaoqi, would you confront Pangzi directly about his health, or pretend not to know and wait for him to come clean?",
+    "mustUse": [
+      "expr:man-bu-zhu"
+    ],
+    "starter": "我要是小七，肯定左右为难……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:13:25.149Z",
+  "focus": {
+    "words": [
+      "好似",
+      "妇女",
+      "此处",
+      "机动车",
+      "游行",
+      "海洋",
+      "王后"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9170731707317074,
+    "challengeShare": 0.1435523114355231,
+    "coverageByLevel": {
+      "1": 0.5975609756097561,
+      "2": 0.7292682926829268,
+      "3": 0.8097560975609757,
+      "4": 0.8365853658536585,
+      "5": 0.8658536585365854,
+      "6": 0.9170731707317074,
+      "7": 0.9707317073170731
+    },
+    "aboveLevel": [
+      "掐",
+      "耽误",
+      "剧组",
+      "要不",
+      "探望",
+      "糊",
+      "哎",
+      "察觉",
+      "道具",
+      "棋",
+      "塌",
+      "不知",
+      "照常",
+      "告",
+      "八卦",
+      "震",
+      "拎",
+      "走廊",
+      "迎面",
+      "假装"
+    ],
+    "gradedAt": "2026-12-13T03:13:25.156Z"
+  }
+}

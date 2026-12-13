@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-021",
+  "seriesId": "set-01",
+  "episode": 21,
+  "level": 6,
+  "title": "新来的愣头青",
+  "teaser": "新灯光师一来就跟大飞杠上了，全组都念叨老赵，结果他一句话让所有人愣住。",
+  "teaserEn": "The new gaffer clashes with Dafei from day one — until he drops a line nobody saw coming.",
+  "previously": "钱总突然宣布第三部让小七当导演，胖哥一周三次进出医院却什么都不说。上一集结尾，白露正好撞见刚出医院的胖哥。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，我实在憋不住了，白露到底跟胖哥说了什么？整个组都在打听。",
+      "en": "I have to tell you, I can't hold it in anymore — what did Bai Lu say to Director Pang? The whole crew's asking around.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上记着呢，胖哥答应过保密。第一，这事不能再传；第二，你别到处问，越问越像真有事。",
+      "en": "It's in my notebook — Pang promised to keep it secret. First, this can't spread. Second, stop asking around; the more you ask, the more it looks like something's really wrong.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "他上周还捂着腰直喊疼呢，今天就装没事？这事儿遮瑕都盖不住。",
+      "en": "He was clutching his back moaning about the pain just last week, and now he's pretending nothing's wrong? No concealer could cover this up.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "嘘——别说了。哎，新来的灯光师呢？第一天怎么没见人？",
+      "en": "Shh, enough. Hey, where's the new gaffer? It's his first day and he's nowhere to be seen.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "来了来了，你猜怎么着，他刚才跟我说，老赵那套他三天就学会了。",
+      "en": "Oh he's here — guess what, he just told me he learned Lao Zhao's whole approach in three days.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧？口气这么大。老赵带过多少徒弟，人家收徒的时候都比你谦虚。",
+      "en": "No way? That's a big mouth. Lao Zhao's trained tons of apprentices — even he was more humble than this when taking on students.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "他拍胸脯保证每条一条过，结果补光糙得跟糊弄事儿似的，我这边的粉都反光了！",
+      "en": "He swore up and down every take would be one-take clean, but his fill light is so sloppy it's like he's just going through the motions — my makeup's reflecting light!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:hu-nong-shir",
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）剧组嘛，什么事都有。他这脾气像我年轻的时候，你别一杆子打死。",
+      "en": "(On the phone) Crews, you know — anything can happen. His temper's like mine when I was young; don't write him off completely.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "老赵你还护着他？我干化妆十五年，看脸就知道谁认真谁敷衍。",
+      "en": "Zhao, you're defending him? Fifteen years doing makeup — I can tell from a face who's serious and who's phoning it in.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）年轻人嘛，跟着老师傅干过的，你先看他跟在谁后头学艺，再下结论。",
+      "en": "(On the phone) He's young. Ask first who he apprenticed under and who he followed while learning, then judge.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "那小子年轻气盛，一句不让，说我一个化妆的少对灯光指手画脚，差点当场翻脸。",
+      "en": "That kid's young and hot-blooded, wouldn't give an inch — told me, a makeup artist, to stop meddling in lighting. We nearly fell out on the spot.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nian-qing-qi-sheng",
+        "expr:fan-lian"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "然后呢？",
+      "en": "Then what?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "胖哥一句'开机'，俩人才把火压下去。我告诉你，他迟早被剧组治得服服帖帖。",
+      "en": "Pang yelled 'rolling' and that doused the fire. Mark my words, this crew will whip him into shape eventually.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "（打电话）赵师傅，这小伙到底靠谱吗？",
+      "en": "(Calling) Master Zhao, is this kid actually reliable?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）年轻人较真是好事。灯光这行，怕的不是吵，怕的是什么都无所谓。",
+      "en": "(On the phone) Being scrupulous is a good thing in young people. In lighting, what's scary isn't arguing — it's not caring about anything.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "后来那条光打得差点废了，重打的时候他倒有点不服气，不过打完确实像样多了。",
+      "en": "Later, one lighting setup nearly ruined the take; redoing it he seemed a bit reluctant to admit fault, but the result did look much better.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-fu-qi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，我给小七讲这事儿的时候稍微添油加醋了一点，你还真当这小子能青出于蓝啊？",
+      "en": "I admit I spiced things up a bit when I told Xiao Qi the story — you really think this kid could surpass his master?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qing-chu-yu-lan",
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，我本子上记着呢——他简历上推荐人那栏是空的。一个学徒，怎么会没人推荐？",
+      "en": "Wait, it's in my notebook — the 'reference' line on his résumé is blank. How can an apprentice have no one vouching for him?",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，该不会是编的吧？这种空降的人我见多了。",
+      "en": "Oh my god, did he make it all up? I've seen plenty of people just parachuted in like that.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我忍不住了，我直接去问他。都别说话啊。",
+      "en": "I can't help it, I'm going to ask him straight. Everyone quiet.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那个……你简历上推荐人怎么是空的？谁推荐你来的？",
+      "en": "Um… why is the reference line on your résumé empty? Who recommended you here?",
+      "tone": "curious",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你猜他说什么？他说他就是老赵的徒弟，老赵亲自推荐来的。",
+      "en": "Guess what he said? He said he's Lao Zhao's apprentice — Lao Zhao recommended him personally.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "……那老赵怎么一个字都没提过？他到底在憋什么大招？",
+      "en": "…Then why didn't Lao Zhao breathe a word? What is he sitting on?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "如果是真的，那大飞你刚才那些话，是不是全说错了？你觉得老赵为什么要瞒着大家？",
+      "en": "If it's true, Dafei, everything you just said was wrong, huh? So why do you think Zhao kept it from everyone?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:nian-qing-qi-sheng",
+      "term": "年轻气盛",
+      "pinyin": "niánqīng qìshèng",
+      "meaningEn": "young and full of spirit / hot-blooded; prone to arguing because of youth",
+      "register": "spoken",
+      "example": "他刚工作时年轻气盛，跟老板吵过好几回，现在稳重多了。",
+      "exampleEn": "When he first started working he was young and fiery, arguing with his boss several times; he's much steadier now.",
+      "meaningZh": "年纪轻，血气方刚，容易冲动、好胜",
+      "usageNote": "Often used with a mild tone of understanding or excuse, not harsh; implies the person may mellow with age.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-fu-qi",
+      "term": "不服气",
+      "pinyin": "bù fúqì",
+      "meaningEn": "unconvinced; unwilling to accept defeat or someone's superiority",
+      "register": "spoken",
+      "example": "比赛输了他还不太服气，天天加练，就等着下次赢回来。",
+      "exampleEn": "He wasn't quite ready to accept losing the match — he trains extra every day, just waiting to win it back.",
+      "meaningZh": "不服输，觉得不公平或自己并不比别人差",
+      "usageNote": "Very common everyday phrase; neutral, often used about redoing something to prove oneself.",
+      "level": 5
+    },
+    {
+      "id": "expr:hu-nong-shir",
+      "term": "糊弄事儿",
+      "pinyin": "hùnong shìr",
+      "meaningEn": "to just go through the motions; do a sloppy job to get by",
+      "register": "slang",
+      "example": "这份报告明显是糊弄事儿写的，数据都是抄上个月的。",
+      "exampleEn": "This report was clearly thrown together just to get by — the numbers are copied from last month.",
+      "meaningZh": "做事不认真，敷衍了事",
+      "usageNote": "Colloquial and mildly critical; common at work to call someone out for cutting corners.",
+      "level": 6
+    },
+    {
+      "id": "expr:pai-xiong-pu",
+      "term": "拍胸脯",
+      "pinyin": "pāi xiōngpú",
+      "meaningEn": "to pound one's chest in guaranteeing something; to swear confidently",
+      "register": "spoken",
+      "example": "他拍胸脯说周五一定交货，结果拖到了下周三。",
+      "exampleEn": "He swore on his life the goods would be delivered Friday — then it slipped to Wednesday next week.",
+      "meaningZh": "非常肯定地保证、打包票",
+      "usageNote": "Can imply confidence or overconfidence depending on context; not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-zhen",
+      "term": "较真",
+      "pinyin": "jiàozhēn",
+      "meaningEn": "to take things too seriously; to insist on being exact",
+      "register": "spoken",
+      "example": "跟服务员较真那五块钱不值当，不过菜里的头发确实该说说。",
+      "exampleEn": "Arguing over that five yuan with the waiter isn't worth it, though the hair in the dish really should be mentioned.",
+      "meaningZh": "认真计较，一定要分清对错",
+      "usageNote": "Can be criticism ('don't be so nitpicky') or praise ('he cares about doing it right'), depending on tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-lian",
+      "term": "翻脸",
+      "pinyin": "fān liǎn",
+      "meaningEn": "to fall out with someone suddenly; to turn hostile",
+      "register": "spoken",
+      "example": "合作了五年的伙伴，因为一笔账说翻脸就翻脸。",
+      "exampleEn": "A partner of five years turned on us over one sum of money, just like that.",
+      "meaningZh": "突然变脸、闹翻，变得不友好",
+      "usageNote": "Describes friendships or relationships breaking down abruptly; often '说翻脸就翻脸'.",
+      "level": 5
+    },
+    {
+      "id": "expr:qing-chu-yu-lan",
+      "term": "青出于蓝",
+      "pinyin": "qīng chū yú lán",
+      "meaningEn": "the student surpasses the master (lit. indigo comes from the blue plant but is bluer)",
+      "register": "written",
+      "example": "她才学琴四年就拿了国际奖，真是青出于蓝，她老师都自愧不如。",
+      "exampleEn": "After only four years of piano she won an international prize — a true case of the student outshining the teacher.",
+      "meaningZh": "学生超过老师，后人胜过前人",
+      "usageNote": "From a classical idiom, often said half-jokingly in praise of someone junior doing better than their teacher.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tian-you-jia-cu"
+  ],
+  "mission": {
+    "question": "新灯光师这么年轻气盛，你是站他这边觉得较真没错，还是站大飞觉得剧组就该和气干活？老赵为什么要偷偷推荐自己徒弟来，还不提前说一声？",
+    "questionEn": "Whose side are you on — the hotheaded young gaffer or Dafei? And why would Lao Zhao secretly recommend his own apprentice without telling anyone?",
+    "mustUse": [
+      "expr:nian-qing-qi-sheng",
+      "expr:qing-chu-yu-lan"
+    ],
+    "starter": "我觉得这小伙子虽然年轻气盛，但是……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:14:20.953Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9207708779443254,
+    "challengeShare": 0.11965811965811966,
+    "coverageByLevel": {
+      "1": 0.6638115631691649,
+      "2": 0.7773019271948608,
+      "3": 0.8372591006423983,
+      "4": 0.8779443254817987,
+      "5": 0.8950749464668094,
+      "6": 0.9207708779443254,
+      "7": 0.9764453961456103
+    },
+    "aboveLevel": [
+      "憋",
+      "捂",
+      "遮",
+      "别说",
+      "哎",
+      "口气",
+      "粉",
+      "剧组",
+      "化妆",
+      "敷衍",
+      "学艺",
+      "指手画脚",
+      "迟早",
+      "谱",
+      "废",
+      "像样",
+      "推荐",
+      "栏",
+      "瞒"
+    ],
+    "gradedAt": "2026-12-13T03:14:20.961Z"
+  }
+}

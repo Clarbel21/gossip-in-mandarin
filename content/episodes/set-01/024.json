@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-024",
+  "seriesId": "set-01",
+  "episode": 24,
+  "level": 6,
+  "title": "首映这晚",
+  "teaser": "全组挤在放映厅看首映，胖哥居然从医院请假来了，片尾字幕一放完，最后一排有人站了起来——是老赵。",
+  "teaserEn": "The whole crew packs into the screening room for the premiere — even Pangge shows up on leave from the hospital. And when the credits roll, someone stands up in the back row... it's Lao Zhao.",
+  "previously": "上一集，新来的灯光师自称是老赵推荐的徒弟，可老赵一个字没提过，大家都在猜他在瞒什么。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaoqi",
+      "text": "名单我核对完了，胖哥的名字居然在签到单上——他今天从医院请的假。",
+      "en": "I checked the list — Pangge's name is actually on the sign-in sheet. He took leave from the hospital today.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "绝了，医生都拦不住他？我说今早他脸怎么比平时还白，是躺着来的。",
+      "en": "Unbelievable — even the doctor couldn't stop him? No wonder his face looked paler than usual this morning. He probably came straight from his hospital bed.",
+      "tone": "teasing",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "dafei",
+      "text": "我跟你说，门口停了一排媒体的车，这场首映根本不是走形式。",
+      "en": "Let me tell you — there's a row of press cars outside the entrance. This premiere is not just for show.",
+      "tone": "confiding",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:zou-xing-shi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "所以钱总是真想把这剧推出去，面向全国的市场。",
+      "en": "So Qian really wants to push this show out and take it to the national market.",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "dafei",
+      "text": "对，路子比以前宽阔多了。胖哥平时不把宣传当回事，这回可躲不掉了。",
+      "en": "Right — the scope is way broader than before. Pangge never took publicity seriously, but this time he can't dodge it.",
+      "tone": "setup",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "钱总今天这么给面子，胖哥还不领情？",
+      "en": "Qian's being so gracious today — Pangge better appreciate it.",
+      "tone": "teasing",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:ling-qing"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "开场了，快坐。你看灯光跟着剧情变换，多讲究。",
+      "en": "It's starting, sit down. Look — the lights shift with the plot. So much care went into this.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "白露那几场哭戏居然立住了，我跟你说后面那场更……",
+      "en": "Bailu's crying scenes actually hold up. And the one later is even mo—",
+      "tone": "excited",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你嘴快一回能怎样？看电影！",
+      "en": "Can you not spoil things for once? Just watch the film!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "刚才中场胖哥跟我说，这二十天大家跟着他熬夜，总算不枉。",
+      "en": "During intermission Pangge told me — the twenty days of late nights everyone put in were worth it after all.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:bu-wang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "难得。他今天夸人的次数，跟骂人的总算打平了。",
+      "en": "Rare. Today his compliments finally evened out with his yelling.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "片尾曲是陆铭翻唱的那首老歌，他唱得跟换了个人似的，比当年还有味道。",
+      "en": "The closing song is Lu Ming's cover of that old hit. He sings like a different person — even better than back in the day.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "钱总上台了，致辞说感谢全组给予的支持，署名那事儿一个字没提。",
+      "en": "Qian's on stage. His speech thanks the whole crew for the support they gave — and doesn't mention the credit dispute at all.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shu-ming"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "你猜怎么着，陆铭在底下眼眶都红了，说事到如今才算真正翻红。",
+      "en": "Guess what — Lu Ming's eyes went red down there. He said only now, after everything, is he truly back.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shi-dao-ru-jin"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "散场了。哎，说起老赵，当初多少人劝他别多管闲事，早点回老家。",
+      "en": "Show's over. Oh, speaking of Lao Zhao — back then plenty of people told him to stop meddling and just go home.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "他就打个哈哈说剧组嘛什么事都有，其实心里全往心里去了。",
+      "en": "He just brushed it off with a 'crew life, anything goes' — but you know it all got to him.",
+      "tone": "confiding",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:wang-xin-li-qu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "新徒弟那事儿他一直不肯说明白，我猜就是碍于面子。",
+      "en": "He's never explained the whole apprentice thing clearly. I bet it's because he can't lose face.",
+      "tone": "confiding",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:ai-yu-mian-zi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "要真翻旧账，小七，查他那本笔记，准能查出名堂。",
+      "en": "If we really dug up the old records — Xiaoqi, check your notebook. It'd turn something up for sure.",
+      "tone": "teasing",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "我本子上记着呢。对了，刚才老赵在电话里就说了一句，让咱俩少议论。",
+      "en": "I have it written down. Oh — and Lao Zhao said just one thing on the phone earlier: told us to stop gossiping.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "他从老家打来的？行，那咱就不瞎猜了。",
+      "en": "He called from his hometown? Fine, let's stop guessing then.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等等，灯怎么还不亮……最后一排，有人慢慢站起来了！",
+      "en": "Wait — why aren't the lights coming on... Back row, someone's slowly standing up!",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，那不是……老赵？！",
+      "en": "Oh my god — isn't that... Lao Zhao?!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laozhao",
+      "text": "片子我看了，不错。",
+      "en": "I watched the film. Not bad.",
+      "tone": "deadpan",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不会吧，他不是回老家了吗？全场就一句话，我听着都有点百感交集。",
+      "en": "No way — didn't he go back to his hometown? One sentence from him, and I'm suddenly feeling a whole mix of emotions.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bai-gan-jiao-ji"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "提前摸黑溜进来坐最后一排，咱们谁都没认出来，脸真会骗人。",
+      "en": "He snuck in early, sat in the dark back row, and none of us recognized him. Turns out faces do lie.",
+      "tone": "twist",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "第一，他为什么回来；第二，为什么一个字不多说。",
+      "en": "One: why did he come back? Two: why won't he say more?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dafei",
+      "text": "我赌他有话没说完。小七，你说他到底图什么？",
+      "en": "I bet he has unfinished things to say. Xiaoqi — what do you think he's really after?",
+      "tone": "invite",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:bai-gan-jiao-ji",
+      "term": "百感交集",
+      "pinyin": "bǎi gǎn jiāo jí",
+      "meaningEn": "a flood of mixed feelings; myriad emotions welling up",
+      "register": "neutral",
+      "example": "毕业十年回母校，一进校门我就百感交集。",
+      "exampleEn": "Returning to my alma mater ten years after graduation, I was overwhelmed with mixed feelings the moment I walked in.",
+      "meaningZh": "各种感触交织在一起，形容心情复杂",
+      "usageNote": "Used in emotional moments — reunions, farewells, big endings. Fairly serious, often said about oneself or someone visibly moved.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-wang",
+      "term": "不枉",
+      "pinyin": "bù wǎng",
+      "meaningEn": "not in vain; worth it (after effort)",
+      "register": "spoken",
+      "example": "练了三个月，比赛拿了第一，这汗真没白流，不枉我天天早起。",
+      "exampleEn": "After three months of training I won first place — getting up early every day wasn't in vain.",
+      "meaningZh": "没有白白付出，值得",
+      "usageNote": "Said after the effort pays off, often about time or sacrifice: 不枉……/不虚此行 vibes. Warm, satisfying tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-xing-shi",
+      "term": "走形式",
+      "pinyin": "zǒu xíngshì",
+      "meaningEn": "to go through the motions; a mere formality",
+      "register": "spoken",
+      "example": "这个培训就是走形式，签到完大家该干嘛干嘛。",
+      "exampleEn": "This training is just a formality — everyone signs in and then does whatever they were doing.",
+      "meaningZh": "只做样子，不认真对待",
+      "usageNote": "Slightly critical, implies something is done for show only. Common at work: meetings, evaluations, ceremonies.",
+      "level": 5
+    },
+    {
+      "id": "expr:ling-qing",
+      "term": "领情",
+      "pinyin": "lǐng qíng",
+      "meaningEn": "to appreciate someone's kindness or goodwill",
+      "register": "spoken",
+      "example": "我特意绕路给她带了热奶茶，她居然不领情，说在减肥。",
+      "exampleEn": "I went out of my way to bring her hot milk tea, and she didn't even appreciate it — said she's on a diet.",
+      "meaningZh": "接受并感激别人的好意",
+      "usageNote": "Very often in the negative: 不领情 — someone ignores or rejects your goodwill. Mildly complaining tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:ai-yu-mian-zi",
+      "term": "碍于面子",
+      "pinyin": "ài yú miànzi",
+      "meaningEn": "for the sake of saving face; held back by face concerns",
+      "register": "spoken",
+      "example": "他明明想退货，碍于面子，硬说衣服挺合适的。",
+      "exampleEn": "He clearly wanted to return it, but to save face he insisted the clothes fit fine.",
+      "meaningZh": "因为怕丢面子或不好意思而不做某事",
+      "usageNote": "Explains why someone won't say or do something — pride or awkwardness gets in the way. Neutral, very common.",
+      "level": 6
+    },
+    {
+      "id": "expr:wang-xin-li-qu",
+      "term": "往心里去",
+      "pinyin": "wǎng xīnli qù",
+      "meaningEn": "to take something to heart; to be genuinely affected",
+      "register": "spoken",
+      "example": "他嘴上说无所谓，其实客户那句批评他全往心里去了。",
+      "exampleEn": "He said he didn't care, but the client's criticism really got to him.",
+      "meaningZh": "把别人的话或事当真，放在心上",
+      "usageNote": "Often about criticism or gossip: 别往心里去 = don't take it personally. Shows whether someone is truly hurt or unbothered.",
+      "level": 5
+    },
+    {
+      "id": "expr:shi-dao-ru-jin",
+      "term": "事到如今",
+      "pinyin": "shì dào rújīn",
+      "meaningEn": "now that things have come to this point",
+      "register": "spoken",
+      "example": "事到如今再后悔也没用，只能想办法补救。",
+      "exampleEn": "Now that things have come to this, regretting is useless — we can only try to fix it.",
+      "meaningZh": "事情已经发展到这个地步",
+      "usageNote": "Marks a turning point — after everything that's happened, what follows. Often before a decision or conclusion, slightly resigned tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:shu-ming",
+    "expr:fan-jiu-zhang"
+  ],
+  "mission": {
+    "question": "大飞觉得老赵回老家又突然回来，肯定有话没说完；小七觉得人家就是想安安静静看个片子。你站谁？",
+    "questionEn": "Dafei thinks Lao Zhao's sudden return means he has unfinished business; Xiaoqi thinks he just wanted to quietly watch the film. Whose side are you on?",
+    "mustUse": [
+      "expr:bai-gan-jiao-ji",
+      "expr:wang-xin-li-qu"
+    ],
+    "starter": "我倒觉得老赵这次回来……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:17:48.245Z",
+  "focus": {
+    "words": [
+      "面向",
+      "给予",
+      "宽阔",
+      "变换"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9449760765550239,
+    "challengeShare": 0.12171837708830549,
+    "coverageByLevel": {
+      "1": 0.6244019138755981,
+      "2": 0.7751196172248804,
+      "3": 0.8277511961722488,
+      "4": 0.8660287081339713,
+      "5": 0.9138755980861244,
+      "6": 0.9449760765550239,
+      "7": 0.9880382775119617
+    },
+    "aboveLevel": [
+      "核对",
+      "拦",
+      "映",
+      "路子",
+      "开场",
+      "剧情",
+      "熬夜",
+      "夸",
+      "曲",
+      "致辞",
+      "哎",
+      "剧组",
+      "不肯",
+      "堂",
+      "瞎",
+      "片子",
+      "溜",
+      "骗人"
+    ],
+    "gradedAt": "2026-12-13T03:17:48.253Z"
+  }
+}
