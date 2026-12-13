@@ -7,7 +7,7 @@
   "title": "这次我们自己写",
   "teaser": "不靠爆料了，磊哥熬夜写了当小编以来最认真的一篇稿子——发出去一小时，江屿转发了。",
   "teaserEn": "No more leaks—Lei writes the most earnest article of his career, and an hour after posting, Jiang Yu reposts it.",
-  "previously": "我们放饵反被“瓜田李下”咬了一口，对方还叫出了甜甜的真名，嫌疑却落在了片场的场记小姑娘身上。散会前磊哥收到那个新号的私信，正让甜甜念出来。",
+  "previously": "甜甜蹲到了场记小姑娘，发现她就像当年的自己：有人花钱买她的图，付钱的是瓜田李下手下的新号。那个号也给甜甜发了私信。",
   "cast": [
     {
       "id": "tiantian",
@@ -45,8 +45,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "这是冷的！今天片场低温，冻得我到现在手还是凉的。",
-      "en": "They're just cold! It was freezing on set today, my hands are still cold from it.",
+      "text": "这是冷的！今晚降温了，冻得我手到现在还是凉的。",
+      "en": "It's the cold! The temperature dropped tonight, my hands are still freezing.",
       "tone": "annoyed",
       "pauseAfterMs": 300
     },
@@ -135,15 +135,15 @@
     },
     {
       "speaker": "tiantian",
-      "text": "一个大平原上取的景，背景还有个小村庄，小姑娘蹲在河岸上拍的，我和她聊过机位！",
-      "en": "Out on a wide plain, with a little village in the background. She shot from the riverbank—we've chatted about camera angles!",
+      "text": "就在影视城的老街，小姑娘蹲在台阶上拍的，我和她聊过机位！",
+      "en": "On the old street at the studio lot, she shot it crouched on the steps. I talked to her about the angle!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "leige",
-      "text": "好，时间线你列给我，包括那座桥两岸的机位，一张都不落。",
-      "en": "Good. Give me the timeline, including camera spots on both banks of that bridge—not one missed.",
+      "text": "好，时间线你列给我，每张图在哪儿拍的，一张都不落。",
+      "en": "Good, give me the timeline — where every photo was taken, don't miss one.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -198,8 +198,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "写了。我一个字一个字给他删了。你这不是写稿，是办学呢？",
-      "en": "He did. I deleted it word by word. Are you writing an article or teaching a class?",
+      "text": "写了。我一个字一个字给他删了。",
+      "en": "He did. I deleted it character by character.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -215,8 +215,8 @@
     },
     {
       "speaker": "leige",
-      "text": "小标题我再顺一下，写得朴实点，初等水平的人也能看懂，别整那些花活儿。发文了啊，都闭嘴。",
-      "en": "Let me smooth the subheadings—keep it plain so even a beginner can follow, no fancy stuff. Posting now, everyone quiet.",
+      "text": "小标题我再顺一下，写得朴实点，谁都能看懂，别整那些花活儿。发文了啊，都闭嘴。",
+      "en": "Let me smooth the subheadings, keep them plain so anyone can follow, no gimmicks. Posting now — everyone quiet.",
       "tone": "excited",
       "pauseAfterMs": 800
     },
@@ -260,20 +260,10 @@
     },
     {
       "speaker": "tiantian",
-      "text": "这什么意思啊？我哪知道啊，下集怎么办？",
-      "en": "What's that supposed to mean? I have no clue—what do we do next episode?",
+      "text": "这什么意思啊？他到底想干嘛？",
+      "en": "What does that mean? What does he want?",
       "tone": "surprised",
       "pauseAfterMs": 600
-    },
-    {
-      "speaker": "xiaoyu",
-      "text": "你说呢？要是你被人拿真名威胁，你是站出来把话说清楚，还是先躲一躲？",
-      "en": "You tell me—if someone threatened you with your real name, would you stand up and speak plainly, or lie low first?",
-      "tone": "invite",
-      "pauseAfterMs": 400,
-      "targets": [
-        "expr:zhan-chu-lai"
-      ]
     }
   ],
   "targets": [
@@ -384,28 +374,20 @@
   },
   "createdAt": "2026-12-13T02:52:33.490Z",
   "focus": {
-    "words": [
-      "平原",
-      "两岸",
-      "岸上",
-      "村庄",
-      "初等",
-      "低温",
-      "办学"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9472693032015066,
-    "challengeShare": 0.12359550561797752,
+    "knownCoverage": 0.9468302658486708,
+    "challengeShare": 0.11788617886178862,
     "coverageByLevel": {
-      "1": 0.6045197740112994,
-      "2": 0.7476459510357816,
-      "3": 0.8342749529190208,
-      "4": 0.8775894538606404,
-      "5": 0.9152542372881356,
-      "6": 0.9472693032015066,
-      "7": 0.9849340866290018
+      "1": 0.6114519427402862,
+      "2": 0.7464212678936605,
+      "3": 0.8466257668711656,
+      "4": 0.8936605316973415,
+      "5": 0.9243353783231084,
+      "6": 0.9468302658486708,
+      "7": 0.9856850715746421
     },
     "aboveLevel": [
       "抖",
@@ -421,9 +403,8 @@
       "活儿",
       "文",
       "主",
-      "情",
-      "哪知道"
+      "情"
     ],
-    "gradedAt": "2026-12-13T02:52:33.501Z"
+    "gradedAt": "2026-12-13T02:55:36.249Z"
   }
 }
