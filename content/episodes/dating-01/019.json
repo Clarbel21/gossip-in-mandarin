@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-019",
+  "seriesId": "dating-01",
+  "episode": 19,
+  "level": 6,
+  "title": "阿诚瘦了",
+  "teaser": "Coco走了两个月，阿诚天天视频，人瘦了一圈，还偷偷看机票——这熬得下去吗？",
+  "teaserEn": "Two months into Coco's work trip, Acheng video-calls daily and is wasting away — and he's secretly browsing flight tickets.",
+  "previously": "苏苏向老板表白成功，可新老板翻菜单时发现配方那页没人签字；妈妈的\"人才库\"还把小雅也排了进去，那位大学老师居然自己摸到了火锅店。",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "susu",
+      "text": "都先别动筷子，我宣布一个重大发现：阿诚瘦了，连教练服都撑不起来了。",
+      "en": "Nobody touch the food yet — major announcement: Acheng has gotten so thin his coach uniform doesn't even fit anymore.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的吗？我自己都没发现。你们怎么一上来就围攻我。",
+      "en": "Really? I hadn't even noticed. Why are you two ganging up on me the second I sit down?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我就问一句。Coco走了多久了？",
+      "en": "One question first. How long has Coco been gone?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "两个月。她去海湾那边做项目，说好每天视频报平安。这次真的不一样。",
+      "en": "Two months. She's doing a project over in the Gulf, and we agreed to video call every day. This time it's really different.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "上次你也说不一样。综合评分一下：前科五次。",
+      "en": "You said that last time too. Overall score: five priors.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "我跟你们说，她每天教我中文，我教她我们老家话，视频内容天天变换，一点都不闷。",
+      "en": "Listen, she teaches me Chinese every day, I teach her my hometown dialect — our video calls never get boring.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "教到什么程度？",
+      "en": "To what level, exactly?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "她会说\"吃饭了吗\"，我学会了他们那边\"公鸡\"怎么讲。可爱吧？",
+      "en": "She can say \"have you eaten?\" and I've learned how to say \"rooster\" in her dialect. Adorable, right?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "得了吧，你这叫牵肠挂肚，隔着屏幕我都看得出来。",
+      "en": "Please. That's called pining away — I can see it from across the table.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:qian-chang-gua-du"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。证据呢？口说无凭。",
+      "en": "Hold it. Where's the evidence? Talk is cheap.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "前台小妹都跟我嚼舌根了，说你最近老打听退课的事。我原话转述，没添油加醋。",
+      "en": "Even the front desk girl gossiped to me — you've been asking about canceling classes. I'm passing it on word for word, no embellishment.",
+      "tone": "setup",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tian-you-jia-cu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "她真是大嘴巴！回头我得跟她谈谈。",
+      "en": "She's such a blabbermouth! I'm having a word with her later.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-zui-ba"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "而且我刚才还瞥见你手机，机票页面，日期都选好了。",
+      "en": "And I just happened to glance at your phone — a flight booking page, dates already picked.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们是不是串通好来套我的话？……行，我憋不住了，我承认。",
+      "en": "Did you two plan this to get me to talk? …Fine, I can't hold it in anymore. I admit it.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "然后呢？选的哪天？",
+      "en": "And then? Which date?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "acheng",
+      "text": "下周五，坐早班机，十个小时就到。就是一直没敢付款。",
+      "en": "Next Friday, taking the early flight — ten hours and I'm there. I just never dared to pay.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "我就说嘛！你们帮我分析分析，这票买不买？我给\"飞\"打七分。",
+      "en": "I knew it! Help me break this down — should he buy the ticket? I'd give \"fly\" a seven out of ten.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "七分？她刚在那边站稳，你就飞过去，算什么？",
+      "en": "Seven? She's just settled in over there, and you'd show up — what does that even count as?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "算惊喜。你少跟我抬杠，去我表格里看看，惊喜可是加分项。",
+      "en": "A surprise. Stop picking fights with me — check my spreadsheet, surprises are a bonus item.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "较真一点：机票钱谁出？你的学员还排着队呢。",
+      "en": "Let's be precise: who's paying for the ticket? Your clients are still queuing up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样……我就是熬不住嘛！同事都笑我恋爱脑。",
+      "en": "Why are you two like this… I just can't take it anymore! My coworkers all laugh that I'm love-brained.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ao-bu-zhu"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "他们说熬不住的人多了去了。我知道不该想不开，可我就想证明这次不一样。",
+      "en": "They say plenty of people crack under it. I know I shouldn't take it so hard, but I want to prove this time is different.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ao-bu-zhu",
+        "expr:xiang-bu-kai"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "分开两个月而已，又不是什么灾害，至于把你熬瘦一圈吗。",
+      "en": "It's two months apart, not a disaster. Does it really have to wear you down to half your size?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "同事的话你听听就算了。不过话说回来，你瘦是真的，饭都得好好吃。",
+      "en": "Just let the coworkers' comments slide. But seriously — you are thinner, so at least keep eating properly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "你这是恋爱脑又上线了。上次异地，你熬了几天来着？",
+      "en": "Your love-brain is back online. Last long-distance thing — how many days did you last?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "三天……你们能不能别刨根问底了。",
+      "en": "Three days… can you please stop digging for every last detail?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "行，我摊牌。我把健身房所有的私教课，全退了。",
+      "en": "Okay, cards on the table: I've refunded every single PT class at the gym.",
+      "tone": "twist",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "真的假的？那是你半年的收入！",
+      "en": "No way — that's half a year's income!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "不会吧。说，你要干嘛去？",
+      "en": "Unbelievable. Talk. What are you planning to do?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "行李我都收好了。下周五的票……还没付款。",
+      "en": "My suitcase is already packed. The Friday ticket… hasn't been paid for yet.",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "你们说，熬不住的时候，是立刻飞过去摊牌，还是先守住工作？要是我的话，我觉得……哎，还是你们先说。",
+      "en": "So tell us — when you can't take the distance anymore, do you fly over immediately and lay it all out, or protect your job first? If it were me, I think… oh, you go first.",
+      "tone": "invite",
+      "pauseAfterMs": 800,
+      "targets": [
+        "expr:ao-bu-zhu",
+        "expr:tan-pai"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:qian-chang-gua-du",
+      "term": "牵肠挂肚",
+      "pinyin": "qiān cháng guà dù",
+      "meaningEn": "to worry deeply about someone; to have one's heart tied up in them",
+      "register": "spoken",
+      "example": "儿子第一次出远门，妈妈在家牵肠挂肚了一整晚。",
+      "exampleEn": "Her son's first trip far from home — his mother spent the whole night worrying about him.",
+      "meaningZh": "形容非常挂念，放心不下",
+      "usageNote": "Very common in daily talk about missing or worrying over someone. Warm, slightly dramatic tone; not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:ao-bu-zhu",
+      "term": "熬不住",
+      "pinyin": "áo bu zhù",
+      "meaningEn": "unable to endure any longer; can't hold out",
+      "register": "spoken",
+      "example": "夏天教室没空调，第三节课大家就熬不住了。",
+      "exampleEn": "The classroom had no AC in summer — by third period, nobody could take it anymore.",
+      "meaningZh": "忍受不了，坚持不下去了",
+      "usageNote": "Casual and very frequent; implies you've been enduring something for a while and finally hit the limit.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-bu-zhu",
+      "term": "憋不住",
+      "pinyin": "biē bu zhù",
+      "meaningEn": "unable to hold something in (a secret, laughter, words)",
+      "register": "spoken",
+      "example": "这个秘密我憋了三天，实在憋不住了。",
+      "exampleEn": "I kept the secret for three days, then just couldn't hold it in.",
+      "meaningZh": "忍不住要说出来或笑出来",
+      "usageNote": "Light, everyday word for failing to keep a secret or contain an emotion; playful, not offensive.",
+      "level": 5
+    },
+    {
+      "id": "expr:tan-pai",
+      "term": "摊牌",
+      "pinyin": "tān pái",
+      "meaningEn": "to lay one's cards on the table; to reveal one's real position",
+      "register": "neutral",
+      "example": "拖了半年，他终于跟父母摊牌，说不打算考公务员。",
+      "exampleEn": "After half a year of dodging, he finally laid it out to his parents: he wasn't going to take the civil service exam.",
+      "meaningZh": "把真实想法或底牌公开说出来",
+      "usageNote": "Used for confessions, ultimatums, or big reveals in relationships and negotiations. Neutral, a bit serious.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-bu-kai",
+      "term": "想不开",
+      "pinyin": "xiǎng bu kāi",
+      "meaningEn": "to take something too hard; unable to let go of a thought",
+      "register": "spoken",
+      "example": "不就是考试没过嘛，别想不开了，下次再来。",
+      "exampleEn": "So you failed one exam — don't spiral over it, there's always next time.",
+      "meaningZh": "想不通、钻牛角尖，为某事过度痛苦",
+      "usageNote": "Common in friendly concern or teasing. Tone ranges from gentle worry to light mockery; be careful — it can also hint at self-harm in some contexts.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-zui-ba",
+      "term": "大嘴巴",
+      "pinyin": "dà zuǐ bā",
+      "meaningEn": "a blabbermouth; someone who can't keep secrets",
+      "register": "slang",
+      "example": "别告诉他，他是出名的大嘴巴，半天全公司都知道了。",
+      "exampleEn": "Don't tell him — he's a famous blabbermouth; the whole office knows within half a day.",
+      "meaningZh": "守不住秘密、到处乱说的人",
+      "usageNote": "Everyday insult, mildly rude but often said jokingly among friends; don't use to someone's face in formal settings.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:tai-gang",
+    "expr:tian-you-jia-cu",
+    "expr:pao-gen-wen-di"
+  ],
+  "mission": {
+    "question": "阿诚把私教课全退了，明显是要飞去找Coco——你觉得异地恋熬不住的时候，是该立刻飞过去摊牌，还是先冷静把工作守住？",
+    "questionEn": "Acheng just refunded all his PT classes — clearly to fly to Coco. When long distance gets unbearable, should you drop everything and fly over, or stay put and protect your career first?",
+    "mustUse": [
+      "expr:ao-bu-zhu",
+      "expr:tan-pai"
+    ],
+    "starter": "要是我的话，我觉得……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:32:39.818Z",
+  "focus": {
+    "words": [
+      "灾害",
+      "变换",
+      "海湾",
+      "公鸡"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9592274678111588,
+    "challengeShare": 0.09421841541755889,
+    "coverageByLevel": {
+      "1": 0.6931330472103004,
+      "2": 0.7982832618025751,
+      "3": 0.8648068669527897,
+      "4": 0.8905579399141631,
+      "5": 0.9206008583690987,
+      "6": 0.9592274678111588,
+      "7": 0.9828326180257511
+    },
+    "aboveLevel": [
+      "攻",
+      "闷",
+      "看得出",
+      "前台",
+      "嚼",
+      "付款",
+      "而已",
+      "熬",
+      "哎"
+    ],
+    "gradedAt": "2026-12-13T02:32:39.826Z"
+  }
+}
