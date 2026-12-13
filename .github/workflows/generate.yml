@@ -114,7 +114,7 @@ jobs:
           fi
           echo "Plan:$jobs"
           # Budget: at most 5 GLM calls per planned episode, and stop everything on a quota error.
-          export LLM_DAILY_LIMIT=$(( $(echo $jobs | wc -w) * 5 ))
+          export LLM_DAILY_LIMIT=$(( $(echo $jobs | wc -w) * 8 ))
           export LLM_USAGE_FILE="$RUNNER_TEMP/llm-usage.json"
           echo "GLM call budget for this run: $LLM_DAILY_LIMIT"
           quota=0
