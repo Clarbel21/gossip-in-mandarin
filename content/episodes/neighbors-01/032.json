@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-032",
+  "seriesId": "neighbors-01",
+  "episode": 32,
+  "level": 6,
+  "title": "意见箱查字迹",
+  "teaser": "一张骂食堂太咸的纸条，让刘阿姨发动全楼查笔迹，结果查到的人谁都没想到。",
+  "teaserEn": "One anonymous note about the canteen's salty food sends Aunt Liu on a whole-building handwriting hunt — the result surprises everyone.",
+  "previously": "周家兄弟为一楼空房闹到见律师，刘阿姨一句话点醒俩人各让一步，房子的事总算有了着落，接下来大家琢磨着在一楼开个邻里食堂。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊，你可算下楼了！你说说，有人往意见箱塞纸条，骂咱食堂的菜咸得齁人，这像话吗？",
+      "en": "Xiao Tang, you finally came down! Someone slipped a note in the suggestion box calling our canteen's food unbearably salty — is that acceptable?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……不是吧，就为一张纸条？阿姨，人家匿名就是不想被认出来，您别太较真了。",
+      "en": "Seriously? Over one note? Auntie, they went anonymous precisely so nobody would know — don't take it so seriously.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "较真？食堂是大家的园地！有意见当面提，写纸条还把'齁'字画了三个圈，这不是成心气我吗？",
+      "en": "Serious? The canteen belongs to everyone! If they have complaints, say them face-to-face — circling the word 'salty' three times is just trying to provoke me.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-zhen"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "那……到底是谁啊？老陈叔天天在这儿收件，谁取快递他门儿清吧？",
+      "en": "So... who could it be? Uncle Chen takes in packages here every day — he'd know everyone's comings and goings.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这就跟快递一样。匿名件，寄件人栏空着，你查到货抵达了，也查不着谁寄的。",
+      "en": "Hmm... it's just like a package. With anonymous mail, the sender field is blank — you can see when it arrives, but never who sent it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "liuayi",
+      "text": "行了行了，你这不就是走形式嘛。老陈，别糊弄我，你肯定有点风声，透一句。",
+      "en": "Enough, you're just going through the motions. Chen, don't fob me off — you must have heard something. Give me a hint.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-hu-nong-wo",
+        "expr:zou-xing-shi"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "母鸡啊……哎不对，我是说我哪知道。我可什么都没说啊。",
+      "en": "No idea... wait, I mean, how would I know? I didn't say anything.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "叔，您这嘴瓢得，比扫码还利索，可真行。",
+      "en": "Uncle, that slip of the tongue came out faster than your scanner — impressive, really.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ke-zhen-xing"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "我倒觉得吧，查字迹这事儿……有点眼熟。我家里还留着当年家长会的录像呢。",
+      "en": "Personally I think this handwriting-hunt business... feels familiar. I've still got the video recording from that parents' meeting back at home.",
+      "tone": "teasing",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:wo-dao-jue-de"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "真的假的？还留着呢？",
+      "en": "For real? You still have that?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "你看，当年有家长捐赠了一箱水果，附了张纸条提意见，你非说人家是公报私仇，挨个对笔迹，白折腾一下午。",
+      "en": "See — back then a parent donated a box of fruit with a note of complaint attached, and you insisted it was a personal vendetta and checked everyone's handwriting. All that fuss for nothing.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:gong-bao-si-chou"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那能一样吗？我是老师，教室两侧贴的告示全是我的字，孩子写得歪，家长有意见我第一反应当然是自己挨了批评！",
+      "en": "That's different! I was a teacher — all the notices on both sides of the classroom were in my hand. Of course my first thought was that the complaint was aimed at me!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laochen",
+      "text": "结果您嘴硬了三天，最后还是把意见采纳了。这不挺好？",
+      "en": "And in the end you were stubborn about it for three days but still took the suggestion. That turned out fine, didn't it?",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……要我说，今天是全楼最闲的一天。我猜是孙大爷打小报告式地写纸条，报复阿姨管得宽。",
+      "en": "If you ask me, today's the slowest day in this whole building. My guess: Grandpa Sun wrote it like a tattletale, to get back at Auntie for meddling so much.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "你猜他图什么？他跟食堂的关系，可不一般呐。",
+      "en": "Care to guess what he'd get out of it? His relationship with the canteen is... not exactly ordinary.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "等等，我总觉得这话里有话……我就不该问。行吧，当我没猜。",
+      "en": "Hold on, there's something you're not saying... I shouldn't have asked. Fine, scratch my theory.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊，我已经把纸条拍照发业主群了，让大家比对笔迹。谁要跳出来对号入座，那就是心里有鬼！",
+      "en": "Let me be reasonable here — I've already posted a photo of the note in the owners' group so everyone can compare handwriting. Whoever jumps out and recognizes themselves clearly has a guilty conscience!",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:dui-hao-ru-zuo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨，您这话前后矛盾了——提建议光明正大，干嘛怕人对号入座？",
+      "en": "Auntie, that's contradictory — if raising suggestions is aboveboard, why fear people recognizing themselves?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:dui-hao-ru-zuo"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "再说了，匿名骂人，憋得跟个腌菜坛子似的，气体捂到头来还得往外冒，纯属自作自受！",
+      "en": "Besides, cursing people anonymously is like a sealed pickle jar — the trapped gas has to leak out eventually. That's purely reaping what you sow!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zi-zuo-zi-shou"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……阿姨，'自作自受'是说他活该，可您这么一闹，倒像往自己疼的地方撒盐。群里已经有人不乐意了。",
+      "en": "...Auntie, 'reaping what you sow' says he deserves it, but making a scene like this is just rubbing salt in your own wound. Someone in the group is already unhappy.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zi-zuo-zi-shou"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "啊？谁？孙大爷又在群里阴阳怪气了是不是？",
+      "en": "What? Who? Is Grandpa Sun being passive-aggressive in the group again?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "其实匿名提意见，从而让问题被看见，也不算坏事——菜咸了改淡点，大家多省心。",
+      "en": "Actually, raising a concern anonymously and thereby getting the problem noticed isn't such a bad thing — if the food's too salty, just make it lighter. Saves everyone the trouble.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "对啊，那手字我瞅着还挺工整的，一笔一画，跟小学生描红似的。",
+      "en": "Right — and that handwriting looked pretty neat, stroke by stroke, like a kid practicing calligraphy.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "等会儿……（扫码声停）",
+      "en": "Wait a second... (scanning stops)",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "laochen",
+      "text": "（把纸条凑到灯下）这手字……一笔一画描出来的劲儿，跟王奶奶给我写收件人那手，一模一样。",
+      "en": "(holds the note up to the light) This hand... this careful stroke-by-stroke style — it's exactly like how Grandma Wang writes recipient names for me.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "liuayi",
+      "text": "不会吧，王秀兰？她天天第一个来食堂帮厨，嫌咸她当场就能说啊！",
+      "en": "No way — Grandma Wang? She's the first one at the canteen helping out every day — she could've just said it right there!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……所以她宁可匿名也不当面说？这里头肯定有事。我就不该问……算了，问了，谁能给我讲讲？",
+      "en": "...So she'd rather go anonymous than say it to our faces? Something's definitely up. I shouldn't have asked... well, I did — so who's going to explain?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:jiao-zhen",
+      "term": "较真",
+      "pinyin": "jiào zhēn",
+      "meaningEn": "to take things too seriously; to insist on precision over trivia",
+      "register": "spoken",
+      "example": "开个玩笑而已，你别这么较真嘛。",
+      "exampleEn": "It was just a joke, don't take it so seriously.",
+      "meaningZh": "认真计较，把小事当大事",
+      "usageNote": "常劝人别对小事过度计较，语气可轻可重；'别较真'是常见劝法，不算无礼。",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-hu-nong-wo",
+      "term": "别糊弄我",
+      "pinyin": "bié hùnong wǒ",
+      "meaningEn": "don't fob me off / don't give me the runaround",
+      "register": "spoken",
+      "example": "你今天明明没去上班，别糊弄我。",
+      "exampleEn": "You clearly didn't go to work today — don't fob me off.",
+      "meaningZh": "别敷衍我、别骗我",
+      "usageNote": "觉得对方敷衍或隐瞒时用，带点不耐烦，但熟人之间不算冒犯。",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-dao-jue-de",
+      "term": "我倒觉得",
+      "pinyin": "wǒ dào juéde",
+      "meaningEn": "personally I think / I'd actually say (mildly contrarian)",
+      "register": "spoken",
+      "example": "大家都说贵，我倒觉得这价钱值。",
+      "exampleEn": "Everyone says it's expensive, but I actually think it's worth the price.",
+      "meaningZh": "表示跟别人看法不同时的开场",
+      "usageNote": "礼貌地提出相反意见的口头引入，语气缓和，很常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:gong-bao-si-chou",
+      "term": "公报私仇",
+      "pinyin": "gōng bào sī chóu",
+      "meaningEn": "to abuse one's official position to settle a personal score",
+      "register": "spoken",
+      "example": "他停我的车位，明显是公报私仇。",
+      "exampleEn": "He revoked my parking spot — clearly settling a personal score.",
+      "meaningZh": "借公职或职务之便报复私人恩怨",
+      "usageNote": "指责别人假公济私时用，语气较重，一般需要证据或至少半开玩笑说。",
+      "level": 6
+    },
+    {
+      "id": "expr:dui-hao-ru-zuo",
+      "term": "对号入座",
+      "pinyin": "duì hào rù zuò",
+      "meaningEn": "to take a general remark as being about oneself",
+      "register": "spoken",
+      "example": "我只是说有人爱迟到，你急什么，对号入座了？",
+      "exampleEn": "I just said some people are always late — why so defensive? Feeling called out?",
+      "meaningZh": "把泛泛的说法往自己身上套",
+      "usageNote": "常用'谁对号入座谁心里有鬼'这类句式；中性偏调侃。",
+      "level": 6
+    },
+    {
+      "id": "expr:da-xiao-bao-gao",
+      "term": "打小报告",
+      "pinyin": "dǎ xiǎo bàogào",
+      "meaningEn": "to tattle; to snitch behind someone's back",
+      "register": "spoken",
+      "example": "他天天跟老师打小报告，同学都烦他。",
+      "exampleEn": "He tattles to the teacher every day — his classmates can't stand him.",
+      "meaningZh": "背着人向上面告状",
+      "usageNote": "带贬义，形容告密行为，多用于背后告状而非正常反映情况；对小孩或熟人吐槽常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:zi-zuo-zi-shou",
+      "term": "自作自受",
+      "pinyin": "zì zuò zì shòu",
+      "meaningEn": "to reap what you sow; to suffer the consequences of one's own actions",
+      "register": "spoken",
+      "example": "熬夜看球第二天迟到，怪谁？自作自受。",
+      "exampleEn": "Stayed up watching the game and was late the next day — who's to blame? He brought it on himself.",
+      "meaningZh": "自己做的事，后果自己承担",
+      "usageNote": "带责备意味，说别人活该时用，对当事人当面说会伤人。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zui-ying",
+    "expr:ke-zhen-xing",
+    "expr:zou-xing-shi"
+  ],
+  "mission": {
+    "question": "你觉得王奶奶为什么不去食堂当面提意见，非要匿名塞纸条？是怕得罪刘阿姨，还是另有原因？",
+    "questionEn": "Why do you think Grandma Wang slipped an anonymous note instead of telling Aunt Liu face-to-face? Afraid of offending her, or is there something else going on?",
+    "mustUse": [
+      "expr:wo-dao-jue-de",
+      "expr:da-xiao-bao-gao"
+    ],
+    "starter": "我倒觉得王奶奶不是怕得罪人，她可能是……"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:40:01.293Z",
+  "focus": {
+    "words": [
+      "气体",
+      "从而",
+      "母鸡",
+      "捐赠",
+      "抵达",
+      "园地",
+      "两侧"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9046793760831889,
+    "challengeShare": 0.1265164644714038,
+    "coverageByLevel": {
+      "1": 0.512998266897747,
+      "2": 0.7140381282495667,
+      "3": 0.7677642980935875,
+      "4": 0.8336221837088388,
+      "5": 0.8734835355285961,
+      "6": 0.9046793760831889,
+      "7": 0.9653379549393414
+    },
+    "aboveLevel": [
+      "匿名",
+      "当面",
+      "成心",
+      "栏",
+      "哎",
+      "哪知道",
+      "码",
+      "利索",
+      "字迹",
+      "附",
+      "折腾",
+      "告示",
+      "歪",
+      "报复",
+      "业",
+      "主",
+      "憋",
+      "坛",
+      "捂",
+      "到头来",
+      "活该",
+      "撒",
+      "乐意",
+      "不算",
+      "坏事",
+      "瞅",
+      "工整",
+      "凑",
+      "宁可"
+    ],
+    "gradedAt": "2026-12-13T03:40:01.296Z"
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-031",
+  "seriesId": "neighbors-01",
+  "episode": 31,
+  "level": 6,
+  "title": "食堂开张第一天",
+  "teaser": "邻里食堂终于开张，孙大爷嘴上说不来，第一天却排在最前面——可意见箱里塞进来一张纸。",
+  "teaserEn": "The neighborhood canteen finally opens. Grandpa Sun swears he won't come—yet he's first in line. Then someone slips a note into the suggestion box.",
+  "previously": "周家兄弟为一楼空房闹到见律师，刘阿姨一句话点醒俩人各让一步，房子的事总算有了着落，接下来大家琢磨着在一楼开个邻里食堂。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "刘阿姨！您先别摘菜了，跟您报个信儿——食堂今天开张，一楼已经排上队了！",
+      "en": "Aunt Liu! Stop picking vegetables for a sec—I've got news: the canteen opens today, and there's already a line downstairs!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-zhang"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那还用说？我五点就起来烧水了。王婶凌晨送来的水产品，那鱼还活蹦乱跳呢。",
+      "en": "Obviously! I was up at five boiling water. Aunt Wang delivered the seafood before dawn—the fish were still flopping around.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:na-hai-yong-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我下楼一看，队伍排得望过去无边无际的，还以为发免费大白菜呢。……行吧，我去帮着收钱。",
+      "en": "When I went down, the line stretched endlessly—I thought they were handing out free cabbage. Fine, I'll go help collect money.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "小唐啊先别跑，帮我把台子挪挪。你说孙大爷，昨天还在群里放话，\"这种走形式的食堂我才不去\"，这像话吗？",
+      "en": "Xiao Tang, wait—help me move this table first. And Grandpa Sun was still bragging in the group chat yesterday: \"I wouldn't set foot in a canteen that's all for show.\" Can you believe that?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zou-xing-shi"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "他说不去就不去呗，在群里喊那么响干嘛，跟领导视察似的。",
+      "en": "If he won't come, fine—why announce it so loudly in the group, like some official on an inspection tour?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……这就跟快递一样。有的人嘴上说\"不用给我打电话\"，件件都亲自跑来签收。",
+      "en": "Hmm... it's just like packages. Some people say \"no need to call me,\" yet they show up in person to sign for every single one.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "陈叔，您就直说他嘴硬呗，绕这么大一圈。",
+      "en": "Uncle Chen, just come out and say he's being stubborn—why beat around the bush like that?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯，我可什么都没说啊。",
+      "en": "Hmm, I didn't say anything, alright?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "等会儿——队伍最前头站着那位是谁？不是吧，孙大爷？！",
+      "en": "Wait a second—who's that at the very front of the line? No way, that's Grandpa Sun?!",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哟，这不是昨天说不来的孙主任吗？今儿太阳打西边出来了？",
+      "en": "Well well, isn't that Director Sun who swore he wouldn't come? Did the sun rise in the west today?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……可真行。",
+      "en": "...Unbelievable.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ke-zhen-xing"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我问他来干嘛，他还嘴硬，说人家是来检查卫生的，那官腔打得，跟赵经理有一拼。",
+      "en": "I asked what he was here for, and he wouldn't admit it—claimed he came to check on hygiene, talking all officious like Manager Zhao.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zui-ying"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "检查卫生？行，那他就是食堂\"卫生司长\"了。他盯着那条红烧鱼看了三分钟，这叫检查？",
+      "en": "Checking hygiene? Sure, then he's the canteen's \"Bureau of Hygiene Chief.\" He stared at that braised fish for three minutes—that's an inspection?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……他早年在空军炊事班干过，看菜跟验货似的，眼睛毒。慢点儿看就慢点儿看吧。",
+      "en": "Hmm... he worked in an air force mess hall back in the day. He sizes up food like inspecting goods—sharp eye. Let him stare all he wants.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟他一个业委会的，三天两头闹别扭。这不就得了，闹归闹，饭还是得一起吃。",
+      "en": "He and I are both on the owners' committee and bicker all the time. See? Bickering aside, we still eat at the same table.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhe-bu-jiu-de-le",
+        "expr:nao-bie-niu"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "说正经的，王奶奶今早拽着我耳朵提醒，食堂头一个月最容易栽跟头，让我别高兴太早。",
+      "en": "Seriously though, Grandma Wang grabbed my ear this morning and warned me: the first month is when a canteen is most likely to stumble. Don't celebrate too soon.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zai-gen-tou",
+        "expr:shuo-zheng-jing-de"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "她老人家说得在理。这种过渡时期，菜价、口味、排班，哪样不得磨合。",
+      "en": "She has a point. In this transition period—prices, taste, scheduling—everything needs breaking in.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那还用说？账本我都备好了。王婶还送来一只公鸡，说炖汤给老人们补身子。",
+      "en": "Of course—I've got the account book ready. Aunt Wang even sent over a rooster, saying to make soup for the elderly.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:na-hai-yong-shuo"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "三天下来大家这么捧场，总算有个像样的食堂了。……就是不知道能撑多久。",
+      "en": "Three days in and everyone's showing up to support it—we finally have a proper canteen. ...Just no telling how long it'll last.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:peng-chang"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……王奶奶肩膀疼得还没好利索，还天天站着帮厨。你们年轻人多搭把手。",
+      "en": "Hmm... Grandma Wang's shoulder still hurts and hasn't healed, yet she stands there helping in the kitchen every day. You youngsters should pitch in more.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "对了，今儿第三天，我开意见箱瞧瞧。（抽纸）嚯，真有纸条——\"菜太咸，老人不能吃\"，没署名。",
+      "en": "Oh right, it's day three—let me open the suggestion box. (pulls out paper) Whoa, there really is a note: \"The food is too salty, old folks can't eat it.\" No name.",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "liuayi",
+      "text": "这不对啊，那批菜的咸淡我亲口试过，不咸。",
+      "en": "That doesn't add up—I tasted the seasoning on that batch myself. It's not salty.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "字倒是写得规规矩矩，跟小学课本里的印刷体似的，一板一眼。",
+      "en": "The handwriting's neat enough though—like the printed type in an elementary school textbook, every stroke in place.",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "liuayi",
+      "text": "等等，这字迹……我怎么在哪儿见过？",
+      "en": "Hold on, this handwriting... where have I seen it before?",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。您该不会又要查全楼的笔迹吧？",
+      "en": "I shouldn't have asked. You're not planning to check the handwriting of the entire building again, are you?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我跟你讲道理啊。要是真心提意见，菜立马做淡；要是公报私仇，性质可就不一样了。你说，这纸条到底是谁塞的？",
+      "en": "Let me reason with you. If it's genuine feedback, I'll make the food less salty right away. But if someone's settling a private score, that's a whole different matter. So tell me—who slipped this note in?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:kai-zhang",
+      "term": "开张",
+      "pinyin": "kāi zhāng",
+      "meaningEn": "to open for business (a shop, restaurant, etc.)",
+      "register": "spoken",
+      "example": "他家新开的奶茶店下周一开张，朋友都去排队。",
+      "exampleEn": "His new bubble tea shop opens next Monday, and all his friends are lining up.",
+      "meaningZh": "商店、食堂等开始营业",
+      "usageNote": "Very common in everyday speech for any business opening. Neutral tone; also used figuratively for a first deal or first money made.",
+      "level": 5
+    },
+    {
+      "id": "expr:na-hai-yong-shuo",
+      "term": "那还用说",
+      "pinyin": "nà hái yòng shuō",
+      "meaningEn": "that goes without saying; obviously",
+      "register": "spoken",
+      "example": "——你妈做的饺子最好吃吧？——那还用说！",
+      "exampleEn": "—Your mom's dumplings are the best, right? —Obviously!",
+      "meaningZh": "表示肯定，不用问、不用说的反问",
+      "usageNote": "A confident, slightly proud rhetorical reply. Light and friendly; often used when someone states something obvious to you.",
+      "level": 5
+    },
+    {
+      "id": "expr:ke-zhen-xing",
+      "term": "可真行",
+      "pinyin": "kě zhēn xíng",
+      "meaningEn": "wow, really something (sarcastic)",
+      "register": "slang",
+      "example": "说好一起减肥，他半夜偷偷点了炸鸡，可真行。",
+      "exampleEn": "We agreed to diet together, and he secretly ordered fried chicken at midnight. Unbelievable.",
+      "meaningZh": "反话，表示无奈或讽刺：这人/这事真够可以的",
+      "usageNote": "Sarcastic exclamation, usually said with an eye-roll or under the breath. Mildly mocking but not rude—common among friends complaining about someone.",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-xing-shi",
+      "term": "走形式",
+      "pinyin": "zǒu xíngshì",
+      "meaningEn": "to go through the motions; a mere formality",
+      "register": "spoken",
+      "example": "那个安全培训就是走形式，签个名就散了。",
+      "exampleEn": "That safety training was just a formality—we signed our names and dispersed.",
+      "meaningZh": "只做表面功夫，不解决实际问题",
+      "usageNote": "Slightly critical, describes meetings, inspections, or events done for appearance only. Common in complaints about bureaucracy.",
+      "level": 6
+    },
+    {
+      "id": "expr:zui-ying",
+      "term": "嘴硬",
+      "pinyin": "zuǐ yìng",
+      "meaningEn": "stubborn in words; refusing to admit something even when obvious",
+      "register": "spoken",
+      "example": "他明明想家，还嘴硬说一个人过得挺好。",
+      "exampleEn": "He clearly misses home, but he insists he's doing just fine on his own.",
+      "meaningZh": "心里明白或心软，嘴上不肯承认",
+      "usageNote": "Very common and affectionate-critical. Often used about people (kids, old folks, partners) who deny what everyone can see.",
+      "level": 5
+    },
+    {
+      "id": "expr:zai-gen-tou",
+      "term": "栽跟头",
+      "pinyin": "zāi gēntou",
+      "meaningEn": "to suffer a setback; to fail badly",
+      "register": "spoken",
+      "example": "第一次创业不做好调查，很容易栽跟头。",
+      "exampleEn": "If you start a business without doing research first, you'll likely take a hard fall.",
+      "meaningZh": "遭受失败或挫折",
+      "usageNote": "Vivid everyday metaphor for failing or being tripped up by experience. Neutral warning tone; often in advice from elders.",
+      "level": 6
+    },
+    {
+      "id": "expr:peng-chang",
+      "term": "捧场",
+      "pinyin": "pěng chǎng",
+      "meaningEn": "to show up and support someone's event or business",
+      "register": "spoken",
+      "example": "我表姐的画展周六开幕，你们都来捧个场呗。",
+      "exampleEn": "My cousin's art exhibition opens Saturday—come show your support, everyone.",
+      "meaningZh": "到场支持、给面子",
+      "usageNote": "Warm, friendly word for supporting a friend's shop, show, or event. Often used when inviting people: \"来给我捧个场。\"",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zhe-bu-jiu-de-le",
+    "expr:shuo-zheng-jing-de",
+    "expr:nao-bie-niu"
+  ],
+  "mission": {
+    "question": "你觉得这张纸条是真心提意见，还是有人公报私仇？要是你，会直接查笔迹，还是把菜做淡了再说？",
+    "questionEn": "Do you think the note is genuine feedback, or someone settling a private score? Would you check the handwriting, or just make the food less salty?",
+    "mustUse": [
+      "expr:peng-chang",
+      "expr:zai-gen-tou"
+    ],
+    "starter": "我倒觉得这张纸条……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T03:38:12.433Z",
+  "focus": {
+    "words": [
+      "水产品",
+      "时期",
+      "空军",
+      "司长",
+      "公鸡",
+      "无边"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.8941398865784499,
+    "challengeShare": 0.13988657844990549,
+    "coverageByLevel": {
+      "1": 0.5671077504725898,
+      "2": 0.7013232514177694,
+      "3": 0.7599243856332704,
+      "4": 0.831758034026465,
+      "5": 0.8620037807183365,
+      "6": 0.8941398865784499,
+      "7": 0.945179584120983
+    },
+    "aboveLevel": [
+      "凌晨",
+      "蹦",
+      "望",
+      "挪",
+      "视察",
+      "腔",
+      "盯",
+      "早年",
+      "验",
+      "业",
+      "拽",
+      "老人家",
+      "口味",
+      "磨合",
+      "炖",
+      "身子",
+      "像样",
+      "不知",
+      "肩膀",
+      "利索",
+      "把手",
+      "规矩",
+      "一眼",
+      "字迹",
+      "真心",
+      "仇"
+    ],
+    "gradedAt": "2026-12-13T03:38:12.438Z"
+  }
+}
