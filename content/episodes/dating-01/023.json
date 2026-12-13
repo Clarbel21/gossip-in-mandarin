@@ -7,7 +7,7 @@
   "title": "王先生真栽了",
   "teaser": "王先生不回消息躲着苏苏妈，小雅一查：这回不是吹牛，是真被骗了。",
   "teaserEn": "Mr. Wang has gone silent — Xiaoya digs in and finds out he really got scammed this time.",
-  "previously": "上集大学老师突然杀到火锅店，正好跟门口的老周撞了个正着，一个进也不是走也不是，小雅夹在中间一脸懵。",
+  "previously": "老周再婚才三个月就来找小雅打听离婚，结果他的新婚妻子也找到律所，点名要小雅当她的律师。",
   "cast": [
     {
       "id": "susu",
@@ -38,8 +38,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "不会吧，上周不还晒驾驶游艇的照片吗？这么快就凉了？",
-      "en": "No way — wasn't he just posting yacht-driving photos last week? Over this fast?",
+      "text": "不会吧，上周不还在朋友圈晒豪车吗？这么快就凉了？",
+      "en": "No way, wasn't he showing off a luxury car on his feed just last week? Gone cold that fast?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -90,29 +90,29 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "投了个乡村射击俱乐部加电车充电站的项目，说覆盖三个城镇，钱全打水漂。",
-      "en": "He put money into some rural shooting club plus EV-charging-station project — supposedly covering three towns. All the money's gone.",
+      "text": "投了个什么养老社区的项目，说三年翻倍，结果钱全打水漂了。",
+      "en": "He invested in some retirement-community project that promised to double in three years. The money's all gone.",
       "tone": "deadpan",
       "pauseAfterMs": 500
     },
     {
       "speaker": "susu",
-      "text": "射击俱乐部？在一个村庄里建射击场？这项目听着就不对劲啊。",
-      "en": "A shooting club? Built in a village? That project sounded off from the start.",
+      "text": "三年翻倍？这种话他也信？他不是自称金融精英吗？",
+      "en": "Double in three years? He believed that? Doesn't he call himself a finance elite?",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoya",
-      "text": "对方还给他画饼，说什么村里妇女排着队来充电，电力的供给马上就不够用了。连这都信。",
-      "en": "The guy even painted him a picture — village women lining up to charge their cars, the power supply about to run short. And he bought it.",
+      "text": "对方给他画了好大一张饼，项目书做得比真的还真。",
+      "en": "They promised him the moon. The proposal looked more real than the real thing.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
     {
       "speaker": "acheng",
-      "text": "我跟你们说，骗子讲故事真的一套一套的，编得有鼻子有眼，照片都有，晒驾驶游艇、跟领导合影。",
-      "en": "I'm telling you, scammers spin stories like pros — detailed down to the last detail, with photos: yacht-driving shots, group photos with officials.",
+      "text": "我跟你们说，骗子讲故事真的一套一套的，编得有鼻子有眼，照片都有，什么工地、签约仪式，全齐了。",
+      "en": "I'm telling you, scammers have stories for everything, all the details, photos too — construction sites, signing ceremonies, the works.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -316,37 +316,29 @@
   },
   "createdAt": "2026-12-13T03:13:36.530Z",
   "focus": {
-    "words": [
-      "射击",
-      "驾驶",
-      "村庄",
-      "供给",
-      "妇女",
-      "城镇",
-      "电车"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9278131634819533,
-    "challengeShare": 0.10615711252653928,
+    "knownCoverage": 0.9279475982532751,
+    "challengeShare": 0.10043668122270742,
     "coverageByLevel": {
-      "1": 0.564755838641189,
-      "2": 0.7303609341825902,
-      "3": 0.7940552016985138,
-      "4": 0.8365180467091295,
-      "5": 0.8980891719745223,
-      "6": 0.9278131634819533,
-      "7": 0.9723991507430998
+      "1": 0.5851528384279476,
+      "2": 0.7467248908296943,
+      "3": 0.8056768558951966,
+      "4": 0.8537117903930131,
+      "5": 0.9039301310043668,
+      "6": 0.9279475982532751,
+      "7": 0.9759825327510917
     },
     "aboveLevel": [
       "吹牛",
       "恨不得",
       "发布会",
-      "覆盖",
       "漂",
-      "合影",
+      "自称",
       "精英",
+      "工地",
       "设",
       "栽",
       "缓",
@@ -361,6 +353,6 @@
       "别说",
       "编号"
     ],
-    "gradedAt": "2026-12-13T03:13:36.541Z"
+    "gradedAt": "2026-12-13T03:39:36.082Z"
   }
 }

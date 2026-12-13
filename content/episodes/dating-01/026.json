@@ -7,7 +7,7 @@
   "title": "火锅店相亲角",
   "teaser": "苏苏接手人才库，把火锅店开成了相亲角，结果第一桩好事的细节有点不对劲。",
   "teaserEn": "Susu takes over mom's matchmaking database and turns the hotpot place into a matchmaking corner — but the first success story has a suspicious twist.",
-  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟门口的老周撞了个正着。散场时苏苏妈妈把翻烂的人才库塞给苏苏：以后你说了算。",
+  "previously": "阿诚飞去成都的第二天，火锅店门口站着拖着行李箱的Coco——她调回深圳了，想给阿诚一个惊喜。",
   "cast": [
     {
       "id": "susu",
@@ -38,8 +38,8 @@
     },
     {
       "speaker": "susu",
-      "text": "我安排的第一对相亲。我妈又来了，直接把人才库塞给我，大权算是交到我手里了。",
-      "en": "My first matchmaking arrangement. Mom struck again — handed the database straight to me, so now I'm in charge.",
+      "text": "我安排的第一对相亲。我妈把人才库交给我了，大权在我手里。",
+      "en": "My first matchmaking pair. My mom handed me the talent bank, so I'm in charge now.",
       "tone": "excited",
       "pauseAfterMs": 400
     },
@@ -101,8 +101,8 @@
     },
     {
       "speaker": "susu",
-      "text": "可丰富了，有研究海洋的，有修精密仪器的，我妈还自称媒人界的王后。",
-      "en": "Tons — an ocean researcher, someone who repairs precision instruments. Mom even calls herself the queen of matchmakers.",
+      "text": "可丰富了，有程序员，有医生，还有开奶茶店的。",
+      "en": "All kinds: programmers, doctors, even a bubble-tea shop owner.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -115,8 +115,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "你倒好，自己有对象还来凑热闹。Coco视频开过一次吗？",
-      "en": "Nice going, you have a girlfriend and you're still butting in. Has Coco ever even done one video call?",
+      "text": "你倒好，在成都待了一个礼拜就跑回来了。Coco那边怎么说？",
+      "en": "Look at you, back after one week in Chengdu. What does Coco say?",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -125,15 +125,15 @@
     },
     {
       "speaker": "acheng",
-      "text": "我们挺好的，这次真的不一样，她只是……害羞。",
-      "en": "We're fine! This time it's really different — she's just… shy.",
+      "text": "我们挺好的。她回深圳，我也回深圳，这次真的不一样。",
+      "en": "We're good. She's back in Shenzhen, so am I. It's really different this time.",
       "tone": "confiding",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "acheng",
+      "speaker": "susu",
       "text": "对了，这事在附近写字楼都传开了，今晚坐了七八个单身客人！",
-      "en": "Oh right — word's spread through the office buildings nearby. Seven or eight singles showed up tonight!",
+      "en": "Oh, word's spread through the office buildings nearby. Seven or eight single customers tonight!",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -141,18 +141,11 @@
       ]
     },
     {
-      "speaker": "susu",
-      "text": "对，我像面试官一样打分，他们还互相打听对方条件，场面一度失控。",
-      "en": "Yeah, I scored them like a job interviewer, and they started vetting each other — things got out of hand.",
+      "speaker": "acheng",
+      "text": "苏苏像面试官一样打分，客人还互相打听对方条件，场面一度失控。",
+      "en": "Susu was scoring people like an interviewer, and the customers were asking about each other's background. It got out of hand.",
       "tone": "excited",
       "pauseAfterMs": 300
-    },
-    {
-      "speaker": "xiaoya",
-      "text": "以后每周五都这么热闹？那我这律师费是不是也该涨了。",
-      "en": "So every Friday will be this lively from now on? Maybe I should raise my legal fees too.",
-      "tone": "deadpan",
-      "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoya",
@@ -204,8 +197,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "不会吧！那个骗人的海归？他什么时候改的名字？",
-      "en": "No way! The fake overseas-returned guy? When did he change his name?",
+      "text": "不会吧！就是那个被骗了钱的王先生？他缓过来了？",
+      "en": "No way! The Mr. Wang who got scammed? He's recovered?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -218,8 +211,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "要是新娘知道新郎是从人才库里捞出来的，她还会发这封请柬吗？你说呢？",
-      "en": "If the bride knew the groom was pulled straight from that database, would she still have sent this invitation? What do you think?",
+      "text": "下周把新娘约出来，我得先见见。",
+      "en": "Set up a meeting with the bride next week. I need to meet her first.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -332,34 +325,26 @@
   },
   "createdAt": "2026-12-13T03:18:36.028Z",
   "focus": {
-    "words": [
-      "海洋",
-      "王后",
-      "仪器"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9117647058823529,
-    "challengeShare": 0.12254901960784313,
+    "knownCoverage": 0.9159891598915989,
+    "challengeShare": 0.10569105691056911,
     "coverageByLevel": {
-      "1": 0.5955882352941176,
-      "2": 0.7107843137254902,
-      "3": 0.8014705882352942,
-      "4": 0.8529411764705882,
-      "5": 0.8774509803921569,
-      "6": 0.9117647058823529,
-      "7": 0.9730392156862745
+      "1": 0.6070460704607046,
+      "2": 0.7208672086720868,
+      "3": 0.8238482384823849,
+      "4": 0.8672086720867209,
+      "5": 0.8943089430894309,
+      "6": 0.9159891598915989,
+      "7": 0.967479674796748
     },
     "aboveLevel": [
       "一目了然",
       "单身",
       "看热闹",
       "栏",
-      "精密",
-      "自称",
-      "凑",
-      "害羞",
       "一度",
       "失控",
       "删",
@@ -368,11 +353,10 @@
       "闲话",
       "涮",
       "请柬",
-      "骗人",
+      "缓",
       "从头",
-      "核实",
-      "捞"
+      "核实"
     ],
-    "gradedAt": "2026-12-13T03:18:36.035Z"
+    "gradedAt": "2026-12-13T03:40:26.220Z"
   }
 }

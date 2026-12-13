@@ -7,7 +7,7 @@
   "title": "老周又来了",
   "teaser": "老周再婚三个月就回头找小雅打听离婚，这瓜越滚越大。",
   "teaserEn": "Lao Zhou, remarried for just three months, comes back asking Xiaoya about divorce—and the drama snowballs.",
-  "previously": "上集大学老师突然杀到火锅店，正好跟门口的老周撞了个正着，一个进也不是走也不是，小雅夹在中间一脸懵。",
+  "previously": "大学老师来火锅店跟小雅吵了一晚上，结果小雅的前夫老周推门进来，看见他们俩，愣在了门口。",
   "cast": [
     {
       "id": "susu",
@@ -208,23 +208,23 @@
       "pauseAfterMs": 300
     },
     {
-      "speaker": "xiaoya",
-      "text": "行了行了，涮菜。这话题到此为止，我手机……谁啊，律所前台。",
-      "en": "Enough, let's eat. End of topic. My phone... who's this? The firm's front desk.",
+      "speaker": "acheng",
+      "text": "行了行了，先涮菜。哎小雅，你手机响了，律所打来的。",
+      "en": "OK, OK, let's eat. Hey Xiaoya, your phone's ringing — it's the law firm.",
       "tone": "setup",
       "pauseAfterMs": 600
     },
     {
       "speaker": "xiaoya",
-      "text": "有位姓陈的女士，今天下午到访，点名要我当她离婚案的律师。",
-      "en": "A Ms. Chen is coming in this afternoon and specifically asked for me as her divorce lawyer.",
+      "text": "（挂了电话）前台说，有位陈女士下午去过律所，点名要我当她离婚案的律师。",
+      "en": "(hanging up) Reception says a Ms. Chen came by this afternoon and asked for me by name to handle her divorce.",
       "tone": "twist",
       "pauseAfterMs": 700
     },
     {
       "speaker": "susu",
-      "text": "陈女士……备注写着，老周夫人。就是那位新婚妻子。",
-      "en": "Ms. Chen... the note says: Mrs. Lao Zhou. The new wife.",
+      "text": "姓陈？老周那个新老婆，是不是就姓陈？",
+      "en": "Chen? Isn't Lao Zhou's new wife named Chen?",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -251,8 +251,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "换成你们，这单接还是不接？说说看。",
-      "en": "If it were you, would you take the case or not? Go on, tell me.",
+      "text": "这单，我得好好想想。",
+      "en": "I'll have to think hard about this case.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -370,16 +370,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.913151364764268,
-    "challengeShare": 0.13647642679900746,
+    "knownCoverage": 0.9172932330827067,
+    "challengeShare": 0.13283208020050125,
     "coverageByLevel": {
-      "1": 0.5508684863523573,
-      "2": 0.684863523573201,
-      "3": 0.7841191066997518,
-      "4": 0.8436724565756824,
-      "5": 0.8635235732009926,
-      "6": 0.913151364764268,
-      "7": 0.9478908188585607
+      "1": 0.5614035087719298,
+      "2": 0.6942355889724311,
+      "3": 0.7969924812030075,
+      "4": 0.849624060150376,
+      "5": 0.8671679197994987,
+      "6": 0.9172932330827067,
+      "7": 0.949874686716792
     },
     "aboveLevel": [
       "凑",
@@ -389,11 +389,10 @@
       "惯",
       "之",
       "涮",
+      "哎",
       "前台",
-      "注",
-      "心思",
-      "换成"
+      "心思"
     ],
-    "gradedAt": "2026-12-13T03:12:45.035Z"
+    "gradedAt": "2026-12-13T03:39:35.936Z"
   }
 }

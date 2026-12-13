@@ -7,7 +7,7 @@
   "title": "人才库出事了",
   "teaser": "苏苏妈妈的人才库混进了骗子，这回她终于低头认错了。",
   "teaserEn": "A scammer snuck into Susu's mom's matchmaker database — and for once, Mom admits she was wrong.",
-  "previously": "上集大学老师突然杀到火锅店，跟门口的老周撞了个正着。阿诚那边王先生两周不回消息，结果发现骗子就藏在苏苏妈妈的人才库里。",
+  "previously": "王先生这回没吹牛，是真被人骗了钱。小雅一查，骗他的那个人，苏苏妈妈的人才库里也有。",
   "cast": [
     {
       "id": "susu",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "susu",
-      "text": "先别急着涮肉，王先生的号今天彻底注销了，我妈人才库里那个李总，编号排前十。",
-      "en": "Hold the meat for a sec — Mr. Wang's account is fully deleted today, and that Mr. Li in my mom's database ranks in the top ten.",
+      "text": "先别急着涮肉。骗王先生的那个人，在我妈人才库里叫“李总”，编号排前十。",
+      "en": "Hold off on the meat. The guy who scammed Mr. Wang is in my mom's talent bank as \"Mr. Li,\" ranked top ten.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -45,8 +45,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "我就纳闷了，一个两周不回消息的人，怎么进的优质池子？",
-      "en": "I was wondering — how did someone who ghosted for two weeks get into the premium pool?",
+      "text": "我就纳闷了，一个骗子，怎么进的优质池子？",
+      "en": "What I don't get is how a scammer got into the premium pool.",
       "tone": "curious",
       "pauseAfterMs": 300,
       "targets": [
@@ -55,8 +55,8 @@
     },
     {
       "speaker": "susu",
-      "text": "这下好了，我妈刚才还嘴硬，说网恋翻车跟她有什么关系。",
-      "en": "Well, great. Mom was still stubborn just now, saying an online-dating disaster has nothing to do with her.",
+      "text": "这下好了，我妈刚才还嘴硬，说王先生被骗跟她有什么关系。",
+      "en": "Great. Just now my mom was still insisting Mr. Wang getting scammed had nothing to do with her.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -121,8 +121,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "所以是纯糊弄事儿。材料写他不曾有过婚史、名下三辆机动车，她一个字没查？",
-      "en": "So it was pure going-through-the-motions. The file said he'd never been married, owned three motor vehicles — and she didn't check a word?",
+      "text": "所以是纯糊弄事儿。材料上写他没结过婚、名下三套房，她一个字没查？",
+      "en": "So she was just going through the motions. His file says never married, three flats in his name, and she didn't check a word?",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -141,8 +141,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "我这儿还有个小道消息！健身房一个阿姨说，李总上周还在她们小区推销太阳能理财。",
-      "en": "I've got insider gossip! A gym member said Mr. Li was pitching solar-energy investments in her compound last week.",
+      "text": "我这儿还有个小道消息！健身房一个阿姨说，李总上周还在她们小区推销什么理财。",
+      "en": "I've got some inside info! An auntie at the gym said Mr. Li was selling some investment scheme in her compound last week.",
       "tone": "excited",
       "pauseAfterMs": 300,
       "targets": [
@@ -151,15 +151,15 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "太阳能理财？接着说，阿姨投了多少？",
-      "en": "Solar-energy investing? Go on — how much did the auntie put in?",
+      "text": "理财？接着说，阿姨投了多少？",
+      "en": "An investment? Go on, how much did she put in?",
       "tone": "curious",
       "pauseAfterMs": 200
     },
     {
       "speaker": "acheng",
-      "text": "五万！说是什么可再生能源项目，收益翻倍，教会里好几个阿姨都跟随他投了。",
-      "en": "Fifty thousand! Some renewable-energy project, double returns — several aunties from her church followed him in.",
+      "text": "五万！说是收益翻倍，她们跳广场舞的好几个阿姨都跟着投了。",
+      "en": "Fifty thousand! He promised double returns, and several aunties from her square-dance group followed.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -175,8 +175,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "我查他的转账记录和判决文书，我怀疑他名下还有涉毒品的旧案。",
-      "en": "I'll pull his transfer records and court judgments — I suspect he has an old drug-related case.",
+      "text": "我查他的转账记录和判决文书，看他以前有没有前科。",
+      "en": "I'll check his transfer records and court judgments, see if he has a record.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -244,8 +244,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "接可以，先把库清干净再说。要是你们，接，还是劝她收手？",
-      "en": "Taking it is fine — but clean the database first. If it were you, would you take over, or tell her to quit?",
+      "text": "接可以，先把库清干净再说。",
+      "en": "Take it, sure, but clean up the database first.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -359,32 +359,24 @@
   "createdAt": "2026-12-13T03:14:44.012Z",
   "focus": {
     "words": [
-      "不曾",
-      "跟随",
-      "太阳能",
-      "毒品",
-      "再生",
-      "面向",
-      "机动车"
+      "面向"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9301848049281314,
-    "challengeShare": 0.13729508196721313,
+    "knownCoverage": 0.9388646288209607,
+    "challengeShare": 0.12418300653594772,
     "coverageByLevel": {
-      "1": 0.5646817248459959,
-      "2": 0.6694045174537988,
-      "3": 0.7453798767967146,
-      "4": 0.8275154004106776,
-      "5": 0.8809034907597536,
-      "6": 0.9301848049281314,
-      "7": 0.973305954825462
+      "1": 0.5698689956331878,
+      "2": 0.6768558951965066,
+      "3": 0.75764192139738,
+      "4": 0.8362445414847162,
+      "5": 0.8951965065502183,
+      "6": 0.9388646288209607,
+      "7": 0.9781659388646288
     },
     "aboveLevel": [
       "涮",
-      "注",
-      "销",
       "编号",
       "稀奇",
       "认错",
@@ -394,7 +386,6 @@
       "核实",
       "一眼",
       "小区",
-      "能源",
       "下手",
       "判决",
       "文",
@@ -402,6 +393,6 @@
       "谱",
       "临"
     ],
-    "gradedAt": "2026-12-13T03:14:44.022Z"
+    "gradedAt": "2026-12-13T03:40:25.925Z"
   }
 }
