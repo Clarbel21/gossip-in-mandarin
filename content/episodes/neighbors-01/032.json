@@ -7,7 +7,7 @@
   "title": "意见箱查字迹",
   "teaser": "一张骂食堂太咸的纸条，让刘阿姨发动全楼查笔迹，结果查到的人谁都没想到。",
   "teaserEn": "One anonymous note about the canteen's salty food sends Aunt Liu on a whole-building handwriting hunt — the result surprises everyone.",
-  "previously": "周家兄弟为一楼空房闹到见律师，刘阿姨一句话点醒俩人各让一步，房子的事总算有了着落，接下来大家琢磨着在一楼开个邻里食堂。",
+  "previously": "邻里食堂开张了，孙大爷嘴上说不来，第一天就排在最前面。开张第三天，意见箱里出现一张纸条：菜太咸，老人不能吃。",
   "cast": [
     {
       "id": "laochen",
@@ -58,15 +58,15 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "那……到底是谁啊？老陈叔天天在这儿收件，谁取快递他门儿清吧？",
-      "en": "So... who could it be? Uncle Chen takes in packages here every day — he'd know everyone's comings and goings.",
+      "text": "那……到底是谁啊？陈叔守了驿站那么多年，楼里谁的字他没见过？我给他打个视频。",
+      "en": "So… who was it? Uncle Chen ran the station for so many years; whose handwriting hasn't he seen? I'll video-call him.",
       "tone": "curious",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laochen",
-      "text": "嗯……这就跟快递一样。匿名件，寄件人栏空着，你查到货抵达了，也查不着谁寄的。",
-      "en": "Hmm... it's just like a package. With anonymous mail, the sender field is blank — you can see when it arrives, but never who sent it.",
+      "text": "（视频里）嗯……这就跟快递一样。匿名件，寄件人栏空着，你查到货到了，也查不着谁寄的。",
+      "en": "(on video) Hmm… it's like a parcel. Anonymous, sender field blank. You can track that it arrived, but not who sent it.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -83,8 +83,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "母鸡啊……哎不对，我是说我哪知道。我可什么都没说啊。",
-      "en": "No idea... wait, I mean, how would I know? I didn't say anything.",
+      "text": "（视频里）这个嘛……我人都不在楼里，我哪知道。我可什么都没说啊。",
+      "en": "(on video) Well… I'm not even in the building anymore, how would I know? I didn't say anything.",
       "tone": "deadpan",
       "pauseAfterMs": 500
     },
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "我倒觉得吧，查字迹这事儿……有点眼熟。我家里还留着当年家长会的录像呢。",
-      "en": "Personally I think this handwriting-hunt business... feels familiar. I've still got the video recording from that parents' meeting back at home.",
+      "text": "（视频里）我倒觉得吧，查字迹这事儿……有点眼熟。刘姐，您当年当班主任，是不是也干过一回？",
+      "en": "(on video) I'd say this handwriting hunt… feels familiar. Sister Liu, when you were a homeroom teacher, didn't you do this once?",
       "tone": "teasing",
       "pauseAfterMs": 600,
       "targets": [
@@ -110,15 +110,15 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "真的假的？还留着呢？",
-      "en": "For real? You still have that?",
+      "text": "真的假的？还有这事？",
+      "en": "Really? That happened?",
       "tone": "surprised",
       "pauseAfterMs": 200
     },
     {
       "speaker": "laochen",
-      "text": "你看，当年有家长捐赠了一箱水果，附了张纸条提意见，你非说人家是公报私仇，挨个对笔迹，白折腾一下午。",
-      "en": "See — back then a parent donated a box of fruit with a note of complaint attached, and you insisted it was a personal vendetta and checked everyone's handwriting. All that fuss for nothing.",
+      "text": "（视频里）当年有家长写纸条给您提意见，您非说人家是公报私仇，挨个对笔迹，白折腾一下午。",
+      "en": "(on video) Back then a parent wrote you a note with feedback, and you insisted it was a personal grudge, compared everyone's handwriting, and wasted a whole afternoon.",
       "tone": "teasing",
       "pauseAfterMs": 500,
       "targets": [
@@ -127,15 +127,15 @@
     },
     {
       "speaker": "liuayi",
-      "text": "那能一样吗？我是老师，教室两侧贴的告示全是我的字，孩子写得歪，家长有意见我第一反应当然是自己挨了批评！",
-      "en": "That's different! I was a teacher — all the notices on both sides of the classroom were in my hand. Of course my first thought was that the complaint was aimed at me!",
+      "text": "那能一样吗？我是老师，家长有意见，我第一反应当然是自己挨了批评！",
+      "en": "That's different! I was the teacher. If a parent complained, of course my first reaction was that I was being criticized!",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
     {
       "speaker": "laochen",
-      "text": "结果您嘴硬了三天，最后还是把意见采纳了。这不挺好？",
-      "en": "And in the end you were stubborn about it for three days but still took the suggestion. That turned out fine, didn't it?",
+      "text": "（视频里）结果您嘴硬了三天，最后还是把意见采纳了。这不挺好？",
+      "en": "(on video) And in the end you were stubborn about it for three days but still took the suggestion. That turned out fine, didn't it?",
       "tone": "teasing",
       "pauseAfterMs": 400,
       "targets": [
@@ -144,8 +144,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "……要我说，今天是全楼最闲的一天。我猜是孙大爷打小报告式地写纸条，报复阿姨管得宽。",
-      "en": "If you ask me, today's the slowest day in this whole building. My guess: Grandpa Sun wrote it like a tattletale, to get back at Auntie for meddling so much.",
+      "text": "……要我说，八成是孙大爷，故意写纸条打小报告，报复阿姨管得宽。",
+      "en": "…If you ask me, it's probably Old Sun, writing a note to snitch, getting back at Auntie for being bossy.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -154,8 +154,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "你猜他图什么？他跟食堂的关系，可不一般呐。",
-      "en": "Care to guess what he'd get out of it? His relationship with the canteen is... not exactly ordinary.",
+      "text": "（视频里）你猜他图什么？他跟食堂的关系，可不一般呐。",
+      "en": "(on video) Care to guess what he'd get out of it? His relationship with the canteen is... not exactly ordinary.",
       "tone": "curious",
       "pauseAfterMs": 500
     },
@@ -188,8 +188,8 @@
     },
     {
       "speaker": "liuayi",
-      "text": "再说了，匿名骂人，憋得跟个腌菜坛子似的，气体捂到头来还得往外冒，纯属自作自受！",
-      "en": "Besides, cursing people anonymously is like a sealed pickle jar — the trapped gas has to leak out eventually. That's purely reaping what you sow!",
+      "text": "再说了，匿名骂人，憋着不当面说，到头来还不是自作自受！",
+      "en": "Besides, complaining anonymously, holding it in instead of saying it to my face — in the end they've only themselves to blame!",
       "tone": "annoyed",
       "pauseAfterMs": 300,
       "targets": [
@@ -215,8 +215,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "其实匿名提意见，从而让问题被看见，也不算坏事——菜咸了改淡点，大家多省心。",
-      "en": "Actually, raising a concern anonymously and thereby getting the problem noticed isn't such a bad thing — if the food's too salty, just make it lighter. Saves everyone the trouble.",
+      "text": "（视频里）其实匿名提意见，能让问题被看见，也不算坏事——菜咸了改淡点，大家多省心。",
+      "en": "(on video) Actually, anonymous feedback gets the problem noticed. That's not bad — if the food's salty, make it lighter, and everyone's happier.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -229,15 +229,15 @@
     },
     {
       "speaker": "laochen",
-      "text": "等会儿……（扫码声停）",
-      "en": "Wait a second... (scanning stops)",
+      "text": "（视频里）等会儿……小唐，把纸条举到镜头前面，再近点。",
+      "en": "(on video) Wait… Xiao Tang, hold the note up to the camera. Closer.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
     {
       "speaker": "laochen",
-      "text": "（把纸条凑到灯下）这手字……一笔一画描出来的劲儿，跟王奶奶给我写收件人那手，一模一样。",
-      "en": "(holds the note up to the light) This hand... this careful stroke-by-stroke style — it's exactly like how Grandma Wang writes recipient names for me.",
+      "text": "（视频里）这手字……一笔一画的劲儿，跟王奶奶给我写收件人那手，一模一样。",
+      "en": "(on video) This handwriting… the careful stroke-by-stroke style is exactly like how Grandma Wang wrote recipient names for me.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -250,8 +250,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "……所以她宁可匿名也不当面说？这里头肯定有事。我就不该问……算了，问了，谁能给我讲讲？",
-      "en": "...So she'd rather go anonymous than say it to our faces? Something's definitely up. I shouldn't have asked... well, I did — so who's going to explain?",
+      "text": "……所以她宁可匿名，也不当面说？这里头肯定有事。我就不该问。",
+      "en": "…So she'd rather stay anonymous than say it to your face? There's something behind this. I shouldn't have asked.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -364,48 +364,36 @@
   "createdAt": "2026-12-13T03:40:01.293Z",
   "focus": {
     "words": [
-      "气体",
-      "从而",
-      "母鸡",
-      "捐赠",
-      "抵达",
-      "园地",
-      "两侧"
+      "园地"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9046793760831889,
-    "challengeShare": 0.1265164644714038,
+    "knownCoverage": 0.9102803738317757,
+    "challengeShare": 0.11214953271028037,
     "coverageByLevel": {
-      "1": 0.512998266897747,
-      "2": 0.7140381282495667,
-      "3": 0.7677642980935875,
-      "4": 0.8336221837088388,
-      "5": 0.8734835355285961,
-      "6": 0.9046793760831889,
-      "7": 0.9653379549393414
+      "1": 0.5364485981308411,
+      "2": 0.7327102803738318,
+      "3": 0.7906542056074767,
+      "4": 0.8560747663551402,
+      "5": 0.8878504672897196,
+      "6": 0.9102803738317757,
+      "7": 0.9626168224299065
     },
     "aboveLevel": [
       "匿名",
       "当面",
       "成心",
       "栏",
-      "哎",
       "哪知道",
       "码",
       "利索",
       "字迹",
-      "附",
       "折腾",
-      "告示",
-      "歪",
       "报复",
       "业",
       "主",
       "憋",
-      "坛",
-      "捂",
       "到头来",
       "活该",
       "撒",
@@ -414,9 +402,8 @@
       "坏事",
       "瞅",
       "工整",
-      "凑",
       "宁可"
     ],
-    "gradedAt": "2026-12-13T03:40:01.296Z"
+    "gradedAt": "2026-12-13T03:46:05.374Z"
   }
 }

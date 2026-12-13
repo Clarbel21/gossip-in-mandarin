@@ -7,7 +7,7 @@
   "title": "王奶奶把话说完了",
   "teaser": "全楼包饺子，王奶奶终于把四十年前那句话说完了，老陈却留下一句让人心里没底的话。",
   "teaserEn": "The whole building gathers to make dumplings, Grandma Wang finally finishes the sentence she started forty years ago, and Lao Chen leaves them with an unsettling remark.",
-  "previously": "食堂意见箱的匿名纸条是王奶奶写的，她随后在门口贴出通知：本周六请全楼吃饺子，落款没写名字，可字迹大家都认得。",
+  "previously": "孙大爷天天给王奶奶送饭，刘阿姨想撮合，小唐让她别添乱。结果王奶奶在食堂门口贴了张通知：本周六，请全楼吃饺子。",
   "cast": [
     {
       "id": "laochen",
@@ -62,8 +62,8 @@
     },
     {
       "speaker": "liuayi",
-      "text": "我跟你讲道理啊，这顿饺子我组织了三个月，票都拉好了，王奶奶一张通知就把我戏台占了。",
-      "en": "Let me tell you something—I spent three months organizing this dumpling dinner, and one notice from Grandma Wang stole my whole show.",
+      "text": "我跟你讲道理啊，我原本打算这周六搞个业主活动，座位都排好了，王奶奶一张通知就把我的戏台占了。",
+      "en": "Let me reason with you: I was planning an owners' event this Saturday, seating all arranged, and Grandma Wang's notice stole my stage.",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -166,15 +166,15 @@
     },
     {
       "speaker": "liuayi",
-      "text": "哎，说到这个，老陈啊，你最近看着累，要不驿站交给我们轮流管，你歇一歇？",
-      "en": "Speaking of which, Chen, you've looked worn out lately. Why not let us take turns running the station so you can rest?",
+      "text": "哎，说到这个，老陈啊，你这次回来，还走吗？",
+      "en": "Speaking of which, Lao Chen, now that you're back, are you leaving again?",
       "tone": "setup",
       "pauseAfterMs": 400
     },
     {
       "speaker": "laochen",
-      "text": "摆手干嘛呢这是，我想撂挑子也撂不动啊，一堆件没交接呢。",
-      "en": "Why are you waving your hands? Even if I wanted to quit, I couldn't—there's a pile of packages with no one to hand over.",
+      "text": "嗯……走，过两天就走。你们放心，驿站有小唐，我撂挑子也撂得踏实。",
+      "en": "Hmm… yes, in a couple of days. Don't worry, the station has Xiao Tang. I can walk away with peace of mind.",
       "tone": "deadpan",
       "pauseAfterMs": 400,
       "targets": [
@@ -183,8 +183,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "我就是想喘口气，就几天。别的不用你们管，也别问，问了我也不说。",
-      "en": "I just need to catch my breath, a few days only. Don't ask about anything else—I wouldn't tell you anyway.",
+      "text": "这回回来，就是想喘口气，吃顿饺子。别的不用你们管，也别问，问了我也不说。",
+      "en": "I came back just to catch my breath and eat some dumplings. Don't worry about the rest, and don't ask — I won't tell.",
       "tone": "hook",
       "pauseAfterMs": 700,
       "targets": [
@@ -193,8 +193,8 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "我就不该问。你看他这话里话，谁敢接啊。",
-      "en": "I knew I shouldn't have asked. Did you hear what was between the lines? Nobody dares follow that up.",
+      "text": "我就不该问。你听他这话里有话，谁敢接啊。",
+      "en": "I shouldn't have asked. Listen to him hinting — who'd dare follow that up?",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -214,15 +214,15 @@
     },
     {
       "speaker": "xiaotang",
-      "text": "等等，老陈叔你什么意思啊，喂——人呢？连句解释都不给我留。",
-      "en": "Wait, Uncle Chen, what do you mean? Hey—where'd he go? He didn't even leave me an explanation.",
+      "text": "陈叔……您放心，驿站我接着。您常回来吃饺子。",
+      "en": "Uncle Chen… don't worry, I'll take care of the station. Come back for dumplings often.",
       "tone": "surprised",
       "pauseAfterMs": 500
     },
     {
-      "speaker": "xiaotang",
-      "text": "得，站门口拿着擀面杖的我，现在心里比那压仓四十年的包裹还沉。你们说，我该接吗？",
-      "en": "Great—now here I am at the door holding a rolling pin, feeling heavier than a package stuck in a warehouse for forty years. Tell me, should I take it?",
+      "speaker": "laochen",
+      "text": "嗯……我可什么都没说啊。",
+      "en": "Hmm… I didn't say anything.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -339,20 +339,23 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9278350515463918,
-    "challengeShare": 0.088659793814433,
+    "knownCoverage": 0.9249448123620309,
+    "challengeShare": 0.09271523178807947,
     "coverageByLevel": {
-      "1": 0.6288659793814433,
-      "2": 0.7793814432989691,
-      "3": 0.8329896907216495,
-      "4": 0.865979381443299,
-      "5": 0.9134020618556701,
-      "6": 0.9278350515463918,
-      "7": 0.9649484536082474
+      "1": 0.6291390728476821,
+      "2": 0.7814569536423841,
+      "3": 0.8322295805739515,
+      "4": 0.8631346578366446,
+      "5": 0.9094922737306843,
+      "6": 0.9249448123620309,
+      "7": 0.9646799116997793
     },
     "aboveLevel": [
       "愣",
       "姨",
+      "原本",
+      "业",
+      "主",
       "可不是",
       "谱",
       "掰",
@@ -364,11 +367,8 @@
       "耽误",
       "憋",
       "哎",
-      "要不",
-      "轮流",
-      "交接",
       "塌"
     ],
-    "gradedAt": "2026-12-13T03:42:57.095Z"
+    "gradedAt": "2026-12-13T03:46:39.275Z"
   }
 }

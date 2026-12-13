@@ -7,7 +7,7 @@
   "title": "王奶奶那张纸条",
   "teaser": "匿名纸条是王奶奶写的，可她嫌菜咸为什么不当面说？血压的事一瞒着，全楼的猜心游戏就开始了。",
   "teaserEn": "The anonymous note was written by Grandma Wang — but why hide it? Her secret blood-pressure problem sets off a whole building's guessing game.",
-  "previously": "食堂刚开张就有人往意见箱塞匿名纸条，嫌菜咸得齁人，刘阿姨非要查出是谁；小唐把纸条凑到灯下一看，字迹跟王奶奶一模一样。",
+  "previously": "刘阿姨为了意见箱里的纸条气了一整天，非要查是谁写的。老陈在视频里一眼认出来：字迹是王奶奶的。",
   "cast": [
     {
       "id": "laochen",
@@ -31,8 +31,8 @@
   "lines": [
     {
       "speaker": "liuayi",
-      "text": "老陈，你天天看快递单，什么字没见过？来来来，认认这纸条是谁写的！",
-      "en": "Lao Chen, you read shipping labels all day — you've seen every kind of handwriting. Come on, tell me who wrote this note!",
+      "text": "老陈，你视频先别挂！你再看看，这字真是王姐的？",
+      "en": "Lao Chen, don't hang up! Look again — is this really Sister Wang's writing?",
       "tone": "excited",
       "pauseAfterMs": 200
     },
@@ -59,8 +59,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "嗯……这字我熟。不过这事儿我给不给人透风，还得看人家的意思，我可什么都没说啊。",
-      "en": "Hmm... I know this handwriting well. But whether I leak who it is depends on how they feel — I didn't say anything, okay?",
+      "text": "（视频里）嗯……这字我熟。不过这事儿透不透风，还得看人家的意思，我可什么都没说啊。",
+      "en": "(on video) Hmm… I know this handwriting. But whether to let it out depends on her. I didn't say anything.",
       "tone": "confiding",
       "pauseAfterMs": 600,
       "targets": [
@@ -68,23 +68,23 @@
       ]
     },
     {
-      "speaker": "xiaotang",
-      "text": "老陈叔，您这话说一半留一半，比纸条还难猜。",
-      "en": "Uncle Chen, saying half and keeping half — that's even harder to decode than the note.",
+      "speaker": "liuayi",
+      "text": "老陈，你这话说一半留一半，比纸条还难猜。",
+      "en": "Lao Chen, you say half and hold back half. You're harder to figure out than the note.",
       "tone": "teasing",
       "pauseAfterMs": 200
     },
     {
-      "speaker": "laochen",
-      "text": "哎哟——王奶奶，您买菜回来啦？我们正聊……聊食堂呢。",
-      "en": "Oh — Grandma Wang, back from the market? We were just talking... about the canteen.",
+      "speaker": "xiaotang",
+      "text": "刚才王奶奶在驿站门口跟我说了，纸条是她写的。",
+      "en": "Grandma Wang just told me at the station door: she wrote the note.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
     {
       "speaker": "laochen",
-      "text": "她刚在门口跟我说了，纸条是她写的。血压高，医生让吃低盐。",
-      "en": "She just told me at the door — the note was hers. Her blood pressure is high; the doctor told her to cut salt.",
+      "text": "（视频里）嗯……她血压高，医生让她吃低盐。上个月她就跟我提过。",
+      "en": "(on video) Hmm… she has high blood pressure, and the doctor told her to eat low-salt. She mentioned it to me last month.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -100,8 +100,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "食堂是您张罗的，她怕当面提意见驳了您的面子，只能瞒着，说是回头找医生商量商量，再缓一缓。",
-      "en": "You're the one who set up the canteen — she was afraid raising it face-to-face would hurt your pride, so she hid it, saying she'd talk it over with the doctor and ease things in slowly.",
+      "text": "（视频里）食堂是您张罗的，她怕当面提意见驳了您的面子，只能瞒着，说是回头找医生商量商量，再缓一缓。",
+      "en": "(on video) You're the one who set up the canteen — she was afraid raising it face-to-face would hurt your pride, so she hid it, saying she'd talk it over with the doctor and ease things in slowly.",
       "tone": "thoughtful",
       "pauseAfterMs": 600,
       "targets": [
@@ -141,8 +141,8 @@
     },
     {
       "speaker": "liuayi",
-      "text": "行，那这样：食堂加个低盐窗口，专门做高血压防治餐，我明天就去买菜！",
-      "en": "Fine, then here's the plan: the canteen adds a low-salt window with meals for preventing and managing high blood pressure. I'll shop for ingredients tomorrow!",
+      "text": "行，那这样：食堂加个低盐窗口，专门做低盐菜，我明天就去买菜！",
+      "en": "Fine, here's the plan: the canteen adds a low-salt counter with low-salt dishes. I'll go shopping tomorrow!",
       "tone": "excited",
       "pauseAfterMs": 300
     },
@@ -155,8 +155,8 @@
     },
     {
       "speaker": "laochen",
-      "text": "这就跟快递一样，地址写清楚了，东西才送得到。话说开了，比什么都强。",
-      "en": "It's just like a package: only when the address is written clearly does it arrive. Once things are said openly, everything's better.",
+      "text": "（视频里）这就跟快递一样，地址写清楚了，东西才送得到。话说开了，比什么都强。",
+      "en": "(on video) It's just like a package: only when the address is written clearly does it arrive. Once things are said openly, everything's better.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
@@ -181,37 +181,30 @@
       ]
     },
     {
-      "speaker": "laochen",
-      "text": "欸，等等。中午孙大爷来打饭了，破天荒头一回，还多要了一份低盐的。",
-      "en": "Hey, wait. At lunch Grandpa Sun came for food — first time ever — and ordered an extra low-salt portion.",
+      "speaker": "xiaotang",
+      "text": "欸，对了。中午孙大爷来打饭了，破天荒多要了一份低盐的。",
+      "en": "Oh, by the way. Old Sun came for lunch and, for the first time ever, ordered an extra low-salt portion.",
       "tone": "curious",
       "pauseAfterMs": 500
     },
     {
-      "speaker": "xiaotang",
+      "speaker": "liuayi",
       "text": "他不是说食堂的菜都是猪食吗？这会儿倒积极了。",
-      "en": "Didn't he say the canteen food was pig slop? Now he's suddenly so enthusiastic.",
+      "en": "Didn't he say the canteen food was pig slop? Now he's keen.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
-      "speaker": "laochen",
-      "text": "他说合并到一起自己吃。",
-      "en": "He said he'd combine them and eat both himself.",
+      "speaker": "xiaotang",
+      "text": "他说两份都是他自己吃。可我远远看见，他端着饭，拐进了王奶奶住的那个单元……",
+      "en": "He says both portions are for him. But from a distance I saw him carry them into Grandma Wang's building entrance…",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
     {
-      "speaker": "xiaotang",
-      "text": "可我远远看见，他端着两份饭，拐进了王奶奶住的那一楼……这下有意思了。",
-      "en": "But from a distance I saw him carry both portions and turn into the floor where Grandma Wang lives... now this is getting interesting.",
-      "tone": "twist",
-      "pauseAfterMs": 700
-    },
-    {
       "speaker": "laochen",
-      "text": "嗯……孙大爷血压也高？还是说，他俩之间也有什么瞒着大伙儿的事？",
-      "en": "Hmm... does Grandpa Sun have high blood pressure too? Or is there something else those two are hiding from everyone?",
+      "text": "（视频里）嗯……孙大爷血压也高？还是说，他俩之间也有什么瞒着大伙儿的事？",
+      "en": "(on video) Hmm... does Grandpa Sun have high blood pressure too? Or is there something else those two are hiding from everyone?",
       "tone": "curious",
       "pauseAfterMs": 500,
       "targets": [
@@ -227,8 +220,8 @@
     },
     {
       "speaker": "liuayi",
-      "text": "好了好了，先吃饭。你说，要是你，是好意瞒着，还是当面直说？",
-      "en": "Okay okay, let's eat first. So tell me — if it were you, would you hide it out of kindness, or say it to their face?",
+      "text": "好了好了，先吃饭。这事儿，咱们看破不说破。",
+      "en": "OK, OK, let's eat. We see it, but we don't say it.",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -344,35 +337,30 @@
   },
   "createdAt": "2026-12-13T03:40:59.064Z",
   "focus": {
-    "words": [
-      "防治"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9457547169811321,
-    "challengeShare": 0.08490566037735849,
+    "knownCoverage": 0.9528535980148883,
+    "challengeShare": 0.06947890818858561,
     "coverageByLevel": {
-      "1": 0.6509433962264151,
-      "2": 0.7971698113207547,
-      "3": 0.839622641509434,
-      "4": 0.8915094339622641,
-      "5": 0.9221698113207547,
-      "6": 0.9457547169811321,
-      "7": 0.9787735849056604
+      "1": 0.6550868486352357,
+      "2": 0.8039702233250621,
+      "3": 0.8535980148883374,
+      "4": 0.913151364764268,
+      "5": 0.9379652605459057,
+      "6": 0.9528535980148883,
+      "7": 0.9776674937965261
     },
     "aboveLevel": [
       "匿名",
-      "哎",
       "血压",
       "罗",
       "当面",
-      "高血压",
       "瞒",
       "荒",
-      "这会儿",
-      "好意"
+      "这会儿"
     ],
-    "gradedAt": "2026-12-13T03:40:59.072Z"
+    "gradedAt": "2026-12-13T03:46:05.523Z"
   }
 }
