@@ -7,7 +7,7 @@
   "title": "小七的底气",
   "teaser": "平台要换导演？小七带着样片杀上门——这回她用作品说话！",
   "teaserEn": "The platform wants a new director? Xiaoqi brings the footage — she'll let the work speak for itself!",
-  "previously": "新灯光师摔伤，老赵认定有人下绊子，小七顶压力停工整改，结果平台放出风声要换导演。",
+  "previously": "平台想换导演，陆铭公开表态力挺，小七却觉得自己被当成了筹码。她约陆铭吃饭，当面说：我不需要你保我。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "xiaoqi",
-      "text": "让一下让一下！今晚八点平台看样片，决定胖哥去不去留。",
-      "en": "Move, move! Tonight at eight the platform watches the sample footage and decides whether Pang stays.",
+      "text": "让一下让一下！今晚八点平台看样片，决定我这个导演还干不干。",
+      "en": "Coming through! Tonight at eight the platform watches the sample cut and decides whether I stay director.",
       "tone": "excited",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dafei",
-      "text": "我的天，这么快？你一个实习场记，哪来的底气跟平台叫板？",
-      "en": "God, so soon? You, a rookie script supervisor, where'd you get the confidence to stand up to the platform?",
+      "text": "我的天，这么快？你刚当上导演，哪来的底气跟平台叫板？",
+      "en": "Oh my god, that soon? You've only just become director. Where do you get the nerve to stand up to the platform?",
       "tone": "surprised",
       "pauseAfterMs": 400,
       "targets": [
@@ -58,15 +58,8 @@
     },
     {
       "speaker": "dafei",
-      "text": "行，那调色文件给我看看，我熬了三个通宵调的那版——",
-      "en": "Fine, show me the color files then, that version I spent three all-nighters on—",
-      "tone": "curious",
-      "pauseAfterMs": 400
-    },
-    {
-      "speaker": "dafei",
-      "text": "……丢了半集？！我的天，谁动的我的色！",
-      "en": "...half an episode's gone?! God, who touched my color grade!",
+      "text": "我熬了三个通宵调的色……我打开一看，丢了半集？！我的天，谁动的我的文件！",
+      "en": "Three all-nighters of color grading… I open it and half an episode is gone?! Oh my god, who touched my files!",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -100,15 +93,15 @@
     },
     {
       "speaker": "dafei",
-      "text": "看这段！平原那场戏，阳光照耀着两侧的山谷，这色，绝了！",
-      "en": "Look at this! The plains scene, sunlight shining into the valleys on both sides — this color, gorgeous!",
+      "text": "看这段！夕阳那场戏，这色，绝了！",
+      "en": "Look at this bit! The sunset scene — this color is incredible!",
       "tone": "excited",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoqi",
-      "text": "得意什么，少儿频道那种水平都比你当年强。快补你的色。",
-      "en": "Stop gloating — even a kids' channel grades better than you did back then. Hurry up and fix yours.",
+      "text": "得意什么，快补你的色。",
+      "en": "Stop gloating and fix your grading.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -172,8 +165,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "（电话里）对了，你胳膊的伤还没好利索就别逞强，机房那边让大飞搬设备。",
-      "en": "(On the phone) And don't push through with that arm injury — have Dafei carry the gear at the edit bay.",
+      "text": "（电话里）对了，机房那边搬设备的活儿，让大飞去，你盯片子就行。",
+      "en": "(on the phone) Oh, and moving equipment in the edit room — let Dafei do it. You just watch the cut.",
       "tone": "confiding",
       "pauseAfterMs": 500
     },
@@ -193,8 +186,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "……看完了。他们不换导演了，胖哥保住了。",
-      "en": "...They're done watching. They're not replacing the director — Pang is safe.",
+      "text": "……看完了。他们不换导演了。",
+      "en": "…They've watched it. They're not replacing the director.",
       "tone": "excited",
       "pauseAfterMs": 600
     },
@@ -242,8 +235,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "还没答应呢。要是换成你，你是咬牙接下，还是先谈条件？",
-      "en": "Haven't agreed yet. If it were you — grit your teeth and take it, or negotiate first?",
+      "text": "还没答应呢。先跟全组商量，这一个月，得大家一起扛。",
+      "en": "I haven't agreed yet. I'll talk with the whole crew first. This month, we carry it together.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -357,26 +350,21 @@
   "createdAt": "2026-12-13T03:54:08.101Z",
   "focus": {
     "words": [
-      "平原",
-      "得以",
-      "少儿",
-      "照耀",
-      "两侧",
-      "山谷"
+      "得以"
     ],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9093078758949881,
-    "challengeShare": 0.15,
+    "knownCoverage": 0.9010152284263959,
+    "challengeShare": 0.1518987341772152,
     "coverageByLevel": {
-      "1": 0.5799522673031027,
-      "2": 0.7016706443914081,
-      "3": 0.7923627684964201,
-      "4": 0.8281622911694511,
-      "5": 0.8663484486873508,
-      "6": 0.9093078758949881,
-      "7": 0.9761336515513126
+      "1": 0.5913705583756346,
+      "2": 0.7233502538071066,
+      "3": 0.8045685279187818,
+      "4": 0.8375634517766497,
+      "5": 0.8654822335025381,
+      "6": 0.9010152284263959,
+      "7": 0.9746192893401016
     },
     "aboveLevel": [
       "叫板",
@@ -385,6 +373,7 @@
       "字幕",
       "哎",
       "算账",
+      "夕阳",
       "骗人",
       "绷",
       "善",
@@ -394,17 +383,16 @@
       "片子",
       "免",
       "远程",
-      "胳膊",
-      "利索",
-      "逞强",
+      "活儿",
+      "盯",
       "罩",
       "遮",
       "坑",
       "他人",
       "志气",
       "开口",
-      "换成"
+      "扛"
     ],
-    "gradedAt": "2026-12-13T03:54:08.109Z"
+    "gradedAt": "2026-12-13T03:59:32.809Z"
   }
 }

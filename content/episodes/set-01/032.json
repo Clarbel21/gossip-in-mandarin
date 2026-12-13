@@ -7,7 +7,7 @@
   "title": "换导演风波",
   "teaser": "平台嫌小七压不住场要换导演，全组站队，陆铭一句话把事闹大了。",
   "teaserEn": "The platform wants to replace Xiaoqi as director — and Lu Ming just made it personal.",
-  "previously": "新灯光师摔伤后老赵认定有人下绊子，小七顶着压力停工整改。没想到刚整改完，平台就放出风声：导演要换人。",
+  "previously": "剧组停工整改，小七顶着压力不松口。整改完第二天，平台派来的监制第一句话就是：这部戏，导演得换。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -79,8 +79,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "关键看钱总肯不肯松口，他一句话顶咱一百句。",
-      "en": "The key is whether Boss Qian softens. One word from him beats a hundred from us.",
+      "text": "（电话里）关键看钱总肯不肯松口，他一句话顶咱一百句。",
+      "en": "(on the phone) The key is whether Boss Qian softens. One word from him beats a hundred from us.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -113,15 +113,15 @@
     },
     {
       "speaker": "laozhao",
-      "text": "（电话里）话不好听也得听，再急下去你那胳膊又要疼了。",
-      "en": "(On the phone) Even if it stings, take it in. Get worked up and that arm will hurt again.",
+      "text": "（电话里）话不好听也得听，先别急着上火。",
+      "en": "(on the phone) It's not nice to hear, but you have to listen. Don't get worked up yet.",
       "tone": "thoughtful",
       "pauseAfterMs": 400
     },
     {
       "speaker": "xiaoqi",
-      "text": "我胳膊早好了。就是心里堵，我这顶着压力整改，转脸就要炒鱿鱼？",
-      "en": "My arm healed ages ago. It just feels awful — I held the line on the fixes, and now they want to fire me?",
+      "text": "我不是急，就是心里堵。我顶着压力整改，转脸就要被炒鱿鱼？",
+      "en": "I'm not worked up, I just feel stifled. I pushed through the safety fixes under pressure, and now I'm getting fired?",
       "tone": "confiding",
       "pauseAfterMs": 500,
       "targets": [
@@ -131,8 +131,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "说正经的，少说话，多干活，站稳了自然有人站你这边。",
-      "en": "Seriously though — talk less, work more, and people will naturally stand behind you.",
+      "text": "（电话里）说正经的，少说话，多干活，站稳了自然有人站你这边。",
+      "en": "(on the phone) Seriously though — talk less, work more, and people will naturally stand behind you.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -151,8 +151,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "胳膊拧不过大腿。不过你跑断腿我也不拦，我托人打听打听。",
-      "en": "An arm can't twist a thigh. But run yourself ragged if you want — I'll ask around quietly too.",
+      "text": "（电话里）胳膊拧不过大腿。不过你跑断腿我也不拦，我托人打听打听。",
+      "en": "(on the phone) An arm can't twist a thigh. But run yourself ragged if you want — I'll ask around quietly too.",
       "tone": "deadpan",
       "pauseAfterMs": 400
     },
@@ -168,8 +168,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "我倒觉得她也有难处，她第一次演戏，得罪平台多不划算。",
-      "en": "I actually think she has her reasons. It's her first show — crossing the platform costs her a lot.",
+      "text": "我倒觉得她也有难处，她刚改行写剧本，得罪平台多不划算。",
+      "en": "I think she has her reasons. She's just switched to writing; crossing the platform isn't worth it for her.",
       "tone": "thoughtful",
       "pauseAfterMs": 300
     },
@@ -182,8 +182,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "周野？他跟我没几句交情啊，他哥哥还是替身……这事我得记本子上。",
-      "en": "Zhou Ye? We barely know each other, and his brother's a stand-in... I'm writing this one down.",
+      "text": "周野？他跟我没几句交情啊，他妹妹倒是刚当上动作指导……这事我得记本子上。",
+      "en": "Zhou Ye? We've barely talked. His sister did just become action director… I'm writing this down.",
       "tone": "surprised",
       "pauseAfterMs": 400
     },
@@ -206,15 +206,15 @@
     },
     {
       "speaker": "laozhao",
-      "text": "（电话里）这下钱总端不住了，得下来看看沙漠有多大。",
-      "en": "(On the phone) Now Boss Qian can't keep up his act — he'll have to come down and see how big this desert really is.",
+      "text": "（电话里）这下钱总坐不住了，得亲自来片场看看。",
+      "en": "(on the phone) Now Mr. Qian won't be able to sit still. He'll have to come to the set himself.",
       "tone": "teasing",
       "pauseAfterMs": 400
     },
     {
       "speaker": "dafei",
-      "text": "对，下个月不还拍沙漠那场射击戏嘛，正好让他来探班。",
-      "en": "Right — we shoot that desert firefight scene next month. Perfect time for him to visit the set.",
+      "text": "正好，下周那场大夜戏，让他来探班。",
+      "en": "Perfect. Next week's big night shoot — let him come visit.",
       "tone": "setup",
       "pauseAfterMs": 300
     },
@@ -329,23 +329,20 @@
   },
   "createdAt": "2026-12-13T03:52:17.197Z",
   "focus": {
-    "words": [
-      "射击",
-      "沙漠"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.926208651399491,
-    "challengeShare": 0.13636363636363635,
+    "knownCoverage": 0.9326424870466321,
+    "challengeShare": 0.12596401028277635,
     "coverageByLevel": {
-      "1": 0.5852417302798982,
-      "2": 0.7430025445292621,
-      "3": 0.8244274809160306,
-      "4": 0.8575063613231552,
-      "5": 0.8880407124681934,
-      "6": 0.926208651399491,
-      "7": 0.9847328244274809
+      "1": 0.5777202072538861,
+      "2": 0.7564766839378239,
+      "3": 0.8393782383419689,
+      "4": 0.8704663212435233,
+      "5": 0.8989637305699482,
+      "6": 0.9326424870466321,
+      "7": 0.9844559585492227
     },
     "aboveLevel": [
       "耍",
@@ -355,20 +352,19 @@
       "剧组",
       "灯泡",
       "不肯",
-      "胳膊",
+      "上火",
       "主演",
+      "胳膊",
       "拧",
       "拦",
       "掺",
       "难处",
-      "演戏",
       "得罪",
       "划算",
       "夸",
       "交情",
-      "替身",
       "探"
     ],
-    "gradedAt": "2026-12-13T03:52:17.200Z"
+    "gradedAt": "2026-12-13T03:58:57.923Z"
   }
 }

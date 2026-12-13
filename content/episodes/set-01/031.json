@@ -7,7 +7,7 @@
   "title": "停工的风声",
   "teaser": "剧组停工整改，钱总急得团团转，可第二天平台派来的监制一开口就要换导演。",
   "teaserEn": "The production shuts down for a safety overhaul, and just when everyone thinks it's back to work, the platform's new supervisor drops a bombshell: the director must go.",
-  "previously": "新灯光师夜里摔下灯架，老赵认定灯是被人为动了手脚，小七说安全的事一步不让，还停就得停。",
+  "previously": "查出来是道具组为了省钱用了旧器材，小七当导演以来第一次发火，下令停工整改。钱总打来电话：平台说了，停工一天，就扣一天的钱。",
   "cast": [
     {
       "id": "xiaoqi",
@@ -99,15 +99,15 @@
     },
     {
       "speaker": "dafei",
-      "text": "绝了，一个场记，敢跟钱总这么掰。",
-      "en": "Amazing — a script supervisor standing up to Producer Qian like that.",
+      "text": "绝了，一个新导演，敢跟钱总这么掰。",
+      "en": "Wow, a brand-new director daring to push back on Mr. Qian like that.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
     {
       "speaker": "laozhao",
-      "text": "（电话里）小七啊，剧组嘛，什么事都有。那天灯架是有人下绊子，你留个心眼。",
-      "en": "(On the phone) Xiaoqi, on a film set, anything can happen. Someone sabotaged that light stand. Keep your eyes open.",
+      "text": "（电话里）小七啊，剧组嘛，什么事都有。停工这事，有人巴不得看你出错，等着给你下绊子，你留个心眼。",
+      "en": "(on the phone) Xiaoqi, on a set anything can happen. With this shutdown, some people are hoping you slip up and waiting to trip you. Keep your eyes open.",
       "tone": "thoughtful",
       "pauseAfterMs": 400,
       "targets": [
@@ -126,8 +126,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "不好说。停工这阵子，说不定有人借机给你穿小鞋。少说话，多干活。",
-      "en": "Can't say for sure. During this shutdown, someone might use the chance to make things hard for you. Talk less, work more.",
+      "text": "（电话里）不好说。停工这阵子，说不定有人借机给你穿小鞋。少说话，多干活。",
+      "en": "(on the phone) Can't say for sure. During this shutdown, someone might use the chance to make things hard for you. Talk less, work more.",
       "tone": "deadpan",
       "pauseAfterMs": 300
     },
@@ -338,16 +338,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.8810975609756098,
-    "challengeShare": 0.14939024390243902,
+    "knownCoverage": 0.8779761904761905,
+    "challengeShare": 0.15178571428571427,
     "coverageByLevel": {
-      "1": 0.573170731707317,
-      "2": 0.7408536585365854,
-      "3": 0.8079268292682927,
-      "4": 0.823170731707317,
-      "5": 0.8536585365853658,
-      "6": 0.8810975609756098,
-      "7": 0.9664634146341463
+      "1": 0.5803571428571429,
+      "2": 0.7410714285714286,
+      "3": 0.8065476190476191,
+      "4": 0.8214285714285714,
+      "5": 0.8511904761904762,
+      "6": 0.8779761904761905,
+      "7": 0.9642857142857143
     },
     "aboveLevel": [
       "催",
@@ -358,6 +358,7 @@
       "电线",
       "掰",
       "剧组",
+      "巴不得",
       "好说",
       "穿小鞋",
       "道具",
@@ -374,6 +375,6 @@
       "口气",
       "咽"
     ],
-    "gradedAt": "2026-12-13T03:45:33.232Z"
+    "gradedAt": "2026-12-13T03:58:57.760Z"
   }
 }
