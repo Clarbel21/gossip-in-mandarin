@@ -7,7 +7,7 @@
   "title": "甜甜翻车了？",
   "teaser": "三年前的旧照被挂出来，甜甜没删帖，反而写了篇长文认错——评论区第一条，居然是林晚晚。",
   "teaserEn": "Tiantian's old paparazzi photos get dug up. Instead of deleting, she posts a long apology — and the first comment is from Lin Wanwan herself.",
-  "previously": "甜甜蹲到场记小姑娘，发现买她图的是瓜田李下手下的号，还被私信威胁要挂她真名。结果热搜突然反转，有人把她三年前追车偷拍的旧照翻了出来。",
+  "previously": "场记的事上了热搜，评论一边倒支持她。可一个大号突然发文：甜甜当年也偷拍过，凭什么现在装好人？",
   "cast": [
     {
       "id": "tiantian",
@@ -58,8 +58,8 @@
     },
     {
       "speaker": "tiantian",
-      "text": "不是！你们听我说！那是我刚入坑的时期，什么都不懂，就追过那一次车。后来我知道错了，早就收手了！",
-      "en": "No, listen to me! That was when I'd just gotten into fandom, I knew nothing — I chased a car exactly once. I realized it was wrong and stopped ages ago!",
+      "text": "不是！你们听我说！那是我刚入坑那会儿，什么都不懂，就追过那一次车。后来我知道错了，早就收手了！",
+      "en": "No! Listen! That was when I'd just become a fan, I didn't know anything, and I only chased a car that one time. Later I knew it was wrong and stopped long ago!",
       "tone": "excited",
       "pauseAfterMs": 200
     },
@@ -99,8 +99,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "又来了。每次到关键处就母鸡了，你这线人怕不是菜市场卖水产品的吧。",
-      "en": "Here we go again. 'Don't know' every time it matters — your 'source' probably sells seafood at the wet market.",
+      "text": "又来了。每次到关键处就卡壳，你这线人怕不是菜市场门口听来的吧。",
+      "en": "Here we go again. Every time we get to the key part you stall. Did your source overhear it at the market gate?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -206,8 +206,8 @@
     },
     {
       "speaker": "xiaoyu",
-      "text": "要是你摊上这种事，你是发长文认错，还是低调等风头过去？说来听听。",
-      "en": "If this happened to you, would you post an apology, or keep quiet and wait out the storm? Tell me.",
+      "text": "甜甜，这回你做对了。今晚早点睡，明天还有的忙。",
+      "en": "Tiantian, you did the right thing this time. Sleep early tonight; tomorrow will be busy.",
       "tone": "invite",
       "pauseAfterMs": 0,
       "targets": [
@@ -311,24 +311,20 @@
   },
   "createdAt": "2026-12-13T03:38:01.537Z",
   "focus": {
-    "words": [
-      "水产品",
-      "母鸡",
-      "时期"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9348739495798319,
-    "challengeShare": 0.09663865546218488,
+    "knownCoverage": 0.9360341151385928,
+    "challengeShare": 0.09168443496801706,
     "coverageByLevel": {
-      "1": 0.6071428571428571,
-      "2": 0.7436974789915967,
-      "3": 0.8361344537815126,
-      "4": 0.8634453781512605,
-      "5": 0.907563025210084,
-      "6": 0.9348739495798319,
-      "7": 0.9873949579831933
+      "1": 0.6204690831556503,
+      "2": 0.7526652452025586,
+      "3": 0.8422174840085288,
+      "4": 0.8699360341151386,
+      "5": 0.9125799573560768,
+      "6": 0.9360341151385928,
+      "7": 0.9850746268656716
     },
     "aboveLevel": [
       "文",
@@ -337,6 +333,7 @@
       "坑",
       "掐",
       "浪",
+      "壳",
       "菜市场",
       "扯",
       "粉丝",
@@ -349,9 +346,8 @@
       "刷新",
       "账号",
       "分量",
-      "连夜",
-      "摊"
+      "连夜"
     ],
-    "gradedAt": "2026-12-13T03:38:01.549Z"
+    "gradedAt": "2026-12-13T03:44:39.504Z"
   }
 }
