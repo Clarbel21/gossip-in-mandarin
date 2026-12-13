@@ -66,8 +66,8 @@
     },
     {
       "speaker": "zhoujie",
-      "text": "你们俩，嗓门小点儿。数据传输那些记录我是不懂，阿杰，麻烦你去IT那边查记录。",
-      "en": "You two, keep it down. I don't understand those data-transfer logs. A-jie, could you go to IT and check the records?",
+      "text": "你们俩，嗓门小点儿。系统里那些记录我是不懂，阿杰，麻烦你去IT那边查记录。",
+      "en": "You two, keep it down. I don't understand those system logs. A-jie, could you go to IT and check the records?",
       "tone": "thoughtful",
       "pauseAfterMs": 300,
       "targets": [
@@ -168,7 +168,7 @@
     },
     {
       "speaker": "ajie",
-      "text": "你品，你细品。白天开会说得那么好听，谁买账啊？结果半夜自己用别人账号传输文件。",
+      "text": "你品，你细品。白天开会说得那么好听，谁买账啊？结果半夜自己用别人账号传文件。",
       "en": "Think about it, really think. He talked so nicely in that daytime meeting — who buys it? Then at night he uses someone else's account to transfer files himself.",
       "tone": "teasing",
       "pauseAfterMs": 400,
@@ -323,20 +323,18 @@
   },
   "createdAt": "2026-12-13T02:43:17.386Z",
   "focus": {
-    "words": [
-      "传输"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
     "knownCoverage": 0.9375,
-    "challengeShare": 0.0945945945945946,
+    "challengeShare": 0.0891891891891892,
     "coverageByLevel": {
-      "1": 0.6385869565217391,
-      "2": 0.7961956521739131,
-      "3": 0.8532608695652174,
-      "4": 0.8967391304347826,
-      "5": 0.9211956521739131,
+      "1": 0.6413043478260869,
+      "2": 0.7989130434782609,
+      "3": 0.8586956521739131,
+      "4": 0.9021739130434783,
+      "5": 0.9266304347826086,
       "6": 0.9375,
       "7": 0.9836956521739131
     },
@@ -358,6 +356,6 @@
       "锤",
       "惊"
     ],
-    "gradedAt": "2026-12-13T02:54:27.634Z"
+    "gradedAt": "2026-12-13T04:37:58.195Z"
   }
 }
