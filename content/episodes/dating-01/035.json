@@ -7,7 +7,7 @@
   "title": "周五还吃火锅吗",
   "teaser": "三人都忙起来了，第一次认真讨论：这顿周五的火锅，还要不要继续吃下去？",
   "teaserEn": "For the first time, the three friends seriously ask: are our Friday hotpot nights coming to an end?",
-  "previously": "上集阿姨突袭火锅店查岗，王先生被证实是人才库里的骗子，苏苏纠结要不要把老板的事向妈妈实话实说。",
+  "previously": "老板回来了，问苏苏要不要跟他去成都开新店。苏苏的相亲角生意刚有起色，第一次不知道怎么选。苏苏妈妈只说：别问我，问你自己。",
   "cast": [
     {
       "id": "susu",
@@ -31,15 +31,15 @@
   "lines": [
     {
       "speaker": "acheng",
-      "text": "抱歉抱歉，地铁挤死了！快给我下虾滑，我跟你们说个事——我以后周五晚上，可能要陪Coco上她那边的课，来不了了。",
-      "en": "Sorry, sorry, the subway was packed! Get the shrimp paste going—I've got something to tell you: Friday nights I might have to attend Coco's classes, so I can't come anymore.",
+      "text": "抱歉抱歉，地铁挤死了！快给我下虾滑，我跟你们说个事——我以后周五晚上，可能要陪Coco上舞蹈课，来不了了。",
+      "en": "Sorry, sorry, the metro was packed! Shrimp paste in, please. I need to tell you something: from now on, Friday nights I might be taking a dance class with Coco. I can't come.",
       "tone": "hook",
       "pauseAfterMs": 600
     },
     {
       "speaker": "susu",
-      "text": "等一下，什么课？你们连视频都没通过，你陪谁上课啊？",
-      "en": "Hold on, what class? You two have never even video-called—who are you accompanying?",
+      "text": "等一下，舞蹈课？你那腰扭得动吗？",
+      "en": "Wait, dance class? Can your hips even move like that?",
       "pauseAfterMs": 200
     },
     {
@@ -50,8 +50,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "我在想怎么问你。证据呢？这Coco长什么样、干什么的，你一问三不知。",
-      "en": "I was deciding how to question you. Where's the evidence? What Coco looks like, what she does—you know nothing.",
+      "text": "我在想怎么说。你是真想去，还是怕她不高兴？",
+      "en": "I'm thinking how to put it. Do you really want to go, or are you afraid she'll be upset?",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -95,8 +95,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "……多谢提醒。",
-      "en": "...Thanks so much for the reminder.",
+      "text": "……每月一次？",
+      "en": "…Once a month?",
       "tone": "deadpan",
       "pauseAfterMs": 600
     },
@@ -215,8 +215,8 @@
     },
     {
       "speaker": "susu",
-      "text": "说得好。我妈那边我也打算实话实说了，反正王先生那条线，不提也罢。",
-      "en": "Well said. I plan to be straight with my mom too—that Mr. Wang chapter, better left unmentioned.",
+      "text": "说得好。至于去不去成都……今天先不提也罢。",
+      "en": "Well said. As for whether I go to Chengdu… let's not get into it today.",
       "tone": "confiding",
       "pauseAfterMs": 400,
       "targets": [
@@ -232,8 +232,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "行——不过老周要是哪天也回来，这张桌子，坐得下吗？",
-      "en": "Fine—but if Old Zhou ever shows up too, would this table even fit us all?",
+      "text": "行。那我也带一个人来，这张桌子，得加把椅子了。",
+      "en": "Fine. Then I'll bring someone too. This table's going to need another chair.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
@@ -355,21 +355,20 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.938,
-    "challengeShare": 0.09940357852882704,
+    "knownCoverage": 0.9428571428571428,
+    "challengeShare": 0.0975609756097561,
     "coverageByLevel": {
-      "1": 0.668,
-      "2": 0.78,
-      "3": 0.836,
-      "4": 0.874,
-      "5": 0.92,
-      "6": 0.938,
-      "7": 0.976
+      "1": 0.6693877551020408,
+      "2": 0.7816326530612245,
+      "3": 0.8346938775510204,
+      "4": 0.8734693877551021,
+      "5": 0.9163265306122449,
+      "6": 0.9428571428571428,
+      "7": 0.9775510204081632
     },
     "aboveLevel": [
       "虾",
       "缺席",
-      "不知",
       "瘫",
       "凑",
       "与其",
@@ -381,9 +380,8 @@
       "率",
       "感",
       "撕",
-      "鸽子",
-      "实话实说"
+      "鸽子"
     ],
-    "gradedAt": "2026-12-13T03:41:11.866Z"
+    "gradedAt": "2026-12-13T03:44:02.572Z"
   }
 }

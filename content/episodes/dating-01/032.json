@@ -7,7 +7,7 @@
   "title": "阿姨早就刷到我了",
   "teaser": "小雅见家长翻车了：老师妈妈网上早就刷到过她，第一印象直接负分。",
   "teaserEn": "Xiaoya's meet-the-parents goes sideways: the teacher's mom had already seen her online — and the first impression is bad.",
-  "previously": "上集王先生被证实是人才库里的骗子，大学老师又跟门口的老周撞了个正着。散场时小雅被曝出周末要见老师的父母。",
+  "previously": "小雅紧张了三天去见大学老师的父母，结果门一开，阿姨就说：你就是那个在火锅店吵架的姑娘吧？",
   "cast": [
     {
       "id": "susu",
@@ -52,8 +52,8 @@
     },
     {
       "speaker": "xiaoya",
-      "text": "行吧。我提前四十分钟抵达，连阿姨爱喝什么茶都打听好了，结果门一开——",
-      "en": "Fine. I arrived forty minutes early, even found out what tea she likes — then the door opened—",
+      "text": "行吧。我提前四十分钟到，连阿姨爱喝什么茶都打听好了，结果门一开——",
+      "en": "Fine. I arrived forty minutes early, even found out what tea she likes, and then the door opened—",
       "tone": "confiding",
       "pauseAfterMs": 700
     },
@@ -73,8 +73,8 @@
     },
     {
       "speaker": "acheng",
-      "text": "不会吧！人家老师不是在教堂办婚礼那事之后对你印象挺好的吗？",
-      "en": "No way! Didn't the teacher think well of you after the church wedding thing?",
+      "text": "不会吧！老师不是说他妈妈特别好说话吗？",
+      "en": "No way! Didn't he say his mom is really easygoing?",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
@@ -118,8 +118,8 @@
     },
     {
       "speaker": "susu",
-      "text": "阿诚！你还好意思说？人家阿姨娘家是司法系统的吧，这情报网比你健身房的体测数据还全。",
-      "en": "Acheng! And you have the nerve to say that? Her family's in the justice system — her intel network beats your gym's fitness stats.",
+      "text": "阿诚！你还好意思说？你们健身群里一半是阿姨辈的，消息传得比外卖还快。",
+      "en": "Acheng! You've got the nerve? Half your gym group are aunties; news travels faster than food delivery.",
       "tone": "teasing",
       "pauseAfterMs": 300
     },
@@ -142,8 +142,8 @@
     },
     {
       "speaker": "susu",
-      "text": "我出个方案：想扭转第一印象，先找共同点聊，敏感话题这段时期都别碰，一个字都别提。",
-      "en": "My plan: to turn the first impression around, start with common ground — no sensitive topics for now, not even a word.",
+      "text": "我出个方案：想扭转第一印象，先找共同点聊，火锅店那事一个字都别提。",
+      "en": "Here's a plan: to turn the first impression around, find common ground first, and don't say a word about the hotpot incident.",
       "tone": "setup",
       "pauseAfterMs": 400,
       "targets": [
@@ -350,24 +350,20 @@
   },
   "createdAt": "2026-12-13T03:38:22.079Z",
   "focus": {
-    "words": [
-      "教堂",
-      "抵达",
-      "时期"
-    ],
+    "words": [],
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9219409282700421,
-    "challengeShare": 0.10736842105263159,
+    "knownCoverage": 0.925764192139738,
+    "challengeShare": 0.09803921568627451,
     "coverageByLevel": {
-      "1": 0.6118143459915611,
-      "2": 0.7468354430379747,
-      "3": 0.8227848101265823,
-      "4": 0.8818565400843882,
-      "5": 0.9092827004219409,
-      "6": 0.9219409282700421,
-      "7": 0.9789029535864979
+      "1": 0.62882096069869,
+      "2": 0.7641921397379913,
+      "3": 0.8449781659388647,
+      "4": 0.8908296943231441,
+      "5": 0.9192139737991266,
+      "6": 0.925764192139738,
+      "7": 0.980349344978166
     },
     "aboveLevel": [
       "全程",
@@ -378,9 +374,6 @@
       "凝固",
       "入场",
       "文",
-      "娘",
-      "司法",
-      "情报",
       "不算",
       "开口",
       "好心",
@@ -392,6 +385,6 @@
       "涮",
       "姿态"
     ],
-    "gradedAt": "2026-12-13T03:38:22.089Z"
+    "gradedAt": "2026-12-13T03:43:37.054Z"
   }
 }
