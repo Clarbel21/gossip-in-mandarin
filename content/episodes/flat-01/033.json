@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-033",
+  "seriesId": "flat-01",
+  "episode": 33,
+  "level": 6,
+  "title": "饭前风暴",
+  "teaser": "见家长的饭还没吃，阿豪就率领爸妈杀到了家门口。",
+  "teaserEn": "Before the 'meet the parents' dinner even starts, Ahao shows up at the door with his parents in tow.",
+  "previously": "上集刘阿姨催大家月底前决定买不买房，阿豪说钱他出、房本写阿晴名字，还约她周末见爸妈，大雨怀疑他没安好心。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你说个猛的——中介小哥那边，买家注册的公司，法人跟阿豪他爸的公司信息全对上了！",
+      "en": "I've got something big — the agent told me the buyer's registered company matches Ahao's dad's company info exactly!",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "搞了半天，什么神秘买家，明摆着就是自家人左手倒右手！",
+      "en": "After all this, so-called mystery buyer? Clearly it's family shuffling money between their own hands!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……也可能只是巧合吧，法人同名的人多了去了……",
+      "en": "Um... maybe it's just a coincidence? Plenty of people share the same name...",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "你少来。这事儿悬乎得很，你自己心里没数吗？",
+      "en": "Give me a break. This smells fishy as hell, don't you know it yourself?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xuan-hu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "可能是我想多了……都行都行，你们说了算。",
+      "en": "Maybe I'm overthinking... whatever works, you two decide.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们聊什么呢，这么热闹？",
+      "en": "What are you two chatting about, all worked up?",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我在楼下碰见张叔了，他说有人把我的事儿在外头添油加醋，说得有鼻子有眼的。",
+      "en": "I ran into Uncle Zhang downstairs. He said someone's been embellishing my business out there, making it sound super convincing.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tian-you-jia-cu",
+        "expr:you-bi-zi-you-yan"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "说得我跟那种拎不清的人似的。没别的意思哈——是不是大雨，你去中介那儿嚼舌根了？",
+      "en": "Making it sound like I'm some clueless person. No offense — was it you, Dayu, who went blabbing at the agency?",
+      "tone": "teasing",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "你什么意思？我查证是查证，跟外人透风？一个字我都没说过！",
+      "en": "What's that supposed to mean? Checking facts is one thing, leaking to outsiders? I haven't breathed a word!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这事儿不能惯着。上次水电费的事我替你说话，碍着谁了？",
+      "en": "We can't let this slide. Last time with the utility bills, I spoke up for you — did that hurt anyone?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "看吧，又来了，又开始翻旧账了。我就随口一说嘛，你们懂的。",
+      "en": "See, here we go again, dredging up old grudges. I was just saying it casually, you know.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……大家都消消气？大雨是想帮阿晴，阿晴也只是……那个……",
+      "en": "How about... everyone calm down? Dayu meant to help Aqing, and Aqing was just... um...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "只是……算了，我猫还在洗澡呢，我说什么呢……",
+      "en": "Just... never mind, my cat's still in the bath, what am I even saying...",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "谁替你洗澡？你那猫我三天没见了！行了行了，阿晴你收拾东西没？",
+      "en": "Who bathes it for you? I haven't seen your cat in three days! Fine, fine — Aqing, finished packing?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "在装呢。见家长嘛，总得穿得像样点。",
+      "en": "Packing now. Meeting his parents — got to look presentable, right?",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "她连……连内衣都往包里塞了，看来是打算待挺久。",
+      "en": "She's even stuffing her underwear into the bag — looks like she plans to stay a while.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "正好！小周，今晚饭桌上你来套话，问清楚房本到底写谁的名字。",
+      "en": "Perfect! Xiaozhou, at dinner tonight you fish for info — find out whose name goes on the deed.",
+      "tone": "excited",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:tao-hua"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我？他上次拍胸脯说写阿晴的名字，可这人挺没谱儿的，我怕套不出来……",
+      "en": "Me? He swore up and down last time it'd be Aqing's name, but the guy's totally unreliable — I'm afraid I won't get anything out of him...",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:pai-xiong-pu",
+        "expr:mei-pur"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "怕什么，你在中间帮着补台，气氛你控制，这还用问？",
+      "en": "Afraid of what? You smooth things over from the middle, you control the mood — is that even a question?",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "（阿豪在玄关换鞋，忽然回过头，声音放得很轻）",
+      "en": "(Ahao's changing shoes at the door; he suddenly looks back, voice lowered)",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "其实我也想知道，他爸妈今天过来，是为了定亲，还是为了收房——你们懂的。",
+      "en": "Honestly I want to know too: did his parents come today for the engagement, or to take the apartment back — you know what I mean.",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "门铃响了。小周去开——我的天，阿豪领着他爸妈站在门口。",
+      "en": "Doorbell! Xiaozhou, get it — my god, Ahao's at the door with his parents in tow.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "完了完了，他一进门就笑着说不用等周末了——连网签合同都带来了，这不明摆着冲房子来的吗？",
+      "en": "Uh oh, uh oh — he walked in smiling, saying no need to wait for the weekend. He even brought the contract to sign! Isn't it obvious he's here for the apartment?",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，这顿饭……阿晴是当场把话说开，还是先陪笑吃完？我要是夹在中间，该帮谁套话、给谁补台啊？",
+      "en": "So, this dinner... should Aqing lay it out right now, or smile through it first? If I'm stuck in the middle, whose side do I take?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:tao-hua",
+        "expr:bu-tai"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tou-feng",
+      "term": "透风",
+      "pinyin": "tòu fēng",
+      "meaningEn": "to leak information; to let something slip out",
+      "register": "spoken",
+      "example": "这事还在商量阶段，你千万别跟同事透风。",
+      "exampleEn": "This is still being discussed — whatever you do, don't leak it to your coworkers.",
+      "meaningZh": "把消息透露出去",
+      "usageNote": "Casual, everyday use. Often in negative: 没跟外人透风 — stressing you kept something secret. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:tao-hua",
+      "term": "套话",
+      "pinyin": "tào huà",
+      "meaningEn": "to fish for information indirectly; to pump someone for info",
+      "register": "spoken",
+      "example": "我故意跟她聊周末安排，其实就是想套话，看她有没有对象。",
+      "exampleEn": "I chatted with her about weekend plans on purpose — really I was fishing to see if she has a boyfriend.",
+      "meaningZh": "用巧妙的方式从别人嘴里问出信息",
+      "usageNote": "Very common when someone tries to extract info without asking directly. Neutral tone, sometimes slightly scheming.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-tai",
+      "term": "补台",
+      "pinyin": "bǔ tái",
+      "meaningEn": "to patch things up for someone; to smooth over an awkward moment",
+      "register": "spoken",
+      "example": "他忘词了，多亏搭档在旁边补台，才没冷场。",
+      "exampleEn": "He forgot his lines, but luckily his partner smoothed it over so the show didn't freeze up.",
+      "meaningZh": "替别人圆场、帮着缓和局面",
+      "usageNote": "Common in social/work settings. Opposite of 拆台. Friendly, cooperative flavor.",
+      "level": 6
+    },
+    {
+      "id": "expr:tian-you-jia-cu",
+      "term": "添油加醋",
+      "pinyin": "tiān yóu jiā cù",
+      "meaningEn": "to embellish a story; to add exaggerated details",
+      "register": "spoken",
+      "example": "他跟老板汇报的时候添油加醋，把小问题说成大事故。",
+      "exampleEn": "When he reported to the boss he embellished everything, turning a small issue into a huge disaster.",
+      "meaningZh": "叙述时夸大、添加原本没有的细节",
+      "usageNote": "Mildly critical of the storyteller but very common, not offensive. Used about gossip and retellings.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-bi-zi-you-yan",
+      "term": "有鼻子有眼",
+      "pinyin": "yǒu bízi yǒu yǎn",
+      "meaningEn": "described in vivid, convincing detail (often about something made up)",
+      "register": "spoken",
+      "example": "她把没发生的约会说得有鼻子有眼，我们都差点信了。",
+      "exampleEn": "She described a date that never happened in such convincing detail we almost believed her.",
+      "meaningZh": "把话说得细节齐全、煞有介事",
+      "usageNote": "Used skeptically: the story sounds detailed and real, which makes you suspect it's fabricated. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:gao-le-ban-tian",
+      "term": "搞了半天",
+      "pinyin": "gǎo le bàn tiān",
+      "meaningEn": "turns out, after all that...; so this is what it was all along",
+      "register": "spoken",
+      "example": "搞了半天，你请假不去开会，是为了去看演唱会啊？",
+      "exampleEn": "So after all that, you took the day off from the meeting to go to a concert?",
+      "meaningZh": "费了半天功夫或时间，结果发现真相如此（常带不满）",
+      "usageNote": "Express mild annoyance or dawning realization. Usually the sentence ends with the disappointing truth.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-jiu-zhang",
+      "term": "翻旧账",
+      "pinyin": "fān jiù zhàng",
+      "meaningEn": "to dig up old grievances; to bring up past conflicts again",
+      "register": "spoken",
+      "example": "咱俩吵架就事论事行不行，别每次都翻旧账。",
+      "exampleEn": "Can we argue about this one issue without you digging up old grievances every time?",
+      "meaningZh": "重新提起以前的矛盾或旧事",
+      "usageNote": "Accusatory but everyday. Said when someone drags past issues into a new argument.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:pai-xiong-pu",
+    "expr:xuan-hu",
+    "expr:mei-pur"
+  ],
+  "mission": {
+    "question": "你觉得阿晴该当场把话说开，还是先陪笑吃完这顿饭再谈？我要是夹在中间，该帮谁套话、给谁补台啊？",
+    "questionEn": "Should Aqing call it out on the spot, or smile through dinner and talk afterward? And if you were stuck in the middle like me, whose side would you take?",
+    "mustUse": [
+      "expr:tao-hua",
+      "expr:bu-tai"
+    ],
+    "starter": "我觉得吧，这顿饭……",
+    "partnerRole": "xiaozhou"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:32:38.243Z",
+  "focus": {
+    "words": [
+      "内衣"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9411764705882353,
+    "challengeShare": 0.10352941176470588,
+    "coverageByLevel": {
+      "1": 0.6517647058823529,
+      "2": 0.7929411764705883,
+      "3": 0.8541176470588235,
+      "4": 0.8870588235294118,
+      "5": 0.9152941176470588,
+      "6": 0.9411764705882353,
+      "7": 0.971764705882353
+    },
+    "aboveLevel": [
+      "法人",
+      "巧合",
+      "拎",
+      "嚼",
+      "惯",
+      "要不",
+      "消",
+      "像样",
+      "玄",
+      "过头",
+      "门铃"
+    ],
+    "gradedAt": "2026-12-13T01:32:38.251Z"
+  }
+}

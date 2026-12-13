@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-032",
+  "seriesId": "flat-01",
+  "episode": 32,
+  "level": 6,
+  "title": "买家是自家人？",
+  "teaser": "阿豪拍着胸脯说要买房娶阿晴，大雨越想越悬乎——买家怎么越看越像阿豪家的人？",
+  "teaserEn": "A-Hao swears he's buying the apartment for A-Qing, but Da-Yu smells a rat — the buyer looks more and more like A-Hao's own family.",
+  "previously": "上集刘阿姨发语音催大家月底前给答复，阿豪突然说钱他出、让阿晴搬走，还发消息说定金交了、房本写阿晴的名字，约她周末见爸妈。大雨怀疑他没安好心。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，我刚从中介小哥那儿挖到个大爆料——买家的叔叔是搞工程的，注册地跟阿豪老家那个城镇一模一样。",
+      "en": "Listen, I just dug up a bombshell from the agent — the buyer's uncle's in construction, and his company's registered in the exact same town as A-Hao's hometown.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bao-liao"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……纯属巧合吧？同名的地方多了去了。你小点声，我电视还开着呢。",
+      "en": "Uh… probably just a coincidence? Tons of places share names. Keep it down, my TV's still on.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "电视比这事儿还重要？它搁那儿播什么呢？",
+      "en": "The TV matters more than this? What's it even playing?",
+      "tone": "annoyed",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "新闻。说国会又在辩论，空军要在沙漠里建太阳能基地，给附近的村庄和城镇供给电。反正听着挺大的一个工程。",
+      "en": "The news. Congress is debating again — the air force wants to build a solar base in the desert to supply power to nearby villages and towns. Sounds like a huge project anyway.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "行了行了，连山谷里都要装太阳能了，咱这儿一间小房子还扯不清呢。重点不是这个！",
+      "en": "Okay okay, they're putting solar panels even in mountain valleys, and we still can't sort out one tiny apartment here. That's not the point!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……其实我可能得先坦白一件事。我早听到风声了。",
+      "en": "Um… I might have to confess something first. I'd already heard the whispers.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ting-dao-feng-sheng"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "什么？你早知道？什么时候？",
+      "en": "What? You already knew? Since when?",
+      "tone": "surprised",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "上周电梯里，阿豪打电话，管对方叫舅舅。我怕说多了算多管闲事，就……没提。",
+      "en": "Last week in the elevator, A-Hao was on the phone, calling the other guy 'uncle.' I figured saying anything would be meddling, so… I kept quiet.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "舅舅！这还用问吗？明摆着自家人左手倒右手！阿豪之前打包票说全为他女朋友，搞了半天是给他舅舅当托儿，纯属吹牛皮！",
+      "en": "Uncle! Does that even need asking? Obviously family selling to family! A-Hao guaranteed it was all for his girlfriend — turns out he's a shill for his uncle. Total hot air!",
+      "tone": "excited",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:chui-niu-pi",
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "大雨，你别激动嘛。我男朋友拍胸脯说要给我买房，那是他对我负责。倒是有的人，自己合同都快到期了，替别人操心得不行。",
+      "en": "Da-Yu, don't get worked up. My boyfriend pledged he'd buy me a place — that's him taking responsibility for me. Unlike some people whose own lease is almost up but worry about everyone else's business.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "嚯，阴阳我呢？行，那咱就摊开说：买家是你男朋友的亲舅舅，房本写你名字，这买卖你敢信？",
+      "en": "Oh, taking a dig at me? Fine, let's lay it out: the buyer is your boyfriend's own uncle, with your name on the deed. Do you dare trust that deal?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "为什么不敢信？人家又没收我钱。",
+      "en": "Why wouldn't I trust it? He's not taking any money from me.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "这事儿不能惯着！将来房子一出问题，你哭都没地方哭去！这也太悬乎了，他说话向来没谱儿你又不是不知道！",
+      "en": "We can't let this slide! When the apartment goes wrong someday, you'll have nowhere to cry! It's way too fishy — you know full well his words never hold water!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xuan-hu",
+        "expr:mei-pur"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "哟，你想跟我较劲是吧？行啊。多谢提醒哈，我操心的事就不劳您费心了。",
+      "en": "Oh, so you want to go head-to-head with me? Fine. Thanks so much for the reminder — my affairs need no looking after from you.",
+      "tone": "annoyed",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行，你俩别……那个……要不……算了。",
+      "en": "Whatever works, you two, don't… um… actually, never mind.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "……小周，帮我把那个箱子递一下。",
+      "en": "…Xiao-Zhou, hand me that box.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "晴姐，你手都停半天了。心里不是滋味就直说嘛，这事儿摆明了不对劲，我们都看得出来。",
+      "en": "Qing-jie, your hands stopped moving ages ago. If you feel awful inside, just say it — this whole thing is clearly off, we can all see it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bai-ming-le",
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就是随口一说嘛，你们懂的……收拾东西呢，谁心里不是滋味了。",
+      "en": "I was just saying it offhand, you know how it is… I'm just packing, who's feeling awful?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "叮——手机响了，是群里……阿豪发消息了。",
+      "en": "Ding — my phone just went off. It's the group chat… a message from A-Hao.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "'见爸妈提前到今晚，地点定在买家舅舅自己开的饭馆，刘阿姨也来，你们仨都得到。'……这、这邀请得也太急了吧？",
+      "en": "'Meeting the parents moved up to tonight. It's at the buyer-uncle's own restaurant. Aunt Liu is coming too, all three of you must be there.'… Th-that's awfully rushed, isn't it?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "你听听，饭馆是舅舅开的，房东也叫来压阵，这哪是见家长？这是鸿门宴！",
+      "en": "You hear that? The restaurant is the uncle's, and he's dragging the landlady in as backup. How is this meeting the parents? It's a trap dinner!",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "……去就去嘛，我倒要当面问问，这房子到底是怎么回事。",
+      "en": "…Fine, I'll go. I want to ask him to his face what's really going on with this apartment.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "哎，这就对了！有底气！",
+      "en": "Hey, that's the spirit! Now that's backbone!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那我也去？我总觉得今晚这顿饭……不太好消化。",
+      "en": "So am I going too? I just feel tonight's meal… won't sit well.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "都去！听明白了没？散伙饭还是定亲饭，吃完才知道。",
+      "en": "Everyone goes! Got it? Whether it's a goodbye dinner or an engagement dinner, we'll only know after we eat.",
+      "tone": "invite",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "aqing",
+      "text": "那……你们说，今晚我要不要直接问他，房本上到底写谁的名字？",
+      "en": "So… what do you all think — should I ask him straight out tonight whose name will actually be on the deed?",
+      "tone": "invite",
+      "pauseAfterMs": 600
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ting-dao-feng-sheng",
+      "term": "听到风声",
+      "pinyin": "tīng dào fēng shēng",
+      "meaningEn": "to hear whispers; to catch wind of something",
+      "register": "spoken",
+      "example": "公司要裁员的消息我刚听到风声，还没人正式通知。",
+      "exampleEn": "I've just caught wind that the company might cut jobs — no official word yet.",
+      "meaningZh": "听到一些还没公开的消息、苗头",
+      "usageNote": "Casual; used when you've heard rumors indirectly, not confirmed. Neutral tone, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:bao-liao",
+      "term": "爆料",
+      "pinyin": "bào liào",
+      "meaningEn": "to expose juicy info; a scoop",
+      "register": "spoken",
+      "example": "他一喝多就爱爆料，同事的秘密全从他嘴里出来。",
+      "exampleEn": "When he drinks too much he loves spilling the tea — all his coworkers' secrets come out of his mouth.",
+      "meaningZh": "把别人不知道的内幕消息说出来",
+      "usageNote": "Everyday gossip word; often exciting or slightly dramatic, not rude.",
+      "level": 5
+    },
+    {
+      "id": "expr:chui-niu-pi",
+      "term": "吹牛皮",
+      "pinyin": "chuī niú pí",
+      "meaningEn": "to brag; to talk big; empty boasting",
+      "register": "slang",
+      "example": "他说自己一个月赚十万？别信，他就爱吹牛皮。",
+      "exampleEn": "He says he makes 100k a month? Don't believe him — he loves talking big.",
+      "meaningZh": "说大话、夸口做不到的事",
+      "usageNote": "Very colloquial and a bit mocking; fine among friends, mildly insulting if said to someone's face.",
+      "level": 5
+    },
+    {
+      "id": "expr:pai-xiong-pu",
+      "term": "拍胸脯",
+      "pinyin": "pāi xiōng pú",
+      "meaningEn": "to pledge confidently; to slap one's chest making a promise",
+      "register": "spoken",
+      "example": "他拍胸脯说一定准时到，结果迟到了一个小时。",
+      "exampleEn": "He swore up and down he'd arrive on time, then showed up an hour late.",
+      "meaningZh": "很有把握地保证、打包票",
+      "usageNote": "Neutral to slightly skeptical depending on context; often implies a strong guarantee that may not hold.",
+      "level": 5
+    },
+    {
+      "id": "expr:xuan-hu",
+      "term": "悬乎",
+      "pinyin": "xuán hu",
+      "meaningEn": "fishy; risky; too close for comfort",
+      "register": "spoken",
+      "example": "半夜爬山？太悬乎了吧，天黑路滑的。",
+      "exampleEn": "Climbing the mountain at midnight? Way too risky — dark roads and slippery.",
+      "meaningZh": "不靠谱、危险、让人不放心",
+      "usageNote": "Northern colloquial but widely understood; casual, expresses doubt or that something feels dicey.",
+      "level": 5
+    },
+    {
+      "id": "expr:mei-pur",
+      "term": "没谱儿",
+      "pinyin": "méi pǔr",
+      "meaningEn": "unreliable; no idea; can't be counted on",
+      "register": "slang",
+      "example": "约他吃饭别当真，这人向来没谱儿，说改就改。",
+      "exampleEn": "Don't take dinner plans with him seriously — he's totally unreliable, changes things on a whim.",
+      "meaningZh": "说话做事不靠谱、没有准头",
+      "usageNote": "Very casual, slightly dismissive; describes people or plans that can't be trusted to follow through.",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-jin",
+      "term": "较劲",
+      "pinyin": "jiào jìn",
+      "meaningEn": "to lock horns; to compete or clash over something",
+      "register": "spoken",
+      "example": "他俩就为谁洗碗这点事儿较劲了半天。",
+      "exampleEn": "The two of them argued back and forth for ages over something as small as who does the dishes.",
+      "meaningZh": "跟人争执、互不相让地对着干",
+      "usageNote": "Common and neutral; can be playful or serious. '跟我较劲' means 'trying to pick a fight/compete with me.'",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bai-ming-le",
+    "expr:da-bao-piao",
+    "expr:xin-li-bu-shi-zi-wei"
+  ],
+  "mission": {
+    "question": "阿豪这波到底是真心给女朋友买房，还是替他舅舅演戏做局？要是你室友的男朋友这么操作，你劝她去今晚这顿饭吗？",
+    "questionEn": "Is A-Hao genuinely buying the apartment for his girlfriend, or acting as a front for his uncle? If your roommate's boyfriend pulled this, would you tell her to go to tonight's dinner?",
+    "mustUse": [
+      "expr:chui-niu-pi",
+      "expr:xuan-hu"
+    ],
+    "starter": "我觉得吧，阿豪这就是在……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:31:40.053Z",
+  "focus": {
+    "words": [
+      "沙漠",
+      "国会",
+      "城镇",
+      "村庄",
+      "太阳能",
+      "供给",
+      "山谷",
+      "空军"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9198473282442748,
+    "challengeShare": 0.14638783269961977,
+    "coverageByLevel": {
+      "1": 0.6469465648854962,
+      "2": 0.7461832061068703,
+      "3": 0.8034351145038168,
+      "4": 0.8530534351145038,
+      "5": 0.8778625954198473,
+      "6": 0.9198473282442748,
+      "7": 0.9580152671755725
+    },
+    "aboveLevel": [
+      "巧合",
+      "搁",
+      "扯",
+      "坦白",
+      "舅舅",
+      "心得",
+      "摊",
+      "惯",
+      "向来",
+      "不知",
+      "操心",
+      "要不",
+      "看得出",
+      "当面",
+      "哎"
+    ],
+    "gradedAt": "2026-12-13T01:31:40.063Z"
+  }
+}

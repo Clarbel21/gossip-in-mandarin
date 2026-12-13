@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-030",
+  "seriesId": "flat-01",
+  "episode": 30,
+  "level": 6,
+  "title": "定金的名字",
+  "teaser": "中介带人看房，小周偷听到的买家名字，把三个人都吓了一跳。",
+  "teaserEn": "The agent brings someone to view the flat — and the name Xiaozhou overhears shocks everyone.",
+  "previously": "上集刘阿姨的六十秒语音点名月底前给答复，阿豪突然主动说钱他出、房要空、阿晴得搬走，大雨怀疑他没安好心。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "你们猜我今天在楼道听见什么了？中介又带人看房，打电话说'买家诚意足得很，你们得抓紧'。",
+      "en": "Guess what I overheard in the hallway today? The agent brought someone to view the flat again, saying on the phone, 'This buyer is dead serious, you need to hurry.'",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "大雨你小点声，你嗓门跟公鸡打鸣似的，走廊两侧邻居都得听见。",
+      "en": "Dayu, keep it down — your voice is like a rooster crowing, the neighbors on both sides can hear every word.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "诚意足？他嘴上的诚意，可比谁都足哈。",
+      "en": "Serious, huh? His mouth has more sincerity than anyone.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……他这周带看了四次了，跟染上毒品似的，想戒都戒不掉。",
+      "en": "Um... he's done four viewings this week. Like he's hooked on something he can't quit.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "重点是刘阿姨。我在群里发了条温馨提示让她月底前给准信，结果她跟术后患者复查似的，天天来电话。",
+      "en": "The real issue is Aunt Liu. I posted a polite reminder in the group asking for an answer before month's end, and now she calls every day like a post-op patient coming in for checkups.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "可能是我想多了……但阿豪在群里就回了句'放心，我有安排'，然后就没下文了。",
+      "en": "Maybe I'm overthinking... but A-Hao just replied in the group, 'Relax, I've got it handled,' and then nothing.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "安排？我跟你们说，这事儿不能惯着。",
+      "en": "Handled? Let me tell you two — we can't let this slide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "没别的意思哈，我发言前还专门给他打了预防针，让他有话直说嘛。",
+      "en": "No offense meant, but before I posted I even gave him a heads-up, told him to just speak plainly.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "他说了吗？",
+      "en": "And did he?",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……算了，还是我说吧。今天我抱着猫躲电梯里，听见中介跟刘阿姨通电话——定金交了。",
+      "en": "Or maybe... fine, I'll just say it. Today I was hiding in the elevator with my cat and heard the agent on the phone with Aunt Liu — the deposit's been paid.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "谁交的？",
+      "en": "Who paid it?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "买家名字写得清清楚楚……阿豪。",
+      "en": "The buyer's name was crystal clear... A-Hao.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "可真行啊！上一秒说为我们好，下一秒自己交定金，耍谁呢？",
+      "en": "Well, aren't he something! One second he's doing it for our sake, the next he's paying the deposit himself. Who's he fooling?",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ke-zhen-xing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "他倒真贴心哈，连房都替我挑好了，我都不好意思不领情。",
+      "en": "How thoughtful of him — he even picked out the flat for me. I'd almost feel rude not accepting the favor.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ling-qing"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，也许是先付后谈呢？人家可能想给个惊喜。",
+      "en": "I think maybe he paid first and planned to discuss it after? Could've been meant as a surprise.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "惊喜？咱们租约才到中期，他一声不吭把房买了，这叫惊吓。他口气还大得跟司长批文件似的。",
+      "en": "A surprise? Our lease isn't even halfway through and he buys the place without a word — that's a shock. And he talks like a bureau chief signing off on papers.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "行了行了，你跟我抬杠有什么用哈，房租又不是我定的。",
+      "en": "Okay, okay — what's arguing with me going to achieve? I'm not the one who sets the rent.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我抬杠？你话里带刺，明摆着挑刺还装没事，憋着劲儿不说，累不累啊？",
+      "en": "Me, arguing? You talk with barbs in every line, nitpicking while pretending nothing's wrong. Must be exhausting.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang",
+        "expr:tiao-ci"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行……那个，一码归一码，先别伤和气，把事儿弄清楚要紧。",
+      "en": "Sure, sure... anyway, one thing at a time — let's not fall out. Figuring out what's going on matters more.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "说穿了，他就是先斩后奏——先把钱付了，从而让你不好意思拒绝，再落个卖人情的好名声。",
+      "en": "Put plainly, he acted first and reported later — pay the money first so you'd feel too awkward to refuse, and come out looking like he did you a favor.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-chuan-le",
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我心里有数。他交定金前三天，就跟我要过我的收入证明。",
+      "en": "I know exactly what's going on. Three days before he paid the deposit, he asked me for my proof of income.",
+      "tone": "confiding",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "等等，买房这事儿他之前一个字都没跟你提过，倒先要证明？",
+      "en": "Wait — he'd never said a word to you about buying a flat, and asking for proof was his opener?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "他刚发消息了：'定金交了，房本上写你名字。周末陪我见我爸妈，剩下的咱们看着办。'",
+      "en": "He just texted: 'Deposit's paid, the deed will have your name on it. Come meet my parents this weekend, the rest we'll play by ear.'",
+      "tone": "twist",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "你俩什么时候到见家长这一步了？我听得跟上了高原似的，脑子嗡嗡的。",
+      "en": "Since when are you two at the meet-the-parents stage? My head's buzzing like I'm up on a plateau.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "所以你们说，他是真心的，还是拿人情压我？换你们，这个情领不领，这个周末去不去？",
+      "en": "So tell me — is this genuine, or is he pressuring me with a 'favor'? If it were you, would you accept it? Would you go this weekend?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tai-gang",
+      "term": "抬杠",
+      "pinyin": "tái gàng",
+      "meaningEn": "to argue for the sake of arguing; to bicker and pick a fight",
+      "register": "spoken",
+      "example": "你别跟我抬杠了，我说往东你偏说往西。",
+      "exampleEn": "Stop arguing just for the sake of it — I say go east and you insist on west.",
+      "meaningZh": "无谓地争辩、斗嘴，不为解决问题只为争口气",
+      "usageNote": "Very common in daily speech, slightly negative but often playful. Use it to accuse someone of arguing pointlessly; not rude between friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ci",
+      "term": "挑刺",
+      "pinyin": "tiāo cì",
+      "meaningEn": "to nitpick; to find fault deliberately",
+      "register": "spoken",
+      "example": "菜都做好了他还挑刺，说汤咸了。",
+      "exampleEn": "The food was all ready and he still nitpicked, saying the soup was too salty.",
+      "meaningZh": "故意找毛病、找茬儿",
+      "usageNote": "Casual and a bit critical. Say it when someone keeps finding small faults on purpose; mildly confrontational but normal among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-chuan-le",
+      "term": "说穿了",
+      "pinyin": "shuō chuān le",
+      "meaningEn": "to put it bluntly; when you get right down to it",
+      "register": "spoken",
+      "example": "说穿了他就是懒，不是没时间。",
+      "exampleEn": "To put it bluntly, he's just lazy — it's not that he has no time.",
+      "meaningZh": "把话挑明，直说本质",
+      "usageNote": "Used before stating the real, unvarnished truth about something. Neutral tone, works in any casual conversation.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-you-shu",
+      "term": "心里有数",
+      "pinyin": "xīn lǐ yǒu shù",
+      "meaningEn": "to know what's going on; to have a clear idea in one's mind",
+      "register": "spoken",
+      "example": "他嘴上不说，其实心里有数。",
+      "exampleEn": "He doesn't say anything, but he knows exactly what's what.",
+      "meaningZh": "心里清楚、有底，只是不说出来",
+      "usageNote": "Neutral, often calm or slightly mysterious. Say it to show you already know the situation without spelling it out.",
+      "level": 5
+    },
+    {
+      "id": "expr:mai-ren-qing",
+      "term": "卖人情",
+      "pinyin": "mài rén qíng",
+      "meaningEn": "to trade on a favor; to do something for someone just to put them in your debt",
+      "register": "spoken",
+      "example": "他自己不去，让弟弟替他去，纯属卖人情。",
+      "exampleEn": "He didn't go himself and sent his brother instead — purely to bank a favor.",
+      "meaningZh": "故意做出对别人好的事，让对方欠自己人情",
+      "usageNote": "Slightly critical. Use it when someone's 'kindness' comes with strings attached; not rude, but it questions their motive.",
+      "level": 6
+    },
+    {
+      "id": "expr:ling-qing",
+      "term": "领情",
+      "pinyin": "lǐng qíng",
+      "meaningEn": "to accept and appreciate someone's goodwill or favor",
+      "register": "spoken",
+      "example": "我好心帮她搬东西，她居然不领情。",
+      "exampleEn": "I kindly helped her move her stuff, and she didn't even appreciate it.",
+      "meaningZh": "接受别人的好意并心怀感激",
+      "usageNote": "Very common, often in the negative: '不领情' means refusing someone's kindness. Neutral, no rudeness.",
+      "level": 5
+    },
+    {
+      "id": "expr:kan-zhe-ban",
+      "term": "看着办",
+      "pinyin": "kàn zhe bàn",
+      "meaningEn": "to play it by ear; to handle it as one sees fit",
+      "register": "spoken",
+      "example": "具体几点到我说不好，到时候看着办吧。",
+      "exampleEn": "I can't say exactly what time I'll arrive — we'll play it by ear.",
+      "meaningZh": "看着情况灵活处理，不提前定死",
+      "usageNote": "Very common and casual. Can sound relaxed, or slightly vague/dismissive depending on tone — '剩下的看着办' often leaves the other person uncertain.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ke-zhen-xing",
+    "expr:shang-he-qi"
+  ],
+  "mission": {
+    "question": "阿豪先交定金再说'房本写你名字'，你觉得这是真心意，还是先斩后奏拿人情压人？要是你对象这么干，你领不领这个情？",
+    "questionEn": "A-Hao paid the deposit first, then said 'the deed will have your name on it' — is that genuine affection, or a done-deal pressure move dressed up as a favor? If your partner did this, would you accept the 'favor'?",
+    "mustUse": [
+      "expr:shuo-chuan-le",
+      "expr:ling-qing"
+    ],
+    "starter": "我觉得说穿了……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:29:26.164Z",
+  "focus": {
+    "words": [
+      "高原",
+      "从而",
+      "司长",
+      "患者",
+      "两侧",
+      "公鸡",
+      "毒品",
+      "中期"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9071729957805907,
+    "challengeShare": 0.14135021097046413,
+    "coverageByLevel": {
+      "1": 0.5864978902953587,
+      "2": 0.7172995780590717,
+      "3": 0.7763713080168776,
+      "4": 0.8270042194092827,
+      "5": 0.8734177215189873,
+      "6": 0.9071729957805907,
+      "7": 0.9641350210970464
+    },
+    "aboveLevel": [
+      "诚意",
+      "走廊",
+      "温馨",
+      "复查",
+      "文",
+      "惯",
+      "要不",
+      "定金",
+      "耍",
+      "一声不吭",
+      "惊",
+      "口气",
+      "憋",
+      "码",
+      "要紧",
+      "斩",
+      "名声",
+      "跟上",
+      "真心",
+      "人情",
+      "情"
+    ],
+    "gradedAt": "2026-12-13T01:29:26.171Z"
+  }
+}

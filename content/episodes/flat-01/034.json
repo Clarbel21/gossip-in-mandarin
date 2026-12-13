@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-034",
+  "seriesId": "flat-01",
+  "episode": 34,
+  "level": 6,
+  "title": "饭桌上的合同",
+  "teaser": "阿豪领着爸妈上门，网签合同都带来了，这顿饭吃得比谈判还紧张。",
+  "teaserEn": "A-Hao shows up with his parents and a signed contract in hand — dinner turns into a negotiation.",
+  "previously": "上集刘阿姨催大家月底前决定买不买房，阿豪说钱他出、房本写阿晴名字，大雨查出神秘买家跟阿豪家有关系。刚说完，阿豪就领着他爸妈带着合同上门了。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "一开门，好家伙，一家三口全来了，还笑得跟回自己家似的，我这火一下就压不住。",
+      "en": "I open the door — boom, the whole family of three, smiling like it's their own place. My temper almost boiled over.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……阿豪妈一进来就夸屋子干净，眼睛却先量了卧室，我真是窝火又不敢说。",
+      "en": "Um... A-Hao's mom praised how clean it was but her eyes were measuring the bedroom first — I was seething but didn't dare say anything.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "我还差点把猫的事说漏，多亏你反应快。吃饭吧，一会儿有事饭桌上说。",
+      "en": "I almost let the cat slip out too — good thing you covered fast. Let's eat; anything else can be discussed at the table.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "结果饭没吃几口，阿豪爸就开始了：搞建造起家，业务都做到海湾那边去了。",
+      "en": "Barely a few bites in, A-Hao's dad starts in: built his fortune in construction, business reaching all the way to the Gulf.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "话里话外都是'买这套房是顺便'。我就问了一句：到底谁是买家？他说，都是自己人。",
+      "en": "Everything hinted that buying this place was just 'incidental.' I asked who the buyer actually is — he said 'we're all family here.'",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那还用猜吗？明摆着就是自家人倒手。可他爸笑呵呵的，谁也没法接。",
+      "en": "No guessing needed — it's obviously family trading among themselves. But his dad kept smiling, so nobody could respond.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ming-bai-zhe"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "然后阿豪把合同推到我面前，说签了字周末就正式见家长，说白了就是个走过场。",
+      "en": "Then A-Hao slid the contract over to me, saying once I sign, we officially meet the parents this weekend — basically just a formality.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zou-guo-chang"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "你当时还笑着说'好的呀'，我听着汗都下来了。",
+      "en": "You were still smiling and saying 'okay~' — my palms were sweating just listening.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我笑着翻到买家那页，公司信息一清二楚。越笑越客气，桌子底下脚趾都抠紧了。",
+      "en": "I smiled and flipped to the buyer's page — company info in black and white. The more I smiled, the politer I got, while my toes were clenched under the table.",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就看不下去。他一个礼拜有五天住这儿，水电费一分没交过，这事儿不能惯着。",
+      "en": "I couldn't take it. He stays here five days a week and hasn't paid a cent of utilities — you can't let that slide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "大雨一翻旧账就越说越重，我想补个台，结果……我那句说漏了。",
+      "en": "Da-Yu kept digging up old grievances, louder and louder. I tried to patch things over, and... I slipped.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:fan-jiu-zhang"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我说'其实中介小哥上周就来看过房'……全桌突然没声了。",
+      "en": "I said, 'Actually the agent already came to view the place last week'... and the whole table went silent.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "aqing",
+      "text": "阿豪妈脸一下就拉下来了，说是不是有人在外面嚼舌根，添油加醋。",
+      "en": "A-Hao's mom's face dropped instantly — was someone out there gossiping and embellishing?",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jiao-she-gen"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我放下筷子，客客气气把话挑明：房本名字我不要，水电费该算的就算清楚。",
+      "en": "I put down my chopsticks and spelled it out as politely as possible: I don't want my name on the deed; let's settle the utilities properly.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tiao-ming"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "每句话都客气，可句句扎人。你懂她吧？就那种——没别的意思哈，意思全在里头。",
+      "en": "Every sentence was polite, yet each one stung. You get her, right? That whole 'no offense meant~' while the meaning's all in there.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我懂，但我觉得吧，她最狠那句还是咽回去了，可能是我想多了。",
+      "en": "I get it, but I think her harshest line went unsaid — maybe I'm overthinking.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "她就是碍于面子！我替她说：搞了半天，这房子就是你们左手倒右手！",
+      "en": "She was just saving face! So I said it for her: after all this, this place is just your family trading left hand to right hand!",
+      "tone": "annoyed",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ai-yu-mian-zi",
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这脸今天不撕也得撕。阿豪当场就站起来，冲我眼睛都红了。",
+      "en": "This face had to be torn today, willing or not. A-Hao stood right up, eyes red, glaring at me.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我夹在中间两头劝，都行都行——结果越劝越僵，我是真没用。",
+      "en": "Stuck in the middle I placated both sides, 'fine, fine' — the more I smoothed, the worse it got. Useless, really.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "结果最绝的是阿豪爸。他不吵了，慢悠悠把合同抽回去。",
+      "en": "The killer move was A-Hao's dad. He stopped arguing, slowly slid the contract back.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "他说：既然有人不乐意，这房子我们不买了。说完起身就走，一家三口全撤了。",
+      "en": "He said, 'Since someone's not happy, we won't buy this place after all.' Then up and left — all three of them.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "门还没关严，小周手机就响了。念，你念。",
+      "en": "The door wasn't even shut when Xiao-Zhou's phone buzzed. Read it — out loud.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "中介小哥发来的：真正的神秘买家，刚约了明天上午看房。",
+      "en": "From the agent: the real mystery buyer just booked a viewing tomorrow morning.",
+      "tone": "hook",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "aqing",
+      "text": "我盯着那条消息看了半天，就随口一说——你们觉得，明天我该不该在家等着？",
+      "en": "I stared at that message forever. Just thinking out loud — do you think I should be home waiting tomorrow?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:tiao-ming",
+      "term": "挑明",
+      "pinyin": "tiǎo míng",
+      "meaningEn": "to spell things out; to put the unspoken on the table",
+      "register": "spoken",
+      "example": "与其互相猜，不如找机会把话挑明。",
+      "exampleEn": "Rather than guessing at each other, better to find a chance and spell it all out.",
+      "meaningZh": "把没说清楚的话直接说清楚",
+      "usageNote": "中性偏口语，指把一直回避的敏感话题摊开来讲。",
+      "level": 6
+    },
+    {
+      "id": "expr:ai-yu-mian-zi",
+      "term": "碍于面子",
+      "pinyin": "ài yú miàn zi",
+      "meaningEn": "held back by concern for face; too embarrassed to",
+      "register": "spoken",
+      "example": "他碍于面子，一直没好意思找朋友还钱。",
+      "exampleEn": "Out of concern for face, he never felt right asking his friend to repay the money.",
+      "meaningZh": "因为怕丢面子或不好意思，所以没做某事",
+      "usageNote": "常用搭配'碍于面子没……'，说明某人因面子问题而不敢或不便做某事。",
+      "level": 6
+    },
+    {
+      "id": "expr:ming-bai-zhe",
+      "term": "明摆着",
+      "pinyin": "míng bǎi zhe",
+      "meaningEn": "obviously; plain as day",
+      "register": "spoken",
+      "example": "他迟到还找这么多借口，明摆着不想来。",
+      "exampleEn": "He's late and makes all these excuses — obviously he didn't want to come.",
+      "meaningZh": "非常明显，一目了然",
+      "usageNote": "口语高频，常放在句首或谓语前，强调事情很明显，带一点不耐烦的语气。",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-huo",
+      "term": "窝火",
+      "pinyin": "wō huǒ",
+      "meaningEn": "to seethe inside; to be frustrated and unable to vent",
+      "register": "spoken",
+      "example": "被领导当众批评还不能还嘴，他憋了一肚子窝火。",
+      "exampleEn": "Criticized publicly by the boss and unable to talk back, he seethed inside.",
+      "meaningZh": "有气憋在心里发不出来",
+      "usageNote": "口语，形容生气但没法发作的状态，语气比'生气'更憋屈。",
+      "level": 6
+    },
+    {
+      "id": "expr:zou-guo-chang",
+      "term": "走过场",
+      "pinyin": "zǒu guò chǎng",
+      "meaningEn": "to go through the motions; a mere formality",
+      "register": "spoken",
+      "example": "这次考核就是走过场，谁都能过。",
+      "exampleEn": "This evaluation is just going through the motions — anyone can pass.",
+      "meaningZh": "只做表面功夫，敷衍了事",
+      "usageNote": "口语常用，指程序或仪式只是形式，没有实际意义，常带贬义。",
+      "level": 6
+    },
+    {
+      "id": "expr:jiao-she-gen",
+      "term": "嚼舌根",
+      "pinyin": "jiáo shé gēn",
+      "meaningEn": "to gossip behind people's backs; to wag one's tongue",
+      "register": "spoken",
+      "example": "办公室就那么几个人，天天嚼舌根，真烦。",
+      "exampleEn": "There are only a few people in the office, and they gossip behind backs all day — so annoying.",
+      "meaningZh": "背后说人闲话、搬弄是非",
+      "usageNote": "带贬义，通常用于指责别人背后议论、传闲话，语气较冲。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:fan-jiu-zhang",
+    "expr:gao-le-ban-tian"
+  ],
+  "mission": {
+    "question": "你觉得阿晴当时该不该当着阿豪爸妈的面把话挑明？还是碍于面子先忍着，私底下再说？要是你夹在中间，你会帮谁补台？",
+    "questionEn": "Should A-Qing have spelled everything out in front of A-Hao's parents, or held back to save face and talked it over privately? If you were caught in the middle, whose side would you patch things up for?",
+    "mustUse": [
+      "expr:tiao-ming",
+      "expr:ai-yu-mian-zi"
+    ],
+    "starter": "我觉得吧，阿晴其实早就想挑明了，只是碍于面子……",
+    "partnerRole": "xiaozhou"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:33:33.078Z",
+  "focus": {
+    "words": [
+      "建造",
+      "海湾"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9417670682730924,
+    "challengeShare": 0.08032128514056225,
+    "coverageByLevel": {
+      "1": 0.6265060240963856,
+      "2": 0.7771084337349398,
+      "3": 0.8514056224899599,
+      "4": 0.8815261044176707,
+      "5": 0.9236947791164659,
+      "6": 0.9417670682730924,
+      "7": 0.9738955823293173
+    },
+    "aboveLevel": [
+      "好家伙",
+      "夸",
+      "多亏",
+      "顺便",
+      "呵",
+      "说白了",
+      "抠",
+      "惯",
+      "咽",
+      "撕",
+      "僵",
+      "乐意",
+      "撤",
+      "盯"
+    ],
+    "gradedAt": "2026-12-13T01:33:33.086Z"
+  }
+}

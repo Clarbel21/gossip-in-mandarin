@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-028",
+  "seriesId": "flat-01",
+  "episode": 28,
+  "level": 6,
+  "title": "阿豪和中介认识？",
+  "teaser": "阿豪说替阿晴出钱搬家，可中介小哥的朋友圈里，怎么有他的合影？",
+  "teaserEn": "A-Hao offers to pay for Aqing's move—but why is he in the agent's photos?",
+  "previously": "上集刘阿姨的六十秒语音点名月底前给答复，阿豪突然主动说钱他出、房要空，阿晴得搬走，大雨怀疑他没安好心。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，今儿我坐电车回来，一抬头，中介小哥又带人看房，还约晚上七点！",
+      "en": "Let me tell you—on the trolleybus home I looked up and there was the agent showing people around again, at seven in the evening!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "房子要卖就看一次，看五次算怎么回事？这楼的门都要被他敲烂了。",
+      "en": "If the place is for sale, one viewing is enough. Five? He's about to wear out the door of this building.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "那个……其实阿豪昨天说，月底前退这儿，搬去他家，水电房租全包，我什么都不用管嘛。",
+      "en": "Well... A-Hao said yesterday we'd move out by month's end to his place, all bills covered, I wouldn't have to pay anything.",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "他家里空调连低温都不开，怕我冻着。我觉得……他是为我好吧。",
+      "en": "He won't even set the AC low because he's scared I'll get cold. I feel like... it's for my own good.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "为你好？他把刘阿姨的警告全说成房东刻薄，他这是往人身上泼脏水，自己装好人！",
+      "en": "For your good? He blames everything on the landlord being mean—that's throwing mud at her while playing the nice guy!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:po-zang-shui"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎呀……你们懂的，他嘴上有时候不太会说话，没别的意思哈——等等，你们先看这个。",
+      "en": "Come on... you know how he's bad with words, no offense meant—wait, look at this first.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "中介的朋友圈，上周的，他和阿豪勾肩搭背，笑得跟亲兄弟似的……",
+      "en": "The agent's Moments post from last week—him and A-Hao arm in arm, grinning like brothers...",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "aqing",
+      "text": "可他跟我说，他根本不认识什么中介。你们听听，这话说得，跟真的一样。",
+      "en": "But he told me he didn't know the agent at all. Listen to that—it sounded so convincing.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用问？他在挖墙脚！串通中介和房东，把咱们仨玩得团团转，这简直是场灾害。",
+      "en": "Is that even a question? He's poaching—colluding with the agent and landlord, playing all three of us. It's a total disaster.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:wa-qiang-jiao"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……我觉得吧，也许他们就是普通朋友？可能是我想多了……",
+      "en": "Um... I think maybe they're just regular friends? Could be I'm overthinking...",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "dayu",
+      "text": "小周你别拆我台了行不行——不对，是我在拆台：普通朋友会搂着腰拍合影？",
+      "en": "Xiao Zhou, don't undercut me—actually, I'm the one bursting bubbles here: do regular friends pose arm around waist?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chai-tai"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "都行都行，你说了算……那我再说一件事，你们别激动啊。",
+      "en": "Fine, fine, whatever you say... but let me add one thing, please don't freak out.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "上周我在楼下，听见阿豪跟中介说'月底前腾出来'。咱这屋里又没住别人，他到底要腾给谁啊？",
+      "en": "Last week downstairs I heard A-Hao tell the agent 'cleared out by month's end.' There's nobody else living here—who exactly is he clearing it for?",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "我就说嘛！阿晴，你还替他说话？他这套你还买账呢？",
+      "en": "I knew it! Aqing, you're still defending him? Are you actually buying his story?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我没替他说话……我就是，还有半句没想好怎么说嘛。",
+      "en": "I wasn't defending him... I just haven't figured out how to say the other half yet.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "先打个预防针哈：也许他想给我惊喜呢？比如帮我找好新房子，不告诉我。",
+      "en": "Just setting expectations first: maybe he's planning a surprise? Like he found me a new place and didn't want to tell me.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "惊喜？惊喜能惊喜出一套卖房局？你那些时装袋子都收拾好放他车上了，惊喜放后备箱啊？",
+      "en": "A surprise? A surprise that turns into a whole house-selling scheme? Your fashion shopping bags are already packed in his car—is the surprise in the trunk?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我知道胳膊拧不过大腿，可拧不过也得拧。这事儿不能惯着。",
+      "en": "I know the little guy can't beat the big guy—but you still have to fight. We can't let this slide.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ge-bo-ning-bu-guo-da-tui"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，猫的事没弄清之前，谁搬走谁都清净不了。弄不清，搬了也够呛。",
+      "en": "I think until we sort out the cat situation, nobody who moves out will actually get any peace. Without answers, moving won't help much.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gou-qiang"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "小周，你这话说得……一针见血。行，那我先不搬，看他怎么解释。",
+      "en": "Xiao Zhou, that was... straight to the point. Okay, I won't move yet—let's hear him explain.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "门铃？这么晚了……不是中介吧？",
+      "en": "Doorbell? This late... it's not the agent, is it?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "是他。他脸色……怎么说呢，平静得让人心里发毛。",
+      "en": "It's him. His face... how do I put it—calm in a way that gives me chills.",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "他说……'我知道你们都听说了。我们谈谈吧。'",
+      "en": "He said... 'I know you've all heard. Let's talk.'",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "谈？好啊。开门，让他进来，今天必须说清楚。听明白了没？",
+      "en": "Talk? Fine. Open the door, let him in—he explains everything tonight. Got it?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "aqing",
+      "text": "那……谁先开口？你们俩可别一上来就呛他，我还想听听他怎么说嘛。",
+      "en": "Then... who goes first? Don't jump down his throat right away—I want to hear what he says.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……算了，我还是先去把猫抱回屋里吧，一会儿场面可能不好收拾……",
+      "en": "Or maybe... never mind, I'd better get the cat inside first—this could get messy...",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "要是你男朋友被人当场抓包，你打算先听他解释，还是先问他为什么骗你？",
+      "en": "If your boyfriend got caught red-handed, would you listen to his explanation first, or ask him why he lied?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:po-zang-shui",
+      "term": "泼脏水",
+      "pinyin": "pō zāng shuǐ",
+      "meaningEn": "to sling mud at someone; to smear someone unfairly",
+      "register": "spoken",
+      "example": "他迟到还怪队友没提醒他，明摆着是泼脏水。",
+      "exampleEn": "He was late but blamed his teammates for not reminding him—that's clearly just mud-slinging.",
+      "meaningZh": "造谣中伤，把坏名声往别人身上安",
+      "usageNote": "Common when accusing someone of unfairly damaging another person's reputation. Strongly negative toward the mud-slinger, not rude itself.",
+      "level": 6
+    },
+    {
+      "id": "expr:wa-qiang-jiao",
+      "term": "挖墙脚",
+      "pinyin": "wā qiáng jiǎo",
+      "meaningEn": "to poach someone's partner, employee, or asset from under them",
+      "register": "spoken",
+      "example": "隔壁公司专门挖墙脚，把我们最好的工程师请走了。",
+      "exampleEn": "The company next door loves poaching—they lured away our best engineer.",
+      "meaningZh": "暗中把别人的合伙人、对象或好处挖走",
+      "usageNote": "Used for poaching—often romantic partners or staff. Here it's playful-exaggerated for grabbing a roommate's housing deal.",
+      "level": 6
+    },
+    {
+      "id": "expr:chai-tai",
+      "term": "拆台",
+      "pinyin": "chāi tái",
+      "meaningEn": "to undercut someone; to sabotage their argument on the spot",
+      "register": "spoken",
+      "example": "我吹牛说会做饭，我妹当场拆台说我煮面都能糊。",
+      "exampleEn": "I bragged that I could cook, and my little sister undercut me saying I can burn even instant noodles.",
+      "meaningZh": "当场拆穿或让人下不来台",
+      "usageNote": "Casual, often teasing—when someone punctures another person's story or position in front of others. Not very polite but common among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:mai-zhang",
+      "term": "买账",
+      "pinyin": "mǎi zhàng",
+      "meaningEn": "to buy someone's story; to be persuaded or won over",
+      "register": "spoken",
+      "example": "他道歉了三次，她还是不买账。",
+      "exampleEn": "He apologized three times, and she still wasn't buying it.",
+      "meaningZh": "接受、相信或买某人的面子",
+      "usageNote": "Usually in the negative: 不买账 means refusing to be convinced or give someone face. Casual and common.",
+      "level": 6
+    },
+    {
+      "id": "expr:gou-qiang",
+      "term": "够呛",
+      "pinyin": "gòuqiàng",
+      "meaningEn": "doubtful; not likely to work out; tough going",
+      "register": "spoken",
+      "example": "这么大雨，快递今天能到？够呛。",
+      "exampleEn": "In rain this heavy, the package will arrive today? Not a chance.",
+      "meaningZh": "表示事情很难办成，或情况很糟",
+      "usageNote": "Very common casual northern-flavored spoken word. Used to express skepticism—'that's a long shot' or 'that'll be rough.'",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:ge-bo-ning-bu-guo-da-tui"
+  ],
+  "mission": {
+    "question": "你觉得阿豪和中介早就认识这事，是巧合还是他早就跟房东串通好了？阿晴该搬吗？",
+    "questionEn": "Do you think A-Hao knowing the agent is a coincidence, or did he collude with the landlord all along? Should Aqing move out?",
+    "mustUse": [
+      "expr:po-zang-shui",
+      "expr:wa-qiang-jiao"
+    ],
+    "starter": "我觉得吧，阿豪这不叫为你好，他这是……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:27:06.903Z",
+  "focus": {
+    "words": [
+      "灾害",
+      "时装",
+      "电车",
+      "低温"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9623352165725048,
+    "challengeShare": 0.08286252354048965,
+    "coverageByLevel": {
+      "1": 0.6440677966101694,
+      "2": 0.768361581920904,
+      "3": 0.8380414312617702,
+      "4": 0.8851224105461394,
+      "5": 0.9246704331450094,
+      "6": 0.9623352165725048,
+      "7": 0.9887005649717514
+    },
+    "aboveLevel": [
+      "哎呀",
+      "勾",
+      "搂",
+      "合影",
+      "腾",
+      "后备箱",
+      "拧",
+      "惯",
+      "门铃",
+      "开口",
+      "呛",
+      "要不"
+    ],
+    "gradedAt": "2026-12-13T01:27:06.911Z"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-035",
+  "seriesId": "flat-01",
+  "episode": 35,
+  "level": 6,
+  "title": "看房的人不简单",
+  "teaser": "大雨蹲守神秘买家，结果一开口，这事比想象的大多了。",
+  "teaserEn": "Dayu stakes out the mystery buyer—and the first sentence out of their mouth changes everything.",
+  "previously": "上集刘阿姨催大家月底前决定买不买房，阿豪说钱他出、房本写阿晴名字，大雨查出神秘买家跟阿豪家有关系。刚说完，阿豪就领着他爸妈带着合同上门了，而中介又约了神秘买家明天上午看房。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都到楼下了，小周，你耳朵竖起来，一有动静群里说。",
+      "en": "I'm downstairs already, Xiaozhou. Keep your ears open and update the group the second anything happens.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……中介刚带着一对夫妻进电梯了，我假装是租客，跟在后头。",
+      "en": "Um... the agent just took a couple up in the elevator. I'm pretending to be a tenant, following behind.",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "稳住，你就是个来蹭看房的，别露馅。",
+      "en": "Stay calm. You're just a tenant browsing along. Don't blow your cover.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "完了完了，中介开口就说这房子早有内定，今天就是带你们走形式。",
+      "en": "Oh no. The agent just came out and said this place is already spoken for—today's viewing is just for show.",
+      "tone": "surprised",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zou-xing-shi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "什么？人家大老远跑来，就陪他们走过场？这也太欺负人了。",
+      "en": "What? They came all this way just to be taken through the motions? That's such a slap in the face.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-guo-chang"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那对夫妻脸都绿了，不是说好刚需客户优先吗，全骗人的。",
+      "en": "The couple's faces went green. Weren't first-time buyers supposed to get priority? Lies, all lies.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我上，我装成想租房的，跟中介搭话，你们等我消息。",
+      "en": "My turn. I'll pose as a renter and chat the agent up. Wait for my word.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "然后呢然后呢？我在群里等着呢，你别光发个问号啊。",
+      "en": "And then? And then? I'm waiting in the group chat—don't just send a question mark.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我问了两句，这大嘴巴自己全招了：内定的是阿豪家！",
+      "en": "I asked two questions and this blabbermouth spilled everything: the insider buyer is A-hao's family!",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:da-zui-ba"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "不会吧？他还说刘阿姨叮嘱他嘴严点，转头自己全说了？",
+      "en": "No way? Liu ayi even told him to keep it quiet, and he turned around and told you everything?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "刘阿姨收定金都半个月了，还让阿豪给咱们打小报告，盯我们搬没搬。",
+      "en": "Liu ayi took the deposit half a month ago, and had A-hao report back on us—whether we'd moved out yet.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:da-xiao-bao-gao"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧……会不会是捕风捉影啊，中介也可能瞎说。",
+      "en": "I mean... could it be jumping at shadows? The agent might be making it up.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-feng-zhuo-ying"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "别糊弄我，中介手机上跟刘阿姨的聊天记录我亲眼看见了，都存着呢。",
+      "en": "Don't kid me. I saw the agent's chat history with Liu ayi with my own eyes—it's all saved.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bie-hu-nong-wo"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "真的假的……你们先坐，别激动哈，我给你们倒水。",
+      "en": "Really? ...Sit down first, no need to get worked up. Let me pour you some water.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "阿晴你倒是说话啊，这事你怎么看？",
+      "en": "Qing, say something. What's your take on this?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "没别的意思哈，你别为了我跟他家撕破脸嘛，大家抬头不见低头见的。",
+      "en": "No offense meant, okay? Don't burn bridges with his family over me—we all still have to see each other.",
+      "tone": "teasing",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:si-po-lian"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "你就随口一说？你现在客气成这样，我才担心呢。",
+      "en": "Just saying? You being this polite is exactly what worries me.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "唉，我之前也是碍于面子，才一直没跟阿豪提水电费的事。",
+      "en": "Sigh, I held back about the utilities with A-hao all this time because of face.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ai-yu-mian-zi"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "这还用忍？搁我早炸了，憋着多窝火啊，我跟你说，这事不能惯着。",
+      "en": "Why put up with it? I'd have exploded ages ago. Holding it in is torture. Trust me, this can't be indulged.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……见好就收吧，定金真收了咱也拦不住，撕破脸更麻烦。",
+      "en": "How about... we quit while we're ahead? If the deposit's taken, we can't stop it. Blowing up just makes things messier.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:si-po-lian",
+        "expr:jian-hao-jiu-shou"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "你这话跟没说一样，和稀泥谁不会啊。",
+      "en": "That's saying nothing at all. Anyone can play peacemaker.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说哈，我在群里给刘阿姨发了个温馨提示，问她新房东……好相处吗？",
+      "en": "Just off the record, okay—I sent Liu ayi a friendly reminder in the group, asking if the new landlord is... easy to get along with?",
+      "tone": "teasing",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "这温馨提示，杀伤力比骂她还狠，晴姐你是懂话里有话的。",
+      "en": "That friendly reminder cuts deeper than an insult. Qing, you're a master of the unsaid.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "行了别贫了，我这就下楼当面问刘阿姨，听明白了没？",
+      "en": "Enough jokes. I'm going down right now to ask Liu ayi to her face. Got it?",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "等等……门铃响了，我开门……啊？",
+      "en": "Wait... someone's at the door. Opening it... huh?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "谁啊？你脸色不对劲啊。",
+      "en": "Who is it? Your face says something's wrong.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "刘阿姨本人……拎着果篮站在门口，笑眯眯地来了一句：来给你们介绍介绍新房东哈。",
+      "en": "It's Liu ayi herself... standing at the door with a fruit basket, smiling, saying \"I'm here to introduce you to the new landlord.\"",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dayu",
+      "text": "好啊，我们正想找她，她自己送上门了。",
+      "en": "Perfect. We were looking for her, and she delivered herself to our door.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……你们打算开门摊牌，还是先让她把话说完？",
+      "en": "Um... are you going to confront her right at the door, or let her finish first?",
+      "tone": "invite",
+      "pauseAfterMs": 400
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zou-xing-shi",
+      "term": "走形式",
+      "pinyin": "zǒu xíngshì",
+      "meaningEn": "to go through the motions; a mere formality",
+      "register": "spoken",
+      "example": "面试其实早定好人选了，让我们去就是走形式。",
+      "exampleEn": "They'd already picked someone—the interviews were just for show.",
+      "meaningZh": "只做表面功夫，不解决实际问题",
+      "usageNote": "口语常用，带轻微不满，指某件事只是装样子。不算粗鲁。",
+      "level": 6
+    },
+    {
+      "id": "expr:da-zui-ba",
+      "term": "大嘴巴",
+      "pinyin": "dà zuǐbā",
+      "meaningEn": "someone who can't keep secrets; a blabbermouth",
+      "register": "slang",
+      "example": "跟你说了别告诉他，你就是个大嘴巴！",
+      "exampleEn": "I told you not to tell him—you're such a blabbermouth!",
+      "meaningZh": "守不住秘密、到处乱说的人",
+      "usageNote": "口语，略带责备但常用在熟人之间，不算太重。",
+      "level": 5
+    },
+    {
+      "id": "expr:da-xiao-bao-gao",
+      "term": "打小报告",
+      "pinyin": "dǎ xiǎobàogào",
+      "meaningEn": "to tattle; to secretly report on someone",
+      "register": "spoken",
+      "example": "同事总爱跟老板打小报告，大家都躲着他。",
+      "exampleEn": "A coworker loves tattling to the boss, so everyone avoids him.",
+      "meaningZh": "背着人向有关的人告状",
+      "usageNote": "口语，多带贬义，暗示告状的人不够光明正大。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-feng-zhuo-ying",
+      "term": "捕风捉影",
+      "pinyin": "bǔ fēng zhuō yǐng",
+      "meaningEn": "to chase the wind and clutch at shadows; to make accusations on flimsy grounds",
+      "register": "neutral",
+      "example": "没证据别乱说，这纯属捕风捉影。",
+      "exampleEn": "Don't make claims without evidence—that's pure speculation.",
+      "meaningZh": "说话没根据，凭猜测乱下结论",
+      "usageNote": "常用于反驳别人的猜测，语气可以是质疑也可以是自谦。",
+      "level": 6
+    },
+    {
+      "id": "expr:si-po-lian",
+      "term": "撕破脸",
+      "pinyin": "sī pò liǎn",
+      "meaningEn": "to fall out openly; to tear off the mask of civility",
+      "register": "spoken",
+      "example": "为了合租这点事跟他撕破脸，不值得。",
+      "exampleEn": "It's not worth falling out with him over something as small as sharing a flat.",
+      "meaningZh": "当面翻脸，不再维持表面和气",
+      "usageNote": "口语常用，指关系彻底闹僵，多用于劝人或描述严重冲突。",
+      "level": 6
+    },
+    {
+      "id": "expr:jian-hao-jiu-shou",
+      "term": "见好就收",
+      "pinyin": "jiàn hǎo jiù shōu",
+      "meaningEn": "to quit while you're ahead; to stop when things are still going well",
+      "register": "spoken",
+      "example": "股票涨了就卖吧，见好就收。",
+      "exampleEn": "Sell when the stock's up—quit while you're ahead.",
+      "meaningZh": "情况还不错的时候就适可而止",
+      "usageNote": "常用于劝人别贪心、别把事情做过头，语气偏劝告。",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-hu-nong-wo",
+      "term": "别糊弄我",
+      "pinyin": "bié hǔnong wǒ",
+      "meaningEn": "don't fob me off; don't try to fool me",
+      "register": "spoken",
+      "example": "别糊弄我，这方案你根本没做完。",
+      "exampleEn": "Don't fob me off—you haven't even finished this proposal.",
+      "meaningZh": "别骗我、别敷衍我",
+      "usageNote": "口语，直接且带不满，用在不想被敷衍的时候，熟人之间常见。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:zou-guo-chang",
+    "expr:wo-huo",
+    "expr:ai-yu-mian-zi"
+  ],
+  "mission": {
+    "question": "如果发现房东背着你收了别人定金，你会像我一样忍着不撕破脸，还是像大雨一样当场摊牌？",
+    "questionEn": "If you found out your landlord secretly took someone else's deposit behind your back, would you hold it in like me, or confront them head-on like Dayu?",
+    "mustUse": [
+      "expr:si-po-lian",
+      "expr:jian-hao-jiu-shou"
+    ],
+    "starter": "要是我，我可能先……",
+    "partnerRole": "aqing"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:34:26.723Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9215686274509803,
+    "challengeShare": 0.11328976034858387,
+    "coverageByLevel": {
+      "1": 0.6318082788671024,
+      "2": 0.7538126361655774,
+      "3": 0.8061002178649237,
+      "4": 0.8518518518518519,
+      "5": 0.8954248366013072,
+      "6": 0.9215686274509803,
+      "7": 0.9825708061002179
+    },
+    "aboveLevel": [
+      "竖",
+      "动静",
+      "假装",
+      "蹭",
+      "开口",
+      "老远",
+      "需",
+      "骗人",
+      "叮嘱",
+      "定金",
+      "盯",
+      "瞎",
+      "唉",
+      "搁",
+      "憋",
+      "惯",
+      "要不",
+      "拦",
+      "稀",
+      "温馨",
+      "当面",
+      "门铃",
+      "拎",
+      "眯",
+      "摊"
+    ],
+    "gradedAt": "2026-12-13T01:34:26.731Z"
+  }
+}

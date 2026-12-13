@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-027",
+  "seriesId": "flat-01",
+  "episode": 27,
+  "level": 6,
+  "title": "刘阿姨的六十秒",
+  "teaser": "刘阿姨六十秒语音点名阿晴还提到猫：交五百清洁费，阿豪按人头算——这屋里到底谁说了算？",
+  "teaserEn": "Liu Ayi's 60-second voice message names Aqing and even mentions the cat: pay a 500-yuan cleaning fee, and A' hao counts as a household member. So who actually runs this place?",
+  "previously": "上集小周的猫被张叔当场撞见，刘阿姨发来六十秒语音，点名阿晴，还提到了猫，大家猜她要撵人。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都别刷手机了，最后十秒再听一遍，听完咱再商量。",
+      "en": "Everyone put your phones down. Let's listen to the last ten seconds one more time, then talk.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "语音里说，'此处不便多说，月底前给个答复'……后头那半句，你们自己品吧。",
+      "en": "In the message she says, \"I won't go into details here, but give me an answer by the end of the month\"... the second half, you can figure that out yourselves.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "还品什么呀，人家说得明明白白：猫送走，或者交五百，二选一。",
+      "en": "Figure out what? She made it perfectly clear: rehome the cat, or pay five hundred. Pick one.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "连楼下机动车停哪儿她都要管，这还用听三遍？明摆着找茬！变着法儿撵人！",
+      "en": "She even bosses us around about where to park our car—did we really need three listens? This is clearly nitpicking! She's trying to squeeze us out!",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "哎，没别的意思哈，阿姨可能就是这个时期管得严，我先打个圆场嘛……",
+      "en": "Hey, no offense meant, but maybe she's just strict during this period. Let me smooth things over a little...",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "你光替她补台，自己人都护不住。我就问一句：她怎么知道咱家有猫？",
+      "en": "You keep patching things up for her while you can't even protect your own people. One question: how did she find out about the cat?",
+      "tone": "curious",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "对啊，猫不是上周才穿帮的吗？张叔撞见之后，没往外说呀。",
+      "en": "Right, didn't the cat only get exposed last week? Uncle Zhang saw it but never told anyone.",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:chuan-bang"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……可能是我想多了，但上回收房租，我为了把别的事混过去，随口说了句\"我们这儿没宠物\"。",
+      "en": "Um... maybe I'm overthinking, but last time she collected rent, to slip something else past her, I casually said \"we don't have any pets.\"",
+      "tone": "confiding",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "合着风是你透的？越描越黑！这锅猫背不了，你自己背！",
+      "en": "So YOU'RE the one who leaked it? And the more you explain, the worse it gets! The cat can't take this blame—you take it yourself!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……算了，那五百我赔行吗？",
+      "en": "Or maybe... never mind. How about I cover the five hundred?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "说得轻巧！阿豪白住一年，水电一分没掏，现在让咱们替他背锅？甩锅也得有个限度。",
+      "en": "Easy for you to say! A'hao's lived here free for a year without paying a cent of utilities, and now we take the blame and pay for him? There's a limit to dumping this on us.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuai-guo",
+        "expr:shuo-de-qing-qiao",
+        "expr:bei-guo"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，胳膊拧不过大腿，房子是人家房东的，交五百买个太平，忍到年底就……算了。",
+      "en": "I think the arm just can't twist the thigh—the place belongs to the landlord. Pay five hundred for some peace, hold out till year-end and then... never mind.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ge-bo-ning-bu-guo-da-tui"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "忍？这事儿不能惯着。我明天直接杀到她小区，当面把话掰扯清楚。",
+      "en": "Hold out? You can't let this slide. Tomorrow I'm going straight to her complex and sorting this out face to face.",
+      "tone": "excited",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "哦对了，中介小哥下午又带人来看房了，还顺嘴提了句刘阿姨后面的打算。",
+      "en": "Oh right, the agent showed people around again this afternoon, and he let slip something about Liu Ayi's plans down the road.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我也听见了！房子留着给儿子结婚，年底不排除过户。合着不是冲猫，是给卖房铺路，一步步让咱们知难而退。",
+      "en": "I heard that too! She's keeping the place for her son's wedding and might transfer ownership by year-end. So it was never about the cat—she's paving the way to sell, nudging us out step by step.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:he-zhe"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "所以嘛，五百块只是开头，人家要的是空房子。规划画得再漂亮，也是空中楼阁……没别的意思哈。",
+      "en": "So the five hundred is just the start—what she wants is an empty apartment. However pretty the plan looks, it's a castle in the air... just saying, no offense.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "阿豪倒是发朋友圈了，站在岸上拎着水产品，钓得挺开心，就是半个字没提钱。",
+      "en": "A'hao did post on Moments, though—standing on the riverbank holding his catch, having a great time fishing. Not one word about money.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "问他钱谁出？母鸡啊，他什么时候回过消息！",
+      "en": "Ask HIM who should pay? As if—he has never once replied to a message!",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "那个……我在群里发了条温馨提示，说五百我先交，表个态度嘛。",
+      "en": "Um... I posted a little friendly note in the group saying I'd pay the five hundred first, just to show good faith.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "问都没问就交？人家要不领情呢？钱交了，照样撵你走！",
+      "en": "You paid without even asking us? What if she doesn't appreciate it? Money's gone and you still get shown the door!",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-ling-qing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我就随口一说嘛……",
+      "en": "I was just saying, that's all...",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "等一下！阿豪在群里发语音了：\"钱我来出，但有个条件，要不阿晴搬过来跟我住吧，她那间正好——\"到这儿断了。",
+      "en": "Wait! A'hao just sent a voice message in the group: \"I'll pay, but on one condition—why doesn't Aqing move in with me? Her room is perfect for—\" and it cut off right there.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "正好什么？正好退租给他腾地方？这算盘打得隔壁小区都听见了！",
+      "en": "Perfect for WHAT? Perfect for us moving out and clearing the place for him? You can hear that abacus clicking from the next complex over!",
+      "tone": "annoyed",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "aqing",
+      "text": "……他倒头一回这么主动。你们懂的，我有点乱，先缓缓。",
+      "en": "...It IS the first time he's ever been this proactive. You guys understand—I'm a bit rattled, let me process.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "钱他出，房要空，阿晴还得搬——换你，你接这条件吗？",
+      "en": "He pays, the apartment empties out, and Aqing has to move. If it were you, would you take that deal?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zhao-cha",
+      "term": "找茬",
+      "pinyin": "zhǎo chá",
+      "meaningEn": "to pick a fight; to nitpick deliberately",
+      "register": "spoken",
+      "example": "他今天心情不好，谁汇报工作他都找茬。",
+      "exampleEn": "He's in a bad mood today—he nitpicks no matter who reports to him.",
+      "meaningZh": "故意挑毛病、找麻烦",
+      "usageNote": "Common in everyday complaints; implies the other person is being unreasonable on purpose. Not rude, but pointed.",
+      "level": 5
+    },
+    {
+      "id": "expr:shuai-guo",
+      "term": "甩锅",
+      "pinyin": "shuǎi guō",
+      "meaningEn": "to shift the blame onto someone else",
+      "register": "slang",
+      "example": "项目黄了他第一个甩锅，说需求方没讲清楚。",
+      "exampleEn": "The moment the project flopped, he was the first to shift blame, saying the client hadn't been clear.",
+      "meaningZh": "把自己的责任推给别人",
+      "usageNote": "Very common internet-era slang, casual and slightly mocking. Fine among friends.",
+      "level": 6
+    },
+    {
+      "id": "expr:ge-bo-ning-bu-guo-da-tui",
+      "term": "胳膊拧不过大腿",
+      "pinyin": "gē bo nǐng bú guò dà tuǐ",
+      "meaningEn": "the weak can't beat the strong; you can't win against someone with more power",
+      "register": "spoken",
+      "example": "跟总部叫板没好处，胳膊拧不过大腿，先低头吧。",
+      "exampleEn": "There's no upside to butting heads with headquarters—the arm can't beat the thigh. Just back down for now.",
+      "meaningZh": "弱者斗不过强者，硬拼没有用",
+      "usageNote": "A classic idiom used when advising someone to give up an unequal fight. Tone can be resigned or pragmatic.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-de-qing-qiao",
+      "term": "说得轻巧",
+      "pinyin": "shuō de qīng qiǎo",
+      "meaningEn": "easy for you to say; you talk like it's nothing",
+      "register": "spoken",
+      "example": "让我辞职去环游世界？说得轻巧，房租谁交？",
+      "exampleEn": "Quit my job and travel the world? Easy for you to say—who pays my rent?",
+      "meaningZh": "反驳别人把事情说得太容易",
+      "usageNote": "A direct retort when someone minimizes a problem; slightly confrontational but normal between friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-ling-qing",
+      "term": "不领情",
+      "pinyin": "bù lǐng qíng",
+      "meaningEn": "to not appreciate someone's goodwill or favor",
+      "register": "spoken",
+      "example": "我专门绕路给她带了早饭，她还不领情，嫌太甜。",
+      "exampleEn": "I went out of my way to bring her breakfast, and she didn't even appreciate it—said it was too sweet.",
+      "meaningZh": "不接受、不感激别人的好意",
+      "usageNote": "Neutral; often used when your gesture gets ignored or rejected, expressing mild frustration.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:he-zhe",
+    "expr:chuan-bang",
+    "expr:bei-guo"
+  ],
+  "mission": {
+    "question": "刘阿姨要五百清洁费还要给阿豪算人头，你觉得是该交钱买太平，还是当面把话掰扯清楚？你站哪边？",
+    "questionEn": "Should they pay the 500 and keep the peace, or confront Liu Ayi face to face? Which side are you on?",
+    "mustUse": [
+      "expr:ge-bo-ning-bu-guo-da-tui"
+    ],
+    "starter": "我觉得吧，这钱……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:25:53.900Z",
+  "focus": {
+    "words": [
+      "岸上",
+      "水产品",
+      "空中",
+      "时期",
+      "机动车",
+      "此处",
+      "母鸡"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.936,
+    "challengeShare": 0.108,
+    "coverageByLevel": {
+      "1": 0.558,
+      "2": 0.738,
+      "3": 0.808,
+      "4": 0.856,
+      "5": 0.9,
+      "6": 0.936,
+      "7": 0.974
+    },
+    "aboveLevel": [
+      "白白",
+      "哎",
+      "要不",
+      "限度",
+      "太平",
+      "惯",
+      "小区",
+      "当面",
+      "掰",
+      "扯",
+      "哦",
+      "铺路",
+      "拎",
+      "温馨",
+      "腾",
+      "算盘",
+      "缓缓"
+    ],
+    "gradedAt": "2026-12-13T01:25:53.908Z"
+  }
+}

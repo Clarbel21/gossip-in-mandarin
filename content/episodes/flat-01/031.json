@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 2,
+  "id": "flat-01-031",
+  "seriesId": "flat-01",
+  "episode": 31,
+  "level": 6,
+  "title": "买家的姓",
+  "teaser": "阿豪刚说交了定金，大雨就发现中介说的买家，好像就是阿豪他爸。",
+  "teaserEn": "Right after Ahao says he's paid the deposit, Dayu realizes the mystery buyer the agent mentioned might be Ahao's own dad.",
+  "previously": "上集刘阿姨的六十秒语音点名月底前给答复，阿豪突然主动说钱他出、房要空、阿晴得搬走，大雨怀疑他没安好心。结尾阿豪发消息说定金交了、房本写阿晴的名字，要她周末陪他见爸妈。",
+  "cast": [
+    {
+      "id": "dayu",
+      "name": "大雨",
+      "role": "销售，说话直来直去",
+      "voice": "zh-CN-XiaomoNeural"
+    },
+    {
+      "id": "aqing",
+      "name": "阿晴",
+      "role": "平面设计师",
+      "voice": "zh-CN-XiaohanNeural"
+    },
+    {
+      "id": "xiaozhou",
+      "name": "小周",
+      "role": "刚毕业的程序员",
+      "voice": "zh-CN-YunxiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dayu",
+      "text": "都别睡了！我刚在楼道堵着中介小哥，问他买家是谁，你猜怎么说？五十多岁的叔叔，搞工程的，看了两次房就痛快谈价了。",
+      "en": "Wake up! I just cornered the agent in the hallway and asked who the buyer is. Guess what — a fifty-something uncle in construction, viewed the place twice and got straight to haggling.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "那个……看房的人多了去了吧，别自己对号入座。",
+      "en": "Uh… tons of people come look at places. Don't go matching yourself into the story.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "我跟你说，我一开始就犯嘀咕。搞工程、五十多、这么痛快，这画像也太齐了吧？",
+      "en": "Let me tell you, something bugged me from the start. Construction, fifty-plus, that decisive — the profile checks every box.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "也可能是巧合嘛，就像刘阿姨那个小区，买的人说不定……",
+      "en": "Could be a coincidence though. Like Auntie Liu's complex, the buyer might just…",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "巧合？我把中介昨天的截图发你，日期在阿豪发那条消息之前，摆明了啊！",
+      "en": "A coincidence? Let me send you the agent's screenshot from yesterday — dated before Ahao's message. It's as clear as day!",
+      "tone": "hook",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bai-ming-le"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "这日期……那个，可能是我想多了，算了。",
+      "en": "That date… uh, maybe I'm overthinking it. Never mind.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们俩一大早跟审案子似的……没别的意思哈，我就是出来倒杯水。",
+      "en": "You two sound like you're running an interrogation this early… no offense meant, I'm just here for water.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "倒水？阿晴你自己说说，阿豪打包票说钱他出，你心里舒坦吗？",
+      "en": "Water? Come on, Aqing — Ahao guaranteed he'd pay. Does that actually sit well with you?",
+      "tone": "curious",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "他是关心我嘛，我知道的。就是……唉，说不上来，反正心里不是滋味。",
+      "en": "He cares about me, I know. It's just… ugh, I can't put it into words. Something feels off inside.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "我总觉得这份人情要是领了，以后在他爸妈面前，我得矮一截说话。",
+      "en": "I keep feeling if I accept this favor, from then on I'll be talking half a step down in front of his parents.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "这就对了！摆明了他爸先买房、再卖人情。你耳朵比检测仪器还准，自己都听出来了。",
+      "en": "Exactly! It's obvious his dad buys the place first, then sells the favor. Your ears are sharper than lab equipment — you heard it yourself.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bai-ming-le",
+        "expr:mai-ren-qing"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "他不是那种人啦……我就随口一说哈。",
+      "en": "He's not that kind of person… just saying, casually.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "为你好三个字，里头全是算计。把他家当再生父母供着，人家还觉得理所应当呢。",
+      "en": "Those words 'for your own good' — underneath it all, it's scheming. You worship them like second parents and they'll still take it for granted.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "可话说回来，胳膊拧不过大腿，你现在不问清楚，以后更没底气。",
+      "en": "But look — you can't fight city hall. If you don't ask now, you'll have even less standing later.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ge-bo-ning-bu-guo-da-tui"
+      ]
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "我觉得吧，一码归一码，买房是买房，见家长是见家长，他把两件事捆一起，摆明让你想拒绝都难。",
+      "en": "The way I see it, these are two separate things. Buying a house is one thing, meeting the parents is another. He's bundling them so refusing gets nearly impossible.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "哟，小周你这算盘打得比计算器还利索啊，接着说！",
+      "en": "Whoa, Zhou, your abacus clicks faster than a calculator. Keep going!",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "还有个事……昨晚我喂猫的时候，听见阿豪在楼道打电话，好像提了'咱家小区'……可能是我听错了。",
+      "en": "And one more thing… last night while feeding my cat I heard Ahao on the phone in the hallway — he seemed to say 'our complex.' Maybe I misheard.",
+      "tone": "confiding",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "dayu",
+      "text": "听错了？他老家那片全是平原，搞得就是工程！这还用问？",
+      "en": "Misheard? His hometown is all flat plains — where he does construction! Is there even a question?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "aqing",
+      "text": "你们别拿我当少儿频道的观众糊弄，我心里有数的。",
+      "en": "Don't treat me like a kids' TV audience, I know what's going on.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dayu",
+      "text": "那就在群里@他，把话说开！你不去周末那个饭局？想得美，人家连房本名字都替你想好了。",
+      "en": "Then @ him in the group and lay it out! Not going to that weekend dinner? Dream on — they've even picked the name on the deed for you.",
+      "tone": "hook",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xiang-de-mei"
+      ]
+    },
+    {
+      "speaker": "aqing",
+      "text": "别闹大嘛，闹大了多难看……你们懂的。",
+      "en": "Let's not blow this up, it'd get so ugly… you know how it is.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "要不……她先去见一面，回来咱们看着办？总得有人先探探路吧。",
+      "en": "Maybe… she goes to the dinner first, and we play the rest by ear? Someone has to scout the ground.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-zhe-ban"
+      ]
+    },
+    {
+      "speaker": "dayu",
+      "text": "探路？这是饭局吗？这是套儿！你管这叫哲学，我管这叫被人牵着走。",
+      "en": "Scouting? Is that a dinner or a trap? You call that philosophy, I call it being led by the nose.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "行了行了，先见一面再说，我心里有杆秤。",
+      "en": "Enough, enough — I'll meet them once first. I have my own scale to weigh this on.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dayu",
+      "text": "哎哟你——算了算了，随你……等等，我手机响了。",
+      "en": "Ugh, you— fine, fine, up to you… wait, my phone's going off.",
+      "tone": "deadpan",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "dayu",
+      "text": "中介小哥的语音：'姐，跟你透个底，买家签合同那栏的姓，跟你们家阿豪一个姓。有什么想说的，趁早。'",
+      "en": "A voice message from the agent: 'Sis, let me be straight with you — the surname on the contract matches your Ahao's. If you've got something to say, say it soon.'",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaozhou",
+      "text": "……我就说嘛。",
+      "en": "…I knew it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "aqing",
+      "text": "小声点！楼下张叔耳朵尖得很……还有，群里刘阿姨又发了条六十秒的语音。",
+      "en": "Keep it down! Uncle Zhang downstairs has sharp ears… also, Auntie Liu just sent another sixty-second voice message in the group.",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dayu",
+      "text": "换个说法，要是你是阿晴，这周末的饭局，你去还是不去？群里说开？",
+      "en": "Put it this way — if you were Aqing, that dinner this weekend: go or not? Call it out in the group?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:fan-di-gu",
+      "term": "犯嘀咕",
+      "pinyin": "fàn dígū",
+      "meaningEn": "to have private doubts; to wonder to oneself",
+      "register": "spoken",
+      "example": "他答应得那么痛快，我反倒犯嘀咕了。",
+      "exampleEn": "He agreed so readily that it made me suspicious instead.",
+      "meaningZh": "心里私下疑惑、不安",
+      "usageNote": "Very common in casual speech when you're suspicious but haven't confirmed anything. Neutral tone, not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bai-ming-le",
+      "term": "摆明了",
+      "pinyin": "bǎimíng le",
+      "meaningEn": "it's obvious; clearly on purpose",
+      "register": "spoken",
+      "example": "他加班到十点还发朋友圈，摆明了想让老板看见。",
+      "exampleEn": "He posted on social media while working till ten — clearly hoping the boss would see it.",
+      "meaningZh": "明摆着，显而易见",
+      "usageNote": "Used when the evidence makes something unmistakable. Can sound accusatory, so soften it with friends if needed.",
+      "level": 5
+    },
+    {
+      "id": "expr:da-bao-piao",
+      "term": "打包票",
+      "pinyin": "dǎ bāopiào",
+      "meaningEn": "to guarantee; to promise with full confidence",
+      "register": "spoken",
+      "example": "这种天气出门，谁也不敢打包票不会下雨。",
+      "exampleEn": "In weather like this, no one dares guarantee it won't rain.",
+      "meaningZh": "担保、保证一定没问题",
+      "usageNote": "Strong promise language. Often used in the negative (不敢打包票) to show you can't be sure.",
+      "level": 5
+    },
+    {
+      "id": "expr:xin-li-bu-shi-zi-wei",
+      "term": "心里不是滋味",
+      "pinyin": "xīnli bú shì zīwèi",
+      "meaningEn": "to feel bad / upset inside; a sour feeling",
+      "register": "spoken",
+      "example": "看着同事都升职了，就我没动，心里真不是滋味。",
+      "exampleEn": "Watching all my colleagues get promoted while I stayed put left a sour taste in my mouth.",
+      "meaningZh": "心里难受、别扭",
+      "usageNote": "Describes mild hurt or discomfort, not anger. Very natural for talking about awkward feelings.",
+      "level": 5
+    },
+    {
+      "id": "expr:ge-bo-ning-bu-guo-da-tui",
+      "term": "胳膊拧不过大腿",
+      "pinyin": "gēbo nǐng bú guò dàtuǐ",
+      "meaningEn": "the weak can't beat the strong; you can't fight the power",
+      "register": "spoken",
+      "example": "跟公司 hr 硬吵没用，胳膊拧不过大腿，先收集证据吧。",
+      "exampleEn": "Arguing head-on with HR is useless — you can't beat them at their game. Gather evidence first.",
+      "meaningZh": "弱方斗不过强方，硬拼没用",
+      "usageNote": "Common idiom for advising someone to accept a power imbalance. Pragmatic, not insulting.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yī mǎ guī yī mǎ",
+      "meaningEn": "one thing is one thing; keep separate matters separate",
+      "register": "spoken",
+      "example": "吃饭我请可以，一码归一码，借的钱你得还。",
+      "exampleEn": "I can treat you to dinner, but that's separate — the money you borrowed, you're paying back.",
+      "meaningZh": "两件事分开算，不混为一谈",
+      "usageNote": "Great for drawing a line in a debate. Firm but fair-sounding.",
+      "level": 6
+    },
+    {
+      "id": "expr:xiang-de-mei",
+      "term": "想得美",
+      "pinyin": "xiǎng de měi",
+      "meaningEn": "dream on; you wish",
+      "register": "slang",
+      "example": "你想让我替你值周班？想得美。",
+      "exampleEn": "You want me to cover your shift? Dream on.",
+      "meaningZh": "别做梦了，不可能的事",
+      "usageNote": "Playfully blunt way to shoot down someone's unrealistic plan. Friendly teasing, but can sting.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:mai-ren-qing",
+    "expr:kan-zhe-ban"
+  ],
+  "mission": {
+    "question": "阿豪他爸八成就是买家，你觉得阿晴该直接在群里把话说开，还是先陪他去见家长、稳住再说？换你，这个局你敢不敢去？",
+    "questionEn": "Ahao's dad is almost certainly the buyer. Should Aqing call it out openly in the group chat, or go meet the parents first and play it safe? Would you go to that dinner?",
+    "mustUse": [
+      "expr:ge-bo-ning-bu-guo-da-tui",
+      "expr:yi-ma-gui-yi-ma"
+    ],
+    "starter": "要我说，这事儿一码归一码，可是……",
+    "partnerRole": "dayu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:30:44.845Z",
+  "focus": {
+    "words": [
+      "平原",
+      "少儿",
+      "仪器",
+      "再生",
+      "哲学"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9247706422018349,
+    "challengeShare": 0.1316270566727605,
+    "coverageByLevel": {
+      "1": 0.6110091743119266,
+      "2": 0.7394495412844037,
+      "3": 0.8036697247706422,
+      "4": 0.8587155963302753,
+      "5": 0.8880733944954129,
+      "6": 0.9247706422018349,
+      "7": 0.9724770642201835
+    },
+    "aboveLevel": [
+      "巧合",
+      "小区",
+      "截",
+      "一大早",
+      "审",
+      "唉",
+      "人情",
+      "算计",
+      "供",
+      "捆",
+      "算盘",
+      "利索",
+      "糊",
+      "要不",
+      "一面",
+      "探",
+      "秤",
+      "哎",
+      "栏",
+      "趁早"
+    ],
+    "gradedAt": "2026-12-13T01:30:44.855Z"
+  }
+}
