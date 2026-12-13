@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 2,
+  "id": "office-01-032",
+  "seriesId": "office-01",
+  "episode": 32,
+  "level": 6,
+  "title": "阿杰为啥不走",
+  "teaser": "王总亲自留人，别家offer在手，阿杰却说：我留下是有原因的。",
+  "teaserEn": "The boss personally asked Ajie to stay, and he has another offer on the table — so why is he staying? His answer surprises everyone.",
+  "previously": "泄密账号查到周姐工号，她却说没碰过那台电脑。散会时王总突然把阿杰单独叫住了。",
+  "cast": [
+    {
+      "id": "xiaolin",
+      "name": "小林",
+      "role": "运营专员",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "ajie",
+      "name": "阿杰",
+      "role": "前端程序员",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "zhoujie",
+      "name": "周姐",
+      "role": "资深市场经理，在公司八年",
+      "voice": "zh-CN-XiaoruiNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaolin",
+      "text": "诶诶阿杰，你过来一下，周姐你也站这儿。王总昨天单独留你，到底说了什么？",
+      "en": "Hey hey Ajie, come here — Zhou-jie, you too. The boss kept you behind yesterday. What did he say?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "诶对了，Kevin上午又开会，开口就是“我上次出访的时候”，弄得自己跟首相向国会汇报似的。",
+      "en": "Oh right, Kevin ran another meeting this morning — kept saying 'when I was on my official visit,' like he's a prime minister reporting to Congress.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你中午吃的啥？水产品窗口是不是又排长队？……不是，你听我说完，重点是王总！",
+      "en": "What did you have for lunch? Was the seafood window queueing again? — no wait, let me finish. The point is the boss!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "小朋友，你这一连串的，人家喘口气行不行？别刨根问底，让阿杰自己说。",
+      "en": "Kid, give him room to breathe. Stop interrogating — let Ajie tell it himself.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:pao-gen-wen-di"
+      ]
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "不过话说回来，你们俩传话的速度，真比自然灾害还快，收着点儿。",
+      "en": "Then again, you two spread news faster than a natural disaster. Dial it back a little.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "行吧，反正也瞒不住。王总亲自开口留我，还加了薪——虽然那点钱跟我加的班根本不成正比。",
+      "en": "Fine, no point hiding it. The boss asked me to stay himself, with a raise — though that money's nowhere near worth my overtime.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "ajie",
+      "text": "他还说新业务下个月启动，想让我带队。就这些。",
+      "en": "He also said the new project starts next month and he wants me to lead it. That's all.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "等等，那别家的offer呢？你不是都谈到最后一步了吗？",
+      "en": "Wait — what about the other offer? Weren't you at the final stage with them?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "那边把我放了鸽子，约好的面谈直接取消，一个字都没解释。",
+      "en": "They stood me up. The interview they'd scheduled got cancelled, without a single word of explanation.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "离谱……那你不就全泡汤了？手里的offer一张都没了？",
+      "en": "Insane… so it all fell through? Not a single offer left?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "对，一张牌都不剩。这事儿挺微妙的——前脚谈崩，后脚王总留人。",
+      "en": "Right, not a single card left. Pretty suspicious timing — the deal collapses, and the very next moment the boss asks me to stay.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "听姐一句，这时候跳槽容易栽跟头，留下来稳当。",
+      "en": "Listen to me — switching jobs right now is a good way to stumble. Staying is the safe play.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zai-gen-tou"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "对啊，新业务多难得的机会，你就当是……",
+      "en": "Exactly! A new project like that is a rare chance, just think of it as—",
+      "tone": "excited",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "ajie",
+      "text": "这种话我这几天全当耳边风了，你们换个人劝吧。",
+      "en": "I've been letting that kind of talk go in one ear and out the other for days. Try persuading someone else.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:er-bian-feng"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "嘿，好心劝你还不领情，我真是憋屈死了。",
+      "en": "Hey! I give you sincere advice and you won't have it — I feel so wronged.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:bie-qu",
+        "expr:bu-ling-qing"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "母鸡啊……不是，你到底留不留？快说，我心里跟猫抓似的。",
+      "en": "Dunno, dunno… no wait — are you staying or not? Hurry up and tell me, it's driving me crazy.",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-gen-mao-zhua-shi-de"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "那我就摊牌：我留下。但不是为了那点加薪。",
+      "en": "Then I'll lay my cards on the table: I'm staying. But not for the raise.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:tan-pai"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "跟你们挑明了吧——泄密那台电脑，凌晨有登录记录。这事没查完，我不能走。",
+      "en": "Let me be straight with you — the leaked computer has a login record from the early hours. Until this is sorted, I can't leave.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:tiao-ming"
+      ]
+    },
+    {
+      "speaker": "ajie",
+      "text": "我要是走了，烂摊子全甩给周姐。而且所有证据都指向她，我觉得不对劲。",
+      "en": "If I walk, the whole mess lands on Zhou-jie. And every piece of evidence points at her — something feels off.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "……这事儿没那么简单。",
+      "en": "…This is not that simple.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "ajie",
+      "text": "还有，王总留我的时候一直在套话。我装嘴严，没全说。",
+      "en": "Also, the boss was pumping me for information the whole time he was asking me to stay. I played tight-lipped — didn't tell him everything.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tao-hua",
+        "expr:zui-yan"
+      ]
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "我就说嘛，难怪丽丽什么都不敢讲，那张嘴比教堂还严。",
+      "en": "I knew it — no wonder Lili never says anything. Her lips are sealed tighter than a church.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "ajie",
+      "text": "行，别猜了，我直接给你们看后台记录。",
+      "en": "Enough guessing — let me just show you the backend log.",
+      "tone": "setup",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "ajie",
+      "text": "凌晨那次登录……用的不是Kevin的账号。",
+      "en": "That early-morning login… it wasn't Kevin's account.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "ajie",
+      "text": "是小美的。",
+      "en": "It was Xiao Mei's.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "不会吧？小美？她天天最后一个走，怎么看都不像……",
+      "en": "No way? Xiao Mei? She's always the last to leave — she doesn't seem like the type at all…",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "zhoujie",
+      "text": "我说了吧，这事儿没那么简单。这水，比咱们想的深。",
+      "en": "I told you — this isn't simple. The water runs deeper than we thought.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaolin",
+      "text": "你们说，阿杰现在该把记录捅出去，还是先自己捂着？换你，你敢不敢接着查？",
+      "en": "So what do you think — should Ajie take the log to the boss, or keep it quiet for now? Would you dare keep digging if it were you?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:zai-gen-tou",
+      "term": "栽跟头",
+      "pinyin": "zāi gēntou",
+      "meaningEn": "to take a fall; to suffer a setback",
+      "register": "spoken",
+      "example": "第一次创业别投太多钱，小心栽跟头。",
+      "exampleEn": "Don't put too much money into your first startup — you might take a nasty fall.",
+      "meaningZh": "摔跤；比喻失败或受挫折",
+      "usageNote": "Very common spoken expression for warning someone a plan might backfire; neutral in tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:er-bian-feng",
+      "term": "耳边风",
+      "pinyin": "ěrbiānfēng",
+      "meaningEn": "words that go in one ear and out the other",
+      "register": "spoken",
+      "example": "医生让他少熬夜，他全当耳边风。",
+      "exampleEn": "The doctor told him to stop staying up late, but it all went in one ear and out the other.",
+      "meaningZh": "听过就忘、不当回事的话",
+      "usageNote": "Usually used as 当耳边风 or 当作耳边风, often complaining that advice was ignored.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-qu",
+      "term": "憋屈",
+      "pinyin": "biēqu",
+      "meaningEn": "to feel wronged and unable to vent; frustrated",
+      "register": "spoken",
+      "example": "方案明明是我写的，功劳却算别人的，太憋屈了。",
+      "exampleEn": "I wrote the whole proposal, but the credit went to someone else — so frustrating.",
+      "meaningZh": "心里委屈、有气说不出",
+      "usageNote": "Very colloquial; describes feeling suppressed or treated unfairly with no outlet. Mild, everyday word.",
+      "level": 6
+    },
+    {
+      "id": "expr:tan-pai",
+      "term": "摊牌",
+      "pinyin": "tānpái",
+      "meaningEn": "to lay one's cards on the table; to reveal one's true position",
+      "register": "spoken",
+      "example": "谈判拖了三个月，今天他们终于摊牌了。",
+      "exampleEn": "After three months of stalling, they finally laid their cards on the table today.",
+      "meaningZh": "把底细和真实想法公开说出来",
+      "usageNote": "From card games; used when someone finally states their real intentions. Neutral, slightly dramatic.",
+      "level": 6
+    },
+    {
+      "id": "expr:tiao-ming",
+      "term": "挑明",
+      "pinyin": "tiǎomíng",
+      "meaningEn": "to make things explicit; to put something previously unsaid into words",
+      "register": "spoken",
+      "example": "既然大家都有意见，不如挑明了说。",
+      "exampleEn": "Since everyone has objections, we might as well put everything out in the open.",
+      "meaningZh": "把原本没说破的事直说清楚",
+      "usageNote": "Used when someone stops hinting and says a sensitive thing openly; a bit more confrontational than 摊牌.",
+      "level": 6
+    },
+    {
+      "id": "expr:pao-gen-wen-di",
+      "term": "刨根问底",
+      "pinyin": "páo gēn wèn dǐ",
+      "meaningEn": "to dig to the root of something; to interrogate relentlessly",
+      "register": "spoken",
+      "example": "他一回家他妈就刨根问底，连他朋友工资多少都要问。",
+      "exampleEn": "The moment he gets home, his mom interrogates him down to what his friends earn.",
+      "meaningZh": "追问事情的底细，一问到底",
+      "usageNote": "Often used to tell someone (half-jokingly) to stop asking so many questions. Not rude, but can sound impatient.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-ling-qing",
+      "term": "不领情",
+      "pinyin": "bù lǐngqíng",
+      "meaningEn": "to not appreciate someone's goodwill; to reject kindness",
+      "register": "spoken",
+      "example": "我特意绕路送她回家，她还不领情。",
+      "exampleEn": "I went out of my way to walk her home, and she wouldn't even appreciate it.",
+      "meaningZh": "不接受别人的好意",
+      "usageNote": "Common complaint when your help or advice gets rejected; slightly hurt tone.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:tao-hua",
+    "expr:zui-yan",
+    "expr:xin-li-gen-mao-zhua-shi-de"
+  ],
+  "mission": {
+    "question": "阿杰手里攥着offer又没走成，还被留下来背锅查泄密，你觉得他是该留下把事情查清楚，还是赶紧跑路别惹麻烦？你站哪边？",
+    "questionEn": "Ajie stayed to dig into the leak even though his other offer fell through. Team 'stay and dig' or team 'run, don't get dragged in'?",
+    "mustUse": [
+      "expr:tan-pai",
+      "expr:pao-gen-wen-di"
+    ],
+    "starter": "要我说，阿杰还是应该……",
+    "partnerRole": "zhoujie"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:56:54.619Z",
+  "focus": {
+    "words": [
+      "水产品",
+      "灾害",
+      "出访",
+      "国会",
+      "母鸡",
+      "首相",
+      "教堂"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9149425287356322,
+    "challengeShare": 0.11899313501144165,
+    "coverageByLevel": {
+      "1": 0.5977011494252874,
+      "2": 0.7540229885057471,
+      "3": 0.8390804597701149,
+      "4": 0.8689655172413793,
+      "5": 0.8942528735632184,
+      "6": 0.9149425287356322,
+      "7": 0.9724137931034482
+    },
+    "aboveLevel": [
+      "开口",
+      "一连串",
+      "喘",
+      "口气",
+      "瞒",
+      "带队",
+      "谈到",
+      "鸽子",
+      "谱",
+      "微妙",
+      "跳槽",
+      "嘿",
+      "好心",
+      "泄密",
+      "凌晨",
+      "摊",
+      "甩",
+      "指向",
+      "难怪",
+      "后台",
+      "账号",
+      "捅",
+      "捂"
+    ],
+    "gradedAt": "2026-12-13T02:56:54.629Z"
+  }
+}
