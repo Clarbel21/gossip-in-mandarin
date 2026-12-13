@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-029",
+  "seriesId": "uni-01",
+  "episode": 29,
+  "level": 6,
+  "title": "队友到底查什么",
+  "teaser": "阿凯替队友说话，婷婷火大，老王两头劝，结果一条旧消息让阿凯当场沉默了。",
+  "teaserEn": "Akai defends his teammate, Tingting gets furious, Laowang plays peacemaker — until one old message leaves Akai speechless.",
+  "previously": "上集主席告诉老王，有人举报大刘家里根本不困难，材料还是从院办流出来的。三人正纠结要不要问大刘，大刘却提前回来了，旁边还跟着从不说话的小孙。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "akai",
+      "text": "刚跟队友吃了顿饭，他一直打听大刘的助学金情况，问我大刘平时是不是真困难。",
+      "en": "Just had dinner with my teammate — he kept asking about Dalui's financial aid, whether Dalui's actually struggling.",
+      "tone": "setup",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:da-ting"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "等等，这专门找你一个人问，是几个意思？",
+      "en": "Wait — why is he asking specifically you, of all people?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "就是饭桌上闲聊呗，我顺嘴应付过去了。",
+      "en": "Just casual dinner talk. I brushed it off without thinking.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "家人们，这不会是有人透风了吧？",
+      "en": "Guys… don't tell me somebody already leaked this?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tou-feng"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。讲道理啊，他十有八九就是举报的那个人。",
+      "en": "Hold on. Honestly, he's most likely the one who reported it.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shi-you-ba-jiu"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "一，他上次在院办见过大刘的材料；二，他跟主席描述的对得上；三，",
+      "en": "One: he saw Dalui's paperwork at the college office. Two: his story matches the chairman's. Three—",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "得得得，你当这是法庭辩论呢，证据一条条列？",
+      "en": "Okay okay, what is this, a courtroom debate? Listing evidence one by one?",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "我这叫讲逻辑。他又不是侦探，问大刘的隐私干嘛？",
+      "en": "I call it logic. He's not some detective — why dig into Dalui's private life?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "哎哎，你们别这么说他，他真不是那种人。不就是问两句嘛，笑死。",
+      "en": "Hey, don't talk about him like that. He's really not that kind of guy. It's just two questions, hilarious.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，你就是在护短。",
+      "en": "Akai, you're just defending him blindly.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:hu-duan"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我护短？我这叫讲义气！他又没明说什么。",
+      "en": "Blind defending? I call it loyalty! He never actually said anything.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:hu-duan"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "跟我抬杠有什么用？线索都摆在眼前了。",
+      "en": "What's the point of arguing with me just to argue? The clues are right there.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:tai-gang"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "你是明知有问题还装看不见。跟我较劲没用，你得跟事实较劲。",
+      "en": "You know something's wrong but you pretend not to see it. Fighting me is pointless — fight the facts.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:jiao-jin"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "说得轻巧。他天天帮我占座、给我带水，你让我转头就把他举报了？",
+      "en": "Easy for you to say. He saves me seats and brings me water every day — you want me to turn around and report him?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-de-qing-qiao"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "那岂止是不领情，我是不能让兄弟寒心。",
+      "en": "It's not even about being ungrateful — I just can't let my brother down like that.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-ling-qing"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "那事实呢？你的兄弟账本上，事实就不记一笔？",
+      "en": "And the facts? They don't even get an entry in your brotherhood ledger?",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "行了行了，你们俩一人少说两句，我来两头劝。",
+      "en": "Okay okay, both of you ease up — let me play peacemaker.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-tou-quan"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "阿凯，这话你可别当耳边风：你现在是传话筒，懂吧？",
+      "en": "Akai, don't let this go in one ear and out the other: right now you're the messenger, got it?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:er-bian-feng"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "这事万一传出去，头一个被怀疑的就是你。以后你想证明自己都难。",
+      "en": "If this gets out, you're the first suspect. After that, clearing your name won't be easy.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "行行行……我翻翻跟他的聊天记录，找个证据证明他清白，再截个图发你们。",
+      "en": "Fine, fine… let me scroll through our chat history, find proof he's innocent and screenshot it for you.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "akai",
+      "text": "等会儿……上个月，晚上十一点多，他问我……\"大刘每天几点出门？\"",
+      "en": "Wait… last month, around 11 p.m., he asked me… \"What time does Dalui leave every day?\"",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "laowang",
+      "text": "我去。",
+      "en": "Whoa.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "……他当时说，是帮大刘占座。对，占座。",
+      "en": "…He said it was to save a seat for Dalui. Yeah. Save a seat.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理，几点出门跟占座有什么关系？你这借口根本站不住脚，旧的圆不上了又编一个新的。",
+      "en": "Honestly, what does his leaving time have to do with saving seats? Your excuse doesn't hold up — the old one fell apart so now he's inventing a new one.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "现在表白墙都快成八卦阵地了，这事再捂下去，捂不住的。",
+      "en": "The confession wall is basically a gossip hub now — this can't stay buried much longer.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "我只想问一句：换你收到那条消息，你会当场问他吗？还是先装傻，跟老王他们商量好再动？",
+      "en": "One question for you: if you'd gotten that message, would you confront him on the spot, or play dumb and plan it out with Laowang first?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:hu-duan",
+      "term": "护短",
+      "pinyin": "hù duǎn",
+      "meaningEn": "to defend someone's faults blindly because you're close to them",
+      "register": "spoken",
+      "example": "妈妈总护短，弟弟错了她也不批评。",
+      "exampleEn": "Mom always defends my little brother blindly — he's wrong and she still won't criticize him.",
+      "meaningZh": "因为关系近，明知对方有错也替他辩护",
+      "usageNote": "常用来说'你就是在护短'，带一点批评但不重，朋友之间经常用。",
+      "level": 6
+    },
+    {
+      "id": "expr:tai-gang",
+      "term": "抬杠",
+      "pinyin": "tái gàng",
+      "meaningEn": "to argue for the sake of arguing; to bicker pointlessly",
+      "register": "spoken",
+      "example": "我说明天降温，他非要抬杠说会升温。",
+      "exampleEn": "I said it'll cool down tomorrow; he argued just to argue that it'll warm up.",
+      "meaningZh": "故意对着干、为反驳而反驳",
+      "usageNote": "说别人抬杠是不耐烦的语气，但不算骂人，朋友间很常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:jiao-jin",
+      "term": "较劲",
+      "pinyin": "jiào jìn",
+      "meaningEn": "to keep competing or fighting over something; refuse to let it go",
+      "register": "spoken",
+      "example": "就一个游戏排名，你至于跟他较劲吗？",
+      "exampleEn": "It's just a game ranking — do you really need to keep fighting him over it?",
+      "meaningZh": "不服气，一直跟某人或某事死磕",
+      "usageNote": "中性偏口语，'别跟他较劲'是劝人别纠缠的常见说法。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-de-qing-qiao",
+      "term": "说得轻巧",
+      "pinyin": "shuō de qīngqiǎo",
+      "meaningEn": "easy for you to say",
+      "register": "spoken",
+      "example": "让我戒奶茶？说得轻巧，我一天不喝就头疼。",
+      "exampleEn": "Quit bubble tea? Easy for you to say — I get headaches if I skip a day.",
+      "meaningZh": "反对对方的建议，因为事情没那么容易",
+      "usageNote": "回嘴时用，表示'你不懂我的难处'，语气有点不服气但不粗鲁。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-ling-qing",
+      "term": "不领情",
+      "pinyin": "bù lǐng qíng",
+      "meaningEn": "to not appreciate someone's good intentions",
+      "register": "spoken",
+      "example": "我特意给她带了伞，她还不领情，嫌我绕路。",
+      "exampleEn": "I brought her an umbrella on purpose, and she didn't even appreciate it — complained I took a detour.",
+      "meaningZh": "别人为你好或帮了你，你却不接受、不感激",
+      "usageNote": "常用于抱怨别人好心没好报，'好心当成驴肝肺'是类似的强烈版。",
+      "level": 6
+    },
+    {
+      "id": "expr:liang-tou-quan",
+      "term": "两头劝",
+      "pinyin": "liǎng tóu quàn",
+      "meaningEn": "to play peacemaker between two arguing people",
+      "register": "spoken",
+      "example": "爸妈吵架，我只能两头劝，谁也不敢帮。",
+      "exampleEn": "When my parents fight, I can only play peacemaker — I dare not take sides.",
+      "meaningZh": "在吵架的两个人中间，两边都劝",
+      "usageNote": "描述调解者的角色，自嘲或描述时都用，语气轻松。",
+      "level": 6
+    },
+    {
+      "id": "expr:er-bian-feng",
+      "term": "耳边风",
+      "pinyin": "ěrbiān fēng",
+      "meaningEn": "words that go in one ear and out the other",
+      "register": "spoken",
+      "example": "我提醒他带伞，他当耳边风，结果淋成落汤鸡。",
+      "exampleEn": "I reminded him to take an umbrella; he ignored me and got soaked.",
+      "meaningZh": "把别人的话当没听见，不放在心上",
+      "usageNote": "常搭配'当……耳边风'或'左耳进右耳出'，带点责备。",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:da-ting",
+    "expr:tou-feng",
+    "expr:shi-you-ba-jiu"
+  ],
+  "mission": {
+    "question": "阿凯该不该当场问队友\"你问大刘几点出门干嘛\"？还是先装傻，跟老王他们商量好再行动？",
+    "questionEn": "Should Akai confront his teammate about the 'what time does Dalui leave' message, or play dumb and plan with the others first?",
+    "mustUse": [
+      "expr:liang-tou-quan",
+      "expr:er-bian-feng"
+    ],
+    "starter": "我觉得吧，阿凯最好……",
+    "partnerRole": "laowang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:56:58.594Z",
+  "focus": {
+    "words": [],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9388753056234719,
+    "challengeShare": 0.09046454767726161,
+    "coverageByLevel": {
+      "1": 0.5990220048899756,
+      "2": 0.7677261613691931,
+      "3": 0.8557457212713936,
+      "4": 0.8948655256723717,
+      "5": 0.9095354523227384,
+      "6": 0.9388753056234719,
+      "7": 0.9731051344743277
+    },
+    "aboveLevel": [
+      "应付",
+      "举报",
+      "侦探",
+      "哎",
+      "话筒",
+      "截",
+      "借口",
+      "表白",
+      "八卦",
+      "阵地",
+      "捂"
+    ],
+    "gradedAt": "2026-12-13T01:56:58.601Z"
+  }
+}

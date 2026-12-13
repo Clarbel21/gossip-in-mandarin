@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-031",
+  "seriesId": "uni-01",
+  "episode": 31,
+  "level": 6,
+  "title": "队友承认了，还有下文",
+  "teaser": "阿凯球场对质回来了，队友认了，可举报信背后还有别人。",
+  "teaserEn": "Akai comes back from the confrontation — his teammate admits it, but someone else is behind the report.",
+  "previously": "上集阿凯因为把大刘的行踪说漏了嘴而内疚，三人纠结要不要当面问大刘；大刘却提前回来，还带着从不说话的小孙。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "我去，阿凯你可算回来了，对质得怎么样？大刘认没认？",
+      "en": "Whoa, Akai, you're finally back. How did the confrontation go? Did Daliu admit it?",
+      "tone": "hook",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:dui-zhi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "认了认了，先让我把球衣放下，我一路坐公交回来，脑子还是懵的。",
+      "en": "He did, he did. Let me put my jersey down first — I took the bus back and my head's still spinning.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，坐下慢慢说，从头讲。",
+      "en": "Take your time, sit down and tell us from the beginning.",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "我本来试图绕着圈子问，先聊训练，再聊比赛，结果话没说完他自己先开口了。",
+      "en": "I was trying to circle around it — chat about training first, then the games — but before I even finished, he brought it up himself.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "真的假的？他自己先承认的？",
+      "en": "Seriously? He admitted it himself first?",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "他说申请材料确实是假的，家里最近困难，那笔奖学金对他不是小事。",
+      "en": "He said the application materials were fake, his family's tight on money lately, and that scholarship isn't small money for him.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "所以他是有苦衷的。",
+      "en": "So he had his reasons.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:you-ku-zhong"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "我本来一肚子火，看他低着头认错，我那火愣是发不出来，心里不是滋味。",
+      "en": "I was full of anger at first, but seeing him hang his head and own up, I just couldn't let it out — it felt awful inside.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xin-li-bu-shi-zi-wei"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，他家里困难是一回事，一时糊涂造假材料是另一回事，两件事得分开看。",
+      "en": "Honestly, his family being broke is one thing, faking the materials in a moment of foolishness is another — you have to look at them separately.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:yi-shi-hu-tu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "对，一码归一码，困难不能当借口。",
+      "en": "Right, one thing is one thing — hardship can't be an excuse.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "那队友知道举报信是谁写的吗？你们俩关系会不会伤和气啊？",
+      "en": "Does your teammate know who wrote the report? Won't this hurt your friendship?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "他一开始支支吾吾，说什么他自己心里有数就行，问急了才说实话。",
+      "en": "At first he was hemming and hawing, saying he knew what was what — only when I pressed did he tell the truth.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "laowang",
+      "text": "然后呢然后呢？",
+      "en": "And then? And then?",
+      "tone": "excited",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "akai",
+      "text": "他说举报信是学生会的人教他写的，手把手教他怎么措辞。",
+      "en": "He said someone from the student union taught him to write the report — coached him word by word on how to phrase it.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "不会吧？学生会？这话你能买账？反正我是不敢往群里发。",
+      "en": "No way? The student union? You actually buy that? I sure don't dare post this to the group chat.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，这话谁都不能再往外说，万一真跟主席有关系，咱们仨就是第一个被找的。",
+      "en": "Hold on — nobody repeats this. If it really involves the president, we three are the first ones they'll come after.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "他估计也是被拉去做人情的，学生会有钱有资源，谁能拒绝啊。",
+      "en": "He was probably roped into doing someone a favor — the student union has money and connections, who could turn that down?",
+      "tone": "confiding",
+      "pauseAfterMs": 200,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "说穿了，他可能就是个工具人，真正想动大刘名额的另有其人。",
+      "en": "Put bluntly, he might just be a pawn — the one who actually wanted Daliu's spot is someone else.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-chuan-le"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我就说嘛，哪有组员突然回宿舍还带个小孙的，这事没那么简单。",
+      "en": "I knew it — a groupmate doesn't suddenly come back with Xiaosun in tow. This isn't that simple.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "说起来我还替他难受，替队友难受，但让大刘白白丢名额，我心里也过意不去。",
+      "en": "Honestly I feel for my teammate, but letting Daliu lose his spot for nothing — I feel bad about that too.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:guo-yi-bu-qu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "那现在到底怎么办啊，总不能就这么算了吧？",
+      "en": "So what do we do now? We can't just let it go, right?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "走一步看一步，第一步，先把学生会那个教他写信的人查清楚，别打草惊蛇。",
+      "en": "Take it one step at a time. Step one: find out who from the student union coached him — don't tip them off.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zou-yi-bu-kan-yi-bu"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "诶你们问我啥来着？无所谓啦，反正我现在饿得能吃下一头牛。",
+      "en": "Wait, what were you asking me? Whatever — I'm so hungry I could eat a whole cow right now.",
+      "tone": "teasing",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "阿凯，我在问你感受，你能不能正经十秒钟。",
+      "en": "Akai, I'm asking how you feel. Can you be serious for ten seconds?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "行行行，感受就是：又气又心疼，跟食堂的混合双拼饭似的，味道全搅一起了。",
+      "en": "Fine, fine. How I feel? Angry and sad at the same time — like the cafeteria's combo meal, everything mixed together.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "总之这事没完。要是你朋友被人拉着做人情、坑了你一把，你原谅还是查到底？",
+      "en": "Anyway, this isn't over. If your friend got roped into doing someone a favor and burned you, would you forgive or keep digging?",
+      "tone": "invite",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:dui-zhi",
+      "term": "对质",
+      "pinyin": "duìzhì",
+      "meaningEn": "to confront someone face to face to verify facts",
+      "register": "neutral",
+      "example": "房东不承认收到押金，我明天约他当面对质。",
+      "exampleEn": "The landlord denies receiving the deposit, so I'm meeting him face to face tomorrow to sort it out.",
+      "meaningZh": "当面质问、核对事实",
+      "usageNote": "Used when you face someone to hash out a dispute. Neutral, slightly formal but common in daily talk about conflicts.",
+      "level": 6
+    },
+    {
+      "id": "expr:you-ku-zhong",
+      "term": "有苦衷",
+      "pinyin": "yǒu kǔzhōng",
+      "meaningEn": "to have difficulties or reasons one can't easily say",
+      "register": "spoken",
+      "example": "他搬走也不跟朋友打招呼，后来才知道他是有苦衷的。",
+      "exampleEn": "He moved away without even telling his friends — later we learned he had reasons he couldn't share.",
+      "meaningZh": "有难以说出口的难处",
+      "usageNote": "Sympathetic tone; suggests someone's behavior has hidden reasons, not malice. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-shi-hu-tu",
+      "term": "一时糊涂",
+      "pinyin": "yīshí hútú",
+      "meaningEn": "a momentary lapse of judgment; a temporary mistake",
+      "register": "spoken",
+      "example": "她一时糊涂把论文抄了一段，后悔了好久。",
+      "exampleEn": "She plagiarized a paragraph in a moment of foolishness and regretted it for ages.",
+      "meaningZh": "一时犯傻、做了错事",
+      "usageNote": "Often used to excuse or describe a one-off mistake. Mildly forgiving tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:mai-zhang",
+      "term": "买账",
+      "pinyin": "mǎi zhàng",
+      "meaningEn": "to accept or believe someone's explanation",
+      "register": "spoken",
+      "example": "客服说了半天道歉的话，用户根本不买账。",
+      "exampleEn": "The customer service rep apologized forever, but users just didn't buy it.",
+      "meaningZh": "接受、认可对方的说法或做法",
+      "usageNote": "Usually negative: 我们不买账 = we don't buy it. Casual, common in arguments.",
+      "level": 6
+    },
+    {
+      "id": "expr:xin-li-bu-shi-zi-wei",
+      "term": "心里不是滋味",
+      "pinyin": "xīnlǐ bú shì zīwèi",
+      "meaningEn": "to feel bad or uneasy inside",
+      "register": "spoken",
+      "example": "看到老同学混得比我好，我心里有点不是滋味。",
+      "exampleEn": "Seeing my old classmate doing better than me left a sour feeling inside.",
+      "meaningZh": "心里难受、不好受",
+      "usageNote": "Describes mixed, uncomfortable feelings — often when you can't be simply angry or simply sad. Very common.",
+      "level": 5
+    },
+    {
+      "id": "expr:zuo-ren-qing",
+      "term": "做人情",
+      "pinyin": "zuò rénqíng",
+      "meaningEn": "to do something as a favor to someone, to curry favor",
+      "register": "spoken",
+      "example": "东西反正用不上，送人顺便做了个人情。",
+      "exampleEn": "I didn't need the stuff anyway, so I gave it away and did someone a favor in the process.",
+      "meaningZh": "顺势给别人卖好、送人情",
+      "usageNote": "Neutral to slightly cynical: doing something cheap for you to win favor. Common in talk about favors and connections.",
+      "level": 6
+    },
+    {
+      "id": "expr:yi-ma-gui-yi-ma",
+      "term": "一码归一码",
+      "pinyin": "yī mǎ guī yī mǎ",
+      "meaningEn": "one thing is one thing; separate matters shouldn't be mixed",
+      "register": "spoken",
+      "example": "我可以请你吃饭，但一码归一码，你借我的两百块得还。",
+      "exampleEn": "I can treat you to dinner, but one thing is one thing — the 200 yuan you borrowed, you're paying back.",
+      "meaningZh": "两件不同的事要分开算，不能混在一起",
+      "usageNote": "Very colloquial; used to separate facts or settle debts clearly. Not rude, just firm.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:guo-yi-bu-qu",
+    "expr:zou-yi-bu-kan-yi-bu",
+    "expr:shuo-chuan-le"
+  ],
+  "mission": {
+    "question": "队友说是被学生会的人教唆才写的举报信，你觉得他是被人做了人情、一时糊涂，还是本来就想抢名额？如果是你，你会选择原谅还是继续查到底？",
+    "questionEn": "The teammate says someone from the student union coached him to write the report. Do you think he was used, or he wanted the spot all along? Would you forgive him or keep digging?",
+    "mustUse": [
+      "expr:you-ku-zhong",
+      "expr:yi-ma-gui-yi-ma"
+    ],
+    "starter": "我觉得他……",
+    "partnerRole": "akai"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:58:37.410Z",
+  "focus": {
+    "words": [
+      "试图",
+      "混合"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9279069767441861,
+    "challengeShare": 0.11574074074074074,
+    "coverageByLevel": {
+      "1": 0.5465116279069767,
+      "2": 0.713953488372093,
+      "3": 0.8186046511627907,
+      "4": 0.8558139534883721,
+      "5": 0.8976744186046511,
+      "6": 0.9279069767441861,
+      "7": 0.9767441860465116
+    },
+    "aboveLevel": [
+      "从头",
+      "圈子",
+      "开口",
+      "认错",
+      "愣",
+      "一回事",
+      "造假",
+      "借口",
+      "举报",
+      "和气",
+      "把手",
+      "辞",
+      "说起来",
+      "白白",
+      "惊",
+      "一头",
+      "正经",
+      "搅",
+      "坑"
+    ],
+    "gradedAt": "2026-12-13T01:58:37.421Z"
+  }
+}

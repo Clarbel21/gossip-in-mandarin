@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-034",
+  "seriesId": "uni-01",
+  "episode": 34,
+  "level": 6,
+  "title": "大刘的家底儿",
+  "teaser": "三人堵到大刘，他说出不敢开口的家里事，婷婷想出两全的办法——结果陈老师推门进来了。",
+  "teaserEn": "The trio corners Dalu, who finally opens up about his family. Tingting finds a win-win plan — then the counselor walks in.",
+  "previously": "上集阿凯说漏了大刘的行踪，大刘认了是替人做人情，还带回从不说话的小孙，奖学金的疑云越来越浓。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，中午食堂见，我打听到大刘十二点一个人去二楼，这次必须把话说清楚。",
+      "en": "Guys, meet me at the cafeteria at noon. I found out Dalu's going to the second floor alone at twelve — this time we HAVE to talk things through.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急，去之前我给你们打个预防针：他自尊心强，别一坐下就问东问西。",
+      "en": "Hold on. Before we go, let me warn you: he's got a lot of pride, so don't start grilling him the second we sit down.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "akai",
+      "text": "放心，我就负责坐在旁边吃我的，反正我战斗力都在饭量上。",
+      "en": "Relax, I'll just sit there eating. All my firepower is in my appetite anyway.",
+      "tone": "teasing",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "laowang",
+      "text": "到了之后我就开门见山，直接问奖学金和小孙那事儿，绕弯子多累。",
+      "en": "When we get there I'll get straight to the point and ask about the scholarship and Xiao Sun. Beating around the bush is exhausting.",
+      "tone": "setup",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，那不叫开门见山，那叫上门挑刺，他肯定翻脸。",
+      "en": "Honestly, that's not getting to the point, that's walking in picking faults. He'll definitely blow up.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-lian"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，结果你还真问了？他当场一句'用不着你们多管闲事'就要走，脸黑得跟锅底似的。",
+      "en": "LOL, and you actually went ahead and asked? He shot back 'none of your business' and got up to leave, face darker than a pot bottom.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:duo-guan-xian-shi"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我这不是着急嘛！还好阿凯拉了他一把，说兄弟不是来挑刺的，是担心你。",
+      "en": "I was just anxious! Luckily Akai grabbed him and said we're not here to pick faults, we're worried about you.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "后来是我慢慢问出来的。搞了半天，他不是划水，是在替小孙顶事儿，人根本没时间写作业。",
+      "en": "It was me who got it out of him slowly. Turns out he wasn't slacking — he was covering for Xiao Sun. The guy simply has no time for homework.",
+      "tone": "twist",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:gao-le-ban-tian"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "然后呢？他家里到底啥情况？我看他眼圈都红了。",
+      "en": "And then? What's actually going on at home? His eyes were red, I swear.",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "他老家在平原农村，他爸在工地上干活，一年到头帮人家盖房子，他妈身体还不好。",
+      "en": "His family's in a farming village on the plains. His dad works on a construction site, building houses for other people year-round, and his mom's health is poor.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "我去，所以他在校外打工，暑假还去码头当船员？怪不得群里消息从来不回。",
+      "en": "Whoa, so he works off-campus, AND he's a crew member at the docks over summer? No wonder he never replies in the group chat.",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "他本来想当飞行员的，体检差一点没过；他哥在军队，回不来，家里全靠他。",
+      "en": "He originally wanted to be a pilot but just missed the physical. His older brother's in the army and can't come home — everything rests on him.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tingting",
+      "text": "他说得最狠的一句是：他不怕穷，就怕别人可怜他，'你们越帮，我越窝火'。",
+      "en": "His harshest line was: he's not afraid of being poor, he's afraid of people pitying him. 'The more you help, the more it burns me up.'",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:wo-huo"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我当时拍胸脯说我给你打包票绝不外传，结果他更翻脸了，说最烦人打包票。",
+      "en": "I swore up and down I'd guarantee not to tell a soul — and that made him even angrier. He said he hates people making guarantees.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-lian",
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "你那不叫打包票，那叫往枪口上撞。人家就差没跟你翻脸走人了。",
+      "en": "That wasn't a guarantee, that was walking into gunfire. He was one step from flipping out and leaving.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fan-lian",
+        "expr:da-bao-piao"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "冷眼看他俩表演完，我才提了个两全的办法：大刘搭作业的骨架，细节让小孙补。",
+      "en": "After watching you two perform, I proposed a win-win: Dalu builds the skeleton of the assignment, Xiao Sun fills in the details.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "这样既不算糊弄事儿，也不伤和气，我听完都想给婷婷鼓掌，反正比憋着强。",
+      "en": "That way it's neither a cop-out nor does it hurt anyone's feelings. Honestly I wanted to applaud — better than bottling it up.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shang-he-qi"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "奖学金那边我们让他自己看着办，要不要作证他自己定。话说回来，你还憋屈不？",
+      "en": "On the scholarship, we let him handle it as he sees fit — whether to testify is his call. So, by the way, you still feeling bottled up?",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:kan-zhe-ban",
+        "expr:bie-qu",
+        "expr:hua-shuo-hui-lai"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "他第一次松口了，说每天睡不到五个小时，不是不想说，是不知道怎么说。",
+      "en": "He finally softened — said he sleeps less than five hours a night; it's not that he didn't want to talk, he just didn't know how.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "下午我俩在操场陪他跑了五圈，啥也没问，他就笑了，说下回作业他自己上。",
+      "en": "This afternoon the two of us ran five laps with him on the track, asked nothing — and he actually smiled, said he'd show up for the assignment himself next time.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "别美了。晚上回302正要细聊那举报材料，门'砰'一声开了。",
+      "en": "Quit basking. That evening, back in 302, just as we got into the report materials, the door banged open.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laowang",
+      "text": "陈老师突击查宿舍！一眼扫到桌上摊开的材料，脸一变，问我们那是什么东西。",
+      "en": "Teacher Chen on a surprise dorm inspection! One glance at the papers spread on the desk, her face changed, and she asked what that stuff was.",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。阿凯张嘴就说'我们在办学'，我差点当场气笑，这借口亏你想得出来。",
+      "en": "Stay calm. Akai blurted out 'we're running a school' — I nearly died. Where do you get these excuses?",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "小事儿，我一片好心圆场，你们倒好，现在材料还扣在她手里呢！",
+      "en": "No big deal, I was doing you a favor covering — and now the materials are in HER hands, great job, guys!",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "总之明早她办公室见，你们说，这回咱是真凉了还是因祸得福？",
+      "en": "Anyway, we're summoned to her office tomorrow morning. So — are we doomed, or did luck just turn our way?",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "你觉得大刘这种宁愿自己扛也不领情的人，咱伸手帮，到底算多管闲事还是雪中送炭？来聊聊。",
+      "en": "Someone like Dalu who'd rather carry it all alone than accept help — is stepping in meddling, or throwing him a rope in the snow? Let's hear you.",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:ling-qing",
+        "expr:duo-guan-xian-shi"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ling-qing",
+      "term": "领情",
+      "pinyin": "lǐng qíng",
+      "meaningEn": "to accept someone's goodwill; to appreciate a favor",
+      "register": "spoken",
+      "example": "我好心帮她占座，她还不领情，说喜欢坐后排。",
+      "exampleEn": "I kindly saved her a seat, but she wouldn't have it — said she prefers the back row.",
+      "meaningZh": "接受别人的好意",
+      "usageNote": "Common in the negative '不领情', when your kindness is rejected or unappreciated. Neutral tone, no rudeness.",
+      "level": 6
+    },
+    {
+      "id": "expr:shang-he-qi",
+      "term": "伤和气",
+      "pinyin": "shāng hé qi",
+      "meaningEn": "to hurt the friendly relationship between people",
+      "register": "spoken",
+      "example": "合伙做生意，账一定要算清楚，不然容易伤和气。",
+      "exampleEn": "When you run a business with a partner, keep the accounts crystal clear, or it'll wreck the friendship.",
+      "meaningZh": "破坏彼此的友好关系",
+      "usageNote": "Used when a dispute might damage goodwill between friends, family, or partners. Often in '别为这点事伤和气'.",
+      "level": 5
+    },
+    {
+      "id": "expr:duo-guan-xian-shi",
+      "term": "多管闲事",
+      "pinyin": "duō guǎn xián shì",
+      "meaningEn": "to meddle in other people's business",
+      "register": "spoken",
+      "example": "人家的家务事，咱们就别多管闲事了。",
+      "exampleEn": "That's their family matter — let's not stick our noses in.",
+      "meaningZh": "管不该管的事，多指别人不领情",
+      "usageNote": "Slightly rude when said to someone's face — it's a rejection. Among friends it can be said half-jokingly.",
+      "level": 5
+    },
+    {
+      "id": "expr:gao-le-ban-tian",
+      "term": "搞了半天",
+      "pinyin": "gǎo le bàn tiān",
+      "meaningEn": "after all that effort / turns out (often with surprise or annoyance)",
+      "register": "spoken",
+      "example": "搞了半天，钥匙一直在我自己兜里。",
+      "exampleEn": "After all that searching, the keys were in my own pocket the whole time.",
+      "meaningZh": "忙了/猜了很久，最后发现真相（常带意外或不满）",
+      "usageNote": "Very colloquial. Used when the real situation is revealed after a long misunderstanding, often followed by 原来/是.",
+      "level": 5
+    },
+    {
+      "id": "expr:wo-huo",
+      "term": "窝火",
+      "pinyin": "wō huǒ",
+      "meaningEn": "to feel secretly angry and frustrated, unable to vent",
+      "register": "spoken",
+      "example": "方案被改了三次还不署我的名，我特别窝火。",
+      "exampleEn": "They changed my proposal three times without even crediting me — I'm fuming inside.",
+      "meaningZh": "有委屈或愤怒憋在心里说不出来",
+      "usageNote": "Describes anger you swallow. Often '憋得窝火' or '心里窝火'. Neutral, common among adults.",
+      "level": 6
+    },
+    {
+      "id": "expr:fan-lian",
+      "term": "翻脸",
+      "pinyin": "fān liǎn",
+      "meaningEn": "to suddenly turn hostile; to fall out with someone",
+      "register": "spoken",
+      "example": "昨天还有说有笑，今天就翻脸不理我，我也不知道哪儿得罪他了。",
+      "exampleEn": "We were chatting happily yesterday, and today he turned on me — no idea what I did wrong.",
+      "meaningZh": "突然变脸、与人闹僵",
+      "usageNote": "Describes an abrupt shift from friendly to angry. Often '翻脸不认人' or '跟他翻脸了'.",
+      "level": 5
+    },
+    {
+      "id": "expr:kan-zhe-ban",
+      "term": "看着办",
+      "pinyin": "kàn zhe bàn",
+      "meaningEn": "to handle it as one sees fit; to play it by ear",
+      "register": "spoken",
+      "example": "钱就这些，不够的部分你自己看着办吧。",
+      "exampleEn": "This is all the money we have — figure out the rest yourself.",
+      "meaningZh": "自己看着情况决定怎么处理",
+      "usageNote": "Hands the decision to someone else. Can be trusting or slightly passive-aggressive depending on tone.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:bie-qu",
+    "expr:da-bao-piao",
+    "expr:hua-shuo-hui-lai"
+  ],
+  "mission": {
+    "question": "大刘最怕被人同情，可你不帮他又觉得他一个人扛不动——你觉得这种时候，伸手帮他算不算多管闲事？你会怎么帮才不伤他的自尊？",
+    "questionEn": "Dalu hates being pitied, but leaving him to struggle alone feels wrong — does stepping in count as meddling? How would you help without hurting his pride?",
+    "mustUse": [
+      "expr:ling-qing",
+      "expr:duo-guan-xian-shi"
+    ],
+    "starter": "我觉得吧，帮他算不算多管闲事，得看……",
+    "partnerRole": "tingting"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T02:01:23.648Z",
+  "focus": {
+    "words": [
+      "平原",
+      "船员",
+      "办学",
+      "军队",
+      "飞行员"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9408602150537635,
+    "challengeShare": 0.1039426523297491,
+    "coverageByLevel": {
+      "1": 0.6129032258064516,
+      "2": 0.7401433691756273,
+      "3": 0.7992831541218638,
+      "4": 0.8835125448028673,
+      "5": 0.9121863799283154,
+      "6": 0.9408602150537635,
+      "7": 0.9767025089605734
+    },
+    "aboveLevel": [
+      "自尊心",
+      "业",
+      "工地",
+      "一年到头",
+      "怪不得",
+      "从来不",
+      "不算",
+      "糊",
+      "憋",
+      "不知",
+      "举报",
+      "突击",
+      "一眼",
+      "摊",
+      "借口",
+      "好心",
+      "宁愿",
+      "扛",
+      "伸手",
+      "炭"
+    ],
+    "gradedAt": "2026-12-13T02:01:23.659Z"
+  }
+}

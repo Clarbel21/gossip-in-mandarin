@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 2,
+  "id": "uni-01-032",
+  "seriesId": "uni-01",
+  "episode": 32,
+  "level": 6,
+  "title": "主席说他早心里有数",
+  "teaser": "线索指向学生会副主席，老王去找主席对质，结果主席一句话让所有人愣住。",
+  "teaserEn": "The clues point to the student council VP. Laowang confronts the president — and the president's response stuns everyone.",
+  "previously": "上集阿凯说漏了大刘的行踪，大刘认了是替人做人情，还带回从不说话的小孙，奖学金的疑云越来越浓。",
+  "cast": [
+    {
+      "id": "laowang",
+      "name": "老王",
+      "role": "班长，消息中心",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "tingting",
+      "name": "婷婷",
+      "role": "学霸，小组作业组长",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "akai",
+      "name": "阿凯",
+      "role": "篮球队，经常翘课",
+      "voice": "zh-CN-YunjianNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "laowang",
+      "text": "家人们，我跟你们说个事儿，我篮球队那哥们儿刚给我发消息，奖学金名单是副主席改的。",
+      "en": "Guys, big news — my basketball teammate just messaged me: the scholarship list was changed by the student council VP.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "akai",
+      "text": "就那个副主席？他跟主席不是斗了好几年了吗？这瓜是越滚越大了。",
+      "en": "That VP? Hasn't he been fighting the president for years? This melon just keeps getting bigger.",
+      "tone": "surprised",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "tingting",
+      "text": "先别急。一个副主席，没资格一个人改名单，肯定有人给他开绿灯。",
+      "en": "Hold on. A VP has no authority to change the list alone — someone must have green-lit it for him.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:kai-lv-deng"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "讲道理啊，明摆着上头有人护着他，不然他敢动奖学金？",
+      "en": "Be reasonable — it's obvious someone upstairs is protecting him, or he wouldn't dare touch the scholarship.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ming-bai-zhe"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "无所谓啦，要不直接找大刘摊牌，问他到底替谁做人情，问完不就完了？",
+      "en": "Whatever, let's just confront Daliu directly and ask who he was doing the favor for. Easy.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zuo-ren-qing"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "证据都没有就上门找茬，人家不买账，你能咋办？说话留三分吧。",
+      "en": "Going to pick a fight without any evidence? If he doesn't buy it, what then? Leave yourself some room.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhao-cha",
+        "expr:mai-zhang"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "行行行，那你说怎么办，反正我是出不了主意，我饿得能吃下一头牛。",
+      "en": "Fine, fine, you tell us then. I can't think anyway — I'm hungry enough to eat a whole cow.",
+      "tone": "deadpan",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laowang",
+      "text": "这样，我亲自去学生会找主席谈，这事儿我包了，家人们放心。",
+      "en": "Here's the plan — I'll go talk to the president myself. Leave it to me, don't worry.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "你别一拍胸脯就说包了，这事水很深，你进去之前想清楚怎么说。",
+      "en": "Don't pound your chest promising everything — this runs deep. Think before you walk in.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:pai-xiong-pu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "所以，我下午真去了。主席办公室，我名单往桌上一放，你猜怎么着？",
+      "en": "So I actually went this afternoon. Put the list right on his desk in the office — guess what happened?",
+      "tone": "hook",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "akai",
+      "text": "然后呢然后呢，他什么反应？",
+      "en": "And then? What was his reaction?",
+      "tone": "curious",
+      "pauseAfterMs": 100
+    },
+    {
+      "speaker": "laowang",
+      "text": "他一点都不惊讶，就说了句：这事我早心里有数。",
+      "en": "He wasn't surprised at all. He just said: I've known about this all along.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:xin-li-you-shu"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "他说副主席上一任就想给他找茬，让他栽跟头，这回对名单也是犯嘀咕犯了好几个月。",
+      "en": "He said the VP's been trying to trip him up since the last term, and he'd been suspicious about the list for months.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:zhao-cha",
+        "expr:fan-di-gu"
+      ]
+    },
+    {
+      "speaker": "tingting",
+      "text": "我打断一下，也就是说，他早知道，一直装不知道？这不合常理吧。",
+      "en": "Wait — so he knew all along and pretended not to? That doesn't add up.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "他还说，对方想拉他下马，他不能闹，闹了伤和气也没用。一码归一码，他要按规矩来。",
+      "en": "He also said the other guy wants to bring him down, but fighting back would sour things and get him nowhere. Separate matters — he'll do it by the rules.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:yi-ma-gui-yi-ma"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "下个月有中期评议会，他说需要有人在会上补台，把证据当众摆出来。",
+      "en": "There's a mid-term review meeting next month. He needs someone to back him up there and lay out the evidence publicly.",
+      "tone": "setup",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:bu-tai"
+      ]
+    },
+    {
+      "speaker": "akai",
+      "text": "笑死，合着主席自己不方便出手，找咱们打头阵？",
+      "en": "Hilarious — so the president can't act himself, so he's sending us in first?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "重点在后面。他当着我的面问：会上，你能不能站出来当证人？",
+      "en": "Here's the key part. He asked me to my face: at the meeting, will you step up as a witness?",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "akai",
+      "text": "不会吧，你答应了？哥你一个外班的，冲上去当证人，回头被找茬怎么办？",
+      "en": "No way — you agreed? You're from another department. If you testify, what if the VP goes after you?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "laowang",
+      "text": "我当时就懵了，说容我想想，就先出来了。",
+      "en": "I froze and said I'd think about it, then left.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "tingting",
+      "text": "我觉得吧，当证人可以，但得先把手里的证据链捋清楚，不然站出去就是送人头。",
+      "en": "In my view, testifying is fine — but only after we sort out the evidence chain, otherwise you're just a sitting target.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "akai",
+      "text": "就是说，万一输了，你俩一个班长一个学霸，前途都要搭进去，不值当。",
+      "en": "I mean, if this fails, you two — class president and top student — would both sink your futures. Not worth it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laowang",
+      "text": "反正我现在脑子里俩小人打架，一个说查到底，一个说别蹚浑水。",
+      "en": "Honestly, two little people are fighting in my head right now — one says see it through, the other says stay out of the mud.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "tingting",
+      "text": "那把问题抛给你：换你坐在老王那个位置，主席当面问你要不要当证人，你答不答应？",
+      "en": "So here's the question for you: if you were in Laowang's shoes and the president asked you face-to-face to be the witness — would you say yes?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:xin-li-you-shu",
+      "term": "心里有数",
+      "pinyin": "xīn lǐ yǒu shù",
+      "meaningEn": "to know what's going on; to have a clear idea in one's mind",
+      "register": "spoken",
+      "example": "老板从没明说过，但他对谁干活最卖力其实心里有数。",
+      "exampleEn": "The boss never says it out loud, but he knows exactly who works the hardest.",
+      "meaningZh": "心里清楚、了解情况",
+      "usageNote": "Very common in daily speech. Neutral tone, often implies keeping quiet about what one knows.",
+      "level": 5
+    },
+    {
+      "id": "expr:ming-bai-zhe",
+      "term": "明摆着",
+      "pinyin": "míng bǎi zhe",
+      "meaningEn": "obviously; plainly evident",
+      "register": "spoken",
+      "example": "他上班睡觉还怪同事告状，明摆着是自己理亏。",
+      "exampleEn": "He sleeps at work and blames the coworker for reporting him — obviously he's the one in the wrong.",
+      "meaningZh": "很明显、一目了然",
+      "usageNote": "Used to state something everyone can see, often with slight impatience or emphasis.",
+      "level": 5
+    },
+    {
+      "id": "expr:kai-lv-deng",
+      "term": "开绿灯",
+      "pinyin": "kāi lǜ dēng",
+      "meaningEn": "to give the green light; to let something proceed that normally wouldn't",
+      "register": "spoken",
+      "example": "Normally you need three approvals, but the manager gave my project the green light in one day.",
+      "exampleEn": "Normally you need three approvals, but the manager gave my project the green light in one day.",
+      "meaningZh": "放行、给特殊方便",
+      "usageNote": "Neutral, common in both work and school contexts; often implies bending the rules.",
+      "level": 5
+    },
+    {
+      "id": "expr:zhao-cha",
+      "term": "找茬",
+      "pinyin": "zhǎo chá",
+      "meaningEn": "to pick a fight; to nitpick and provoke on purpose",
+      "register": "spoken",
+      "example": "他那句话就是故意找茬，你别往心里去。",
+      "exampleEn": "That comment of his was just him picking a fight — don't take it to heart.",
+      "meaningZh": "故意挑毛病、找麻烦",
+      "usageNote": "Informal and a bit confrontational; describes deliberate fault-finding, not casual complaining.",
+      "level": 5
+    },
+    {
+      "id": "expr:pai-xiong-pu",
+      "term": "拍胸脯",
+      "pinyin": "pāi xiōng pú",
+      "meaningEn": "to pound one's chest making a confident promise",
+      "register": "spoken",
+      "example": "他拍胸脯说周五一定交稿，结果到现在一个字都没写。",
+      "exampleEn": "He swore up and down he'd submit the draft by Friday — he hasn't written a word so far.",
+      "meaningZh": "自信满满地打包票",
+      "usageNote": "Vivid and common; can be sincere or slightly mocking when someone overpromises.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-di-gu",
+      "term": "犯嘀咕",
+      "pinyin": "fàn dí gu",
+      "meaningEn": "to feel uneasy suspicion; to wonder privately",
+      "register": "spoken",
+      "example": "他嘴上说没事，可看他脸色我就直犯嘀咕。",
+      "exampleEn": "He said everything was fine, but his face made me uneasy.",
+      "meaningZh": "心里怀疑、不踏实",
+      "usageNote": "Very colloquial; describes quiet inner doubt, mild in tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-tai",
+      "term": "补台",
+      "pinyin": "bǔ tái",
+      "meaningEn": "to back someone up; to patch things up so they don't fall apart",
+      "register": "spoken",
+      "example": "开会时老板被问住了，幸好同事帮他补台，把数据补上了。",
+      "exampleEn": "When the boss got stumped in the meeting, a coworker luckily stepped in and filled in the data.",
+      "meaningZh": "在关键时刻帮人撑场面、救场",
+      "usageNote": "Common in workplace talk; opposite of 拆台 (undermining someone).",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:mai-zhang",
+    "expr:zuo-ren-qing",
+    "expr:yi-ma-gui-yi-ma"
+  ],
+  "mission": {
+    "question": "主席让你在学生会的会上当证人，当吧怕得罪副主席被找茬，不当吧又觉得憋屈——你站哪边？要是你，当不当这个证人？",
+    "questionEn": "The president wants Laowang to testify at the council meeting. Testify and risk the VP's revenge, or stay silent and swallow the injustice — which side are you on?",
+    "mustUse": [
+      "expr:fan-di-gu",
+      "expr:ming-bai-zhe"
+    ],
+    "starter": "讲道理，要是我的话，我会先犯嘀咕，因为……",
+    "partnerRole": "laowang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-13T01:59:23.091Z",
+  "focus": {
+    "words": [
+      "中期"
+    ],
+    "grammar": []
+  },
+  "grading": {
+    "knownCoverage": 0.9229074889867841,
+    "challengeShare": 0.13157894736842105,
+    "coverageByLevel": {
+      "1": 0.579295154185022,
+      "2": 0.7268722466960352,
+      "3": 0.8061674008810573,
+      "4": 0.8766519823788547,
+      "5": 0.8942731277533039,
+      "6": 0.9229074889867841,
+      "7": 0.973568281938326
+    },
+    "aboveLevel": [
+      "斗",
+      "上头",
+      "要不",
+      "摊",
+      "一头",
+      "惊讶",
+      "栽",
+      "也就是说",
+      "不知",
+      "常理",
+      "和气",
+      "规矩",
+      "议会",
+      "当众",
+      "出手",
+      "当着",
+      "证人",
+      "小人",
+      "抛",
+      "当面"
+    ],
+    "gradedAt": "2026-12-13T01:59:23.101Z"
+  }
+}
