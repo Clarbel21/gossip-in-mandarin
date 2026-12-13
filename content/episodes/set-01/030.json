@@ -76,8 +76,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "（电话里）我跟你们说一句：那灯的钢丝早就亮红灯了，报修单我看过。剧组嘛，谁心里没数。",
-      "en": "(on the phone) Let me tell you one thing: that light's steel cable was flagged as a problem long ago—I've seen the repair forms. On a set, everyone knows what's what.",
+      "text": "我跟你们说一句：那灯的钢丝早就亮红灯了，报修单我看过。剧组嘛，谁心里没数。",
+      "en": "Let me tell you: the wire on that lamp was a red flag long ago. I've seen the repair requests. On a set, everyone knows.",
       "tone": "thoughtful",
       "pauseAfterMs": 500,
       "targets": [
@@ -86,22 +86,22 @@
     },
     {
       "speaker": "dafei",
-      "text": "哎哎，人来了人来了——",
-      "en": "Uh-oh, here he comes—",
+      "text": "哎哎，道具组长来了，脸黑得跟锅底似的——",
+      "en": "Hey, the props chief is here, face black as the bottom of a pot—",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "xiaoqi",
-      "text": "张哥，你怎么——",
-      "en": "Zhang-ge, why are you—",
+      "text": "张哥，你先别急着走，我有话问你。",
+      "en": "Zhang, don't rush off, I have questions for you.",
       "tone": "surprised",
       "pauseAfterMs": 300
     },
     {
       "speaker": "dafei",
-      "text": "（扮演道具组长，怒气冲冲）你倒好，坐办公室的管我死活？还有你大飞，嘴快得很是吧？消息全给我捅出去了！",
-      "en": "(as the props leader, storming in) Nice going, you—sitting in an office all day and now you get to boss me around? And you, Dafei, real quick with the gossip, huh? You leaked the whole thing!",
+      "text": "他瞪我呢，说我嘴快，把采购单的事全捅出去了。还说你倒好，坐在监视器后面，管不着他死活。",
+      "en": "He's glaring at me, says I've got a big mouth and leaked the purchase order. And he says you've got it easy, sitting behind the monitor, it's none of your business what happens to him.",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -109,9 +109,9 @@
       ]
     },
     {
-      "speaker": "dafei",
-      "text": "（自己）我嘴快？还好意思说！人从梯子上摔下来，疼成那样，你还有脸喊冤？",
-      "en": "(himself) Me, quick with the gossip? And you have the nerve to say that! A guy fell off a ladder and was in that much pain, and you still have the face to protest your innocence?",
+      "speaker": "xiaoqi",
+      "text": "张哥，你还好意思说？人从梯子上摔下来，疼成那样，你还有脸喊冤？",
+      "en": "Zhang, you've got the nerve to say that? Someone fell off a ladder and is in that much pain, and you're crying unfair?",
       "tone": "annoyed",
       "pauseAfterMs": 400,
       "targets": [
@@ -119,21 +119,11 @@
       ]
     },
     {
-      "speaker": "xiaoqi",
-      "text": "张哥，坐下，听我说一句。摔的是人，不是道具。这事必须当回事。",
-      "en": "Zhang-ge, sit down and hear me out. What got hurt was a person, not a prop. This has to be taken seriously.",
+      "speaker": "dafei",
+      "text": "他不吭声了，嘴里还嘟囔：停工一天，工期谁负责？",
+      "en": "He's gone quiet, still muttering: if we stop for a day, who's responsible for the schedule?",
       "tone": "confiding",
       "pauseAfterMs": 400,
-      "targets": [
-        "expr:dang-hui-shi"
-      ]
-    },
-    {
-      "speaker": "dafei",
-      "text": "（扮演道具组长）当回事？行啊，那工期谁负责？",
-      "en": "(as the props leader) Take it seriously? Fine—so who answers for the schedule?",
-      "tone": "annoyed",
-      "pauseAfterMs": 300,
       "targets": [
         "expr:dang-hui-shi"
       ]
@@ -147,8 +137,8 @@
     },
     {
       "speaker": "laozhao",
-      "text": "（电话里）小七说得对。剧组嘛，安全是头一位。灯是用来照戏的，不是砸人的，该停就停。",
-      "en": "(on the phone) Xiaoqi's right. On a set, safety comes first. Lights are for lighting the scene, not smashing people. If it needs stopping, stop it.",
+      "text": "小七说得对。剧组嘛，安全是头一位。灯是用来照戏的，不是砸人的，该停就停。",
+      "en": "Xiaoqi's right. On a set, safety comes first. Lamps are for lighting scenes, not for falling on people. Stop if you need to.",
       "tone": "thoughtful",
       "pauseAfterMs": 500
     },
@@ -193,15 +183,15 @@
     },
     {
       "speaker": "dafei",
-      "text": "（学钱总的冷腔）\"平台说了，停工一天扣一天的钱。扣的钱，从你小七工资里出。我这是耍你呢？你猜。\"挂了。",
-      "en": "(imitating Mr. Qian's cold tone) \"The platform says one day stopped means one day's pay docked. And the docked money comes out of your wages, Xiaoqi. Am I playing you? You guess.\" Hung up.",
+      "text": "（学钱总的腔调）“平台说了，停工一天，扣一天的钱。”——就这一句，挂了。",
+      "en": "(imitating Mr. Qian) \"The platform says every day you stop, they dock a day's pay.\" That's all, then he hung up.",
       "tone": "twist",
       "pauseAfterMs": 800
     },
     {
       "speaker": "xiaoqi",
-      "text": "……好啊。我为了安全停工，成了我的错？",
-      "en": "...Great. I stopped work for safety, and it's my fault now?",
+      "text": "……好啊。我为了安全停工，倒成了我的错？",
+      "en": "…Great. I stop work for safety, and somehow it's my fault?",
       "tone": "annoyed",
       "pauseAfterMs": 400
     },
@@ -232,8 +222,8 @@
     },
     {
       "speaker": "xiaoqi",
-      "text": "要停还得停。你们呢——如果你是我，你停不停？",
-      "en": "I'd stop again if I had to. What about you—if you were me, would you stop?",
+      "text": "要停还得停。钱的事我去跟平台谈，安全的事，我一步都不让。",
+      "en": "If we have to stop, we stop. I'll talk money with the platform, but on safety I won't give an inch.",
       "tone": "invite",
       "pauseAfterMs": 0
     }
@@ -338,16 +328,16 @@
     "grammar": []
   },
   "grading": {
-    "knownCoverage": 0.9256198347107438,
-    "challengeShare": 0.13524590163934427,
+    "knownCoverage": 0.918918918918919,
+    "challengeShare": 0.13814432989690723,
     "coverageByLevel": {
-      "1": 0.5847107438016529,
-      "2": 0.756198347107438,
-      "3": 0.8450413223140496,
-      "4": 0.8677685950413223,
-      "5": 0.9070247933884298,
-      "6": 0.9256198347107438,
-      "7": 0.9793388429752066
+      "1": 0.5738045738045738,
+      "2": 0.7442827442827443,
+      "3": 0.83991683991684,
+      "4": 0.8648648648648649,
+      "5": 0.9002079002079002,
+      "6": 0.918918918918919,
+      "7": 0.9708939708939709
     },
     "aboveLevel": [
       "道具",
@@ -358,7 +348,9 @@
       "丝",
       "剧组",
       "哎",
+      "瞪",
       "捅",
+      "监视",
       "梯子",
       "器材",
       "砸",
@@ -366,9 +358,8 @@
       "搁",
       "扭头",
       "腔",
-      "耍",
       "分明"
     ],
-    "gradedAt": "2026-12-13T03:30:44.177Z"
+    "gradedAt": "2026-12-13T03:38:38.660Z"
   }
 }
