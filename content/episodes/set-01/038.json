@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 2,
+  "id": "set-01-038",
+  "seriesId": "set-01",
+  "episode": 38,
+  "level": 6,
+  "title": "笔记里的名字",
+  "teaser": "水渍晕开的那一页，底下居然还压着一行印痕，老赵却在电话里支支吾吾不肯说。",
+  "teaserEn": "Under the water-stained page there's a hidden imprint of another line — but Old Zhao dodges every question on the phone.",
+  "previously": "老赵把写满人情的笔记本交给了小七，回家前宣布这是他最后一部戏。小七当上导演第一天，发现笔记最后一页写着自己的名字，旁边一行字被水渍晕开了。",
+  "cast": [
+    {
+      "id": "xiaoqi",
+      "name": "小七",
+      "role": "场记",
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "id": "dafei",
+      "name": "大飞",
+      "role": "化妆师",
+      "voice": "zh-CN-YunjianNeural"
+    },
+    {
+      "id": "laozhao",
+      "name": "老赵",
+      "role": "灯光师，跑了二十多年剧组",
+      "voice": "zh-CN-YunyangNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "dafei",
+      "text": "我说小七，那页笔记到底写的什么，你老实交代，别拿水渍糊弄我。",
+      "en": "Xiaoqi, what did that page actually say? Fess up — don't fob me off with the water stain.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "真看不清啊，字全晕开了。不过我有个主意，用铅笔轻轻描一遍，也许能描出来。",
+      "en": "I genuinely can't read it, the ink all bled. But I have an idea — trace it lightly with a pencil, maybe it'll come out.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "描出来没有？你倒是说话啊，别吊着我。",
+      "en": "Did it work? Come on, talk — don't leave me hanging.",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "耍我呢，铅笔描不出字——那行字根本不是写在纸上的，是从下一页透上来的印痕。",
+      "en": "The pencil trick was useless — that line was never written on the page. It's an imprint pushed through from the page underneath.",
+      "tone": "twist",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:shua-wo-ne"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "我的天，压痕？快快快，拿过来，咱们凑着灯一条条认。",
+      "en": "Oh my god, an imprint? Quick, give it here — let's decipher it line by line under the light.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "大半都是些鸡毛蒜皮的事，谁借了谁一百块，谁大年三十没回家，全记着。",
+      "en": "Most of it is trivial little stuff — who borrowed a hundred yuan from whom, who didn't go home for New Year's Eve. He wrote it all down.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ji-mao-suan-pi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "停停停，这三个字是什么？欠、小、七？我的天，欠小七……",
+      "en": "Wait wait wait — what are these three characters? 'Owe… Xiao… Qi'? Oh my god, 'owes Xiaoqi…'",
+      "tone": "surprised",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "dafei",
+      "text": "别看你平时不吭声，我猜是当年有人打了招呼，把你塞进剧组的吧？",
+      "en": "Don't look so quiet and innocent — I bet someone pulled strings back then to get you into this crew.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:bie-kan"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "不是，我是公开招聘考进来的，简历、笔试、面试，一样没少。这跟打招呼是两码事。",
+      "en": "No, I got in through open recruitment — resume, written test, interview, all of it. That's a completely different thing from pulled strings.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-ma-shi"
+      ]
+    },
+    {
+      "speaker": "dafei",
+      "text": "那老赵记'欠小七'干什么？这事儿不弄个水落石出，我今晚睡不着。",
+      "en": "Then why did Old Zhao write 'owes Xiaoqi'? Unless we get to the bottom of this, I won't sleep tonight.",
+      "tone": "curious",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shui-luo-shi-chu"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "等一下，我怎么记得你说过，老赵走之前在楼梯间跟胖哥说了几句？",
+      "en": "Hold on — didn't you tell me Old Zhao said a few words to Pang-ge in the stairwell before he left?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "说了，胖哥出来那脸色啊，绝了，跟吵完架似的，我还以为他俩闹掰了。",
+      "en": "He did. And Pang-ge's face coming out — priceless, like they'd just had a fight. I thought they'd fallen out.",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-bai"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "你听清他们说了什么没有？",
+      "en": "Did you catch what they actually said?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "dafei",
+      "text": "说来惭愧，我这人嘴快，见了胖哥差点当场问出来。后来还是没忍住，凑到门口偷听——就听见一个'周'字。",
+      "en": "Embarrassing to admit — I'm the type to blurt things out, I nearly asked Pang-ge on the spot. Then I couldn't help creeping to the door to eavesdrop — only caught one word: 'Zhou'.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:zui-kuai"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "周？周野？行，我当场打给老赵问清楚。",
+      "en": "Zhou? Zhou Ye? Fine — I'm calling Old Zhao right now to ask.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）小七啊，哈哈，那本子上的事，剧组嘛，鸡毛蒜皮记一记，没什么要紧的。",
+      "en": "(on the phone) Ah, Xiaoqi, haha, that notebook — it's a film crew, just trivial everyday stuff, nothing important.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:ji-mao-suan-pi"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "那你跟我说说，最后那页'欠小七'后面记的什么？是不是跟一个姓周的有关？",
+      "en": "Then tell me — what comes after 'owes Xiaoqi' on the last page? Is it connected to someone surnamed Zhou?",
+      "tone": "curious",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "laozhao",
+      "text": "（电话里）……这页别查了。月底我回来，当面给你讲。",
+      "en": "(on the phone) …Don't dig into this page. When I'm back at the end of the month, I'll tell you face to face.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "dafei",
+      "text": "挂了？他就这么挂了？我说呢，他电话里那个笑，明显是硬挤出来的。",
+      "en": "He hung up? Just like that? No wonder — that laugh on the phone was clearly forced.",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wo-shuo-ne"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "他越不让查，我越要查。说白了，这事牵着我自己的名字，我能装不知道吗？",
+      "en": "The more he tells me not to dig, the more I want to. Plain and simple — it's my own name involved. How could I pretend not to know?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-bai-le"
+      ]
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "正好明天周野的戏是我第一次正式导，我打算开机前单独找他聊聊。",
+      "en": "And tomorrow's scene with Zhou Ye is my first proper directing job. I'm planning to have a word with him alone before we roll.",
+      "tone": "setup",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "dafei",
+      "text": "哎哟我的天，你可想清楚，这一问出口，就收不回来了。回头他要是对你有意见，指不定怎么放你鸽子呢。",
+      "en": "Whoa, think this through — once you ask, there's no taking it back. If he takes it the wrong way, who knows, he might just start standing you up.",
+      "tone": "hook",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoqi",
+      "text": "真要问出来的那天，一切就水落石出了。换成是你，你是问，还是不问？",
+      "en": "The day the truth comes out, everything will finally be clear. If it were you — would you ask, or wouldn't you?",
+      "tone": "invite",
+      "pauseAfterMs": 0,
+      "targets": [
+        "expr:shui-luo-shi-chu"
+      ]
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shua-wo-ne",
+      "term": "耍我呢",
+      "pinyin": "shuǎ wǒ ne",
+      "meaningEn": "are you kidding me / messing with me",
+      "register": "slang",
+      "example": "排队三小时说闭馆了？耍我呢吧！",
+      "exampleEn": "Three hours in line and you're telling me it's closed? Are you kidding me?",
+      "meaningZh": "表示不相信对方或觉得被骗了、被逗了",
+      "usageNote": "Friends use it when something sounds too absurd or they feel tricked. Informal, a bit annoyed but playful among friends.",
+      "level": 5
+    },
+    {
+      "id": "expr:ji-mao-suan-pi",
+      "term": "鸡毛蒜皮",
+      "pinyin": "jī máo suàn pí",
+      "meaningEn": "trivial things; petty small stuff",
+      "register": "spoken",
+      "example": "两口子别为鸡毛蒜皮的事吵架，省下力气过日子。",
+      "exampleEn": "A couple shouldn't fight over petty little things — save the energy for living life.",
+      "meaningZh": "无关紧要的小事",
+      "usageNote": "Common idiom for insignificant everyday matters, often used to downplay something.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-bai-le",
+      "term": "说白了",
+      "pinyin": "shuō bái le",
+      "meaningEn": "to put it plainly / frankly speaking",
+      "register": "spoken",
+      "example": "说白了，他不是忙，就是不想帮你。",
+      "exampleEn": "To put it plainly, he's not busy — he just doesn't want to help you.",
+      "meaningZh": "直截了当地说，把话挑明",
+      "usageNote": "Used before stating the real, blunt point of something. Neutral and very common in conversation.",
+      "level": 5
+    },
+    {
+      "id": "expr:nao-bai",
+      "term": "闹掰",
+      "pinyin": "nào bāi",
+      "meaningEn": "to fall out / break up (a relationship, partnership)",
+      "register": "spoken",
+      "example": "他们俩合伙开店，去年因为分钱闹掰了。",
+      "exampleEn": "They opened a shop together and fell out last year over splitting the money.",
+      "meaningZh": "关系破裂，闹翻",
+      "usageNote": "Casual way to say two people or partners had a falling-out. Not rude.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-kan",
+      "term": "别看",
+      "pinyin": "bié kàn",
+      "meaningEn": "don't be fooled by; even though (someone seems…)",
+      "register": "spoken",
+      "example": "别看他个子小，打起篮球来一点不含糊。",
+      "exampleEn": "Don't be fooled by his small size — he's no slouch on the basketball court.",
+      "meaningZh": "不要因为表面情况就下判断，常引出与表面相反的事实",
+      "usageNote": "Sentence opener: '别看…（其实）…'. Very natural in speech, introduces a contrast with appearances.",
+      "level": 6
+    },
+    {
+      "id": "expr:shui-luo-shi-chu",
+      "term": "水落石出",
+      "pinyin": "shuǐ luò shí chū",
+      "meaningEn": "the truth comes to light (lit. water recedes, rocks emerge)",
+      "register": "neutral",
+      "example": "账本一公开，钱去哪儿了自然水落石出。",
+      "exampleEn": "Once the account book is made public, where the money went will naturally come to light.",
+      "meaningZh": "事情的真相彻底弄清楚",
+      "usageNote": "Classic idiom for a mystery finally being solved. Slightly formal but used in daily talk about ongoing questions.",
+      "level": 6
+    }
+  ],
+  "reviewTargets": [
+    "expr:wo-shuo-ne",
+    "expr:zui-kuai",
+    "expr:liang-ma-shi"
+  ],
+  "mission": {
+    "question": "小七该不该在开机前去问周野那半个'周'字？你觉得老赵笔记本里到底记了什么？",
+    "questionEn": "Should Xiaoqi go ask Zhou Ye about that half-word before the shoot? And what do you think Old Zhao actually wrote about her?",
+    "mustUse": [
+      "expr:shui-luo-shi-chu",
+      "expr:shuo-bai-le"
+    ],
+    "starter": "要我说，小七还是……",
+    "partnerRole": "dafei"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-14T08:09:14.476Z",
+  "grading": {
+    "knownCoverage": 0.9414414414414415,
+    "challengeShare": 0.09684684684684684,
+    "coverageByLevel": {
+      "1": 0.6734234234234234,
+      "2": 0.7927927927927928,
+      "3": 0.8333333333333334,
+      "4": 0.8603603603603603,
+      "5": 0.9054054054054054,
+      "6": 0.9414414414414415,
+      "7": 0.972972972972973
+    },
+    "aboveLevel": [
+      "糊",
+      "凑",
+      "剧组",
+      "打招呼",
+      "惭愧",
+      "要紧",
+      "当面",
+      "不知",
+      "哎",
+      "不定",
+      "鸽子",
+      "换成"
+    ],
+    "gradedAt": "2026-12-14T08:09:14.483Z"
+  }
+}

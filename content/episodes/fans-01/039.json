@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 2,
+  "id": "fans-01-039",
+  "seriesId": "fans-01",
+  "episode": 39,
+  "level": 6,
+  "title": "内鬼就在群里",
+  "teaser": "收音频的账号头像被甜甜认出来了，顺着查下去，嫌疑人竟然越来越近……",
+  "teaserEn": "Tiantian recognizes the avatar of the account that received the audio — and the trail leads uncomfortably close to home.",
+  "previously": "三人给江屿录了播客，约好不聊恋爱不宣传，结果当晚流出一段断章取义的剪辑版。追查收音频的账号时，甜甜发现那个头像她好像在哪儿见过。",
+  "cast": [
+    {
+      "id": "tiantian",
+      "name": "甜甜",
+      "role": "大二学生，顶流江屿的站姐",
+      "voice": "zh-CN-XiaoyanNeural"
+    },
+    {
+      "id": "leige",
+      "name": "磊哥",
+      "role": "娱乐公众号小编",
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "id": "xiaoyu",
+      "name": "小鱼",
+      "role": "广告公司策划，不追星只看剧",
+      "voice": "zh-CN-XiaochenNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说完，那个头像我想起来在哪儿见过——是我粉丝群里一个老群友的小号！",
+      "en": "No! Hear me out — I remembered where I'd seen that avatar. It's the alt account of an old member of my fan group!",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "等一下，据我所知，这个账号背后可能……",
+      "en": "Wait, as far as I know, there might be something behind this account...",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "tiantian",
+      "text": "别废话，这次不开玩笑，你到底跟这账号打过什么交道？",
+      "en": "Cut the nonsense, I'm not joking this time. What dealings did you have with this account?",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bu-kai-wan-xiao",
+        "expr:bie-fei-hua"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "行行行。之前我找过一个工作室帮播客转存音频，收文件的正是这个号。",
+      "en": "Fine, fine. I'd hired a studio to re-save the podcast audio, and the account that received the files was this one.",
+      "tone": "confiding",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "关键是，那工作室两个月前突然断了联系，老板微信把我删了。",
+      "en": "The thing is, the studio suddenly cut off contact two months ago — the boss even deleted me on WeChat.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:duan-le-lian-xi"
+      ]
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先别急着下结论。就事论事，账号能收文件，不代表是它泄的密。证据呢？",
+      "en": "Don't jump to conclusions. Let's stick to the facts: an account receiving files doesn't mean it leaked them. Where's the evidence?",
+      "tone": "deadpan",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:jiu-shi-lun-shi"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "你先听我说完嘛！我刚翻粉丝群的聊天记录，越翻越不对劲……",
+      "en": "Let me finish! I just went through our group chat history, and the more I read, the weirder it got...",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ni-xian-ting-wo-shuo-wan"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "那个人最近老打听播客的事，还赶巧在录音当晚问我：素材备份放哪儿了。",
+      "en": "That person kept asking about the podcast lately, and by coincidence, on the night of the recording, asked me where the backup files were.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:gan-qiao"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "录音当晚问备份放哪儿……这就有点亮红灯了啊。",
+      "en": "Asking where the backups were on recording night... that's raising a bit of a red flag.",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:liang-hong-deng"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不可能，群里都是老粉，处了好几年了，怎么会坑我们哥哥。",
+      "en": "No way. They're all long-time fans, we've known each other for years. They wouldn't hurt our Jiangyu.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "说到底，你根本没见过这个人本人吧？",
+      "en": "At the end of the day, you've never actually met this person in real life, have you?",
+      "tone": "deadpan",
+      "pauseAfterMs": 700,
+      "targets": [
+        "expr:shuo-dao-di"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "网上处朋友怎么了！你这是人身攻……",
+      "en": "So what if we're friends online only? That's a personal att—",
+      "tone": "annoyed",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "leige",
+      "text": "别打岔别打岔，小鱼的意思是，网络身份查不到真人。",
+      "en": "Don't interrupt — Xiaoyu means you can't trace an online identity to a real person.",
+      "tone": "setup",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-da-cha"
+      ]
+    },
+    {
+      "speaker": "tiantian",
+      "text": "……行吧，说实话我有点闹心，处了几年的群友，居然可能是内鬼。",
+      "en": "...Fine. Honestly I'm kind of upset. A group friend of several years might be the mole.",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "leige",
+      "text": "我说个事你们别急。我偷偷看了那小号的关注列表。",
+      "en": "Don't panic, but I secretly checked the alt account's following list.",
+      "tone": "hook",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "tiantian",
+      "text": "然后呢？你别卖关子啊！",
+      "en": "And then? Stop keeping me in suspense!",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "leige",
+      "text": "最近多了好几个黑江屿的营销号，这小号全关注了。懂的都懂。",
+      "en": "Recently there've been several accounts bashing Jiangyu, and this alt followed every single one. You know what that means.",
+      "tone": "twist",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不是！你们听我说！关注营销号而已，这号肯定是被盗了！",
+      "en": "No! Listen to me! Just following some hate accounts — that account must've been hacked!",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "先别急，真是盗号，人家敢拿这号去关注黑料号？就这？",
+      "en": "Hold on — if it were really hacked, would the hacker dare use that account to follow hate accounts? That's it?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "leige",
+      "text": "也不能全怪甜甜，谁看到自己群里出内鬼不破防啊。",
+      "en": "You can't blame Tiantian entirely — who wouldn't freak out finding a mole in their own group?",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "等等，我把那个群友的头像原图点开了……你们自己看签名。",
+      "en": "Wait, I opened the original image of that member's avatar... look at the signature yourselves.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "leige",
+      "text": "念啊，写什么呢？",
+      "en": "Read it out, what does it say?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "'杰姐后援会，加油'。",
+      "en": "'Team Jiejie fan club, fighting!'",
+      "tone": "deadpan",
+      "pauseAfterMs": 900
+    },
+    {
+      "speaker": "tiantian",
+      "text": "不会吧……杰姐？我们哥哥的经纪人？",
+      "en": "No way... Jiejie? Our Jiangyu's own manager?",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "leige",
+      "text": "这瓜越来越大，明天头条标题我都想好了。这个我不能说太细。",
+      "en": "This story keeps growing. I've already got tomorrow's headline ready. Can't go into too much detail.",
+      "tone": "teasing",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoyu",
+      "text": "签名能随便改，到底是杰姐的人，还是有人栽赃挑拨他俩？你们觉得呢？",
+      "en": "Signatures are easy to fake — is this really Jiejie's person, or someone framing her to turn them against each other? What do you think?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ni-xian-ting-wo-shuo-wan",
+      "term": "你先听我说完",
+      "pinyin": "nǐ xiān tīng wǒ shuō wán",
+      "meaningEn": "hear me out first / let me finish",
+      "register": "spoken",
+      "example": "别急着骂我，你先听我说完事情经过。",
+      "exampleEn": "Don't rush to blame me — hear me out first about what happened.",
+      "meaningZh": "让对方先别打断，把自己话说完",
+      "usageNote": "当别人急着反驳或下结论时用来争取说话机会，语气可急切也可恳求，不礼貌程度为零。",
+      "level": 5
+    },
+    {
+      "id": "expr:liang-hong-deng",
+      "term": "亮红灯",
+      "pinyin": "liàng hóng dēng",
+      "meaningEn": "to raise a red flag; signal danger",
+      "register": "spoken",
+      "example": "他连续三天没来上班，这情况已经亮红灯了。",
+      "exampleEn": "He hasn't shown up for work three days in a row — that's a red flag.",
+      "meaningZh": "比喻出现危险或问题的信号",
+      "usageNote": "常用'可有点亮红灯了'这种口吻提示事情不对劲，比较形象，不带攻击性。",
+      "level": 6
+    },
+    {
+      "id": "expr:bu-kai-wan-xiao",
+      "term": "不开玩笑",
+      "pinyin": "bù kāi wán xiào",
+      "meaningEn": "I'm not joking; seriously",
+      "register": "spoken",
+      "example": "不开玩笑，你再熬夜身体真会垮的。",
+      "exampleEn": "I'm not joking — if you keep staying up late, your health will really break down.",
+      "meaningZh": "强调自己这次是认真的",
+      "usageNote": "平时爱开玩笑的人突然认真时用，短促有力，让对方意识到事态严肃。",
+      "level": 5
+    },
+    {
+      "id": "expr:jiu-shi-lun-shi",
+      "term": "就事论事",
+      "pinyin": "jiù shì lùn shì",
+      "meaningEn": "stick to the facts; discuss the matter itself",
+      "register": "neutral",
+      "example": "咱们就事论事，先看数据，别翻旧账。",
+      "exampleEn": "Let's stick to the facts — look at the data first, don't dig up old grudges.",
+      "meaningZh": "只谈这件事本身，不扯别的、不掺情绪",
+      "usageNote": "提醒大家冷静客观讨论时用，略正式但口语里也常见，听起来很理性。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-dao-di",
+      "term": "说到底",
+      "pinyin": "shuō dào dǐ",
+      "meaningEn": "at the end of the day; when it comes down to it",
+      "register": "spoken",
+      "example": "说到底，他还是舍不得那套房子。",
+      "exampleEn": "At the end of the day, he still can't let go of that apartment.",
+      "meaningZh": "归根结底，点出事情的本质",
+      "usageNote": "用来引出自己认为最核心的一句话，常带点揭底或总结的语气。",
+      "level": 6
+    },
+    {
+      "id": "expr:duan-le-lian-xi",
+      "term": "断了联系",
+      "pinyin": "duàn le lián xì",
+      "meaningEn": "lost contact; cut off communication",
+      "register": "spoken",
+      "example": "高中毕业以后，我和他就断了联系。",
+      "exampleEn": "After graduating high school, he and I lost contact.",
+      "meaningZh": "不再联系，音信全无",
+      "usageNote": "中性的说法，描述人和人之间突然不再来往，不带责怪意味。",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-fei-hua",
+      "term": "别废话",
+      "pinyin": "bié fèi huà",
+      "meaningEn": "cut the nonsense / stop wasting words",
+      "register": "slang",
+      "example": "别废话，到底借不借钱，给句痛快话。",
+      "exampleEn": "Cut the nonsense — are you lending the money or not? Give me a straight answer.",
+      "meaningZh": "让对方别绕弯子，直接说重点",
+      "usageNote": "熟人之间着急时用，语气偏冲，对长辈或陌生人说会显得不礼貌。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:nao-xin",
+    "expr:bie-da-cha",
+    "expr:gan-qiao"
+  ],
+  "mission": {
+    "question": "你觉得那个群友真的是杰姐安排的内鬼，还是有人故意栽赃，想挑拨江屿和杰姐？说到底，你站哪边？",
+    "questionEn": "Do you think the group member really is Jiejie's mole, or is someone framing her to sow discord between Jiangyu and his manager? Whose side are you on?",
+    "mustUse": [
+      "expr:shuo-dao-di",
+      "expr:liang-hong-deng"
+    ],
+    "starter": "说到底，我觉得……",
+    "partnerRole": "xiaoyu"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-14T08:10:18.195Z",
+  "grading": {
+    "knownCoverage": 0.9032258064516129,
+    "challengeShare": 0.11662531017369727,
+    "coverageByLevel": {
+      "1": 0.598014888337469,
+      "2": 0.7121588089330024,
+      "3": 0.8188585607940446,
+      "4": 0.8610421836228288,
+      "5": 0.8833746898263027,
+      "6": 0.9032258064516129,
+      "7": 0.9652605459057072
+    },
+    "aboveLevel": [
+      "粉丝",
+      "账号",
+      "删",
+      "泄",
+      "当晚",
+      "素材",
+      "备份",
+      "粉",
+      "坑",
+      "人身",
+      "攻",
+      "销",
+      "而已",
+      "盗",
+      "经",
+      "头条",
+      "栽",
+      "挑拨"
+    ],
+    "gradedAt": "2026-12-14T08:10:18.201Z"
+  }
+}

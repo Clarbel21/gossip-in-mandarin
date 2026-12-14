@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "id": "dating-01-038",
+  "seriesId": "dating-01",
+  "episode": 38,
+  "level": 6,
+  "title": "这个老师有点眼熟",
+  "teaser": "小雅的相亲对象，居然是Coco大学的论文导师？火锅桌上越对越不对劲。",
+  "teaserEn": "Xiaoya's blind date turns out to be Coco's college thesis advisor — and he wants to bring a 'special student' to hotpot.",
+  "previously": "小雅说下次要带一个人来，照片一发出去，Coco秒回：这不是我大学的论文导师吗？",
+  "cast": [
+    {
+      "id": "susu",
+      "name": "苏苏",
+      "role": "银行理财经理",
+      "voice": "zh-CN-XiaoxuanNeural"
+    },
+    {
+      "id": "acheng",
+      "name": "阿诚",
+      "role": "健身教练",
+      "voice": "zh-CN-YunyeNeural"
+    },
+    {
+      "id": "xiaoya",
+      "name": "小雅",
+      "role": "律师，离过婚",
+      "voice": "zh-CN-XiaomoNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "acheng",
+      "text": "先别涮了先别涮，我把Coco的毕业合照和小雅的照片并排放，你们看。",
+      "en": "Stop eating for a sec, I put Coco's graduation photo next to Xiaoya's picture. Look.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "别打岔，好好吃你的毛肚。",
+      "en": "Stop interrupting, just eat your beef tripe.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-da-cha"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "真的！你看这两张脸，一模一样，是同一个人啊！",
+      "en": "Seriously! Look at these two faces, they're identical. It's the same guy!",
+      "tone": "surprised",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "本来就是同一个人。苏苏她妈人才库介绍的，一个大学老师，上回辩论吵了一架，之后就没了下文。",
+      "en": "It was always the same person. Susu's mom's matchmaking database introduced him — a professor. We argued in a debate once, then nothing came of it.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "等一下，我妈电话……喂？妈，我吃饭呢——什么？",
+      "en": "Wait, my mom's calling... Hello? Mom, I'm eating — what?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "她说听说小雅那边有动静，让我提醒一句，风声别太大。多谢提醒，我自己的八卦我自己不知道？",
+      "en": "She heard things were stirring with Xiaoya and told me to remind her to keep it quiet. Thanks for the heads-up — like I don't know my own gossip?",
+      "tone": "confiding",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duo-xie-ti-xing"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们家消息也太灵通了吧，情报网比银行系统还快。",
+      "en": "Your family's intel network is faster than a bank's system.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "打住。我就问一句，吵翻的人突然回头示好，图什么？",
+      "en": "Hold it. One question: why would someone who fought with me suddenly come back being nice?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "按我的经验，这事儿没这么简单，无风不起浪啊。",
+      "en": "In my experience, there's no smoke without fire here.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:wu-feng-bu-qi-lang"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我来排时间线：上周他加我微信，前天Coco在群里发过合照，昨天他就约我。",
+      "en": "Timeline: last week he added me on WeChat, the day before yesterday Coco posted the group photo, yesterday he asked me out.",
+      "tone": "setup",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "要么是Coco背后给谁下绊子，要么，他压根没认出照片里我们仨的关系。",
+      "en": "Either Coco is secretly sabotaging someone, or — he simply never realized we three are connected.",
+      "tone": "twist",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:xia-ban-zi"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们怎么这样，Coco没那个心思！有一说一，她就是随口一提的事。",
+      "en": "How can you two be like this? Coco means no harm! Honestly, she just mentioned it in passing.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:you-yi-shuo-yi"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "证据呢？",
+      "en": "Where's the evidence?",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "综合评分一下哈：要是这位老师在自己学生面前吃得开、人脉又广，说不定想借小雅这层关系拉近和学生的距离。",
+      "en": "Let me score this: if the professor is popular with his students and well-connected, maybe he wants to use Xiaoya to get closer to them.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:chi-de-kai"
+      ]
+    },
+    {
+      "speaker": "acheng",
+      "text": "有道理啊，老师请学生吃火锅，再顺便认识学生的人脉，多正常。",
+      "en": "Makes sense — teacher treats his students to hotpot, gets to know their connections. Totally normal.",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "说句不好听的，师生关系拖到毕业以后才来示好，怎么听怎么别扭。",
+      "en": "To put it bluntly, a teacher making moves only after his student graduates — it sounds off no matter how you hear it.",
+      "tone": "annoyed",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:shuo-ju-bu-hao-ting-de"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "往好了说是变相相亲，往坏了说，就是想找回辩论输掉的面子。",
+      "en": "Best case, it's matchmaking in disguise. Worst case, he just wants to save face from losing that debate.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "susu",
+      "text": "哈哈，你这是给人家列了张风险清单……不过说真的，你要真闹心就来找我，我帮你把关。",
+      "en": "Haha, you just gave him a risk checklist... But really, if it ever gets too stressful, come to me, I'll help you vet him.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "我？闹心的应该是你妈的人才库吧，连老师都能捞出来。",
+      "en": "Me? The stressed-out one should be your mom's database — it even fishes out professors.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:nao-xin"
+      ]
+    },
+    {
+      "speaker": "susu",
+      "text": "哎我妈又来了，电话……喂，妈？什么？老师下周想一起吃火锅？",
+      "en": "Ugh, my mom again... Hello? What? The professor wants a hotpot together next week?",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "susu",
+      "text": "他说要带一位特别的学生，问我认不认识，还问名字。",
+      "en": "He says he'll bring a special student and asked if I know her — asked for the name.",
+      "tone": "confiding",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "哪个学生，报出来。",
+      "en": "Which student? Name her.",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "susu",
+      "text": "老师原话：我那个特别优秀的学生，Coco。",
+      "en": "The professor's exact words: my particularly outstanding student — Coco.",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "acheng",
+      "text": "不会吧？！",
+      "en": "No way?!",
+      "tone": "surprised",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "全桌筷子都停了。这顿火锅，看来得去。",
+      "en": "Everyone's chopsticks just froze. Looks like I do have to go to this hotpot.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "acheng",
+      "text": "你们说，Coco知道自己被叫'特别的学生'吗？",
+      "en": "Do you think Coco knows she's been called a 'special student'?",
+      "tone": "curious",
+      "pauseAfterMs": 0
+    },
+    {
+      "speaker": "xiaoya",
+      "text": "苏苏，换你，你会当面问破，还是装不知道，看老师怎么演？",
+      "en": "Susu, what about you — would you call him out on the spot, or play dumb and watch the show?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:wu-feng-bu-qi-lang",
+      "term": "无风不起浪",
+      "pinyin": "wú fēng bù qǐ làng",
+      "meaningEn": "there's no smoke without fire; rumors usually have some basis",
+      "register": "spoken",
+      "example": "大家都在传他要辞职，我猜无风不起浪，他自己肯定先有动作了。",
+      "exampleEn": "Everyone says he's quitting. I bet there's no smoke without fire — he must have done something already.",
+      "meaningZh": "事情的发生总有原因，传言不会凭空出现",
+      "usageNote": "Used when suspecting a rumor has some truth behind it; neutral, conversational tone.",
+      "level": 6
+    },
+    {
+      "id": "expr:duo-xie-ti-xing",
+      "term": "多谢提醒",
+      "pinyin": "duōxiè tíxǐng",
+      "meaningEn": "thanks for the heads-up (often said sarcastically)",
+      "register": "spoken",
+      "example": "他跟我说开会别迟到——多谢提醒，我干了五年还不知道吗？",
+      "exampleEn": "He told me not to be late for the meeting — thanks for the tip, I've only been here five years.",
+      "meaningZh": "感谢对方的提醒，常带讽刺语气",
+      "usageNote": "Usually sincere, but very often sarcastic when someone tells you something obvious. Tone decides.",
+      "level": 5
+    },
+    {
+      "id": "expr:chi-de-kai",
+      "term": "吃得开",
+      "pinyin": "chī de kāi",
+      "meaningEn": "to be popular and well-accepted in some circle; to have clout",
+      "register": "spoken",
+      "example": "他嘴甜会来事儿，在哪个公司都吃得开。",
+      "exampleEn": "He's smooth and pleasant, so he gets along well wherever he works.",
+      "meaningZh": "在某个圈子里受欢迎、行得通",
+      "usageNote": "Positive or neutral, describes someone who gets along and is influential somewhere.",
+      "level": 6
+    },
+    {
+      "id": "expr:bie-da-cha",
+      "term": "别打岔",
+      "pinyin": "bié dǎchà",
+      "meaningEn": "stop interrupting; don't change the subject",
+      "register": "spoken",
+      "example": "别打岔，我还没说完呢，你先听我把话说清楚。",
+      "exampleEn": "Don't interrupt — I haven't finished, so let me get this out first.",
+      "meaningZh": "别打断别人说话或岔开话题",
+      "usageNote": "Slightly blunt but not rude; used to pull a conversation back on track.",
+      "level": 5
+    },
+    {
+      "id": "expr:you-yi-shuo-yi",
+      "term": "有一说一",
+      "pinyin": "yǒu yī shuō yī",
+      "meaningEn": "to be honest, to speak objectively; 'let's be fair'",
+      "register": "slang",
+      "example": "有一说一，这家店的菜不算便宜，但味道确实在线。",
+      "exampleEn": "To be fair, this place isn't cheap, but the food is genuinely good.",
+      "meaningZh": "实事求是地说话，不夸大不偏袒",
+      "usageNote": "Very common online and in chat; signals you're about to give an honest, fair take.",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-ju-bu-hao-ting-de",
+      "term": "说句不好听的",
+      "pinyin": "shuō jù bù hǎotīng de",
+      "meaningEn": "to put it bluntly; if I may say something unpleasant",
+      "register": "spoken",
+      "example": "说句不好听的，你再这么熬夜，身体迟早出问题。",
+      "exampleEn": "To put it bluntly, if you keep staying up this late, your health will break down sooner or later.",
+      "meaningZh": "提前打招呼，下面要说不太中听的话",
+      "usageNote": "A softener before blunt criticism; polite way to warn you're about to be harsh.",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:xia-ban-zi",
+    "expr:nao-xin"
+  ],
+  "mission": {
+    "question": "小雅该不该去赴这个'带学生'的火锅局？要是你，你会当面问破，还是装不知道看老师怎么演？",
+    "questionEn": "Should Xiaoya go to the hotpot where the teacher brings his 'special student'? Would you call him out on the spot, or play dumb and watch the show?",
+    "mustUse": [
+      "expr:you-yi-shuo-yi",
+      "expr:shuo-ju-bu-hao-ting-de"
+    ],
+    "starter": "有一说一，我要是小雅，我肯定……",
+    "partnerRole": "xiaoya"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-14T08:02:08.780Z",
+  "grading": {
+    "knownCoverage": 0.9219512195121952,
+    "challengeShare": 0.1,
+    "coverageByLevel": {
+      "1": 0.5853658536585366,
+      "2": 0.724390243902439,
+      "3": 0.8390243902439024,
+      "4": 0.8804878048780488,
+      "5": 0.9,
+      "6": 0.9219512195121952,
+      "7": 0.975609756097561
+    },
+    "aboveLevel": [
+      "涮",
+      "排放",
+      "文",
+      "动静",
+      "八卦",
+      "不知",
+      "灵通",
+      "情报",
+      "心思",
+      "火锅",
+      "顺便",
+      "别扭",
+      "清单",
+      "说真的",
+      "把关",
+      "捞",
+      "哎",
+      "当面"
+    ],
+    "gradedAt": "2026-12-14T08:02:08.785Z"
+  }
+}

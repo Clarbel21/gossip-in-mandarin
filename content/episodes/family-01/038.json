@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 2,
+  "id": "family-01-038",
+  "seriesId": "family-01",
+  "episode": 38,
+  "level": 6,
+  "title": "全家聚齐前的小动作",
+  "teaser": "姥姥发话周末全家聚齐，三个人嘴上答应得快，背地里已经开始各自动作。",
+  "teaserEn": "Grandma orders the whole family to gather this weekend—but behind the scenes, everyone's already making their own moves.",
+  "previously": "清明扫墓时二舅提到后山一座姓陈的坟，跟五十年没联系的姨姥姥家有关。姥姥下令周末全家聚齐，可二舅那边还得有人盯着。",
+  "cast": [
+    {
+      "id": "jiajia",
+      "name": "佳佳",
+      "role": "表姐，在杭州做UI设计",
+      "voice": "zh-CN-XiaoyiNeural"
+    },
+    {
+      "id": "haohao",
+      "name": "浩浩",
+      "role": "表弟，刚毕业，在家考公",
+      "voice": "zh-CN-YunxiaNeural"
+    },
+    {
+      "id": "sanyi",
+      "name": "三姨",
+      "role": "浩浩的妈妈，退休会计，家族消息中心",
+      "voice": "zh-CN-XiaoqiuNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "jiajia",
+      "text": "你看群了没？姥姥刚发了条六十秒的语音，周末全家聚齐，谁都别请假。",
+      "en": "Did you check the group? Grandma just sent a 60-second voice message—whole family gathering this weekend, no excuses allowed.",
+      "tone": "hook",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "看到了，服了。一聚齐，全家围着我问考公进度，我得提前编好词儿。",
+      "en": "Saw it. Great. Once we're all together, the whole family will grill me about my civil-service exam prep. I need to rehearse my answers.",
+      "tone": "annoyed",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你就说复习到瓶颈期了，谁追问你都摇头，多省事。",
+      "en": "Just say you've hit a plateau. Shake your head whenever anyone pushes—saves you the trouble.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "那二舅那边呢？说好有人盯着的，他要真周末先动手怎么办？",
+      "en": "What about Second Uncle? Someone was supposed to keep an eye on him—what if he makes a move before the weekend?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我在群里问谁来盯，他回了句'我自有安排'，然后就没下文了。",
+      "en": "I asked in the group who'd watch him. He replied 'I have my own arrangements'—and that was that.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "这不是踢皮球吗？问题踢回去了，谁也没接住。",
+      "en": "Isn't that just passing the buck? He kicked the question right back and nobody caught it.",
+      "tone": "surprised",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:ti-pi-qiu"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "对，现在群里安静得跟没人似的，就等姥姥拍板。",
+      "en": "Exactly. Now the group's dead silent, everyone waiting for Grandma to make the call.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "sanyi",
+      "text": "佳佳呀，王浩，我跟你们讲，这顿饭八成就是走个形式。",
+      "en": "Jiajia, Wang Hao, let me tell you—this dinner is, most likely, just for show.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:ba-cheng"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，你怎么又拉小群，你说姥姥心里已经有主意了？",
+      "en": "Mom, why another side group? So you're saying Grandma's already made up her mind?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我当了三十年会计，谁家里账上有事，我看得出来。你们俩放宽心。",
+      "en": "I did accounting for thirty years—I can tell when something's off in a family's books. You two can relax.",
+      "tone": "confiding",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:fang-kuan-xin"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "三姨，那你打算怎么办？总不能光等着吧。",
+      "en": "Auntie, so what's your plan? We can't just sit and wait, right?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "我有我的路子，老家那边我托人慢慢打听，你们年轻人不懂这个。",
+      "en": "I have my channels. I've asked people back home to quietly dig around—you young folks don't get this stuff.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "妈，我小声点啊——我刚才听见你打电话，二舅想周末先来咱家住一晚？",
+      "en": "Mom, keeping my voice down—I overheard you on the phone. Second Uncle wants to come stay over at our place this weekend?",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "sanyi",
+      "text": "他爱来不来，犯不着咱们操心。谁家还没个急事。",
+      "en": "He can come or not, it's not our business to worry about. Everyone has their own urgent matters.",
+      "tone": "deadpan",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:fan-bu-zhao"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "姐你注意到没有，她嘴上这么说，刚才挂电话之前语气明明有点慌。",
+      "en": "Sis, did you notice? She says that, but right before hanging up her tone was clearly a bit rattled.",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我听出来了。二舅主动上门，又提陈家旧事，没准儿是想先摸姥姥的口风。",
+      "en": "I heard it too. Second Uncle offering to visit, bringing up the Chen family—maybe he wants to sound out Grandma first.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:mei-zhunr"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "你又来了，人家来住一晚你也分析，你是不是专门找茬？",
+      "en": "Here you go again. The guy stays one night and you're analyzing it—are you just picking at everything?",
+      "tone": "teasing",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:zhao-cha"
+      ]
+    },
+    {
+      "speaker": "jiajia",
+      "text": "哟，多谢提醒，那我随口一问，你不爱听就当我没说。",
+      "en": "Oh, thanks for the tip. Then it was just a casual question—if you don't like it, pretend I never said it.",
+      "tone": "teasing",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duo-xie-ti-xing"
+      ]
+    },
+    {
+      "speaker": "haohao",
+      "text": "行行行，不过说真的，他到底图什么，谁也说不准。",
+      "en": "Fine, fine. But seriously, what he's really after—nobody can say for sure.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shuo-bu-zhun"
+      ]
+    },
+    {
+      "speaker": "sanyi",
+      "text": "这么着，周末二舅来我家，我稳住他，你们俩别乱插手。",
+      "en": "Here's the plan: Second Uncle comes to my place this weekend, I'll keep him steady—you two don't meddle.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "那我周末回常州，顺路去趟老家，就当回去看看，谁也挑不出毛病。",
+      "en": "Then I'll go back to Changzhou this weekend and swing by the old hometown on the way—just a visit, nobody can fault that.",
+      "tone": "setup",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "sanyi",
+      "text": "哎，这才差不多。记住，都稳着点，别打草惊蛇。",
+      "en": "Hey, now that's more like it. Remember, everyone stay calm—don't alert them and tip our hand.",
+      "tone": "confiding",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "haohao",
+      "text": "你们安排你们的，我顺便查查那个陈之远是干嘛的，反正我备考也需要休息。",
+      "en": "You two do your thing. I'll look into what this Chen Zhiyuan does—besides, I need breaks from studying anyway.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "你就说吧，早就在查了，还装。",
+      "en": "Admit it—you've been digging already. Quit pretending.",
+      "tone": "teasing",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "jiajia",
+      "text": "等等，大舅妈刚私聊我，就一句话：周末别跟着你三姨乱跑，来了她单独跟我说。",
+      "en": "Wait—Aunt Dajiuma just messaged me privately, one line: don't run around with Third Aunt this weekend, she'll talk to me alone when I arrive.",
+      "tone": "twist",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "haohao",
+      "text": "不会吧，她跟三姨平时不是挺好吗？这话什么意思？",
+      "en": "No way—isn't she usually on good terms with Third Aunt? What's that supposed to mean?",
+      "tone": "surprised",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "jiajia",
+      "text": "我也不知道，她说有些事你妈和三姨不知道。你们说，我该听谁的？",
+      "en": "I don't know either. She said some things even Mom and Third Aunt don't know. So tell me—whose side should I take?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:ti-pi-qiu",
+      "term": "踢皮球",
+      "pinyin": "tī pí qiú",
+      "meaningEn": "to pass the buck; to kick responsibility back and forth",
+      "register": "spoken",
+      "example": "我去三个部门问这个手续，他们来回踢皮球，谁都不肯管。",
+      "exampleEn": "I asked three departments about this procedure; they just passed the buck back and forth, none willing to handle it.",
+      "meaningZh": "互相推卸责任，把问题推来推去",
+      "usageNote": "Common and mildly critical; describes people or offices dodging responsibility. Not rude, but implies blame.",
+      "level": 6
+    },
+    {
+      "id": "expr:fang-kuan-xin",
+      "term": "放宽心",
+      "pinyin": "fàng kuān xīn",
+      "meaningEn": "don't worry; put your mind at ease",
+      "register": "spoken",
+      "example": "手术很常规的，医生说问题不大，你放宽心。",
+      "exampleEn": "The surgery is routine; the doctor said it's nothing serious, so put your mind at ease.",
+      "meaningZh": "别担心，安心",
+      "usageNote": "Warm and reassuring; used to comfort someone who's anxious. Very polite and friendly.",
+      "level": 5
+    },
+    {
+      "id": "expr:ba-cheng",
+      "term": "八成",
+      "pinyin": "bā chéng",
+      "meaningEn": "most likely; probably (80% sure)",
+      "register": "spoken",
+      "example": "他没回消息，八成又在开会，别催他。",
+      "exampleEn": "He hasn't replied—most likely he's in a meeting again. Don't rush him.",
+      "meaningZh": "很可能，大概",
+      "usageNote": "Everyday way to express a strong guess, more confident than 也许. Casual, common in speech.",
+      "level": 5
+    },
+    {
+      "id": "expr:fan-bu-zhao",
+      "term": "犯不着",
+      "pinyin": "fàn bu zháo",
+      "meaningEn": "not worth it; no need to (bother)",
+      "register": "spoken",
+      "example": "为这点小事跟他吵，犯不着，忍忍就过去了。",
+      "exampleEn": "Arguing with him over such a small thing isn't worth it—just let it go.",
+      "meaningZh": "不值得，没必要",
+      "usageNote": "Casual; often used to dismiss something as not worth the trouble. Tone can sound a bit dismissive.",
+      "level": 6
+    },
+    {
+      "id": "expr:mei-zhunr",
+      "term": "没准儿",
+      "pinyin": "méi zhǔnr",
+      "meaningEn": "maybe; quite possibly",
+      "register": "spoken",
+      "example": "今天云这么厚，没准儿晚上真会下雨，带把伞吧。",
+      "exampleEn": "The clouds are so thick today—it might actually rain tonight. Bring an umbrella.",
+      "meaningZh": "有可能，说不定",
+      "usageNote": "Very colloquial northern-flavored but standard; expresses an open possibility, casual tone.",
+      "level": 5
+    },
+    {
+      "id": "expr:duo-xie-ti-xing",
+      "term": "多谢提醒",
+      "pinyin": "duō xiè tí xǐng",
+      "meaningEn": "thanks for the heads-up (often sarcastic)",
+      "register": "spoken",
+      "example": "你说这道题太难？多谢提醒，我现在才发现。",
+      "exampleEn": "You're telling me this question is hard? Thanks for the heads-up—I only just figured that out.",
+      "meaningZh": "谢谢你的提醒（常带反讽）",
+      "usageNote": "Polite on the surface; among friends it's often ironic, meaning 'I didn't need you to tell me that.'",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:shuo-bu-zhun",
+    "expr:zhao-cha"
+  ],
+  "mission": {
+    "question": "大舅妈偷偷跟佳佳说'别跟着三姨乱跑'，你觉得她是真心护着晚辈，还是想抢在别人前面把陈家的事捂住？",
+    "questionEn": "Aunt Dajiuma secretly told Jiajia 'don't follow your Third Aunt around'—do you think she's genuinely protecting the younger generation, or trying to cover up the Chen family matter before anyone else digs into it?",
+    "mustUse": [
+      "expr:ti-pi-qiu",
+      "expr:mei-zhunr"
+    ],
+    "starter": "我觉得大舅妈是……因为如果她真不想让人查，她大可以……",
+    "partnerRole": "haohao"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-14T08:08:08.771Z",
+  "grading": {
+    "knownCoverage": 0.9355555555555556,
+    "challengeShare": 0.09111111111111111,
+    "coverageByLevel": {
+      "1": 0.64,
+      "2": 0.78,
+      "3": 0.8488888888888889,
+      "4": 0.8955555555555555,
+      "5": 0.9133333333333333,
+      "6": 0.9355555555555556,
+      "7": 0.9844444444444445
+    },
+    "aboveLevel": [
+      "进度",
+      "瓶颈",
+      "追问",
+      "省事",
+      "盯",
+      "文",
+      "拍板",
+      "看得出",
+      "路子",
+      "操心",
+      "语气",
+      "说真的",
+      "插手",
+      "顺路",
+      "出毛病",
+      "哎",
+      "惊",
+      "顺便",
+      "之",
+      "不知"
+    ],
+    "gradedAt": "2026-12-14T08:08:08.780Z"
+  }
+}

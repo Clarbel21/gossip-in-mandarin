@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "id": "neighbors-01-039",
+  "seriesId": "neighbors-01",
+  "episode": 39,
+  "level": 6,
+  "title": "王奶奶弟弟上门了",
+  "teaser": "王奶奶的弟弟提前杀到杭州，开口就问孙建国住哪，四个人的闲聊瞬间变成全员紧张。",
+  "teaserEn": "Wang Nainai's brother shows up two weeks early and asks straight out where Sun Jianguo lives — and the whole lobby goes on high alert.",
+  "previously": "邮局送来一封一九八六年从西藏寄给王奶奶的信，刘阿姨念完后，王奶奶的弟弟在视频里说下个月要亲自来，见见那个姓孙的。",
+  "cast": [
+    {
+      "id": "laochen",
+      "name": "老陈",
+      "role": "楼下快递驿站老板",
+      "voice": "zh-CN-YunzeNeural"
+    },
+    {
+      "id": "liuayi",
+      "name": "刘阿姨",
+      "role": "退休小学老师，业主群群主，广场舞领队",
+      "voice": "zh-CN-XiaozhenNeural"
+    },
+    {
+      "id": "xiaotang",
+      "name": "小唐",
+      "role": "自由插画师，刚搬进6号楼302",
+      "voice": "zh-CN-XiaomengNeural"
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "xiaotang",
+      "text": "老陈叔，不好了，那个小伙子没在群里露面之前，先在你门口出现过了！",
+      "en": "Uncle Chen, bad news — that young guy showed up at your door before anyone even spotted him in the group chat!",
+      "tone": "hook",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "嗯……小唐啊，慢点说。你是说他今天真到杭州了？",
+      "en": "Hmm... Xiao Tang, slow down. You're saying he really got to Hangzhou today?",
+      "tone": "curious",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "王奶奶亲口说的！他视频里明明讲下个月才来，这不是耍我呢吗？",
+      "en": "Wang Nainai said it herself! He clearly said in the video he'd come next month — is he messing with us?",
+      "tone": "surprised",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:shua-wo-ne"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "绝了，说下个月，今天就到。不过我可什么都没说啊——他今早确实在我这儿取过一个包裹。",
+      "en": "Unbelievable — says next month, shows up today. But I didn't say anything, okay? He did pick up a package here this morning.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:jue-le"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "包裹？谁寄的？",
+      "en": "A package? Who sent it?",
+      "tone": "curious",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "laochen",
+      "text": "寄件地址是西藏。签收人一栏还是手写的，一笔一划，特别用力。我这快递看了二十年，一看就知道来者不善。",
+      "en": "It was mailed from Tibet. The signature line was handwritten, every stroke pressed hard. I've been handling parcels for twenty years — one look and I could tell this one was trouble.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:lai-zhe-bu-shan"
+      ]
+    },
+    {
+      "speaker": "liuayi",
+      "text": "别废话了你们俩，我刚才在花园里真碰上他了！",
+      "en": "Stop yakking, you two — I literally ran into him in the garden just now!",
+      "tone": "excited",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:bie-fei-hua"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "然后呢然后呢？他说什么了？",
+      "en": "And then? What did he say?",
+      "tone": "curious",
+      "pauseAfterMs": 150
+    },
+    {
+      "speaker": "liuayi",
+      "text": "人家开口第一句就是：请问，孙建国是住这栋楼吗？我当场装傻，随手一指——喏，5号楼！",
+      "en": "His very first words were: Excuse me, does Sun Jianguo live in this building? I played dumb on the spot and just pointed — there, Building 5!",
+      "tone": "teasing",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "liuayi",
+      "text": "我算是给孙大爷卖了个大人情，他回头知道了不得念我一辈子好？",
+      "en": "I basically did Old Sun a huge favor. When he finds out, won't he be grateful to me for life?",
+      "tone": "excited",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "阿姨……小声点，四十年前到底出什么事了啊？",
+      "en": "Auntie... keep it down. What actually happened forty years ago?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "这个嘛……说句不好听的，这事儿连我也只听了个尾巴。",
+      "en": "Well... to put it bluntly, even I only heard the tail end of this story.",
+      "tone": "confiding",
+      "pauseAfterMs": 500,
+      "targets": [
+        "expr:shuo-ju-bu-hao-ting-de"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "这封信压了三十八年才寄到，就跟包裹上贴了张滞留的条子似的。有些人心里的话，一直没派送出去。",
+      "en": "That letter sat for thirty-eight years before it was delivered — like a parcel with a 'held in transit' sticker on it. Some things people carry in their hearts never got delivered.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "可是阿姨，万一人家回头查监控，或者直接撞上孙大爷本人呢？",
+      "en": "But Auntie, what if he checks the security cameras later, or runs straight into Old Sun himself?",
+      "tone": "annoyed",
+      "pauseAfterMs": 250
+    },
+    {
+      "speaker": "liuayi",
+      "text": "哎，你先听我说完！我就是碰运气，赌他人生地不熟，找不着北。",
+      "en": "Hey, let me finish first! I was just rolling the dice, betting he doesn't know the area and can't find his way around.",
+      "tone": "annoyed",
+      "pauseAfterMs": 300,
+      "targets": [
+        "expr:peng-yun-qi",
+        "expr:ni-xian-ting-wo-shuo-wan"
+      ]
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "……行吧，多谢提醒——可惜你这么一说，我心里更没底了。",
+      "en": "...Fine. Thanks for the heads-up — shame that hearing it just made me even more nervous.",
+      "tone": "deadpan",
+      "pauseAfterMs": 400,
+      "targets": [
+        "expr:duo-xie-ti-xing"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "不瞒你说，刚才那小伙子走的时候，在门口回头看了我一眼，还笑了一下。",
+      "en": "I won't hide it from you — when that young man left just now, he looked back at me at the door and smiled.",
+      "tone": "confiding",
+      "pauseAfterMs": 600,
+      "targets": [
+        "expr:bu-man-ni-shuo"
+      ]
+    },
+    {
+      "speaker": "laochen",
+      "text": "那个笑不像找人，倒像是早知道我们会紧张似的。",
+      "en": "That smile wasn't someone looking for a person — it was more like he already knew we'd be nervous.",
+      "tone": "twist",
+      "pauseAfterMs": 500
+    },
+    {
+      "speaker": "laochen",
+      "text": "刘姨，你真把他糊弄住了？",
+      "en": "Auntie Liu, are you sure you actually fooled him?",
+      "tone": "curious",
+      "pauseAfterMs": 400
+    },
+    {
+      "speaker": "liuayi",
+      "text": "那当然……他……他问我姓什么来着。",
+      "en": "Of course... he... he did ask what my name was.",
+      "tone": "surprised",
+      "pauseAfterMs": 600
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "我就不该问。问了心里更慌了。",
+      "en": "I shouldn't have asked. Now I'm even more rattled.",
+      "tone": "thoughtful",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "嘘——门帘动了。",
+      "en": "Shh — the curtain's moving.",
+      "tone": "hook",
+      "pauseAfterMs": 700
+    },
+    {
+      "speaker": "liuayi",
+      "text": "不用指5号楼了——孙建国，是不是就住这栋楼？",
+      "en": "\"No need to point me to Building 5 — Sun Jianguo, doesn't he live right here in this building?\"",
+      "tone": "twist",
+      "pauseAfterMs": 800
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "（齐刷刷低头扫件）扫件，我在扫件，谁都别理我。",
+      "en": "(All three look down and scan parcels) Scanning, I'm scanning, nobody talk to me.",
+      "tone": "deadpan",
+      "pauseAfterMs": 300
+    },
+    {
+      "speaker": "laochen",
+      "text": "（小声）我可什么都没说啊。",
+      "en": "(quietly) I never said a word, okay?",
+      "tone": "confiding",
+      "pauseAfterMs": 200
+    },
+    {
+      "speaker": "xiaotang",
+      "text": "要是换成你在现场，你会接他这句话，还是也低头假装扫件？",
+      "en": "If you were there, would you answer his question, or look down and pretend to scan a parcel too?",
+      "tone": "invite",
+      "pauseAfterMs": 0
+    }
+  ],
+  "targets": [
+    {
+      "id": "expr:shua-wo-ne",
+      "term": "耍我呢",
+      "pinyin": "shuǎ wǒ ne",
+      "meaningEn": "are you messing with me? / you're pulling my leg",
+      "register": "spoken",
+      "example": "你说票已经买好了？系统里根本查不到，耍我呢？",
+      "exampleEn": "You said the tickets were bought? They're not in the system at all — are you messing with me?",
+      "meaningZh": "是在捉弄、戏弄我吗",
+      "usageNote": "口语，带不满或惊讶的质问，熟人之间用，不算粗俗但有点冲。",
+      "level": 5
+    },
+    {
+      "id": "expr:jue-le",
+      "term": "绝了",
+      "pinyin": "jué le",
+      "meaningEn": "unbelievable / amazing / too much",
+      "register": "slang",
+      "example": "他半夜三点发消息约开会，真是绝了。",
+      "exampleEn": "He messaged to schedule a meeting at 3 a.m. — unbelievable.",
+      "meaningZh": "太厉害、太离谱了，可夸可叹",
+      "usageNote": "非常口语，夸人和吐槽都能用，语气轻，年轻人和长辈都常说。",
+      "level": 5
+    },
+    {
+      "id": "expr:lai-zhe-bu-shan",
+      "term": "来者不善",
+      "pinyin": "lái zhě bù shàn",
+      "meaningEn": "the newcomer has bad intentions / comes with hostility",
+      "register": "neutral",
+      "example": "他一进门就摔文件，我看是来者不善。",
+      "exampleEn": "He slammed documents down the moment he walked in — clearly here for a fight.",
+      "meaningZh": "来的人不怀好意",
+      "usageNote": "常和'善者不来'连用，形容来人气势不对，书面口语都可以，略带紧张感。",
+      "level": 6
+    },
+    {
+      "id": "expr:shuo-ju-bu-hao-ting-de",
+      "term": "说句不好听的",
+      "pinyin": "shuō jù bù hǎo tīng de",
+      "meaningEn": "to put it bluntly / not to mince words",
+      "register": "spoken",
+      "example": "说句不好听的，这方案再不改，客户肯定跑。",
+      "exampleEn": "To be blunt, if this proposal doesn't change, the client's gone.",
+      "meaningZh": "提前打个招呼，下面的话可能不好听",
+      "usageNote": "说批评或残酷实话前的缓冲语，礼貌但有分量，长辈常用。",
+      "level": 5
+    },
+    {
+      "id": "expr:bie-fei-hua",
+      "term": "别废话",
+      "pinyin": "bié fèi huà",
+      "meaningEn": "cut the chatter / stop wasting time",
+      "register": "spoken",
+      "example": "别废话了，医生怎么说你就怎么做。",
+      "exampleEn": "Cut the chatter — do exactly what the doctor said.",
+      "meaningZh": "别啰嗦，赶紧说正事",
+      "usageNote": "直率甚至有点冲，熟人急的时候用，对长辈说会显得没礼貌。",
+      "level": 5
+    },
+    {
+      "id": "expr:peng-yun-qi",
+      "term": "碰运气",
+      "pinyin": "pèng yùn qì",
+      "meaningEn": "to take one's chances / try one's luck",
+      "register": "spoken",
+      "example": "没预约我也去了，想着碰碰运气。",
+      "exampleEn": "I went without a booking, figuring I'd try my luck.",
+      "meaningZh": "没把握，靠运气试试",
+      "usageNote": "中性偏口语，承认自己没什么把握，语气坦然。",
+      "level": 5
+    },
+    {
+      "id": "expr:ni-xian-ting-wo-shuo-wan",
+      "term": "你先听我说完",
+      "pinyin": "nǐ xiān tīng wǒ shuō wán",
+      "meaningEn": "hear me out first",
+      "register": "spoken",
+      "example": "你先听我说完，我辞职不是一时冲动。",
+      "exampleEn": "Hear me out — I didn't quit on a whim.",
+      "meaningZh": "先别打断，让我把话说完",
+      "usageNote": "被打断时急着辩解用，带一点着急或委屈的语气。",
+      "level": 5
+    },
+    {
+      "id": "expr:bu-man-ni-shuo",
+      "term": "不瞒你说",
+      "pinyin": "bù mán nǐ shuō",
+      "meaningEn": "to be honest with you / I won't hide it from you",
+      "register": "spoken",
+      "example": "不瞒你说，这个月我工资已经见底了。",
+      "exampleEn": "I won't hide it from you — my salary's already tapped out this month.",
+      "meaningZh": "坦白告诉你（引出秘密或心里话）",
+      "usageNote": "说真心话或秘密前的开场白，语气郑重又亲近。",
+      "level": 5
+    }
+  ],
+  "reviewTargets": [
+    "expr:duo-xie-ti-xing"
+  ],
+  "mission": {
+    "question": "刘阿姨把人往5号楼指算是'卖人情'还是'火上浇油'？如果你是小唐，你会当场拦下来，还是也装没看见？",
+    "questionEn": "Is Aunt Liu pointing the guy to Building 5 'doing a favor' or 'adding fuel to the fire'? If you were Xiao Tang, would you have stopped her or played dumb too?",
+    "mustUse": [
+      "expr:shuo-ju-bu-hao-ting-de"
+    ],
+    "starter": "说句不好听的，我觉得刘阿姨这人情卖得……",
+    "partnerRole": "xiaotang"
+  },
+  "source": {
+    "type": "fiction",
+    "note": "本故事由 AI 根据剧集设定原创，人物与情节均为虚构。",
+    "disclaimer": "虚构故事仅供语言学习使用。"
+  },
+  "createdAt": "2026-12-14T08:11:21.037Z",
+  "grading": {
+    "knownCoverage": 0.9328358208955224,
+    "challengeShare": 0.08706467661691543,
+    "coverageByLevel": {
+      "1": 0.599502487562189,
+      "2": 0.7388059701492538,
+      "3": 0.7910447761194029,
+      "4": 0.8731343283582089,
+      "5": 0.9129353233830846,
+      "6": 0.9328358208955224,
+      "7": 0.9751243781094527
+    },
+    "aboveLevel": [
+      "露面",
+      "栏",
+      "用力",
+      "碰上",
+      "开口",
+      "栋",
+      "情",
+      "滞留",
+      "监控",
+      "哎",
+      "他人",
+      "一眼",
+      "姨",
+      "糊",
+      "换成",
+      "假装"
+    ],
+    "gradedAt": "2026-12-14T08:11:21.043Z"
+  }
+}
