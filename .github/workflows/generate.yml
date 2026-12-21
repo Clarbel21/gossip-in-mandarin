@@ -2,15 +2,11 @@ name: generate episodes
 
 # Writes new episodes with Clarine's LLM key (stored as repo secrets, never in code),
 # commits them to main, then redeploys the website.
-# Runs by itself every night (5 episodes, spread over the series), or by hand:
-# Actions → "generate episodes" → Run workflow.
+# Runs only by hand: Actions → "generate episodes" → Run workflow.
+# The nightly schedule was switched off on 2026-12-21 (Clarine: stop using the
+# Zcode key; every nightly run since 12-15 failed). To bring it back, put a
+# working key in the API_KEY secret and restore the `schedule:` block from git history.
 on:
-  schedule:
-    # GitHub sometimes skips or delays scheduled runs, so there are 3 slots;
-    # a slot does nothing if tonight's episodes are already in.
-    - cron: '17 18 * * *' # 02:17 Asia/Shanghai
-    - cron: '43 20 * * *' # 04:43
-    - cron: '23 23 * * *' # 07:23
   workflow_dispatch:
     inputs:
       series:
