@@ -5,7 +5,7 @@ import { faceFor } from '../lesson/faces.mjs'
 import type { Exercise } from '../lesson/build.mjs'
 import { playComplete, playCorrect, playWrong, setSoundOn, soundOn } from '../lesson/sfx'
 import { assignVoices, zhVoices } from '../tts/voices'
-import { playRecordedLine, stopRecordedLine } from '../tts/recordings'
+import { playRecordedLine, playRecordedText, stopRecordedLine } from '../tts/recordings'
 import { getRecognition, isChromeNotEdge } from '../tts/recognition'
 import { listen, Listening, saidEnough } from '../tts/listen.mjs'
 import { CharacterBust, Scene } from '../components/CharacterAvatar'
@@ -78,12 +78,13 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
     return () => { window.speechSynthesis?.removeEventListener?.('voiceschanged', load); hush(); dropMic() }
   }, [cast])
 
-  // Story lines play in the character's recorded voice; the rest use the device voice.
+  // Story lines, words and examples play in the characters' recorded voices; the device voice is the fallback.
   function say(text?: string, speaker?: string, rate = 1) {
     if (!text) return
     hush()
-    if (!speaker) { sayWithDevice(text, speaker, rate); return }
-    playRecordedLine(text, speaker, rate).then((played) => { if (!played) sayWithDevice(text, speaker, rate) })
+    const line = speaker ? playRecordedLine(text, speaker, rate) : Promise.resolve(false)
+    line.then((played) => played || playRecordedText(text, rate))
+      .then((played) => { if (!played) sayWithDevice(text, speaker, rate) })
   }
 
   function hush() {

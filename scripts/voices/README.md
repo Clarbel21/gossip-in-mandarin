@@ -10,7 +10,12 @@ episodes are recorded, then the site is republished. If a batch fails, run it ag
 |---|---|
 | `cast.json` | each character: gender, the description their voice was made from, and what their clip says |
 | `refs/<id>.flac` | the character's reference clip; every line is spoken in this voice |
-| `record.py` | records, checks and lists the episodes |
+| `record.py` | records and checks episodes, words and example sentences |
+
+**Words and example sentences** (复盘, 表达本, 闪卡, HSK drills, lessons): run the workflow with `words`, or `all`. Each
+text is one file, `words/<hash of the text>.m4a`, so the app needs no list: it asks for a text and uses the device
+voice if there is no file. A story word is said by the character who uses it; drill words go round the whole cast.
+Single words must also have the right tones and are slowed down a little. Edit a text and it needs recording again.
 
 **Checks:** a speech recogniser (SenseVoice) listens to every line, and the voice is compared with the reference
 clip. A line with missing or extra words, or in the wrong voice, is recorded again, up to three times. Lines that
