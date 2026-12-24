@@ -15,7 +15,8 @@ Branch: `claude/recorded-voices` · asked for by Clarine (2026-12-24): "use pre-
 No contract change. `cast[].voice` still names the device-speech voice; recorded voices are in
 `scripts/voices/cast.json`, and `test/recordings.test.js` checks their gender.
 
-**Delivery:** each line's pace follows its `tone` (`PACE` in `record.py`). Voices were picked for lively intonation, and women's
-voices sit at 200 Hz or higher: Clarine found the first take of flat-01 stiff and wants gender to be unmistakable.
+**Voices:** Clarine rejected ready-made voices as too old, so each of the 24 was designed from the character's age and
+personality with Qwen3-TTS: the young sound young, and 周姐, 三姨, 老陈, 老赵 and 刘阿姨 older. She approved them on
+2026-12-24. Every line is checked by a speech recogniser before it is kept.
 
 **Status:** no show is recorded yet. Once this is merged, run **record voices**; the site uses device voices until then.

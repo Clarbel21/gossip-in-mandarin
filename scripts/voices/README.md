@@ -1,28 +1,29 @@
 # Recorded voices
 
-Episodes are read by [Kokoro v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh), an open
-text-to-speech model (Apache 2.0, mainland Mandarin). It runs offline on an ordinary CPU: no key, no
-quota, nothing sent anywhere.
+Episodes are read by [Qwen3-TTS](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base) 1.7B, an open
+text-to-speech model (Apache 2.0). It runs offline on an ordinary CPU: no key, no quota, nothing sent anywhere.
 
-**To record a show:** GitHub → Actions → **record voices** → Run workflow → pick the show. Only new or
-changed episodes are recorded, then the site is republished.
+**To record:** GitHub → Actions → **record voices** → Run workflow → pick a show or `all`. Only new or changed
+episodes are recorded, then the site is republished. If a batch fails, run it again: it picks up what is missing.
 
 | File | What it does |
 |---|---|
-| `cast.json` | which voice each character has |
-| `readings.json` | words the model would misread, with the right pinyin (5 = neutral tone) |
-| `pronounce.py` | text → sounds; `python pronounce.py "你得走了"` shows the result |
-| `record.py` | makes the audio |
-| `tokens.txt` | the model's sound list (from sherpa-onnx's copy of the same model) |
+| `cast.json` | each character: gender, the description their voice was made from, and what their clip says |
+| `refs/<id>.flac` | the character's reference clip; every line is spoken in this voice |
+| `record.py` | records, checks and lists the episodes |
 
-**A word sounds wrong?** Add it to `words` in `readings.json`, raise the last number of `SETTINGS` in
-`record.py` (or delete that episode's `.m4a` on the `voices` branch), and run the workflow again.
+**Checks:** a speech recogniser (SenseVoice) listens to every line, and the voice is compared with the reference
+clip. A line with missing or extra words, or in the wrong voice, is recorded again, up to three times. Lines that
+never passed are listed under `listenAgain` in `<series>/<NNN>.json` on the `voices` branch.
 
-**A new character** needs a line in `cast.json`; `npm test` fails until it has one. New English words need a
-line in `readings.json`; the recorder stops and names the word.
+**Redo one episode:** delete its `.m4a` on the `voices` branch and run the workflow. **Redo everything:** raise the
+last number of `SETTINGS` in `record.py`.
 
-**Where the audio lives:** on the `voices` branch, one AAC file per episode (about 1.1 MB) plus one index
-per show. `pages.yml` copies it into the site. It is kept off `main` so clones stay small.
+**A new character, or a new voice for one:** write a description (age, gender, tone, personality) and make a clip of
+5–8 seconds with [the VoiceDesign model](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign):
+`Qwen3TTSModel.from_pretrained(...).generate_voice_design(text=..., instruct=..., language="Chinese")`. Make a few,
+keep the best, save it in `refs/` and fill in `cast.json`. `npm test` fails until a new character has both. Only
+episodes with that character are recorded again.
 
-Run it locally: `pip install -r requirements.txt`, download the two model files named in
-`.github/workflows/voices.yml`, then `python record.py --series flat-01 --out voices --model <folder>`.
+**Where the audio lives:** on the `voices` branch, one AAC file per episode (about 1 MB) plus one index per show.
+`pages.yml` copies it into the site. It is kept off `main` so clones stay small.

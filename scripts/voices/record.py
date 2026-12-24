@@ -23,7 +23,7 @@ CAST = json.loads((HERE / "cast.json").read_text(encoding="utf8"))
 RATE = 24000
 MIN_GAP = 0.25  # seconds between lines when the script asks for less
 LEVEL = 0.08  # RMS every line is brought to, so no character is louder than another
-BATCH = 16  # lines spoken at once
+BATCH = 16  # lines spoken at once; half that on computers that need the big number format
 RETRIES = 3
 SAME_VOICE = 0.97  # speaker similarity to the reference clip; good takes score 0.985 and up
 EPISODES_PER_JOB = 6
@@ -99,6 +99,11 @@ class Studio:
         fast16 = "avx512_bf16" in flags or "amx_bf16" in flags
         self.tts = Qwen3TTSModel.from_pretrained(
             str(model), device_map="cpu", dtype=torch.bfloat16 if fast16 else torch.float32)
+        self.batch = BATCH if fast16 else BATCH // 2
+        # Turn codes into sound one line at a time: a whole batch needs more memory than GitHub's computers have.
+        codec = self.tts.model.speech_tokenizer
+        together = codec.decode
+        codec.decode = lambda items: ([together([item])[0][0] for item in items], RATE)
         self.prompts = {}
         self.read_clip = lambda s: soundfile.read(HERE / f"refs/{s}.flac", dtype="float32")
         self.ear = sherpa_onnx.OfflineRecognizer.from_sense_voice(
@@ -114,8 +119,8 @@ class Studio:
         """lines: [(speaker, text)] -> takes. Similar lengths go together, so no line waits for a long one."""
         order = sorted(range(len(lines)), key=lambda i: len(lines[i][1]))
         takes = [None] * len(lines)
-        for start in range(0, len(order), BATCH):
-            part = order[start:start + BATCH]
+        for start in range(0, len(order), self.batch):
+            part = order[start:start + self.batch]
             texts = [lines[i][1] for i in part]
             audio, _ = self.tts.generate_voice_clone(
                 text=texts, language=["Chinese"] * len(part),
