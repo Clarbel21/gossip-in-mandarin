@@ -137,3 +137,19 @@ test('own cards with Latin letters or long phrases keep a valid learner state', 
   const s = saveWord(state, { term: 'hold不住', pinyin: '', meaningEn: '撑不下去', example: '' });
   assert.ok(validateLearner({ ...s, expressions: { 'word:hold不住': card } }), JSON.stringify(validateLearner.errors));
 });
+
+test('sentences that only say "GPT" are blanked; everything else on the cards stays', async () => {
+  const { saveWord, clearGptSentences, mergeSavedWords } = await load('savedWords.mjs');
+  const word = (term, example) => ({ term, pinyin: 'p', meaningEn: 'm', example });
+  let state = { expressions: { 'word:打听': { reviews: 3 } } };
+  state = saveWord(state, word('打听', 'GPT'), '2026-12-24T10:00:00.000Z');
+  state = saveWord(state, word('八卦', ' gpt '), 'not a date');
+  state = saveWord(state, word('靠谱', '他用GPT写的，不靠谱。'), '2026-12-24T10:00:02.000Z');
+  const clean = clearGptSentences(state);
+  assert.deepEqual(clean.savedWords['word:打听'], { term: '打听', pinyin: 'p', meaningEn: 'm', at: '2026-12-24T10:00:00.001Z' });
+  assert.equal(clean.savedWords['word:八卦'].example, undefined);
+  assert.equal(clean.savedWords['word:靠谱'].example, '他用GPT写的，不靠谱。');
+  assert.equal(clean.expressions, state.expressions);
+  assert.equal(clearGptSentences(clean), clean);
+  assert.equal(mergeSavedWords(clean.savedWords, state.savedWords)['word:打听'].example, undefined);
+});

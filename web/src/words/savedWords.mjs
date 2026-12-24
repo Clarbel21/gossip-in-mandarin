@@ -37,6 +37,22 @@ export function savedCards(state) {
     }))
 }
 
+/**
+ * Clarine filled in "GPT" as the sentence on her cards by mistake (2026-12-24) and wants it blank.
+ * The entry gets a slightly later time so the cleaned copy also wins over synced or backed-up ones.
+ */
+export function clearGptSentences(state) {
+  const isGpt = (w) => typeof w?.example === 'string' && w.example.trim().toLowerCase() === 'gpt'
+  if (!Object.values(state.savedWords ?? {}).some(isGpt)) return state
+  const savedWords = Object.fromEntries(Object.entries(state.savedWords).map(([id, w]) => {
+    if (!isGpt(w)) return [id, w]
+    const { example: _example, exampleEn: _exampleEn, ...rest } = w
+    const at = Date.parse(w.at)
+    return [id, { ...rest, at: new Date(Number.isNaN(at) ? Date.now() : at + 1).toISOString() }]
+  }))
+  return { ...state, savedWords }
+}
+
 /** Per word the later save or removal wins. */
 export function mergeSavedWords(a = {}, b = {}) {
   const out = { ...b }
