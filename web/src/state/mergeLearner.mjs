@@ -1,3 +1,4 @@
+import { daysBetween } from './day.mjs';
 import { mergeSavedWords } from '../words/savedWords.mjs';
 
 /** Merge independent snapshots without replaying progress on request retries. */
@@ -31,9 +32,6 @@ export function mergeLearner(local, remote) {
   }
   const savedWords = mergeSavedWords(local.savedWords, remote.savedWords);
   for (const [id, word] of Object.entries(savedWords)) if (word.removed) delete expressions[id];
-  const streakOrder =
-    local.streak.lastDay.localeCompare(remote.streak.lastDay) ||
-    local.streak.current - remote.streak.current;
   const levelHistory = [
     ...new Map(
       [...(local.levelHistory ?? []), ...(remote.levelHistory ?? [])].map((entry) => [
@@ -58,7 +56,7 @@ export function mergeLearner(local, remote) {
     level: currentLevel ?? Math.max(local.level, remote.level),
     expressions,
     episodesDone: [...new Set([...local.episodesDone, ...remote.episodesDone])].sort(),
-    streak: streakOrder >= 0 ? local.streak : remote.streak,
+    streak: mergeStreak(local.streak, remote.streak),
     ...(Object.keys(feedback).length ? { episodeFeedback: feedback } : {}),
     ...(placement ? { placement } : {}),
     ...(levelHistory.length ? { levelHistory } : {}),
@@ -73,6 +71,16 @@ export function mergeLearner(local, remote) {
     ...(local.xp || remote.xp ? { xp: mergeXp(local.xp, remote.xp) } : {}),
     ...(Object.keys(savedWords).length ? { savedWords } : {}),
   };
+}
+
+// Keep the streak that ends later. If the other one reaches into it (ten days on the
+// laptop, then today on the phone before it synced), they are one longer streak.
+function mergeStreak(a, b) {
+  const order = a.lastDay.localeCompare(b.lastDay) || a.current - b.current;
+  const [late, early] = order >= 0 ? [a, b] : [b, a];
+  if (!early.lastDay) return late;
+  const gap = daysBetween(early.lastDay, late.lastDay);
+  return gap <= late.current ? { ...late, current: Math.max(late.current, early.current + gap) } : late;
 }
 
 // Per day keep the larger count (same lessons seen from two devices), total never goes down.

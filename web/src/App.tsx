@@ -20,7 +20,7 @@ import { Lesson, LessonResult } from './screens/Lesson'
 import { AiChat } from './screens/AiChat'
 import { ProgressSync } from './screens/ProgressSync'
 import { useToday } from './state/useToday'
-import { useLearnerSync } from './state/learnerSync'
+import { openedLink, useLearnerSync } from './state/learnerSync'
 import { removeWord, savedCards, saveWord, wordId } from './words/savedWords.mjs'
 import { loadGlossary } from './words/useGlossary'
 import type { WordActions } from './words/WordSheet'
@@ -49,8 +49,8 @@ function useOnline() {
 }
 
 export default function App() {
-  const [tab, setTabState] = useState<Tab>('feed')
-  const tabRef = useRef<Tab>('feed')
+  const [tab, setTabState] = useState<Tab>(openedLink ? 'profile' : 'feed') // links in account emails
+  const tabRef = useRef<Tab>(tab)
   const skipPop = useRef(false)
   const mainRef = useRef<HTMLElement | null>(null)
   const online = useOnline()
