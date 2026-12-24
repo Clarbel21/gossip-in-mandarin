@@ -125,7 +125,7 @@ export function Player({ episode, wordActions, onBack, onFinished }: Props) {
           {help && <div className="speech-en">{line.en}</div>}
         </div>
       )}
-      {!wordActions.learner.savedWords && <p className="word-tip">不认识哪个词就点哪个，能查意思，还能收进生词本。</p>}
+      {!wordActions.learner.savedWords && <p className="word-tip">不认识哪个词就点哪个，能查意思，还能做成闪卡。</p>}
       {cursor < lines.length - 1 && (
         <button className="side-line" onClick={() => go(cursor + 1)}>{castName(lines[cursor + 1].speaker)}：{lines[cursor + 1].text}</button>
       )}

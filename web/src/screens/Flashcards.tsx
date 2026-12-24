@@ -1,18 +1,21 @@
 import { useState } from 'react'
 import { Expression, LearnerState } from '../types'
-import { dueToday } from '../state/learner'
+import { dueToday, gradeExpression } from '../state/learner'
 import { CloseIcon, SpeakerIcon, TrophyIcon } from '../components/Icons'
 
-// Flip cards for saved words. Due cards first, graded into the same schedule
-// as 复盘. When nothing is due it's free practice: the schedule stays as it is.
+// Anki-style flip cards for saved and own words. Due cards first, rated into the
+// same schedule as 复盘. When nothing is due it's free practice: the schedule
+// stays as it is.
 
 const MAX_CARDS = 20
+type Grade = 0 | 1 | 2 | 3
+const RATINGS: [Grade, string, string][] = [[0, '忘了', 'red'], [1, '有点难', 'yellow'], [2, '记得', 'green'], [3, '很简单', 'sky']]
 
 interface Props {
   cards: Expression[]               // all saved words
   learner: LearnerState
   speak(text: string): void
-  onGrade(id: string, ok: boolean): void
+  onGrade(id: string, grade: Grade): void
   onFinish(count: number): void
   onClose(): void
 }
@@ -30,14 +33,21 @@ export function Flashcards({ cards, learner, speak, onGrade, onFinish, onClose }
   const [missed, setMissed] = useState<string[]>([])
   const card = queue[0]
 
-  const answer = (ok: boolean) => {
-    // Only the first try counts for the schedule; a missed card comes back until you know it.
-    if (graded && !missed.includes(card.id)) onGrade(card.id, ok)
-    if (!ok && !missed.includes(card.id)) setMissed([...missed, card.id])
+  const again = !!card && missed.includes(card.id) // missed earlier in this round
+
+  const answer = (grade: Grade) => {
+    const ok = grade > 0
+    // A missed card comes back until you know it; then it's due tomorrow.
+    if (graded && (!again || ok)) onGrade(card.id, again ? 2 : grade)
+    if (!ok && !again) setMissed([...missed, card.id])
     const rest = ok ? queue.slice(1) : [...queue.slice(1), card]
     setQueue(rest)
     setFlipped(false)
     if (!rest.length) onFinish(deck.length)
+  }
+  const nextIn = (grade: Grade) => {
+    const days = gradeExpression(learner, card.id, grade).expressions[card.id]?.interval ?? 0
+    return days === 0 ? '马上再来' : days === 1 ? '明天' : `${days} 天后`
   }
 
   if (!card) {
@@ -46,7 +56,7 @@ export function Flashcards({ cards, learner, speak, onGrade, onFinish, onClose }
         <TrophyIcon size={110} />
         <h1 className="finish-title zh">这组闪卡练完了！</h1>
         <p className="screen-sub">{deck.length} 张，{deck.length - missed.length} 张一次就记得 · +{deck.length} XP</p>
-        <button className="btn green block" onClick={onClose}>回生词本</button>
+        <button className="btn green block" onClick={onClose}>回闪卡</button>
       </div>
     )
   }
@@ -70,18 +80,24 @@ export function Flashcards({ cards, learner, speak, onGrade, onFinish, onClose }
         {card.example && (
           <div className="flash-example">
             {at < 0 ? card.example : <>{card.example.slice(0, at)}<mark className="term-mark">{card.term}</mark>{card.example.slice(at + card.term.length)}</>}
-            {flipped && <small>{card.exampleEn}</small>}
+            {flipped && card.exampleEn && <small>{card.exampleEn}</small>}
           </div>
         )}
         <button className="say-btn" aria-label="朗读" onClick={() => speak(card.term)}><SpeakerIcon /></button>
       </div>
 
-      {flipped ? (
-        <div className="flash-row">
-          <button className="btn red" onClick={() => answer(false)}>忘了</button>
-          <button className="btn green" onClick={() => answer(true)}>记得</button>
+      {flipped ? (graded && !again ? (
+        <div className="flash-row four">
+          {RATINGS.map(([g, label, color]) => (
+            <button key={g} className={`btn ${color}`} onClick={() => answer(g)}>{label}<small>{nextIn(g)}</small></button>
+          ))}
         </div>
-      ) : <button className="btn green block" onClick={() => setFlipped(true)}>翻面看答案</button>}
+      ) : (
+        <div className="flash-row">
+          <button className="btn red" onClick={() => answer(0)}>忘了</button>
+          <button className="btn green" onClick={() => answer(2)}>记得</button>
+        </div>
+      )) : <button className="btn green block" onClick={() => setFlipped(true)}>翻面看答案</button>}
     </div>
   )
 }

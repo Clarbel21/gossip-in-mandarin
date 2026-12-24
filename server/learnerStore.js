@@ -31,7 +31,7 @@ const validateLearner = new Ajv().compile({
       // expr: story expressions; hsk:/gram: HSK drills (contracts §9); word: saved words (§6)
       propertyNames: {
         pattern:
-          '^(expr:[a-z0-9-]{1,100}|hsk:[\\u4e00-\\u9fff]{1,8}儿?|gram:[a-z0-9-]{1,100}|word:[\\u4e00-\\u9fff]{1,8})$',
+          '^(expr:[a-z0-9-]{1,100}|hsk:[\\u4e00-\\u9fff]{1,8}儿?|gram:[a-z0-9-]{1,100}|word:[^\\n]{1,40})$',
       },
       additionalProperties: {
         type: 'object',
@@ -102,14 +102,14 @@ const validateLearner = new Ajv().compile({
     levelUpSnoozeUntilEpisodes: count,
     savedWords: {
       type: 'object',
-      propertyNames: { pattern: '^word:[\\u4e00-\\u9fff]{1,8}$' },
+      propertyNames: { pattern: '^word:[^\\n]{1,40}$' },
       additionalProperties: {
         type: 'object',
         additionalProperties: false,
         required: ['term', 'pinyin', 'meaningEn', 'at'],
         properties: {
-          term: { type: 'string', maxLength: 8 },
-          pinyin: { type: 'string', maxLength: 80 },
+          term: { type: 'string', minLength: 1, maxLength: 40 },
+          pinyin: { type: 'string', maxLength: 120 },
           meaningEn: { type: 'string', maxLength: 500 },
           example: { type: 'string', maxLength: 500 },
           exampleEn: { type: 'string', maxLength: 1000 },
