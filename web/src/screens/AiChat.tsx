@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { FormEvent } from 'react'
-import { testKey } from '../ai/client.mjs'
+import { AiError, listModels, testKey } from '../ai/client.mjs'
+import type { AiSettings } from '../ai/keyStore.mjs'
 import { cleanKey, forgetAiSettings, loadAiSettings, saveAiSettings } from '../ai/keyStore.mjs'
 import { aiErrorText } from '../ai/messages'
 import { PROVIDERS, providerById } from '../ai/providers.mjs'
@@ -14,19 +15,55 @@ export function AiChat({ onBackToMission }: { onBackToMission?: () => void }) {
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   const provider = providerById(providerId) ?? PROVIDERS[0]
+  const MODEL_DOWN = '这个模型现在用不了，换一个试试。'
+
+  // The key is fine but this one model isn't: keep the key, so another model can be picked.
+  const isModelProblem = (e: unknown) => e instanceof AiError && e.kind === 'provider'
+
+  function store(next: AiSettings) {
+    if (!saveAiSettings(next)) { setError('这个浏览器不让保存，关掉无痕模式再试。'); return false }
+    setSaved(next)
+    return true
+  }
+
+  async function pickModel(model: string) {
+    if (!saved) return
+    const next = { ...saved, model }
+    setError('')
+    if (!store(next)) return
+    setBusy(true)
+    try {
+      await testKey(next)
+    } catch (e) {
+      setError(isModelProblem(e) ? MODEL_DOWN : aiErrorText(e) ?? '没成功，再试一次。')
+    } finally {
+      setBusy(false)
+    }
+  }
 
   async function save(event: FormEvent) {
     event.preventDefault()
     setError('')
     const key = cleanKey(draft)
     if (!key) { setError('这看起来不像 API 密钥，重新复制一次。'); return }
-    const settings = { provider: provider.id, key }
+    let settings: AiSettings = { provider: provider.id, key }
     setBusy(true)
     try {
-      await testKey(settings)
-      if (!saveAiSettings(settings)) { setError('这个浏览器不让保存，关掉无痕模式再试。'); return }
-      setSaved(settings)
+      if (provider.modelsUrl) {
+        const models = await listModels(settings)
+        if (!models.length) { setError('这个账号里没有能聊天的模型。'); return }
+        settings = { ...settings, model: models[0], models }
+      }
+      let modelDown = false
+      try {
+        await testKey(settings)
+      } catch (e) {
+        if (!provider.modelsUrl || !isModelProblem(e)) throw e
+        modelDown = true
+      }
+      if (!store(settings)) return
       setDraft('')
+      if (modelDown) setError(MODEL_DOWN)
     } catch (e) {
       setError(aiErrorText(e) ?? '没成功，再试一次。')
     } finally {
@@ -46,6 +83,13 @@ export function AiChat({ onBackToMission }: { onBackToMission?: () => void }) {
       {saved ? (
         <>
           <p role="status">已连上 {providerById(saved.provider)?.name}。做开口任务时，角色会真的跟你聊。</p>
+          {saved.models && (
+            <label className="ai-model">用哪个模型
+              <select value={saved.model} disabled={busy} onChange={(e) => void pickModel(e.target.value)}>
+                {saved.models.map((m) => <option key={m} value={m}>{m}</option>)}
+              </select>
+            </label>
+          )}
           <div className="ai-actions">
             {onBackToMission && <button className="play-btn" type="button" onClick={onBackToMission}>回到开口任务</button>}
             <button className="stop-btn" type="button" onClick={forget}>删除密钥</button>

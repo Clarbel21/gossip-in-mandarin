@@ -15,16 +15,20 @@ export function loadAiSettings(storage = globalThis.localStorage) {
   try {
     const s = JSON.parse(storage.getItem(AI_KEY) ?? 'null')
     const key = cleanKey(s?.key)
-    return key && providerById(s.provider) ? { provider: s.provider, key } : null
+    const provider = providerById(s?.provider)
+    if (!key || !provider) return null
+    if (!provider.modelsUrl) return { provider: provider.id, key }
+    if (typeof s.model !== 'string' || !s.model) return null
+    return { provider: provider.id, key, model: s.model, models: Array.isArray(s.models) ? s.models : [s.model] }
   } catch {
     return null
   }
 }
 
 /** False when the browser refuses to store it (private mode, storage full). */
-export function saveAiSettings({ provider, key }, storage = globalThis.localStorage) {
+export function saveAiSettings({ provider, key, model, models }, storage = globalThis.localStorage) {
   try {
-    storage.setItem(AI_KEY, JSON.stringify({ provider, key }))
+    storage.setItem(AI_KEY, JSON.stringify({ provider, key, model, models }))
     return true
   } catch {
     return false
