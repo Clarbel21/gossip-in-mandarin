@@ -47,7 +47,7 @@ export function Progress({ learner, today, onBack }: Props) {
         <div className="stat c3"><div className="stat-num">{data.due}</div><div className="stat-label">今天待复习</div></div>
       </div>
 
-      {suggestion && <div className="goal suggestion" role="status"><b className="zh">{suggestion}</b></div>}
+      {suggestion && <div className="prog-suggest" role="status"><b className="zh">{suggestion}</b></div>}
 
       <section className="prog-card">
         <h2 className="section-title">到 HSK 7 的路</h2>

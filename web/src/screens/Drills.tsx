@@ -19,12 +19,12 @@ interface Props {
 }
 
 const SET_SIZE = 6
-type Section = { key: string; title: string; color: string; unit: string; blurb: string; pick(w: DrillWord): boolean }
+type Section = { key: string; title: string; unit: string; blurb: string; pick(w: DrillWord): boolean }
 const SECTIONS: Section[] = [
-  { key: '5', title: 'HSK 5', color: 'green', unit: '个词', blurb: '书面一点的词也在这儿：从而、试图、仍旧……', pick: (w) => w.level === 5 },
-  { key: '6', title: 'HSK 6', color: 'sky', unit: '个词', blurb: '新闻、旅行、医院、运动，故事里少见的话题词。', pick: (w) => w.level === 6 },
-  { key: '7', title: 'HSK 7–9', color: 'yellow', unit: '个词', blurb: '高级词：口语的放前面，书面词和成语在后面。', pick: (w) => w.level === 7 && !w.grammarId },
-  { key: '7g', title: 'HSK 7–9 语法', color: 'coral', unit: '个语法点', blurb: '高级句型：何必……呢、宁可……也、以免……', pick: (w) => w.level === 7 && !!w.grammarId },
+  { key: '5', title: 'HSK 5', unit: '个词', blurb: '书面一点的词也在这儿：从而、试图、仍旧……', pick: (w) => w.level === 5 },
+  { key: '6', title: 'HSK 6', unit: '个词', blurb: '新闻、旅行、医院、运动，故事里少见的话题词。', pick: (w) => w.level === 6 },
+  { key: '7', title: 'HSK 7–9', unit: '个词', blurb: '高级词：口语的放前面，书面词和成语在后面。', pick: (w) => w.level === 7 && !w.grammarId },
+  { key: '7g', title: 'HSK 7–9 语法', unit: '个语法点', blurb: '高级句型：何必……呢、宁可……也、以免……', pick: (w) => w.level === 7 && !!w.grammarId },
 ]
 
 export function Drills({ words, learner, onFinish, onHome, onActive }: Props) {
@@ -40,7 +40,7 @@ export function Drills({ words, learner, onFinish, onHome, onActive }: Props) {
 
   if (session) {
     return (
-      <Lesson key={session.ids.join()} items={session.items} cast={[]} mode="drill" streak={learner.streak.current}
+      <Lesson key={session.ids.join()} items={session.items} notes={Object.fromEntries(words.map((w) => [w.id, w]))} cast={[]} mode="drill" streak={learner.streak.current}
         onClose={() => setSession(null)} onFinish={(r) => onFinish(r, session.ids)} onHome={() => setSession(null)} />
     )
   }
@@ -55,14 +55,14 @@ export function Drills({ words, learner, onFinish, onHome, onActive }: Props) {
         </div>
       </div>
       {SECTIONS.map((sec) => {
-        const { key, title, color, unit, blurb } = sec
+        const { key, title, unit, blurb } = sec
         const list = words.filter(sec.pick)
         if (!list.length) return null
         const learned = list.filter((w) => learner.expressions[w.id]).length
         const done = learned >= list.length
         const next = list.filter((w) => !learner.expressions[w.id]).slice(0, SET_SIZE)
         return (
-          <section key={key} className={`drill-card ${color}`} aria-label={title}>
+          <section key={key} className="drill-card" aria-label={title}>
             <div className="drill-card-top">
               <b>{title}</b>
               <span>{learned} / {list.length} {unit}</span>
@@ -72,7 +72,7 @@ export function Drills({ words, learner, onFinish, onHome, onActive }: Props) {
             {!done && <p className="drill-next zh">下一组：{next.map((w) => w.term).join('、')}</p>}
             {done
               ? <p className="drill-done"><CheckIcon size={18} color="currentColor" />全部学完了，去复盘里巩固吧</p>
-              : <button className="btn green block" onClick={() => start(sec)}><BoltIcon />学 {next.length} {unit === '个词' ? '个新词' : '个新语法点'} +XP</button>}
+              : <button className="btn main block" onClick={() => start(sec)}><BoltIcon />学 {next.length} {unit === '个词' ? '个新词' : '个新语法点'} +XP</button>}
           </section>
         )
       })}
