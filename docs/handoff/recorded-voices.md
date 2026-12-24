@@ -19,4 +19,4 @@ No contract change. `cast[].voice` still names the device-speech voice; recorded
 personality with Qwen3-TTS: the young sound young, and 周姐, 三姨, 老陈, 老赵 and 刘阿姨 older. She approved them on
 2026-12-24. Every line is checked by a speech recogniser before it is kept.
 
-**Status:** no show is recorded yet. Once this is merged, run **record voices**; the site uses device voices until then.
+**Status:** merged 2026-12-24, then recorded with **record voices** (all shows). An episode without a recording keeps the device voice.
