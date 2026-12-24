@@ -1,4 +1,3 @@
-import { useEffect, useState } from 'react'
 import type { ReactNode } from 'react'
 
 // Character portraits (docs/design/characters.md): Clarine's own style, six
@@ -75,48 +74,19 @@ export function CharacterAvatar({ id, name, mood = 'neutral', size = 56 }: Avata
     : <span className="avatar avatar-initial" style={{ ...style, fontSize: size * 0.4 }} role="img" aria-label={label}>{label.slice(0, 1)}</span>
 }
 
-const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
-
-// A talking face: open and close the mouth at an uneven, speech-like pace, and
-// flash the line's own expression at the start and every couple of seconds.
-const BEATS: [Mood | 'tone', number][] = [
-  ['tone', 520], ['talking', 170], ['neutral', 110], ['talking', 210], ['neutral', 90], ['talking', 140], ['neutral', 160],
-  ['talking', 230], ['neutral', 100], ['talking', 160], ['neutral', 220], ['talking', 190], ['neutral', 100], ['talking', 150],
-]
-
-function useTalkingMood(tone: Mood, talking: boolean): Mood {
-  const [beat, setBeat] = useState(0)
-  useEffect(() => {
-    setBeat(0)
-    if (!talking || reducedMotion()) return
-    let i = 0
-    let timer = setTimeout(function next() {
-      i = (i + 1) % BEATS.length
-      setBeat(i)
-      timer = setTimeout(next, BEATS[i][1])
-    }, BEATS[0][1])
-    return () => clearTimeout(timer)
-  }, [talking, tone])
-  if (!talking) return tone
-  const now = BEATS[beat][0]
-  return now === 'tone' ? tone : now
-}
-
 interface BustProps extends Omit<AvatarProps, 'size'> {
-  talking?: boolean
   still?: boolean // a poster: only ever shows this one mood
   className?: string
 }
 
-/** Head and shoulders with no frame. `talking` moves the mouth. */
-export function CharacterBust({ id, name, mood = 'neutral', talking = false, still = false, className = '' }: BustProps) {
-  const now = useTalkingMood(mood, talking)
+/** Head and shoulders with no frame. A still picture: the mouth never moves, only the mood changes. */
+export function CharacterBust({ id, name, mood = 'neutral', still = false, className = '' }: BustProps) {
   // All moods are stacked and toggled, so a swap never flashes while an image loads.
   const moods: Mood[] = still ? [mood] : MOODS
   if (!artFor(id, 'neutral')) return <CharacterAvatar id={id} name={name} size={120} />
   return (
-    <span className={`bust${talking ? ' talking' : ''} ${className}`} role="img" aria-label={name ?? id}>
-      {moods.map((m) => <img key={m} src={artFor(id, m)} alt="" className={m === now ? 'on' : ''} />)}
+    <span className={`bust ${className}`} role="img" aria-label={name ?? id}>
+      {moods.map((m) => <img key={m} src={artFor(id, m)} alt="" className={m === mood ? 'on' : ''} />)}
     </span>
   )
 }
@@ -127,14 +97,13 @@ interface SceneProps {
   seriesId: string
   cast: SceneActor[]      // up to three; the first stands in the middle
   speaker?: string        // steps forward, the others drop back
-  talking?: boolean
   still?: boolean
   className?: string
   children?: ReactNode
 }
 
 /** The cast in their show's place. Everyone keeps their spot; whoever speaks steps forward. */
-export function Scene({ seriesId, cast, speaker, talking = false, still = false, className = '', children }: SceneProps) {
+export function Scene({ seriesId, cast, speaker, still = false, className = '', children }: SceneProps) {
   const place = SCENES[`../assets/scenes/${seriesId}.webp`]
   const spots = cast.length === 2 ? ['left', 'right'] : ['middle', 'left', 'right']
   const lead = spots[cast.findIndex((c) => c.id === speaker)]
@@ -142,7 +111,7 @@ export function Scene({ seriesId, cast, speaker, talking = false, still = false,
     <div className={`scene ${className}`} style={place ? { backgroundImage: `url(${place})` } : undefined}>
       <div className={`scene-cast n${Math.min(cast.length, 3)}${lead ? ` lead-${lead}` : ''}`}>
         {cast.slice(0, 3).map((c, i) => (
-          <CharacterBust key={c.id} id={c.id} name={c.name} mood={c.mood} still={still} talking={talking && speaker === c.id}
+          <CharacterBust key={c.id} id={c.id} name={c.name} mood={c.mood} still={still}
             className={`${spots[i]}${speaker ? (speaker === c.id ? ' front' : ' back') : ''}`} />
         ))}
       </div>

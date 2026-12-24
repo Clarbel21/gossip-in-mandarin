@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { CastMember, Expression } from '../types'
 import { lessonXp, saidTerm, sameText } from '../lesson/build.mjs'
+import { faceFor } from '../lesson/faces.mjs'
 import type { Exercise } from '../lesson/build.mjs'
 import { playComplete, playCorrect, playWrong, setSoundOn, soundOn } from '../lesson/sfx'
 import { assignVoices, zhVoices } from '../tts/voices'
@@ -53,7 +54,6 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
   const [heard, setHeard] = useState('')
   const [listening, setListening] = useState(false)
   const [micHint, setMicHint] = useState('')
-  const [saying, setSaying] = useState(false) // the character's voice is on
   const [combo, setCombo] = useState(0)
   const [sound, setSound] = useState(soundOn)
   const [result, setResult] = useState<LessonResult | null>(null)
@@ -62,7 +62,6 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
   const practised = useRef(new Map<string, boolean>())
   const spoken = useRef<string[]>([])
   const started = useRef(Date.now())
-  const current = useRef<SpeechSynthesisUtterance | null>(null)
   const recRef = useRef<RecognitionLike | null>(null)
   const voices = useRef<ReturnType<typeof assignVoices>>({})
 
@@ -81,9 +80,6 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
     if (!text || !('speechSynthesis' in window)) return
     window.speechSynthesis.cancel()
     const u = new SpeechSynthesisUtterance(text)
-    current.current = u
-    u.onstart = () => { if (current.current === u) setSaying(true) }
-    u.onend = u.onerror = () => { if (current.current === u) setSaying(false) }
     u.lang = 'zh-CN'
     u.rate = rate
     const v = (speaker && voices.current[speaker]) || zhVoices()[0]
@@ -129,7 +125,6 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
 
   function next() {
     window.speechSynthesis?.cancel()
-    setSaying(false)
     let q = queue
     if (status === 'wrong') q = [...queue, { ...ex, key: ex.key + '+' }] // try it again at the end
     else doneKeys.current.add(ex.key.replace(/\++$/, ''))
@@ -207,7 +202,7 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
       <h2 className="lesson-q">{question(ex, who, mode === 'drill')}</h2>
 
       <div className={`panel${ex.speaker ? ' with-face' : ''}`}>
-        {ex.speaker && <CharacterBust key={ex.speaker} id={ex.speaker} name={who} talking={saying} mood={status === 'right' ? 'laughing' : status === 'wrong' ? 'shocked' : 'neutral'} />}
+        {ex.speaker && <CharacterBust key={ex.speaker} id={ex.speaker} name={who} mood={status === 'right' ? 'laughing' : status === 'wrong' ? 'shocked' : faceFor(ex.speakText)} />}
         <div className="panel-text">
           {ex.kind === 'meaning' && <><div className="lesson-term zh">{ex.prompt}</div><div className="lesson-pin">{ex.pinyin}</div></>}
           {ex.kind === 'term' && <div className="lesson-en">{ex.prompt}</div>}

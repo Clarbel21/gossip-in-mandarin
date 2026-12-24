@@ -3,7 +3,7 @@
 **Current art (2026-12-24): all 24 characters in Clarine's own style**, made by Clarine in ChatGPT. Six moods each: `neutral`, `talking`, `laughing`, `annoyed`, `shocked`, `smug`.
 
 - Files: `web/src/assets/characters/<id>/<mood>.webp`, 512 px, transparent, shoulders touching the bottom edge.
-- The six moods of a character must line up (same head size and position), because the app talks by swapping `neutral` and `talking`.
+- The six moods of a character must line up (same head size and position), because the app fades from one to the next. `talking` is a face like the others (telling a story), not a moving mouth.
 - Source: one 1536 x 1024 sheet per character, 3 x 2: calm, talking, laughing / annoyed, shocked, smug.
 - A new character needs the six files and a line in `LOOKS` (`CharacterAvatar.tsx`). `female` must match the voice (`test/castVoices.test.js`). Without art the app shows the first character of the name.
 
