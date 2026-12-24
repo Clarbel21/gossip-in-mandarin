@@ -107,3 +107,33 @@ test('merging two devices keeps saved words, and the later removal or save wins'
   assert.ok(isSaved(mergeLearner(removed, again), '打听'));
   assert.equal(mergeLearner(state, state).savedWords, undefined);
 });
+
+test('own cards: one word, a pasted list and an Anki export all parse', async () => {
+  const { parseCards } = await load('parseCards.mjs');
+  const terms = (text) => parseCards(text).map((c) => c.term);
+  assert.deepEqual(parseCards('打听'), [{ term: '打听', pinyin: '', meaningEn: '' }]);
+  assert.deepEqual(terms('打听、海归，靠谱\n打听'), ['打听', '海归', '靠谱']);
+  for (const line of ['打听 = to ask about', '打听：to ask about', '打听 - to ask about', '打听, to ask about', '打听 to ask about']) {
+    assert.deepEqual(parseCards(line), [{ term: '打听', pinyin: '', meaningEn: 'to ask about' }], line);
+  }
+  assert.deepEqual(parseCards('#separator:tab\n打听\tdǎting\t<b>to ask</b> about'), [
+    { term: '打听', pinyin: 'dǎting', meaningEn: 'to ask about' },
+  ]);
+  assert.deepEqual(terms('hold不住\n说曹操，曹操就到了 = speak of the devil'), ['hold不住', '说曹操，曹操就到了']);
+  assert.equal(terms('很'.repeat(60))[0].length, 40);
+  assert.deepEqual(parseCards(' \n\n'), []);
+});
+
+test('own cards: the dictionary suggests readings, and pinyin for unknown phrases', async () => {
+  const { suggest } = await load('parseCards.mjs');
+  assert.equal(suggest('海归', glossary)[0].pinyin, 'hǎiguī');
+  assert.ok(suggest('还', glossary).length > 1);
+  assert.deepEqual(suggest('打听消息', glossary), [{ pinyin: 'dǎting xiāoxi', meaningEn: '' }]);
+  assert.deepEqual(suggest('emo', glossary), [{ pinyin: '', meaningEn: '' }]);
+});
+
+test('own cards with Latin letters or long phrases keep a valid learner state', async () => {
+  const { saveWord } = await load('savedWords.mjs');
+  const s = saveWord(state, { term: 'hold不住', pinyin: '', meaningEn: '撑不下去', example: '' });
+  assert.ok(validateLearner({ ...s, expressions: { 'word:hold不住': card } }), JSON.stringify(validateLearner.errors));
+});

@@ -1,7 +1,8 @@
 'use strict';
 
-// Builds web/src/words/glossary.json: pinyin + short English for the words a
-// learner can tap. Sources and licences: data/vocab/SOURCE.md. Run it again
+// Builds web/src/words/glossary.json (pinyin + short English for the words a
+// learner can tap) and glossary-more.json (rarer words, only loaded when adding
+// your own flashcards). Sources and licences: data/vocab/SOURCE.md. Run it again
 // after adding many episodes:
 //
 //   npm pack cedict-json@1.3.20251213 && tar xzf cedict-json-*.tgz     (→ package/cedict.json)
@@ -12,7 +13,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
-const OUT = path.join(ROOT, 'web/src/words/glossary.json');
+const OUT = path.join(ROOT, 'web/src/words');
 const MIN_FREQ = 500; // keep any word this common, so new episodes are mostly covered
 const MAX_WORD = 8;
 const MAX_GLOSS = 70;
@@ -118,12 +119,14 @@ function build(cedictFile, freqFile) {
   }
 
   const words = {};
+  const more = {};
   const candidates = new Set([...cedict.keys(), ...hsk.keys(), ...Object.keys(overrides)]);
   for (const w of [...candidates].sort()) {
     if (!hanzi(w)) continue;
     const f = freq.get(w) ?? 0;
     const forced = overrides[w];
-    if (!forced && !hsk.has(w) && !seen.has(w) && f < MIN_FREQ) continue;
+    const main = forced || hsk.has(w) || seen.has(w) || f >= MIN_FREQ;
+    if (!main && !(f && cedict.get(w).some((e) => !/^[A-Z]/.test(e.pinyin)))) continue; // no rare names
     const readings = new Map(); // pinyin → { senses, proper }
     for (const e of cedict.get(w) ?? []) {
       const p = toPinyin(e.pinyin);
@@ -155,9 +158,9 @@ function build(cedictFile, freqFile) {
     if (!out.length) continue;
     // Words the frequency list doesn't know count as rare, but never cheaper than their parts.
     const cost = -Math.log((f || (w.length > 1 ? 3 : 1)) / total);
-    words[w] = [Math.round(cost * 10) / 10, ...out];
+    (main ? words : more)[w] = [Math.round(cost * 10) / 10, ...out];
   }
-  return words;
+  return { 'glossary.json': words, 'glossary-more.json': more };
 }
 
 const [cedictFile, freqFile] = process.argv.slice(2);
@@ -165,7 +168,8 @@ if (!cedictFile || !freqFile) {
   console.error('Usage: node scripts/build-glossary.js <cedict.json> <jieba dict.txt>');
   process.exit(1);
 }
-const words = build(cedictFile, freqFile);
-const rows = Object.entries(words).map(([w, e]) => `${JSON.stringify(w)}:${JSON.stringify(e)}`);
-fs.writeFileSync(OUT, `{\n${rows.join(',\n')}\n}\n`);
-console.log(`${rows.length} words → ${path.relative(ROOT, OUT)}`);
+for (const [name, words] of Object.entries(build(cedictFile, freqFile))) {
+  const rows = Object.entries(words).map(([w, e]) => `${JSON.stringify(w)}:${JSON.stringify(e)}`);
+  fs.writeFileSync(path.join(OUT, name), `{\n${rows.join(',\n')}\n}\n`);
+  console.log(`${name}: ${rows.length} words`);
+}

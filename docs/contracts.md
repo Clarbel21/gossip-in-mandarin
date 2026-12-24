@@ -169,6 +169,8 @@ Finishing a lesson also counts as a study day for `streak`. Sync merge keeps the
   }
 }
 ```
+`term` is any text up to 40 characters: words tapped in a story, or terms the learner adds from outside the app (`hold不住`, phrases). `example` is optional.
+
 The review schedule is a normal card in `expressions` with the same `word:` id. On merge the entry with the later `at` wins, and a removed word drops its card. Expression counts only count `expr:` ids.
 
 ## 7. Placement clips (`content/placement/hsk{5,6,7}.json`)

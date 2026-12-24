@@ -34,7 +34,7 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .app-banner.update { background: var(--green); color: #fff; min-height: 44px; }
 
 /* Tab bar */
-.tabbar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid #efeff3; padding: 8px 8px calc(10px + env(safe-area-inset-bottom)); background: var(--bg); }
+.tabbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 2px solid #efeff3; padding: 8px 8px calc(10px + env(safe-area-inset-bottom)); background: var(--bg); }
 .tab { display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 48px; background: none; border: 0; color: #8a8a99; font-size: 12px; font-weight: 800; }
 .tab.on { color: var(--green-text); font-weight: 900; }
 
@@ -161,10 +161,7 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .reading b { color: var(--yellow-text); font-size: 16px; font-weight: 900; flex-shrink: 0; }
 .reading.on { border-color: var(--sky); background: var(--sky-soft); }
 
-/* 表达本 → 生词, and flashcards */
-.seg { display: flex; gap: 4px; background: var(--soft); border-radius: 16px; padding: 4px; }
-.seg button { flex: 1; min-height: 44px; border: 0; border-radius: 13px; background: none; color: var(--muted); font-family: var(--zh); font-weight: 900; font-size: 15px; }
-.seg button.on { background: #fff; color: var(--ink); box-shadow: 0 2px 0 var(--line); }
+/* 闪卡: saved and own words, add form, study */
 .mission-cta.cards-cta { background: var(--sky-soft); box-shadow: 0 4px 0 #c8e7fc; }
 .cards-badge { width: 48px; height: 48px; border-radius: 16px; background: var(--sky); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .expr-head .word-speak { margin-left: auto; background: var(--sky-soft); }
@@ -180,6 +177,23 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .flash-example small { display: block; font-family: var(--font); font-size: 14px; color: var(--muted); }
 .flash-row { display: flex; gap: 12px; }
 .flash-row .btn { flex: 1; }
+
+.flash-row.four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.flash-row.four .btn { flex-direction: column; gap: 2px; padding: 10px 4px; font-size: 15px; }
+.flash-row small { font-size: 12px; font-weight: 800; }
+.btn.yellow { background: var(--yellow); color: var(--ink); box-shadow: 0 5px 0 var(--yellow-dark); }
+.btn.sky { background: var(--sky-soft); color: var(--sky-text); box-shadow: 0 5px 0 #c8e7fc; }
+.field { width: 100%; min-height: 44px; border: 2px solid var(--line); border-radius: 14px; padding: 10px 12px; background: #fff; color: var(--ink); font: inherit; font-size: 16px; }
+.field::placeholder { color: var(--muted); font-weight: 600; }
+textarea.field { font-family: var(--zh); min-height: 96px; line-height: 1.6; resize: vertical; }
+.field.need { border-color: var(--yellow); background: var(--yellow-soft); }
+.field-label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
+.pin-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.pin-row button { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 2px solid var(--line); background: #fff; color: var(--yellow-text); font-weight: 900; }
+.pin-row button.on { border-color: var(--sky); background: var(--sky-soft); }
+.word-foot-btns { display: flex; gap: 16px; }
+.add-ok { margin: 0; color: var(--green-text); }
+.add-save { position: sticky; bottom: 0; }
 
 /* Finish */
 .finish { background: var(--green-soft); border-radius: 24px; padding: 18px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
