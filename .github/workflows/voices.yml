@@ -8,10 +8,10 @@ on:
   workflow_dispatch:
     inputs:
       series:
-        description: Which show to record
+        description: Which show to record (words = words and example sentences for review)
         type: choice
         default: all
-        options: [all, flat-01, uni-01, office-01, family-01, neighbors-01, fans-01, dating-01, set-01]
+        options: [all, words, flat-01, uni-01, office-01, family-01, neighbors-01, fans-01, dating-01, set-01]
 
 permissions:
   contents: write
@@ -71,7 +71,11 @@ jobs:
           836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258  model/speech_tokenizer/model.safetensors
           c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51  asr/model.int8.onnx
           SUMS
-      - run: python scripts/voices/record.py --out new --model model --asr asr $BATCH
+      - name: List the words recorded so far
+        run: |
+          git clone -q --depth 1 --filter=blob:none --no-checkout --branch voices "https://github.com/$GITHUB_REPOSITORY" have
+          git -C have ls-tree -r --name-only HEAD | grep '^words/' > have.txt || true
+      - run: python scripts/voices/record.py --out new --model model --asr asr --have have.txt $BATCH
       - name: Save to the voices branch
         if: always()
         run: |

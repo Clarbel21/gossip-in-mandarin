@@ -1,6 +1,6 @@
 import { EPISODES } from '../content'
 import { EpisodeV2 } from '../types'
-import { lineEnd, Recording, scriptHash } from './recordingCues.mjs'
+import { lineEnd, Recording, scriptHash, textHash } from './recordingCues.mjs'
 
 // Recorded voices (scripts/voices). Audio lives on the repo's `voices` branch
 // and is published next to the site under voices/. The laptop app has no copy,
@@ -44,12 +44,13 @@ export async function downloadRecording(rec: Recording): Promise<string> {
   return URL.createObjectURL(await r.blob())
 }
 
-// --- single lines, for the lesson after an episode ---------------------------
+// --- single lines, words and example sentences --------------------------------
 
 let lineIndex: Map<string, { episode: EpisodeV2; i: number }> | null = null
 let clip: HTMLAudioElement | null = null
 let clipTimer: ReturnType<typeof setInterval> | null = null
 let clipRequest = 0
+const wordFiles = new Map<string, Promise<string>>() // text → local URL
 
 export function stopRecordedLine() {
   clipRequest += 1
@@ -87,4 +88,31 @@ export async function playRecordedLine(text: string, speaker: string, rate = 1):
   const end = lineEnd(rec, hit.i)
   clipTimer = setInterval(() => { if (audio.currentTime >= end || audio.ended) stopRecordedLine() }, 40)
   return true
+}
+
+/** Play a word or example sentence (review, drills, flashcards). False when it has no recording. */
+export async function playRecordedText(text: string, rate = 1): Promise<boolean> {
+  stopRecordedLine()
+  const request = clipRequest
+  let file = wordFiles.get(text)
+  if (!file) {
+    // Fetched whole, so the service worker keeps it for offline.
+    file = fetch(`${BASE}words/${textHash(text)}.m4a`).then(async (r) => {
+      if (!r.ok) throw new Error(String(r.status))
+      return URL.createObjectURL(await r.blob())
+    })
+    wordFiles.set(text, file)
+    file.catch(() => wordFiles.delete(text)) // offline now, maybe not next time
+  }
+  try {
+    const url = await file
+    if (request !== clipRequest) return true // a newer request took over
+    clip ??= new Audio()
+    clip.src = url
+    clip.defaultPlaybackRate = clip.playbackRate = rate
+    await clip.play()
+    return true
+  } catch {
+    return request !== clipRequest
+  }
 }

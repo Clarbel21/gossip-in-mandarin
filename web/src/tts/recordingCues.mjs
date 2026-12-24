@@ -7,7 +7,11 @@
  * scripts/voices/record.py.
  */
 export function scriptHash(lines) {
-  const text = lines.map((l) => `${l.speaker}:${l.text}`).join('\n')
+  return textHash(lines.map((l) => `${l.speaker}:${l.text}`).join('\n'))
+}
+
+/** Same as fnv() in record.py; a recorded word or example sentence is voices/words/<hash>.m4a. */
+export function textHash(text) {
   let h = 0x811c9dc5
   for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 0x01000193) >>> 0
   return h.toString(16).padStart(8, '0')

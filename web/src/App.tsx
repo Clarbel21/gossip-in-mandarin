@@ -25,6 +25,7 @@ import { removeWord, savedCards, saveWord, wordId } from './words/savedWords.mjs
 import { loadGlossary } from './words/useGlossary'
 import type { WordActions } from './words/WordSheet'
 import { zhVoices } from './tts/voices'
+import { playRecordedText } from './tts/recordings'
 import { TabBook, TabCards, TabFeed, TabMe, TabReview } from './components/Icons'
 
 type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress' | 'drills' | 'cards' | 'study' | 'addcards'
@@ -154,9 +155,14 @@ export default function App() {
     })
   }
 
+  // Words and examples in a character's recorded voice; the device voice reads anything not recorded.
   const speak = (text: string) => {
+    window.speechSynthesis?.cancel()
+    void playRecordedText(text).then((played) => { if (!played) speakWithDevice(text) })
+  }
+
+  const speakWithDevice = (text: string) => {
     if (!('speechSynthesis' in window)) return
-    window.speechSynthesis.cancel()
     const u = new SpeechSynthesisUtterance(text)
     u.lang = 'zh-CN'
     const v = zhVoices()[0] // mainland Mandarin only, never a Cantonese/Taiwan default

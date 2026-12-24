@@ -37,6 +37,25 @@ test('scriptHash matches the recorder (scripts/voices/record.py text_hash)', asy
   assert.notEqual(scriptHash([{ speaker: 'dayu', text: '谁喝的？' }]), scriptHash([{ speaker: 'dayu', text: '谁喝了？' }]));
 });
 
+test('textHash gives every recorded word and example its own file, the same one as fnv() in record.py', async () => {
+  const { textHash } = await recordings;
+  assert.equal(textHash('抠门'), 'dc4ade35');
+  const items = [];
+  for (const series of fs.readdirSync(path.join(ROOT, 'content/episodes'))) {
+    for (const file of fs.readdirSync(path.join(ROOT, 'content/episodes', series))) items.push(...readJson(`content/episodes/${series}/${file}`).targets);
+  }
+  for (const file of fs.readdirSync(path.join(ROOT, 'content/drills'))) {
+    const drill = readJson(`content/drills/${file}`);
+    items.push(...(drill.words ?? drill.points));
+  }
+  const texts = new Map();
+  for (const text of items.flatMap((t) => [t.term, t.example]).filter(Boolean)) {
+    const hash = textHash(text);
+    assert.equal(texts.get(hash) ?? text, text, 'two texts share a file');
+    texts.set(hash, text);
+  }
+});
+
 test('lineAt and lineEnd follow the cues', async () => {
   const { lineAt, lineEnd } = await recordings;
   const cues = [0, 2.5, 6];

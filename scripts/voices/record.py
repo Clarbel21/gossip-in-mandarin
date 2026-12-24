@@ -34,6 +34,7 @@ RETRIES = 3
 SAME_VOICE = 0.97  # speaker similarity to the reference clip; good takes score 0.985 and up
 EPISODES_PER_JOB = 6
 WORDS_PER_JOB = 250
+WORD_PACE = 0.85  # a word on its own comes out hurried; slowed down, its tones are easier to hear
 SETTINGS = "qwen3-tts-1.7b/1"  # bump the last number to re-record everything
 DIGITS = "零一二三四五六七八九"
 
@@ -115,10 +116,11 @@ def record_words(slot, have, studio, out):
     for start in range(0, len(mine), 48):
         part = mine[start:start + 48]
         started = time.time()
-        takes, weak = studio.perform([(speaker, spoken(text)) for _, speaker, text, _ in part],
+        # "！" makes the voice say a single word clearly instead of mumbling it.
+        takes, weak = studio.perform([(speaker, spoken(text) + "！" * word) for _, speaker, text, word in part],
                                      [word for *_, word in part])
-        for (h, *_), take in zip(part, takes):
-            encode(take, out / f"words/{h}.m4a")
+        for (h, _, _, word), take in zip(part, takes):
+            encode(take, out / f"words/{h}.m4a", WORD_PACE if word else 1)
         print(f"words {slot}: {start + len(part)}/{len(mine)}, {sum(map(len, takes)) / RATE:.0f}s of audio in "
               f"{time.time() - started:.0f}s, listen again to {[part[w][2] for w in weak]}", flush=True)
 
@@ -276,10 +278,10 @@ def level(audio):
     return audio * min(gain, 0.95 / np.abs(audio).max())
 
 
-def encode(audio, target):
+def encode(audio, target, pace=1):
     subprocess.run(
         ["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-",
-         "-c:a", "aac", "-b:a", "48k", "-movflags", "+faststart", str(target)],
+         "-af", f"atempo={pace}", "-c:a", "aac", "-b:a", "48k", "-movflags", "+faststart", str(target)],
         input=audio.astype("<f4").tobytes(), check=True)
 
 
