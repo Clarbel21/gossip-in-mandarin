@@ -110,6 +110,17 @@ export interface ExpressionCard {
 /** XP from lessons (optional, contracts §6). byDay keeps the last 60 days. */
 export interface LearnerXp { total: number; byDay: Record<string, number>; dailyGoal?: number }
 
+/** A word saved by tapping it (contracts §6). Its schedule is the card with the same id in `expressions`. */
+export interface SavedWord {
+  term: string
+  pinyin: string
+  meaningEn: string
+  example?: string   // the line it was tapped in
+  exampleEn?: string
+  at: string         // ISO datetime of the last save or removal
+  removed?: true
+}
+
 export interface LearnerState {
   version: 2
   level: number
@@ -117,4 +128,5 @@ export interface LearnerState {
   episodesDone: string[]
   streak: { current: number; lastDay: string }
   xp?: LearnerXp
+  savedWords?: Record<string, SavedWord> // by `word:<词>`
 }
