@@ -1,21 +1,17 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { EpisodeLine, EpisodeV2, Expression } from '../types'
 import { usePlayer } from '../tts/usePlayer'
-import { CharacterAvatar, Mood, Scene, characterColor } from '../components/CharacterAvatar'
+import { CharacterAvatar, Scene, characterColor } from '../components/CharacterAvatar'
 import { CloseIcon, NextIcon, PauseIcon, PlayIcon, PrevIcon } from '../components/Icons'
 import { WordText } from '../words/WordText'
 import { WordSheet } from '../words/WordSheet'
 import type { TappedWord, WordActions } from '../words/WordSheet'
 import { isSaved } from '../words/savedWords.mjs'
+import { lineFaces, reaction } from '../lesson/faces.mjs'
 import { buildGuess } from '../lesson/guess.mjs'
 import { EPISODES } from '../content'
 
-// Line tone → the speaker's face, and how the others react.
-const TONE_MOOD: Record<string, Mood> = {
-  annoyed: 'annoyed', surprised: 'shocked', twist: 'shocked',
-  teasing: 'laughing', excited: 'laughing', confiding: 'smug', hook: 'smug',
-}
-const REACTION: Record<string, Mood> = { twist: 'shocked', teasing: 'smug', excited: 'laughing' }
+const MS_PER_CHAR = 230 // roughly how fast the voices speak, to change face along with the line
 const RATES = [0.8, 1, 1.2]
 
 interface Props {
@@ -50,6 +46,17 @@ export function Player({ episode, wordActions, onBack, onFinished }: Props) {
 
   const lines = episode.lines
   const line = lines[cursor]
+
+  // A long line changes face from sentence to sentence while it plays.
+  const pose = useMemo(() => (line ? lineFaces(line, cursor) : []), [line, cursor])
+  const [part, setPart] = useState(0)
+  const running = state.playing && !state.paused && state.idx === cursor
+  useEffect(() => { setPart(0) }, [cursor])
+  useEffect(() => {
+    if (!running || part >= pose.length - 1) return
+    const t = setTimeout(() => setPart(part + 1), (pose[part].chars * MS_PER_CHAR) / state.rate)
+    return () => clearTimeout(t)
+  }, [running, part, pose, state.rate])
   const castName = (id: string) => episode.cast.find((c) => c.id === id)?.name ?? id
   const exprById = useMemo(() => Object.fromEntries(episode.targets.map((t) => [t.id, t])) as Record<string, Expression>, [episode.targets])
   const lineExpr = (line?.targets ?? []).map((id) => exprById[id]).find(Boolean)
@@ -123,16 +130,19 @@ export function Player({ episode, wordActions, onBack, onFinished }: Props) {
     )
   }
 
-  const talking = state.playing && !state.paused && state.idx === cursor && !asking
-  const faces = episode.cast.map((c) => {
+  // Nobody's mouth moves: pictures that follow what is being said, and how the others take it.
+  const mood = pose[Math.min(part, pose.length - 1)]?.mood ?? 'neutral'
+  const seats = episode.cast.filter((c) => c.id !== line?.speaker).map((c) => c.id)
+  const cast = episode.cast.map((c) => {
     const speaks = line?.speaker === c.id
-    let mood: Mood = (speaks ? TONE_MOOD : REACTION)[line?.tone ?? ''] ?? 'neutral'
-    if (asking) mood = pick === null ? (speaks ? 'smug' : 'neutral') : pick === guess.answer ? 'laughing' : 'shocked'
-    return { id: c.id, name: c.name, mood }
+    const face = asking
+      ? pick === null ? (speaks ? 'smug' : 'neutral') : pick === guess.answer ? 'laughing' : 'shocked'
+      : speaks ? mood : reaction(mood, seats.indexOf(c.id) + cursor)
+    return { id: c.id, name: c.name, mood: face }
   })
   return (
     <div className="screen player">
-      <Scene seriesId={episode.seriesId} cast={faces} speaker={line?.speaker} talking={talking}>
+      <Scene seriesId={episode.seriesId} cast={cast} speaker={line?.speaker}>
         <div className="player-top on-scene">
           <button className="close-btn" aria-label="返回" onClick={() => { stop(); onBack() }}><CloseIcon color="#FFFFFF" /></button>
           <div className="progress" role="progressbar" aria-valuemin={1} aria-valuemax={lines.length} aria-valuenow={cursor + 1} aria-label="进度">

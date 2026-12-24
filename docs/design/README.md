@@ -30,16 +30,16 @@ Name colours come from each character's clothes (`LOOKS` in `CharacterAvatar.tsx
 
 ## The cast (`components/CharacterAvatar.tsx`)
 - `Scene`: up to three characters in their show's place. Everyone keeps their spot; whoever speaks steps forward and the others drop back and react.
-- `CharacterBust`: one character, no frame. `talking` moves the mouth by swapping calm and talking, with the line's own expression in between. Off when the device asks for reduced motion.
+- `CharacterBust`: one character, no frame. **Still pictures only: mouths never move** (Clarine tried it on 2026-12-24 and it looked unnatural).
 - `CharacterAvatar`: small round portrait for lists.
-- A line's `tone` picks the face (`TONE_MOOD` in `Player.tsx`).
+- Faces follow what is being said (`lesson/faces.mjs`): the words first (我的天, 哈哈, 气死), then the line's `tone`. Long lines change face from sentence to sentence, and the listeners react.
 - Backdrops: `docs/design/scenes/` (drawn as SVG, blurred, rendered to webp). A new show needs one, plus a tagline in `Feed.tsx`.
 
 ## Screens
 1. **Home:** the show's poster, one red button to go on, today's goal, the episode list (five nearby, then all), the other shows, HSK drills.
 2. **Episode:** scene on top; name, line and tools below; controls fixed at the bottom. Once per episode it stops: "你猜 TA 接下来会说什么？" (`lesson/guess.mjs`).
 3. **Exercises:** asked by whoever said the line, in a panel; dark sheet with the answer and a usage note.
-4. **开口任务:** the partner in the same panel, mouth moving while they speak.
+4. **开口任务:** the partner in the same panel, face following the reply.
 
 ## Language
 Everything spoken or written in the app is **standard mainland Mandarin (普通话)**: no Cantonese, no Taiwan usage, no dialect. Browser voices are filtered by `isMandarin()` in `web/src/tts/voices.ts`; server voices must match `zh-CN-<Name>Neural`.

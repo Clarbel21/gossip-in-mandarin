@@ -320,11 +320,10 @@ textarea.field { font-family: var(--zh); min-height: 96px; line-height: 1.6; res
 .section-title { margin: 8px 0 0; font-size: 19px; font-weight: 900; font-family: var(--title); }
 
 /* The cast in their show's place (components/CharacterAvatar.tsx: Scene, CharacterBust) */
-.bust { position: relative; display: block; aspect-ratio: 1; }
-.bust img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
-.bust img.on { opacity: 1; }
-.bust.talking { animation: talk 1.7s ease-in-out infinite; transform-origin: 50% 100%; }
-@keyframes talk { 0%, 100% { rotate: 0deg; translate: 0 0; } 30% { rotate: -.7deg; translate: 0 .6%; } 65% { rotate: .8deg; translate: 0 0; } }
+.bust { position: relative; display: block; isolation: isolate; aspect-ratio: 1; }
+/* A new face fades in over the old one, which stays until it's covered. */
+.bust img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0s .22s; }
+.bust img.on { z-index: 1; opacity: 1; transition: opacity .22s ease-out; }
 .scene { position: relative; overflow: hidden; background: var(--night) center 20% / cover no-repeat; }
 .scene-cast { position: absolute; inset: 0 0 -5px; }
 .scene .bust { position: absolute; bottom: 0; left: 50%; width: 66%; margin-left: -33%; transform-origin: 50% 100%;
@@ -483,4 +482,4 @@ textarea.field { font-family: var(--zh); min-height: 96px; line-height: 1.6; res
 .drill-next { font-size: 15px; }
 .drill-done { display: flex; align-items: center; gap: 6px; color: var(--green-text); font-size: 15px; }
 
-@media (prefers-reduced-motion: reduce) { .bust.talking, .choice, .feedback { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .choice, .feedback { animation: none !important; } }

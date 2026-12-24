@@ -8,6 +8,7 @@ import { providerById } from '../ai/providers.mjs'
 import { useServerSpeech } from '../api/serverSpeech'
 import { getRecognition, isChromeNotEdge, RecognitionLike } from '../tts/recognition'
 import type { MissionHistoryItem, MissionStart, MissionTurn } from '../api/mission'
+import { faceFor } from '../lesson/faces.mjs'
 import { CharacterBust, Scene } from '../components/CharacterAvatar'
 import { ArrowIcon, BulbIcon, CheckIcon, MicIcon, SpeakerIcon, StopIcon } from '../components/Icons'
 
@@ -62,15 +63,6 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
     return () => { alive = false }
   }, [episode])
 
-  // the partner's mouth moves while their voice is on
-  const [saying, setSaying] = useState(false)
-  const speaking = useRef<SpeechSynthesisUtterance | null>(null)
-  function faceWith(u: SpeechSynthesisUtterance) {
-    speaking.current = u
-    u.onstart = () => { if (speaking.current === u) setSaying(true) }
-    u.onend = u.onerror = () => { if (speaking.current === u) setSaying(false) }
-  }
-
   // speak the partner's reply with their cast voice (browser TTS; the
   // server-side Azure voice arrives with Codex's T0.5/T2.2 work)
   useEffect(() => {
@@ -79,7 +71,6 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
     const u = new SpeechSynthesisUtterance(lastTurn.reply)
     u.lang = 'zh-CN'
     if (partnerVoice) { u.voice = partnerVoice.voice; u.lang = partnerVoice.lang; u.pitch = partnerVoice.pitch ?? 1 }
-    faceWith(u)
     window.speechSynthesis.speak(u)
     return () => { window.speechSynthesis?.cancel() }
   }, [lastTurn, partnerVoice])
@@ -110,7 +101,6 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
     const u = new SpeechSynthesisUtterance(text)
     u.lang = 'zh-CN'
     if (partnerVoice) { u.voice = partnerVoice.voice; u.lang = partnerVoice.lang; u.pitch = partnerVoice.pitch ?? 1 }
-    faceWith(u)
     window.speechSynthesis.speak(u)
   }
 
@@ -199,8 +189,7 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
   const displayCount = (id: string) =>
     usedCount(id) + (lastTurn && !lastTurn.done && lastTurn.usedSoFar.includes(id) ? 1 : 0)
   const partnerId = start?.partner.id ?? episode.mission.partnerRole ?? episode.cast[0]?.id ?? ''
-  const userTurns = history.filter((h) => h.role === 'user').length
-  const partnerMood = done ? 'laughing' : lastTurn?.notChinese ? 'shocked' : userTurns ? 'smug' : 'neutral'
+  const partnerMood = done ? 'laughing' : lastTurn?.notChinese ? 'shocked' : faceFor(lastTurn?.reply, thinking ? 'neutral' : 'talking')
   const [opener, ...rest] = history
   return (
     <div className="screen">
@@ -210,7 +199,7 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
       </div>
 
       <div className="panel with-face">
-        <CharacterBust key={partnerId} id={partnerId} name={partnerName} mood={partnerMood} talking={saying} />
+        <CharacterBust key={partnerId} id={partnerId} name={partnerName} mood={partnerMood} />
         <div className="panel-text">
           <span className="bubble-text">{opener?.text ?? episode.mission.question}</span>
           <span className="mission-qEn">{episode.mission.questionEn}</span>
