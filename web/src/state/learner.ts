@@ -1,5 +1,6 @@
 import { ExpressionCard, GIM_KEY, LearnerState } from '../types'
 import { daysBetween, localDay, localDayAfter, nextStreak } from './day.mjs'
+import { clearGptSentences } from '../words/savedWords.mjs'
 
 // Learner state per contracts §6 (localStorage gim:v2). T1.5's server/srs
 // becomes the shared scheduler; this keeps the same card shape so the swap
@@ -15,7 +16,7 @@ export function loadState(): LearnerState {
     if (!raw) return defaultState()
     const parsed = JSON.parse(raw) as LearnerState
     if (!parsed || typeof parsed !== 'object') return defaultState()
-    return { ...defaultState(), ...parsed, version: 2 }
+    return clearGptSentences({ ...defaultState(), ...parsed, version: 2 })
   } catch {
     return defaultState()
   }

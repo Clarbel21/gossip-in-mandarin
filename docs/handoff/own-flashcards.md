@@ -9,3 +9,5 @@ What: flashcards have their own tab. It holds words tapped in stories and terms 
 - Tests: `test/words.test.js`.
 
 Not done: Anki `.apkg` import, separate decks.
+
+**One-off fix (2026-12-24):** `clearGptSentences` blanks cards whose sentence is only "GPT", at Clarine's request. It runs when the app loads; remove it once her devices have opened the app.
