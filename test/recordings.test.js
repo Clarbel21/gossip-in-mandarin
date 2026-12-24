@@ -66,3 +66,8 @@ test('lineAt and lineEnd follow the cues', async () => {
   assert.ok(lineEnd({ cues, seconds: 9 }, 0) < 2.5);
   assert.equal(lineEnd({ cues, seconds: 9 }, 2), 9);
 });
+
+test('the laptop app may fetch the recordings from the website', () => {
+  const csp = fs.readFileSync(path.join(ROOT, 'web/index.html'), 'utf8').match(/connect-src ([^"]+)"/)[1].split(' ');
+  assert.ok(csp.includes('https://clarbel21.github.io'));
+});

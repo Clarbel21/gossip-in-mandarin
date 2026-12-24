@@ -153,11 +153,12 @@ test('key storage: own entry, validated, forgettable', async () => {
   assert.equal(loadAiSettings(store), null);
 });
 
-test('the page may only connect to itself, the listed providers and the account service', async () => {
+test('the page may only connect to itself, the listed providers, the account service and its own recordings', async () => {
   const { CLOUD } = await import('../web/src/state/cloudConfig.mjs');
   const { PROVIDERS } = await ai;
   const csp = read('web/index.html').match(/connect-src ([^"]+)"/)[1].split(' ');
   const hosts = csp.filter((s) => s.startsWith('https:'));
-  const allowed = [...PROVIDERS.map((p) => p.url), ...(CLOUD.url ? [CLOUD.url] : [])];
+  const allowed = [...PROVIDERS.map((p) => p.url), ...(CLOUD.url ? [CLOUD.url] : []),
+    'https://clarbel21.github.io']; // recorded voices, for the laptop app
   assert.deepEqual(hosts.sort(), allowed.map((u) => new URL(u).origin).sort());
 });
