@@ -211,7 +211,15 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .progress-sync .backup-note { margin: 8px 0 0; font-size: 12px; }
 .progress-sync .play-btn { background: var(--green); border-color: var(--green); color: #fff; }
 
+.ai-chat select { min-width: 0; min-height: 44px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 14px; background: #fff; font: inherit; color: inherit; }
+.ai-chat .play-btn:disabled { opacity: .5; }
+.ai-chat p[role="alert"] { margin: 8px 0 0; }
+.ai-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.ai-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--sky-text); font-size: 14px; font-weight: 900; }
+
 /* Mission */
+.pill.ai-live { align-self: flex-start; background: var(--green-soft); color: var(--green-text); font-size: 13px; }
+.demo-strip .link-btn { display: block; font-family: inherit; }
 .mission-head { display: flex; align-items: center; justify-content: space-between; }
 .partner-row { display: flex; align-items: flex-end; gap: 10px; }
 .partner-row .bubble-big { flex: 1; background: var(--soft); border-radius: 20px 20px 20px 6px; padding: 14px 15px; font-family: var(--zh); font-size: 17px; line-height: 1.6; font-weight: 700; margin-bottom: 14px; }
