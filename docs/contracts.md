@@ -156,6 +156,23 @@ Wrap every `localStorage` read/write in `try/catch`; an unreadable state starts 
 ```
 Finishing a lesson also counts as a study day for `streak`. Sync merge keeps the larger value per day and the larger `total`.
 
+**Saved words (optional, 2026-12-24):**
+```jsonc
+{
+  "savedWords": {
+    "word:打听": {
+      "term": "打听", "pinyin": "dǎting", "meaningEn": "to ask about; …",
+      "example": "他一直打听大刘。", "exampleEn": "He keeps asking about Da Liu.", // the line it was tapped in
+      "at": "2026-12-24T08:00:00Z",   // last save or removal
+      "removed": true                 // only after 移除; keeps sync/import from bringing it back
+    }
+  }
+}
+```
+`term` is any text up to 40 characters: words tapped in a story, or terms the learner adds from outside the app (`hold不住`, phrases). `example` is optional.
+
+The review schedule is a normal card in `expressions` with the same `word:` id. On merge the entry with the later `at` wins, and a removed word drops its card. Expression counts only count `expr:` ids.
+
 ## 7. Placement clips (`content/placement/hsk{5,6,7}.json`)
 
 Shape: `server/schemas/placement.v1.json`; validate with `validatePlacement`. One clip per level: 6–12 dialogue lines `{speaker, text ≤ 60, en}` and exactly 2 questions `{q, qEn, options[3–4], answer}`. Questions test implied meaning, not vocabulary.

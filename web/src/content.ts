@@ -20,6 +20,9 @@ export function seriesById(id: string): SeriesBible | undefined {
   return SERIES.find((s) => s.id === id)
 }
 
+/** Everyone's names, so tapping a line never splits a person into dictionary words. */
+export const CAST_NAMES: string[] = [...new Set(SERIES.flatMap((s) => s.cast.map((c) => c.name)))]
+
 /** Every expression in the library, by id (targets ∪ nothing else needed). */
 export const EXPRESSION_INDEX: Record<string, Expression & { episodeId: string }> = (() => {
   const out: Record<string, Expression & { episodeId: string }> = {}

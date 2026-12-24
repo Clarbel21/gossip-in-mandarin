@@ -10,6 +10,8 @@ import { startMissionAsync, missionTurnAsync } from './missionFake'
 // tests / offline tinkering — nothing imports it in the app.
 
 import type { EpisodeV2 } from '../types'
+import { loadAiSettings } from '../ai/keyStore.mjs'
+import { liveTurn } from '../ai/live'
 
 export interface MissionPartner {
   id: string
@@ -58,7 +60,13 @@ export interface MissionEpisodeContext {
 
 // The GitHub Pages build has no server (VITE_STATIC=1). Missions then run on the
 // built-in practice partner: expression checks still work, replies are canned.
+// Unless the learner saved their own AI key (我的 → AI 聊天): then the partner is live.
 const STATIC = import.meta.env.VITE_STATIC === '1'
+
+/** The learner's own-key settings, on the website only (the laptop app uses its server). */
+export function ownKey() {
+  return STATIC ? loadAiSettings() : null
+}
 
 async function readError(r: Response): Promise<string> {
   const data = await r.json().catch(() => ({}))
@@ -88,7 +96,10 @@ export async function missionTurn(
   { episode }: MissionEpisodeContext,
   history: MissionHistoryItem[],
   userText: string,
+  { forcePractice = false } = {},
 ): Promise<MissionTurn> {
+  const own = forcePractice ? null : ownKey()
+  if (own) return liveTurn(own, episode, history, userText)
   if (STATIC || practice.has(episode.id)) return { ...(await missionTurnAsync({ episode }, history, userText)), demo: true }
   const r = await fetch(`/api/missions/${encodeURIComponent(episode.id)}/turn`, {
     method: 'POST',

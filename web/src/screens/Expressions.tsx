@@ -1,9 +1,15 @@
+import { useState } from 'react'
 import { LearnerState } from '../types'
 import { MicIcon, SpeakerIcon } from '../components/Icons'
+import { WordText } from '../words/WordText'
+import { WordSheet } from '../words/WordSheet'
+import type { TappedWord, WordActions } from '../words/WordSheet'
+import { isSaved } from '../words/savedWords.mjs'
+import { CAST_NAMES } from '../content'
 
 interface Entry {
   id: string; term: string; pinyin: string; meaningEn: string
-  meaningZh: string; example: string; usageNote?: string
+  meaningZh: string; example: string; exampleEn: string; usageNote?: string
 }
 interface Props {
   bank: Entry[]
@@ -12,15 +18,16 @@ interface Props {
   openEp: unknown
   onMission(): void
   missionDone: boolean
+  wordActions: WordActions
 }
 
-export function Expressions({ bank, learner, speak, openEp, onMission, missionDone }: Props) {
+export function Expressions({ bank, learner, speak, openEp, onMission, missionDone, wordActions }: Props) {
+  const [word, setWord] = useState<TappedWord | null>(null)
   const hasOpen = !!openEp
   return (
     <div className="screen">
       <h1 className="screen-title">表达本</h1>
-      <p className="screen-sub">{Object.keys(learner.expressions).filter((id) => !id.startsWith('hsk:')).length} 个表达 · {Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)} 次说出口</p>
-
+      <p className="screen-sub">{Object.keys(learner.expressions).filter((id) => id.startsWith('expr:')).length} 个表达 · {Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)} 次说出口</p>
       {hasOpen && (
         <button className="mission-cta" onClick={onMission}>
           <span className="tip-icon" style={{ width: 48, height: 48, borderRadius: 16, background: '#FF6B6B', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}><MicIcon size={26} /></span>
@@ -47,13 +54,14 @@ export function Expressions({ bank, learner, speak, openEp, onMission, missionDo
             {e.meaningZh && <div className="expr-zh">{e.meaningZh}</div>}
             {e.usageNote && <div className="expr-note">{e.usageNote}</div>}
             <div className="expr-example">
-              <span>{e.example}</span>
+              <span><WordText text={e.example} names={CAST_NAMES} saved={(t) => isSaved(learner, t)} onWord={(term) => setWord({ term, example: e.example, exampleEn: e.exampleEn })} /></span>
               <button className="mini-speak" onClick={() => speak(e.example)} aria-label="朗读例句"><SpeakerIcon /></button>
             </div>
             {c && <div className="expr-srs">复习 {c.reviews} 次 · {c.lapses ? `忘过 ${c.lapses} 次 · ` : ''}下次 {c.due}</div>}
           </article>
         )
       })}
+      {word && <WordSheet key={word.term} word={word} actions={wordActions} onClose={() => setWord(null)} />}
     </div>
   )
 }

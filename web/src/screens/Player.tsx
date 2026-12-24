@@ -1,10 +1,12 @@
-import { useEffect, useMemo, useState } from 'react'
-import { EpisodeV2, Expression } from '../types'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { EpisodeLine, EpisodeV2, Expression } from '../types'
 import { usePlayer } from '../tts/usePlayer'
 import { CharacterAvatar, Mood, characterColor } from '../components/CharacterAvatar'
 import { CloseIcon, NextIcon, PauseIcon, PlayIcon, PrevIcon, StarIcon } from '../components/Icons'
-
-const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+import { WordText } from '../words/WordText'
+import { WordSheet } from '../words/WordSheet'
+import type { TappedWord, WordActions } from '../words/WordSheet'
+import { isSaved } from '../words/savedWords.mjs'
 
 // Line tone → the speaker's facial expression.
 const TONE_MOOD: Record<string, Mood> = {
@@ -17,16 +19,19 @@ const RATES = [0.8, 1, 1.2]
 
 interface Props {
   episode: EpisodeV2
+  wordActions: WordActions
   onBack(): void
   onFinished(ep: EpisodeV2, targetIds: string[]): void
 }
 
-export function Player({ episode, onBack, onFinished }: Props) {
+export function Player({ episode, wordActions, onBack, onFinished }: Props) {
   const { state, playLine, stop, pause, resume, setRate } = usePlayer(episode)
   const [cursor, setCursor] = useState(0)
   const [help, setHelp] = useState(false) // pinyin + English, hidden by default
   const [transcript, setTranscript] = useState(false)
   const [card, setCard] = useState<Expression | null>(null)
+  const [word, setWord] = useState<TappedWord | null>(null)
+  const replay = useRef(false) // the line was playing when a word was tapped
   const [finishing, setFinishing] = useState(false)
 
   useEffect(() => { if (state.idx >= 0) setCursor(state.idx) }, [state.idx])
@@ -36,7 +41,19 @@ export function Player({ episode, onBack, onFinished }: Props) {
   const castName = (id: string) => episode.cast.find((c) => c.id === id)?.name ?? id
   const exprById = useMemo(() => Object.fromEntries(episode.targets.map((t) => [t.id, t])) as Record<string, Expression>, [episode.targets])
   const lineExpr = (line?.targets ?? []).map((id) => exprById[id]).find(Boolean)
+  const lineTargets = useMemo(() => new Map(lines.map((l) => [l, [...new Set(l.targets ?? [])].map((id) => exprById[id]).filter(Boolean)])), [lines, exprById])
   const atEnd = cursor >= lines.length - 1 && !state.playing
+
+  // Looking up a word stops the story; closing the sheet replays the line it interrupted.
+  const openWord = (term: string, example: string, exampleEn: string) => {
+    if (state.playing && !state.paused) { replay.current = true; stop() }
+    setCard(null)
+    setWord({ term, example, exampleEn })
+  }
+  const closeWord = () => {
+    setWord(null)
+    if (replay.current) { replay.current = false; playLine(cursor) }
+  }
 
   const go = (i: number) => {
     const next = Math.max(0, Math.min(lines.length - 1, i))
@@ -50,20 +67,12 @@ export function Player({ episode, onBack, onFinished }: Props) {
   }
   const cycleRate = () => setRate(RATES[(RATES.indexOf(state.rate) + 1) % RATES.length])
 
-  const renderZh = (text: string, targetIds?: string[]) => {
-    const terms = (targetIds ?? [])
-      .map((id) => exprById[id])
-      .filter((t, i, arr): t is Expression => Boolean(t) && text.includes(t.term) && arr.findIndex((x) => x?.id === t.id) === i)
-      .sort((a, b) => b.term.length - a.term.length)
-    if (!terms.length) return text
-    const re = new RegExp(`(${terms.map((t) => escapeRe(t.term)).join('|')})`, 'g')
-    return text.split(re).map((part, i) => {
-      const hit = terms.find((t) => t.term === part)
-      return hit
-        ? <button key={i} className="term-hit" onClick={(ev) => { ev.stopPropagation(); setCard(hit) }}>{part}</button>
-        : <span key={i}>{part}</span>
-    })
-  }
+  const names = useMemo(() => episode.cast.map((c) => c.name), [episode.cast])
+  const saved = (term: string) => isSaved(wordActions.learner, term)
+  const renderZh = (l: EpisodeLine) => (
+    <WordText text={l.text} targets={lineTargets.get(l)} names={names} saved={saved}
+      onTarget={setCard} onWord={(t) => openWord(t, l.text, l.en)} />
+  )
 
   if (finishing) {
     return (
@@ -111,11 +120,12 @@ export function Player({ episode, onBack, onFinished }: Props) {
       )}
       {line && (
         <div className={`speech ${BUBBLE[speakerColor] ?? 'sky'}`}>
-          <div className="speech-zh">{renderZh(line.text, line.targets)}</div>
+          <div className="speech-zh">{renderZh(line)}</div>
           {help && line.pinyin && <div className="speech-pinyin">{line.pinyin}</div>}
           {help && <div className="speech-en">{line.en}</div>}
         </div>
       )}
+      {!wordActions.learner.savedWords && <p className="word-tip">不认识哪个词就点哪个，能查意思，还能做成闪卡。</p>}
       {cursor < lines.length - 1 && (
         <button className="side-line" onClick={() => go(cursor + 1)}>{castName(lines[cursor + 1].speaker)}：{lines[cursor + 1].text}</button>
       )}
@@ -148,10 +158,12 @@ export function Player({ episode, onBack, onFinished }: Props) {
       {transcript && (
         <div className="transcript">
           {lines.map((l, i) => (
-            <button key={i} className={`t-line${i === cursor ? ' on' : ''}`} onClick={() => go(i)}>
-              <CharacterAvatar id={l.speaker} name={castName(l.speaker)} size={32} />
-              <span className="t-text">{renderZh(l.text, l.targets)}</span>
-            </button>
+            <div key={i} className={`t-line${i === cursor ? ' on' : ''}`} onClick={() => go(i)}>
+              <button className="t-play" aria-label={`播放第 ${i + 1} 句`} onClick={(e) => { e.stopPropagation(); go(i) }}>
+                <CharacterAvatar id={l.speaker} name={castName(l.speaker)} size={32} />
+              </button>
+              <span className="t-text">{renderZh(l)}</span>
+            </div>
           ))}
         </div>
       )}
@@ -162,11 +174,12 @@ export function Player({ episode, onBack, onFinished }: Props) {
             <div><span className="sheet-term">{card.term}</span><span className="sheet-pin">{card.pinyin}</span></div>
             <div className="sheet-mean">{card.meaningEn}</div>
             {card.usageNote && <div className="sheet-note">{card.usageNote}</div>}
-            <div className="sheet-example">{card.example}<small>{card.exampleEn}</small></div>
+            <div className="sheet-example"><WordText text={card.example} names={names} saved={saved} onWord={(t) => openWord(t, card.example, card.exampleEn)} /><small>{card.exampleEn}</small></div>
             <button className="btn green block" onClick={() => setCard(null)}>知道了</button>
           </div>
         </div>
       )}
+      {word && <WordSheet key={word.term} word={word} actions={wordActions} onClose={closeWord} />}
     </div>
   )
 }

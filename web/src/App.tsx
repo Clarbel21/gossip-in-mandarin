@@ -10,21 +10,29 @@ import { Player } from './screens/Player'
 import { Expressions } from './screens/Expressions'
 import { Mission } from './screens/Mission'
 import { Review } from './screens/Review'
+import { Cards } from './screens/Cards'
+import { AddCards } from './screens/AddCards'
+import { Flashcards } from './screens/Flashcards'
 import { Drills } from './screens/Drills'
 import { Profile } from './screens/Profile'
 import { Progress } from './screens/Progress'
 import { Lesson, LessonResult } from './screens/Lesson'
+import { AiChat } from './screens/AiChat'
 import { ProgressSync } from './screens/ProgressSync'
+import { useToday } from './state/useToday'
 import { useLearnerSync } from './state/learnerSync'
+import { removeWord, savedCards, saveWord, wordId } from './words/savedWords.mjs'
+import { loadGlossary } from './words/useGlossary'
+import type { WordActions } from './words/WordSheet'
 import { zhVoices } from './tts/voices'
-import { TabBook, TabFeed, TabMe, TabReview } from './components/Icons'
+import { TabBook, TabCards, TabFeed, TabMe, TabReview } from './components/Icons'
 
-type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress' | 'drills'
+type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress' | 'drills' | 'cards' | 'study' | 'addcards'
 
 // Where the phone's back gesture / button goes from each screen. 'feed' is home:
 // back from home leaves the app, like any native app.
 const PARENT: Record<Tab, Tab> = {
-  feed: 'feed', player: 'feed', lesson: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile', drills: 'feed',
+  feed: 'feed', player: 'feed', lesson: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile', drills: 'feed', cards: 'feed', study: 'cards', addcards: 'cards',
 }
 
 function useOnline() {
@@ -45,6 +53,7 @@ export default function App() {
   const skipPop = useRef(false)
   const mainRef = useRef<HTMLElement | null>(null)
   const online = useOnline()
+  const today = useToday()
   const [updateReady, setUpdateReady] = useState(false)
   const [learner, setLearner] = useState(loadState)
   const progressSync = useLearnerSync(learner, setLearner)
@@ -89,7 +98,7 @@ export default function App() {
   const bank = useMemo(() => Object.keys(learner.expressions)
     .map((id) => EXPRESSION_INDEX[id])
     .filter(Boolean)
-    .map((t) => ({ id: t.id, term: t.term, pinyin: t.pinyin, meaningEn: t.meaningEn, meaningZh: t.meaningZh ?? '', example: t.example, usageNote: t.usageNote })),
+    .map((t) => ({ id: t.id, term: t.term, pinyin: t.pinyin, meaningEn: t.meaningEn, meaningZh: t.meaningZh ?? '', example: t.example, exampleEn: t.exampleEn, usageNote: t.usageNote })),
   [learner.expressions])
 
   const pool = useMemo(() => Object.values(EXPRESSION_INDEX), [])
@@ -97,8 +106,11 @@ export default function App() {
   // HSK 7–9 drills arrive a moment after start (own chunk); until then only 5–6 show.
   const [advanced, setAdvanced] = useState<DrillWord[]>([])
   useEffect(() => { loadAdvancedDrills().then((d) => setAdvanced([...d.words, ...d.grammar])).catch(() => {}) }, [])
+  useEffect(() => { loadGlossary().catch(() => {}) }, []) // word lookup: get it early so it also works offline
+  const words = useMemo(() => savedCards(learner), [learner.savedWords])
+  const [editTerm, setEditTerm] = useState('') // card opened in the add/edit form, '' = new cards
   const drillWords = useMemo(() => [...DRILL_WORDS, ...advanced], [advanced])
-  const reviewIndex = useMemo(() => ({ ...EXPRESSION_INDEX, ...DRILL_INDEX, ...Object.fromEntries(advanced.map((w) => [w.id, w])) }), [advanced])
+  const reviewIndex = useMemo(() => ({ ...EXPRESSION_INDEX, ...DRILL_INDEX, ...Object.fromEntries(advanced.map((w) => [w.id, w])), ...Object.fromEntries(words.map((w) => [w.id, w])) }), [advanced, words])
   const [drillActive, setDrillActive] = useState(false)
   // A review quiz hides the tab bar like a lesson; the empty state keeps it.
   const [reviewActive, setReviewActive] = useState(false)
@@ -152,6 +164,13 @@ export default function App() {
     window.speechSynthesis.speak(u)
   }
 
+  const wordActions: WordActions = {
+    learner,
+    speak,
+    onSave: (w) => setLearner((s) => addExpressions(saveWord(s, w), [wordId(w.term)])),
+    onRemove: (id) => setLearner((s) => removeWord(s, id)),
+  }
+
   return (
     <div className="app">
       {updateReady ? (
@@ -162,7 +181,7 @@ export default function App() {
       <main className="app-main" ref={mainRef}>
         {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} onDrills={() => setTab('drills')} drillWords={drillWords} />}
         {tab === 'player' && openEp && (
-          <Player episode={openEp} onBack={() => setTab('feed')} onFinished={finishedListening} />
+          <Player episode={openEp} wordActions={wordActions} onBack={() => setTab('feed')} onFinished={finishedListening} />
         )}
         {tab === 'lesson' && openEp && (
           <Lesson
@@ -181,10 +200,25 @@ export default function App() {
             episode={openEp}
             learner={learner}
             onDone={() => { setMissionDone(true); setTab('expr') }}
+            onSetupAi={() => setTab('profile')}
             onTypedUse={(id) => setLearner((s) => markUsedInSpeech(s, id))}
           />
         )}
-        {tab === 'expr' && <Expressions bank={bank} learner={learner} speak={speak} openEp={openEp} onMission={() => setTab('mission')} missionDone={missionDone} />}
+        {tab === 'expr' && <Expressions bank={bank} learner={learner} speak={speak} openEp={openEp} onMission={() => setTab('mission')} missionDone={missionDone}
+          wordActions={wordActions} />}
+        {tab === 'cards' && (
+          <Cards cards={words} learner={learner} speak={speak} onRemove={wordActions.onRemove}
+            onStudy={() => setTab('study')} onAdd={(term) => { setEditTerm(term ?? ''); setTab('addcards') }} />
+        )}
+        {tab === 'addcards' && (
+          <AddCards initial={editTerm} learner={learner} onSave={wordActions.onSave} onClose={() => setTab('cards')} />
+        )}
+        {tab === 'study' && (
+          <Flashcards cards={words} learner={learner} speak={speak}
+            onGrade={(id, grade) => setLearner((s) => gradeExpression(s, id, grade))}
+            onFinish={(n) => setLearner((s) => addXp(s, n))}
+            onClose={() => setTab('cards')} />
+        )}
         {tab === 'review' && (
           <Review key={reviewSession} index={reviewIndex} learner={learner} onFinish={finishedReview} onHome={() => setTab('feed')} />
         )}
@@ -192,23 +226,25 @@ export default function App() {
           <>
             <Profile
               learner={learner}
-              bankSize={Object.keys(learner.expressions).filter((id) => !id.startsWith('hsk:')).length}
+              bankSize={Object.keys(learner.expressions).filter((id) => id.startsWith('expr:')).length}
               usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
               onProgress={() => setTab('progress')}
             />
+            {import.meta.env.VITE_STATIC === '1' && <AiChat onBackToMission={openEp ? () => setTab('mission') : undefined} />}
             <ProgressSync sync={progressSync} learner={learner} onImport={setLearner} />
           </>
         )}
         {tab === 'drills' && (
           <Drills words={drillWords} learner={learner} onFinish={finishedDrill} onHome={() => setTab('feed')} onActive={setDrillActive} />
         )}
-        {tab === 'progress' && <Progress learner={learner} onBack={() => setTab('profile')} />}
+        {tab === 'progress' && <Progress learner={learner} today={today} onBack={() => setTab('profile')} />}
       </main>
 
-      {!(tab === 'lesson' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
+      {!(tab === 'lesson' || tab === 'study' || tab === 'addcards' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
         {([
           ['feed', '追剧', TabFeed],
           ['expr', '表达本', TabBook],
+          ['cards', '闪卡', TabCards],
           ['review', '复盘', TabReview],
           ['profile', '我的', TabMe],
         ] as const).map(([t, label, Icon]) => {

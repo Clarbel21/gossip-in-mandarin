@@ -55,6 +55,9 @@ export const TabFeed = ({ on }: { on: boolean }) => (
 export const TabBook = ({ on }: { on: boolean }) => (
   <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="2" width="18" height="22" rx="4" fill={on ? '#FFC93C' : '#C7C7D1'} /><rect x="8" y="7" width="10" height="2.5" rx="1" fill="#FFFFFF" /><rect x="8" y="12" width="7" height="2.5" rx="1" fill="#FFFFFF" /></svg>
 )
+export const TabCards = ({ on }: { on: boolean }) => (
+  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="8" y="2" width="15" height="19" rx="4" fill={on ? '#C9B6F7' : '#DDDDE4'} transform="rotate(8 15 11)" /><rect x="3" y="5" width="15" height="19" rx="4" fill={on ? '#9B7BEA' : '#C7C7D1'} /><path d="M10.5 10 V19 M6 14.5 H15" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" /></svg>
+)
 export const TabReview = ({ on }: { on: boolean }) => (
   <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill={on ? '#FF6B6B' : '#C7C7D1'} /><path d="M8 13 A5 5 0 0 1 17 10 M18 13 A5 5 0 0 1 9 16" stroke="#FFFFFF" strokeWidth="2" fill="none" strokeLinecap="round" /><path d="M17 6.5 V10 H13.5 M9 19.5 V16 H12.5" stroke="#FFFFFF" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
 )
