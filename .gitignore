@@ -20,3 +20,8 @@ Thumbs.db
 
 # private learning material (class notes, textbooks) — never commit
 data/private/
+
+# recorded voices: python cache and local model/output (audio lives on the voices branch)
+__pycache__/
+/model/
+/voices/

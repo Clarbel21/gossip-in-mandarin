@@ -5,6 +5,7 @@ import { faceFor } from '../lesson/faces.mjs'
 import type { Exercise } from '../lesson/build.mjs'
 import { playComplete, playCorrect, playWrong, setSoundOn, soundOn } from '../lesson/sfx'
 import { assignVoices, zhVoices } from '../tts/voices'
+import { playRecordedLine, stopRecordedLine } from '../tts/recordings'
 import { getRecognition, isChromeNotEdge, RecognitionLike } from '../tts/recognition'
 import { CharacterBust, Scene } from '../components/CharacterAvatar'
 import { CloseIcon, FlameIcon, MicIcon, SoundIcon, SpeakerIcon, TrophyIcon } from '../components/Icons'
@@ -73,12 +74,24 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
     const load = () => { if (zhVoices().length) voices.current = assignVoices(cast) }
     load()
     window.speechSynthesis?.addEventListener?.('voiceschanged', load)
-    return () => { window.speechSynthesis?.removeEventListener?.('voiceschanged', load); window.speechSynthesis?.cancel() }
+    return () => { window.speechSynthesis?.removeEventListener?.('voiceschanged', load); hush() }
   }, [cast])
 
+  // Story lines play in the character's recorded voice; the rest use the device voice.
   function say(text?: string, speaker?: string, rate = 1) {
-    if (!text || !('speechSynthesis' in window)) return
-    window.speechSynthesis.cancel()
+    if (!text) return
+    hush()
+    if (!speaker) { sayWithDevice(text, speaker, rate); return }
+    playRecordedLine(text, speaker, rate).then((played) => { if (!played) sayWithDevice(text, speaker, rate) })
+  }
+
+  function hush() {
+    stopRecordedLine()
+    window.speechSynthesis?.cancel()
+  }
+
+  function sayWithDevice(text: string, speaker?: string, rate = 1) {
+    if (!('speechSynthesis' in window)) return
     const u = new SpeechSynthesisUtterance(text)
     u.lang = 'zh-CN'
     u.rate = rate
@@ -124,7 +137,7 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
   }
 
   function next() {
-    window.speechSynthesis?.cancel()
+    hush()
     let q = queue
     if (status === 'wrong') q = [...queue, { ...ex, key: ex.key + '+' }] // try it again at the end
     else doneKeys.current.add(ex.key.replace(/\++$/, ''))
@@ -190,7 +203,7 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
   return (
     <div className={`screen lesson${status !== 'answering' ? ' answered' : ''}`}>
       <div className="lesson-top">
-        <button className="close-btn" aria-label="退出本课" onClick={() => { window.speechSynthesis?.cancel(); onClose() }}><CloseIcon /></button>
+        <button className="close-btn" aria-label="退出本课" onClick={() => { hush(); onClose() }}><CloseIcon /></button>
         <div className="progress" role="progressbar" aria-valuemin={0} aria-valuemax={total} aria-valuenow={doneKeys.current.size} aria-label="本课进度">
           <span style={{ width: `${Math.max(4, progress * 100)}%` }} />
         </div>

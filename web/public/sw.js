@@ -3,10 +3,13 @@
 //   new episodes and app changes show up as soon as there is a connection;
 //   the cached copy is used offline.
 // - Hashed build files under assets/ (JS, CSS, fonts): cache-first; they never change.
+// - Recorded episodes (voices/*.m4a?v=hash): cache-first in their own cache, so an
+//   episode you opened once plays offline. Streaming (Range) requests pass through.
 // - /api is never touched, so nothing that carries a key or learner data is cached.
 // - Each daily build ships a new JS/CSS bundle; old bundles are pruned so the
 //   cache does not grow forever.
 const CACHE = 'gim-v2';
+const VOICES = 'gim-voices';
 const scope = new URL(self.registration.scope);
 const ASSETS = `${scope.pathname}assets/`;
 
@@ -19,7 +22,7 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))),
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== VOICES).map((k) => caches.delete(k)))),
   );
   self.clients.claim();
 });
@@ -51,15 +54,21 @@ async function networkFirst(request, key) {
   }
 }
 
-async function cacheFirst(request) {
+async function cacheFirst(request, name = CACHE) {
   const hit = await caches.match(request);
   if (hit) return hit;
   const response = await fetch(request);
   if (response.ok) {
-    const cache = await caches.open(CACHE);
-    await cache.put(request, response.clone());
+    const cache = await caches.open(name);
+    if (name === VOICES) await dropOldTakes(cache, request);
+    await cache.put(request, response.clone()).catch(() => {}); // storage full: still play it
   }
   return response;
+}
+
+// A re-recorded episode has the same path and a new ?v=; keep only the new one.
+async function dropOldTakes(cache, request) {
+  await cache.delete(request, { ignoreSearch: true });
 }
 
 self.addEventListener('fetch', (event) => {
@@ -71,6 +80,8 @@ self.addEventListener('fetch', (event) => {
   if (request.mode === 'navigate') {
     // every route is the same single-page app, so store it under one key
     event.respondWith(networkFirst(request, scope.href));
+  } else if (url.pathname.endsWith('.m4a')) {
+    if (!request.headers.has('range')) event.respondWith(cacheFirst(request, VOICES));
   } else if (url.pathname.startsWith(ASSETS)) {
     event.respondWith(cacheFirst(request));
   } else {

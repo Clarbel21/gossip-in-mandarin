@@ -34,6 +34,14 @@ jobs:
           VITE_STATIC: '1'
           PAGES_BASE: /${{ github.event.repository.name }}/
       - run: cp web/dist/index.html web/dist/404.html
+      # Recorded voices (voices.yml) are kept off main so clones stay small.
+      # The site still works without them: the app falls back to the device voice.
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: voices
+          path: web/dist/voices
+      - run: rm -rf web/dist/voices/.git
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web/dist
