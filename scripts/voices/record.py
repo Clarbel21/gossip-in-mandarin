@@ -22,10 +22,16 @@ from pronounce import phonemes
 ROOT = Path(__file__).resolve().parents[2]
 CAST = json.loads((Path(__file__).parent / "cast.json").read_text(encoding="utf8"))
 RATE = 24000
-SPEED = 1.1  # about 4.3 characters a second: relaxed chat; the player has 0.8x and 1.2x
+# People speed up when they are worked up and slow down when they think or confide.
+# One pace for every line is a large part of what makes a reading sound stiff.
+PACE = {
+    "annoyed": 1.20, "excited": 1.20, "surprised": 1.17, "teasing": 1.13, "hook": 1.13, "invite": 1.13,
+    "curious": 1.10, "setup": 1.07, "twist": 1.05, "deadpan": 1.03, "confiding": 1.03, "thoughtful": 1.00,
+}
+DEFAULT_PACE = 1.1  # about 5 characters a second; the player has 0.8x and 1.2x
 MIN_GAP = 0.25  # seconds between lines when the script asks for less
 LEVEL = 0.08  # RMS every line is brought to, so no character is louder than another
-SETTINGS = f"kokoro-1.1-zh/{SPEED}/1"  # bump the last number to re-record everything
+SETTINGS = "kokoro-1.1-zh/2"  # bump the last number to re-record everything
 
 
 def text_hash(lines):
@@ -52,7 +58,7 @@ class Kokoro:
         options.intra_op_num_threads = 1  # lines run in parallel instead
         self.session = ort.InferenceSession(str(folder / "kokoro-v1.1-zh.onnx"), options, ["CPUExecutionProvider"])
 
-    def say(self, text, voice):
+    def say(self, text, voice, pace=DEFAULT_PACE):
         ph = phonemes(text)
         if not ph:
             return np.zeros(int(RATE * 0.4), np.float32)  # a line that is only "……"
@@ -60,7 +66,7 @@ class Kokoro:
         audio = self.session.run(None, {
             "input_ids": np.array([[0, *ids, 0]], np.int64),
             "style": self.voices[voice][len(ids)].reshape(1, -1).astype(np.float32),
-            "speed": np.array([SPEED], np.float32),
+            "speed": np.array([pace], np.float32),
         })[0].squeeze()
         return level(trim(audio))
 
@@ -83,7 +89,7 @@ def level(audio):
 
 def record(episode, model, pool, target):
     lines = episode["lines"]
-    takes = list(pool.map(lambda l: model.say(l["text"], CAST[l["speaker"]]), lines))
+    takes = list(pool.map(lambda l: model.say(l["text"], CAST[l["speaker"]], PACE.get(l.get("tone"), DEFAULT_PACE)), lines))
     parts, cues, at = [], [], 0
     for line, take in zip(lines, takes):
         gap = np.zeros(int(RATE * max(MIN_GAP, (line.get("pauseAfterMs") or 0) / 1000)), np.float32)
@@ -94,7 +100,7 @@ def record(episode, model, pool, target):
     target.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
         ["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-",
-         "-c:a", "aac", "-b:a", "32k", "-movflags", "+faststart", str(target)],
+         "-c:a", "aac", "-b:a", "48k", "-movflags", "+faststart", str(target)],
         input=audio, check=True)
     return cues, round(at / RATE, 2)
 
@@ -114,7 +120,7 @@ def main():
         for path in sorted((ROOT / "content/episodes" / args.series).glob("*.json")):
             episode = json.loads(path.read_text(encoding="utf8"))
             voices = {l["speaker"]: CAST[l["speaker"]] for l in episode["lines"]}
-            pauses = [l.get("pauseAfterMs") or 0 for l in episode["lines"]]
+            pauses = [[l.get("pauseAfterMs") or 0, l.get("tone")] for l in episode["lines"]]
             made_from = [text_hash(episode["lines"]), voices, pauses, SETTINGS]
             target = args.out / args.series / f"{path.stem}.m4a"
             old = index["episodes"].get(episode["id"])

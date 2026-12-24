@@ -21,7 +21,7 @@ changed episodes are recorded, then the site is republished.
 **A new character** needs a line in `cast.json`; `npm test` fails until it has one. New English words need a
 line in `readings.json`; the recorder stops and names the word.
 
-**Where the audio lives:** on the `voices` branch, one AAC file per episode (about 0.7 MB) plus one index
+**Where the audio lives:** on the `voices` branch, one AAC file per episode (about 1.1 MB) plus one index
 per show. `pages.yml` copies it into the site. It is kept off `main` so clones stay small.
 
 Run it locally: `pip install -r requirements.txt`, download the two model files named in
