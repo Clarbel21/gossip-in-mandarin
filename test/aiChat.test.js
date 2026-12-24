@@ -109,6 +109,27 @@ test('provider failures become clear kinds and never echo the key', async () => 
   await assert.rejects(makeChatJson(settings, { fetchImpl: answer('   ') })({ system: '', user: '' }), { kind: 'bad-output' });
 });
 
+test('Paratera: the model comes from the list the key can see', async () => {
+  const { chatModels, listModels, testKey, loadAiSettings, saveAiSettings } = await ai;
+  const data = { data: ['Qwen3-Embedding', 'GLM-5', 'DeepSeek-V4-Pro', 'DeepSeek-V4-Flash', 'Kolors', 'GLM-5'].map((id) => ({ id })) };
+  assert.deepEqual(chatModels(data), ['DeepSeek-V4-Flash', 'DeepSeek-V4-Pro', 'GLM-5']);
+  assert.deepEqual(chatModels({}), []);
+  const mine = { provider: 'paratera', key: KEY };
+  let call;
+  const fetchImpl = async (url, init) => ((call = { url, init }), new Response(JSON.stringify(data)));
+  const models = await listModels(mine, { fetchImpl });
+  assert.equal(call.url, 'https://llmapi.paratera.com/v1/models');
+  assert.equal(call.init.headers.Authorization, `Bearer ${KEY}`);
+  await assert.rejects(testKey(mine, { fetchImpl }), { kind: 'provider' }); // no model picked yet
+  await testKey({ ...mine, model: 'GLM-5' }, { fetchImpl });
+  assert.equal(JSON.parse(call.init.body).model, 'GLM-5');
+  const store = memory();
+  saveAiSettings(mine, store);
+  assert.equal(loadAiSettings(store), null);
+  saveAiSettings({ ...mine, model: 'GLM-5', models }, store);
+  assert.deepEqual(loadAiSettings(store), { ...mine, model: 'GLM-5', models });
+});
+
 test('garbled output gets a stock reply; a bad key reaches the screen', async () => {
   const { liveMissionTurn, AiError } = await ai;
   const turn = (kind) => liveMissionTurn({

@@ -6,7 +6,7 @@ Learn spoken Mandarin by listening to recurring characters gossip, picking up th
 
 **Website:** https://clarbel21.github.io/gossip-in-mandarin/
 
-Nothing to install. It updates by itself after every merge. On the website the speaking-mission partner gives built-in practice replies; for live AI replies, add your own DeepSeek or Aliyun Bailian key under 我的 → AI 聊天 (it stays in your browser), or run the local server (below).
+Nothing to install. It updates by itself after every merge. On the website the speaking-mission partner gives built-in practice replies; for live AI replies, add your own DeepSeek, Aliyun Bailian or Paratera key under 我的 → AI 聊天 (it stays in your browser), or run the local server (below).
 
 ## Get new episodes (no laptop needed)
 

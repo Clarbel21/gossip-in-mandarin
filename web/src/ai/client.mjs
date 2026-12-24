@@ -1,7 +1,7 @@
 // Browser → AI provider, with the learner's own key. The key goes into the
 // Authorization header of the provider's fixed URL and nowhere else: never into
 // a URL, an error message or a log.
-import { providerById } from './providers.mjs'
+import { chatModels, noThinking, providerById } from './providers.mjs'
 
 /** kind: auth | balance | rate | network | timeout | provider | bad-output */
 export class AiError extends Error {
@@ -13,20 +13,18 @@ export class AiError extends Error {
   }
 }
 
-// Aliyun reports an unpaid account as 400 and a used-up free quota as 403.
+// Aliyun reports an unpaid account as 400 and a used-up free quota as 403;
+// Paratera's gateway software reports a spent budget as 400.
 const kindOf = (status, body) =>
-  /Arrearage|FreeTierOnly/.test(body) ? 'balance' : status === 401 || status === 403 ? 'auth' : status === 402 ? 'balance' : status === 429 ? 'rate' : 'provider'
+  /Arrearage|FreeTierOnly|budget_exceeded/.test(body) ? 'balance' : status === 401 || status === 403 ? 'auth' : status === 402 ? 'balance' : status === 429 ? 'rate' : 'provider'
 
-async function post(settings, body, { fetchImpl, timeoutMs }) {
-  const provider = providerById(settings.provider)
-  if (!provider) throw new AiError('provider')
+async function request(url, key, init, { fetchImpl, timeoutMs }) {
   const ctrl = new AbortController()
   const timer = setTimeout(() => ctrl.abort(), timeoutMs)
   try {
-    const res = await fetchImpl(provider.url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${settings.key}` },
-      body: JSON.stringify({ ...provider.extraBody, model: provider.model, ...body }),
+    const res = await fetchImpl(url, {
+      ...init,
+      headers: { ...init.headers, Authorization: `Bearer ${key}` },
       signal: ctrl.signal,
       credentials: 'omit',
       referrerPolicy: 'no-referrer',
@@ -43,6 +41,24 @@ async function post(settings, body, { fetchImpl, timeoutMs }) {
   }
 }
 
+/** Chat call. `optional` fields are dropped for one retry if the model rejects them (like server/llm.js). */
+async function chat(settings, body, optional, options) {
+  const provider = providerById(settings.provider)
+  const model = provider?.model ?? settings.model
+  if (!provider || !model) throw new AiError('provider')
+  const send = (extra) => request(provider.url, settings.key, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ...extra, model, ...body }),
+  }, options)
+  try {
+    return await send({ ...noThinking(model), ...optional })
+  } catch (e) {
+    if (e.kind !== 'provider' || (e.status !== 400 && e.status !== 422)) throw e
+    return send({})
+  }
+}
+
 /** Model text → object. Tolerates code fences and prose around the JSON. */
 export function parseJson(text) {
   const t = String(text ?? '')
@@ -56,25 +72,23 @@ export function parseJson(text) {
 /** Same shape as chatJson in server/llm.js, so the mission partner can use either. */
 export function makeChatJson(settings, { fetchImpl = globalThis.fetch.bind(globalThis), timeoutMs = 45_000 } = {}) {
   return async ({ system, user, messages = [], temperature }) => {
-    const options = { fetchImpl, timeoutMs }
-    const body = {
+    const data = await chat(settings, {
       messages: [{ role: 'system', content: system }, ...messages, { role: 'user', content: user }],
       temperature,
-      max_tokens: 1000,
-    }
-    let data
-    try {
-      data = await post(settings, { ...body, response_format: { type: 'json_object' } }, options)
-    } catch (e) {
-      // like server/llm.js: a model without JSON mode gets one try without it
-      if (e.kind !== 'provider' || (e.status !== 400 && e.status !== 422)) throw e
-      data = await post(settings, body, options)
-    }
+      max_tokens: 4000, // answers are ~200; the room is for models that can't stop thinking
+    }, { response_format: { type: 'json_object' } }, { fetchImpl, timeoutMs })
     return parseJson(data?.choices?.[0]?.message?.content)
   }
 }
 
 /** One tiny request: does this key work from this browser? Throws AiError if not. */
 export async function testKey(settings, { fetchImpl = globalThis.fetch.bind(globalThis), timeoutMs = 20_000 } = {}) {
-  await post(settings, { messages: [{ role: 'user', content: '你好' }], max_tokens: 1 }, { fetchImpl, timeoutMs })
+  await chat(settings, { messages: [{ role: 'user', content: '你好' }], max_tokens: 16 }, {}, { fetchImpl, timeoutMs })
+}
+
+/** The chat models this key can use, best default first (providers with modelsUrl). */
+export async function listModels(settings, { fetchImpl = globalThis.fetch.bind(globalThis), timeoutMs = 20_000 } = {}) {
+  const url = providerById(settings.provider)?.modelsUrl
+  if (!url) throw new AiError('provider')
+  return chatModels(await request(url, settings.key, { method: 'GET' }, { fetchImpl, timeoutMs }))
 }
