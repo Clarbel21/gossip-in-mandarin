@@ -6,7 +6,8 @@ import { startMission, missionTurn, ownKey } from '../api/mission'
 import { aiErrorText } from '../ai/messages'
 import { providerById } from '../ai/providers.mjs'
 import { useServerSpeech } from '../api/serverSpeech'
-import { getRecognition, isChromeNotEdge, RecognitionLike } from '../tts/recognition'
+import { getRecognition, isChromeNotEdge } from '../tts/recognition'
+import { listen, Listening } from '../tts/listen.mjs'
 import type { MissionHistoryItem, MissionStart, MissionTurn } from '../api/mission'
 import { faceFor } from '../lesson/faces.mjs'
 import { CharacterBust, Scene } from '../components/CharacterAvatar'
@@ -42,8 +43,7 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
   const [aiFailed, setAiFailed] = useState(false)
   const [forcePractice, setForcePractice] = useState(false)
   const live = forcePractice ? null : own
-  const recRef = useRef<RecognitionLike | null>(null)
-  const finalRef = useRef('')
+  const mic = useRef<Listening | null>(null)
   const chatEndRef = useRef<HTMLDivElement | null>(null)
 
   const voices = useMemo(() => assignVoices(episode.cast), [episode.cast])
@@ -62,6 +62,8 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
     })
     return () => { alive = false }
   }, [episode])
+
+  useEffect(() => () => { const m = mic.current; mic.current = null; m?.stop() }, [])
 
   // speak the partner's reply with their cast voice (browser TTS; the
   // server-side Azure voice arrives with Codex's T0.5/T2.2 work)
@@ -110,53 +112,46 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
 
   function toggleMic() {
     setMicError('')
-    if (listening) { recRef.current?.stop(); return }
-    const rec = recRef.current ?? getRecognition()
+    if (listening) { mic.current?.stop(); return }
+    const rec = getRecognition()
     if (!rec) {
       setSttSupported(false)
       setMicError('此浏览器不支持语音输入，直接打字就行（Chrome / Edge 支持）。')
       return
     }
-    recRef.current = rec
-    finalRef.current = ''
-    let heard = false
+    window.speechSynthesis?.cancel() // or the microphone hears the partner
     // Chrome's speech recognition runs on Google's servers; on a network that blocks Google it
     // "listens" forever and returns nothing, often without any error. Say so after a few seconds.
-    const watchdog = window.setTimeout(() => {
-      if (!heard) setMicError(NO_RESULT_HINT)
-    }, 7000)
-    rec.onstart = () => { setListening(true); setSttSupported(true) }
-    rec.onresult = (ev) => {
-      heard = true
-      window.clearTimeout(watchdog)
-      setMicError('')
-      let interim = ''
-      for (let i = ev.resultIndex; i < ev.results.length; i++) {
-        const r = ev.results[i]
-        if (r.isFinal) finalRef.current += r[0].transcript
-        else interim += r[0].transcript
-      }
-      setDraft(finalRef.current + interim)
-    }
-    rec.onerror = (ev) => {
-      if (ev.error === 'not-allowed') setMicError('麦克风权限被拒了 — 在浏览器地址栏允许后重试。')
-      else if (ev.error === 'no-speech') setMicError('没听到声音，再按一次试试。')
-      else if (ev.error === 'network' || ev.error === 'service-not-allowed') setMicError(NO_RESULT_HINT)
-      else if (ev.error === 'audio-capture') setMicError('找不到麦克风，检查一下耳机或电脑的麦克风设置。')
-    }
-    rec.onend = () => {
-      window.clearTimeout(watchdog)
-      setListening(false)
-      const said = finalRef.current.trim()
-      if (said) send(said) // speaking finishes → auto-send, like talking to a friend
-    }
-    try { rec.start() } catch { setMicError('麦克风启动失败，检查权限后重试。') }
+    const watchdog = window.setTimeout(() => setMicError(NO_RESULT_HINT), 7000)
+    let session: Listening | null = null
+    try {
+      session = mic.current = listen(rec, {
+        pause: 5000, // they make it up as they go: leave time to think; a tap sends it sooner
+        onStart: () => { setListening(true); setSttSupported(true) },
+        onText: (text) => { window.clearTimeout(watchdog); setMicError(''); setDraft(text) },
+        onError: (code) => {
+          if (code === 'not-allowed') setMicError('麦克风权限被拒了 — 在浏览器地址栏允许后重试。')
+          else if (code === 'network' || code === 'service-not-allowed') setMicError(NO_RESULT_HINT)
+          else if (code === 'audio-capture') setMicError('找不到麦克风，检查一下耳机或电脑的麦克风设置。')
+        },
+        onEnd: (said) => {
+          window.clearTimeout(watchdog)
+          if (mic.current !== session) return // they left the screen
+          setListening(false)
+          if (said) send(said) // speaking finishes → auto-send, like talking to a friend
+        },
+      })
+    } catch { window.clearTimeout(watchdog); setMicError('麦克风启动失败，检查权限后重试。') }
   }
 
   async function send(textArg?: string, practice = forcePractice) {
     const text = (textArg ?? draft).trim()
     if (!text || thinking || done) return
     if (!start) return
+    const m = mic.current // sent by hand while still listening: don't send it a second time
+    mic.current = null
+    m?.stop()
+    setListening(false)
     setDraft('')
     setThinking(true)
     setMicError('')
@@ -272,7 +267,7 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
             {listening ? <StopIcon size={34} /> : <MicIcon size={40} />}
           </button>
           <span className="mic-hint zh">
-            {listening ? '在听……说完再点一下' : `点一下开始说${terms.find(({ id }) => !isHit(id)) ? ` · 用上「${terms.find(({ id }) => !isHit(id))?.expr.term}」` : ''}`}
+            {listening ? '在听……慢慢说，说完点一下就发' : `点一下开始说${terms.find(({ id }) => !isHit(id)) ? ` · 用上「${terms.find(({ id }) => !isHit(id))?.expr.term}」` : ''}`}
           </span>
           {!sttSupported && <p className="mission-note">这个浏览器不支持语音输入，直接打字也可以。</p>}
           <div className="type-row">
