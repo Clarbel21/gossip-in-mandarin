@@ -6,7 +6,8 @@ import type { Exercise } from '../lesson/build.mjs'
 import { playComplete, playCorrect, playWrong, setSoundOn, soundOn } from '../lesson/sfx'
 import { assignVoices, zhVoices } from '../tts/voices'
 import { playRecordedLine, stopRecordedLine } from '../tts/recordings'
-import { getRecognition, isChromeNotEdge, RecognitionLike } from '../tts/recognition'
+import { getRecognition, isChromeNotEdge } from '../tts/recognition'
+import { listen, Listening, saidEnough } from '../tts/listen.mjs'
 import { CharacterBust, Scene } from '../components/CharacterAvatar'
 import { CloseIcon, FlameIcon, MicIcon, SoundIcon, SpeakerIcon, TrophyIcon } from '../components/Icons'
 
@@ -63,7 +64,7 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
   const practised = useRef(new Map<string, boolean>())
   const spoken = useRef<string[]>([])
   const started = useRef(Date.now())
-  const recRef = useRef<RecognitionLike | null>(null)
+  const mic = useRef<Listening | null>(null)
   const voices = useRef<ReturnType<typeof assignVoices>>({})
 
   const ex = queue[idx]
@@ -74,7 +75,7 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
     const load = () => { if (zhVoices().length) voices.current = assignVoices(cast) }
     load()
     window.speechSynthesis?.addEventListener?.('voiceschanged', load)
-    return () => { window.speechSynthesis?.removeEventListener?.('voiceschanged', load); hush() }
+    return () => { window.speechSynthesis?.removeEventListener?.('voiceschanged', load); hush(); dropMic() }
   }, [cast])
 
   // Story lines play in the character's recorded voice; the rest use the device voice.
@@ -159,41 +160,56 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
     setIdx(idx + 1)
   }
 
+  function saidIt() {
+    dropMic()
+    if (ex.kind === 'speak') spoken.current.push(ex.exprId)
+    grade(true)
+  }
+
   function skipSpeaking() {
+    dropMic()
     // "Can't speak now": no penalty, the item just counts as done.
     setStatus('right')
+  }
+
+  function dropMic() {
+    const m = mic.current
+    mic.current = null
+    m?.stop()
   }
 
   function toggleMic() {
     if (ex.kind !== 'speak') return
     setMicHint('')
-    if (listening) { recRef.current?.stop(); return }
+    if (listening) { mic.current?.stop(); return }
     const rec = getRecognition()
     if (!rec) { setMicHint('这个浏览器不能语音识别。大声读一遍，然后点「我读出来了」。'); return }
-    recRef.current = rec
-    let text = ''
+    hush() // or the microphone hears the example
+    setHeard('')
+    let started = false
     const watchdog = window.setTimeout(() => {
-      if (!text) setMicHint(isChromeNotEdge()
+      if (!started) setMicHint(isChromeNotEdge()
         ? 'Chrome 的语音识别要连 Google，可能连不上。换 Edge，或者读完点「我读出来了」。'
         : '识别没反应。读完点「我读出来了」也行。')
     }, 7000)
-    rec.onstart = () => setListening(true)
-    rec.onresult = (ev) => {
-      let all = ''
-      for (let i = 0; i < ev.results.length; i++) all += ev.results[i][0].transcript
-      text = all
-      setHeard(all)
-    }
-    rec.onerror = (ev) => { if (ev.error === 'not-allowed') setMicHint('麦克风权限被拒了，在地址栏允许后再试。') }
-    rec.onend = () => {
-      window.clearTimeout(watchdog)
-      setListening(false)
-      if (!text) return
-      const ok = saidTerm(text, ex.term)
-      if (ok) spoken.current.push(ex.exprId)
-      grade(ok)
-    }
-    try { rec.start() } catch { setMicHint('麦克风启动失败，检查权限后再试。') }
+    let session: Listening | null = null
+    try {
+      session = mic.current = listen(rec, {
+        isComplete: (text) => sameText(text, ex.text),
+        onStart: () => setListening(true),
+        onText: (text) => { started = true; setMicHint(''); setHeard(text) },
+        onError: (code) => { if (code === 'not-allowed') setMicHint('麦克风权限被拒了，在地址栏允许后再试。') },
+        onEnd: (text) => {
+          window.clearTimeout(watchdog)
+          setListening(false)
+          if (!text || mic.current !== session) return // nothing heard, or they moved on
+          const ok = saidTerm(text, ex.term)
+          if (!ok && !saidEnough(text, ex.text)) { setMicHint('只听到半句，不算错。再点一下，从头说一遍。'); return }
+          if (ok) spoken.current.push(ex.exprId)
+          grade(ok)
+        },
+      })
+    } catch { window.clearTimeout(watchdog); setMicHint('麦克风启动失败，检查权限后再试。') }
   }
 
   const who = cast.find((c) => c.id === ex.speaker)?.name
@@ -262,10 +278,11 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
             <MicIcon size={34} />
           </button>
           {heard && <div className="heard zh">听到：{heard}</div>}
+          {listening && !micHint && <div className="mic-hint">在听……说完会自动停</div>}
           {micHint && <div className="mic-hint">{micHint}</div>}
           {status === 'answering' && (
             <div className="speak-alt">
-              <button className="link-btn" onClick={() => { spoken.current.push(ex.exprId); grade(true) }}>我读出来了</button>
+              <button className="link-btn" onClick={saidIt}>我读出来了</button>
               <button className="link-btn" onClick={skipSpeaking}>现在不方便说</button>
             </div>
           )}

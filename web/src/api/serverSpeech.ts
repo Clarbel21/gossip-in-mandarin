@@ -89,7 +89,7 @@ export function useServerSpeech(onText: (text: string) => void, onError: (messag
       setPhase('recording')
       timer.current = window.setTimeout(() => {
         if (recording.state === 'recording') recording.stop()
-      }, 30_000)
+      }, 60_000)
     } catch {
       stream?.getTracks().forEach((track) => track.stop())
       recorder.current = null

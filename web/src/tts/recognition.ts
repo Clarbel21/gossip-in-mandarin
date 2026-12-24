@@ -20,7 +20,8 @@ export function getRecognition(): RecognitionLike | null {
     const rec = new Ctor()
     rec.lang = 'zh-CN'
     rec.interimResults = true
-    rec.continuous = false
+    // Android repeats itself in continuous mode; there listen() starts it again after every pause.
+    rec.continuous = !/Android/.test(navigator.userAgent)
     return rec
   } catch {
     return null // some Chromium builds construct but cannot run
