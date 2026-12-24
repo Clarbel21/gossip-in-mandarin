@@ -16,6 +16,7 @@ import { Profile } from './screens/Profile'
 import { Progress } from './screens/Progress'
 import { Lesson, LessonResult } from './screens/Lesson'
 import { ProgressSync } from './screens/ProgressSync'
+import { useToday } from './state/useToday'
 import { useLearnerSync } from './state/learnerSync'
 import { removeWord, savedCards, saveWord, wordId } from './words/savedWords.mjs'
 import { loadGlossary } from './words/useGlossary'
@@ -49,6 +50,7 @@ export default function App() {
   const skipPop = useRef(false)
   const mainRef = useRef<HTMLElement | null>(null)
   const online = useOnline()
+  const today = useToday()
   const [updateReady, setUpdateReady] = useState(false)
   const [learner, setLearner] = useState(loadState)
   const progressSync = useLearnerSync(learner, setLearner)
@@ -223,7 +225,7 @@ export default function App() {
         {tab === 'drills' && (
           <Drills words={drillWords} learner={learner} onFinish={finishedDrill} onHome={() => setTab('feed')} onActive={setDrillActive} />
         )}
-        {tab === 'progress' && <Progress learner={learner} onBack={() => setTab('profile')} />}
+        {tab === 'progress' && <Progress learner={learner} today={today} onBack={() => setTab('profile')} />}
       </main>
 
       {!(tab === 'lesson' || tab === 'cards' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
