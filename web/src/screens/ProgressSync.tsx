@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent } from 'react'
 import type { LearnerSync } from '../state/learnerSync'
 import type { LearnerState } from '../types'
+import { localDay } from '../state/day.mjs'
 import { mergeLearner } from '../state/mergeLearner.mjs'
 
 const statusText = {
@@ -34,7 +35,7 @@ export function ProgressSync({ sync, learner, onImport }: Props) {
   // AirDrop, WeChat file transfer…); elsewhere it downloads.
   async function exportProgress() {
     setBackupMsg('')
-    const day = new Date().toISOString().slice(0, 10)
+    const day = localDay()
     const name = `chigua-progress-${day}.json`
     const blob = new Blob([JSON.stringify({ app: 'gossip-in-mandarin', exportedAt: day, state: learner })], { type: 'application/json' })
     const file = new File([blob], name, { type: 'application/json' })

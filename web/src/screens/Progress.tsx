@@ -6,7 +6,7 @@ import { EPISODES } from '../content'
 
 interface Props {
   learner: LearnerState
-  today?: string
+  today: string
   onBack: () => void
 }
 
@@ -28,8 +28,7 @@ function Bar({ value, total, tone }: { value: number; total: number; tone: 'gree
 }
 
 export function Progress({ learner, today, onBack }: Props) {
-  const day = today ?? new Date().toISOString().slice(0, 10)
-  const data = useProgress(learner, day)
+  const data = useProgress(learner, today)
   const suggestion = suggestionText(data.suggestion)
   const coverage = hskCoverage(EPISODES, learner.episodesDone)
 

@@ -16,6 +16,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { buildLevelIndex, progress } from '../server/levels/index.mjs';
+import { localDay } from '../web/src/state/day.mjs';
 
 const require = createRequire(import.meta.url);
 const { contentRoot, listEpisodes, readJson } = require('../server/episodeLibrary.js');
@@ -300,7 +301,7 @@ async function main() {
     console.log('Usage: node scripts/weekly_report.mjs --state <learner.json> [--progress <progress.json>] [--today YYYY-MM-DD] [--out <file under data/private/reports/>]');
     return;
   }
-  const today = args.today ?? new Date().toISOString().slice(0, 10);
+  const today = args.today ?? localDay();
   const state = await readInput(args.state);
   assertLearnerState(state);
   const api = args.progress ? await readInput(args.progress) : null;
