@@ -1,14 +1,9 @@
 import { ExpressionCard, GIM_KEY, LearnerState } from '../types'
+import { daysBetween, localDay, localDayAfter, nextStreak } from './day.mjs'
 
 // Learner state per contracts §6 (localStorage gim:v2). T1.5's server/srs
 // becomes the shared scheduler; this keeps the same card shape so the swap
 // is mechanical. Every read/write is guarded: unreadable state starts fresh.
-
-const TODAY = () => new Date().toISOString().slice(0, 10)
-
-function daysBetween(a: string, b: string): number {
-  return Math.round((Date.parse(b + 'T00:00:00') - Date.parse(a + 'T00:00:00')) / 86400000)
-}
 
 export function defaultState(): LearnerState {
   return { version: 2, level: 5, expressions: {}, episodesDone: [], streak: { current: 0, lastDay: '' } }
@@ -30,20 +25,10 @@ export function saveState(s: LearnerState): void {
   try { localStorage.setItem(GIM_KEY, JSON.stringify(s)) } catch { /* private mode: session-only */ }
 }
 
-function bumpStreak(s: LearnerState): LearnerState['streak'] {
-  const t = TODAY()
-  const last = s.streak.lastDay
-  if (!last) return { current: 1, lastDay: t }
-  const gap = daysBetween(last, t)
-  if (gap === 0) return { ...s.streak } // same day: no change
-  if (gap === 1) return { current: s.streak.current + 1, lastDay: t }
-  return { current: 1, lastDay: t }
-}
-
 export function completeEpisode(s: LearnerState, episodeId: string): LearnerState {
   return {
     ...s,
-    streak: bumpStreak(s),
+    streak: nextStreak(s.streak),
     episodesDone: s.episodesDone.includes(episodeId) ? s.episodesDone : [...s.episodesDone, episodeId],
   }
 }
@@ -53,7 +38,7 @@ export function addExpressions(s: LearnerState, ids: string[]): LearnerState {
   const now = new Date().toISOString()
   for (const id of ids) {
     if (!expressions[id]) {
-      const card: ExpressionCard = { firstSeen: now, due: TODAY(), interval: 0, ease: 2.5, reviews: 0, lapses: 0, usedInSpeech: 0 }
+      const card: ExpressionCard = { firstSeen: now, due: localDay(), interval: 0, ease: 2.5, reviews: 0, lapses: 0, usedInSpeech: 0 }
       expressions[id] = card
     }
   }
@@ -76,9 +61,7 @@ export function gradeExpression(s: LearnerState, id: string, grade: 0 | 1 | 2 | 
       : grade === 1 ? Math.max(1, Math.round(interval * 1.2))
       : Math.max(1, Math.round(interval * ease))
   }
-  const due = new Date()
-  due.setDate(due.getDate() + interval)
-  return { ...s, expressions: { ...s.expressions, [id]: { ...card, interval, ease, lapses, due: due.toISOString().slice(0, 10), reviews: card.reviews + 1 } } }
+  return { ...s, expressions: { ...s.expressions, [id]: { ...card, interval, ease, lapses, due: localDayAfter(interval), reviews: card.reviews + 1 } } }
 }
 
 /** A spoken/typed use of the expression (T2.2 does real detection server-side). */
@@ -89,7 +72,7 @@ export function markUsedInSpeech(s: LearnerState, id: string): LearnerState {
 }
 
 export function dueToday(s: LearnerState): string[] {
-  const t = TODAY()
+  const t = localDay()
   return Object.keys(s.expressions).filter((id) => s.expressions[id].due <= t)
 }
 
@@ -97,7 +80,7 @@ export function dueToday(s: LearnerState): string[] {
 export const DEFAULT_DAILY_GOAL = 30
 
 export function xpToday(s: LearnerState): number {
-  return s.xp?.byDay[TODAY()] ?? 0
+  return s.xp?.byDay[localDay()] ?? 0
 }
 
 export function dailyGoal(s: LearnerState): number {
@@ -106,9 +89,9 @@ export function dailyGoal(s: LearnerState): number {
 
 /** Add lesson XP for today. A lesson also counts as a study day for the streak. */
 export function addXp(s: LearnerState, n: number): LearnerState {
-  const t = TODAY()
+  const t = localDay()
   const byDay = { ...(s.xp?.byDay ?? {}) }
   byDay[t] = (byDay[t] ?? 0) + n
   for (const d of Object.keys(byDay)) if (daysBetween(d, t) > 60) delete byDay[d]
-  return { ...s, streak: bumpStreak(s), xp: { ...s.xp, total: (s.xp?.total ?? 0) + n, byDay } }
+  return { ...s, streak: nextStreak(s.streak), xp: { ...s.xp, total: (s.xp?.total ?? 0) + n, byDay } }
 }
