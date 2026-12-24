@@ -3,6 +3,7 @@ import type { Dispatch, SetStateAction } from 'react'
 import type { LearnerState } from '../types'
 import { mergeLearner } from './mergeLearner.mjs'
 import { createCloud, readEmailLink, sameState } from './cloud.mjs'
+import type { TokenLink } from './cloud.mjs'
 import { CLOUD } from './cloudConfig.mjs'
 
 type Status = 'checking' | 'signed-out' | 'disabled' | 'syncing' | 'synced' | 'offline' | 'error'
@@ -61,7 +62,6 @@ export function useLearnerSync(learner: LearnerState, setLearner: Dispatch<SetSt
   const epoch = useRef(0)
   const [status, setStatus] = useState<Status>('checking')
   const [signedIn, setSignedIn] = useState(() => !!cloud?.account()) // still signed in while offline
-  const [emailLink, setEmailLink] = useState(openedLink)
 
   const sync = useCallback(async () => {
     if (busy.current) return
@@ -161,7 +161,7 @@ export function useLearnerSync(learner: LearnerState, setLearner: Dispatch<SetSt
 
   const account = cloud && {
     email: signedIn ? cloud.account()?.email ?? '' : '',
-    emailLink,
+    pendingEmail: cloud.pendingEmail,
     async signIn(email: string, password: string) {
       await cloud.signIn(email, password)
       entered()
@@ -171,14 +171,23 @@ export function useLearnerSync(learner: LearnerState, setLearner: Dispatch<SetSt
       if (result === 'signed-in') entered()
       return result
     },
-    requestReset: (email: string) => cloud.requestReset(email, appUrl()),
-    async setPassword(token: string, password: string) {
-      await cloud.setPassword(token, password)
-      setEmailLink(null)
+    /** Returns false when the link was asked for in another browser: sign in by hand there. */
+    async acceptLink(link: TokenLink) {
+      const accepted = await cloud.acceptLink(link)
+      if (accepted) entered()
+      return accepted
     },
+    async setPassword(link: TokenLink, password: string) {
+      const accepted = await cloud.setPassword(link, password)
+      if (accepted) entered()
+      return accepted
+    },
+    resend: (email: string) => cloud.resend(email, appUrl()),
+    requestReset: (email: string) => cloud.requestReset(email, appUrl()),
   }
 
   return { status, signedIn, signIn, signOut, sync, account }
 }
 
 export type LearnerSync = ReturnType<typeof useLearnerSync>
+export type Account = NonNullable<LearnerSync['account']>

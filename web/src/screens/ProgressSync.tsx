@@ -1,6 +1,5 @@
 import { useRef, useState } from 'react'
 import type { ChangeEvent, FormEvent } from 'react'
-import { AccountForm } from './AccountForm'
 import type { LearnerSync } from '../state/learnerSync'
 import type { LearnerState } from '../types'
 import { localDay } from '../state/day.mjs'
@@ -93,19 +92,16 @@ export function ProgressSync({ sync, learner, onImport }: Props) {
     }
   }
 
-  const signedIn = sync.signedIn && sync.account?.emailLink?.kind !== 'recovery' // a reset link needs the form
-
   return (
     <section className="progress-sync" aria-label="进度同步">
-      <h2>进度与备份</h2>
-      <p role="status">{statusText[sync.status]}</p>
-      {signedIn && sync.account && <p>账号：{sync.account.email}</p>}
-      {signedIn ? (
+      <h2>{sync.account ? '手动备份' : '进度与备份'}</h2>
+      {!sync.account && <p role="status">{statusText[sync.status]}</p>}
+      {sync.account ? null : sync.signedIn ? (
         <>
           <button className="stop-btn" type="button" onClick={() => void sync.sync()}>立即同步</button>{' '}
           <button className="stop-btn" type="button" disabled={pending} onClick={() => void authenticate()}>退出同步</button>
         </>
-      ) : sync.account ? <AccountForm account={sync.account} /> : sync.status !== 'disabled' && (
+      ) : sync.status !== 'disabled' && (
         <form onSubmit={(event) => void authenticate(event)}>
           <label>同步口令 <input type="password" autoComplete="current-password" value={passphrase}
             maxLength={1024} required onChange={(event) => setPassphrase(event.target.value)} /></label>{' '}

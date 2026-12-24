@@ -42,6 +42,10 @@ function service() {
       if (s.refreshStatus !== 200) return reply(s.refreshStatus, {});
       return data.refresh_token === s.refresh ? reply(200, session()) : reply(400, {});
     }
+    if (pathname.endsWith('/signup')) {
+      return reply(200, { id: 'u1', email: data.email, identities: s.taken ? [] : [{}] });
+    }
+    if (pathname.endsWith('/user')) return reply(200, { id: 'u1', email: 'a@example.com' });
     if (pathname.endsWith('/logout')) return reply(204, {});
     if (headers.Authorization !== `Bearer ${s.valid}`) return reply(401, {});
     if (method === 'GET') return reply(200, s.row ? [structuredClone(s.row)] : []);
@@ -130,12 +134,36 @@ test('sign-in problems come back as messages for the learner', async () => {
   await assert.rejects(device().signIn('a@example.com', 'wrong'), /邮箱或密码不对/);
 });
 
-test('email links: only a password reset hands over a token', async () => {
+test('email links are read from the address', async () => {
   const { readEmailLink } = await load();
   assert.equal(readEmailLink(''), null);
-  assert.deepEqual(readEmailLink('#access_token=t&type=recovery'), { kind: 'recovery', token: 't' });
-  assert.deepEqual(readEmailLink('#access_token=t&type=signup'), { kind: 'confirmed' });
+  const tail = '#access_token=t&refresh_token=r&expires_in=3600&type=';
+  const tokens = { token: 't', refreshToken: 'r', expiresIn: 3600 };
+  assert.deepEqual(readEmailLink(`${tail}recovery`), { kind: 'recovery', ...tokens });
+  assert.deepEqual(readEmailLink(`${tail}signup`), { kind: 'confirmed', ...tokens });
   assert.deepEqual(readEmailLink('#error=x&error_code=otp_expired'), { kind: 'expired' });
+});
+
+test("a confirmation link signs in only the browser that asked, never into someone else's account", async () => {
+  const { device } = await setup();
+  const link = { kind: 'confirmed', token: 'mail', refreshToken: 'r', expiresIn: 3600 };
+  const other = device();
+  assert.equal(await other.acceptLink(link), false);
+  assert.equal(other.account(), null);
+  const asked = device();
+  assert.equal(await asked.signUp('A@example.com', 'long-enough', 'https://app.test/'), 'check-email');
+  assert.equal(asked.pendingEmail(), 'A@example.com');
+  assert.equal(await asked.acceptLink(link), true);
+  assert.equal(asked.account().email, 'a@example.com');
+  assert.equal(asked.pendingEmail(), '');
+});
+
+test('signing up again with the right password just signs in', async () => {
+  const { server, device } = await setup();
+  server.taken = true;
+  const phone = device();
+  assert.equal(await phone.signUp('a@example.com', 'right', 'https://app.test/'), 'signed-in');
+  await assert.rejects(device().signUp('a@example.com', 'wrong', 'https://app.test/'), /已经有账号了，但密码不对/);
 });
 
 test('key order does not count as a change', async () => {
