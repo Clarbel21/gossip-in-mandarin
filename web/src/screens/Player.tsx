@@ -1,20 +1,21 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { EpisodeLine, EpisodeV2, Expression } from '../types'
 import { usePlayer } from '../tts/usePlayer'
-import { CharacterAvatar, Mood, characterColor } from '../components/CharacterAvatar'
-import { CloseIcon, NextIcon, PauseIcon, PlayIcon, PrevIcon, StarIcon } from '../components/Icons'
+import { CharacterAvatar, Mood, Scene, characterColor } from '../components/CharacterAvatar'
+import { CloseIcon, NextIcon, PauseIcon, PlayIcon, PrevIcon } from '../components/Icons'
 import { WordText } from '../words/WordText'
 import { WordSheet } from '../words/WordSheet'
 import type { TappedWord, WordActions } from '../words/WordSheet'
 import { isSaved } from '../words/savedWords.mjs'
+import { buildGuess } from '../lesson/guess.mjs'
+import { EPISODES } from '../content'
 
-// Line tone → the speaker's facial expression.
+// Line tone → the speaker's face, and how the others react.
 const TONE_MOOD: Record<string, Mood> = {
-  annoyed: 'annoyed', deadpan: 'annoyed',
-  surprised: 'shocked', twist: 'shocked',
-  teasing: 'smug', confiding: 'smug', excited: 'smug',
+  annoyed: 'annoyed', surprised: 'shocked', twist: 'shocked',
+  teasing: 'laughing', excited: 'laughing', confiding: 'smug', hook: 'smug',
 }
-const BUBBLE: Record<string, 'coral' | 'sky' | 'yellow'> = { '#FF6B6B': 'coral', '#4FB3F6': 'sky', '#FFC93C': 'yellow' }
+const REACTION: Record<string, Mood> = { twist: 'shocked', teasing: 'smug', excited: 'laughing' }
 const RATES = [0.8, 1, 1.2]
 
 interface Props {
@@ -27,14 +28,25 @@ interface Props {
 export function Player({ episode, wordActions, onBack, onFinished }: Props) {
   const { state, playLine, stop, pause, resume, setRate } = usePlayer(episode)
   const [cursor, setCursor] = useState(0)
-  const [help, setHelp] = useState(false) // pinyin + English, hidden by default
+  const [pinyin, setPinyin] = useState(false)
+  const [english, setEnglish] = useState(false)
   const [transcript, setTranscript] = useState(false)
   const [card, setCard] = useState<Expression | null>(null)
   const [word, setWord] = useState<TappedWord | null>(null)
   const replay = useRef(false) // the line was playing when a word was tapped
   const [finishing, setFinishing] = useState(false)
 
-  useEffect(() => { if (state.idx >= 0) setCursor(state.idx) }, [state.idx])
+  // One stop per episode: guess what comes next before you hear it.
+  const guess = useMemo(() => buildGuess(episode, EPISODES), [episode])
+  const [guessed, setGuessed] = useState(false)
+  const [pick, setPick] = useState<number | null>(null)
+  const asking = !!guess && !guessed && cursor === guess.at
+
+  useEffect(() => {
+    if (state.idx < 0) return
+    setCursor(state.idx)
+    if (guess && !guessed && state.idx === guess.at) stop()
+  }, [state.idx, guess, guessed, stop])
 
   const lines = episode.lines
   const line = lines[cursor]
@@ -58,8 +70,10 @@ export function Player({ episode, wordActions, onBack, onFinished }: Props) {
   const go = (i: number) => {
     const next = Math.max(0, Math.min(lines.length - 1, i))
     setCursor(next)
-    playLine(next)
+    if (guess && !guessed && next === guess.at) stop()
+    else playLine(next)
   }
+  const hearIt = () => { setGuessed(true); playLine(cursor) }
   const togglePlay = () => {
     if (state.playing && !state.paused) pause()
     else if (state.paused) resume()
@@ -74,100 +88,8 @@ export function Player({ episode, wordActions, onBack, onFinished }: Props) {
       onTarget={setCard} onWord={(t) => openWord(t, l.text, l.en)} />
   )
 
-  if (finishing) {
-    return (
-      <div className="screen">
-        <div className="finish">
-          <CharacterAvatar id={episode.cast[0]?.id ?? ''} name={episode.cast[0]?.name} mood="smug" size={110} />
-          <h2 className="zh">听完这一期啦！</h2>
-          <p className="screen-sub">解锁了 {episode.targets.length} 个新表达</p>
-          <div className="finish-chips">
-            {episode.targets.map((t) => <span key={t.id} className="chip">{t.term}</span>)}
-          </div>
-        </div>
-        <button className="btn green block" onClick={() => onFinished(episode, episode.targets.map((t) => t.id))}>开始练习</button>
-        <button className="link-btn" onClick={() => setFinishing(false)}>再听一遍</button>
-      </div>
-    )
-  }
-
-  const speakerColor = line ? characterColor(line.speaker) : '#4FB3F6'
-  return (
-    <div className="screen player">
-      <div className="player-top">
-        <button className="close-btn" aria-label="返回" onClick={() => { stop(); onBack() }}><CloseIcon /></button>
-        <div className="progress" role="progressbar" aria-valuemin={1} aria-valuemax={lines.length} aria-valuenow={cursor + 1} aria-label="进度">
-          <span style={{ width: `${((cursor + 1) / lines.length) * 100}%` }} />
-        </div>
-        <span className="screen-sub">{cursor + 1}/{lines.length}</span>
-      </div>
-
-      <div className="cast-row">
-        {episode.cast.map((c) => {
-          const on = line?.speaker === c.id
-          return (
-            <span key={c.id} className={`cast-member${on ? ' on' : ''}`} style={on ? { color: characterColor(c.id) === '#FFC93C' ? '#8A5A00' : characterColor(c.id) } : undefined}>
-              <CharacterAvatar id={c.id} name={c.name} size={on ? 96 : 60} dim={!on}
-                mood={on ? TONE_MOOD[line?.tone ?? ''] ?? 'neutral' : 'neutral'} />
-              {c.name}
-            </span>
-          )
-        })}
-      </div>
-
-      {cursor > 0 && (
-        <button className="side-line" onClick={() => go(cursor - 1)}>{castName(lines[cursor - 1].speaker)}：{lines[cursor - 1].text}</button>
-      )}
-      {line && (
-        <div className={`speech ${BUBBLE[speakerColor] ?? 'sky'}`}>
-          <div className="speech-zh">{renderZh(line)}</div>
-          {help && line.pinyin && <div className="speech-pinyin">{line.pinyin}</div>}
-          {help && <div className="speech-en">{line.en}</div>}
-        </div>
-      )}
-      {!wordActions.learner.savedWords && <p className="word-tip">不认识哪个词就点哪个，能查意思，还能做成闪卡。</p>}
-      {cursor < lines.length - 1 && (
-        <button className="side-line" onClick={() => go(cursor + 1)}>{castName(lines[cursor + 1].speaker)}：{lines[cursor + 1].text}</button>
-      )}
-
-      {lineExpr && (
-        <button className="expr-strip" onClick={() => setCard(lineExpr)}>
-          <span className="badge"><StarIcon /></span>
-          <span style={{ flex: 1 }}>
-            <b>{lineExpr.term}</b><span className="pin">{lineExpr.pinyin}</span>
-            <span className="mean">{lineExpr.meaningEn}</span>
-          </span>
-        </button>
-      )}
-
-      <div className="controls">
-        <button className="icon-btn" aria-label="上一句" onClick={() => go(cursor - 1)} disabled={cursor === 0}><PrevIcon /></button>
-        <button className="icon-btn" aria-label="语速" onClick={cycleRate}>{state.rate}×</button>
-        <button className="play-big" aria-label={state.playing && !state.paused ? '暂停' : '播放'} onClick={togglePlay}>
-          {state.playing && !state.paused ? <PauseIcon size={26} /> : <PlayIcon size={26} />}
-        </button>
-        <button className={`icon-btn${help ? ' on' : ''}`} aria-pressed={help} aria-label="拼音和英文" onClick={() => setHelp(!help)}>拼</button>
-        <button className="icon-btn" aria-label="下一句" onClick={() => go(cursor + 1)} disabled={cursor >= lines.length - 1}><NextIcon /></button>
-      </div>
-
-      {atEnd
-        ? <button className="btn green block" onClick={() => { stop(); setFinishing(true) }}>听完了，解锁表达</button>
-        : <button className="link-btn" onClick={() => { stop(); setFinishing(true) }}>跳到结尾，解锁表达</button>}
-
-      <button className="link-btn" onClick={() => setTranscript(!transcript)}>{transcript ? '收起全文' : '看全文'}</button>
-      {transcript && (
-        <div className="transcript">
-          {lines.map((l, i) => (
-            <div key={i} className={`t-line${i === cursor ? ' on' : ''}`} onClick={() => go(i)}>
-              <button className="t-play" aria-label={`播放第 ${i + 1} 句`} onClick={(e) => { e.stopPropagation(); go(i) }}>
-                <CharacterAvatar id={l.speaker} name={castName(l.speaker)} size={32} />
-              </button>
-              <span className="t-text">{renderZh(l)}</span>
-            </div>
-          ))}
-        </div>
-      )}
-
+  const sheets = (
+    <>
       {card && (
         <div className="sheet-backdrop" role="dialog" aria-modal="true" aria-label={card.term} onClick={() => setCard(null)}>
           <div className="sheet" onClick={(e) => e.stopPropagation()}>
@@ -175,11 +97,123 @@ export function Player({ episode, wordActions, onBack, onFinished }: Props) {
             <div className="sheet-mean">{card.meaningEn}</div>
             {card.usageNote && <div className="sheet-note">{card.usageNote}</div>}
             <div className="sheet-example"><WordText text={card.example} names={names} saved={saved} onWord={(t) => openWord(t, card.example, card.exampleEn)} /><small>{card.exampleEn}</small></div>
-            <button className="btn green block" onClick={() => setCard(null)}>知道了</button>
+            <button className="btn main block" onClick={() => setCard(null)}>知道了</button>
           </div>
         </div>
       )}
       {word && <WordSheet key={word.term} word={word} actions={wordActions} onClose={closeWord} />}
+    </>
+  )
+
+  if (finishing) {
+    return (
+      <div className="screen player">
+        <Scene seriesId={episode.seriesId} cast={episode.cast.map((c) => ({ id: c.id, name: c.name, mood: 'laughing' }))} />
+        <div className="page finish">
+          <h2>这一期听完了</h2>
+          <p className="screen-sub">学到 {episode.targets.length} 个新表达</p>
+          <div className="finish-chips">
+            {episode.targets.map((t) => <button key={t.id} className="chip" onClick={() => setCard(t)}>{t.term}</button>)}
+          </div>
+          <button className="btn main block" onClick={() => onFinished(episode, episode.targets.map((t) => t.id))}>开始练习</button>
+          <button className="link-btn" onClick={() => setFinishing(false)}>再听一遍</button>
+        </div>
+        {sheets}
+      </div>
+    )
+  }
+
+  const talking = state.playing && !state.paused && state.idx === cursor && !asking
+  const faces = episode.cast.map((c) => {
+    const speaks = line?.speaker === c.id
+    let mood: Mood = (speaks ? TONE_MOOD : REACTION)[line?.tone ?? ''] ?? 'neutral'
+    if (asking) mood = pick === null ? (speaks ? 'smug' : 'neutral') : pick === guess.answer ? 'laughing' : 'shocked'
+    return { id: c.id, name: c.name, mood }
+  })
+  return (
+    <div className="screen player">
+      <Scene seriesId={episode.seriesId} cast={faces} speaker={line?.speaker} talking={talking}>
+        <div className="player-top on-scene">
+          <button className="close-btn" aria-label="返回" onClick={() => { stop(); onBack() }}><CloseIcon color="#FFFFFF" /></button>
+          <div className="progress" role="progressbar" aria-valuemin={1} aria-valuemax={lines.length} aria-valuenow={cursor + 1} aria-label="进度">
+            <span style={{ width: `${((cursor + 1) / lines.length) * 100}%` }} />
+          </div>
+          <span className="player-count">{cursor + 1}/{lines.length}</span>
+        </div>
+      </Scene>
+
+      {asking ? (
+        <div className="page guess">
+          <h2>你猜{castName(guess.speaker)}接下来会说什么？</h2>
+          <div className="choices zh">
+            {guess.options.map((o, i) => (
+              <button key={o} disabled={pick !== null} onClick={() => setPick(i)}
+                className={`choice${pick === null ? '' : i === guess.answer ? ' right' : i === pick ? ' wrong' : ' dim'}`}>
+                <span className="choice-t">{o}</span>
+              </button>
+            ))}
+          </div>
+          {pick !== null && <p className="guess-result" role="status">{pick === guess.answer ? '猜对了！' : '没猜到吧？'}</p>}
+          <div className="lesson-spacer" />
+          {pick === null
+            ? <button className="link-btn" onClick={hearIt}>不猜了，直接听</button>
+            : <button className="btn main block" onClick={hearIt}><PlayIcon size={15} />接着听</button>}
+        </div>
+      ) : (
+        <div className="page">
+          {line && (
+            <div className="speech">
+              <b className="speech-name" style={{ color: characterColor(line.speaker) }}>{castName(line.speaker)}</b>
+              <div className="speech-zh">{renderZh(line)}</div>
+              {pinyin && line.pinyin && <div className="speech-pinyin">{line.pinyin}</div>}
+              {english && <div className="speech-en">{line.en}</div>}
+              <div className="speech-tools">
+                <button onClick={() => go(cursor)}>重听</button>
+                {line.pinyin && <button aria-pressed={pinyin} onClick={() => setPinyin(!pinyin)}>拼音</button>}
+                <button aria-pressed={english} onClick={() => setEnglish(!english)}>翻译</button>
+                <button aria-pressed={transcript} onClick={() => setTranscript(!transcript)}>全文</button>
+              </div>
+            </div>
+          )}
+          {!wordActions.learner.savedWords && <p className="word-tip">不认识哪个词就点哪个，能查意思，还能做成闪卡。</p>}
+
+          {lineExpr && (
+            <button className="expr-strip" onClick={() => setCard(lineExpr)}>
+              <span><b>{lineExpr.term}</b><span className="pin">{lineExpr.pinyin}</span></span>
+              <span className="mean">{lineExpr.meaningEn}</span>
+            </button>
+          )}
+
+          {transcript && (
+            <div className="transcript">
+              {(guess && !guessed ? lines.slice(0, guess.at) : lines).map((l, i) => (
+                <div key={i} className={`t-line${i === cursor ? ' on' : ''}`} onClick={() => go(i)}>
+                  <button className="t-play" aria-label={`播放第 ${i + 1} 句`} onClick={(e) => { e.stopPropagation(); go(i) }}>
+                    <CharacterAvatar id={l.speaker} name={castName(l.speaker)} size={34} />
+                  </button>
+                  <span className="t-text">{renderZh(l)}</span>
+                </div>
+              ))}
+              {guess && !guessed && <button className="link-btn" onClick={() => setGuessed(true)}>后面有个小竞猜，先不剧透。直接看全文</button>}
+            </div>
+          )}
+
+          <div className="lesson-spacer" />
+          <div className="dock">
+            <div className="controls">
+              <button className="icon-btn" aria-label="语速" onClick={cycleRate}>{state.rate}×</button>
+              <button className="icon-btn" aria-label="上一句" onClick={() => go(cursor - 1)} disabled={cursor === 0}><PrevIcon /></button>
+              <button className="play-big" aria-label={state.playing && !state.paused ? '暂停' : '播放'} onClick={togglePlay}>
+                {state.playing && !state.paused ? <PauseIcon size={26} /> : <PlayIcon size={26} />}
+              </button>
+              <button className="icon-btn" aria-label="下一句" onClick={() => go(cursor + 1)} disabled={cursor >= lines.length - 1}><NextIcon /></button>
+              <button className="icon-btn" aria-label="跳到结尾，解锁表达" onClick={() => { stop(); setFinishing(true) }}>跳过</button>
+            </div>
+            {atEnd && <button className="btn main block" onClick={() => { stop(); setFinishing(true) }}>听完了，看新表达</button>}
+          </div>
+        </div>
+      )}
+      {sheets}
     </div>
   )
 }

@@ -51,7 +51,7 @@ export function WordSheet({ word, actions, onClose }: { word: TappedWord; action
         <div className="sheet-example">{word.example}<small>{word.exampleEn}</small></div>
         {readings.length > 0 && (saved
           ? <button className="btn white block" onClick={() => onRemove(wordId(word.term))}>已收进闪卡 · 点这里移除</button>
-          : <button className="btn green block" onClick={() => save(pick)}><StarIcon size={20} />收进闪卡</button>)}
+          : <button className="btn main block" onClick={() => save(pick)}><StarIcon size={20} />收进闪卡</button>)}
         <button className="link-btn" onClick={onClose}>关闭</button>
       </div>
     </div>

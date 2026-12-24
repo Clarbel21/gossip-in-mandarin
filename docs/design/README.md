@@ -1,54 +1,45 @@
-# Design guide: bright & playful (approved by Clarine, 2026-12-01)
+# Design guide: grown-up drama (Clarine, 2026-12-24)
 
-**Owner: Claude.** Zcode implements it in `web/`. Reference screens: `mockup-playful.png`, plus static HTML you can open in a browser: `feed.html`, `player.html`, `mission.html` (copy their exact values).
+**Owner: Claude.** Replaces the bright, playful look of 2026-12-01 (`mockup-playful.png`, `feed.html`, `player.html`, `mission.html` are that older look, kept for history).
 
-Feel: **game-like, cheerful, motivating** (think Duolingo energy), with drawn characters front and centre. Not girly, not corporate. Visual first: a screen should never feel like a wall of text.
+Feel: **a legit learning app built like a drama app.** For adults at HSK 5 and up: mature and calm, still fun. The fun comes from the cast and the gossip, not from candy colours. No mascot, no watermelons, no photo-realistic talking faces.
 
-## Colours
+## Colours (`:root` in `web/src/styles.css`)
 
 | Token | Hex | Use |
 |---|---|---|
-| `--bg` | `#FFFFFF` | page background |
-| `--ink` | `#2D2A32` | main text |
-| `--muted` | `#6C6878` | secondary text (4.5:1 on white) |
-| `--line` | `#E5E5EC` | borders, idle button edges |
-| `--green` | `#3DBE6B` | primary actions, progress, "done" |
-| `--green-dark` | `#2E9E57` | 3D bottom edge of green buttons; green text on light |
-| `--green-soft` | `#E9F8EF` | hero / success surfaces |
-| `--yellow` | `#FFC93C` | expressions, goals, stars |
-| `--yellow-soft` | `#FFF8E1` | expression cards; highlight `#FFE48A` |
-| `--coral` | `#FF6B6B` | speaking / mic tab, 大雨, XP |
-| `--coral-soft` | `#FFF1F1` | the speaking character's bubble |
-| `--sky` | `#4FB3F6` | secondary buttons, tips, 阿晴; text `#2B8ED4` |
-| `--sky-soft` | `#E6F5FE` | tip cards |
-| `--orange` | `#FF9F43` | streak flame |
-| `--grape` | `#9B7BEA` | show colour only (心动观察室); text `#6445C2` |
+| `--ink` | `#1F1A2E` | text, picked answers, the feedback sheet |
+| `--muted` | `#6D657C` | secondary text |
+| `--soft`, `--line` | `#F5F3F8`, `#E9E6EE` | quiet surfaces, hairlines |
+| `--accent` | `#D8463F` | the one main action on a screen, the current episode, the active tab |
+| `--green` | `#2C6E72` (teal) | right, done, today's progress |
+| `--yellow` | `#F2B45A` (amber) | expressions: `--yellow-soft` cards, `--highlight` in lines, `--yellow-text` for pinyin |
+| `--coral` | same red, `--coral-soft` behind it | wrong answers |
+| `--plum`, `--night` | `#5B3054`, `#2A1C3D` | secondary buttons, posters |
 
-Each main character owns a colour: **大雨 coral, 阿晴 sky, 小周 yellow** (other shows: pick one each from the same palette).
-
-Show colours (home path, `SHOW_COLOR` in `Feed.tsx`): 心动观察室 grape, 相亲相爱一家人 orange, 热搜预定 coral, 合租 green, 楼里楼外 yellow (ink text on yellow), 办公室 coral, 片场风云 green, 302宿舍 sky. Shows next to each other in the row never share a colour.
+Name colours come from each character's clothes (`LOOKS` in `CharacterAvatar.tsx`), dark enough to read on white.
 
 ## Type
-- Latin + numbers: **Nunito** 800–900. Chinese: **Noto Sans SC** 700–900 (500 for long English glosses).
-- Dialogue line (the current one): 22 px / 1.7, 700. Titles 22 px 900. Labels 12–13 px 800.
-- Never more than ~2 lines of supporting English under a line.
+- Titles, questions and show names: **Noto Serif SC 900** (`--title`). Everything else: **Noto Sans SC** 500/700. Both bundled.
+- The current line: 22 px / 1.6, 700. Questions 23 px. Labels 13 px.
 
-## Shapes & components
-- Radius: cards 18–24 px, buttons 16–26 px, pills 999 px.
-- **Chunky buttons:** flat fill + a solid bottom edge (`box-shadow: 0 5px 0 <dark>`), pressed = move down 4 px and drop the edge. Primary green; secondary white with `--line` border and edge.
-- **Expression highlight in a line:** `#FFE48A` background, 6 px radius, `0 2px 0 #FFC93C` underline; tap to open the expression card (yellow).
-- **Mission tiles:** one per `mustUse`; idle = white + grey ring; used = green-soft + green check + green edge.
-- **Tip / correction card:** sky-soft, icon square on the left, `heard` struck through → `better` in sky text + 「更地道！」.
-- Icons: filled, rounded, colour-coded (no thin line icons). No emoji in UI.
-- Touch targets ≥ 44 px. Text contrast ≥ 4.5:1 (yellow is a fill colour, never body-text colour on white).
+## Shapes
+- Flat. No 3D button edges, no drop shadows. Radius 12 px for buttons and cards, 9 px for number badges.
+- Lists are hairline rows, not stacks of boxed cards.
+- Touch targets at least 44 px, text contrast at least 4.5:1. No emoji in the UI.
 
-## Screens (see mockup)
-1. **Feed:** greeting + streak flame + gem count → hero card (illustrated episode scene, show + episode pill, title, progress bar, big 继续听) → daily goal ring → horizontal show cards with the lead character.
-2. **Player:** ✕ + progress bar + streak → the cast row (speaker big, others faded) → current line in the speaker's colour bubble → expression card → big round controls (prev, 0.8×, play/pause, 拼, next).
-3. **Mission:** partner portrait + speech bubble → mustUse tiles → correction card → waveform + big green mic + hint (「按住说话 · 用上「装糊涂」」) → XP reward.
+## The cast (`components/CharacterAvatar.tsx`)
+- `Scene`: up to three characters in their show's place. Everyone keeps their spot; whoever speaks steps forward and the others drop back and react.
+- `CharacterBust`: one character, no frame. `talking` moves the mouth by swapping calm and talking, with the line's own expression in between. Off when the device asks for reduced motion.
+- `CharacterAvatar`: small round portrait for lists.
+- A line's `tone` picks the face (`TONE_MOOD` in `Player.tsx`).
+- Backdrops: `docs/design/scenes/` (drawn as SVG, blurred, rendered to webp). A new show needs one, plus a tagline in `Feed.tsx`.
 
-## Characters
-The SVG faces in the mockup are **placeholders**. Real portraits follow `characters.md`. Until then, keep the placeholders behind one component (`<CharacterAvatar id mood size />`) so the art can be swapped in without touching screens.
+## Screens
+1. **Home:** the show's poster, one red button to go on, today's goal, the episode list (five nearby, then all), the other shows, HSK drills.
+2. **Episode:** scene on top; name, line and tools below; controls fixed at the bottom. Once per episode it stops: "你猜 TA 接下来会说什么？" (`lesson/guess.mjs`).
+3. **Exercises:** asked by whoever said the line, in a panel; dark sheet with the answer and a usage note.
+4. **开口任务:** the partner in the same panel, mouth moving while they speak.
 
 ## Language
 Everything spoken or written in the app is **standard mainland Mandarin (普通话)**: no Cantonese, no Taiwan usage, no dialect. Browser voices are filtered by `isMandarin()` in `web/src/tts/voices.ts`; server voices must match `zh-CN-<Name>Neural`.

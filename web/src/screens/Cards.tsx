@@ -38,7 +38,7 @@ export function Cards({ cards, learner, speak, onStudy, onAdd, onRemove }: Props
           </span>
         </button>
       )}
-      <button className={`btn block ${cards.length ? 'white' : 'green'}`} onClick={() => onAdd()}>加自己的词</button>
+      <button className={`btn block ${cards.length ? 'white' : 'main'}`} onClick={() => onAdd()}>加自己的词</button>
       {cards.length === 0 && <p className="empty">还没有卡片。加一个今天遇到的生词，或者听故事时点一下不认识的词。</p>}
       {cards.length > 8 && (
         <input className="field" type="search" value={query} placeholder="找一张卡：汉字、拼音或意思" aria-label="找卡片"

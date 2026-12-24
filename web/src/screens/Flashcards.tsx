@@ -56,7 +56,7 @@ export function Flashcards({ cards, learner, speak, onGrade, onFinish, onClose }
         <TrophyIcon size={110} />
         <h1 className="finish-title zh">这组闪卡练完了！</h1>
         <p className="screen-sub">{deck.length} 张，{deck.length - missed.length} 张一次就记得 · +{deck.length} XP</p>
-        <button className="btn green block" onClick={onClose}>回闪卡</button>
+        <button className="btn main block" onClick={onClose}>回闪卡</button>
       </div>
     )
   }
@@ -95,9 +95,9 @@ export function Flashcards({ cards, learner, speak, onGrade, onFinish, onClose }
       ) : (
         <div className="flash-row">
           <button className="btn red" onClick={() => answer(0)}>忘了</button>
-          <button className="btn green" onClick={() => answer(2)}>记得</button>
+          <button className="btn main" onClick={() => answer(2)}>记得</button>
         </div>
-      )) : <button className="btn green block" onClick={() => setFlipped(true)}>翻面看答案</button>}
+      )) : <button className="btn main block" onClick={() => setFlipped(true)}>翻面看答案</button>}
     </div>
   )
 }

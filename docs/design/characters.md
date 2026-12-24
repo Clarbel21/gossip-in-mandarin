@@ -1,13 +1,13 @@
-# Character art brief
+# Character art
 
-> **Current art (2026-12-11):** realistic "AI short drama" portraits made by Clarine in 即梦 and 通义万相 from the prompts doc (one per character, used for every mood). Stored as `web/src/assets/characters/<id>/neutral.webp`, 512 px, cropped 6% per side so the platforms' corner badges fall outside the round avatar. The illustrated brief below is kept as the fallback spec.
+**Current art (2026-12-24): all 24 characters in Clarine's own style**, made by Clarine in ChatGPT. Six moods each: `neutral`, `talking`, `laughing`, `annoyed`, `shocked`, `smug`.
 
-Clarine wants the characters to look **pretty**, like characters you'd follow in a drama, not stick figures. This brief is for an illustrator or an image-generation tool. The app needs, per character: **4 expressions × 1 bust portrait** (shoulders up, facing slightly to the side), transparent PNG or SVG, 1024 × 1024, plus a 256 px crop.
+- Files: `web/src/assets/characters/<id>/<mood>.webp`, 512 px, transparent, shoulders touching the bottom edge.
+- The six moods of a character must line up (same head size and position), because the app talks by swapping `neutral` and `talking`.
+- Source: one 1536 x 1024 sheet per character, 3 x 2: calm, talking, laughing / annoyed, shocked, smug.
+- A new character needs the six files and a line in `LOOKS` (`CharacterAvatar.tsx`). `female` must match the voice (`test/castVoices.test.js`). Without art the app shows the first character of the name.
 
-## Shared style (put this in every prompt)
-> Clean modern 2D illustration, flat colour with soft cel shading, young Chinese adults in present-day China, attractive and stylish, expressive faces, big clear eyes, simple rounded shapes, friendly mobile-app style similar to modern language-learning apps, solid pastel circle behind the head, no text, no watermark, consistent character across all images.
-
-Expressions for everyone: **neutral-happy, annoyed, shocked, smug/laughing**.
+Below: who everyone is, for making new pictures of them. The style notes in the older sections (flat cel shading, realistic portraits) no longer apply.
 
 ## 302宿舍群 (uni-01)
 | id | Name | Look | Colour |
@@ -30,11 +30,7 @@ Expressions for everyone: **neutral-happy, annoyed, shocked, smug/laughing**.
 | ajie | 阿杰, 29 | front-end developer, undercut hair, thin silver glasses, black tee under a grey overshirt, deadpan look | sky |
 | zhoujie | 周姐, 37 | senior marketing manager, short elegant bob, pearl stud earrings, camel blazer, warm but knowing smile | yellow |
 
-## New shows (2026-12-12): portraits still to make
-Until Clarine makes portraits, these 15 use the SVG placeholder (`LOOKS` in `CharacterAvatar.tsx`). Same recipe as the first nine: realistic 短剧定妆照, head and shoulders, plain light beige-grey background, 1:1, then `web/src/assets/characters/<id>/neutral.webp` at 512 px.
-
-Prompt start for every one: *Realistic Chinese short-drama character portrait, head and shoulders, soft studio light, plain light beige-grey background, looking slightly to the side, natural skin, no text, no watermark,* then the look below.
-
+## New shows (2026-12-12)
 ### 相亲相爱一家人 (family-01)
 | id | Name | Look |
 |---|---|---|
@@ -73,8 +69,3 @@ Prompt start for every one: *Realistic Chinese short-drama character portrait, h
 ## Off-screen characters
 No portraits. They are only talked about.
 
-## Options to get the art
-1. **Image AI** (Gemini image, Midjourney, etc.): one character at a time, with the shared style + that row + one expression. Generate the neutral first, then use it as the reference image for the other 3 so the face stays consistent. Note: Google's image models usually need a billed account.
-2. **An illustrator** (Fiverr/Xiaohongshu): send this file plus `mockup-playful.png`. 9 characters × 4 expressions = 36 busts.
-
-Files go in `web/src/assets/characters/<id>/<mood>.png` (or `.webp`; `mood` = `neutral | annoyed | shocked | smug`). `<CharacterAvatar>` picks them up at build time and falls back to the SVG placeholder when a file is missing. If only `neutral` exists, it's used for every mood.

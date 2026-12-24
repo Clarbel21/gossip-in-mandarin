@@ -28,9 +28,9 @@ export function Review({ index, learner, onFinish, onHome }: Props) {
         <h1 className="screen-title">今日复盘</h1>
         <TrophyIcon size={96} />
         <p className="screen-sub">今天没有要复习的表达。去听下一期，学点新的。</p>
-        <button className="btn green block" onClick={onHome}>去追剧</button>
+        <button className="btn main block" onClick={onHome}>去追剧</button>
       </div>
     )
   }
-  return <Lesson items={items} cast={[]} mode="review" streak={learner.streak.current} onClose={onHome} onFinish={onFinish} onHome={onHome} />
+  return <Lesson items={items} notes={index} cast={[]} mode="review" streak={learner.streak.current} onClose={onHome} onFinish={onFinish} onHome={onHome} />
 }

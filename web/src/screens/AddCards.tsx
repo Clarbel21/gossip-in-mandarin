@@ -106,11 +106,11 @@ export function AddCards({ initial, learner, onSave, onClose }: Props) {
       ))}
 
       {rows.length > 0 && (
-        <button className="btn green block add-save" disabled={!ready.length} onClick={save}>
+        <button className="btn main block add-save" disabled={!ready.length} onClick={save}>
           {initial ? '保存' : ready.length < rows.length ? `加 ${ready.length} 张，${rows.length - ready.length} 个还缺意思` : `加 ${ready.length} 张闪卡`}
         </button>
       )}
-      {added > 0 && !rows.length && <button className="btn green block" onClick={onClose}>回闪卡</button>}
+      {added > 0 && !rows.length && <button className="btn main block" onClick={onClose}>回闪卡</button>}
     </div>
   )
 }

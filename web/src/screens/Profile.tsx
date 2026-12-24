@@ -13,7 +13,7 @@ export function Profile({ learner, bankSize, usedInSpeech, onProgress }: Props) 
   return (
     <div className="screen center">
       <div className="me-head">
-        <span className="avatar avatar-initial" style={{ width: 84, height: 84, fontSize: 34, background: '#E9F8EF', color: '#23824A' }} aria-hidden="true">C</span>
+        <span className="avatar avatar-initial" style={{ width: 84, height: 84, fontSize: 34 }} aria-hidden="true">C</span>
         <h1 className="screen-title">Clarine</h1>
         <span className="pill gem">HSK {learner.level}</span>
       </div>

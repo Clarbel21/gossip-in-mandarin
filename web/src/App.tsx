@@ -178,7 +178,7 @@ export default function App() {
       ) : !online && (
         <div className="app-banner" role="status">离线中 · 剧集和复盘照样能用</div>
       )}
-      <main className="app-main" ref={mainRef}>
+      <main className={`app-main${tab === 'feed' || tab === 'player' ? ' bleed' : ''}`} ref={mainRef}>
         {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} onDrills={() => setTab('drills')} drillWords={drillWords} />}
         {tab === 'player' && openEp && (
           <Player episode={openEp} wordActions={wordActions} onBack={() => setTab('feed')} onFinished={finishedListening} />
@@ -186,6 +186,8 @@ export default function App() {
         {tab === 'lesson' && openEp && (
           <Lesson
             key={openEp.id}
+            seriesId={openEp.seriesId}
+            notes={EXPRESSION_INDEX}
             items={lessonItems}
             cast={openEp.cast}
             streak={learner.streak.current}
@@ -240,7 +242,7 @@ export default function App() {
         {tab === 'progress' && <Progress learner={learner} today={today} onBack={() => setTab('profile')} />}
       </main>
 
-      {!(tab === 'lesson' || tab === 'study' || tab === 'addcards' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
+      {!(tab === 'player' || tab === 'lesson' || tab === 'study' || tab === 'addcards' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
         {([
           ['feed', '追剧', TabFeed],
           ['expr', '表达本', TabBook],
@@ -248,7 +250,7 @@ export default function App() {
           ['review', '复盘', TabReview],
           ['profile', '我的', TabMe],
         ] as const).map(([t, label, Icon]) => {
-          const on = tab === t || (t === 'feed' && (tab === 'player' || tab === 'mission'))
+          const on = tab === t || (t === 'feed' && tab === 'mission')
           return (
             <button key={t} className={`tab${on ? ' on' : ''}`} aria-current={on ? 'page' : undefined}
               onClick={() => { if (t !== 'expr') setOpenEp(null); setTab(t) }}>

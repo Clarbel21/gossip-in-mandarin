@@ -97,13 +97,15 @@ export function buildLesson(ep, pool = [], seed) {
   const allMeanings = [...ep.targets, ...pool].map((t) => t.meaningEn)
   const lineEns = ep.lines.map((l) => l.en)
   const items = []
+  // Whoever says the expression in the story asks about it.
+  const saysIt = (t) => ep.lines.find((l) => l.targets?.includes(t.id) || l.text.includes(t.term))?.speaker
 
   // 1. Recognise each new expression: alternate "Chinese → meaning" and "meaning → Chinese".
   targets.forEach((t, i) => {
     if (i % 2 === 0) {
-      items.push({ kind: 'meaning', exprId: t.id, prompt: t.term, pinyin: t.pinyin, speakText: t.term, ...choice(t.meaningEn, allMeanings, rand) })
+      items.push({ kind: 'meaning', exprId: t.id, speaker: saysIt(t), prompt: t.term, pinyin: t.pinyin, speakText: t.term, ...choice(t.meaningEn, allMeanings, rand) })
     } else {
-      items.push({ kind: 'term', exprId: t.id, prompt: t.meaningEn, ...choice(t.term, allTerms, rand) })
+      items.push({ kind: 'term', exprId: t.id, speaker: saysIt(t), prompt: t.meaningEn, ...choice(t.term, allTerms, rand) })
     }
   })
 
@@ -151,7 +153,7 @@ export function buildLesson(ep, pool = [], seed) {
 
   // 6. Say it: read a natural sentence with a new expression out loud.
   const sayT = targets.find((t) => stripPunct(t.example).length <= 24) ?? targets[0]
-  if (sayT) items.push({ kind: 'speak', exprId: sayT.id, term: sayT.term, text: sayT.example, en: sayT.exampleEn, speakText: sayT.example })
+  if (sayT) items.push({ kind: 'speak', exprId: sayT.id, speaker: saysIt(sayT), term: sayT.term, text: sayT.example, en: sayT.exampleEn, speakText: sayT.example })
 
   // Keep recognition first (it teaches), mix the rest, end on speaking.
   const head = items.filter((x) => x.kind === 'meaning' || x.kind === 'term')

@@ -30,7 +30,7 @@ export function Expressions({ bank, learner, speak, openEp, onMission, missionDo
       <p className="screen-sub">{Object.keys(learner.expressions).filter((id) => id.startsWith('expr:')).length} 个表达 · {Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)} 次说出口</p>
       {hasOpen && (
         <button className="mission-cta" onClick={onMission}>
-          <span className="tip-icon" style={{ width: 48, height: 48, borderRadius: 16, background: '#FF6B6B', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}><MicIcon size={26} /></span>
+          <span className="cards-badge"><MicIcon size={26} /></span>
           <span style={{ flex: 1 }}>
             <b className="zh">{missionDone ? '这期任务完成了，再聊一次？' : '开口任务'}</b>
             <span>用新表达，跟角色聊聊你的看法</span>
