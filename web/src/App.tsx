@@ -18,6 +18,8 @@ import { Profile } from './screens/Profile'
 import { Progress } from './screens/Progress'
 import { Lesson, LessonResult } from './screens/Lesson'
 import { AiChat } from './screens/AiChat'
+import { AccountCard, AccountScreen } from './screens/Account'
+import type { AccountStep } from './screens/Account'
 import { ProgressSync } from './screens/ProgressSync'
 import { useToday } from './state/useToday'
 import { openedLink, useLearnerSync } from './state/learnerSync'
@@ -28,12 +30,12 @@ import { zhVoices } from './tts/voices'
 import { playRecordedText } from './tts/recordings'
 import { TabBook, TabCards, TabFeed, TabMe, TabReview } from './components/Icons'
 
-type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress' | 'drills' | 'cards' | 'study' | 'addcards'
+type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress' | 'drills' | 'cards' | 'study' | 'addcards' | 'account'
 
 // Where the phone's back gesture / button goes from each screen. 'feed' is home:
 // back from home leaves the app, like any native app.
 const PARENT: Record<Tab, Tab> = {
-  feed: 'feed', player: 'feed', lesson: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile', drills: 'feed', cards: 'feed', study: 'cards', addcards: 'cards',
+  feed: 'feed', player: 'feed', lesson: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile', drills: 'feed', cards: 'feed', study: 'cards', addcards: 'cards', account: 'profile',
 }
 
 function useOnline() {
@@ -49,7 +51,7 @@ function useOnline() {
 }
 
 export default function App() {
-  const [tab, setTabState] = useState<Tab>(openedLink ? 'profile' : 'feed') // links in account emails
+  const [tab, setTabState] = useState<Tab>(openedLink ? 'account' : 'feed') // links in account emails
   const tabRef = useRef<Tab>(tab)
   const skipPop = useRef(false)
   const mainRef = useRef<HTMLElement | null>(null)
@@ -59,6 +61,7 @@ export default function App() {
   const [learner, setLearner] = useState(loadState)
   const progressSync = useLearnerSync(learner, setLearner)
   const [openEp, setOpenEp] = useState<EpisodeV2 | null>(null)
+  const [accountStep, setAccountStep] = useState<AccountStep>('signup')
   const [missionDone, setMissionDone] = useState(false)
   const [lessonItems, setLessonItems] = useState<Exercise[]>([])
   const [reviewSession, setReviewSession] = useState(0)
@@ -237,10 +240,18 @@ export default function App() {
               bankSize={Object.keys(learner.expressions).filter((id) => id.startsWith('expr:')).length}
               usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
               onProgress={() => setTab('progress')}
+              account={progressSync.account && (
+                <AccountCard account={progressSync.account} sync={progressSync}
+                  onOpen={(step) => { setAccountStep(step); setTab('account') }} />
+              )}
             />
             {import.meta.env.VITE_STATIC === '1' && <AiChat onBackToMission={openEp ? () => setTab('mission') : undefined} />}
             <ProgressSync sync={progressSync} learner={learner} onImport={setLearner} />
           </>
+        )}
+        {tab === 'account' && progressSync.account && (
+          <AccountScreen account={progressSync.account} sync={progressSync} learner={learner} start={accountStep}
+            onClose={() => setTab('profile')} />
         )}
         {tab === 'drills' && (
           <Drills words={drillWords} learner={learner} onFinish={finishedDrill} onHome={() => setTab('feed')} onActive={setDrillActive} />
@@ -248,7 +259,7 @@ export default function App() {
         {tab === 'progress' && <Progress learner={learner} today={today} onBack={() => setTab('profile')} />}
       </main>
 
-      {!(tab === 'player' || tab === 'lesson' || tab === 'study' || tab === 'addcards' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
+      {!(tab === 'player' || tab === 'lesson' || tab === 'study' || tab === 'addcards' || tab === 'account' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
         {([
           ['feed', '追剧', TabFeed],
           ['expr', '表达本', TabBook],

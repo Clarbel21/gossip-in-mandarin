@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { LearnerState } from '../types'
 import { dueToday } from '../state/learner'
 
@@ -6,9 +7,10 @@ interface Props {
   bankSize: number
   usedInSpeech: number
   onProgress: () => void
+  account?: ReactNode // website only
 }
 
-export function Profile({ learner, bankSize, usedInSpeech, onProgress }: Props) {
+export function Profile({ learner, bankSize, usedInSpeech, onProgress, account }: Props) {
   const due = dueToday(learner).length
   return (
     <div className="screen center">
@@ -17,6 +19,7 @@ export function Profile({ learner, bankSize, usedInSpeech, onProgress }: Props) 
         <h1 className="screen-title">Clarine</h1>
         <span className="pill gem">HSK {learner.level}</span>
       </div>
+      {account}
       <div className="stat-grid">
         <div className="stat c2"><div className="stat-num">{learner.streak.current}</div><div className="stat-label">连续天数</div></div>
         <div className="stat c1"><div className="stat-num">{learner.episodesDone.length}</div><div className="stat-label">听完的期数</div></div>

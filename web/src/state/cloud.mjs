@@ -2,24 +2,30 @@
 // REST APIs, called with plain fetch. Table and access rules: server/cloud/schema.sql.
 
 export const ACCOUNT_KEY = 'gim:account'
+// The address this browser just asked an email for. Only a link for that same
+// address may sign it in, so opening someone else's link never does.
+export const PENDING_KEY = 'gim:account-email'
 const EARLY = 60_000 // renew a sign-in this long before it runs out
 
 const MESSAGES = {
   invalid_credentials: '邮箱或密码不对。',
-  email_not_confirmed: '邮箱还没确认。先点开邮件里的确认链接，再来登录。',
+  email_not_confirmed: '还没确认。点开最新那封邮件里的链接，再试一次。',
   email_address_not_authorized: '现在还不开放注册。',
   signup_disabled: '现在还不开放注册。',
-  user_already_exists: '这个邮箱注册过了，直接登录就行。',
-  email_exists: '这个邮箱注册过了，直接登录就行。',
   email_address_invalid: '这个邮箱地址用不了，检查一下。',
   weak_password: '密码太简单了，换个长一点的。',
   same_password: '新密码不能和旧密码一样。',
-  over_email_send_rate_limit: '邮件发得太频繁了，过一小时再试。',
+  over_email_send_rate_limit: '一小时只能发两封。先找找刚才那封，垃圾邮件里也看看。',
   over_request_rate_limit: '试得太频繁了，等几分钟再试。',
 }
 
 /** A sign-in problem with a message that can be shown to the learner. */
-export class AccountError extends Error {}
+export class AccountError extends Error {
+  constructor(message, code = '') {
+    super(message)
+    this.code = code
+  }
+}
 
 /** Same content, whatever order the keys are in (the database reorders them). */
 export function sameState(a, b) {
@@ -39,9 +45,12 @@ export function readEmailLink(hash) {
   if (p.get('error_code') || p.get('error_description')) return { kind: 'expired' }
   const token = p.get('access_token')
   if (!token) return null
-  // A confirmed address still signs in with its password, so that opening
-  // someone else's link can never put this device into their account.
-  return p.get('type') === 'recovery' ? { kind: 'recovery', token } : { kind: 'confirmed' }
+  return {
+    kind: p.get('type') === 'recovery' ? 'recovery' : 'confirmed',
+    token,
+    refreshToken: p.get('refresh_token') ?? '',
+    expiresIn: Number(p.get('expires_in')) || 0,
+  }
 }
 
 export function createCloud({ url, key, storage = globalThis.localStorage, fetch: send = (...a) => globalThis.fetch(...a), now = Date.now }) {
@@ -69,6 +78,7 @@ export function createCloud({ url, key, storage = globalThis.localStorage, fetch
       expiresAt: now() + session.expires_in * 1000,
     }
     storage.setItem(ACCOUNT_KEY, JSON.stringify(a))
+    storage.removeItem(PENDING_KEY)
     return a
   }
 
@@ -89,10 +99,10 @@ export function createCloud({ url, key, storage = globalThis.localStorage, fetch
     try {
       response = await call(`/auth/v1${path}`, options)
     } catch {
-      throw new AccountError('连不上账号服务，检查一下网络再试。')
+      throw new AccountError('连不上账号服务，检查一下网络再试。', 'offline')
     }
     const data = await response.json().catch(() => ({}))
-    if (!response.ok) throw new AccountError(MESSAGES[data.error_code] ?? '账号服务出了点问题，等一下再试。')
+    if (!response.ok) throw new AccountError(MESSAGES[data.error_code] ?? '账号服务出了点问题，等一下再试。', data.error_code)
     return data
   }
 
@@ -132,21 +142,56 @@ export function createCloud({ url, key, storage = globalThis.localStorage, fetch
     return { userId: got.userId, row: (await got.response.json())[0] }
   }
 
+  async function signIn(email, password) {
+    const data = await auth('/token?grant_type=password', { method: 'POST', body: { email, password } })
+    cached = null
+    keep(data)
+  }
+
   return {
     account,
+    /** The address an email was last asked for in this browser, '' if none is open. */
+    pendingEmail: () => storage.getItem(PENDING_KEY) ?? '',
 
-    /** 'signed-in', or 'check-email' when the address must be confirmed first. */
+    /** 'signed-in', or 'check-email' when the address must be confirmed first.
+     * Someone who already has an account and types its password simply gets in. */
     async signUp(email, password, returnTo) {
-      const data = await auth(`/signup?redirect_to=${encodeURIComponent(returnTo)}`, { method: 'POST', body: { email, password } })
-      if (!data.access_token) return 'check-email'
+      let data
+      try {
+        data = await auth(`/signup?redirect_to=${encodeURIComponent(returnTo)}`, { method: 'POST', body: { email, password } })
+      } catch (cause) {
+        if (cause.code !== 'user_already_exists' && cause.code !== 'email_exists') throw cause
+      }
+      // The service hides that an address is taken by answering without identities.
+      if (!data || data.identities?.length === 0) {
+        try {
+          await signIn(email, password)
+        } catch (cause) {
+          if (cause.code !== 'invalid_credentials') throw cause
+          throw new AccountError('这个邮箱已经有账号了，但密码不对。', 'exists')
+        }
+        return 'signed-in'
+      }
+      if (!data.access_token) {
+        storage.setItem(PENDING_KEY, email)
+        return 'check-email'
+      }
       cached = null
       keep(data)
       return 'signed-in'
     },
-    async signIn(email, password) {
-      const data = await auth('/token?grant_type=password', { method: 'POST', body: { email, password } })
+    signIn,
+    async resend(email, returnTo) {
+      await auth(`/resend?redirect_to=${encodeURIComponent(returnTo)}`, { method: 'POST', body: { type: 'signup', email } })
+      storage.setItem(PENDING_KEY, email)
+    },
+    /** Signs in from a confirmation link if this browser asked for it. Returns whether it did. */
+    async acceptLink(link) {
+      const user = await auth('/user', { token: link.token })
+      if (!link.refreshToken || user.email?.toLowerCase() !== storage.getItem(PENDING_KEY)?.toLowerCase()) return false
       cached = null
-      keep(data)
+      keep({ user, access_token: link.token, refresh_token: link.refreshToken, expires_in: link.expiresIn })
+      return true
     },
     /** Forgets the account on this device at once; telling the server is best effort. */
     async signOut() {
@@ -156,9 +201,12 @@ export function createCloud({ url, key, storage = globalThis.localStorage, fetch
     },
     async requestReset(email, returnTo) {
       await auth(`/recover?redirect_to=${encodeURIComponent(returnTo)}`, { method: 'POST', body: { email } })
+      storage.setItem(PENDING_KEY, email)
     },
-    async setPassword(token, password) {
-      await auth('/user', { method: 'PUT', token, body: { password } })
+    /** Sets the password from a reset link, then signs in if this browser asked for it. */
+    async setPassword(link, password) {
+      await auth('/user', { method: 'PUT', token: link.token, body: { password } })
+      return this.acceptLink(link)
     },
 
     /** { revision, state }, or null when signed out. Downloads the state only when it changed. */
