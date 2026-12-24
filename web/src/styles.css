@@ -146,6 +146,41 @@ button:focus-visible, a:focus-visible, textarea:focus-visible, input:focus-visib
 .sheet-example { background: var(--yellow-soft); border-radius: 16px; padding: 12px 14px; font-family: var(--zh); font-size: 16px; line-height: 1.6; }
 .sheet-example small { display: block; font-family: var(--font); font-size: 13px; color: var(--muted); margin-top: 4px; }
 
+/* Tap any word (web/src/words) */
+.word { border-radius: 6px; cursor: pointer; }
+.word:active { background: var(--sky-soft); }
+.word-tip { margin: -6px 4px 0; font-size: 13px; color: var(--muted); }
+.word.saved { text-decoration: underline 3px var(--sky); text-underline-offset: 5px; }
+.t-play { border: 0; background: none; padding: 0; flex-shrink: 0; display: inline-flex; }
+.sheet { max-height: 86dvh; overflow-y: auto; }
+.word-head { display: flex; align-items: center; gap: 4px; }
+.word-head .mini-speak { margin-left: auto; background: var(--sky-soft); }
+.readings { display: flex; flex-direction: column; gap: 8px; }
+.readings-q { font-size: 14px; color: var(--muted); }
+.reading { display: flex; align-items: baseline; gap: 10px; text-align: left; min-height: 44px; padding: 10px 12px; background: #fff; border: 2px solid var(--line); border-radius: 14px; font-size: 14px; }
+.reading b { color: var(--yellow-text); font-size: 16px; font-weight: 900; flex-shrink: 0; }
+.reading.on { border-color: var(--sky); background: var(--sky-soft); }
+
+/* 表达本 → 生词, and flashcards */
+.seg { display: flex; gap: 4px; background: var(--soft); border-radius: 16px; padding: 4px; }
+.seg button { flex: 1; min-height: 44px; border: 0; border-radius: 13px; background: none; color: var(--muted); font-family: var(--zh); font-weight: 900; font-size: 15px; }
+.seg button.on { background: #fff; color: var(--ink); box-shadow: 0 2px 0 var(--line); }
+.mission-cta.cards-cta { background: var(--sky-soft); box-shadow: 0 4px 0 #c8e7fc; }
+.cards-badge { width: 48px; height: 48px; border-radius: 16px; background: var(--sky); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.expr-head .word-speak { margin-left: auto; background: var(--sky-soft); }
+.word-foot { display: flex; align-items: center; justify-content: space-between; }
+.expr-example small { display: block; font-family: var(--font); font-size: 13px; color: var(--muted); margin-top: 2px; }
+.flash { min-height: 100%; }
+.flash-card { flex: 1; min-height: 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 24px 18px; background: #fff; border: 2px solid var(--line); border-radius: 24px; box-shadow: 0 5px 0 var(--line); }
+.flash-card.back { background: var(--yellow-soft); border-color: #ffe7a3; box-shadow: 0 5px 0 #ffe7a3; }
+.flash-term { font-size: 44px; font-weight: 900; }
+.flash-pin { color: var(--yellow-text); font-size: 20px; font-weight: 800; }
+.flash-mean { font-size: 17px; font-weight: 900; }
+.flash-example { font-family: var(--zh); font-size: 17px; line-height: 1.7; }
+.flash-example small { display: block; font-family: var(--font); font-size: 14px; color: var(--muted); }
+.flash-row { display: flex; gap: 12px; }
+.flash-row .btn { flex: 1; }
+
 /* Finish */
 .finish { background: var(--green-soft); border-radius: 24px; padding: 18px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
 .finish h2 { margin: 0; font-size: 22px; font-weight: 900; }

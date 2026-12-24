@@ -32,7 +32,7 @@ export function Feed({ series, episodes, learner, onOpen, onReview, onDrills, dr
   const continueEp = episodes.find((e) => !learner.episodesDone.includes(e.id)) ?? episodes[0]
   const [showId, setShowId] = useState(continueEp?.seriesId ?? series[0]?.id)
   const due = dueToday(learner).length
-  const bankSize = Object.keys(learner.expressions).filter((id) => !id.startsWith('hsk:')).length
+  const bankSize = Object.keys(learner.expressions).filter((id) => id.startsWith('expr:')).length
   const drilled = drillWords.filter((w) => learner.expressions[w.id]).length
   const shown = episodes.filter((e) => e.seriesId === showId)
   const doneInShow = shown.filter((e) => learner.episodesDone.includes(e.id)).length

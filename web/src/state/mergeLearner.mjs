@@ -1,3 +1,5 @@
+import { mergeSavedWords } from '../words/savedWords.mjs';
+
 /** Merge independent snapshots without replaying progress on request retries. */
 export function mergeLearner(local, remote) {
   const expressions = {};
@@ -27,6 +29,8 @@ export function mergeLearner(local, remote) {
       ...(lastUsed ? { lastUsed } : {}),
     };
   }
+  const savedWords = mergeSavedWords(local.savedWords, remote.savedWords);
+  for (const [id, word] of Object.entries(savedWords)) if (word.removed) delete expressions[id];
   const streakOrder =
     local.streak.lastDay.localeCompare(remote.streak.lastDay) ||
     local.streak.current - remote.streak.current;
@@ -67,6 +71,7 @@ export function mergeLearner(local, remote) {
         }
       : {}),
     ...(local.xp || remote.xp ? { xp: mergeXp(local.xp, remote.xp) } : {}),
+    ...(Object.keys(savedWords).length ? { savedWords } : {}),
   };
 }
 
