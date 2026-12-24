@@ -14,6 +14,7 @@ import { Drills } from './screens/Drills'
 import { Profile } from './screens/Profile'
 import { Progress } from './screens/Progress'
 import { Lesson, LessonResult } from './screens/Lesson'
+import { AiChat } from './screens/AiChat'
 import { ProgressSync } from './screens/ProgressSync'
 import { useToday } from './state/useToday'
 import { useLearnerSync } from './state/learnerSync'
@@ -183,6 +184,7 @@ export default function App() {
             episode={openEp}
             learner={learner}
             onDone={() => { setMissionDone(true); setTab('expr') }}
+            onSetupAi={() => setTab('profile')}
             onTypedUse={(id) => setLearner((s) => markUsedInSpeech(s, id))}
           />
         )}
@@ -198,6 +200,7 @@ export default function App() {
               usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
               onProgress={() => setTab('progress')}
             />
+            {import.meta.env.VITE_STATIC === '1' && <AiChat onBackToMission={openEp ? () => setTab('mission') : undefined} />}
             <ProgressSync sync={progressSync} learner={learner} onImport={setLearner} />
           </>
         )}

@@ -2,7 +2,9 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { EpisodeV2, LearnerState } from '../types'
 import { markUsedInSpeech } from '../state/learner'
 import { assignVoices } from '../tts/voices'
-import { startMission, missionTurn } from '../api/mission'
+import { startMission, missionTurn, ownKey } from '../api/mission'
+import { aiErrorText } from '../ai/messages'
+import { providerById } from '../ai/providers.mjs'
 import { useServerSpeech } from '../api/serverSpeech'
 import { getRecognition, isChromeNotEdge, RecognitionLike } from '../tts/recognition'
 import type { MissionHistoryItem, MissionStart, MissionTurn } from '../api/mission'
@@ -13,6 +15,7 @@ interface Props {
   episode: EpisodeV2
   learner: LearnerState
   onDone(): void
+  onSetupAi(): void // website: go add your own AI key
   onTypedUse(id: string): void // marks usedInSpeech + lastUsed
 }
 
@@ -23,7 +26,7 @@ interface Props {
 // through src/api/mission.ts — the real T2.2 backend (PR #14), proxied to
 // localhost:3000 in dev; the fake stays in src/api/missionFake.ts for tests.
 
-export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
+export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Props) {
   const [start, setStart] = useState<MissionStart | null>(null)
   const [history, setHistory] = useState<MissionHistoryItem[]>([])
   const [lastTurn, setLastTurn] = useState<MissionTurn | null>(null)
@@ -34,6 +37,10 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
   const [micError, setMicError] = useState('')
   const serverSpeech = useServerSpeech(setDraft, setMicError)
   const [demoSeen, setDemoSeen] = useState(false)
+  const [own] = useState(ownKey) // website with the learner's own AI key
+  const [aiFailed, setAiFailed] = useState(false)
+  const [forcePractice, setForcePractice] = useState(false)
+  const live = forcePractice ? null : own
   const recRef = useRef<RecognitionLike | null>(null)
   const finalRef = useRef('')
   const chatEndRef = useRef<HTMLDivElement | null>(null)
@@ -145,24 +152,31 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
     try { rec.start() } catch { setMicError('麦克风启动失败，检查权限后重试。') }
   }
 
-  async function send(textArg?: string) {
+  async function send(textArg?: string, practice = forcePractice) {
     const text = (textArg ?? draft).trim()
     if (!text || thinking || done) return
     if (!start) return
     setDraft('')
     setThinking(true)
+    setMicError('')
+    setAiFailed(false)
     const historyNext: MissionHistoryItem[] = [...history, { role: 'user', text }]
     setHistory(historyNext)
     try {
       // history = everything BEFORE this line (opener + prior turns);
       // `text` is sent separately, exactly like T2.1's missionTurn.
-      const turn = await missionTurn({ episode }, history, text)
+      const turn = await missionTurn({ episode }, history, text, { forcePractice: practice })
       setHistory((h) => [...h, { role: 'partner', text: turn.reply }])
       setLastTurn(turn)
       if (turn.demo) setDemoSeen(true)
       if (turn.done) for (const id of turn.usedSoFar) onTypedUse(id)
-    } catch {
-      setMicError('对话伙伴掉线了，再发一次？')
+    } catch (e) {
+      // put the line back in the box, so sending again doesn't count as a second turn
+      setHistory(history)
+      setDraft(text)
+      const why = aiErrorText(e)
+      setAiFailed(why !== null)
+      setMicError(why ?? '对话伙伴掉线了，再发一次？')
     } finally {
       setThinking(false)
     }
@@ -205,10 +219,12 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
         ))}
       </div>
 
-      {(demoSeen || import.meta.env.VITE_STATIC === '1') && (
+      {live && <span className="pill ai-live">AI 真聊 · {providerById(live.provider)?.name}</span>}
+      {!live && (demoSeen || import.meta.env.VITE_STATIC === '1') && (
         <div className="demo-strip">
           {import.meta.env.VITE_STATIC === '1'
-            ? '网页版：表达检查是真的，但角色的回复是练习用的固定内容。想和 AI 真聊天，在电脑上运行完整版。'
+            ? <>练习模式：表达检查是真的，但角色的回复是固定内容。
+                {!own && <button type="button" className="link-btn" onClick={onSetupAi}>填自己的 AI 密钥，跟角色真聊</button>}</>
             : <>练习模式：连不上 AI（服务器没开、没网，或者 <code>.env</code> 里没配密钥），角色的回复是固定内容，表达检查照常。</>}
         </div>
       )}
@@ -243,6 +259,9 @@ export function Mission({ episode, learner, onDone, onTypedUse }: Props) {
       {lastTurn?.notChinese && <span className="notzh-tag">用中文再说一遍吧，我在听</span>}
       {lastTurn?.nudge && !done && <div className="nudge"><BulbIcon color="#E8A21C" />{lastTurn.nudge}</div>}
       {micError && <p className="stt-note" role="alert">{micError}</p>}
+      {aiFailed && !thinking && !done && (
+        <button type="button" className="link-btn" onClick={() => { setForcePractice(true); void send(undefined, true) }}>这次先用练习模式</button>
+      )}
 
       {!done ? (
         <div className="speak-zone">
