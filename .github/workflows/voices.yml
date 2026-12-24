@@ -2,8 +2,11 @@ name: record voices
 
 # Records episodes as natural speech (scripts/voices) and saves the audio on the
 # `voices` branch; pages.yml publishes it with the site. Free: no key, no quota.
-# Run it after adding or editing episodes. Only new or changed ones are recorded.
+# Run it after adding or editing episodes. Only new or changed ones are recorded,
+# so if some batches fail, just run it again.
 on:
+  push:
+    branches: [claude/recorded-voices]
   workflow_dispatch:
     inputs:
       series:
@@ -23,70 +26,95 @@ jobs:
   pick:
     runs-on: ubuntu-latest
     outputs:
-      series: ${{ steps.pick.outputs.series }}
-    steps:
-      - uses: actions/checkout@v4
-      - id: pick
-        env:
-          SERIES: ${{ inputs.series }}
-        run: |
-          if [ "$SERIES" = all ]; then list=$(ls content/episodes | jq -Rnc '[inputs]'); else list="[\"$SERIES\"]"; fi
-          echo "series=$list" >> "$GITHUB_OUTPUT"
-
-  record:
-    needs: pick
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    strategy:
-      fail-fast: false
-      matrix:
-        series: ${{ fromJSON(needs.pick.outputs.series) }}
-    env:
-      SERIES: ${{ matrix.series }}
+      batches: ${{ steps.pick.outputs.batches }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
           ref: voices
           path: voices
+      - id: pick
+        env:
+          SERIES: ${{ inputs.series }}
+        run: |
+          batches=$(python3 scripts/voices/record.py --out voices --todo flat-01 | jq -c '[.[0]|split(" ")[0:3][]]')
+          echo "batches=$batches" | tee -a "$GITHUB_OUTPUT"
+
+  record:
+    needs: pick
+    if: needs.pick.outputs.batches != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 18 # of the 20 GitHub allows, so other checks still get a turn
+      matrix:
+        batch: ${{ fromJSON(needs.pick.outputs.batches) }}
+    env:
+      BATCH: ${{ matrix.batch }}
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: scripts/voices/requirements.txt
+      - run: pip install torch==2.16.0 torchaudio==2.11.1 --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -r scripts/voices/requirements.txt
       - run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
-      - name: Download the voice model
+      - name: Download the voice model and the speech recogniser
         run: |
-          mkdir model && cd model
-          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1
-          curl -fsSLO --retry 3 "$base/kokoro-v1.1-zh.onnx"
-          curl -fsSLO --retry 3 "$base/voices-v1.1-zh.bin"
+          hf download Qwen/Qwen3-TTS-12Hz-1.7B-Base --revision fd4b254389122332181a7c3db7f27e918eec64e3 --local-dir model
+          name=sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17
+          curl -fsSL --retry 3 "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$name.tar.bz2" | tar xj
+          mv "$name" asr
           sha256sum -c <<'SUMS'
-          859f9ded9f53be16c24857cdab3254a45da53c3afd5ba6ef134c7de3f822e326  kokoro-v1.1-zh.onnx
-          14cb6186c99e4f6016871405f62046c5df863ae27465cbdc4ee08be7dd703acd  voices-v1.1-zh.bin
+          38fc7fc51c5e776e840414b6fd443962e9411b9654888fd7913e4da643cb857c  model/model.safetensors
+          836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258  model/speech_tokenizer/model.safetensors
+          c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51  asr/model.int8.onnx
           SUMS
-      - run: python scripts/voices/record.py --series "$SERIES" --out voices --model model
+      - run: python scripts/voices/record.py --out new --model model --asr asr $BATCH
       - name: Save to the voices branch
         if: always()
+        run: |
+          [ -d new ] || exit 0
+          for i in 1 2 3 4 5 6 7 8; do
+            rm -rf voices
+            git clone -q --depth 1 --branch voices "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" voices
+            cp -r new/. voices/
+            cd voices
+            git config user.name Claude
+            git config user.email noreply@anthropic.com
+            git add -A
+            git diff --cached --quiet && exit 0
+            git commit -qm "Record $BATCH"
+            git push -q origin HEAD:voices && exit 0
+            cd ..
+            sleep $((i * 5 + RANDOM % 20))
+          done
+          exit 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+  publish:
+    needs: record
+    if: always() && needs.record.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: voices
+          path: voices
+      - run: python3 scripts/voices/record.py --out voices --index
+      - name: Save the index
         working-directory: voices
         run: |
           git config user.name Claude
           git config user.email noreply@anthropic.com
           git add -A
-          git diff --cached --quiet && exit 0
-          git commit -qm "Record $SERIES"
-          for i in 1 2 3 4 5; do
-            git pull -q --rebase origin voices && git push -q origin HEAD:voices && exit 0
-            sleep $((i * 5))
-          done
-          exit 1
-
-  publish:
-    needs: record
-    if: always() && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    steps:
-      - run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
+          git diff --cached --quiet || { git commit -qm "Update the index" && git push -q origin HEAD:voices; }
+      - if: github.ref == 'refs/heads/main'
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref main
         env:
           GH_TOKEN: ${{ github.token }}

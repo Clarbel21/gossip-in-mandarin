@@ -13,18 +13,21 @@ const readJson = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const recordings = import('../web/src/tts/recordingCues.mjs');
 const casting = import('../web/src/tts/castVoices.mjs');
 
-test('every character has a recorded voice of their own gender, different from the rest of their show', async () => {
+test('every character has a recorded voice of their own gender, different from every other', async () => {
   const { castGender } = await casting;
   const voices = readJson('scripts/voices/cast.json');
+  const clips = new Map();
   for (const file of fs.readdirSync(path.join(ROOT, 'content/series'))) {
     const series = readJson(`content/series/${file}`);
-    const used = series.cast.map((c) => {
+    for (const c of series.cast) {
       const voice = voices[c.id];
       assert.ok(voice, `${series.id}: ${c.id} has no voice in scripts/voices/cast.json`);
-      assert.equal(voice.startsWith('zf_') ? 'female' : 'male', castGender(c), `${c.id} sounds like the wrong gender`);
-      return voice;
-    });
-    assert.equal(new Set(used).size, used.length, `${series.id}: two characters share a voice`);
+      assert.equal(voice.gender, castGender(c), `${c.id} has the wrong gender`);
+      assert.ok(voice.says, `${c.id}: write down what the reference clip says`);
+      const clip = fs.readFileSync(path.join(ROOT, `scripts/voices/refs/${c.id}.flac`)).toString('base64');
+      assert.ok(!clips.has(clip), `${c.id} and ${clips.get(clip)} share a voice`);
+      clips.set(clip, c.id);
+    }
   }
 });
 
