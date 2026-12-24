@@ -176,6 +176,8 @@ textarea.field { font-family: var(--zh); min-height: 96px; line-height: 1.6; res
 .progress-sync form { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; }
 .progress-sync label { display: grid; gap: 5px; flex: 1 1 12rem; font-size: 13px; }
 .progress-sync input { min-width: 0; min-height: 44px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; font: inherit; }
+.account-links { display: flex; gap: 16px; }
+.account-links button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--plum-text); font: inherit; font-size: 14px; font-weight: 700; }
 .progress-sync .stop-btn, .progress-sync .play-btn { min-height: 44px; border-radius: 12px; padding: 10px 14px; font-weight: 700; border: 1px solid var(--line); background: #fff; color: var(--plum-text); }
 .progress-sync .backup-row { display: flex; gap: 8px; margin-top: 14px; padding-top: 14px; border-top: 2px solid var(--soft); }
 .progress-sync .backup-row .stop-btn { flex: 1; }

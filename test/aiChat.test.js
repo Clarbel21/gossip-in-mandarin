@@ -153,9 +153,11 @@ test('key storage: own entry, validated, forgettable', async () => {
   assert.equal(loadAiSettings(store), null);
 });
 
-test('the page may only connect to itself and the listed providers', async () => {
+test('the page may only connect to itself, the listed providers and the account service', async () => {
+  const { CLOUD } = await import('../web/src/state/cloudConfig.mjs');
   const { PROVIDERS } = await ai;
   const csp = read('web/index.html').match(/connect-src ([^"]+)"/)[1].split(' ');
   const hosts = csp.filter((s) => s.startsWith('https:'));
-  assert.deepEqual(hosts.sort(), PROVIDERS.map((p) => new URL(p.url).origin).sort());
+  const allowed = [...PROVIDERS.map((p) => p.url), ...(CLOUD.url ? [CLOUD.url] : [])];
+  assert.deepEqual(hosts.sort(), allowed.map((u) => new URL(u).origin).sort());
 });
