@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { EpisodeV2 } from '../types'
+import { downloadRecording, findRecording, recordingUrl } from './recordings'
+import { lineAt, Recording } from './recordingCues.mjs'
 import { assignVoices, zhVoices, ZhVoice } from './voices'
 
 // Ported from public/app.js's Player (TTS with segment replay, rate, dramatic
@@ -7,8 +9,10 @@ import { assignVoices, zhVoices, ZhVoice } from './voices'
 // segment speaks with its SPEAKER's voice (cast[].voice names the Azure
 // neural voice; browser TTS assigns a distinct ranked zh voice per speaker),
 // so the gossip sounds like people talking, not one narrator.
-// Server-side Azure synthesis is not wired in the new frontend yet: the old
-// /api/tts takes ONE voice per request; multi-voice needs a T0.5 decision.
+//
+// Episodes with a recording (scripts/voices) play that instead: one audio file
+// per episode, with a cue for where each line starts. Device speech is the
+// fallback when there is no recording or it can't be loaded.
 //
 // Stall resistance (fix for "episode stops mid-story"):
 // 1. Chromium's synthesis silently freezes a long utterance after ~15s of
@@ -46,6 +50,12 @@ export function usePlayer(episode: EpisodeV2) {
   const lineTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
   const resumeTimer = useRef<ReturnType<typeof setInterval> | null>(null)
 
+  // The recording: undefined while we look for one, null when there is none.
+  const recording = useRef<Recording | null | undefined>(undefined)
+  const lookup = useRef<Promise<unknown>>(Promise.resolve())
+  const localUrl = useRef('') // whole file downloaded; streams from the site until then
+  const audio = useRef<HTMLAudioElement | null>(null)
+
   const clearTimers = () => {
     if (lineTimer.current) { clearTimeout(lineTimer.current); lineTimer.current = null }
     if (resumeTimer.current) { clearInterval(resumeTimer.current); resumeTimer.current = null }
@@ -67,9 +77,30 @@ export function usePlayer(episode: EpisodeV2) {
     return () => { window.speechSynthesis?.removeEventListener?.('voiceschanged', load) }
   }, [episode])
 
+  useEffect(() => {
+    let alive = true
+    recording.current = undefined
+    lookup.current = findRecording(episode).then((rec) => {
+      if (!alive) return
+      recording.current = rec
+      if (rec) downloadRecording(rec).then((url) => {
+        if (alive) localUrl.current = url
+        else URL.revokeObjectURL(url)
+      }).catch(() => {})
+    })
+    return () => {
+      alive = false
+      audio.current?.pause()
+      audio.current = null
+      if (localUrl.current) URL.revokeObjectURL(localUrl.current)
+      localUrl.current = ''
+    }
+  }, [episode])
+
   const stop = useCallback(() => {
     session.current += 1
     clearTimers()
+    audio.current?.pause()
     window.speechSynthesis?.cancel()
     playingRef.current = false
     pausedRef.current = false
@@ -88,6 +119,7 @@ export function usePlayer(episode: EpisodeV2) {
   }
 
   const speakFrom = useCallback((start: number, rate: number) => {
+    audio.current?.pause()
     if (!('speechSynthesis' in window)) return
     session.current += 1
     const mySession = session.current
@@ -177,23 +209,87 @@ export function usePlayer(episode: EpisodeV2) {
     speakOne(Math.max(0, Math.min(start, episode.lines.length - 1)), 0)
   }, [episode, stop])
 
-  const playAll = useCallback((rate = state.rate) => speakFrom(0, rate), [speakFrom, state.rate])
-  const playLine = useCallback((i: number, rate = state.rate) => speakFrom(i, rate), [speakFrom, state.rate])
+  const playRecording = useCallback((rec: Recording, start: number, rate: number) => {
+    session.current += 1
+    const mySession = session.current
+    clearTimers()
+    window.speechSynthesis?.cancel()
+    playingRef.current = true
+    pausedRef.current = false
+    const first = Math.max(0, Math.min(start, rec.cues.length - 1))
+    setState((s) => ({ ...s, playing: true, paused: false, idx: first }))
+
+    const a = audio.current ?? new Audio()
+    audio.current = a
+    if (!a.src || (localUrl.current && a.src !== localUrl.current)) a.src = localUrl.current || recordingUrl(rec)
+    let at = first
+    let ready = false
+    const seek = () => {
+      if (mySession !== session.current) return
+      a.currentTime = rec.cues[first]
+      a.playbackRate = rate
+      ready = true
+    }
+    const fail = () => {
+      if (mySession !== session.current) return
+      recording.current = null // this visit: device voice from the line we reached
+      speakFrom(at, rate)
+    }
+    a.onerror = fail
+    a.onended = () => {
+      if (mySession !== session.current) return
+      clearTimers()
+      playingRef.current = false
+      setState((s) => ({ ...s, playing: false, paused: false, idx: -1 }))
+    }
+    if (a.readyState >= 1) seek()
+    else a.onloadedmetadata = seek
+    a.play().catch((e: Error) => {
+      if (mySession !== session.current || e.name === 'AbortError') return
+      if (e.name === 'NotAllowedError') stop() // the browser wants another tap
+      else fail()
+    })
+    resumeTimer.current = setInterval(() => {
+      if (mySession !== session.current || !ready || a.seeking) return
+      const i = lineAt(rec.cues, a.currentTime)
+      if (i !== at) { at = i; setState((s) => ({ ...s, idx: i })) }
+    }, 100)
+  }, [speakFrom, stop])
+
+  const playFrom = useCallback((i: number, rate: number) => {
+    if (recording.current) { playRecording(recording.current, i, rate); return }
+    if (recording.current === null) { speakFrom(i, rate); return }
+    // Tapped before we know whether there is a recording: give it a moment.
+    session.current += 1
+    const mySession = session.current
+    Promise.race([lookup.current, new Promise((ok) => setTimeout(ok, 2500))]).then(() => {
+      if (mySession !== session.current) return
+      if (recording.current) playRecording(recording.current, i, rate)
+      else speakFrom(i, rate)
+    })
+  }, [playRecording, speakFrom])
+
+  const playAll = useCallback((rate = state.rate) => playFrom(0, rate), [playFrom, state.rate])
+  const playLine = useCallback((i: number, rate = state.rate) => playFrom(i, rate), [playFrom, state.rate])
 
   const setRate = useCallback((rate: number) => {
     setState((s) => ({ ...s, rate }))
-    if (state.playing) speakFrom(state.idx, rate)
+    if (!state.playing) return
+    if (recording.current && audio.current) audio.current.playbackRate = rate // no restart needed
+    else speakFrom(state.idx, rate)
   }, [state.playing, state.idx, speakFrom])
 
   const pause = useCallback(() => {
     pausedRef.current = true
+    audio.current?.pause()
     window.speechSynthesis?.pause()
     setState((s) => ({ ...s, paused: true }))
   }, [])
 
   const resume = useCallback(() => {
     pausedRef.current = false
-    window.speechSynthesis?.resume()
+    if (recording.current) audio.current?.play().catch(() => {})
+    else window.speechSynthesis?.resume()
     setState((s) => ({ ...s, paused: false }))
   }, [])
 
