@@ -51,6 +51,9 @@ export function mergeLearner(local, remote) {
     (local.placement?.takenAt ?? '') >= (remote.placement?.takenAt ?? '')
       ? local.placement
       : remote.placement;
+  const bestStreak = Math.max(local.bestStreak ?? 0, remote.bestStreak ?? 0);
+  const avatar =
+    (local.avatar?.at ?? '') >= (remote.avatar?.at ?? '') ? local.avatar : remote.avatar;
   return {
     version: 2,
     level: currentLevel ?? Math.max(local.level, remote.level),
@@ -59,6 +62,8 @@ export function mergeLearner(local, remote) {
     streak: mergeStreak(local.streak, remote.streak),
     ...(Object.keys(feedback).length ? { episodeFeedback: feedback } : {}),
     ...(placement ? { placement } : {}),
+    ...(bestStreak ? { bestStreak } : {}),
+    ...(avatar ? { avatar } : {}),
     ...(levelHistory.length ? { levelHistory } : {}),
     ...(local.settings || remote.settings ? { settings: local.settings ?? remote.settings } : {}),
     ...(local.levelUpSnoozeUntilEpisodes !== undefined ||

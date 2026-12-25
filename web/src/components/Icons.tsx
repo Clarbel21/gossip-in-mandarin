@@ -72,3 +72,29 @@ export const SoundIcon = ({ size = 22, on = true }: P & { on?: boolean }) => (
       : <path d="M16 9 L22 15 M22 9 L16 15" stroke="#8F879B" strokeWidth="2.4" strokeLinecap="round" />}
   </svg>
 )
+
+// 我的 and 设置
+export const SettingsIcon = () => (
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true"><path d="M4 7H13M19 7H20M4 17H5M11 17H20" /><circle cx="16" cy="7" r="2.8" /><circle cx="8" cy="17" r="2.8" /></svg>
+)
+export const PenIcon = () => (
+  <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L5 15L16 4L20 8L9 19Z" fill="#FFFFFF" /></svg>
+)
+export const BackIcon = () => (
+  <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="#1F1A2E" strokeWidth="2.6" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
+)
+export const ChevronIcon = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L16 12L9 19" stroke="#A9A2B2" strokeWidth="2.6" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
+)
+export const StatEpisode = () => (
+  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="3" width="24" height="20" rx="6" fill="#D8463F" /><path d="M10 8.5L17.5 13L10 17.5Z" fill="#FFFFFF" /></svg>
+)
+export const StatBook = () => (
+  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="2" width="18" height="22" rx="4" fill="#F2B45A" /><path d="M8.5 8.2H17.5M8.5 13.2H14.5" stroke="#FFFFFF" strokeWidth="2.6" strokeLinecap="round" /></svg>
+)
+export const StatSpeech = () => (
+  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M6 3H20A4 4 0 0 1 24 7V15A4 4 0 0 1 20 19H13L7 24V19H6A4 4 0 0 1 2 15V7A4 4 0 0 1 6 3Z" fill="#2C6E72" /><path d="M8 9.5V12.5M13 7.5V14.5M18 9.5V12.5" stroke="#FFFFFF" strokeWidth="2.4" strokeLinecap="round" /></svg>
+)
+export const StatBolt = () => (
+  <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#5B3054" /><path d="M14.5 5L7.5 14.2H12.4L11.5 21L18.5 11.8H13.6Z" fill="#F2B45A" /></svg>
+)

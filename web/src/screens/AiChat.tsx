@@ -79,7 +79,6 @@ export function AiChat({ onBackToMission }: { onBackToMission?: () => void }) {
 
   return (
     <section className="progress-sync ai-chat" aria-label="AI 聊天">
-      <h2>AI 聊天</h2>
       {saved ? (
         <>
           <p role="status">已连上 {providerById(saved.provider)?.name}。做开口任务时，角色会真的跟你聊。</p>

@@ -1,4 +1,4 @@
-import { ExpressionCard, GIM_KEY, LearnerState } from '../types'
+import { EpisodeRating, ExpressionCard, GIM_KEY, LearnerState } from '../types'
 import { daysBetween, localDay, localDayAfter, nextStreak } from './day.mjs'
 import { clearGptSentences } from '../words/savedWords.mjs'
 
@@ -26,10 +26,16 @@ export function saveState(s: LearnerState): void {
   try { localStorage.setItem(GIM_KEY, JSON.stringify(s)) } catch { /* private mode: session-only */ }
 }
 
+/** Today counts as a study day. */
+function studied(s: LearnerState): Pick<LearnerState, 'streak' | 'bestStreak'> {
+  const streak = nextStreak(s.streak)
+  return { streak, bestStreak: Math.max(s.bestStreak ?? 0, s.streak.current, streak.current) }
+}
+
 export function completeEpisode(s: LearnerState, episodeId: string): LearnerState {
   return {
     ...s,
-    streak: nextStreak(s.streak),
+    ...studied(s),
     episodesDone: s.episodesDone.includes(episodeId) ? s.episodesDone : [...s.episodesDone, episodeId],
   }
 }
@@ -77,6 +83,17 @@ export function dueToday(s: LearnerState): string[] {
   return Object.keys(s.expressions).filter((id) => s.expressions[id].due <= t)
 }
 
+export function rateEpisode(s: LearnerState, id: string, rating: EpisodeRating): LearnerState {
+  return { ...s, episodeFeedback: { ...s.episodeFeedback, [id]: { rating, at: new Date().toISOString() } } }
+}
+
+/** The app only suggests; this runs when the learner taps 升到 (docs/levels.md §2). */
+export function levelUp(s: LearnerState): LearnerState {
+  if (s.level >= 7) return s
+  const level = s.level + 1
+  return { ...s, level, levelHistory: [...(s.levelHistory ?? []), { level, at: new Date().toISOString(), reason: 'promotion' }] }
+}
+
 // ---- XP (lessons) ----
 export const DEFAULT_DAILY_GOAL = 30
 
@@ -94,5 +111,5 @@ export function addXp(s: LearnerState, n: number): LearnerState {
   const byDay = { ...(s.xp?.byDay ?? {}) }
   byDay[t] = (byDay[t] ?? 0) + n
   for (const d of Object.keys(byDay)) if (daysBetween(d, t) > 60) delete byDay[d]
-  return { ...s, streak: nextStreak(s.streak), xp: { ...s.xp, total: (s.xp?.total ?? 0) + n, byDay } }
+  return { ...s, ...studied(s), xp: { ...s.xp, total: (s.xp?.total ?? 0) + n, byDay } }
 }

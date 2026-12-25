@@ -121,6 +121,9 @@ export interface SavedWord {
   removed?: true
 }
 
+/** How much of an episode was understood: 大部分 / 一半左右 / 很吃力. */
+export type EpisodeRating = 'easy' | 'ok' | 'hard'
+
 export interface LearnerState {
   version: 2
   level: number
@@ -128,5 +131,9 @@ export interface LearnerState {
   episodesDone: string[]
   streak: { current: number; lastDay: string }
   xp?: LearnerXp
+  bestStreak?: number // longest streak so far
+  avatar?: { id: string; mood: string; at: string } // character on 我的; the later choice wins
+  episodeFeedback?: Record<string, { rating: EpisodeRating; at: string }> // docs/levels.md §4
+  levelHistory?: { level: number; at: string; reason: 'placement' | 'promotion' | 'manual' | 'stepdown' }[]
   savedWords?: Record<string, SavedWord> // by `word:<词>`
 }

@@ -20,6 +20,13 @@ export function daysBetween(a, b) {
 // stored as the day before. Up to this day, a two-day gap may really be one day.
 const LAST_UTC_DAY = '2026-12-31';
 
+/** The streak still going at `date`: 0 once a day was missed. */
+export function liveStreak(streak, date = new Date()) {
+  if (!streak.lastDay) return 0;
+  const next = nextStreak(streak, date);
+  return next.lastDay === streak.lastDay ? streak.current : next.current - 1;
+}
+
 /** The streak after studying at `date`. */
 export function nextStreak(streak, date = new Date()) {
   const today = localDay(date);

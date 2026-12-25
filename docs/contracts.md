@@ -156,6 +156,15 @@ Wrap every `localStorage` read/write in `try/catch`; an unreadable state starts 
 ```
 Finishing a lesson also counts as a study day for `streak`. Sync merge keeps the larger value per day and the larger `total`.
 
+**我的 page (optional, 2026-12-25):**
+```jsonc
+{
+  "bestStreak": 12,                                                       // longest streak so far
+  "avatar": { "id": "susu", "mood": "smug", "at": "2026-12-25T10:00:00Z" } // a cast id and one of its six moods
+}
+```
+Sync merge keeps the larger `bestStreak` and the later `avatar`. Medals are worked out from the state (`web/src/progress/medals.mjs`) and never stored.
+
 **Saved words (optional, 2026-12-24):**
 ```jsonc
 {

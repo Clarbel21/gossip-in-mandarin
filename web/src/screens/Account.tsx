@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { FormEvent, ReactNode } from 'react'
 import type { LearnerState } from '../types'
 import { CloseIcon } from '../components/Icons'
+import { liveStreak } from '../state/day.mjs'
 import { openedLink } from '../state/learnerSync'
 import type { Account, LearnerSync } from '../state/learnerSync'
 import { AccountError } from '../state/cloud.mjs'
@@ -13,29 +14,9 @@ export type AccountStep = 'signup' | 'login'
 type Step = AccountStep | 'mail' | 'forgot' | 'reset-sent' | 'newpass' | 'opening'
 
 const MIN_PASSWORD = 8
-const syncText: Record<LearnerSync['status'], string> = {
+export const syncText: Record<LearnerSync['status'], string> = {
   checking: '正在连接…', syncing: '正在保存…', synced: '已保存', offline: '没网，联网后自动保存',
   error: '没存上，稍后自动再试', 'signed-out': '', disabled: '',
-}
-
-/** On 我的: an invitation when signed out, one quiet row when signed in. */
-export function AccountCard({ account, sync, onOpen }: { account: Account; sync: LearnerSync; onOpen(step: AccountStep): void }) {
-  if (sync.signedIn) {
-    return (
-      <button type="button" className="account-row" onClick={() => onOpen('login')}>
-        <b>{account.email}</b>
-        <span className={sync.status === 'synced' ? 'ok' : ''}>{syncText[sync.status]}</span>
-      </button>
-    )
-  }
-  return (
-    <section className="account-card" aria-label="账号">
-      <h2>换个设备，接着学</h2>
-      <p>建个账号，进度和闪卡自动保存，手机电脑都一样。</p>
-      <button type="button" className="btn main block" onClick={() => onOpen('signup')}>创建账号</button>
-      <button type="button" className="btn white block" onClick={() => onOpen('login')}>我有账号，登录</button>
-    </section>
-  )
 }
 
 interface Props {
@@ -138,7 +119,7 @@ export function AccountScreen({ account, sync, learner, start, onClose }: Props)
   const page = (title: string, body: ReactNode) => (
     <div className="screen account">
       <div className="player-top">
-        <button className="close-btn" aria-label="返回我的" onClick={onClose}><CloseIcon /></button>
+        <button className="close-btn" aria-label="返回" onClick={onClose}><CloseIcon /></button>
         <h1 className="screen-title">{title}</h1>
       </div>
       {note && <p className="add-ok" role="status">{note}</p>}
@@ -152,7 +133,7 @@ export function AccountScreen({ account, sync, learner, start, onClose }: Props)
     return page('账号', <>
       <p>用 <b>{account.email}</b> 登录了。在别的设备上登录同一个账号，进度会合在一起。</p>
       <div className="account-facts">
-        <div className="stat c2"><div className="stat-num">{learner.streak.current}</div><div className="stat-label">连续天数</div></div>
+        <div className="stat c2"><div className="stat-num">{liveStreak(learner.streak)}</div><div className="stat-label">连续天数</div></div>
         <div className="stat c1"><div className="stat-num">{learner.episodesDone.length}</div><div className="stat-label">听完的期数</div></div>
         <div className="stat c4"><div className="stat-num">{cards}</div><div className="stat-label">表达和单词</div></div>
       </div>

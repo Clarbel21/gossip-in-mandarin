@@ -100,6 +100,17 @@ const validateLearner = new Ajv().compile({
       properties: { supportMode: { type: 'boolean' } },
     },
     levelUpSnoozeUntilEpisodes: count,
+    bestStreak: count,
+    avatar: {
+      type: 'object',
+      additionalProperties: false,
+      required: ['id', 'mood', 'at'],
+      properties: {
+        id: { type: 'string', pattern: '^[a-z]{1,40}$' },
+        mood: { enum: ['neutral', 'talking', 'laughing', 'annoyed', 'shocked', 'smug'] },
+        at: timestamp,
+      },
+    },
     savedWords: {
       type: 'object',
       propertyNames: { pattern: '^word:[^\\n]{1,40}$' },

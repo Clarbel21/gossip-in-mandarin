@@ -3,6 +3,7 @@ import type { ChangeEvent, FormEvent } from 'react'
 import type { LearnerSync } from '../state/learnerSync'
 import type { LearnerState } from '../types'
 import { localDay } from '../state/day.mjs'
+import { SettingRow } from './SettingRow'
 import { mergeLearner } from '../state/mergeLearner.mjs'
 
 const statusText = {
@@ -93,29 +94,30 @@ export function ProgressSync({ sync, learner, onImport }: Props) {
   }
 
   return (
-    <section className="progress-sync" aria-label="进度同步">
-      <h2>{sync.account ? '手动备份' : '进度与备份'}</h2>
-      {!sync.account && <p role="status">{statusText[sync.status]}</p>}
-      {sync.account ? null : sync.signedIn ? (
-        <>
-          <button className="stop-btn" type="button" onClick={() => void sync.sync()}>立即同步</button>{' '}
-          <button className="stop-btn" type="button" disabled={pending} onClick={() => void authenticate()}>退出同步</button>
-        </>
-      ) : sync.status !== 'disabled' && (
-        <form onSubmit={(event) => void authenticate(event)}>
-          <label>同步口令 <input type="password" autoComplete="current-password" value={passphrase}
-            maxLength={1024} required onChange={(event) => setPassphrase(event.target.value)} /></label>{' '}
-          <button className="play-btn" disabled={pending}>登录同步</button>
-        </form>
+    <section aria-label="备份">
+      {!sync.account && (
+        <div className="progress-sync">
+          <p role="status">{statusText[sync.status]}</p>
+          {sync.signedIn ? (
+            <>
+              <button className="stop-btn" type="button" onClick={() => void sync.sync()}>立即同步</button>{' '}
+              <button className="stop-btn" type="button" disabled={pending} onClick={() => void authenticate()}>退出同步</button>
+            </>
+          ) : sync.status !== 'disabled' && (
+            <form onSubmit={(event) => void authenticate(event)}>
+              <label>同步口令 <input type="password" autoComplete="current-password" value={passphrase}
+                maxLength={1024} required onChange={(event) => setPassphrase(event.target.value)} /></label>{' '}
+              <button className="play-btn" disabled={pending}>登录同步</button>
+            </form>
+          )}
+          {error && <p role="alert">{error}</p>}
+        </div>
       )}
-      {error && <p role="alert">{error}</p>}
-      <div className="backup-row">
-        <button className="stop-btn" type="button" onClick={() => void exportProgress()}>导出备份</button>
-        <button className="stop-btn" type="button" onClick={() => fileRef.current?.click()}>导入备份</button>
-        <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => void importProgress(e)} />
-      </div>
-      <p className="backup-note">导入会合并进度，不会覆盖：两边学过的表达都保留。</p>
-      {backupMsg && <p role="status">{backupMsg}</p>}
+      <h2>备份</h2>
+      <SettingRow title="导出备份" note="把进度存成一个文件" onClick={() => void exportProgress()} />
+      <SettingRow title="导入备份" note="合并进度，不会覆盖" onClick={() => fileRef.current?.click()} />
+      <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => void importProgress(e)} />
+      {backupMsg && <p className="add-ok" role="status">{backupMsg}</p>}
     </section>
   )
 }
