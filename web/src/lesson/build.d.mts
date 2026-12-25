@@ -17,7 +17,8 @@ export function rng(seed?: number | string): () => number
 export function tiles(text: string, maxTiles?: number, keep?: string[]): string[]
 export function buildLesson(ep: EpisodeV2, pool?: Expression[], seed?: number | string): Exercise[]
 export function sameText(a: string, b: string): boolean
-export function saidTerm(transcript: string, term: string): boolean
+export function termInSentence(text: string, term: string): string | null
+export function gradeSpoken(transcript: string, sentence: string, term: string): 'partial' | 'right' | 'wrong'
 export function lessonXp(total: number, firstTryCorrect: number): number
 export function buildReview(due: Expression[], pool?: Expression[], seed?: number | string, max?: number): Exercise[]
 export function buildDrill(words: Expression[], pool?: Expression[], seed?: number | string): Exercise[]

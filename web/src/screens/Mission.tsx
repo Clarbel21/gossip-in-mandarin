@@ -4,6 +4,7 @@ import { markUsedInSpeech } from '../state/learner'
 import { assignVoices } from '../tts/voices'
 import { startMission, missionTurn, ownKey } from '../api/mission'
 import { aiErrorText } from '../ai/messages'
+import { detect } from '../ai/partner.mjs'
 import { providerById } from '../ai/providers.mjs'
 import { useServerSpeech } from '../api/serverSpeech'
 import { getRecognition, isChromeNotEdge } from '../tts/recognition'
@@ -89,8 +90,8 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
   // live checklist: turns already counted + the draft being typed right now
   const normalized = draft.replace(/[，。？！、：；…—\s]/g, '')
   const draftHits = useMemo(() => new Set(
-    terms.filter(({ expr }) => normalized.includes(expr.term.replace(/[，。？！、：；…—\s]/g, ''))).map(({ id }) => id)
-  ), [terms, normalized])
+    terms.filter(({ expr }) => normalized.includes(expr.term.replace(/[，。？！、：；…—\s]/g, '')) || detect(draft, expr.term)).map(({ id }) => id)
+  ), [terms, normalized, draft])
   const saidSoFar = useMemo(() => new Set(lastTurn?.usedSoFar ?? []), [lastTurn])
   const isHit = (id: string) => saidSoFar.has(id) || draftHits.has(id)
 

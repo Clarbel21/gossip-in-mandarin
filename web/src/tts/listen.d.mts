@@ -14,4 +14,3 @@ export interface ListenOptions {
 }
 export interface Listening { stop(): void }
 export function listen(rec: RecognitionLike, options: ListenOptions): Listening
-export function saidEnough(heard: string, sentence: string): boolean

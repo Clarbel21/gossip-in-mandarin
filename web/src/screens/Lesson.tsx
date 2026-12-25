@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { CastMember, Expression } from '../types'
-import { lessonXp, saidTerm, sameText } from '../lesson/build.mjs'
+import { gradeSpoken, lessonXp, sameText, termInSentence } from '../lesson/build.mjs'
 import { faceFor } from '../lesson/faces.mjs'
 import type { Exercise } from '../lesson/build.mjs'
 import { playComplete, playCorrect, playWrong, setSoundOn, soundOn } from '../lesson/sfx'
 import { assignVoices, zhVoices } from '../tts/voices'
 import { playRecordedLine, playRecordedText, stopRecordedLine } from '../tts/recordings'
 import { getRecognition, isChromeNotEdge } from '../tts/recognition'
-import { listen, Listening, saidEnough } from '../tts/listen.mjs'
+import { listen, Listening } from '../tts/listen.mjs'
 import { CharacterBust, Scene } from '../components/CharacterAvatar'
 import { CloseIcon, FlameIcon, MicIcon, SoundIcon, SpeakerIcon, TrophyIcon } from '../components/Icons'
 
@@ -204,8 +204,9 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
           window.clearTimeout(watchdog)
           setListening(false)
           if (!text || mic.current !== session) return // nothing heard, or they moved on
-          const ok = saidTerm(text, ex.term)
-          if (!ok && !saidEnough(text, ex.text)) { setMicHint('只听到半句，不算错。再点一下，从头说一遍。'); return }
+          const verdict = gradeSpoken(text, ex.text, ex.term)
+          if (verdict === 'partial') { setMicHint('没听全，不算错。再点一下，从头说一遍。'); return }
+          const ok = verdict === 'right'
           if (ok) spoken.current.push(ex.exprId)
           grade(ok)
         },
@@ -215,6 +216,9 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
 
   const who = cast.find((c) => c.id === ex.speaker)?.name
   const note = 'exprId' in ex ? notes[ex.exprId] : undefined
+  // 放鸽子 is written 放我鸽子 in this sentence: say so, or the card looks like a mistake.
+  const form = ex.kind === 'speak' ? termInSentence(ex.text, ex.term) : null
+  const splitForm = ex.kind === 'speak' && form !== ex.term ? form : null
   const short = (ex.kind === 'cloze' || ex.kind === 'term') && ex.options.every((o) => o.length <= 6)
 
   return (
@@ -243,7 +247,7 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
             <div className="lesson-sub">{ex.en}</div>
           </>}
           {ex.kind === 'speak' && <>
-            <div className="zh lesson-line">{highlight(ex.text, ex.term)}</div>
+            <div className="zh lesson-line">{highlight(ex.text, termInSentence(ex.text, ex.term))}</div>
             <div className="lesson-sub">{ex.en}</div>
           </>}
           {ex.kind === 'listen' && (
@@ -315,6 +319,7 @@ export function Lesson({ items, cast, notes, seriesId, mode = 'lesson', streak, 
           {note && (
             <div className="feedback-note">
               <b className="zh">{note.term}</b><span>{note.pinyin}</span>
+              {splitForm && <p>In this sentence: <span className="zh">{splitForm}</span></p>}
               <p>{ex.kind === 'meaning' && status === 'wrong' ? '' : `${note.meaningEn}. `}{note.usageNote}</p>
             </div>
           )}
@@ -337,9 +342,9 @@ function answerText(ex: Exercise): string {
   return ex.options[ex.answer]
 }
 
-function highlight(text: string, term: string) {
+function highlight(text: string, term: string | null) {
+  if (!term) return text
   const at = text.indexOf(term)
-  if (at < 0) return text
   return <>{text.slice(0, at)}<mark className="term-mark">{term}</mark>{text.slice(at + term.length)}</>
 }
 

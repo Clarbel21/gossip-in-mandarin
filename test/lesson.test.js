@@ -54,9 +54,7 @@ test('same seed, same lesson', async () => {
 });
 
 test('speech check ignores punctuation; XP rewards a clean run', async () => {
-  const { saidTerm, sameText, lessonXp } = await lessonPromise;
-  assert.ok(saidTerm('他这毛病，不能惯着！', '不能惯着'));
-  assert.ok(!saidTerm('他这毛病不能管着', '不能惯着'));
+  const { sameText, lessonXp } = await lessonPromise;
   assert.ok(sameText('我也没有哈。会不会', '我也没有哈会不会'));
   assert.equal(lessonXp(10, 10), 25);
   assert.equal(lessonXp(10, 7), 17);
@@ -89,5 +87,44 @@ test('HSK word drill: recognise each word, then use it in its example', async ()
     assert.equal(new Set(x.options).size, x.options.length);
     assert.equal(x.options.length, 4);
     if (x.kind === 'cloze') assert.equal(x.before + x.options[x.answer] + x.after, set.find((w) => w.id === x.exprId).example);
+  }
+});
+
+test('a split expression is found the way the sentence writes it', async () => {
+  const { termInSentence } = await lessonPromise;
+  const cases = [
+    ['说好七点见，他又放我鸽子。', '放鸽子', '放我鸽子'],
+    ['面试之前，他先找老员工摸了一下底。', '摸底', '摸了一下底'],
+    ['你又放鸽子了。', '放鸽子', '放鸽子'],
+    ['明天面试要用英文，我心里一点底都没有。', '心里没底', null],
+    ['我放心了，鸽子也飞走了。', '放鸽子', null],
+  ];
+  for (const [text, term, form] of cases) assert.equal(termInSentence(text, term), form);
+});
+
+test('reading aloud is graded on the sentence shown', async () => {
+  const { gradeSpoken } = await lessonPromise;
+  const date = '说好七点见，他又放我鸽子。';
+  assert.equal(gradeSpoken('说好七点见他又放我鸽子', date, '放鸽子'), 'right'); // used to be marked wrong
+  assert.equal(gradeSpoken('说好7点见，他又放我鸽子', date, '放鸽子'), 'right');
+  assert.equal(gradeSpoken('说好他又放鸽子', date, '放鸽子'), 'partial'); // used to be praised
+  assert.equal(gradeSpoken('说好七点见他又放鸽子', date, '放鸽子'), 'wrong');
+  const match = '我妈又要给我介绍对象了，我都不想去。';
+  assert.equal(gradeSpoken('我们又要', match, '介绍对象'), 'partial');
+  assert.equal(gradeSpoken('我妈又要给我介绍队长了我都不想去', match, '介绍对象'), 'wrong');
+  const interview = '明天面试要用英文，我心里一点底都没有。';
+  assert.equal(gradeSpoken('明天面试要用英文我心里一点底都没有', interview, '心里没底'), 'right');
+  assert.equal(gradeSpoken('明天面试要用中文我觉得完全没问题', interview, '心里没底'), 'wrong');
+});
+
+test('every read-aloud sentence in the app passes when it is read correctly', async () => {
+  const { buildLesson, gradeSpoken } = await lessonPromise;
+  const root = path.join(__dirname, '..', 'content', 'episodes');
+  for (const series of fs.readdirSync(root)) {
+    for (const file of fs.readdirSync(path.join(root, series))) {
+      const ep = JSON.parse(fs.readFileSync(path.join(root, series, file), 'utf8'));
+      const item = buildLesson(ep, [], 1).find((x) => x.kind === 'speak');
+      if (item) assert.equal(gradeSpoken(item.text, item.text, item.term), 'right', `${ep.id}: ${item.text}`);
+    }
   }
 });
