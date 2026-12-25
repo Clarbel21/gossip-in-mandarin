@@ -2,7 +2,8 @@
 
 The partner's replies in 开口任务 are written on the spot, so they can't be recorded in advance. The app can speak them
 in the characters' story voices with a small model that runs **inside the learner's browser**: free, no key, and the
-text never leaves the device. It is a one-time download of about 190 MB that the learner asks for with a button.
+text never leaves the device. It is a one-time download of about 190 MB. A computer fetches it by itself when
+开口任务 opens; on a phone, which may be on mobile data, the learner taps a button.
 Until then, and whenever it fails or needs more than 15 seconds to start, the device voice speaks.
 
 - Model: [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) (OpenMOSS, Apache 2.0), copying the clips in `../refs`.

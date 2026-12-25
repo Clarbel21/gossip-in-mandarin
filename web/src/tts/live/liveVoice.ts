@@ -1,5 +1,5 @@
 // The story voices for lines nobody could record in advance (AI chat replies).
-// The model is a one-time download the learner asks for; without it, or if
+// The model is a one-time download; without it, or if
 // anything goes wrong, callers use the device voice.
 import { sentences } from './text.mjs'
 
@@ -39,9 +39,19 @@ export const liveVoiceSupported = () =>
 
 const wanted = () => { try { return localStorage.getItem(WANTED) === '1' } catch { return false } }
 
-/** Get the voice ready if it was downloaded on this device before. */
-export function resumeLiveVoice() {
-  if (wanted()) startLiveVoice()
+/** On a computer the download needs no tap. A phone may be on mobile data, so there the learner starts it. */
+function mayDownload() {
+  const { connection, userAgentData } = navigator as Navigator & {
+    connection?: { saveData?: boolean; type?: string }
+    userAgentData?: { mobile: boolean }
+  }
+  if (connection?.saveData || connection?.type === 'cellular') return false
+  return !(userAgentData?.mobile ?? /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)) && !(/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)
+}
+
+/** Get the voice ready, downloading it the first time. */
+export function prepareLiveVoice() {
+  if (wanted() || mayDownload()) startLiveVoice()
 }
 
 /** Download (first time) and load the voice. */

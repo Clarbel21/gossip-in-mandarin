@@ -15,7 +15,7 @@ import { CharacterBust, Scene } from '../components/CharacterAvatar'
 import { ArrowIcon, BulbIcon, CheckIcon, MicIcon, SpeakerIcon, StopIcon } from '../components/Icons'
 import {
   DOWNLOAD_MB, liveVoiceState, liveVoiceSupported, onLiveVoice, playLiveVoice,
-  resumeLiveVoice, startLiveVoice, stopLiveVoice, unlockLiveVoice,
+  prepareLiveVoice, startLiveVoice, stopLiveVoice, unlockLiveVoice,
 } from '../tts/live/liveVoice'
 
 interface Props {
@@ -74,7 +74,7 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
   // reads them in the character's story voice, or else the device voice does.
   const natural = useSyncExternalStore(onLiveVoice, liveVoiceState)
   const [preparing, setPreparing] = useState('') // the reply whose voice is being made
-  useEffect(() => { resumeLiveVoice() }, [])
+  useEffect(() => { prepareLiveVoice() }, [])
   useEffect(() => {
     if (!lastTurn) return
     speakPartner(lastTurn.reply)
