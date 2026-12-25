@@ -8,7 +8,7 @@ Branch: `claude/recorded-voices` · asked for by Clarine (2026-12-24): "use pre-
   Speed changes no longer restart the line.
 - **Review, lessons, drills, 表达本, 闪卡, word sheet:** words and example sentences come from `voices/words/` via
   `playRecordedText`. Terms Clarine adds herself use the device voice unless the same word happens to be recorded.
-  Mission replies are not fixed text and use the device voice.
+  Mission replies are not fixed text: see `live-chat-voice.md`.
 - **Offline:** the service worker keeps every episode opened once (`gim-voices` cache). An edited episode gets a
   new address, and the old take is dropped.
 - **Laptop app:** streams the same files from the website; offline it uses the device voice.
