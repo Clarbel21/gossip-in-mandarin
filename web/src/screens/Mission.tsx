@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
 import { EpisodeV2, LearnerState } from '../types'
 import { markUsedInSpeech } from '../state/learner'
 import { assignVoices } from '../tts/voices'
@@ -12,6 +12,10 @@ import type { MissionHistoryItem, MissionStart, MissionTurn } from '../api/missi
 import { faceFor } from '../lesson/faces.mjs'
 import { CharacterBust, Scene } from '../components/CharacterAvatar'
 import { ArrowIcon, BulbIcon, CheckIcon, MicIcon, SpeakerIcon, StopIcon } from '../components/Icons'
+import {
+  DOWNLOAD_MB, liveVoiceState, liveVoiceSupported, onLiveVoice, playLiveVoice,
+  resumeLiveVoice, startLiveVoice, stopLiveVoice, unlockLiveVoice,
+} from '../tts/live/liveVoice'
 
 interface Props {
   episode: EpisodeV2
@@ -65,17 +69,16 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
 
   useEffect(() => () => { const m = mic.current; mic.current = null; m?.stop() }, [])
 
-  // speak the partner's reply with their cast voice (browser TTS; the
-  // server-side Azure voice arrives with Codex's T0.5/T2.2 work)
+  // Replies are written on the spot, so there is no recording: the live voice
+  // reads them in the character's story voice, or else the device voice does.
+  const natural = useSyncExternalStore(onLiveVoice, liveVoiceState)
+  const [preparing, setPreparing] = useState('') // the reply whose voice is being made
+  useEffect(() => { resumeLiveVoice() }, [])
   useEffect(() => {
-    if (!lastTurn || !('speechSynthesis' in window)) return
-    window.speechSynthesis.cancel()
-    const u = new SpeechSynthesisUtterance(lastTurn.reply)
-    u.lang = 'zh-CN'
-    if (partnerVoice) { u.voice = partnerVoice.voice; u.lang = partnerVoice.lang; u.pitch = partnerVoice.pitch ?? 1 }
-    window.speechSynthesis.speak(u)
-    return () => { window.speechSynthesis?.cancel() }
-  }, [lastTurn, partnerVoice])
+    if (!lastTurn) return
+    speakPartner(lastTurn.reply)
+    return stopPartner
+  }, [lastTurn]) // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => { chatEndRef.current?.scrollIntoView({ block: 'nearest' }) }, [history, lastTurn, thinking])
 
@@ -97,9 +100,22 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
   const done = lastTurn?.done ?? false
   const starterUsed = history.filter((h) => h.role === 'user').length > 0
 
-  function speakPartner(text: string) {
+  function stopPartner() {
+    stopLiveVoice()
+    window.speechSynthesis?.cancel()
+    setPreparing('')
+  }
+
+  async function speakPartner(text: string) {
+    stopPartner()
+    if (natural.phase === 'ready' && start) {
+      setPreparing(text)
+      const clear = () => setPreparing((p) => (p === text ? '' : p))
+      const spoken = await playLiveVoice(start.partner.id, text, clear)
+      clear()
+      if (spoken) return
+    }
     if (!('speechSynthesis' in window)) return
-    window.speechSynthesis.cancel()
     const u = new SpeechSynthesisUtterance(text)
     u.lang = 'zh-CN'
     if (partnerVoice) { u.voice = partnerVoice.voice; u.lang = partnerVoice.lang; u.pitch = partnerVoice.pitch ?? 1 }
@@ -119,7 +135,8 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
       setMicError('此浏览器不支持语音输入，直接打字就行（Chrome / Edge 支持）。')
       return
     }
-    window.speechSynthesis?.cancel() // or the microphone hears the partner
+    unlockLiveVoice()
+    stopPartner() // or the microphone hears them
     // Chrome's speech recognition runs on Google's servers; on a network that blocks Google it
     // "listens" forever and returns nothing, often without any error. Say so after a few seconds.
     const watchdog = window.setTimeout(() => setMicError(NO_RESULT_HINT), 7000)
@@ -148,6 +165,7 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
     const text = (textArg ?? draft).trim()
     if (!text || thinking || done) return
     if (!start) return
+    unlockLiveVoice()
     const m = mic.current // sent by hand while still listening: don't send it a second time
     mic.current = null
     m?.stop()
@@ -224,13 +242,24 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
         </div>
       )}
 
+      {liveVoiceSupported() && natural.phase !== 'ready' && (
+        <div className="demo-strip" role="status">
+          {natural.phase === 'loading'
+            ? <>故事里的声音准备中{natural.progress < 1 ? ` ${Math.round(natural.progress * 100)}%` : '，马上就好'}，可以先聊着。</>
+            : <>{natural.phase === 'failed' ? '故事里的声音没准备好，先用设备的声音。' : '回复现在用的是设备的声音。'}
+                <button type="button" className="link-btn" onClick={startLiveVoice}>
+                  {natural.phase === 'failed' ? '再试一次' : `换成故事里的声音（免费，下载一次，约 ${DOWNLOAD_MB} MB）`}
+                </button></>}
+        </div>
+      )}
+
       <div className="mission-chat">
         {rest.map((h, k) => {
           const idx = k + 1
           return h.role === 'partner' ? (
             <div key={idx} className="bubble partner">
               <div>{h.text}</div>
-              <button className="bubble-replay" onClick={() => speakPartner(h.text)}><SpeakerIcon size={14} />再听一遍</button>
+              <button className="bubble-replay" onClick={() => { unlockLiveVoice(); void speakPartner(h.text) }}><SpeakerIcon size={14} />{preparing === h.text ? '声音准备中…' : '再听一遍'}</button>
             </div>
           ) : (
             <div key={idx} style={{ display: 'contents' }}>
@@ -293,7 +322,8 @@ export function Mission({ episode, learner, onDone, onSetupAi, onTypedUse }: Pro
               <button className="btn white" type="button" disabled={listening || thinking ||
                 serverSpeech.phase === 'starting' || serverSpeech.phase === 'uploading'} onClick={() => {
                   setMicError('')
-                  window.speechSynthesis?.cancel()
+                  unlockLiveVoice()
+                  stopPartner()
                   void serverSpeech.toggle()
                 }}>
                 {serverSpeech.phase === 'recording' ? '停止并识别' : serverSpeech.phase === 'uploading'

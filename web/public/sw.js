@@ -10,6 +10,7 @@
 //   cache does not grow forever.
 const CACHE = 'gim-v2';
 const VOICES = 'gim-voices';
+const LIVE = 'gim-live-voice'; // the chat voice model, kept by web/src/tts/live
 const scope = new URL(self.registration.scope);
 const ASSETS = `${scope.pathname}assets/`;
 
@@ -22,7 +23,7 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== VOICES).map((k) => caches.delete(k)))),
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE && k !== VOICES && !k.startsWith(LIVE)).map((k) => caches.delete(k)))),
   );
   self.clients.claim();
 });
@@ -36,6 +37,16 @@ async function pruneBundles(html) {
     const path = new URL(req.url).pathname;
     if (path.startsWith(`${ASSETS}index-`) && !used.has(path)) await cache.delete(req);
   }
+}
+
+// The chat voice runs about twice as fast with several threads, which browsers only
+// allow on "isolated" pages. GitHub Pages can't send these headers, so add them here.
+function isolated(response) {
+  if (!response.ok) return response;
+  const headers = new Headers(response.headers);
+  headers.set('Cross-Origin-Opener-Policy', 'same-origin');
+  headers.set('Cross-Origin-Embedder-Policy', 'credentialless');
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
 }
 
 async function networkFirst(request, key) {
@@ -77,13 +88,15 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET' || url.origin !== scope.origin || !url.href.startsWith(scope.href)) return;
   if (url.pathname.startsWith(`${scope.pathname}api/`) || url.pathname.startsWith('/api/')) return;
 
+  if (url.pathname.startsWith(`${scope.pathname}voices/live/`)) return; // 190 MB: the voice worker keeps its own copy
+
   if (request.mode === 'navigate') {
     // every route is the same single-page app, so store it under one key
-    event.respondWith(networkFirst(request, scope.href));
+    event.respondWith(networkFirst(request, scope.href).then(isolated));
   } else if (url.pathname.endsWith('.m4a')) {
     if (!request.headers.has('range')) event.respondWith(cacheFirst(request, VOICES));
   } else if (url.pathname.startsWith(ASSETS)) {
-    event.respondWith(cacheFirst(request));
+    event.respondWith(cacheFirst(request).then(isolated));
   } else {
     event.respondWith(networkFirst(request, request));
   }
