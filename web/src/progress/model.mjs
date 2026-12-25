@@ -162,7 +162,7 @@ export function buildDashboard({ learner, progress, index = {}, terms = {}, epis
     const t = thresholds;
     switch (key) {
       case 'A': return `听完 HSK ${level} 剧集 ${counts.episodes}/${t?.episodes ?? counts.episodes} 期`;
-      case 'B': return `最近 ${t?.ratedWindow ?? 5} 期里觉得难的：${counts.hard}/${counts.rated}`;
+      case 'B': return counts.rated ? `最近 ${t?.ratedWindow ?? 5} 期里觉得难的：${counts.hard}/${counts.rated}` : '听完一期，选一下听懂了多少';
       case 'C': return `说出口的 HSK ${level}+ 表达 ${counts.spoken}/${t?.spoken ?? counts.spoken} 个`;
       default: return `记牢 ${counts.solid}/${counts.reviewed} 个（${pct(counts.solidShare)}），至少复习过 15 个`;
     }
@@ -174,6 +174,16 @@ export function buildDashboard({ learner, progress, index = {}, terms = {}, epis
     { key: 'D', label: '记得住', passed: Boolean(readiness.D), detail: detail('D') },
   ];
 
+  // What is left before the next level, as plain counts. A card count of 15, or 75% of
+  // what was reviewed when that is more, is only full once signal D holds.
+  const nextLevel = thresholds ? [
+    { key: 'A', label: '听完剧集', value: counts.episodes, target: thresholds.episodes },
+    { key: 'C', label: '说出口的表达', value: counts.spoken, target: thresholds.spoken },
+    { key: 'D', label: '记牢的表达',
+      value: counts.solid,
+      target: readiness.D ? counts.solid : Math.max(thresholds.reviewed, Math.ceil(counts.reviewed * thresholds.solidShare)) },
+  ] : [];
+
   return {
     level,
     source: null, // filled by the hook: 'api' | 'local'
@@ -183,6 +193,7 @@ export function buildDashboard({ learner, progress, index = {}, terms = {}, epis
     speechUse: { used: used.length, never: cards.length - used.length, total: cards.length, recent },
     pathTo7: { level, percent: Math.round((completed / 8) * 100), next: level < 7 ? level + 1 : null, steps },
     signals: signalRows,
+    nextLevel,
     readiness: { ...readiness, passed },
     suggestion: progress.suggestion ?? null,
     due,

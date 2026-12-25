@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { EpisodeV2 } from './types'
 import { EPISODES, SERIES, EXPRESSION_INDEX, DRILL_WORDS, DRILL_INDEX, loadAdvancedDrills } from './content'
 import type { DrillWord } from './content'
-import { addExpressions, addXp, completeEpisode, dueToday, gradeExpression, loadState, markUsedInSpeech, saveState } from './state/learner'
+import { addExpressions, addXp, completeEpisode, dueToday, gradeExpression, levelUp, loadState, markUsedInSpeech, rateEpisode, saveState } from './state/learner'
 import { buildLesson } from './lesson/build.mjs'
 import type { Exercise } from './lesson/build.mjs'
 import { Feed } from './screens/Feed'
@@ -18,9 +18,11 @@ import { Profile } from './screens/Profile'
 import { Progress } from './screens/Progress'
 import { Lesson, LessonResult } from './screens/Lesson'
 import { AiChat } from './screens/AiChat'
-import { AccountCard, AccountScreen } from './screens/Account'
+import { AccountScreen } from './screens/Account'
 import type { AccountStep } from './screens/Account'
-import { ProgressSync } from './screens/ProgressSync'
+import { PageHead, Settings } from './screens/Settings'
+import { AvatarPicker } from './screens/AvatarPicker'
+import { avatarOf } from './components/CharacterAvatar'
 import { useToday } from './state/useToday'
 import { openedLink, useLearnerSync } from './state/learnerSync'
 import { removeWord, savedCards, saveWord, wordId } from './words/savedWords.mjs'
@@ -30,12 +32,12 @@ import { zhVoices } from './tts/voices'
 import { playRecordedText } from './tts/recordings'
 import { TabBook, TabCards, TabFeed, TabMe, TabReview } from './components/Icons'
 
-type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress' | 'drills' | 'cards' | 'study' | 'addcards' | 'account'
+type Tab = 'feed' | 'player' | 'lesson' | 'mission' | 'expr' | 'review' | 'profile' | 'progress' | 'drills' | 'cards' | 'study' | 'addcards' | 'account' | 'settings' | 'avatar' | 'aichat'
 
 // Where the phone's back gesture / button goes from each screen. 'feed' is home:
 // back from home leaves the app, like any native app.
 const PARENT: Record<Tab, Tab> = {
-  feed: 'feed', player: 'feed', lesson: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile', drills: 'feed', cards: 'feed', study: 'cards', addcards: 'cards', account: 'profile',
+  feed: 'feed', player: 'feed', lesson: 'feed', mission: 'expr', expr: 'feed', review: 'feed', profile: 'feed', progress: 'profile', drills: 'feed', cards: 'feed', study: 'cards', addcards: 'cards', account: 'settings', settings: 'profile', avatar: 'profile', aichat: 'settings',
 }
 
 function useOnline() {
@@ -187,10 +189,11 @@ export default function App() {
       ) : !online && (
         <div className="app-banner" role="status">离线中 · 剧集和复盘照样能用</div>
       )}
-      <main className={`app-main${tab === 'feed' || tab === 'player' ? ' bleed' : ''}`} ref={mainRef}>
+      <main className={`app-main${tab === 'feed' || tab === 'player' || tab === 'profile' || tab === 'avatar' ? ' bleed' : ''}`} ref={mainRef}>
         {tab === 'feed' && <Feed series={SERIES} episodes={EPISODES} learner={learner} onOpen={open} onReview={() => setTab('review')} onDrills={() => setTab('drills')} drillWords={drillWords} />}
         {tab === 'player' && openEp && (
-          <Player episode={openEp} wordActions={wordActions} onBack={() => setTab('feed')} onFinished={finishedListening} />
+          <Player episode={openEp} wordActions={wordActions} onBack={() => setTab('feed')} onFinished={finishedListening}
+            rating={learner.episodeFeedback?.[openEp.id]?.rating} onRate={(r) => setLearner((s) => rateEpisode(s, openEp.id, r))} />
         )}
         {tab === 'lesson' && openEp && (
           <Lesson
@@ -211,7 +214,7 @@ export default function App() {
             episode={openEp}
             learner={learner}
             onDone={() => { setMissionDone(true); setTab('expr') }}
-            onSetupAi={() => setTab('profile')}
+            onSetupAi={() => setTab('aichat')}
             onTypedUse={(id) => setLearner((s) => markUsedInSpeech(s, id))}
           />
         )}
@@ -234,24 +237,37 @@ export default function App() {
           <Review key={reviewSession} index={reviewIndex} learner={learner} onFinish={finishedReview} onHome={() => setTab('feed')} />
         )}
         {tab === 'profile' && (
-          <>
-            <Profile
-              learner={learner}
-              bankSize={Object.keys(learner.expressions).filter((id) => id.startsWith('expr:')).length}
-              usedInSpeech={Object.values(learner.expressions).reduce((n, c) => n + c.usedInSpeech, 0)}
-              onProgress={() => setTab('progress')}
-              account={progressSync.account && (
-                <AccountCard account={progressSync.account} sync={progressSync}
-                  onOpen={(step) => { setAccountStep(step); setTab('account') }} />
-              )}
-            />
-            {import.meta.env.VITE_STATIC === '1' && <AiChat onBackToMission={openEp ? () => setTab('mission') : undefined} />}
-            <ProgressSync sync={progressSync} learner={learner} onImport={setLearner} />
-          </>
+          <Profile
+            learner={learner}
+            today={today}
+            signedOut={!!progressSync.account && !progressSync.signedIn}
+            onAvatar={() => setTab('avatar')}
+            onSettings={() => setTab('settings')}
+            onSignUp={() => { setAccountStep('signup'); setTab('account') }}
+            onReview={() => setTab('review')}
+            onWatch={() => setTab('feed')}
+            onProgress={() => setTab('progress')}
+            onLevelUp={() => setLearner(levelUp)}
+          />
+        )}
+        {tab === 'avatar' && (
+          <AvatarPicker current={avatarOf(learner)} onClose={() => setTab('profile')}
+            onPick={(a) => { setLearner((s) => ({ ...s, avatar: { ...a, at: new Date().toISOString() } })); setTab('profile') }} />
+        )}
+        {tab === 'settings' && (
+          <Settings sync={progressSync} learner={learner} onImport={setLearner} onBack={() => setTab('profile')}
+            onAccount={(step) => { setAccountStep(step); setTab('account') }}
+            onAi={import.meta.env.VITE_STATIC === '1' ? () => setTab('aichat') : undefined} />
+        )}
+        {tab === 'aichat' && (
+          <div className="screen settings">
+            <PageHead title="AI 聊天" onBack={() => setTab('settings')} />
+            <AiChat onBackToMission={openEp ? () => setTab('mission') : undefined} />
+          </div>
         )}
         {tab === 'account' && progressSync.account && (
           <AccountScreen account={progressSync.account} sync={progressSync} learner={learner} start={accountStep}
-            onClose={() => setTab('profile')} />
+            onClose={() => setTab('settings')} />
         )}
         {tab === 'drills' && (
           <Drills words={drillWords} learner={learner} onFinish={finishedDrill} onHome={() => setTab('feed')} onActive={setDrillActive} />
@@ -259,7 +275,7 @@ export default function App() {
         {tab === 'progress' && <Progress learner={learner} today={today} onBack={() => setTab('profile')} />}
       </main>
 
-      {!(tab === 'player' || tab === 'lesson' || tab === 'study' || tab === 'addcards' || tab === 'account' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
+      {!(tab === 'player' || tab === 'lesson' || tab === 'study' || tab === 'addcards' || tab === 'account' || tab === 'avatar' || (tab === 'review' && reviewActive) || (tab === 'drills' && drillActive)) && <nav className="tabbar" aria-label="主导航">
         {([
           ['feed', '追剧', TabFeed],
           ['expr', '表达本', TabBook],
@@ -267,7 +283,7 @@ export default function App() {
           ['review', '复盘', TabReview],
           ['profile', '我的', TabMe],
         ] as const).map(([t, label, Icon]) => {
-          const on = tab === t || (t === 'feed' && tab === 'mission')
+          const on = tab === t || (t === 'feed' && tab === 'mission') || (t === 'profile' && (tab === 'settings' || tab === 'aichat' || tab === 'progress'))
           return (
             <button key={t} className={`tab${on ? ' on' : ''}`} aria-current={on ? 'page' : undefined}
               onClick={() => { if (t !== 'expr') setOpenEp(null); setTab(t) }}>

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import type { LearnerState } from '../types'
 
 // Character portraits (docs/design/characters.md): Clarine's own style, six
 // moods each, transparent, at web/src/assets/characters/<id>/<mood>.webp.
@@ -8,9 +9,9 @@ const ART = import.meta.glob('../assets/characters/*/*.webp', { eager: true, que
 const SCENES = import.meta.glob('../assets/scenes/*.webp', { eager: true, query: '?url', import: 'default' }) as Record<string, string>
 
 export type Mood = 'neutral' | 'talking' | 'laughing' | 'annoyed' | 'shocked' | 'smug'
-const MOODS: Mood[] = ['neutral', 'talking', 'laughing', 'annoyed', 'shocked', 'smug']
+export const MOODS: Mood[] = ['neutral', 'smug', 'laughing', 'talking', 'shocked', 'annoyed']
 
-const artFor = (id: string, mood: Mood): string | undefined =>
+export const characterArt = (id: string, mood: Mood): string | undefined =>
   ART[`../assets/characters/${id}/${mood}.webp`] ?? ART[`../assets/characters/${id}/neutral.webp`]
 
 interface Look {
@@ -54,6 +55,14 @@ export const LOOKS: Record<string, Look> = {
   laozhao: { female: false, color: '#4E4C55' },
 }
 
+export const isFemale = (id: string): boolean => !!LOOKS[id]?.female
+
+/** The learner's own avatar: the character they picked, or Susu. */
+export function avatarOf({ avatar }: LearnerState): { id: string; mood: Mood } {
+  const mood = MOODS.find((m) => m === avatar?.mood)
+  return avatar && mood && LOOKS[avatar.id] ? { id: avatar.id, mood } : { id: 'susu', mood: 'smug' }
+}
+
 /** The character's name colour (docs/design/README.md). */
 export const characterColor = (id: string): string => LOOKS[id]?.color ?? '#1F1A2E'
 
@@ -66,7 +75,7 @@ interface AvatarProps {
 
 /** Small round portrait, for lists and chat bubbles. */
 export function CharacterAvatar({ id, name, mood = 'neutral', size = 56 }: AvatarProps) {
-  const art = artFor(id, mood)
+  const art = characterArt(id, mood)
   const label = name ?? id
   const style = { width: size, height: size }
   return art
@@ -83,10 +92,10 @@ interface BustProps extends Omit<AvatarProps, 'size'> {
 export function CharacterBust({ id, name, mood = 'neutral', still = false, className = '' }: BustProps) {
   // All moods are stacked and toggled, so a swap never flashes while an image loads.
   const moods: Mood[] = still ? [mood] : MOODS
-  if (!artFor(id, 'neutral')) return <CharacterAvatar id={id} name={name} size={120} />
+  if (!characterArt(id, 'neutral')) return <CharacterAvatar id={id} name={name} size={120} />
   return (
     <span className={`bust ${className}`} role="img" aria-label={name ?? id}>
-      {moods.map((m) => <img key={m} src={artFor(id, m)} alt="" className={m === mood ? 'on' : ''} />)}
+      {moods.map((m) => <img key={m} src={characterArt(id, m)} alt="" className={m === mood ? 'on' : ''} />)}
     </span>
   )
 }

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { EpisodeLine, EpisodeV2, Expression } from '../types'
+import { EpisodeLine, EpisodeRating, EpisodeV2, Expression } from '../types'
 import { usePlayer } from '../tts/usePlayer'
 import { CharacterAvatar, Scene, characterColor } from '../components/CharacterAvatar'
 import { CloseIcon, NextIcon, PauseIcon, PlayIcon, PrevIcon } from '../components/Icons'
@@ -12,6 +12,7 @@ import { buildGuess } from '../lesson/guess.mjs'
 import { EPISODES } from '../content'
 
 const MS_PER_CHAR = 230 // roughly how fast the voices speak, to change face along with the line
+const RATINGS: [EpisodeRating, string][] = [['easy', '大部分'], ['ok', '一半左右'], ['hard', '很吃力']] // docs/levels.md §4
 const RATES = [0.8, 1, 1.2]
 
 interface Props {
@@ -19,9 +20,11 @@ interface Props {
   wordActions: WordActions
   onBack(): void
   onFinished(ep: EpisodeV2, targetIds: string[]): void
+  rating?: EpisodeRating
+  onRate(rating: EpisodeRating): void
 }
 
-export function Player({ episode, wordActions, onBack, onFinished }: Props) {
+export function Player({ episode, wordActions, onBack, onFinished, rating, onRate }: Props) {
   const { state, playLine, stop, pause, resume, setRate } = usePlayer(episode)
   const [cursor, setCursor] = useState(0)
   const [pinyin, setPinyin] = useState(false)
@@ -121,6 +124,10 @@ export function Player({ episode, wordActions, onBack, onFinished }: Props) {
           <p className="screen-sub">学到 {episode.targets.length} 个新表达</p>
           <div className="finish-chips">
             {episode.targets.map((t) => <button key={t.id} className="chip" onClick={() => setCard(t)}>{t.term}</button>)}
+          </div>
+          <div className="rate" role="group" aria-label="听懂了多少？">
+            <b>听懂了多少？</b>
+            {RATINGS.map(([value, label]) => <button key={value} aria-pressed={rating === value} onClick={() => onRate(value)}>{label}</button>)}
           </div>
           <button className="btn main block" onClick={() => onFinished(episode, episode.targets.map((t) => t.id))}>开始练习</button>
           <button className="link-btn" onClick={() => setFinishing(false)}>再听一遍</button>

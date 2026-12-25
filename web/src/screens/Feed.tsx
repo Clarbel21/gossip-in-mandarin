@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { EpisodeV2, LearnerState, SeriesBible } from '../types'
 import { dailyGoal, dueToday, xpToday } from '../state/learner'
+import { liveStreak } from '../state/day.mjs'
 import { CharacterBust, Scene } from '../components/CharacterAvatar'
 import type { Mood } from '../components/CharacterAvatar'
 import { ArrowIcon, BoltIcon, CheckIcon, FlameIcon, PlayIcon } from '../components/Icons'
@@ -62,7 +63,7 @@ export function Feed({ series, episodes, learner, onOpen, onReview, onDrills, dr
         <Scene key={show.id} seriesId={show.id} still className="hero"
           cast={show.cast.map((c, i) => ({ id: c.id, name: c.name, mood: POSTER_MOODS[i] }))}>
           <div className="hero-pills">
-            <span className="hero-pill"><FlameIcon size={16} />{learner.streak.current} 天</span>
+            <span className="hero-pill"><FlameIcon size={16} />{liveStreak(learner.streak)} 天</span>
             <span className="hero-pill"><BoltIcon size={14} />{learner.xp?.total ?? 0} XP</span>
           </div>
           <div className="hero-text">

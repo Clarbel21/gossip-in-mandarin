@@ -40,6 +40,7 @@ Name colours come from each character's clothes (`LOOKS` in `CharacterAvatar.tsx
 2. **Episode:** scene on top; name, line and tools below; controls fixed at the bottom. Once per episode it stops: "你猜 TA 接下来会说什么？" (`lesson/guess.mjs`).
 3. **Exercises:** asked by whoever said the line, in a panel; dark sheet with the answer and a usage note.
 4. **开口任务:** the partner in the same panel, face following the reply.
+5. **我的** (Clarine approved the design 2026-12-25): the learner's chosen character as a poster, streak week, four stats, one review nudge, the road to HSK 7 with what is left, character medals (grey until earned). Account, AI chat and backup live in 设置, never on 我的.
 
 ## Language
 Everything spoken or written in the app is **standard mainland Mandarin (普通话)**: no Cantonese, no Taiwan usage, no dialect. Browser voices are filtered by `isMandarin()` in `web/src/tts/voices.ts`; server voices must match `zh-CN-<Name>Neural`.

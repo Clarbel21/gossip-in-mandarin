@@ -80,6 +80,7 @@ export interface Dashboard {
     steps: { level: number; signals: number; target: number }[]
   }
   signals: { key: 'A' | 'B' | 'C' | 'D'; label: string; passed: boolean; detail: string }[]
+  nextLevel: { key: 'A' | 'C' | 'D'; label: string; value: number; target: number }[] // empty at HSK 7
   readiness: Readiness & { passed: number }
   suggestion: ProgressSuggestion | null
   due: number

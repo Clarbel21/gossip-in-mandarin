@@ -2,6 +2,7 @@ import type { LearnerState } from '../types'
 import type { ProgressSuggestion } from '../progress/model.mjs'
 import { useProgress } from '../progress/useProgress'
 import { hskCoverage } from '../progress/hskCoverage'
+import { liveStreak } from '../state/day.mjs'
 import { EPISODES } from '../content'
 
 interface Props {
@@ -41,7 +42,7 @@ export function Progress({ learner, today, onBack }: Props) {
       </div>
 
       <div className="stat-grid">
-        <div className="stat c2"><div className="stat-num">{data.streak.current}</div><div className="stat-label">连续天数</div></div>
+        <div className="stat c2"><div className="stat-num">{liveStreak(data.streak)}</div><div className="stat-label">连续天数</div></div>
         <div className="stat c1"><div className="stat-num">{data.episodes.total}</div><div className="stat-label">听完的期数</div></div>
         <div className="stat c5"><div className="stat-num">{data.speechUse.used}<small>/{data.speechUse.total}</small></div><div className="stat-label">说出口的表达</div></div>
         <div className="stat c3"><div className="stat-num">{data.due}</div><div className="stat-label">今天待复习</div></div>
