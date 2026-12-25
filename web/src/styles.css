@@ -478,7 +478,7 @@ textarea.field { font-family: var(--zh); min-height: 96px; line-height: 1.6; res
 .feedback-answer { font-size: 17px; line-height: 1.5; font-weight: 700; }
 .feedback-en { font-size: 14px; color: #cfc7da; }
 .feedback-note { margin-top: 4px; }
-.feedback-note b { font-size: 17px; font-weight: 700; } .feedback-note span { margin-left: 10px; font-size: 14px; color: var(--yellow); }
+.feedback-note b { font-size: 17px; font-weight: 700; } .feedback-note b + span { margin-left: 10px; font-size: 14px; color: var(--yellow); }
 .feedback-note p { margin: 3px 0 0; font-size: 14px; line-height: 1.5; color: #cfc7da; }
 .feedback .btn { margin-top: 10px; }
 .finish-title { margin: 6px 0 0; font-family: var(--title); font-size: 30px; font-weight: 900; }

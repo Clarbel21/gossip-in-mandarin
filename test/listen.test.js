@@ -87,10 +87,3 @@ test('silence from the start gives up after a while, even if the browser never a
   t.mock.timers.tick(1500);
   assert.deepEqual(ended, ['']);
 });
-
-test('half a sentence is not enough to be graded', async () => {
-  const { saidEnough } = await load();
-  const sentence = '我妈又要给我介绍对象了，我都不想去。';
-  assert.equal(saidEnough('我们又要', sentence), false);
-  assert.equal(saidEnough('我妈又要给我介绍队长了我都不想去', sentence), true);
-});

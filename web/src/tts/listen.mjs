@@ -59,9 +59,3 @@ export function listen(rec, { pause = 2500, patience = 12000, isComplete, onStar
   try { rec.start() } catch (e) { over = true; clearTimeout(timer); throw e }
   return { stop }
 }
-
-/** Did they get through the sentence? A much shorter attempt was cut off, so it isn't graded. */
-export function saidEnough(heard, sentence) {
-  const count = (s) => s.replace(/[^\p{L}\p{N}]/gu, '').length
-  return count(heard) >= count(sentence) * 0.7
-}

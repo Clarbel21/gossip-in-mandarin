@@ -4,6 +4,7 @@
 // the REAL backend decides in code (used/missing, done, notChinese) is
 // decided here in code too; only `reply`/`upgrade`/`nudge` are canned.
 
+import { detect } from '../ai/partner.mjs'
 import type { EpisodeV2, Expression } from '../types'
 import type { MissionHistoryItem, MissionStart, MissionTurn } from './mission'
 
@@ -19,7 +20,7 @@ const collapse = (s: string) => norm(s).replace(/(.)\1+/g, '$1').replace(/个/g,
 function usesTerm(text: string, term: string): boolean {
   const t = norm(term)
   if (!t) return false
-  return norm(text).includes(t) || collapse(text).includes(t)
+  return norm(text).includes(t) || collapse(text).includes(t) || detect(text, term) // 放我鸽子 counts as 放鸽子
 }
 
 function hasCJK(s: string): boolean {

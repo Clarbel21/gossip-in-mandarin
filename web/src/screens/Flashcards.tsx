@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Expression, LearnerState } from '../types'
 import { dueToday, gradeExpression } from '../state/learner'
+import { termInSentence } from '../lesson/build.mjs'
 import { CloseIcon, SpeakerIcon, TrophyIcon } from '../components/Icons'
 
 // Anki-style flip cards for saved and own words. Due cards first, rated into the
@@ -62,7 +63,8 @@ export function Flashcards({ cards, learner, speak, onGrade, onFinish, onClose }
   }
 
   const known = deck.length - new Set(queue.map((c) => c.id)).size
-  const at = card.example.indexOf(card.term)
+  const form = termInSentence(card.example ?? '', card.term) // 放鸽子 may be written 放我鸽子
+  const at = form ? card.example.indexOf(form) : -1
   return (
     <div className="screen flash">
       <div className="player-top">
@@ -79,7 +81,7 @@ export function Flashcards({ cards, learner, speak, onGrade, onFinish, onClose }
         {flipped && <div className="flash-mean">{card.meaningEn}</div>}
         {card.example && (
           <div className="flash-example">
-            {at < 0 ? card.example : <>{card.example.slice(0, at)}<mark className="term-mark">{card.term}</mark>{card.example.slice(at + card.term.length)}</>}
+            {at < 0 ? card.example : <>{card.example.slice(0, at)}<mark className="term-mark">{form}</mark>{card.example.slice(at + form!.length)}</>}
             {flipped && card.exampleEn && <small>{card.exampleEn}</small>}
           </div>
         )}

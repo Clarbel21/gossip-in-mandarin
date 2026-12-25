@@ -191,9 +191,49 @@ export function sameText(a, b) {
   return stripPunct(a) === stripPunct(b)
 }
 
-/** Speaking counts if the transcript contains the target expression. */
-export function saidTerm(transcript, term) {
-  return stripPunct(transcript).includes(stripPunct(term))
+/**
+ * The expression as this sentence writes it. Many can be split: 放鸽子 → 放我鸽子, 摸底 → 摸了一下底.
+ * Returns the shortest stretch with all its characters in order, at most 5 extra and within one clause,
+ * or null when the sentence rewords it (心里没底 → 心里一点底都没有).
+ */
+export function termInSentence(text, term) {
+  if (text.includes(term)) return term
+  let best = null
+  for (let start = text.indexOf(term[0]); start >= 0; start = text.indexOf(term[0], start + 1)) {
+    let end = start
+    for (const c of term.slice(1)) {
+      end = text.indexOf(c, end + 1)
+      if (end < 0) break
+    }
+    if (end < 0) break
+    const form = text.slice(start, end + 1)
+    if (form.length <= term.length + 5 && stripPunct(form) === form && (!best || form.length < best.length)) best = form
+  }
+  return best
+}
+
+/**
+ * Grade a sentence read aloud: 'partial' (too little was heard to judge, ask again), 'right' or 'wrong'.
+ * The expression has to be said the way the sentence has it: 放我鸽子, not 放鸽子.
+ */
+export function gradeSpoken(transcript, sentence, term) {
+  const heard = stripPunct(transcript)
+  const wanted = stripPunct(sentence)
+  if (heard.length < wanted.length * 0.7) return 'partial'
+  const form = termInSentence(sentence, term)
+  if (form) return heard.includes(stripPunct(form)) ? 'right' : 'wrong'
+  return commonLength(heard, wanted) >= wanted.length * 0.8 ? 'right' : 'wrong'
+}
+
+/** How many characters two texts share in the same order (longest common subsequence). */
+function commonLength(a, b) {
+  let row = new Array(b.length + 1).fill(0)
+  for (const c of a) {
+    const next = [0]
+    for (let j = 1; j <= b.length; j++) next[j] = c === b[j - 1] ? row[j - 1] + 1 : Math.max(row[j], next[j - 1])
+    row = next
+  }
+  return row[b.length]
 }
 
 /** XP for a finished lesson: 10 base, +1 per first-try correct, +5 for no mistakes. */
